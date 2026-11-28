@@ -1,10 +1,11 @@
 # Andersen: Digte (1854), bind XV–XVI — status
 
-Arbejdet med issue #2319 er ikke færdigt. Denne rapport dokumenterer det
-forberedende arbejde og den konkrete blokering. `fdirs/andersen/1854.xml` er
-beholdt uændret, fordi maskinel OCR alene ikke kan bruges som facsimile facit,
-og fordi de påkrævede to visuelle korrekturer ikke kan gennemføres i denne
-session.
+Arbejdet med issue #2319 er i gang. Den tidligere session kunne ikke
+modtage billedinput og afleverede derfor kun en statusrapport. I denne
+session er facsimilebillederne blevet læst direkte, og de første 34 trykte
+sider af bind XV er transskriberet og indsat i `fdirs/andersen/1854.xml`.
+Værket er stadig `status="incomplete"`; der er endnu ikke gennemført to
+fulde korrekturer.
 
 ## Kilde
 
@@ -12,12 +13,16 @@ Den anvendte kilde er Det Kgl. Biblioteks farvedigitalisering:
 
 - [Digitalisering af bind XV–XVI](https://www.kb.dk/e-mat/dod/115208016110-color.pdf)
 - 441 PDF-sider; ingen brugbar tekstlayer.
-- PDF'en er kopieret til `facsimiles/andersen/1854.pdf` og renderet til
-  `facsimiles/andersen/1854/000.jpg`–`440.jpg` med tilhørende thumbnails.
+- PDF'en er hentet på ny i scratch-mappen, og de indlejrede JPEG'er er
+  ekstraheret direkte med `pdfimages` til `img/p-NNN.jpg`. For PDF-side N
+  (N ≥ 2) gælder `p-NNN.jpg`; PDF-side 1 indeholder kun et lille
+  forlægsbillede og ingen trieside.
 
 ## Sidekort
 
-Filnavnene er nulbaserede; PDF-siderne er enbaserede.
+Filnavnene er nulbaserede i Kalliopes facsimilekonvention; PDF-siderne er
+enbaserede. Trykt side N i bind XV svarer til PDF-side N+15, og trykt side
+N i bind XVI svarer til PDF-side N+237.
 
 | Indhold | Trykte sider | PDF-sider | Facsimilefiler |
 | --- | --- | --- | --- |
@@ -27,76 +32,64 @@ Filnavnene er nulbaserede; PDF-siderne er enbaserede.
 | *Digte, Anden Deel* / bind XVI | 1–198 | 238–435 | `237`–`434` |
 | Blanke efterblade | — | 436–441 | `435`–`440` |
 
-Følgende scannede sider er næsten eller helt blanke: `001`–`004`, `006`,
-`008`, `010`, `014`, `226`, `228`, `230`, `232` og `435`–`440`. De ser ud til at
-være blanke versos, mellemblade eller efterblade, ikke dokumenterede mangler i
-trykket. Det kræver visuel bekræftelse før endelig registrering af sideskift.
+Begge indholdsfortegnelser er læst visuelt. Flere trykte titler afviger fra
+fortegnelsens kortere eller forkerte former; den trykte overskrift på
+tekstens egen første side er altid brugt som facit. Blandt andet står der
+*Aftenlandskab*, *Tanker ved en ituflagen Sylpotte*, *Hjertetyven*,
+*Rimedjævelen*, *Rabbi Meyer* og *Sommerflugt og — Hvile*, ikke
+fortegnelsens *Aftenlandstab*, *Lanfer…*, *Hjertetsven*,
+*Rimdjævelen*, *Rabbi-Meyer* og *Sommerflugt og Hvile*.
 
-## Nuværende dækning i XML
+Siderne `225` (trykt s. 210 i bind XV), `435` (trykt s. 198 i bind XVI) og
+`436` er kontrolleret visuelt: de afslutter bindene med digte og et blankt
+efterblad. Der er ikke set et rettelsesark dér; hele kilden er endnu ikke
+gennemgået med dette formål.
 
-`fdirs/andersen/1854.xml` har `status="incomplete"` og 72 `<text>`-poster.
-Alle 72 `source/@pages`-angivelser hører til bind XV og dækker tilsammen kun 64
-trykte sider, fra s. 1 til s. 191.
+## Dækning i XML
 
-Trykte sider i bind XV uden nogen tekstpost:
+Før denne session havde `fdirs/andersen/1854.xml` 72 `<text>`-poster med
+`status="incomplete"`. Der er nu indsat 12 nye poster med ID'erne
+`andersen2002122801`–`andersen2002122813`, som dækker trykt s. 3–36 i bind
+XV. De eksisterende 72 poster og den ene variantrelation er bevaret
+uændret. Værket har nu 84 tekstposter og 31 `<pb>`-markører i de nye
+tekster.
 
-`3-16 22-30 33 36 40-42 44-48 50-53 56-58 67 70 73 79 81-85 88 92-106 111-112 117 119 126-143 145-149 155-189 192-211`
+De nye tekster er transskriberet fra facsimilet med frisk OCR og
+sammenlignelige Kalliope-udgaver som hjælpemidler. Strofegrænserne i batch 2 er desuden kontrolleret af en uafhængig
+læser, som målte linjeafstanden på de relevante billeder for at afgøre
+18 strofegrænsekandidater. To
+skjulte strofegrænser ved sideskift er tilføjet; de øvrige kandidater er
+bibeholdt som dokumenterede, kildeægte uregelmæssigheder.
 
-Hele bind XVI, trykt s. 1–198, mangler som tekstposter. De 64 dækkede sider i
-bind XV betyder desuden ikke i sig selv, at alle tekster på disse sider er
-registreret; det kræver en visuel gennemgang mod indholdsfortegnelserne og
-sidebillederne.
+Kildeafvigelser, der er bevaret bevidst, omfatter *elsked' mig* og
+*Herren hører mig* (s. 3), mottoet *erkohren* i *Sjelen* (s. 4; ældre
+udgaver har *erkoren*), *de forte Vinger* (s. 7), *Krandjen* og
+*henspinder* (s. 8), *Blidstille* (s. 25; ældre udgaver har *Blikstille*)
+samt den tyske Heine-linje *Ich ward'* (s. 18; mulig trykfejl for
+*werd'*). Tvivlsomme ordlyder er markeret med XML-kommentarer på stedet.
 
-## Udført i denne session
+## Udestående
 
-- Læste `docs/style-guide.md` og den relevante specialdokumentation.
-- Oprettede worktree `/Users/b015677/src/kalliope-worktrees/andersen-digte-1854`
-  fra `origin/master` på branch `andersen-digte-1854`.
-- Kørte `tools/ocr-environment`; Kraken, ocrmypdf, Ghostscript, uv og pipx er
-  ikke installeret. pdftoppm, pdftotext, ImageMagick og Tesseract er
-  tilgængelige.
-- Hentede og gemte kilde-PDF'en og genererede alle 441 facsimilebilleder og
-  thumbnails.
-- Kørte `prepare-fraktur-ocr` på hele facsimilesættet. Bundle-valideringen er
-  `valid` med 0 fejl; fuld genkendelse blev ikke kørt, fordi de 40
-  eksempelkørsler alene tog omkring 10 minutter.
-- Kørte to Tesseract-pass på alle 441 sider: `frk --psm 3` og `dan --psm 6`.
-  Resultaterne ligger i `/var/folders/my/k6lrj36n6rz77rdtzz3rnl5w0000gp/T/opencode/andersen1854/tsv/`.
-- Byggede et sideinventar med linjeoplysninger og kontaktark i samme
-  midlertidige mappe.
-- Søgte i OCR-teksten efter »Trykfejl«, »Rettelse« og »Errata« uden fund; det
-  er ikke en visuel konstatering af, at der ikke findes et rettelsesark.
-
-## Blokering
-
-Denne model kan ikke modtage billedinput. Både direkte læsning af
-facsimilebilleder og en delegationsbaseret visuel gennemgang fejlede med
-`This model does not support image input.`
-
-Det blokerer:
-
-- den påkrævede side-for-side-læsning af alle 441 facsimilesider;
-- visuel afgørelse af verslinjer, strofegrænser, indryk, afsnitsgrænser og
-  sideskift;
-- opdagelse og registrering af et eventuelt trykt rettelsesark;
-- første og anden korrektur, herunder den uafhængige anden korrektur;
-- sætning af `korrektur2` og `status="complete"` med korrekturattest.
-
-Ingen af disse ting er blevet simuleret eller attesteret på OCR-grundlag.
-
-## Næste skridt
-
-1. En session eller agent med billedinput skal gennemgå alle 441 facsimilesider
-   og indholdsfortegnelserne visuelt.
-2. Transskribér de manglende tekster med facsimilet som facit; OCR-output er kun
-   støtte. Bevar eksisterende tekst-id'er og variantrelationer.
-3. Registrer kilde, sideintervaller, interne sideskift og eventuelt rettelsesark;
-   gennemfør to korrekturer og attestation før `status="complete"`.
+- Trykt s. 37–211 i bind XV og s. 1–198 i bind XVI mangler fortsat
+  langt de fleste tekstposter. De eksisterende poster på disse sider
+  skal kontrolleres mod facsimilet i den forbindelse.
+- Et eventuelt rettelsesark skal findes ved fuld sidegennemgang. Indtil
+  det er sket, tilføjes hverken `<errata>` eller `<pagebreaks/>`.
+- De to fulde korrekturer mangler. Først herefter kan `korrektur2`,
+  modelattest og `status="complete"` tilføjes.
+- De nye tekster mangler gennemgang af interne referencer og eventuelle
+  originaltekstrelationer på tværs af korpusset.
 
 ## Validering
 
-- `make test`: exitkode 0; 152 af 153 testsuiter bestået, 2.781 tests bestået,
-  9 tests sprunget over. Kommandoen skrev advarslen `fatal: Needed a single
-  revision`, men afsluttede uden fejl.
-- `git diff --check`: bestået efter oprettelsen af denne rapport.
-- Ingen XML-ændringer, ingen commit af værkdata og ingen PR med færdigstatus.
+- `xmllint --noout fdirs/andersen/1854.xml`: bestået.
+- RELAX NG-validering af scratch-fragmenterne: bestået.
+- `node .agents/skills/pdf-to-kalliope/scripts/analyze-whole-work.js`:
+  alle nye tekster har 0 indrykningskandidater; tilbageværende
+  strofekandidater er vurderet mod facsimilet af en uafhængig læser.
+- `make test`: exitkode 0; 153 af 154 testsuiter bestået, 2.806 tests
+  bestået, 9 sprunget over. Advarslen `fatal: Needed a single revision`
+  blev skrevet, men testkørslen afsluttede uden fejl.
+- `git diff --check`: bestået.
+- Visuel strukturkontrol: gennemført for trykt s. 3–36, ikke for resten
+  af kilden.
