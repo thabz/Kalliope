@@ -4,9 +4,26 @@
   <title>Minerva</title>
   <breadcrumbtitle>1792</breadcrumbtitle>
   <year>1792</year>
-  <source id="bd27" href="https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm">
-    <title>Minerva</title>
+  <pagebreaks count-by="facsimile"/>
+  <proofreadings>
+    <proofreading model="hy4-flash-free" datetime="2026-11-28T22:35:33Z"/>
+  </proofreadings>
+  <pictures>
+    <picture src="1792-minerva-27-p1.jpg" type="titlepage" primary="true">
+      <transcription>Minerva / et / Maanedsskrivt // Januar, Februar og Marts / 1792. // Kiøbenhavn / Trykt hos Johan Frederik Schulz / Hofs og Universitets-Bogtrykker</transcription>
+    </picture>
+  </pictures>
+  <notes>
+    <note editorial="true">Den indlagte delimport omfatter februar 1792, bind 27, trykt s. 161–304. Ikke indlagt her: januar og marts i bind 27 samt april–december 1792 i bind 28–30. I den anvendte skanning af bind 27 mangler s. 130–131 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ&amp;pg=PA129">↬</a> og s. 392–393 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ&amp;pg=PA391">↬</a>.</note>
+  </notes>
+  <errata status="none"/>
+  <source id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472">
+    <title>Minerva et Maanedsskrivt</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>27</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Johan Frederik Schulz</printer>
     <year>1792</year>
   </source>
   <source id="bd28" href="https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm">
@@ -25,5 +42,127 @@
     <year>1792</year>
   </source>
 </workhead>
-<workbody/>
+<workbody>
+
+<section level="1">
+<head>
+  <title>Februar 1792</title>
+</head>
+<content>
+
+<text id="pavels2026112801" author="pavels">
+<head>
+  <title>Hymne</title>
+  <titleblock><part type="main" align="center"><line>Hymne</line></part><part type="sub" align="center"><line>Daniens Barde .... helliget.</line></part></titleblock>
+  <subtitle>Daniens Barde .... helliget.</subtitle>
+  <firstline>Com naar, svøbt i rædsomt, chaotisk Mulm</firstline>
+  <source in="bd27" pages="281-282" facsimile-pages="287-288"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="la">
+Ego mira poëmata pango.
+
+<nonum><right>Horat.</right></nonum>
+</epigraph>
+<poetry>
+Com naar, svøbt i rædsomt, chaotisk Mulm,
+Seraph Floah, stor blandt Myriaders Hær,
+Med et frygteligt Harmblik
+Brat udsender bevinget Lyn;
+
+Verdner saae han — saae, hvor de rulled bort —
+Rullede bort — og sank mellem Æoner hen,
+Men, som dødsvangre Ætna
+Stod han evig, uroffet fast;
+
+Tordners Knittren, stræffuldt sildrende Lyn
+Over den gandske Jord spreder ægyptisk Nat:
+Sagte, lispende over
+Støvet neppe et stammende: Ø!
+
+<pb n="282" facs="287.jpg"/>Hist, hvor før blandt duftende Blomsterbed
+Mumlende Kildevæld riisled' harmonisk frem;
+Voldsom, liig Niagara,
+Nu en Bjergstrøm fremvælter sig:
+
+Saa er Din Sang, Barde fra Danien!
+Liig Mæonidens Qvad lyder den stærk og fri:
+Phoebus vinked', da greb Du
+Norgens Olding den gyldne Luth,
+
+Ha! hvor er jeg? Synen omspænder mig!
+Hvult, som blandt Stormes Frøl, varlende Uglers Skrig
+Siældens dristige Tøner
+Giennembeve min bange Aand.
+
+Dog! hvad hellig — usagt elyssisk Fryd!
+Luftende Zephyr liig blandt hyacintne Væld;
+Sød, unævnelig Baande
+Langsomt fryber omfring mit Bryst!
+
+Dig — o Barde! ei tør jeg nævne Dig —
+O! i hver Cimbrers Barm prægedes dybt Dit Navn
+Det er Dig, som fremloffer
+Cherubtoner af gyldne Stræng!
+
+Sammenudbasuner i Herthas Lund,
+Sønner af Braga: Hil! Daniens høie Skiald!
+Lyde festlige Pæan!
+Dores Echo gjentage det!!!
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2026112801" author="anonym1700dk">
+<head>
+  <title>Bal-Vise</title>
+  <firstline>En Læge har sagt os, og sagt det paa Sang</firstline>
+  <source in="bd27" pages="283-284" facsimile-pages="289-290"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Læge har sagt os, og sagt det paa Sang,
+At Dands sætter Blodet i passelig Gang.
+Hvo Himlen om Sundhed og Glæde kun bad,
+Kan dandse sig sund, og kan dandse sig glad.
+
+O! hele Naturen er skabt kun til Fryd,
+Glad høre hver Ædel dens Bud, og det lyd.
+Fornuftigst chasser man Sorgen forbi,
+Og Glædens Quadrille man stiller sig i.
+
+Saa dandser! I Skionne! Hop, hejsa, hop!
+Rask svinger i Dandsen den yndige Krop!
+Til engang I valses af elskede Ven
+Med tierlige Arme, I ved nok hvor hen.
+
+Da hendandser Dagene froe og tilfreds
+I huuslige Glæders fortryllende Kreds,
+Snart danner opvoxende Døttre igien
+Til engang som I at forherlige den.
+
+Og dandser, I Ynglinger! glade og froe!
+Ei søge vi Viisdom i forgætlig Roe!
+Hvo Glæderne søger blandt Venner, er viis,
+Og synger til Dandsens og Vennelags Priis.
+
+<pb n="284" facs="289.jpg"/>Selv Livet er iffun en underlig Dands,
+Musiken dertil er Fornuft og lidt Sands;
+Ak! tit af Naturen den Skiebne er fiet,
+I Livet at dandse foruden Musik.
+
+En Dands iblandt Venner den beste dog er,
+Saa dandser, I Piger og Ynglinger! her,
+Hvo Himlen om Sundhed og Glæde kun bad,
+Kan dandse sig sund og kan dandse sig glad.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</workbody>
 </kalliopework>
