@@ -2,7 +2,7 @@
 
 Arbejdet med issue #2319 er i gang. Den tidligere session kunne ikke
 modtage billedinput og afleverede derfor kun en statusrapport. I denne
-session er facsimilebillederne blevet læst direkte, og de første 34 trykte
+session er facsimilebillederne blevet læst direkte, og de første 58 trykte
 sider af bind XV er transskriberet og indsat i `fdirs/andersen/1854.xml`.
 Værket er stadig `status="incomplete"`; der er endnu ikke gennemført to
 fulde korrekturer.
@@ -49,9 +49,9 @@ gennemgået med dette formål.
 
 Før denne session havde `fdirs/andersen/1854.xml` 72 `<text>`-poster med
 `status="incomplete"`. Der er nu indsat 12 nye poster med ID'erne
-`andersen2002122801`–`andersen2002122813`, som dækker trykt s. 3–36 i bind
+`andersen2002122801`–`andersen2002122821`, som dækker trykt s. 3–58 i bind
 XV. De eksisterende 72 poster og den ene variantrelation er bevaret
-uændret. Værket har nu 84 tekstposter og 31 `<pb>`-markører i de nye
+uændret. Værket har nu 93 tekstposter og 46 `<pb>`-markører i de nye
 tekster.
 
 De nye tekster er transskriberet fra facsimilet med frisk OCR og
@@ -66,11 +66,14 @@ Kildeafvigelser, der er bevaret bevidst, omfatter *elsked' mig* og
 udgaver har *erkoren*), *de forte Vinger* (s. 7), *Krandjen* og
 *henspinder* (s. 8), *Blidstille* (s. 25; ældre udgaver har *Blikstille*)
 samt den tyske Heine-linje *Ich ward'* (s. 18; mulig trykfejl for
-*werd'*). Tvivlsomme ordlyder er markeret med XML-kommentarer på stedet.
+*werd'*). Også *Slaaentjornen* og *Møsters Skjermbræt* følger den trykte
+overskrift. I *Et Digt om Romerne* står der med mellemrum »hvad — ?« i
+trykket; teksten har derfor en dokumenteret `space-before-question`-undtagelse.
+Tvivlsomme ordlyder er markeret med XML-kommentarer på stedet.
 
 ## Udestående
 
-- Trykt s. 37–211 i bind XV og s. 1–198 i bind XVI mangler fortsat
+- Trykt s. 59–211 i bind XV og s. 1–198 i bind XVI mangler fortsat
   langt de fleste tekstposter. De eksisterende poster på disse sider
   skal kontrolleres mod facsimilet i den forbindelse.
 - Et eventuelt rettelsesark skal findes ved fuld sidegennemgang. Indtil
@@ -91,5 +94,7 @@ samt den tyske Heine-linje *Ich ward'* (s. 18; mulig trykfejl for
   bestået, 9 sprunget over. Advarslen `fatal: Needed a single revision`
   blev skrevet, men testkørslen afsluttede uden fejl.
 - `git diff --check`: bestået.
-- Visuel strukturkontrol: gennemført for trykt s. 3–36, ikke for resten
+- Visuel strukturkontrol: gennemført for trykt s. 3–58, ikke for resten
   af kilden.
+- Sidehenvisningerne i de nye `<pb>` er kontrolleret mod de trykte sidetal;
+  en systematisk forskydning i tredje batch er rettet.
