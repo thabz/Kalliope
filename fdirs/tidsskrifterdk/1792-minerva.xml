@@ -17,7 +17,7 @@
     <note editorial="true">Den indlagte delimport omfatter februar 1792, bind 27, trykt s. 161–304. Ikke indlagt her: januar og marts i bind 27 samt april–december 1792 i bind 28–30. I den anvendte skanning af bind 27 mangler s. 130–131 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ&amp;pg=PA129">↬</a> og s. 392–393 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ&amp;pg=PA391">↬</a>.</note>
   </notes>
   <errata status="none"/>
-  <source id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472">
+  <source id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472" facsimile-pages-offset="6">
     <title>Minerva et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -115,7 +115,7 @@ Vores Echo gjentage det!!!
 
 <text id="anonym1700dk2026112801" author="anonym1700dk">
 <head>
-  <title>Bal=Bise</title>
+  <title>Bal=Vise</title>
   <firstline>En Læge har sagt os, og sagt det paa Sang</firstline>
   <source in="bd27" pages="283-284" facsimile-pages="289-290"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
