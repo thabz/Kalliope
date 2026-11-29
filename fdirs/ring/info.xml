@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ring" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Herman Anakreon</firstname>
+    <lastname>Ring</lastname>
+    <alternative>H. A. Ring</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1859-09-14</date>
+      <place>Altuna socken</place>
+    </born>
+    <dead>
+      <date>1927-08-24</date>
+      <place>Stockholm</place>
+    </dead>
+  </period>
+  <literary-periods>sv-fi-realisme-og-nittitalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q108393263</wikidata>
+    <danskforfatterleksikon-dk>u2534</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
