@@ -28,8 +28,8 @@ ikke transskriberet; jf. den fælles afgrænsning i #2341. Importen er fortsat
 ## Sidetal og faksimiler
 
 Trykt side *n* svarer til blad *n* + 7 (nulbaseret) og til Kalliopes
-facsimileside *n* + 8 (enbaseret). `<source facsimile-pages-offset="8"/>`
-bruges derfor på værket; `facs` er altid bladnummeret med tre cifre, fx
+facsimileside *n* + 8 (enbaseret). Kilden får `facsimile-pages-offset="8"`,
+når facsimilerne publiceres; `facs` er altid bladnummeret med tre cifre, fx
 `013.jpg` for trykt s. 6. Hele skanningen er gennemgået. Der er ikke fundet
 nogen trykt rettelsesark eller særskilt grafisk forside ud over blad 2, som
 er registreret som `p2`.
@@ -165,6 +165,20 @@ første verslinje.
   side. Begge sprog er bevaret i den trykte rækkefølge; teksten har `lang="fr"`
   kun på de franske linjer, hvor det er praktisk muligt, og `lang="da"` i
   øvrigt.
-- Forfatterangivelser med ukendt Kalliope-person-id er bevaret som trykt i
-  tekstens kildeangivelse; de er ikke knyttet til en personpost, før en
-  dokumenteret personoprettelse er gennemført.
+- Alle medtagne digte er knyttet til en Kalliope-personpost. Ti manglende
+  poster er oprettet med kildebaserede livsdata og biografi eller dokumenteret
+  forgævs søgning; `joergensen` er taget fra den ufærdige branch
+  `origin/johannes-joergensen` for at minimere en fremtidig konflikt.
+- »Le cri des flots« har `lang="fr"` på de franske versblokke og dansk prosa i
+  skiftende blokke; oversætterens dobbelte angivelse er fjernet, fordi den
+  kun står én gang i trykket.
+
+## Faksimilepublicering
+
+Sidetal og `facs`-navne er kontrolleret mod Internet Archive-skanningen, men
+faksimilesiderne er endnu ikke genereret og synkroniseret til kalliope.org.
+For at undgå en CI-fejl på ikke-publicerede sider er `facsimile`-attributten
+ikke sat på værkkilden. Før publicering skal PDF'en ligge i
+`facsimiles/tidsskrifterdk/ny-jord-bind-1.pdf`, og kilden skal have
+`facsimile="ny-jord-bind-1" facsimile-pages-num="598"
+facsimile-pages-offset="8"`.
