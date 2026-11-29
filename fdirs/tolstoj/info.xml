@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="tolstoj" country="un" nationality="ru" lang="ru" type="poet">
+  <name>
+    <firstname>Aleksej Konstantinovitj</firstname>
+    <lastname>Tolstoj</lastname>
+    <alternative>Alexis Tolstoj</alternative>
+    <alternative>Alexei Konstantinovich Tolstoy</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1817</date>
+      <place>Sankt Petersborg</place>
+    </born>
+    <dead>
+      <date>1875</date>
+      <place>Krásnij Rog</place>
+    </dead>
+  </period>
+  <literary-periods>ru-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q212575</wikidata>
+    <wikipedia-da>Aleksej Konstantinovitj Tolstoj</wikipedia-da>
+    <wikipedia-en>Aleksey Konstantinovich Tolstoy</wikipedia-en>
+    <wikipedia-de>Alexei Konstantinowitsch Tolstoi</wikipedia-de>
+    <viaf>20473541</viaf>
+    <gnd>118623257</gnd>
+    <danskforfatterleksikon-dk>u3002</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
