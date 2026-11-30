@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1858-fortaellinger-og-vers" author="antologierdk" status="complete" type="anthology">
+<kalliopework id="1858-fortaellinger-og-vers" author="antologierdk" status="incomplete" type="anthology">
 <workhead>
   <title>Fortællinger og Vers for større og mindre</title>
   <year>1858</year>
   <notes>
-    <note editorial="true">Antologien indeholder bidrag af Christian Richardt, H.C. Andersen, Carl Ploug, Vilhelm Bergsøe, Christian Winther, Gerda Christophersen og Gotfred Rode. Eventyrteksterne er udvalgt af S. Grundtvigs utrykte samlinger; jf. indholdsfortegnelsen.</note>
+    <note editorial="true">Antologien indeholder bidrag af Kristian Arentzen, Christian Richardt, H.C. Andersen, Carl Ploug, Vilhelm Bergsøe, Christian Winther, Gotfred Rode og »Gerda Christens.«. Eventyrteksterne er udvalgt af S. Grundtvigs utrykte samlinger; jf. <a href="https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=7">indholdsfortegnelsen</a>.</note>
   </notes>
   <pagebreaks/>
   <errata status="none"/>
@@ -14,11 +14,12 @@
   <proofreadings>
     <proofreading model="hy4-flash-free" datetime="2026-11-30T08:07:14Z"/>
   </proofreadings>
-  <source href="https://www.kb.dk/e-mat/dod/115208004902-color.pdf" facsimile="115208004902-color" facsimile-pages-num="144" facsimile-pages-offset="7">
+  <source href="https://www.kb.dk/e-mat/dod/115208004902-color.pdf" facsimile="115208004902-color" facsimile-pages-num="144" facsimile-pages-offset="8">
     <title>Fortællinger og Vers for Større og Mindre</title>
     <editor id="rodeg" type="editor">Gotfred Rode</editor>
     <place>Kjøbenhavn</place>
-    <publisher>Den Gyldendalske Boghandling (F. Hegel)</publisher>
+    <publisher>Den Gyldendalske Boghandling (F. Hegel), Kittendorff &amp; Aagaard, Th. Lind</publisher>
+    <printer>Thieles Bogtrykkeri</printer>
     <year>1858</year>
   </source>
 </workhead>
@@ -30,7 +31,7 @@
   <title>Slughalsen</title>
   <subtitle>Et jydsk Folkeeventyr</subtitle>
   <source pages="1-3" facsimile-pages="9-11"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -55,7 +56,7 @@ Men nu havde Ulven da ogsaa spist saa mange, at de ikke kunde faae Plads inde i 
   <title>Storken er kommen</title>
   <firstline>Hvorfor styrte de frem af alle Kræfter</firstline>
   <source pages="4-5" facsimile-pages="12-13"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -97,7 +98,7 @@ Og I skal see, at I nok jubler med.
   <title>Faer skal sove</title>
   <firstline>Hører du det, min egen Unge</firstline>
   <source pages="6-7" facsimile-pages="14-15"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -122,7 +123,7 @@ Faaer Andemoer Lyst at hilse paa Torsken.
 Da løber det rundt i Drengens Tanker:
 Den Snaddrebotte, den kunde nemt
 Forstyrre vor Faer, og det var slemt.
-Saa strækker han ud sine Puslelaaker,
+Saa strækker han ud sine Pusselanker,
 Vofter sin Kjæp og slaar løs paa Anden
 Og vræler, som om han var fra Forstanden:
 Hei, vil du væk! hvor tor du vove!
@@ -139,7 +140,7 @@ Hører du ikke, at Faer skal sove!
   <title>Pigen og Ænderne</title>
   <firstline>Maa det var nok Kurven, som lokked Jer hid</firstline>
   <source pages="8-9" facsimile-pages="16-17"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -184,7 +185,7 @@ Men Korn fylder bedre i Skrutten end Snak.
   <title>I Engen</title>
   <firstline>De Blomster i Enge, dem holder jeg af</firstline>
   <source pages="10" facsimile-pages="18"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -210,7 +211,7 @@ Og man kommer hjem, saa rigt belæsset.
 <head>
   <title>Svolder-Slaget</title>
   <source pages="11-27" facsimile-pages="19-35"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -259,10 +260,10 @@ Kong Svend Tveskjeg af Danmark, Kong Olaf Skjodkonning af Sverrig og Hakon Jarls
 
 <text id="rodeg2017091203" author="rodeg">
 <head>
-  <title>Nordbaggen og Sjællænderen</title>
+  <title>Norbaggen og Sjællænderen</title>
   <firstline>I Forstningen, da de stødte sammen</firstline>
   <source pages="28-29" facsimile-pages="36-37"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -292,29 +293,29 @@ Og det har de trofast bevaret siden.
 </body>
 </text>
 
-<text id="anonym1800dk2026113002" author="anonym1800dk">
+<text id="arentzen2026113001" author="arentzen">
 <head>
   <title>Uglen</title>
   <firstline>Stille, stille, I lystige Fugle</firstline>
   <source pages="30" facsimile-pages="38"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Stille, stille, I lystige Fugle,
-Forstyrer ikke en gammel Ugle,
+Forstyrrer ikke en gammel Ugle,
 Der sidder med gravitetiske Miner
 Mellem Fortids store Ruiner,
 Ryster paa Ho'det ad Tidens Flygtighed,
 Savner den rette, solide Dygtighed.
 Hvor Vedbend dækker de sprukne Stene,
 Sidder jeg allerhelst alene
-Og er først i rigtig godt Humor,
-Naar Jorden dækkes af Nattens Slor.
-Stammer Ier dog og lader mig være,
+Og er først i rigtig godt Humør,
+Naar Jorden dækkes af Nattens Slør.
+Skammer Jer dog og lader mig være,
 Holder Athenes Fugl i Ære,
 Lægger lidt Baand paa Eders Tunger,
-I Spyttegjoge, I Ravneunger!
+I Spyttegjøge, I Ravneunger!
 </poetry>
 </body>
 </text>
@@ -324,7 +325,7 @@ I Spyttegjoge, I Ravneunger!
   <title>Drengen og Hunden</title>
   <firstline>Naar man kan A-B-C, ja saa er man klog</firstline>
   <source pages="31" facsimile-pages="39"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -350,25 +351,23 @@ At V-O-V siger altid Vov!
   <title>Ragaz</title>
   <subtitle>(Bad-Pfäffers.)</subtitle>
   <source pages="32-36" facsimile-pages="40-44"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
-Paa Jernbaner og Dampskibe gjennemflyve vi nu ogsaa Schweiz og vinde derved — Tid til at kunne dvæle her paa de mærkeligste og interessanteste Steder; et af disse er unægtelig Ragaz med Bad-Pfäffers. Fra Rorschach ved Bodensøe naaer man paa Jernbanen i nogle Timer herhen; en længere Vei, men ligesaa beqvem og med hele Schweizerlandets rige Afvexling, aabner sig for den, der fra Schaffhausen over Zürich til Ragaz vil følge det Løb, Rhinen i den ældste Tid havde, for den brod sin nuværende Vei mod Bodensøe.
-    Hen over det meegtige Rhinfald, der overstænker os med sin Stovregn, bærer en muret Bro det henflyvende Banetog ind i den natmørke Tunnel under Slottet Laufens dybeste Kjælder. Ved Olten flyve vi gjennem Jurabjergenes faste Ryg; Minuterne derinde synes at forlænges i denne uhyggelige, uendelige Bue, hvor de mange ulykfelige Arbeidere ved Gjennembrydningen fandt Døden. Banetogets brændende Fakler belyse de graa Steenblokke, som det frempiblende Vand strømmer hen over, varslende at Naturaanden her stadig kæmper mod Menneskevilliens Kraft; rundtom oprulle og udfolde sig nu frodige Egne, de graablaae Alper med Snee og Gletscher løfte sig, vi naae Zürich, Billaer og Byer straale frem i den rige Fylde af Grønt paa de smilende, indbydende Bredder; Dampskibe flyve hinanden forbi, og paa et af disse gaae vi over den vidtudstrakte Vandflade, og gjennem Linth - Canalen komme vi ud i Wallenstädtersøe, der ncevnes som den vildeste, den meest gruopvækkende af alle Schweizer-Søerne; paa dens nordlige Side stige op fra Dybet lodrette, mørke Klipper med underlig savtakkede Tinder; naar deroven fra Stormen kaster sig ned paa Søen, opsluges Baad og Fartoi af de knusende Bølger, kun Dampstibet har her endnu holdt en saadan Storm ud; paa dette naaer man snart den østlige Bred, hvor Sarganz- Dalen aabner sig, gjennem hvilken Rhin<pb n="33" facs="040.jpg"/>strommen ved store Oversvømmelser, særlig nævnes den i Aaret 1618, har truet med at bryde sit ældste Leie og atter tage Lob ud i Wallenstävdter- og Zürichersøe, Fra Sarganz bringer Banetoget os i et Qvarteerstid til Ragaz. I St. Gallen ved den aabne, - brede Rhindal, tæt under de skovgroede Bjerge ligger denne lille, hoist maleriske Schweizer - By; Husene, for største Delen af Bjælker, have foran brede Vinduer og fremspringende Altaner, hvide Mure omhegne de gronne Viinhaver; Veien fører forbi Kirkegaarden, over hvis lave Muur rager frem et Monument; kjendte Træk, formede i Marmoret, hilse os, her hviler Tenkeren, Philosophen Selling.
-    Vi kom ved Solnedgang, Folk sad i Klynger udenfor deres Huse, et rødligt Solskin belyste Bjergene, de nærmeste prangede med deres Pragt-Tæpper af fløielsgronne Marker, broderede med Gran- og Løv-Skove, Husene hoit oppe pyntede som Alperoser i det Grønne, Vandfaldene skinnede som smalle Solvbaand; Borgruinerne traadte skarptbetegnede frem, mens de fjerne Bjerge blaanede i den guulgrønne Luft og Sneetoppene glodede som Ild. Malerisk mellem en Rekke Vandmøller hang de blomstrende Hyldebuske ud over Taminafloden, der melkehvid brusede hen over sorte Marmorblokke, afsted for at blande sig med Rhinens blaagrønne Vand.
-    Et stort elegant udseende Hotel kneiser, som en, pyntet Crinoline-Dame, midt i al den Romantik; man gaaer det forbi, og et endnu større, der i sin Udstrækning danner en heel Gade, ligger for os; dette er det meest besøgte og bedst indrettede Hotel, saa storartet som man skildrer os disse i' Amerika: i den ene Floi er indrettet et Capel for de firkesogende Englendere, og i det movdsatte Hijorne har man aabent ud til Haven et Theater, hvor der i Badetiden spilles hveranden Aften. Medens vi nogle Dage forud i Webers store ellers besøgte Hotel ved Rhinfaldet havde ved Middagsbordet kun været tre Gjester, fandt vi her flere hundrede. Orchestret gav os Musik fra alle Tonekunstens Polex, fra Wagner og Bellini, fra Beethoven og Strauß. I Cafeen, ligefom ogsaa foran Hotellet og i Haven, var et Liv, en Tummel, en Røre, og neppe trehundrede Skridt derfra stod man igjen i den store eensomme Natur, foran den vilde Fjeldkløft, hvor Tamina har brudt sig Vei og nu, idet den styrter frem mod den aabne Dal, danner et mægtigt Vandfald af næsten hele Kløftens Brede. Et langt Bjælkegalleri, spiget fast i den steile Klippevæg, fører fra Stien hen til Faldet, og paa en let, tynd Bro kommer man over det til den modsatte Side, hvor nu en smal Vei, sprengt i Klipperne, fører til Bad-Pfäffers.
-<pb n="34" facs="041.jpg"/>    Kroniken melder, at i Aaret 1038 kom deroppe paa den uveibare Fjeldhgide en Jæger, for at tage en Ravnerede; idet han der kravlede om, blev han opmærksom paa en tæt Damp, som hævede sig fra den gabende Klippespalte, dybt nede brusede en Flod, hørte han, fra dens Kilde med kogende Vand loftede Dampen sig.
-    Snart vidste man her i Egnen om det opdagede Sundhedsvæld; de Syge strømmede til og lode sig samt det Allernødvendigste heise ned i denne frygtelige Afgrund, hvor dengang ikke fandtes andet Le, end det Klipperne selv frembode; senere tomredes dernede et Par Træskuur, svævende over den brusende Flod. Her, hvor kun Daglyset gav Skumring, her, lukket ude fra Verden, blev nu den Syge i Uger og Dage eensom, overladt til sig selv og Banvets Kraft.
-    Munkene i Klostret oppe paa Bjerget lod allerede for to hundrede Aar siden reise en stor, muret Bygning nede i Klippesvælget, foran hvor Fjeldene mødes; Veien her til gik langs den svimlende Fjeldvæg, og mangen Syg maatte derfor endnu lade sig heise herned; først i vore Dage komme vi her let og beqvemt. I Aaret 1839 spreengtes fra Ragaz til Bad-Pfäffers en Vei, saa bred, at en lille Vogn med een Hest for kan befare den og man i en Qvarteerstid naae derhen. I Badetiden er Stedet opfyldt og beboet af besogende Syge, medens dog de fleste Gjester foretrække at boe i det livlige, store Hotel i Ragaz; derfra gaae to Veie, den ene, almindelig stor og bred, fører i Zikzak opad den skovgroede Bjergside, forbi Ruinen Wartenstein, hvis
-    fyrstelige Abbeder, med deres adelige Munke, engang forte et meget verdsligt
-    Liv; man naaer her overst oppe det forrige Kloster St, Perminsberg, nu en Daarekiste; den anden Vei fører efter nogle faa Skridt fra Hotellets Have hen til Klippespalten, hvor man over det sværende Bjcolkegalleri og den smalle Bro ved Vandfaldet betræder den i Klipperne huggede Bei.
-    Som man i Eventyrene leser, at Fjelvet revner og frembyder en Gjennemgang, saaledes seex man det her i Virkeligheden: Fjeldet er revnet og blevet staaende, vannende et Leie for den fremadbrusende. Flod, hvis mangfoldige Bugter den nyanlagte Vei folger. Til Venstre hcever sig Klippevæggen lodret, mange, mange Favne hoit; man er ncerved at falde bagover, idet man seex op mod den med Granskov. befryndsede overste Pynt; tcet ved os tilhoire er Scenen mildere og mere afvexlende, snart gaaer man ved et frodigt Grønt, et rigt Blomsterflor, under Bøge- og Kastanietreer, snart er man i Snevringer mellem nogne Klippebloffe, som Vandet driver ned over, eller man gaaer gjennem Buer, sprengte i <pb n="35" facs="042.jpg"/>den haarde Steen. Endelig standser man foran Indgangen til en klosterlig Bygning, det er Bad-Pfäffers, der synes ligesom ved et Jordskjcelv at være sjunket her ned, indeklemt mellem de steile Klipper, udfyldende den hele Spalte. Man trceder ind i en lang, hvcelvet, lav Halle; Kjøkken, Spisestue og celleformede Veprelser stode op til den. Solstraalerne nage kun midt i Sommertiden herned, i August Maaned skinne de her kun fra Klokken elleve om Formiddagen til tre om Eftermiddagen.
-    Den Besogende loser i Forhallen Adgangskort til Kilden, og en Fører ledsager ham derhen. Vi modte mange Syge i den lange, qvalme Buegang, fra hvilken vi naaede en luftigere, stor Halle: Drikkesalen, hvor, fra den dybere inde i Fjeldet sprudlende Kilde, det hede Vand bliver ledet; det er flart, uden Afsmag og omtales som scerdeles. kræftigvirkende.
-    Den Beklemthed, man har folt paa hele den lange, indsluttede Vei fra Ragaz, ved den iisnende Luft, som Solen ikke mcegter at opvarme, ved den eensformige Lyd af Floden, og ved Tanken og Muligheden, at een af de lost liggende Klippeblokke kunde rulle ned og knuse os med Vogn og Hest, synes at nage sit Høidepunkt herinde i Bygningens tunge, qvalme Luft, man foler Trang til at komme ret ud i det Frie og drage Aande: Døren for Drikkesalen aabnes, man treder ud og foler sig om mulig endnu mere overvældet, man staaer tcet fovan et gruopvækkende, et sig i Mørket tabende Svælg, vet som foran Indgangen til Underverdenen; man staaer paa en Bro midt over den henbrusende, kogende Flod; til Venstre, men kun tre fixe Skridt, er Klippegrund, derfra videre frem har man kun et i Klippevæggen spiget Bjælkelag ind i den foran gabende Revne; de himmelhøie Fjelde mødes og luffe sig; herind gaaer vor Vei endnu et heelt Qvarteerstid fremad, for vi naae Kildens kogende Straale; -- Bjælkelaget er bredt nok for to Mennesker, Side om Side; men tcet op hcelde sig ud over os de vaade, beegsorte Klippemasser, til Høire stiger Fjeldveggen lodret op af Strommen, der i vild, tordnende Fart jager afsted; en enkelt Trestamme er spiget fast som en Slags Rekværk, men under dette, ned til de vaade, slibrige Bjælker, vi gage paa, er Intet, dersom man skulde falde, man da kunde gribe fat i, for ikke at styrte i Afgrunden; Øinene, ver i Forsigtighed see ned efter Fodfcstet, finde ingen Ro, intet Hvilepunkt, Floden flyver frem, som skudt ud af en Kanon; man synes at den hele Grund nedenunder jager afsted. Tecet ved tunge Klippeblokke, høit oppe den gabende Revne, en Aabning smal at see, som en Ridse, der skinner den blaa Luft, der vifter det Grønne og melder om Livet i Oververdenen; en Fodsti fører hoit deroppe hen over os.
-<pb n="36" facs="043.jpg"/>    Et OQvarteers Vei herinde paa det vaade Bjælkegalleri bliver en lang, uhyggelig Tid, det beveegelige Vand bruser vildere og mere lydelig, dyb Aftenskumring har man ved solklar Middag, Dette Halvmørke, denne Indeklemthed mellem de nere Klippemasser, den dampende Flod i Dybden, overvælder selv de Stcerkeste; vi høre ikke til disse, og fornam allerede paa den halve Vandring den forunderlige Mathed, som griber den Svimle og Nervøse; men Villien er en stcerk Fører, og har man foruden denne ogsaa en kraftig Ledsager at stotte sig paa, da kommer man vel frem, tcenke de Fleste og vi sagde det samme; men alt som Mørket tog til og Floden larmede og kogte med bedovende Lyd, greb os Naturmagtens hele Overvælde; Fødderne sittrede, Sveddraaberne perlede frem fra alle Porer;*imidlertid hjalp det at staae et Øieblik stille, lukke Øinene og kjøle Panden med det fra Klippevæggen drivende iiskolde Vand; vi forsøgte endnu nogle Skridt fremad, da blev Overvældelsen stærkere, næsten ubekæmpelig, Alt rundt om syntes at svæve, dandse, antage en taageagtig Skikkelse og drage ned i Afgrunden, en dæmonisk Lyst til at styrte sig derned var den øieblikkelige Drift, kun ved krampagtig at knuge sig til sin Ledsager, lukke Øinene, staae stille og voldelig ligesom slukke hver Tanke mægtede vi at holde ud.
-    For man naaer Kilvden, lukke Klipperne sig ganske. Det er næsten som Nat udenfor den saakaldte „Magdalenegrotte“, en stor Marmorhule, der engang af Abbeden Jadokus blev bestemt til Bodscapel. Endnu et Par Skridt, og Daglyset trænger atter frem; man er ved Kildens Udspring, hvor, fra en Aabning som en Brønd, det tredive Graders varme Vand udsender sin hede Damp, der løfter sig hoit i Veiret. Ganske sikkert staaer man her ikke; det er kun et Par Aar siden, fortalte Føreren os, at medens et Selskab var her, løsnede sig et Klippestykke og knuste paa Stedet en af dem, en ung Pige fra en af Schweizerbyerne.
-    Her var det, hvor for Aarhundreder siden de usle Hytter hang over det dampende Væld; herned bleve de Syge heisede og havde ingen anden Vei tilbage, ingen anden Udgang, end den, atter at løftes høit igjennem det gabende Svælg; uforandret, som dengang, brygge inde i Fjeldet Naturkræfterne det hede helbredende Vand og vælder det fra Marmorkummen rigelig, en heel Flod, Tamina.
+Paa Jernbaner og Dampskibe gjennemflyve vi nu ogsaa Schweiz og vinde derved — Tid til at kunne dvæle her paa de mærkeligste og interessanteste Steder; et af disse er unægtelig Ragaz med Bad-Pfäffers. Fra Rorschach ved Bodensøe naaer man paa Jernbanen i nogle Timer herhen; en længere Vei, men ligesaa beqvem og med hele Schweizerlandets rige Afvexling, aabner sig for den, der fra Schaffhausen over Zürich til Ragaz vil følge det Løb, Rhinen i den ældste Tid havde, før den brød sin nuværende Vei mod Bodensøe.
+    Hen over det meegtige Rhinfald, der øverstænker os med sin Støvregn, bærer en muret Bro det henflyvende Banetog ind i den natmørke Tunnel under Slottet Laufens dybeste Kjælder. Ved Olten flyve vi gjennem Jurabjergenes faste Ryg; Minuterne derinde synes at forlænges i denne uhyggelige, uendelige Bue, hvor de mange ulykkelige Arbeidere ved Gjennembrydningen fandt Døden. Banetogets brændende Fakler belyse de graa Steenblokke, som det frempiblende Vand strømmer hen over, varslende at Naturaanden her stadig kæmper mod Menneskevilliens Kraft; rundtom oprulle og udfolde sig nu frodige Egne, de graablaae Alper med Snee og Gletscher løfte sig, vi naae Zürich, Villaer og Byer straale frem i den rige Fylde af Grønt paa de smilende, indbydende Bredder; Dampskibe flyve hinanden forbi, og paa et af disse gaae vi over den vidtudstrakte Vandflade, og gjennem Linth-Canalen komme vi ud i Wallenstädtersøe, der nævnes som den vildeste, den meest gruopvækkende af alle Schweizer-Søerne; paa dens nordlige Side stige op fra Dybet lodrette, mørke Klipper med underlig savtakkede Tinder; naar deroven fra Stormen kaster sig ned paa Søen, opsluges Baad og Fartøi af de knusende Bølger, kun Dampskibet har her endnu holdt en saadan Storm ud; paa dette naaer man snart den østlige Bred, hvor Sarganz-Dalen aabner sig, gjennem hvilken Rhin<pb n="33" facs="040.jpg"/>strømmen ved store Oversvømmelser, særlig nævnes den i Aaret 1618, har truet med at bryde sit ældste Leie og atter tage Løb ud i Wallenstädter- og Zürichersøe. Fra Sarganz bringer Banetoget os i et Qvarteerstid til Ragaz. I St. Gallen ved den aabne, brede Rhindal, tæt under de skovgroede Bjerge ligger denne lille, høist maleriske Schweizer-By; Husene, for største Delen af Bjælker, have foran brede Vinduer og fremspringende Altaner, hvide Mure omhegne de grønne Viinhaver; Veien fører forbi Kirkegaarden, over hvis lave Muur rager frem et Monument; kjendte Træk, formede i Marmoret, hilse os, her hviler Tænkeren, Philosophen Schelling.
+    Vi kom ved Solnedgang, Folk sad i Klynger udenfor deres Huse, et rødligt Solskin belyste Bjergene, de nærmeste prangede med deres Pragt-Tæpper af fløielsgrønne Marker, broderede med Gran- og Løv-Skove, Husene høit oppe pyntede som Alperoser i det Grønne, Vandfaldene skinnede som smalle Sølvbaand; Borgruinerne traadte skarptbetegnede frem, mens de fjerne Bjerge blaanede i den guulgrønne Luft og Sneetoppene glødede som Ild. Malerisk mellem en Række Vandmøller hang de blomstrende Hyldebuske ud over Taminafloden, der melkehvid brusede hen over sorte Marmorblokke, afsted for at blande sig med Rhinens blaagrønne Vand.
+    Et stort elegant udseende Hotel kneiser, som en pyntet Crinoline-Dame, midt i al den Romantik; man gaaer det forbi, og et endnu større, der i sin Udstrækning danner en heel Gade, ligger for os; dette er det meest besøgte og bedst indrettede Hotel, saa storartet som man skildrer os disse i Amerika: i den ene Fløi er indrettet et Capel for de kirkesøgende Englendere, og i det modsatte Hjørne har man aabent ud til Haven et Theater, hvor der i Badetiden spilles hveranden Aften. Medens vi nogle Dage forud i Webers store ellers besøgte Hotel ved Rhinfaldet havde ved Middagsbordet kun været tre Gjester, fandt vi her flere hundrede. Orchestret gav os Musik fra alle Tonekunstens Poler, fra Wagner og Bellini, fra Beethoven og Strauß. I Cafeen, ligefom ogsaa foran Hotellet og i Haven, var et Liv, en Tummel, en Røre, og neppe trehundrede Skridt derfra stod man igjen i den store eensomme Natur, foran den vilde Fjeldkløft, hvor Tamina har brudt sig Vei og nu, idet den styrter frem mod den aabne Dal, danner et mægtigt Vandfald af næsten hele Kløftens Brede. Et langt Bjælkegalleri, spiget fast i den steile Klippevæg, fører fra Stien hen til Faldet, og paa en let, tynd Bro kommer man over det til den modsatte Side, hvor nu en smal Vei, sprængt i Klipperne, fører til Bad-Pfäffers.
+<pb n="34" facs="041.jpg"/>    Krøniken melder, at i Aaret 1038 kom deroppe paa den uveibare Fjeldhøide en Jæger, for at tage en Ravnerede; idet han der kravlede om, blev han opmærksom paa en tæt Damp, som hævede sig fra den gabende Klippespalte, dybt nede brusede en Flod, hørte han, fra dens Kilde med koghedt Vand løftede Dampen sig.
+    Snart vidste man her i Egnen om det opdagede Sundhedsvæld; de Syge strømmede til og lode sig samt det Allernødvendigste heise ned i denne frygtelige Afgrund, hvor dengang ikke fandtes andet Læ, end det Klipperne selv frembøde; senere tømredes dernede et Par Træskuur, svævende over den brusende Flod. Her, hvor kun Daglyset gav Skumring, her, lukket ude fra Verden, blev nu den Syge i Uger og Dage eensom, overladt til sig selv og Vandets Kraft.
+    Munkene i Klostret oppe paa Bjerget lod allerede for to hundrede Aar siden reise en stor, muret Bygning nede i Klippesvælget, foran hvor Fjeldene mødes; Veien her til gik langs den svimlende Fjeldvæg, og mangen Syg maatte derfor endnu lade sig heise herned; først i vore Dage komme vi her let og beqvemt. I Aaret 1839 sprængtes fra Ragaz til Bad-Pfäffers en Vei, saa bred, at en lille Vogn med een Hest for kan befare den og man i en Treqvarteerstid naae derhen. I Badetiden er Stedet opfyldt og beboet af besøgende Syge, medens dog de fleste Gjester foretrække at boe i det livlige, store Hotel i Ragaz; derfra gaae to Veie, den ene, almindelig stor og bred, fører i Zikzak opad den skovgroede Bjergside, forbi Ruinen Wartenstein, hvis fyrstelige Abbeder, med deres adelige Munke, engang førte et meget verdsligt Liv; man naaer her øverst oppe det forrige Kloster St. Perminsberg, nu en Daarekiste; den anden Vei fører efter nogle faa Skridt fra Hotellets Have hen til Klippespalten, hvor man over det svævende Bjælkegalleri og den smalle Bro ved Vandfaldet betræder den i Klipperne huggede Vei.
+    Som man i Eventyrene læser, at Fjeldet revner og frembyder en Gjennemgang, saaledes seer man det her i Virkeligheden: Fjeldet er revnet og blevet staaende, dannende et Leie for den fremadbrusende Flod, hvis mangfoldige Bugter den nyanlagte Vei følger. Til Venstre hæver sig Klippevæggen lodret, mange, mange Favne høit; man er nærved at falde bagover, idet man seer op mod den med Granskov befryndsede øverste Pynt; tæt ved os tilhøire er Scenen mildere og mere afvexlende, snart gaaer man ved et frodigt Grønt, et rigt Blomsterflor, under Bøge- og Kastanietræer, snart er man i Snevringer mellem nogne Klippeblokke, som Vandet driver ned over, eller man gaaer gjennem Buer, sprængte i <pb n="35" facs="042.jpg"/>den haarde Steen. Endelig standser man foran Indgangen til en klosterlig Bygning, det er Bad-Pfäffers, der synes ligesom ved et Jordskjælv at være sjunket her ned, indeklemt mellem de steile Klipper, udfyldende den hele Spalte. Man træder ind i en lang, hvælvet, lav Halle; Kjøkken, Spisestue og celleformede Værelser stode op til den. Solstraalerne naae kun midt i Sommertiden herned, i August Maaned skinne de her kun fra Klokken elleve om Formiddagen til tre om Eftermiddagen.
+    Den Besøgende løser i Forhallen Adgangskort til Kilden, og en Fører ledsager ham derhen. Vi mødte mange Syge i den lange, qvalme Buegang, fra hvilken vi naaede en luftigere, stor Halle: Drikkesalen, hvor, fra den dybere inde i Fjeldet sprudlende Kilde, det hede Vand bliver ledet; det er klart, uden Afsmag og omtales som særdeles kræftigvirkende.
+    Den Beklemthed, man har følt paa hele den lange, indsluttede Vei fra Ragaz, ved den iisnende Luft, som Solen ikke mægter at opvarme, ved den eenstonende Lyd af Floden, og ved Tanken og Muligheden, at een af de løst liggende Klippeblokke kunde rulle ned og knuse os med Vogn og Hest, synes at naae sit Høidepunkt herinde i Bygningens tunge, qvalme Luft, man føler Trang til at komme ret ud i det Frie og drage Aande: Døren for Drikkesalen aabnes, man træder ud og føler sig om mulig endnu mere overvældet, man staaer tæt foran et gruopvækkende, et sig i Mørket tabende Svælg, ret som foran Indgangen til Underverdenen; man staaer paa en Bro midt over den henbrusende, kogende Flod; til Venstre, men kun tre fire Skridt, er Klippegrund, derfra videre frem har man kun et i Klippevæggen spiget Bjælkelag ind i den foran gabende Revne; de himmelhøie Fjelde mødes og lukke sig; herind gaaer vor Vei endnu et heelt Qvarteerstid fremad, før vi naae Kildens kogende Straale; — Bjælkelaget er bredt nok for to Mennesker, Side om Side; men tæt op hælde sig ud over os de vaade, beegsorte Klippemasser, til Høire stiger Fjeldvæggen lodret op af Strømmen, der i vild, tordnende Fart jager afsted; en enkelt Træstamme er spiget fast som en Slags Rækværk, men under dette, ned til de vaade, slibrige Bjælker, vi gaae paa, er Intet, dersom man skulde falde, man da kunde gribe fat i, for ikke at styrte i Afgrunden; Øinene, der i Forsigtighed see ned efter Fodfæstet, finde ingen Ro, intet Hvilepunkt, Floden flyver frem, som skudt ud af en Kanon; man synes at den hele Grund nedenunder jager afsted. Tæt ved tunge Klippeblokke, høit oppe den gabende Revne, en Aabning smal at see, som en Ridse, der skinner den blaa Luft, der vifter det Grønne og melder om Livet i Oververdenen; en Fodsti fører høit deroppe hen over os.
+<pb n="36" facs="043.jpg"/>    Et Qvarteers Vei herinde paa det vaade Bjælkegalleri bliver en lang, uhyggelig Tid, det bevægelige Vand bruser vildere og mere lydelig, dyb Aftenskumring har man ved solklar Middag. Dette Halvmørke, denne Indeklemthed mellem de nære Klippemasser, den dampende Flod i Dybden, overvælder selv de Stærkeste; vi høre ikke til disse, og fornam allerede paa den halve Vandring den forunderlige Mathed, som griber den Svimle og Nervøse; men Villien er en stærk Fører, og har man foruden denne ogsaa en kraftig Ledsager at støtte sig paa, da kommer man vel frem, tænke de Fleste og vi sagde det samme; men alt som Mørket tog til og Floden larmede og kogte med bedøvende Lyd, greb os Naturmagtens hele Overvælde; Fødderne sittrede, Sveddraaberne perlede frem fra alle Porer; imidlertid hjalp det at staae et Øieblik stille, lukke Øinene og kjøle Panden med det fra Klippevæggen drivende iiskolde Vand; vi forsøgte endnu nogle Skridt fremad, da blev Overvældelsen stærkere, næsten ubekæmpelig, Alt rundt om syntes at svæve, dandse, antage en taageagtig Skikkelse og drage ned i Afgrunden, en dæmonisk Lyst til at styrte sig derned var den øieblikkelige Drift, kun ved krampagtig at knuge sig til sin Ledsager, lukke Øinene, staae stille og voldelig ligesom slukke hver Tanke mægtede vi at holde ud.
+    Før man naaer Kilden, lukke Klipperne sig ganske. Det er næsten som Nat udenfor den saakaldte „Magdalenegrotte“, en stor Marmorhule, der engang af Abbeden Jadokus blev bestemt til Bodscapel. Endnu et Par Skridt, og Daglyset trænger atter frem; man er ved Kildens Udspring, hvor, fra en Aabning som en Brønd, det tredive Graders varme Vand udsender sin hede Damp, der løfter sig høit i Veiret. Ganske sikkert staaer man her ikke; det er kun et Par Aar siden, fortalte Føreren os, at medens et Selskab var her, løsnede sig et Klippestykke og knuste paa Stedet en af dem, en ung Pige fra en af Schweizerbyerne.
+    Her var det, hvor for Aarhundreder siden de usle Hytter hang over det dampende Væld; herned bleve de Syge heisede og havde ingen anden Vei tilbage, ingen anden Udgang, end den, atter at løftes høit igjennem det gabende Svælg; uforandret, som dengang, brygge inde i Fjeldet Naturkræfterne det hede helbredende Vand og hælder det fra Marmorkummen rigelig, en heel Flod, Tamina.
 </prose>
 </body>
 </text>
@@ -378,7 +377,7 @@ Paa Jernbaner og Dampskibe gjennemflyve vi nu ogsaa Schweiz og vinde derved — 
   <title>Mæt og sulten</title>
   <firstline>Sulten? Er han sulten? Og saa vil han klage</firstline>
   <source pages="37" facsimile-pages="45"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -402,7 +401,7 @@ Som jeg aldrig har havt og aldrig faaer.
     <picture type="score" src="1858-fortaellinger-og-vers-node-savoyarddrengens-sang.jpg">Nodebilag med P. Heises melodi til »Savoyarddrengens Sang« bagest i bogen.</picture>
   </pictures>
   <source pages="38" facsimile-pages="46"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -431,7 +430,7 @@ Gud veed om jeg saa finder dem Alle!
   <title>Faarets Klage</title>
   <firstline>Mit lille fløverhvide Lam</firstline>
   <source pages="39" facsimile-pages="47"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -461,7 +460,7 @@ Og hør din Moders bange Røst!
   <title>Hunden til Katten</title>
   <firstline>Hr Mons, du kan spare dig din Visit</firstline>
   <source pages="40" facsimile-pages="48"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -481,9 +480,9 @@ Saa seer du Døren — og paa den blier du smidt.
 
 <text id="bergsoe2026113001" author="bergsoe" ignore-tests="repeated-adjacent-word">
 <head>
-  <title>Vandregæsseshopperne</title>
+  <title>Vandregræshopperne</title>
   <source pages="41-53" facsimile-pages="49-61"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -493,7 +492,7 @@ Kaste vi et Blik ud over den store Masse af forskjellige Skabninger, som indeslu
 
     Det er indlysende, at Dyr, der optræde under saadanne Forhold, maae spille en stor Rolle i Naturen, og bliver deres Virksomhed i Almindelighed upaaagtet eller overseet, saa ligger dette deels i deres ringe Størrelse, deels deri, at vi ere vante til, at Alt skal gaae, som det gaaer, — uden at man nøiere tænker over Aarsagerne dertil. For Naturforskeren derimod, der ikke blot lader sig nøie med at betragte og undersøge de ham omgivende Naturgjenstande, men ogsaa spørger om deres gjensidige Forhold til hverandre, for ham bliver Leddedyrenes Række af den høieste Betydning. Uden dem vilde Planteverdenen tage en saadan Overhaand, at den vilde kvæle alt andet organisk Liv paa Jorden; uden dem vilde der deels i Havet, deels paa Landet ophobe sig Masser<pb n="42" facs="049.jpg"/> af gjærende og forraadnende Plante- og Dyrestoffer, kort sagt: uden dem vilde hele det organiske Liv paa Jorden slet ikke kunne bestaae.
 
-    Netop paa Grund af deres Masser og ringe Størrelse, virke Leddedyrene saa overordentlig kraftig; men netop paa Grund deraf blive de i Almindelighed oversete; kun naar de naae en betydeligere Størrelse, eller naar deres Virksomhed griber forstyrrende ind i Menneskelivet, vække de den almindelige Opmærksomhed; disse to Forhold findes næppe stærkere udtalte hos noget Insekt end hos Vandregæsseshopperne, og disse Dyr have derfor fra de ældste Tider havt en udstrakt, om end sørgelig Berømmelse.
+    Netop paa Grund af deres Masser og ringe Størrelse, virke Leddedyrene saa overordentlig kraftig; men netop paa Grund deraf blive de i Almindelighed oversete; kun naar de naae en betydeligere Størrelse, eller naar deres Virksomhed griber forstyrrende ind i Menneskelivet, vække de den almindelige Opmærksomhed; disse to Forhold findes næppe stærkere udtalte hos noget Insekt end hos Vandregræshopperne, og disse Dyr have derfor fra de ældste Tider havt en udstrakt, om end sørgelig Berømmelse.
 
     Græshopperne høre til en Afdeling af Insekterne, som man, paa Grund af et eiendommeligt Forhold i Mundens Bygning, har kaldt de Hjelmkjæbede, og som indbefatter under sig en Mængde Insekter af meget afvigende Udseende. Herhen høre f. Ex. Guldsmædene, Dognfluerne, Termiterne, Jordkræbsene, Faarekyllingerne, Drentvistene, Kakkerlakkerne, Spøgelserne, de vandrende Blade o. fl. andre. Foruden at de alle stemme overeens i Mundens Bygning, udmærke de sig ogsaa, som forresten mange andre Insekter, derved, at de have en saakaldet ufuldstændig Forvandling.
 
@@ -557,7 +556,7 @@ Markgræshopperne have korte, noget fladtrykte Følehorn, og Hunnen mang<pb n="4
   <title>Dannevirke</title>
   <firstline>Der sad en Dronning paa Jellinggaard</firstline>
   <source pages="55-61" facsimile-pages="63-69"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -790,7 +789,7 @@ Til atter at lukke Thyra's Vold.
   <title>Fugl, Prindsesse og Hest</title>
   <subtitle>Et jydsk Folkeeventyr</subtitle>
   <source pages="62-71" facsimile-pages="70-79"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -822,7 +821,7 @@ Til atter at lukke Thyra's Vold.
   <title>Faaret og Blomsterne</title>
   <firstline>Faar! Eitte Blomster, jeg kan vise</firstline>
   <source pages="71" facsimile-pages="79"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -839,7 +838,7 @@ Andet forstod det sig ikke paa.
   <title>Honen med Ællinger</title>
   <firstline>Nu havde hun opdraget Smaafolk nok</firstline>
   <source pages="72-73" facsimile-pages="80-81"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -880,7 +879,7 @@ Det er Under, at Moer vil blive deroppe.
     <picture type="score" src="1858-fortaellinger-og-vers-node-gaasepigen-til-gletten.jpg">Nodebilag med P. Heises melodi til »Gaasepigen til Glenten« bagest i bogen.</picture>
   </pictures>
   <source pages="74" facsimile-pages="82"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -911,7 +910,7 @@ Du skal med din Hals det betale.
 <head>
   <title>Humlebierne og Hvepserne</title>
   <source pages="75-93" facsimile-pages="83-101"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1004,20 +1003,20 @@ Humlebierne og Hvepserne
 
 <text id="richardt2026113006" author="richardt">
 <head>
-  <title>Dr. Muffel</title>
-  <firstline>Hvor Syren flokkes om Bogens Fod</firstline>
+  <title>Hr. Mikkel</title>
+  <firstline>Hvor Syren flokkes om Bøgens Fod</firstline>
   <source pages="94-99" facsimile-pages="102-107"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Hvor Syren flokkes om Bogens Fod
+Hvor Syren flokkes om Bøgens Fod
 I Skoven dybest inde,
-Der sidder Dr. Muffel, han er saa mørk
-I Sinde,
+Der sidder Hr. Mikkel, han er saa mørk
+I Sinde.
 
-Sorgmodelig vifter hans gode Svands
-Omfap med Skovens Bregner;
+Sørgmodelig vifter hans gode Svands
+Omkap med Skovens Bregner;
 Kosten er knap, til et daarligt Aar
 Det tegner.
 
@@ -1026,7 +1025,7 @@ Og mine forsultne Unger,
 De skrige saa forfærdelig
 Af Hunger.
 
-Saa axler Dr. Muffel sit røde Skind
+Saa axler Hr. Mikkel sit røde Skind
 I Skovens høie Sale,
 Og kæmmer med en Tjørnekvist
 Sin Hale.
@@ -1037,7 +1036,7 @@ Og lusker saa gjennem Krattet tyst
 Og stille.
 
 Nu svinger han om Skovens Pynt,
-Hvor Ax for Vinden bøve,
+Hvor Ax for Vinden bæve,
 Hans Øie lyner, — hvilket Syn
 For Ræve!
 
@@ -1046,13 +1045,13 @@ Hunden er falden i Staver,
 Og Vogterdrengen sliber sig
 En Skraber.
 
-Dr. Muffel troer sig i Paradiis,
+Hr. Mikkel troer sig i Paradiis,
 Det kriller ham i Bugen,
 Og sagte, sagte lister han
 Langs Rugen.
 
 Et Sæt, og som et lydløst Lyn
-En smæffed Gaas han snapper sig,
+En smækked Gaas han snapper sig,
 Og saa afsted, — jo I kan troe
 Han rapper sig.
 
@@ -1072,8 +1071,8 @@ Vær flink, Pasop! lad see du taer
 Den Røver!
 
 Og Hunden piler rask afsted
-Med Snusen og med Susen;
-Men hvor er Muffel? han er væk,
+Med Snusen og med Snøften;
+Men hvor er Mikkel? han er væk,
 Over Grøften!
 
 Og Hunden fritter Blomsterne,
@@ -1081,14 +1080,14 @@ De hvide, blaa og gule:
 Halloi, I Smaa! hvor har den Ræv
 Sin Hule?
 
-<pb n="97" facs="104.jpg"/>Men Muffels Fod er Fløil og Filt,
+<pb n="97" facs="104.jpg"/>Men Mikkels Fod er Fløil og Filt,
 Smaablomsterne see ham næppe; —
 Da springer en skræmmet Hare op
 Bag en Skræppe.
 
 Den Leg, den huer Pasop for godt,
 Han sætter efter Haren
-Jens Vogter fløiter, — men Muffel er frelst
+Jens Vogter fløiter, — men Mikkel er frelst
 Af Faren.
 
 Sin Hule naaer han ad lønlig Sti
@@ -1098,20 +1097,20 @@ I sin Kjælder.
 
 Og mens hans Unger med lystent Blik
 Den lækre Gaas betragter,
-Dr. Muffel med høistegen Tand
+Hr. Mikkel med høistegen Tand
 Den slagter.
 
 Jo der blev Gilde i Rævens Gaard,
 Den Steg er ganske vakker,
-Det er rigtig Muffels Aften, jo
+Det er rigtig Mikkels Aften, jo
 Jeg takker.
 
 <pb n="98" facs="105.jpg"/>Det rygtedes ogsaa vidt og bredt
-Til Slægt og Benner i Lunden;
+Til Slægt og Venner i Lunden;
 Maaren gik og slikkede sig
 Om Munden.
 
-— Men Jens, som ikke fik Muffel fat,
+— Men Jens, som ikke fik Mikkel fat,
 Han kan slet aldrig sove;
 Endnu en Dyst med den røde Ræv
 Vil han vove.
@@ -1121,7 +1120,7 @@ Med store hvide Vinger,
 Og i hans Øre et Raab om Hævn
 Da klinger.
 
-<pb n="99" facs="106.jpg"/>Og for Dr. Muffel med samt hans Flok
+<pb n="99" facs="106.jpg"/>Og før Hr. Mikkel med samt hans Flok
 Havde rigtig Ende paa Stegen:
 Blev Rævegraven Rævens Grav, —
 Og det var Enden paa Legen.
@@ -1134,7 +1133,7 @@ Og det var Enden paa Legen.
   <title>Den lille graa And</title>
   <subtitle>Et sjællandsk Folkeeventyr</subtitle>
   <source pages="100-105" facsimile-pages="108-113"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1154,7 +1153,7 @@ Nogen Tid efter var det en Nat, at der var meget travlt i Kjøkkenet, og Kokken 
   <title>Ude i Gaarden</title>
   <firstline>Saasnart som de bare Fadet saae</firstline>
   <source pages="106" facsimile-pages="114"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1175,7 +1174,7 @@ Og hans Tillid svigtedes ikke heller.
   <title>Hjorten</title>
   <firstline>Han raader vidt under Skovens Kroner</firstline>
   <source pages="107-108" facsimile-pages="115-116"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1211,7 +1210,7 @@ Aa, de har giftet sig med en Anden!
 <head>
   <title>Vagn Aagesøn</title>
   <source pages="109-116" facsimile-pages="117-124"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1244,7 +1243,7 @@ blev, at Sigvald maatte flye til Land for at hente Steen. Men de Andre forfulgte
   <title>Fuglene under Himmelen</title>
   <firstline>Hvi sukker Menneskevrimlen</firstline>
   <source pages="116" facsimile-pages="124"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1271,7 +1270,7 @@ Hvi sukker Menneskevrimlen,
   <title>Pleiebarnet</title>
   <firstline>Det skumrede i Skoven, da Jægeren gik hjem</firstline>
   <source pages="117-120" facsimile-pages="125-128"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1356,8 +1355,11 @@ Det var, som Jægerhuset en Fælle havde mist.
 <text id="anonym1800dk2026113005" author="anonym1800dk">
 <head>
   <title>Broder og Søster</title>
+  <notes>
+    <note editorial="true"><a href="https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=8">Indholdsfortegnelsen</a> angiver »Gerda Christens.« som forfatter.</note>
+  </notes>
   <source pages="121-123" facsimile-pages="129-131"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1378,7 +1380,7 @@ Det var, som Jægerhuset en Fælle havde mist.
   <title>Jeg troer, der er skjønnest i Danmark</title>
   <firstline>Sig, hvor du vel troer, der er skjønnest?“</firstline>
   <source pages="124" facsimile-pages="132"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1401,19 +1403,19 @@ Det var, som Jægerhuset en Fælle havde mist.
 
 <text id="rodeg2026113011" author="rodeg">
 <head>
-  <title>Røret og Enerlen</title>
+  <title>Røret og Snerlen</title>
   <firstline>Og Røret det groede ved Søens Bred</firstline>
   <source pages="125" facsimile-pages="133"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Og Røret det groede ved Søens Bred,
-Og Enerlen den boede saa tæt derved;
+Og Snerlen den boede saa tæt derved;
 Og Røret det tigged: O vær min Ven!
-Og Enerlen den nikked: Aa ja saamen!
+Og Snerlen den nikked: Aa ja saamen!
 Og Røret det gynged for Vinden glad,
-Og Enerlen den slynged sig op derad;
+Og Snerlen den slynged sig op derad;
 Saa bøied de sig over Speilet i Dammen
 Og fandt, at de tog sig saa godt ud sammen.
 </poetry>
@@ -1425,7 +1427,7 @@ Og fandt, at de tog sig saa godt ud sammen.
   <title>Efteraarsstormen</title>
   <firstline>Sommer var Skoven saa grøn, saa grøn</firstline>
   <source pages="126-127" facsimile-pages="134-135"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1482,7 +1484,7 @@ Den første Blomst i den sidste Snee!
   <title>To Hanekyllinger</title>
   <firstline>Ei!“ sagde den ene Hanekylling</firstline>
   <source pages="128" facsimile-pages="136"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1507,29 +1509,29 @@ Ja saa var det en lille Stump af et Straa!
 
 <text id="anonym1800dk2026113006" author="anonym1800dk">
 <head>
-  <title>Vesper Rævesvis</title>
+  <title>Jesper Næsviis</title>
   <subtitle>Et jydsk Folkeeventyr.</subtitle>
   <source pages="129-132" facsimile-pages="137-140"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
     Engang lod Kongen bekjendtgjøre, at den, som kunde skaffe ham de bedste Figen, skulde faae hans Datter og det halve Kongerige; men den, som kom med Figen, der bleve forkastede, skulde smides i Fængsel.
-    Der var en Mand, som havde tre Sønner, En hed Poul, En hed Peer og En hed Vesper Rævesvis.
+    Der var en Mand, som havde tre Sønner, En hed Poul, En hed Peer og En hed Jesper Næsviis.
     Poul kjøbte først nogle Figen af de bedste han kunde faae og gik dermed til Kongens Gaard. Saa mødte han en Mand, som spurgte ham, hvad han havde i sin Kurv. Han svarede: „Aa det er Snavs.“ „Ja, saa lad det da blive til Snavs,“ sagde Manden; og da nu Poul kom til Kongens Gaard, saa vare hans deilige Figen blevne forvandlede til Hestepærer, og han blev kastet i Fængsel.
     Den anden Søn Peer gik det ligesaadan.
-<pb n="130" facs="137.jpg"/>    Da nu Vesper Rævesvis ogsaa vilde forsøge sin Lykke, vilde Faderen ikke tillade det, men det hjalp ikke, Vesper kjøbte Figen og drog afsted. Han mødte ogsaa en Mand paa sin Vei, som spurgte ham om, hvad han havde i sin Kurv, og Vesper svarede: „Det er Figen.“ „Naa saa lad det da blive til rigtig gode Figen,“ sagde Manden og gik. Da nu Vesper kom til Kongens Gaard, saa vare hans Figen de bedste, Kongen nogensinde havde seet, og Vesper troede nu, at han var sikker paa Prindsesen og det halve Kongerige, men vidt feilet, der var meget tilbage endnu.
-    Kongen befalede ham først, at han skulde prøve paa at faae Prindsesen til at lee eller til at sige, at det, som han fortalte, var Løgn. Prindsesen, som nødig vilde have ham, tænkte, at det kunde hun vel sagtens holde sig fra. De gik nu ud at spadsere sammen. Hun viste ham sin Faders Lade og sagde: „Er det ikke en stor og god Lade?“ „Nei,“ sagde Vesper, „da har min Fader en, som er meget større og bedre; da Tømmermændene arbeidede paa den, faldt Øxen fra en af dem; i det Samme den faldt, kom Storken flyvende sønderfra og satte sig paa en Rede i Nærheden, og den havde Æg og Unger, inden Øxen faldt til Jorden, saa høi var Laden.“ „Det var en stor Lade den,“ sagde Prindsesen.
-    Saa kom de til Kongens Oxenhuus. „Det er et stort Oxenhuus,“ sagde Prindsesen. „Aa nei,“ svarede Vesper, „min Faders er meget større, det er saa langt, at naar Koerne ville gaae fra den ene Ende til den anden, saa varer det ni Maaneder, inden de naae Maalet.“ „Det var da et forfærdelig stort Oxenhuus det,“ sagde Prindsesen.
-    Saa kom de ud i Haven, hvor der stod saadan deilig stor Kaal. „Det er en prægtig Kaal,“ sagde Prindsesen. „Nei,“ sagde Vesper, „da er min Faders rigtignok ganske anderledes. Engang der laa Krigsfolk i min Faders Have, krob et heelt Regiment i en stærk Regn sammen under een Kaalstok for at faae Ly; men der faldt et Kaalblad af ved den stærke Regn, og saa druknede hele Regimentet i alt det Vand, som havde samlet sig paa Bladet og nu faldt ned.“ „Det var da nogen vældig Kaal,“ sagde Prindsesen.
-    Saa gik de til Kongens Bikuber, og Prindsesen roste de store og gode Bier, men Vesper sagde, at hans Faders de var dog langt større: „han holdt en Hyrde til at vogte dem om Dagen og toire dem om Natten. Engang blev en af Bierne borte, og min Fader fandt den liggende død, saa tog han Benene af den, og deraf gjorde han en Stige, som naaede op til Himmelen.
-<pb n="131" facs="138.jpg"/>Derpaa gik min Fader til Himmels, og der mødte han din Fader; men i Himmelen der var min Fader rig og din Fader fattig. Der var Høitid i Himmelen den Dag, og da din Fader skulde op at offre, laante han Pengene af min Fader og gik med en rød Hue paa op at offre.“ „Det er Løgn,“ sagde Prindsesen. „Ja det er det ogsaa,“ sagde Vesper, „og det var alt det Andet, jeg fortalte, med, men nu hører du mig til.“
-    Da Kongen fik at vide, hvordan det var gaaet, vilde han dog ikke lade Vesper faae Prindsesen, men forlangte af ham, at han skulde gaae ud paa Marken med ti levende Harer om Morgenen og bringe dem hjem med sig igjen om Aftenen.
-    Nu var Vesper heelt fortvivlet; thi hvordan skulde han faae Harerne samlet igjen, naar han havde sluppet dem løs; men han kom dog ogsaa ud af den Forlegenhed; han fandt paa Marken en lille Fløite af Jern, som var ganske rusten, den polerede han blank, og da han blæste i den, kom alle Harerne hen til ham og fulgte hjem med ham til stor Forundring for Kongen.
-    Den næste Dag skulde han igjen paa Marken med dem, og saa sendte Prindsesen En ud til ham, som hun havde et godt Øie til og nok vilde have, og han skulde lokke Vesper til at sælge en af Harerne. Han prøvede da ogsaa paa det, men Vesper sagde: „Nei, for Penge vil jeg ikke sælge Kongens Harer, men her har jeg en Knortekjæp, dersom jeg maa give dig en Dragt Prygl med den, saa skal du faae een.“ Det var jo haardt nok, men det var ogsaa haardt at miste Prindsesen, og saa fik han da Pryglene og Haren; men om Aftenen, da Vesper fløitede Harerne sammen, løb den kjøbte ogsaa tilbage, saa nu var de ligesaa.
-    Den næste Dag gik Prindsesen selv ud til ham og tilbød ham en Guldkjæde for en Hare. Vesper vilde ogsaa sælge hende den mod Guldkjæden og et Kys, og Prindsesen tænkte: Der er jo Ingen, som seer det, og gav ham, hvad han forlangte. Han tog et Stykke af Guldkjæden og satte om Harens Hals og lod hende saa gaae med den. Men om Aftenen fløitede han den tilbage igjen og kom hjem med alle sine Harer.
-    Nu sagde Kongen, ja naar han kunde prøve en Sæk fuld af Sandhed, saa skulde han da faae Prindsesen. Derpaa begyndte han at holde en Tale om, at han havde skaffet Kongen de bedste Figen, havde faaet Løfte paa Prindsesen, men endda ikke faaet hende, at han havde bragt hende til at sige, at hans Tale var Løgn, og endda ikke faaet hende, at han havde fort Harerne ud og hjem,
-<pb n="132" facs="139.jpg"/>og endda ikke faaet hende, og endelig vilde han til at fortælle om, at han havde pryglet Prindsesens Frier; da raabte Frieren: „Sækken er fuld, Sækken er fuld!“ Alligevel blev Vesper ved at fortælle, ogsaa om at Prindsesen havde kysset ham. „Ja, har du kysset ham,“ sagde Kongen, „saa skal du ogsaa have ham.“ Og saa fik hun ham.
+<pb n="130" facs="137.jpg"/>    Da nu Jesper Næsviis ogsaa vilde forsøge sin Lykke, vilde Faderen ikke tillade det, men det hjalp ikke, Jesper kjøbte Figen og drog afsted. Han mødte ogsaa en Mand paa sin Vei, som spurgte ham om, hvad han havde i sin Kurv, og Jesper svarede: „Det er Figen.“ „Naa saa lad det da blive til rigtig gode Figen,“ sagde Manden og gik. Da nu Jesper kom til Kongens Gaard, saa vare hans Figen de bedste, Kongen nogensinde havde seet, og Jesper troede nu, at han var sikker paa Prindsesen og det halve Kongerige, men vidt feilet, der var meget tilbage endnu.
+    Kongen befalede ham først, at han skulde prøve paa at faae Prindsesen til at lee eller til at sige, at det, som han fortalte, var Løgn. Prindsesen, som nødig vilde have ham, tænkte, at det kunde hun vel sagtens holde sig fra. De gik nu ud at spadsere sammen. Hun viste ham sin Faders Lade og sagde: „Er det ikke en stor og god Lade?“ „Nei,“ sagde Jesper, „da har min Fader en, som er meget større og bedre; da Tømmermændene arbeidede paa den, faldt Øxen fra en af dem; i det Samme den faldt, kom Storken flyvende sønderfra og satte sig paa en Rede i Nærheden, og den havde Æg og Unger, inden Øxen faldt til Jorden, saa høi var Laden.“ „Det var en stor Lade den,“ sagde Prindsesen.
+    Saa kom de til Kongens Oxenhuus. „Det er et stort Oxenhuus,“ sagde Prindsesen. „Aa nei,“ svarede Jesper, „min Faders er meget større, det er saa langt, at naar Koerne ville gaae fra den ene Ende til den anden, saa varer det ni Maaneder, inden de naae Maalet.“ „Det var da et forfærdelig stort Oxenhuus det,“ sagde Prindsesen.
+    Saa kom de ud i Haven, hvor der stod saadan deilig stor Kaal. „Det er en prægtig Kaal,“ sagde Prindsesen. „Nei,“ sagde Jesper, „da er min Faders rigtignok ganske anderledes. Engang der laa Krigsfolk i min Faders Have, krøb et heelt Regiment i en stærk Regn sammen under een Kaalstok for at faae Ly; men der faldt et Kaalblad af ved den stærke Regn, og saa druknede hele Regimentet i alt det Vand, som havde samlet sig paa Bladet og nu faldt ned.“ „Det var da nogen vældig Kaal,“ sagde Prindsesen.
+    Saa gik de til Kongens Bikuber, og Prindsesen roste de store og gode Bier, men Jesper sagde, at hans Faders de var dog langt større: „han holdt en Hyrde til at vogte dem om Dagen og tøire dem om Natten. Engang blev en af Bierne borte, og min Fader fandt den liggende død, saa tog han Benene af den, og deraf gjorde han en Stige, som naaede op til Himmelen.
+<pb n="131" facs="138.jpg"/>Derpaa gik min Fader til Himmels, og der mødte han din Fader; men i Himmelen der var min Fader rig og din Fader fattig. Der var Høitid i Himmelen den Dag, og da din Fader skulde op at offre, laante han Pengene af min Fader og gik med en rød Hue paa op at offre.“ „Det er Løgn,“ sagde Prindsesen. „Ja det er det ogsaa,“ sagde Jesper, „og det var alt det Andet, jeg fortalte, med, men nu hører du mig til.“
+    Da Kongen fik at vide, hvordan det var gaaet, vilde han dog ikke lade Jesper faae Prindsesen, men forlangte af ham, at han skulde gaae ud paa Marken med ti levende Harer om Morgenen og bringe dem hjem med sig igjen om Aftenen.
+    Nu var Jesper heelt fortvivlet; thi hvordan skulde han faae Harerne samlet igjen, naar han havde sluppet dem løs; men han kom dog ogsaa ud af den Forlegenhed; han fandt paa Marken en lille Fløite af Jern, som var ganske rusten, den polerede han blank, og da han blæste i den, kom alle Harerne hen til ham og fulgte hjem med ham til stor Forundring for Kongen.
+    Den næste Dag skulde han igjen paa Marken med dem, og saa sendte Prindsesen En ud til ham, som hun havde et godt Øie til og nok vilde have, og han skulde lokke Jesper til at sælge en af Harerne. Han prøvede da ogsaa paa det, men Jesper sagde: „Nei, for Penge vil jeg ikke sælge Kongens Harer, men her har jeg en Knortekjæp, dersom jeg maa give dig en Dragt Prygl med den, saa skal du faae een.“ Det var jo haardt nok, men det var ogsaa haardt at miste Prindsesen, og saa fik han da Pryglene og Haren; men om Aftenen, da Jesper fløitede Harerne sammen, løb den kjøbte ogsaa tilbage, saa nu var de ligenær.
+    Den næste Dag gik Prindsesen selv ud til ham og tilbød ham en Guldkjæde for en Hare. Jesper vilde ogsaa sælge hende den mod Guldkjæden og et Kys, og Prindsesen tænkte: Der er jo Ingen, som seer det, og gav ham, hvad han forlangte. Han tog et Stykke af Guldkjæden og satte om Harens Hals og lod hende saa gaae med den. Men om Aftenen fløitede han den tilbage igjen og kom hjem med alle sine Harer.
+    Nu sagde Kongen, ja naar han kunde præke en Sæk fuld af Sandhed, saa skulde han da faae Prindsesen. Derpaa begyndte han at holde en Tale om, at han havde skaffet Kongen de bedste Figen, havde faaet Løfte paa Prindsesen, men endda ikke faaet hende, at han havde bragt hende til at sige, at hans Tale var Løgn, og endda ikke faaet hende, at han havde ført Harerne ud og hjem,
+<pb n="132" facs="139.jpg"/>og endda ikke faaet hende, og endelig vilde han til at fortælle om, at han havde pryglet Prindsesens Frier; da raabte Frieren: „Sækken er fuld, Sækken er fuld!“ Alligevel blev Jesper ved at fortælle, ogsaa om at Prindsesen havde kysset ham. „Ja, har du kysset ham,“ sagde Kongen, „saa skal du ogsaa have ham.“ Og saa fik hun ham.
 </prose>
 </body>
 </text>
