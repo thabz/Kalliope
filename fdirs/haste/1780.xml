@@ -81,24 +81,8 @@ Giennemtrængt af den Ærbødighed, jeg skylder saa stor en Dommer, som et heelt
 </body>
 </text>
 
-<text id="haste2026112904">
-<head>
-  <title>Forerindring</title>
-  <source pages="2"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-Dette Stykke blev til for en Leilighed, som en stor Deel af mine Arbeider: derfor har det nogle Stropher, som ikke interessere alle Læsere; men jeg kunde nu ikke udelade dem, uden at svække Sammenhængen i det Hele, eller foretage en Omarbeidning, hvorved det maaskee vilde tabe, og hvorved Vennens Hierte meget vilde krympe sig. Kun at rette, hvad der nu forekom mig urigtigt, og at lægge saare Lidet til, har jeg tilladt mig.
-
-    Jeg har vovet at kalde Stykket et Læredigt, uagtet det har flere malende Steder, end man pleier at finde i dette Slags Digte; og uagtet Strophe-Bygningen vel kunde synes meer lyrisk end didactisk. Saavel ved Dette, som ved Hiint, har jeg villet bane Sandheden en mildere Indgang hos Mængden af mine Læsere: skulde jeg heri have miskiendt det menneskelige Hierte, fortiener jeg Dadel.
-</prose>
-</body>
-</text>
-
-<!-- Side 2 er registreret særskilt som Forerindring. -->
 <!-- Trykket har »den den« på side 5. -->
-<text id="haste2026112905" ignore-tests="pagebreak-count,repeated-adjacent-word">
+<text id="haste2026112905" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Udsigt over Livet</title>
   <subtitle>
@@ -131,6 +115,12 @@ Freundes erfreuen?
 
 <right>F. L. Gr. z. Stolberg.</right>
 </epigraph>
+<prose>
+<pb n="2" facs="020.jpg"/><center><w>Forerindring.</w></center>
+
+Dette Stykke blev til for en Leilighed, som en stor Deel af mine Arbeider: derfor har det nogle Stropher, som ikke interessere alle Læsere; men jeg kunde nu ikke udelade dem, uden at svække Sammenhængen i det Hele, eller foretage en Omarbeidning, hvorved det maaskee vilde tabe, og hvorved Vennens Hierte meget vilde krympe sig. Kun at rette, hvad der nu forekom mig urigtigt, og at lægge saare Lidet til, har jeg tilladt mig.
+    Jeg har vovet at kalde Stykket et Læredigt, uagtet det har flere malende Steder, end man pleier at finde i dette Slags Digte; og uagtet Strophe-Bygningen vel kunde synes meer lyrisk end didactisk. Saavel ved Dette, som ved Hiint, har jeg villet bane Sandheden en mildere Indgang hos Mængden af mine Læsere: skulde jeg heri have miskiendt det menneskelige Hierte, fortiener jeg Dadel.
+</prose>
 <poetry>
 <pb n="3" facs="021.jpg"/>Velsignet var din Flugt; fra Lysets Egne;
 o gyldne Haab! du sank til Jorden ned,
@@ -599,21 +589,7 @@ Bliv, Lange! lykkelig! Bliv lykkelig, Sophie! —
 </body>
 </text>
 
-<text id="haste2026112906">
-<head>
-  <title>Forerindring</title>
-  <source pages="24"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-Dette Stykke var bestemt for en Leilighed, som ikke blev til; et Par Venner, som troede at finde det for taaleligt, til ganske at tilintetgiøres, raadte mig at udelade, hvad der stod egentlig for Leilighedens Skyld, og nogenlunde sammenfoie det Hele: saaledes blev det et Fragment. Jeg har givet det Plads her, da det kan ansees som et Pendant til <w>Udsigten over Livet</w>: der betragtes Livet efter de forskjellige Aldere; her rettes Opmærksomheden paa to vigtige Formaale for jordisk Fryd: Natur og Venskab.
-</prose>
-</body>
-</text>
-
-<!-- Side 24 er registreret særskilt som Forerindring. -->
-<text id="haste2026112907" ignore-tests="pagebreak-count">
+<text id="haste2026112907">
 <head>
   <title>Fragment over Livets Glæder</title>
   <subtitle>
@@ -640,6 +616,11 @@ und unter einer hellern Sonne!
 
 <right>Gleim.</right>
 </epigraph>
+<prose>
+<pb n="24" facs="042.jpg"/><center><w>Forerindring.</w></center>
+
+Dette Stykke var bestemt for en Leilighed, som ikke blev til; et Par Venner, som troede at finde det for taaleligt, til ganske at tilintetgiøres, raadte mig at udelade, hvad der stod egentlig for Leilighedens Skyld, og nogenlunde sammenfoie det Hele: saaledes blev det et Fragment. Jeg har givet det Plads her, da det kan ansees som et Pendant til <w>Udsigten over Livet</w>: der betragtes Livet efter de forskjellige Aldere; her rettes Opmærksomheden paa to vigtige Formaale for jordisk Fryd: Natur og Venskab.
+</prose>
 <poetry>
 <pb n="25" facs="043.jpg"/>Ei formaaer Semeles Søn at trænge
 kun et Evoe i al min Sang;
