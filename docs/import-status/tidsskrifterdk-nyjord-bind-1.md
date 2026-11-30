@@ -1,20 +1,21 @@
 # Ny Jord, bind 1 (januar–juni 1888): kildegennemgang og importstatus
 
-Status 29. november 2026: Bind 1 er gennemgået fra første til sidste skannede
-side. Alle selvstændige digte i bindets indholdsfortegnelse er transskriberet
-og lagt i `fdirs/tidsskrifterdk/1888-ny-jord-bind-1.xml`. Selvstændig prosa er
-ikke transskriberet; jf. den fælles afgrænsning i #2341. Importen er fortsat
-`incomplete`, ind til den anden facsimilegennemgang er afsluttet.
+Status 30. november 2026. Alle 27 tekstposter med selvstændig lyrik er
+transskriberet og korrekturlæst i `fdirs/tidsskrifterdk/1888-ny-jord-bind-1.xml`.
+Afgrænsningen til selvstændig lyrik følger #2341. Den første gennemgang
+dækkede hele skanningen. En anden session genlæste alle 55 tekstsider og
+titelbladet, genkontrollerede rettelserne og registrerede de 31 versblokkes
+strofer og indryk. Alle 129 kandidater fra helværksanalysen med
+OCR-geometri blev vurderet mod facsimilet.
 
 ## Kilde
 
 - *Ny Jord. 14 Dags Skrift for Literatur, Videnskab og Kunst.* Redigeret af
   Carl Behrens. 1ste Bind (Januar–Juni 1888). København: P. Hauberg & Comp.
 - [Skanning på Internet Archive](https://archive.org/details/ny-jord-bind-1),
-  identifikator `ny-jord-bind-1`, 598 blades. Billedsiderne er
+  identifikator `ny-jord-bind-1`, 598 blade. Billedsiderne er
   [single-page JP2](https://archive.org/download/ny-jord-bind-1/Ny_Jord_Bind1_jp2.zip);
-  der findes ingen farveudgave af den valgte skanning, så facsimilet er
-  sort-hvidt/sepia.
+  sidebillederne er i farve.
 - [Bindfortegnelse og skanningsnoter](https://uforbederlig.dk/tidsskrifter/Nyjord1888.htm)
   og [Dansk Forfatterleksikon](https://danskforfatterleksikon.dk/1850p/p153669.htm)
   er brugt til at finde og afgrænse bidragene. Oplysningerne er kontrolleret
@@ -28,9 +29,8 @@ ikke transskriberet; jf. den fælles afgrænsning i #2341. Importen er fortsat
 ## Sidetal og faksimiler
 
 Trykt side *n* svarer til blad *n* + 7 (nulbaseret) og til Kalliopes
-facsimileside *n* + 8 (enbaseret). Kilden får `facsimile-pages-offset="8"`,
-når facsimilerne publiceres; `facs` er altid bladnummeret med tre cifre, fx
-`013.jpg` for trykt s. 6. Hele skanningen er gennemgået. Der er ikke fundet
+facsimileside *n* + 8 (enbaseret). Kilden bruger `facsimile-pages-offset="8"`.
+`facs` er bladnummeret med tre cifre, fx `013.jpg` for trykt s. 6. Hele skanningen er gennemgået. Der er ikke fundet
 nogen trykt rettelsesark eller særskilt grafisk forside ud over blad 2, som
 er registreret som `p2`.
 
@@ -56,16 +56,16 @@ registreret i oversigten, men ikke transskriberet efter afgrænsningen.
 | --- | --- | --- | --- |
 | V. Stuckenberg | Landskab | 6 | medtaget |
 | V. Stuckenberg | Solguld | 7 | medtaget |
-| S. Michaëlis | Ny Jord | 45 | medtaget |
+| S. Michaëlis | Ny Jord | 45–46 | medtaget |
 | O. Madsen | Ved Babylons Floder | 60 | medtaget |
 | Johs. Jørgensen | Solbrand | 74 | medtaget |
 | Johs. Jørgensen | Stjærner | 75 | medtaget |
-| S. Claussen | Storstad | 76 | medtaget |
+| S. Claussen | Storstad | 76–77 | medtaget |
 | Alex. Tolstoj, overs. af Kn. Berlin | To Digte | 78 | medtaget |
-| S. Schandorph | Fr. V. Hegel | 97 | medtaget |
+| S. Schandorph | Fr. V. Hegel | 97–98 | medtaget |
 | Johs. Jørgensen | Don Juan II | 99 | medtaget |
-| S. Claussen | Byron | 109 | medtaget |
-| Byron, overs. af S. Cl. | Italien | 125 | medtaget |
+| S. Claussen | Byron | 109–116 | medtaget |
+| Byron, overs. af S. Cl. | Italien | 125–126 | medtaget |
 | S. Michaëlis | Kain | 139–140 | medtaget |
 | Adam Mickiewicz, ved Kn. Berlin | Fem krimske Sonetter | 217–220 | medtaget |
 | S. Michaëlis | Foraarskarmen | 234 | medtaget |
@@ -140,45 +140,59 @@ faksimilerne og afleverede 20 fund. Følgende er rettet i XML:
   Digte«, »Don Juan II«, »Fem krimske Sonetter«, »Forårs-Karmen«,
   »Henrik Ibsen«, »Opraab«, »Marketenderskens Sang« og »Jeg tror kun paa
   én Gud« er afstemt med trykket.
-- Byrons fodnote til »Helt*)« er indført, »1821—1888.« er bevaret som
-  ikke-verslinje i Molbech-digtet, og titlens seks prikker i »Jeg tror kun
-  paa én Gud......« er gengivet.
+- Claussens fodnote til »Helt*)« er indført, og »1821—1888.« er bevaret som
+  ikke-verslinje i Molbech-digtet.
 
-Korrektrlæseren genkontrollerede rettelserne: 19 af 20 fund var verificeret
+Korrekturlæseren genkontrollerede rettelserne: 19 af 20 fund var verificeret
 rettet; det sidste (den trykte årstalslinje »1821—1888.« i
-»Chr. K. F. Molbech«) blev rettet efter genkontrollen. Korrektrlæseren
+»Chr. K. F. Molbech«) blev rettet efter genkontrollen. Korrekturlæseren
 præcisede samtidig, at titlens afsluttende prikker i trykket er fem. Kalliopes
 titelfelter normaliserer afsluttende tegnsætning væk, så titelfeltet står som
 »Jeg tror kun paa én Gud«; den trykte ordlyd er bevaret i brødtekstens
 første verslinje.
 
-## Usikkerheder
+## Forlæg og varianter
 
-- Trykt s. 140 er fejltrykt som 159 i sidehovedet på blad 146. Det fysiske
-  blad og sidetallet 140 på næste side er brugt til sideintervallet.
-- Registeret skriver »Foraarskarmen«; trykket har »Forårs-Karmen«. Den
-  trykte form er brugt i titelfeltet.
-- Registeret skriver »To Digte« for s. 78; trykket har »To Digte af Alexis
-  Tolstoj« med to romertalsafsnit. Begge afsnit er transskriberet under een
-  tekstforekomst.
-- »Le cri des flots« trykkes med fransk original og dansk gengivelse side om
-  side. Begge sprog er bevaret i den trykte rækkefølge; teksten har `lang="fr"`
-  kun på de franske linjer, hvor det er praktisk muligt, og `lang="da"` i
-  øvrigt.
-- Alle medtagne digte er knyttet til en Kalliope-personpost. Ti manglende
-  poster er oprettet med kildebaserede livsdata og biografi eller dokumenteret
-  forgævs søgning; `joergensen` er taget fra den ufærdige branch
-  `origin/johannes-joergensen` for at minimere en fremtidig konflikt.
-- »Le cri des flots« har `lang="fr"` på de franske versblokke og dansk prosa i
-  skiftende blokke; oversætterens dobbelte angivelse er fjernet, fordi den
-  kun står én gang i trykket.
+- Grillparzers »Weihegesang« og Byrons *Cain* og *Don Juan* er identificeret
+  som kilder til de tre mottoer. Jørgensen gengiver »coast« som »shore« i
+  den engelske åbning, og Kain-mottoet samler to linjer til én.
+- Originalteksterne til Tolstojs to digte er identificeret via den
+  kommenterede udgave fra 1969, som også angiver førstetrykkene fra 1858.
+  Claussens *Beppo*-uddrag og Heine-oversættelse er forbundet med eksisterende
+  originaltekster i Kalliope. Herweghs »Aufruf« er kontrolleret i
+  *Gedichte eines Lebendigen* fra 1841.
+- Berlins fem Mickiewicz-oversættelser henviser til *Sonety Adama Mickiewicza*
+  fra 1826. Den trykte titel »Tjatyrdah« er bevaret. Teksten svarer til
+  »Pielgrzym« i den polske udgave.
+- Henrik Ibsen, Ved Babylons Floder, Landskab, Ny Jord, Forårs-Karmen, Kain,
+  C. Hostrup, Frederik Vilhelm Hegel, Chr. K. F. Molbech, Storstad, Byron og
+  Rejseminder er forbundet med senere Kalliope-forekomster. Genoptrykket af
+  »Rejseminder« fra 1910 peger allerede på 1899-versionen.
+- Den åbne Jørgensen-PR #1002 indeholder genoptryk af »Solbrand«, »Stjærner«
+  og »Don Juan II, 177« i *Stemninger* (1892). De kan forbindes, når begge
+  udgaver er i korpus. Personmetadata er identiske på de to grene.
+  Biografien i #1002 gengiver DBL og har links til udgaver i samme PR.
+  Når #1002 indarbejdes, skal den version afstemmes med den korte biografi
+  i #2480, som også har en kilde til Jørgensens senere liv.
 
-## Faksimilepublicering
+## Beslutninger under korrekturen
 
-Sidetal og `facs`-navne er kontrolleret mod Internet Archive-skanningen, men
-faksimilesiderne er endnu ikke genereret og synkroniseret til kalliope.org.
-For at undgå en CI-fejl på ikke-publicerede sider er `facsimile`-attributten
-ikke sat på værkkilden. Før publicering skal PDF'en ligge i
-`facsimiles/tidsskrifterdk/ny-jord-bind-1.pdf`, og kilden skal have
-`facsimile="ny-jord-bind-1" facsimile-pages-num="598"
-facsimile-pages-offset="8"`.
+- Den nye korrektur fandt fortsættelser på s. 46, 77, 110–116 og 126.
+  Alle ti tekstsider er indført i deres respektive digte.
+- Fodnoterne til »Byron« og »Fem krimske Sonetter« følger trykket.
+  Claussens underskrift på s. 116 fastslår ophavet til »Byron«.
+- Sideskiftet s. 97–98 i Schandorphs Hegel-digt er læst som to kvartetter.
+  Rimene og strofegrænsen i den registrerede 1898-udgave støtter læsningen.
+- »Le cri des flots« veksler mellem franske vers og dansk prosa. Sideskiftene
+  ved s. 340–341 står ved de franske åbningsvers. Indledningen i trykket
+  angiver Chevaliers manuskript som kilde.
+- Trykt s. 140 har sidehoved 140 i farveskanningen. »Forårs-Karmen« følger
+  den trykte titel, og den afsluttende tegnsætning i Wieds titel følger
+  Kalliopes titelfelters normalisering.
+
+## Facsimiler
+
+Kilden er Internet Archives farve-PDF med 598 blade. Kalliopes filnavne er
+nulbaserede fra `000.jpg` til `597.jpg`. Sideintervallerne i XML er
+enbaserede. Alle blade og thumbnails er synkroniseret til kalliope.org.
+[Publiceret facsimile](https://kalliope.org/facsimiles/tidsskrifterdk/ny-jord-bind-1/000.jpg).
