@@ -1,11 +1,10 @@
 # Ny Jord, bind 2 (juli–december 1888): kildegennemgang og importstatus
 
-Status 29. november 2026: Hele bindets 579 skannede blade er gennemgået ud fra
-skanningens sidebilleder, siderækkefølge og registeroplysninger. Alle 19
-selvstændige digte i bindets trykte indholdsfortegnelse er transskriberet og lagt
-i `fdirs/tidsskrifterdk/1888-ny-jord-bind-2.xml`. Værket er `complete` efter to
-fulde facsimilegennemgange og en afsluttende, uafhængig genkontrol. Selvstændig
-prosa er ikke transskriberet; jf. den fælles afgrænsning i #2341.
+Status 30. november 2026. Alle 19 digte i trykkets indholdsfortegnelse er
+transskriberet og korrekturlæst i `fdirs/tidsskrifterdk/1888-ny-jord-bind-2.xml`.
+Den første gennemgang dækkede alle 579 blade. En uafhængig læser genlæste
+alle 26 tekstsider, titelblad og register og genkontrollerede rettelserne.
+Afgrænsningen til selvstændig lyrik følger #2341.
 
 ## Kilde
 
@@ -13,8 +12,7 @@ prosa er ikke transskriberet; jf. den fælles afgrænsning i #2341.
   Carl Behrens. 2det Bind (Juli—December 1888). København: P. Hauberg & Komp.,
   Hoffensberg & Trap's Etabl.
 - [Skanning på Internet Archive](https://archive.org/details/ny-jord-bind-2),
-  identifikator `ny-jord-bind-2`, 579 blade. Der findes ingen farveudgave af den
-  valgte skanning; facsimilet er sepia/sort-hvidt.
+  identifikator `ny-jord-bind-2`, 579 blade. Den valgte skanning er i farve.
 - [Bindfortegnelse og skanningsnoter](https://uforbederlig.dk/tidsskrifter/Nyjord1888.htm)
   og [Dansk Forfatterleksikon](https://danskforfatterleksikon.dk/1850p/p153669.htm)
   er brugt til at finde og afgrænse bidragene. Oplysningerne er kontrolleret mod
@@ -27,10 +25,8 @@ prosa er ikke transskriberet; jf. den fælles afgrænsning i #2341.
 
 Trykt side *n* svarer til blad *n* + 5 (nulbaseret) og til Kalliopes
 facsimileside *n* + 6 (enbaseret). `facs` er altid bladnummeret med tre cifre,
-fx `007.jpg` for trykt s. 2. Kilden får
-`facsimile="ny-jord-bind-2" facsimile-pages-num="579"
-facsimile-pages-offset="6"`, når facsimilerne publiceres; indtil da er
-`facsimile`-attributten udeladt for at undgå CI-fejl på upublicerede sider.
+fx `007.jpg` for trykt s. 2. Kilden bruger facsimile-id `ny-jord-bind-2`,
+579 blade og sideforskydning 6.
 
 Ifølge kildeoversigten var det scannede eksemplars s. 557–558 stærkt
 beskadiget, og siderne er erstattet med skanning fra et andet eksemplar. Det er
@@ -74,7 +70,7 @@ registreret i oversigten, men ikke transskriberet efter afgrænsningen.
 | Oscar Madsen | En mærket Mand | 387 | medtaget |
 | Oscar Madsen | Fra Esromsø | 387–388 | medtaget |
 | Oscar Madsen | Saa tit paa dig jeg tænker — — | 388–389 | medtaget |
-| Oscar Madsen | Mellem Grave | 389–390 | medtaget |
+| Oscar Madsen | Mellem Grave | 389–391 | medtaget |
 | Johannes Jørgensen | Marine | 412 | medtaget |
 | Herman Bang | Sommer | 460–461 | medtaget |
 | G. Hetsch | Toner | 541 | medtaget |
@@ -126,95 +122,48 @@ prosa og fravalgt efter samme afgrænsning.
 
 ## Tekstkontrol
 
-Alle 19 digte er transskriberet fra sidebillederne med frisk Tesseract-OCR som
-hjælpemiddel; skanningens egen OCR-tekst er kun brugt til at finde og
-kontrollere kandidater. Hver side med et medtaget digt er læst visuelt for
-ordlyd, tegnsætning, verslinjer, strofer, indryk og sideskift. Ni interne
-`<pb>`-markører dækker sideskift inde i digtene; skift mellem to tekstposter er
-ikke markeret.
+- Den uafhængige korrektur fandt to slutstrofer og signaturen på s. 391 til
+  »Mellem Grave«. De er indført, og kilden dækker s. 389–391.
+- Strofeskift er genkontrolleret i »Kunstnerdaab«, »Ej saknar jag«,
+  »Zu den Hunden übergegangen« og »Fra Esromsø«. De fire trykte
+  fællesoverskrifter til digtgrupper er registreret som sektioner.
+- I »Saa tit paa dig jeg tænker — —« er forskydningen på s. 388 en
+  forskydning af hele satsblokken. Versene har samme indryk inden for
+  hver strofe. De to trykte skillelinjer i »Toner« er venstrestillede.
+- Tegnene i Jørgensens »Marine«, Bangs »Sommer« og Claussens »Marine«
+  er kontrolleret mod skanningen. Små tillægsprikker ved Bangs signatur er
+  gengivet diplomatisk. Det valgte eksemplar afgør ikke sikkert, om alle
+  er trykte tegn eller reproduktionsartefakter. Rings titel har fire
+  slutprikker i trykket. Titelfeltet følger Kalliopes normalisering.
+- Alle 73 kandidater i helværksanalysen med OCR-geometri er vurderet.
+  Alle 19 versblokke stemmer med de uafhængige visuelle strofekontroller.
+- Fire trykte månedsdateringer står fortsat i teksterne. XML-feltet
+  `<written>` kræver en fuld dato og bruges til Hetschs daterede »Toner«.
 
-Bemærkede trykte særformer er bevaret: »Haarene. graa,« i Wesenbergs digt,
-»Madonna«-strofernes å-former i Joh. August Dams digt, de svenske former i
-Richepin-gengivelsen og de bevidst små bogstaver i Gustav Hetschs »Toner«.
-Stuckenbergs »Perspektiv« har en trykt række asterisker mellem to afdelinger,
-kodet som `<nonum><center>* * *</center></nonum>`. Den fysiske ombrydning
-»statue- / smykte« i Madsens »Mellem Grave« og »den / anden« i Jørgensens
-»Marine« er samlet til én verslinje hver, fordi trykkets linje ombrydes af
-spaltebredden. Den indrykningsforskyvning, der ses i Madsens »Saa tit paa Dig
-jeg tænker« ved s. 388→389, er trykt og bevaret.
+## Forlæg og varianter
 
-## Relationer og personer
+- Herman Anakreon Rings »Ej saknar jag« er en fri gendigtning af Jean
+  Richepins »Le Bon Temps«, sonet II i »Sonnets amers«, `Les Blasphèmes`,
+  Maurice Dreyfous, Paris, 1884, s. 39.
+  [Skanning af s. 39](https://archive.org/details/lesblasphmes01richgoog/page/n50/mode/1up).
+- Claussens »Zu den Hunden übergegangen« citerer Heinrich Heines
+  `Deutschland. Ein Wintermärchen` (1844), Caput XII, vers 36, i titlen.
+  Henvisningen går til verset i Kalliope.
+- Ti tekster er knyttet til genoptryk i korpus. »Notturno« til
+  `michaelis2017091456`, »Sommer« til `bang2001052602`, »Selvfølgeligt«
+  til `claussen2001031926` (»Høstsol«), Claussens »Marine« til
+  `claussen2001031925` og »Mellem Grave« til `madsen2026111706`. De nye
+  relationer forbinder Ipsens »Metamorfose« og »Kunstnerdaab« med
+  1894-udgaven, og Madsens »En mærket Mand«, »Fra Esromsø« og »Saa tit
+  paa dig jeg tænker — —« med 1891-udgaven.
+- »Zu den Hunden übergegangen« fik id `claussen2026113001`, så det kan
+  registreres sammen med Claussens »Byron« i bind 1.
+- Rings oprindelige metadata knyttede ham til en finlandssvensk litterær
+  periode, som app-buildet afviste for en svensk digter. Hans dokumenterede
+  udgivelsesaktivitet i 1880’erne placerer ham i den svenske periode
+  »Det moderne gennembrud i Sverige«.
 
-Fem tekster er knyttet til sikre, eksisterende forekomster som varianter:
-Notturno til `michaelis2017091456`, Sommer til `bang2001052602`,
-Selvfølgeligt til `claussen2001031926` (trykt som »Høstsol« i 1899),
-Claussens Marine til `claussen2001031925` og Madsens »Mellem Grave« til
-`madsen2026111706` (1891-udgaven). Variantrelationerne er fastslået ud
-fra overensstemmende førstelinjer og tekstforløb, ikke alene titler. Der er
-ikke fundet sikre originaltekster i korpusset til de øvrige digte; Richepin
-findes ikke som personpost, og oversættelsesangivelsen er bevaret som
-undertitel på Ring-digtet.
+## Facsimile
 
-Behrens og Johannes Jørgensen genbruger ID'erne fra bind-1-branchen for at
-undgå fremtidige kollisioner. Ring, Wesenberg og Hetsch er oprettet med
-kildebaserede navne, livsdata, biografier og eksterne identifikatorer.
-Antonius Gynt er ikke oprettet som separat person.
-
-## Kontrol og rettelser efter uafhængig gennemgang
-
-En uafhængig korrekturlæsning sammenlignede alle 19 tekstposter med
-sidebillederne og afleverede ni fund. Følgende er rettet i XML:
-
-- Madsens »Fra Esromsø« havde titlen fra registeret (»Ved Esromsø«); trykket
-  på s. 387 har »Fra Esromsø.«, og den trykte form er nu brugt.
-- »Saa tit paa dig jeg tænker — —« havde stort »Dig« og manglede de to
-  tankestreger fra den trykte overskrift på s. 388.
-- »Mellem Grave« var afkort ved s. 389. Fortsættelsen på s. 390 (blad 395) med
-  yderligere seks strofer er transskriberet, og sideskiftet er markeret med
-  `<pb n="390" facs="395.jpg"/>`. Den hypoten-delte linje »af hvide, statue- /
-  smykte Paladser« er gengivet med trykkets linjedeling, som også findes i
-  1891-udgaven.
-- »Sommer« havde `<pb n="461" .../>` placeret ti linjer for sent; s. 461
-  begynder med »Hver Plet gemmer Elskov.« på blad 466.
-- »Toner« har to trykte skillelinjer med tankestreger. Den første var kodet
-  med asterisker og den anden udeladt; begge er nu gengivet som
-  `<nonum><center>— — —</center></nonum>`.
-- Ring-digtet havde »alttför«; trykket har svensk »alltför«.
-- Dobbelte tegn i trykket er bevaret, hvor de er synlige i faksimilet: »Rum,.«
-  (s. 412), »Røst,,« og »ned..« (s. 554), »Elskov..« og de øvrige dobbelte
-  tegn i gensynsstrofen samt signaturen »Herman. Bang:.« (s. 461). De står
-  som trykte særformer, ikke som rettelser.
-
-Korrekturlæseren genkontrollerede rettelserne på de pågældende blade.
-
-## Usikkerheder
-
-- Indholdsfortegnelsen angiver kun første side for flere digte, der fortsætter
-  på næste side; de faktiske sideintervaler er aflæst af trykket og vist
-  ovenfor.
-- »Ej saknar jag …« har fire prikker efter titlen i trykket; Kalliopes
-  titelfelter normaliserer afsluttende tegnsætning væk.
-- Der er ingen separate farvefaksimiler til den valgte skanning.
-- Facsimilesiderne er endnu ikke publiceret på kalliope.org, så kilden har
-  ingen `facsimile`-attribut i denne PR.
-
-## Validering
-
-- `xmllint --noout --relaxng schemas/kalliopework.rng`: OK for begge nye
-  værkfiler.
-- `node tools/format-work-xml.js` og `node tools/format-metadata-xml.js`:
-  kanonisk output.
-- Titelblads-QA: `pass`; `1888-ny-jord-bind-2-p1.jpg` promoveret fra scratch.
-- Helværksstrukturanalyse med OCR-geometri: kørt på alle 19 digte; kandidater
-  vurderet mod sidebillederne og afvist som bevidste former eller dokumenteret
-  som trykte særforhold.
-- Uafhængig facsimilegennemgang af alle 19 digte: ni fund, alle rettet og
-  genkontrolleret; yderligere kontrol af blad 395 afslørede fortsættelsen af
-  »Mellem Grave«. Korrekturattest: `hy4-flash-free`, 2026-11-29T22:15:24Z.
-- Trykte dobbelte tegn er bevaret med dokumenterede `ignore-tests="comma-period"`
-  på Jørgensens og Bangs tekster og `ignore-tests="mixed-aa-ring"` på
-  Claussen »Marine« (trykt »laå«); `check-text-quality` finder ingen fejl.
-- `make test`: 153 test suites bestået (1 sprunget over), 2.806 tests bestået,
-  9 sprunget over, exit 0. Første kørsel ramte en 30-sekunders timeout i
-  `__tests__/prepare-titlepage.test.js` under parallel belastning; testen
-  består ved genkørsel, og den samlede suite bestod derefter.
+Alle 579 farveblade og de ni miniaturestørrelser til hvert blad er
+synkroniseret. [Publiceret facsimile](https://kalliope.org/facsimiles/tidsskrifterdk/ny-jord-bind-2/000.jpg).

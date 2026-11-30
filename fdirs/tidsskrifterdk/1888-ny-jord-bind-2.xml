@@ -9,6 +9,7 @@
   <errata status="none"/>
   <proofreadings>
     <proofreading model="hy4-flash-free" datetime="2026-11-29T22:15:24Z"/>
+    <proofreading model="gpt-6.2-sol" datetime="2026-11-30T16:28:56Z"/>
   </proofreadings>
   <notes>
     <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder oversættelser og gendigtninger. Selvstændig prosa, herunder »Sult« (s. 413), og vers indlejret i artikler og anmeldelser er udeladt; jf. #2341 og docs/import-status/tidsskrifterdk-nyjord-bind-2.md.</note>
@@ -17,7 +18,7 @@
   <pictures>
     <picture type="titlepage" src="1888-ny-jord-bind-2-p1.jpg" primary="true"><transcription>NY JORD. // Nordisk Tidsskrift for Literatur, / Videnskab og Kunst. // Redigeret af / CARL BEHRENS. // 2det Bind. // (Juli—December 1888.) // KØBENHAVN. / P. Hauberg &amp; Komp. / Hoffensberg &amp; Trap's Etabl.</transcription></picture>
   </pictures>
-  <source href="https://archive.org/details/ny-jord-bind-2">
+  <source href="https://archive.org/details/ny-jord-bind-2" facsimile="ny-jord-bind-2" facsimile-pages-num="579" facsimile-pages-offset="6">
     <title>Ny Jord. Nordisk Tidsskrift for Literatur, Videnskab og Kunst</title>
     <editor type="editor">Carl Behrens</editor>
     <volume>2det Bind</volume>
@@ -28,7 +29,14 @@
   </source>
 </workhead>
 <workbody>
-<text id="ipsen2026112911" author="ipsen">
+
+<section author="ipsen">
+<head>
+  <title>To Digte</title>
+</head>
+<content>
+
+<text id="ipsen2026112911" author="ipsen" variant="ipsen2026111927">
 <head>
   <title>Metamorfose</title>
   <firstline>Dansende Farvestøv i Solens Stribe</firstline>
@@ -60,7 +68,7 @@ ad Skaberlysets lette Regnbubro.
 </body>
 </text>
 
-<text id="ipsen2026112912" author="ipsen">
+<text id="ipsen2026112912" author="ipsen" variant="ipsen2026111926">
 <head>
   <title>Kunstnerdaab</title>
   <firstline>Ud mod det yppig-røde Efteraar</firstline>
@@ -73,6 +81,7 @@ Ud mod det yppig-røde Efteraar
 rækker min Sjæl med barnegraadige Hænder,
 naar Høsten smilende opslaar de gyldne Spænder
 for disse Blade, hvor dens eget Billed staar
+
 <pb n="2" facs="007.jpg"/>med Feberblus af vaagne Nætters Drømme
 og med en Afskeds rene, skønne Træk,
 hvor hver en bitter Tanke glattes væk
@@ -92,6 +101,15 @@ en fængende Gnist af Aarets sidste Emmer.
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
+
+<section author="stuckenberg">
+<head>
+  <title>To Digte</title>
+</head>
+<content>
 
 <text id="stuckenberg2026112911" author="stuckenberg">
 <head>
@@ -162,6 +180,9 @@ i Nattens Favn paa Nattens Leje hviler — —
 </body>
 </text>
 
+</content>
+</section>
+
 <text id="dam2026112911" author="dam">
 <head>
   <title>Jeg har drømt —</title>
@@ -172,7 +193,7 @@ i Nattens Favn paa Nattens Leje hviler — —
 <body>
 <poetry>
 Jeg har drømt dig i mine drømme
-med helgenkrans over haarets glans,
+med helgenkrans over hårets glans,
 jeg har tænkt dig i tankerne ømme
 så lyshvid og skær, så dårende skøn,
 og set dig med Rafaels øje,
@@ -190,7 +211,7 @@ en hvile sund i et sorgløst blund,
 når hjærnen var træt af at tænke,
 over den tvivlende tanke ned
 og kysse min glødende pande
-sagte med skumringens fred ...
+sagte med skumringens fred . . . .
 
 <pb n="114" facs="119.jpg"/>. . . Jeg har gået i feber og spundet
 af sorgtungt sind mig et tankespind,
@@ -209,6 +230,9 @@ med Rafaels fantasi?
   <title>Ej saknar jag</title>
   <subtitle>(Fritt efter »de bon Temps« af Jean Richepin.)</subtitle>
   <firstline>Ack icke saknar jag min barndoms tid den tunga</firstline>
+  <notes>
+    <note editorial="true">Herman Anakreon Rings frie gendigtning af Jean Richepins »Le Bon Temps« i <i>Les Blasphèmes</i>, Maurice Dreyfous, Paris, 1884, s. 39 <a href="https://archive.org/details/lesblasphmes01richgoog/page/n50/mode/1up">↬</a>.</note>
+  </notes>
   <source pages="139" facsimile-pages="145"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -216,7 +240,7 @@ med Rafaels fantasi?
 <poetry>
 Ack icke saknar jag min barndoms tid den tunga
 Med lexor, skoltvång jämt, med blecksot och kloros —
-Den tiden får enhvar på samma lyten brås,
+Den tiden för enhvar på samma lyten brås,
 Hur vackert skalderna alltjämt dess lof än sjunga.
 
 Och icke saknar mer jag Er, I dagar unga,
@@ -224,11 +248,11 @@ Da lifvet bjöd mig först fullt upp af hvad der fås
 af kärlek, lustig nog, af kättja och nevrose,
 Och jubelsång — ifrån tuberkelsmittad lunga.
 
-Min mandoms djärfva dar med kamp och ärelystnad
+Min mandoms djèrfva dar med kamp och ärelystnad
 På lifvets rykande och blodiga arena,
 Att sakna Eder, säg! Hvartill skulle det tjena —
-Snart, alltför snart också den lockelsen är tystnad…
 
+Snart, alltför snart också den lockelsen är tystnad.
 Nej, dig jag saknar tid, då fri från tankar, kif
 Jag låg ett foster blott uti min moders lif!
 
@@ -259,7 +283,7 @@ Det var Foraar, hvor Fuglene synge
 I dugfrisk Duft over Mark og Vang,
 Og der fulgte den gladeste Klynge
 Fuld af Længsel og higende Trang,
-Ikke Aandens Aborter med Haarene. graa,
+Ikke Aandens Aborter med Haarene graa,
 Ej Studenter af dem med Kokarderne paa,
 Nej, man kjendte det strax gjennem Tonerne,
 Det var Ungdom, der fylked Sektionerne.
@@ -291,7 +315,7 @@ Og skjønt Du Prinsesser og Riger vandt,
 Var det knap, at man mærked, Du kæmpede,
 Melodierne blev jo saa dæmpede.
 
-Og saa var det, Du rejste til Brugge,
+Og saa var det, Du rejste til Brügge,
 Det franske Ostende, det hued dig ej,
 Men ak, Du tog endnu et Stykke
 Af Sted ad den samme Vej,
@@ -314,12 +338,14 @@ Er ble'et Frøkenpoet for Salonerne.
 </body>
 </text>
 
-<text id="claussen2026112911" author="claussen">
+<text id="claussen2026113001" author="claussen">
 <head>
   <title>Zu den Hunden übergegangen</title>
   <subtitle>Et Slutningskapitel.</subtitle>
   <firstline>Og endelig kom Bogen ud</firstline>
-  <dates><written>1884-10</written></dates>
+  <notes>
+    <note editorial="true">Titlen citerer vers 36 af Caput XII i Heinrich Heines <i>Deutschland. Ein Wintermärchen</i> (1844), <xref poem="heine2001102274,36"/>.</note>
+  </notes>
   <source pages="165-168" facsimile-pages="171-174"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -333,7 +359,6 @@ og langede Kritiken én i Synet,
 end førend den fik vejet og forkastet;
 af Lidenskab han havde gnistret, lynet
 — det var, tilstod han nu, lidt vel forhastet.
-
 Den unge æsker altid Kamp og Krig;
 det var forbi, nu var han Mand og moden;
 han stamped ej mod Braadden mer med Foden,
@@ -365,7 +390,7 @@ og anerkendtes offenlig af ingen.
 
 Dog var der mangen prægtig Perle i
 hans første varme Ungdoms Poesi;
-»Til Clara«, »Foraar« og »Nu kommer vil«
+»Til Clara«, »Foraar« og »Nu kommer vi!«
 os viser ej Talent blot, men Geni.
 Han er i disse Digte stor,
 man føler, følger hvert et Ord,
@@ -374,7 +399,7 @@ hvor Synd, det er imod Moralen stridende!
 Men nu hans Aand er bleven Evnen værdig,
 og med den første Digtning er han færdig.
 Den nyanslaa'de Tone i hans Sang
-vil have ham til allerførste Rang«.
+vil hæve ham til allerførste Rang«.
 
 Paa dette gav en anden Svar:
 Han delte ej D'Herrers Mening,
@@ -395,7 +420,7 @@ rutinemæssigt, farvemat,
 af Blod og Poesi forladt.
 
 <pb n="167" facs="172.jpg"/>Tag blot hans første Bog i Haand,
-les uden Fordom og med Aand.
+læs uden Fordom og med Aand.
 O hvilken Friskhed! Kraft og Vid!
 Og læs saa den fra sidste Tid;
 den første er langt mere kæk og drøjere,
@@ -413,7 +438,6 @@ selv Digt'ren synes ej at have Vished.
 Det er maaske hans allerbedste Bog;
 formeldest denne Halvhed kan man dog
 ej sammenligne med den til Tilfredshed.
-
 Men læs hans sidste Bog og se, hvor mat!
 Saa gaar det den, som fejgt sin Ungdom svigter.
 En Mand mig sa' i Gaar: »Som lyrisk Digter,
@@ -469,7 +493,6 @@ saa slutted han. »Desværre have vi
 alt mer end nok i Livet og Naturen.
 Vor Digters Muse længe var en Flane,
 nu har han hejst den rene, hvide Fane.
-
 Saa ønskes ham da Lykke paa hans Bane!«
 
 <nonum>Oktober 1884.</nonum>
@@ -493,7 +516,7 @@ Ejeren bød det, den algode Gud, —
 Familien pakked og vidt over Landene for den.
 
 Vidt over Landene for den og rydded og bygged
-og gravede og høstede og svedte og sled,
+og graved og høsted og svedte og sled,
 til Jorden laa der saa buttet og fed
 prægtig kongeslotkronet og lystparkbesmykket,
 
@@ -558,7 +581,13 @@ og dør som Klangen af et klingert Glas.
 </body>
 </text>
 
-<text id="madsen2026112911" author="madsen">
+<section author="madsen">
+<head>
+  <title>Digte</title>
+</head>
+<content>
+
+<text id="madsen2026112911" author="madsen" variant="madsen2026111703">
 <head>
   <title>En mærket Mand</title>
   <firstline>Han tog mod saarende Blikke</firstline>
@@ -570,7 +599,7 @@ og dør som Klangen af et klingert Glas.
 Han tog mod saarende Blikke
 og ynkende Skuldertræk.
 Den hviskende Klaffer fandt ham
-samvittighedslos og fræk.
+samvittighedsløs og fræk.
 
 Og Verden drog sig tilbage
 og stængede ham sin Dør.
@@ -585,7 +614,7 @@ over sin egen Skam.
 </body>
 </text>
 
-<text id="madsen2026112912" author="madsen">
+<text id="madsen2026112912" author="madsen" variant="madsen2026111704">
 <head>
   <title>Fra Esromsø</title>
   <firstline>Snart er den endt, den lyse, varme Dag</firstline>
@@ -599,6 +628,7 @@ dens sidste Toner brister over Vandet,
 mens hvert et Bølgeslag,
 — et søndret Vrag, —
 mod Breddens glatte Kiselsten er strandet.
+
 <pb n="388" facs="393.jpg"/>Og Søen ligger som et Marmorskjold,
 hvor Mørkedøden Farvedagen dræber.
 En Skønhed uden Fold,
@@ -620,29 +650,29 @@ som Moders Kys paa Barnets lukte Øjne.
 </body>
 </text>
 
-<text id="madsen2026112913" author="madsen">
+<text id="madsen2026112913" author="madsen" variant="madsen2026111705">
 <head>
   <title>Saa tit paa dig jeg tænker — —</title>
-  <firstline>Saa tit paa dig jeg tænker, blusser min Pande hed</firstline>
+  <firstline>Saa tit paa dig jeg tænker</firstline>
   <source pages="388-389" facsimile-pages="394-395"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-    Saa tit paa dig jeg tænker,
-    blusser min Pande hed.
-    Vemodsstrømme sig sænker
-    over mit Hjærte ned.
+Saa tit paa dig jeg tænker,
+blusser min Pande hed.
+Vemodsstrømme sig sænker
+over mit Hjærte ned.
 
-    Jeg lytter til Melodier,
-    jeg én Gang kendte godt,
-    og vandrer ad gamle Stier,
-    min Barnefod har traadt.
+Jeg lytter til Melodier,
+jeg én Gang kendte godt,
+og vandrer ad gamle Stier,
+min Barnefod har traadt.
 
-    I stille, drømmende Haver
-    færdes jeg nu som før,
-    og skimter bag Gærdets Staver
-    en Flig af dit hvide Slør.
+I stille, drømmende Haver
+færdes jeg nu som før,
+og skimter bag Gærdets Staver
+en Flig af dit hvide Slør.
 
 <pb n="389" facs="394.jpg"/>Saa tit paa dig jeg tænker,
 er atter jeg ung og glad.
@@ -656,7 +686,7 @@ i duftende Rosers Bad.
 <head>
   <title>Mellem Grave</title>
   <firstline>Over sunkne Mure</firstline>
-  <source pages="389-390" facsimile-pages="395-396"/>
+  <source pages="389-391" facsimile-pages="395-397"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -727,15 +757,29 @@ Jeg troede dem fjærnt
 i Færd med at bygge
 det gamle Babel:
 Menneskelykke. —
+
+<pb n="391" facs="396.jpg"/>Eller ser jeg kun Genfærd
+ved Graven dvæle
+og ikke de stærke
+Tvivleres Sjæle?
+
+Ej Tiden med søgende,
+trætte Miner —
+en Marius paa sit
+Kartagos Ruiner?
+
+<nonum><right>Oscar Madsen.</right></nonum>
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
 
 <text id="joergensen2026112911" author="joergensen" ignore-tests="comma-period">
 <head>
   <title>Marine</title>
   <firstline>Hav i Flager mod Stranden</firstline>
-  <dates><written>1888-07</written></dates>
   <source pages="412" facsimile-pages="418"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -770,7 +814,6 @@ og en Sol, der gaar ned.
 <head>
   <title>Sommer</title>
   <firstline>Du, Sommer</firstline>
-  <dates><written>1888-09</written></dates>
   <source pages="460-461" facsimile-pages="466-467"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -807,7 +850,7 @@ Bag hvert et Blad
 det sidste Kræ
 giver sig attraafyldt hen
 til sin fornyede Lyst.
-Mens i hver en Blomst
+Mens i <w>hver</w> en Blomst
 Dragerens Tørst,
 elskovssygt,
 søger Støvvejens Bryst
@@ -858,7 +901,7 @@ og under klokkernes kimen, — til orglernes mægtige sus —
 i solskær fra farvede ruder gennem en virakdis
 hæver sin røst i lovsang til himmeldronningens pris —?
 
-<nonum><center>— — —</center></nonum>
+<nonum>— — —</nonum>
 
 Tankerne bliver så vage, sanserne lulles i blund;
 jeg hører kun sangen, der vælder fra sjælens dybeste grund.
@@ -866,7 +909,7 @@ Tonerne jages og trænges, så jeg næppe kan drage ånde
 svanger med stækket jubel under fødselveernes vånde;
 klang på klang sig højner til en sansesvimlende tinde,
 
-<nonum><center>— — —</center></nonum>
+<nonum>— — —</nonum>
 
 vældet kan ikke standses, — ti klangen bor dybest inde.
 
@@ -875,6 +918,12 @@ vældet kan ikke standses, — ti klangen bor dybest inde.
 </poetry>
 </body>
 </text>
+
+<section author="claussen">
+<head>
+  <title>Sange</title>
+</head>
+<content>
 
 <text id="claussen2026112912" author="claussen" variant="claussen2001031926">
 <head>
@@ -907,7 +956,6 @@ for <i>min</i> Takt at tromme i Ørene ind.
 <head>
   <title>Marine</title>
   <firstline>Saa briseblaa mod den klinthøje Kyst</firstline>
-  <dates><written>1888-10</written></dates>
   <source pages="554-555" facsimile-pages="560-561"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -933,6 +981,9 @@ brød der Blomster frem af min Dødningeskal.
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
 
 </workbody>
 </kalliopework>
