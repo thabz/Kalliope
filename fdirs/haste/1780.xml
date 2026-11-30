@@ -60,6 +60,9 @@ P. H. Haste.</right></nonum>
 <head>
   <title>Til Læserne</title>
   <source facsimile-pages="12-17"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -99,6 +102,10 @@ Giennemtrængt af den Ærbødighed, jeg skylder saa stor en Dommer, som et heelt
     <note editorial="true">Mottoet er anden og tredje strofe af Friedrich Leopold zu Stolbergs <xref poem="stolbergf2026113001,5-12"/>.</note>
   </notes>
   <source pages="1-22" facsimile-pages="20-41"/>
+  <places>
+    <place ref="north-pole" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -607,6 +614,11 @@ Bliv, Lange! lykkelig! Bliv lykkelig, Sophie! —
     <note editorial="true">Mottoets sidste vers genfindes i syvende strofe af Gleims <xref poem="gleim2026113001,27-28"/>, hvor det foregående vers lyder »Wenn eure Blumen schöner blühn«.</note>
   </notes>
   <source pages="23-34" facsimile-pages="42-53"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="mentioned"/>
+    <place ref="hillerod" relation="mentioned"/>
+    <place ref="norre-herlev-parish" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1176,6 +1188,11 @@ o Forsyn! dig.
   </subtitle>
   <firstline>Fortryd ei den Taare, Du ofrer den Smerte</firstline>
   <source pages="46-62"/>
+  <places>
+    <place ref="lejre" relation="setting"/>
+    <place ref="isefjord" relation="setting"/>
+    <place ref="hillerod" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1639,6 +1656,11 @@ Endnu var den varm af den Blegnedes Graad.
     <note editorial="true">Mottoet citerer Goethes <xref poem="goethe2026113001"/> fra <i>Die Leiden des jungen Werthers</i>.</note>
   </notes>
   <source pages="63-76"/>
+  <places>
+    <place ref="zealand" relation="setting"/>
+    <place ref="faxe" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2014,6 +2036,9 @@ jeg paa Hæderstenen saae.
 <head>
   <title>Ode til Nytaarsdagen 1784</title>
   <firstline>Stolt, med Seirerens Fryd, stolt, som den hvidnende</firstline>
+  <dates>
+    <event>1784-01-01</event>
+  </dates>
   <source pages="77"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2107,6 +2132,13 @@ kan ei søndertræde mig. —
   <title>Ode til Haabet</title>
   <firstline>Seer du, Helicons Møe! Islands Forfærdelse</firstline>
   <source pages="80-81"/>
+  <places>
+    <place ref="hekla" relation="mentioned"/>
+    <place ref="iceland" relation="mentioned"/>
+    <place ref="helicon" relation="mentioned"/>
+    <place ref="north-pole" relation="mentioned"/>
+    <place ref="vesuvius" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2156,6 +2188,9 @@ saa velsigner jeg glad min Qval.
   <subtitle>en Phantasie til Irene</subtitle>
   <firstline>Velkomne Nat! du haaner ei min Smerte</firstline>
   <source pages="81-86"/>
+  <places>
+    <place ref="north-pole" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2285,6 +2320,9 @@ en Taare paa min Grav?
   <title>Elegie til den nedgaaende Sol</title>
   <subtitle>den 8 Januar 1784</subtitle>
   <firstline>Sødt er, o! du, som funkled' i det Høie</firstline>
+  <dates>
+    <event>1784-01-08</event>
+  </dates>
   <source pages="86-88"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2572,6 +2610,9 @@ mod Himlen med syngende Røst.
   <subtitle>i Mai 1785.</subtitle>
   <firstline>Naar i en Kreds af tavs Opmærksomhed</firstline>
   <source pages="97-99"/>
+  <places>
+    <place ref="athens" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2648,6 +2689,9 @@ og langt fra dig for Natten klage! —
   <subtitle>i Junii 1786.</subtitle>
   <firstline>Hvor længe skal jeg tie? Ha! hvor længe</firstline>
   <source pages="100-104"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2766,6 +2810,9 @@ Irenes Billede.
   <subtitle>i Septbr. 1787.</subtitle>
   <firstline>Ei Strømmen, som fra Fieldets Top</firstline>
   <source pages="104-107"/>
+  <places>
+    <place ref="etna" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2969,6 +3016,9 @@ og boe Irene nær — dit Navn velsignet være!
     <line>den 28 Marts 1789.</line>
   </subtitle>
   <firstline>Jeg skued' rørt, hvad Glæde fra det Høie</firstline>
+  <dates>
+    <event>1789-03-28</event>
+  </dates>
   <source pages="112-113"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3115,7 +3165,13 @@ Ormens Fader ei glemme mig. —
   <title>Sang, da Regnen kom</title>
   <subtitle>den 29 Mai 1784.</subtitle>
   <firstline>Længe skiult af de nedsendte Skyer</firstline>
+  <dates>
+    <event>1784-05-29</event>
+  </dates>
   <source pages="117-119"/>
+  <places>
+    <place ref="north-pole" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3201,6 +3257,10 @@ tynge vort Skrin!
   <subtitle>en Elegie</subtitle>
   <firstline>Blid er du, Sol! Af østlig Snee</firstline>
   <source pages="120-128"/>
+  <places>
+    <place ref="danube" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3584,7 +3644,13 @@ sige: „Her din Lycons Taare flød;
   <title>Ode</title>
   <subtitle>til Erindring om en lykkelig Aftentime<footnote>I Marienlyst Have den 16de August 1789.</footnote></subtitle>
   <firstline>Erindring! du, som varm igiennemgløder</firstline>
+  <dates>
+    <event>1789-08-16</event>
+  </dates>
   <source pages="134-136"/>
+  <places>
+    <place ref="marienlyst-helsingor" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3657,6 +3723,9 @@ Det var Cathrine! Dig, og Dig — og Dig, Marie! —
     <note editorial="true">Mottoet er fra Vergils <a poem="vergil2026113001,150"><i>Aeneid</i> XII, vers 150</a>.</note>
   </notes>
   <source pages="137-140"/>
+  <places>
+    <place ref="hekla" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3942,6 +4011,9 @@ uudsletteligen sat:
     <written>1788-01-02</written>
   </dates>
   <source pages="147-148"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3995,6 +4067,11 @@ før Du, Dit nye Navn Dig skal bebude!
     <written>1786-08-27</written>
   </dates>
   <source pages="149-156"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="writtenAt"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4353,6 +4430,12 @@ Kom, blide Vaar!
     <note editorial="true">Jf. Johannes Ewalds <xref poem="ewaldandrea4"/>.</note>
   </notes>
   <source pages="162-165"/>
+  <places>
+    <place ref="kongsvadet" relation="setting" primary="true"/>
+    <place ref="faxe" relation="mentioned"/>
+    <place ref="kongsted-faxe" relation="mentioned"/>
+    <place ref="rungsted" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4501,6 +4584,9 @@ og aftørrer forgrædte Blad.
     <note>1785 mistede Hr. Provsten sin forrige Kone, <w>Anna Dorothea Fuursmann</w>, Sødskendebarn og Veninde af Forfatteren.</note>
   </notes>
   <source pages="168-170"/>
+  <places>
+    <place ref="vallekilde" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4682,6 +4768,14 @@ paa Livets Værk fra Himmelen.
     <note editorial="true">Mottoet er fra vers 5–6 i Horats’ <xref poem="horats2026083101,5-6"/>.</note>
   </notes>
   <source pages="175-182"/>
+  <places>
+    <place ref="nordic-countries" relation="subject"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="tiber" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="great-britain" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4905,6 +4999,11 @@ vor unge Skytsgud Frederik,
     <note editorial="true">Mottoet er første strofe af Ludwig Heinrich von Nicolays <xref poem="nicolay2026113001,1-6"/>, som indleder hans <i>Griselde</i>.</note>
   </notes>
   <source pages="183-190"/>
+  <places>
+    <place ref="saale" relation="setting"/>
+    <place ref="thuringia" relation="setting"/>
+    <place ref="saxony" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5140,6 +5239,14 @@ som giemmer den Ædles henmuldrede Been:
     <note editorial="true">Fri gendigtning af Horats’ <xref type="translation" poem="horats2026010314"/>.</note>
   </notes>
   <source pages="193-194"/>
+  <places>
+    <place ref="arabia" relation="mentioned"/>
+    <place ref="sampi" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="africa" relation="mentioned"/>
+    <place ref="great-britain" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5186,6 +5293,10 @@ med Himlen fylde skal mit Bryst.
     <note editorial="true">Gendigtning af Ewald Christian von Kleists <xref type="translation" poem="kleiste2026113002"/>.</note>
   </notes>
   <source pages="194-195"/>
+  <places>
+    <place ref="sampi" relation="setting" primary="true"/>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

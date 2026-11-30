@@ -198,6 +198,12 @@
     <type>village</type>
     <parent ref="jutland"/>
   </place>
+  <place id="athens">
+    <name>Athen</name>
+    <wikidata>Q1524</wikidata>
+    <type>city</type>
+    <parent ref="greece"/>
+  </place>
   <place id="atlantic-ocean">
     <name>Atlanterhavet</name>
     <type>ocean</type>
@@ -701,6 +707,11 @@
     <alias>Danewerk</alias>
     <parent ref="duchy-schleswig"/>
   </place>
+  <place id="danube">
+    <name>Donau</name>
+    <wikidata>Q1653</wikidata>
+    <type>river</type>
+  </place>
   <place id="darmstadt">
     <name>Darmstadt</name>
     <wikidata>Q2973</wikidata>
@@ -837,6 +848,11 @@
     <alias>Engeland</alias>
     <parent ref="great-britain"/>
   </place>
+  <place id="etna">
+    <name>Etna</name>
+    <type>volcano</type>
+    <parent ref="sicily"/>
+  </place>
   <place id="euganean-hills">
     <name>De euganeiske Bjerge</name>
     <canonical-name>Euganean Hills</canonical-name>
@@ -901,6 +917,13 @@
     <name>Farum</name>
     <wikidata>Q3554742</wikidata>
     <type>town</type>
+    <parent ref="zealand"/>
+  </place>
+  <place id="faxe">
+    <name>Faxe</name>
+    <wikidata>Q777334</wikidata>
+    <type>town</type>
+    <alias>Fakse</alias>
     <parent ref="zealand"/>
   </place>
   <place id="ferrara">
@@ -1560,6 +1583,13 @@
     <canonical-name>Hel</canonical-name>
     <type>mythical place</type>
   </place>
+  <place id="helicon">
+    <name>Helikon</name>
+    <type>mountain</type>
+    <alias>Helicon</alias>
+    <parent ref="greece"/>
+    <!-- Kilde: https://lex.dk/Helikon -->
+  </place>
   <place id="heligoland">
     <name>Helgoland</name>
     <type>island</type>
@@ -1590,6 +1620,12 @@
     <alias>Herschberg</alias>
     <parent ref="schierensee"/>
     <note>Stedet for lysthuset Bellevue ifølge undertitlen til Schmidts »Paa en Pille af Bellevue«, Nytaarsgave for Damer 1795, s. 164. Navneformen er bevaret fra trykket.</note>
+  </place>
+  <place id="hillerod">
+    <name>Hillerød</name>
+    <wikidata>Q27425</wikidata>
+    <type>city</type>
+    <parent ref="zealand"/>
   </place>
   <place id="himalayas">
     <name>Himalaya</name>
@@ -1952,6 +1988,20 @@
     <name>Kongsberg</name>
     <wikidata>Q3916095</wikidata>
     <type>town</type>
+  </place>
+  <place id="kongsted-faxe">
+    <name>Kongsted</name>
+    <type>village</type>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/kongsted-sogn-fakse-herred/ -->
+  </place>
+  <place id="kongsvadet">
+    <name>Kongsvadet</name>
+    <type>river</type>
+    <alias>Kongsvad Å</alias>
+    <alias>Kongsvad Aa</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://www.kb.dk/e-mat/dod/130025705344-color.pdf#page=181 -->
   </place>
   <place id="konstanz">
     <name>Konstanz</name>
@@ -2649,6 +2699,13 @@
     <wikidata>Q52062</wikidata>
     <type>region</type>
   </place>
+  <place id="norre-herlev-parish">
+    <name>Nørre Herlev Sogn</name>
+    <type>parish</type>
+    <alias>Herløv</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/noerre-herlev-sogn-lynge-frederiksborg-herred/ -->
+  </place>
   <place id="norreskoven-vejle">
     <name>Nørreskoven ved Vejle</name>
     <type>forest</type>
@@ -3193,6 +3250,12 @@
     <wikidata>Q159</wikidata>
     <type>country</type>
   </place>
+  <place id="saale">
+    <name>Saale</name>
+    <wikidata>Q1678</wikidata>
+    <type>river</type>
+    <parent ref="germany"/>
+  </place>
   <place id="sahara">
     <name>Sahara</name>
     <wikidata>Q6583</wikidata>
@@ -3223,6 +3286,13 @@
     <wikidata>Q1970602</wikidata>
     <type>peninsula</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="sampi">
+    <name>Sápmi</name>
+    <wikidata>Q62132</wikidata>
+    <type>region</type>
+    <alias>Lapland</alias>
+    <alias>Sameland</alias>
   </place>
   <place id="samso">
     <name>Samsø</name>
@@ -3803,6 +3873,12 @@
     <alias>Tracien</alias>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
   </place>
+  <place id="thuringia">
+    <name>Thüringen</name>
+    <wikidata>Q1205</wikidata>
+    <type>region</type>
+    <parent ref="germany"/>
+  </place>
   <place id="thy">
     <name>Thy</name>
     <wikidata>Q787040</wikidata>
@@ -3989,6 +4065,13 @@
     <alias>Valhalle</alias>
     <alias>Valhalla</alias>
     <alias>Walhalla</alias>
+  </place>
+  <place id="vallekilde">
+    <name>Vallekilde</name>
+    <type>village</type>
+    <alias>Wallekilde</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/vallekilde-sogn-ods-herred/ -->
   </place>
   <place id="valley-of-jehoshaphat">
     <name>Josafats Dal</name>
