@@ -166,3 +166,52 @@ Navne, børneantal og den udformede slutning er forskellige. Linket beskriver
 derfor forholdet til visetypen; det identificerer ikke optegnelsen i vores
 1882-kilde som Rahbeks konkrete trykte forlæg. Den gamle TODO i 1794-teksten
 er fjernet.
+
+## Bind 14: november–december 1788 (delimport)
+
+Kilden er University of Michigans farveskanning i Google Books,
+[`Plo3AAAAMAAJ`](https://books.google.com/books?id=Plo3AAAAMAAJ), HathiTrust-id
+`mdp.39015065142674`. Skanningen har 406 billeder. De trykte sider 153–396 er
+fuldstændigt til stede; de eneste manglende trykte sider i bindet er 102–103 i
+oktoberhæftet, som hører til #2449 og ikke til denne delimport. Der er ikke
+fundet noget trykt rettelsesark i den gennemgåede del.
+
+Titelbladet er skanningens side 5 (`004.jpg`) og er behandlet efter
+`prepare-kalliope-titlepage`: analyse `candidate`, renderet med vinklen 0,12°
+og et konservativt beskæring, og QA `pass`. Resultatet ligger som
+`public/images/tidsskrifterdk/1788-minerva-14-p1.jpg`. Skanningens ornaments-
+bindomslag er et funktionelt bind og ikke en grafisk forside; der er ingen `p2`.
+
+Tekstudvalget følger #2091: kun digte, sange, epigrammer og andre hele
+versbidrag. Prosa, herunder Litteratur-, Skuepladsen- og Historien-artiklerne,
+er ikke transskriberet, men alle sider 153–396 er gennemgået for oversete
+versbidrag. Den gennemgang fandt yderligere hele versbidrag indlejret i
+Historien-artiklen på s. 249 og 279–280; korte verscitater i prosaen er udeladt.
+Omslagsdigte er fortsat fravalgt efter brugerens beslutning.
+
+Der er indlagt 23 tekstposter: to store oversættelsesblokke af *Krigskunsten*
+(3.–4. og 5.–6. sang), fem mindre novembertekster, seks indlejrede versbidrag
+fra Historien-artiklen og ti decembertekster, herunder *Dim Queller.*, som ikke
+står i trykkets indholdsfortegnelse. *Krigskunsten* er registreret under
+oversætteren Pram med en kildebaseret note om Frederik den Store som original-
+forfatter. Carmen og *Viin og Skrivefrihed* er tilskrevet Edvard Storm efter
+Nyerup 1801, s. 6 og 245; de øvrige usikre signaturer (X., H., F. og Litz.) er
+bevaret i brødteksten uden gættet opløsning.
+
+Alle 128 interne `<pb>`-markører i de nye tekster har facsimilfilnavne afledt af
+den verificerede skanning, og værket har `<pagebreaks/>`. De to lange
+*Krigskunsten*-poster bruger `ignore-tests="pagebreak-count"`, fordi de trykte
+anmærkninger er samlet bagerst i hæftet og derfor har egne sideskift ved siden
+af versets. Friheds- og sangtekster med trykt `aaa` i *Fryderaaab* har
+`ignore-tests="smaa"`.
+
+`make test` består med exitkode 0 (153 gennemførte suits, 2.806 tests; 9
+springes over af den normale opsætning). `npm run check-text-quality --
+--min-date=2021-01-01` findes uden fejl. De trykte gentagelser »nøie nøie«
+(s. 174) og »som som« (s. 350, andet ord med langt s) er bevaret med en
+afgrænset `repeated-adjacent-word`-undtagelse på de tre berørte tekstposter.
+XML'en validerer med `xmllint`, og `git diff --check` består. Titelbladets analyse, render og QA er gennemført
+efter `prepare-kalliope-titlepage` med status `pass`. Facsimilebillederne er
+genereret lokalt under `facsimiles/tidsskrifterdk/1788-minerva-14`, men
+synkronisering til Kalliopes interne facsimileserver er ikke mulig fra dette
+miljø; kildens `<source>` har derfor kun det eksterne Google Books-link.
