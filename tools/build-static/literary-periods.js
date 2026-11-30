@@ -11,7 +11,7 @@ const knownTraditions = new Set([
 const traditionCountries = {
   dk: ['dk'], se: ['se'], no: ['no'], gb: ['gb'], de: ['de', 'un'],
   fr: ['fr'], us: ['us'], it: ['it'], es: ['es', 'un'], fa: ['un'],
-  grc: ['ancgr'], la: ['ancrom', 'un'], nl: ['un'], is: ['is', 'un'], 'sv-fi': ['un'], ru: ['un'],
+  grc: ['ancgr'], la: ['ancrom', 'un'], nl: ['un'], is: ['is'], 'sv-fi': ['un'], ru: ['un'],
 };
 
 const validateLiteraryPeriods = catalog => {
