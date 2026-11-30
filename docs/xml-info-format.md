@@ -71,7 +71,6 @@ Landekoder, som buildet accepterer i dag:
 - `is`
 - `ancgr` (Antikkens Grækenland)
 - `ancrom` (Antikkens Rom)
-- `cz`
 - `un`
 
 De antikke grupper bruger `nationality` til den moderne kode for flagopslag.

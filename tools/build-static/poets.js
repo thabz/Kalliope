@@ -24,7 +24,7 @@ import {
 import { hasExternalIdentifiers } from './external-identifiers.js';
 import { worksForPoet } from './anthologies.js';
 
-const knownPoetCountries = new Set([...countries.map(({ code }) => code), 'cz']);
+const knownPoetCountries = new Set(countries.map(({ code }) => code));
 
 const knownPoetLanguages = new Set([
   'da',
