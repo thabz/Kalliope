@@ -13,8 +13,8 @@ prosa er ikke transskriberet; jf. den fælles afgrænsning i #2341.
   Carl Behrens. 3dje Bind (Januar—Juni 1889). København: P. Hauberg & Komp.,
   Hoffensberg & Trap's Etabl.
 - [Skanning på Internet Archive](https://archive.org/details/ny-jord-bind-3),
-  identifikator `ny-jord-bind-3`, 579 blade. Der findes ingen farveudgave af den
-  valgte skanning; facsimilet er sepia/sort-hvidt.
+  identifikator `ny-jord-bind-3`, 579 blade. Skanningen af Gentofte-eksemplaret
+  gengiver papir og bogkanter i farver.
 - [Bindfortegnelse og skanningsnoter](https://uforbederlig.dk/tidsskrifter/Nyjord1888.htm)
   og [Dansk Forfatterleksikon](https://danskforfatterleksikon.dk/1850p/p153669.htm)
   er brugt til at finde og afgrænse bidragene. Oplysningerne er kontrolleret mod
@@ -27,10 +27,12 @@ prosa er ikke transskriberet; jf. den fælles afgrænsning i #2341.
 
 Trykt side *n* svarer til blad *n* + 5 (nulbaseret) og til Kalliopes
 facsimileside *n* + 6 (enbaseret). `facs` er altid bladnummeret med tre cifre,
-fx `048.jpg` for trykt s. 43. Kilden får
-`facsimile="ny-jord-bind-3" facsimile-pages-num="579"`
-`facsimile-pages-offset="6"`, når facsimilerne publiceres; indtil da er
-`facsimile`-attributten udeladt for at undgå CI-fejl på upublicerede sider.
+fx `048.jpg` for trykt s. 43. Kilden registrerer
+`facsimile="ny-jord-bind-3" facsimile-pages-num="579"` og
+`facsimile-pages-offset="6"`. Alle 579 blade og 5.211 miniaturer er
+synkroniseret. Alle bladene med medtaget tekst, titelbladet, registret og
+slutbladet svarer på webserveren.
+[Publiceret facsimile](https://kalliope.org/facsimiles/tidsskrifterdk/ny-jord-bind-3/000.jpg).
 
 Bladnummereringen er kontrolleret mod `Ny_Jord_Bind3_page_numbers.json` og
 djvu-XML'ens 579 objekter. Trykt side 1 er ikke genkendt af
@@ -233,6 +235,72 @@ Første CI-kørsel fandt to kategorier af fejl, som er rettet:
   normaliserer afsluttende tegnsætning væk.
 - »Det nytter ej—« er trykt med anførselstegn og tankestreg i overskriften;
   titelfeltet er normaliseret til »Det nytter ej«.
-- Der er ingen separate farvefaksimiler til den valgte skanning.
-- Facsimilesiderne er endnu ikke publiceret på kalliope.org, så kilden har
-  ingen `facsimile`-attribut i denne PR.
+
+## Forlæg for oversættelserne
+
+Johannes Marers »Digte i Prosa« rummer 21 af Charles Baudelaires *Petits
+poëmes en prose*, i *Œuvres complètes de Charles Baudelaire*, bind IV,
+Michel Lévy frères, Paris, 1869. Førstelinjer, tekstforløb og trykkets
+indholdsfortegnelse identificerer originalerne. Tabellen angiver hver
+originals første trykte side i denne udgave.
+[Digitalisering af 1869-trykket](https://archive.org/details/petitspoemesenp00baudgoog).
+
+| Titel i Ny Jord | Original | Nr. | Begynder s. |
+|---|---|---|---:|
+| Den Fremmede | L’Étranger | I | 7 |
+| Maanens Velgærninger | Les Bienfaits de la lune | XXXVII | 113 |
+| Hunden og Flaconen | Le Chien et le Flacon | VIII | 20 |
+| Paa Kirkegaarden | Le Tir et le Cimetière | XLV | 131 |
+| Kunstnerens Confiteor | Le Confiteor de l’artiste | III | 9 |
+| Klokken et om Morgenen | À une heure du matin | X | 25 |
+| En Verden i dine Lokker | Un Hémisphère dans une chevelure | XVII | 47 |
+| Slaa de Fattige ned! | Assommons les pauvres! | XLIX | 142 |
+| Den galante Skytte | Le galant Tireur | XLIII | 128 |
+| Berus Jer! | Enivrez-vous | XXXIII | 106 |
+| Gid jeg kunde male! | Le Désir de peindre | XXXVI | 111 |
+| Thyrsosstaven | Le Thyrse | XXXII | 104 |
+| Havnen | Le Port | XLI | 120 |
+| Strikken | La Corde | XXX | 92 |
+| Allerede! | Déjà! | XXXIV | 107 |
+| Hver sin Kimære | Chacun sa chimère | VI | 16 |
+| Suppen og Skyerne | La Soupe et les Nuages | XLIV | 130 |
+| Den Fattiges Legetøj | Le Joujou du pauvre | XIX | 53 |
+| En Spøgefugl | Un Plaisant | IV | 11 |
+| En Racehest | Un Cheval de race | XXXIX | 117 |
+| Any where out of the world | Any where out of the world. — N’importe où hors du monde | XLVIII | 140 |
+
+Knud Berlins »Vor Tid« er Lermontovs »Дума«. Den første trykte russiske
+version i *Отечественные записки*, 1839, bd. I, nr. 2, afd. III, s. 148–149,
+mangler de to vers om frygt for faren og trældom over for magten, som Berlin
+oversætter. [Digitalisering af førstetrykket](https://books.google.com/books?id=dLJiAAAAcAAJ&pg=PA148). Henvisningen bruger den fulde version i *Сочинения М. Ю.
+Лермонтова*, udg. Pavel Viskovatov, bind I, V. F. Richter, Moskva, 1891,
+s. 272–273. Den danske oversættelse og denne udgave har begge 44 vers.
+[Trykt russisk udgave](https://imwerden.de/pdf/lermontov_sochineniya_tom1_1891_text.pdf#page=297).
+
+Oversætternes konkrete eksemplarer er ukendte. Gennemgangen fandt ingen
+særskilte mottoer blandt bindets 14 tekstposter.
+
+## Genkorrektur i #2485
+
+Alle 14 tekstposter er genlæst på 53 trykte sider. Titelbladet, begge
+indholdsblade og den tilføjede omslagsside er kontrolleret særskilt.
+Den uafhængige genkorrektur er attesteret i XML'en den 30. november 2026.
+
+- De to prosateksters afsnitsgrænser, førstelinjeindryk og lodrette afstande
+  er genskabt ud fra trykket. Den trykte fodnote til »Strikken« er bevaret,
+  og parentesen fra fodnotetegnet er fjernet fra brødteksten.
+- Sideskiftene i »Musik« og »Store Trianon« er flyttet til de faktiske
+  versgrænser. I »Store Trianon« er del II's udskilte enkeltvers genskabt.
+- Indryk og typografi er rettet i blandt andet »Aaret rundt« og
+  »Aandsbrødre«. Skillelinjerne i »Foraarskantate« og de to afstande
+  mellem versgrupperne i »Romeo synger til Julie« er gengivet.
+- Variantkontrollen fandt igen kun »Evaslægt« som mulig ekstra forbindelse.
+  Korpusposten rummer første del af »Københavnske Vers« og er dokumenteret
+  som et delvist match. Den eksisterende forbindelse for »Romeo synger til
+  Julie« er bevaret.
+
+## Sammenlægning med bind 1 og 2
+
+Bindets fællesværk konflikter med #2480 og #2484 i
+`fdirs/tidsskrifterdk/1888-1889-ny-jord.xml`. Når grenene flettes,
+skal fællesværkets indholdsfortegnelse bevare de tre bind.

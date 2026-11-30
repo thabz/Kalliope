@@ -9,15 +9,16 @@
   <errata status="none"/>
   <proofreadings>
     <proofreading model="hy4-flash-free" datetime="2026-11-30T08:01:42Z"/>
+    <proofreading model="gpt-6.2-sol" datetime="2026-11-30T17:12:48Z"/>
   </proofreadings>
   <notes>
     <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder gendigtninger og oversættelser. Prosadigtene »Et Digt i Prosa« og »Digte i Prosa« er medtaget, fordi de står i trykkets digtafdeling. Selvstændig prosa, vers indlejret i artikler og anmeldelser samt den tilføjede, upaginerede omslagsside er udeladt; jf. #2341 og docs/import-status/tidsskrifterdk-nyjord-bind-3.md.</note>
-    <note editorial="true">Sidste blad i skanningen er en upaginerede side fra sidste hæftes omslag, tilføjet fra en Google-skanning fra Princeton University ifølge kildeoversigten. Den indeholder »Indsendt til Redaktionen« og en meddelelse til læserne, ikke et rettelsesark.</note>
+    <note editorial="true">Sidste blad i skanningen er en upagineret side fra sidste hæftes omslag, tilføjet fra en Google-skanning fra Princeton University ifølge kildeoversigten. Den indeholder »Indsendt til Redaktionen« og en meddelelse til læserne, ikke et rettelsesark.</note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1889-ny-jord-bind-3-p1.jpg" primary="true"><transcription>NY JORD. // Nordisk Tidsskrift for Literatur, / Videnskab og Kunst. // Redigeret af / CARL BEHRENS. // 3dje Bind. // (Januar—Juni 1889.) // KØBENHAVN. / P. Hauberg &amp; Komp. / Hoffensberg &amp; Trap's Etabl.</transcription></picture>
   </pictures>
-  <source href="https://archive.org/details/ny-jord-bind-3">
+  <source href="https://archive.org/details/ny-jord-bind-3" facsimile="ny-jord-bind-3" facsimile-pages-num="579" facsimile-pages-offset="6">
     <title>Ny Jord. Nordisk Tidsskrift for Literatur, Videnskab og Kunst</title>
     <editor type="editor">Carl Behrens</editor>
     <volume>3dje Bind</volume>
@@ -40,7 +41,7 @@
 Här der fjärden sakta sjunger
 emot bruna kiselstenar,
 och den hvita björken sträcker
-över vägen gröna grenar —
+öfver vågen gröna grenar —
 
 Här frå mossans mjuka sammet
 lik en nymf af Rubens målad
@@ -78,23 +79,23 @@ och jag var sjuk och dyster då till sinnes.
 
 Jag drack og drack. Café Americain
 en fristad syntes mig mot kärleksgriller —
-absinth är bra: den känns i märg och ben
+absinth är bra: den käns i märg och ben
 och lifvar mer än alla doktorns piller.
 
 Och nu en nymf! Ur boulevardens dy
-en sångkamrat jag hämtar mig för natten;
-vid hennas famntag Annas bild skall fly
+en sängkamrat jag hämtar mig för natten;
+vid hennes famntag Annas bild skall fly
 som morgondimman flyr från dunkla natten.
 
 En kyss och ännu en! Champagne också —
 låt vinet flöda — hej, vi skola dricka,
-tills alla minnen i ett rus forgå,
-och, vi bli saliga som gudar, flicka!
+tills alla minnen i ett rus förgå,
+och vi bli saliga som gudar, flicka!
 
 Så lefver jag. Och sjunker mer och mer,
 och klyftan vidgas under nattens timmar,
 tills jag för idel mörker icke ser,
-hur vänligt stjärnan fjärran norrut glimmar:
+hur vänligt stjernan fjärran norrut glimmar.
 
 Dock ofta finner morgonsolen mig
 i stum förtviflan mot mitt skrifbord lutad,
@@ -114,83 +115,49 @@ och sagan börjar, der jag trott den slutad.
 </head>
 <body>
 <prose>
-Ingen gør rig med saa lidt som en Kvinde.
+  Ingen gør rig med saa lidt som en Kvinde.
+  Et Blik af hendes Øjne gør Manden svælgende rig som Skattegraveren, naar han ser den blaalige Lue flimre i Mulmet paa vildene Mark. Den fylder hans Nat med gyldne Drømme om Skatten, hvorover den brænder. Og Dagen føder ham tusende Planer. Over dem alle lyser den blaalige Flamme.
+  Hun behøver at skænke saa lidt, at ingen kan se det uden den eneste ene. Er <w>han</w> dristig, hæver han Skatten. Men hans Mund er stum.
+  Uden Ord trylles Skatten frem.
 
-Et Blik af hendes Øjne gør Manden svælgende rig som Skattegraveren, naar han ser den blaalige Lue flimre i Mulmet paa vildene Mark. Den fylder hans Nat med gyldne Drømme om Skatten, hvorover den brænder. Og Dagen føder ham tusende Planer. Over dem alle lyser den blaalige Flamme.
+  Hun skænked ham Gaver — usynlige for Verdens Øjne.
+  Dog blev han rig som en Konge, skønt næppe Gaven fik Navn for hans egen Tanke.
 
-Hun behøver at skænke saa lidt, at ingen kan se det uden den eneste ene. Er han dristig, hæver han Skatten. Men hans Mund er stum.
+  En Aften blussed den blaalige Lue frem for hans Blik, og han hæved Skatten, mens Læben var stum.
+  De sad ved Klaveret og skulde spille sammen. Det musiklystne Selskab laved sig til at lytte.
+  Og de vented begge, til Stemmerne lagde sig helt, saa Luften fik Fred til at tage mod Toner og Klange.
+  Da deres Hænder samtidig faldt paa Tangenterne og de første Akkorder risled frem som Sang fra en Kilde, sank der Dvale over hans Sanser og Slør for hans Øjne.
+  Det var, som skød han ud over glasgrønt Vand i Baad alene med hende.
+  Sejlet slog ud med et Smæld for Vinden. Og Bølgerne klukked for Boven.
+  Pustet tog fat og jog dem afsted. Baaden skar hen<pb n="66" facs="071.jpg"/>gennem Vandet. Bølgernes Kluk gled sammen til sydende Sang.
+  Vandmassen piled forbi. Han syntes, de begge med ét blev grebne af samme Svimmel: De bøjed sig ud over Baadens Bord.
+  Der var grønt dernede af det stride Havgræs og Tang; hen derover kom drivende hvide Vandmænd. Baaden strejfed dem tit, og den klare Klokke trak sig sammen som i Angst.
+  Han dypped Haanden i Vandet. Det var haardt og tungt at stride igennem.
+  Blodet i hans Haand blev koldt som Strømmen.
+  Da følte han nede i Vandet, hvorledes en Haand greb om hans Fingre, blødt og fast, og hans Blod suged Varme af hendes . . .
 
-Uden Ord trylles Skatten frem.
-
-Hun skænked ham Gaver — usynlige for Verdens Øjne.
-
-Dog blev han rig som en Konge, skønt næppe Gaven fik Navn for hans egen Tanke.
-
-En Aften blussed den blaalige Lue frem for hans Blik, og han hæved Skatten, mens Læben var stum.
-
-De sad ved Klaveret og skulde spille sammen. Det musiklystne Selskab laved sig til at lytte.
-
-Og de vented begge, til Stemmerne lagde sig helt, saa Luften fik Fred til at tage mod Toner og Klange.
-
-Da deres Hænder samtidig faldt paa Tangenterne og de første Akkorder risled frem som Sang fra en Kilde, sank der Dvale over hans Sanser og Slør for hans Øjne.
-
-Det var, som skød han ud over glasgrønt Vand i Baad alene med hende.
-
-Sejlet slog ud med et Smæld for Vinden. Og Bølgerne klukked for Boven.
-
-Pustet tog fat og jog dem afsted. Baaden skar hen<pb n="66" facs="071.jpg"/>gennem Vandet. Bølgernes Kluk gled sammen til sydende Sang.
-
-Vandmassen piled forbi. Han syntes, de begge med ét blev grebne af samme Svimmel: De bøjed sig ud over Baadens Bord.
-
-Der var grønt dernede af det stride Havgræs og Tang; hen derover kom drivende hvide Vandmænd. Baaden strejfed dem tit, og den klare Klokke trak sig sammen som i Angst.
-
-Han dypped Haanden i Vandet. Det var haardt og tungt at stride igennem.
-
-Blodet i hans Haand blev koldt som Strømmen.
-
-Da følte han nede i Vandet, hvorledes en Haand greb om hans Fingre, blødt og fast, og hans Blod suged Varme af hendes . . .
-
-Med ét slog Sejlet om over deres Hoveder. Baaden krænged om.
-
-En lunende hed Passat strøg over deres Kinder, men Farten minskedes, og Bølgerne klukked for Boven igen.
-
-De saa' samtidig op. Hvad var det!
-
-Landet var svundet bort i hele den runde Horizont. Himlen højned sig blaa, skinnende blaa, saa det tog i Øjnene. Luften var tropisk tung. Og Solen brændte bag Sejlet.
-
-Og Havet laa som et grønligt Dyb uden Grænse og Grund.
-
-Den varme Passat drev dem langsomt og jævnt afsted. Vandet hvisked om Baaden saa mygt og saa mat.
-
-Under Sejlet saa' han langt bort. Solen havde lagt en flimrende gylden Bro frem over Havet . . . Hendes hvide Kjole laa op til ham som skinnende Sne. Han vilde vende sig og se ud af hendes Blik, hvad det hele betød . . . se . . . se . . . hendes Øjne hvad Farve de havde . . . han vidste det ikke . . . havde<pb n="67" facs="072.jpg"/>aldrig lagt Mærke til det endnu . . . se . . . om de havde Himlens eller Havets Farve.
-
-Men han kunde ikke dreje Hovedet. Hans Hals var som stiv.
-
-Og dog sad hun dér saa tæt ved hans Side.
-
-Han skimted hendes Kjole, hvid som skinnende Sne. Foran sig saa' han de sorte Noder, der dansed hen ad Papiret. Og han hørte Bølgerne klukke for Boven . . .
-
-Nu straks vilde Farten stanse.
-
-Og med ét fornam han Tilhørernes Aande omkring sig, og han følte deres Blik i sin Nakke, hvorledes de gjorde hans Hals stiv.
-
-Om et Øjeblik vilde Baaden lægge til Land, og en Storm bryde løs. Et Uvejr af Haandklap og larmende Røster.
-
-I dette Nu var hans hedeste Ønske, at de alle maatte være stumme som Fisk. Eller slumre som Torneroses fortryllede Skov.
-
-Det sidste Kluk for Boven døde hen.
-
-Han stansede og drog Aanden dybt. Da hørte han sit Aandedrag gentaget i samme Nu ved sin Side, og det var som hendes lette varme Aande naade hans Nakke og gjorde hans Hals fri. Thi han drejed sit Hoved.
-
-Og mens Uvejret brød løs omkring dem, faldt deres Blik i hinanden.
-
-Han saa' hendes Øjnes Farve: den var som det glasgrønne Havs.
-
-Han følte hendes Fod hvile paa sin.
-
-Og midt i det løsslupne Uvejr var der for dem et Stille, saa de hørte hinandens Hjærteslag.
-
-Uden Ord hæved han Skatten, som hendes Øjes Lue forjætted og skænked ham paa samme Tid.
+  Med ét slog Sejlet om over deres Hoveder. Baaden krænged om.
+  En lunende hed Passat strøg over deres Kinder, men Farten minskedes, og Bølgerne klukked for Boven igen.
+  De saa' samtidig op. Hvad var det!
+  Landet var svundet bort i hele den runde Horizont. Himlen højned sig blaa, skinnende blaa, saa det tog i Øjnene. Luften var tropisk tung. Og Solen brændte bag Sejlet.
+  Og Havet laa som et grønligt Dyb uden Grænse og Grund.
+  Den varme Passat drev dem langsomt og jævnt afsted. Vandet hvisked om Baaden saa mygt og saa mat.
+  Under Sejlet saa' han langt bort. Solen havde lagt en flimrende gylden Bro frem over Havet . . .
+  Hendes hvide Kjole laa op til ham som skinnende Sne. Han vilde vende sig og se ud af hendes Blik, hvad det hele betød . . . se . . . se . . . hendes Øjne hvad Farve de havde . . . han vidste det ikke . . . havde<pb n="67" facs="072.jpg"/>aldrig lagt Mærke til det endnu . . . se . . . om de havde Himlens eller Havets Farve.
+  Men han kunde ikke dreje Hovedet. Hans Hals var som stiv.
+  Og dog sad hun dér saa tæt ved hans Side.
+  Han skimted hendes Kjole, hvid som skinnende Sne. Foran sig saa' han de sorte Noder, der dansed hen ad Papiret. Og han hørte Bølgerne klukke for Boven . . .
+  Nu straks vilde Farten stanse.
+  Og med ét fornam han Tilhørernes Aande omkring sig, og han følte deres Blik i sin Nakke, hvorledes de gjorde hans Hals stiv.
+  Om et Øjeblik vilde Baaden lægge til Land, og en Storm bryde løs. Et Uvejr af Haandklap og larmende Røster.
+  I dette Nu var hans hedeste Ønske, at de alle maatte være stumme som Fisk. Eller slumre som Torneroses fortryllede Skov.
+  Det sidste Kluk for Boven døde hen.
+  Han stansede og drog Aanden dybt. Da hørte han sit Aandedrag gentaget i samme Nu ved sin Side, og det var som hendes lette varme Aande naade hans Nakke og gjorde hans Hals fri. Thi han drejed sit Hoved.
+  Og mens Uvejret brød løs omkring dem, faldt deres Blik i hinanden.
+  Han saa' hendes Øjnes Farve: den var som det glasgrønne Havs.
+  Han følte hendes Fod hvile paa sin.
+  Og midt i det løsslupne Uvejr var der for dem et Stille, saa de hørte hinandens Hjærteslag.
+  Uden Ord hæved han Skatten, som hendes Øjes Lue forjætted og skænked ham paa samme Tid.
 
 <nonum><right>Sophus Michaëlis.</right></nonum>
 </prose>
@@ -224,27 +191,27 @@ Og jeg lukkede Øjet og lytted.
 Langsomt og blødt gled din Haand over Tasternes Række,
 blide vuggende Toner lokked Du frem,
 daarende, drømmende Toner — — —
-det lød som den sarteste Vaarvinds Sus<pb n="132" facs="137.jpg"/>mellem dunklædt Løv,
+det lød som den sarteste Vaarvinds Sus
+<pb n="132" facs="137.jpg"/>mellem dunklædt Løv,
 som det rislende Kildevælds
-koglende Mumen —
+koglende Mumlen —
 som Granskovens evigt vekslende,
 aldrig forstummende Suk. —
 
 Og Angsten og Tvivlen veg,
 men Savnet og Længselen fødtes.
-— — Da bruste Musikken
+— — Da bruste Musiken
 som Bølgernes Brus mod en klippeklædt Strand,
 som Stormvindens Leg om Bjærgenes Tinder —
 som de skummende Fossers
 buldrende Fald — — —
-
 Jeg sprang op,
 jeg knuged Dig vildt til mit Bryst
 og skreg:
 skænk mig Glemsel,
 Glemsel for mig selv,
 Glemsel for alt!
-— — —
+<nonum>— — —</nonum>
 og Favn i Favn,
 Mund mod Mund
 sank vi ned i det brusende Hav,
@@ -280,8 +247,7 @@ Du syntes sove:
 Øjets mørke Vipper
 tegned en Skygge under Laagets Rand,
 mens rolig Barmens Bølger sank og steg. — —
-— — —
-
+<nonum>— — —</nonum>
 Der stod en Rose i det høje Glas.
 paa Etagerens spinkle Blomsterhylde
 og mættet Luften med sin tunge Vellugt —
@@ -299,7 +265,7 @@ og Rummet fyldtes med en Tempelstilhed,
 der tvang hver Lyd af Livets Larm til Ro.
 
 Kun hist paa Spejlkonsollen klipped Uret
-med raske Klip isonder Tidens Traad.
+med raske Klip isønder Tidens Traad.
 
 <nonum><right>Gustav Wied.</right></nonum>
 </poetry>
@@ -343,12 +309,12 @@ kan endnu de levende Læber
 smile med haanende Trods.
 
 <pb n="146" facs="151.jpg"/>Der stod de Træer og knejste
-i Parkens endeløse Allé;
+i Parkens endeløse Allér;
 hver Poppel sit Hoved rejste
 stram som en Grenader.
 
 Sørgmodig var jeg i Sinde,
-Styrkens Marmor var smeltet til Lér.
+Styrkens Marmor var smeltet til Ler.
 Jeg mærked Evnerne svinde:
 jeg dued til Intet mer.
 
@@ -375,33 +341,40 @@ Grenene samles i Vildnis-Fletning
 over de tilgroede Gange.
 
 Mit Fodtrin i Gruset skurer.
+
 Det blegrøde Marmor — rosenskært
-som Sminken paa Pompadours Kind —<pb n="147" facs="152.jpg"/>skaller og sprækker paa Søjlernes Skafter
+som Sminken paa Pompadours Kind —
+<pb n="147" facs="152.jpg"/>skaller og sprækker paa Søjlernes Skafter
 betrukne med Edderkop-Spind.
 
 Svagt Bassinet sig furer.
+
 Glitrende Strimer som blankgraat Staal
 i Spejlets Brungrønt sig blande;
 bankende Pulsslag i Feber dirrer
 over de sovende Vande.
 
 Men Slottet sig soler deroppe.
+
 I Haven Asters i lys Karmoisin
 drikker de karrige Straaler,
 blege Hortensier bedende rækker
 mod Lyset de flade Skaaler.
 
-Dødstavse staar Egenés Toppe.
+Dødstavse staar Egenes Toppe.
+
 Et livssejgt Mod byder Døden Trods;
 det véd, at det snart er færdigt:
 »Men her er der nydt i kongelig Glans;
 det gjælder at falde værdigt«.
 
 Thi trodser hver smulden Pilaster,
+
 Thi blinker hver Gitterstangs pilspidse Od,
 skjønt falmet til Sølv fra Guld.
 »Solskinnets sidste Vin vil vi drikke,
 før sorte vi bliver som Muld,
+
 før ned vi mod Jorden os kaster«.
 
 Det falder saa tungt under Aandens Svind
@@ -410,9 +383,12 @@ den lede Benrad, der bredmundet puster
 paa Resten af Livskraft-Gløden.
 
 Men jeg vil lære af Løvet,
+
 af Høstens Blomst, af det blegnende Slot
-det store vemodige Smil,<pb n="148" facs="153.jpg"/>at blotte frimodig et løftet Bryst
+det store vemodige Smil,
+<pb n="148" facs="153.jpg"/>at blotte frimodig et løftet Bryst
 mod Dødens forgiftede Pil:
+
 Lad Muldet saa opsluge Støvet.
 
 <nonum><center>III.</center></nonum>
@@ -459,6 +435,9 @@ Nu vil jeg lære af Bækken.
     <line>Af Charles Baudelaire.</line>
     <line>Oversatte af Johannes Marer.</line>
   </subtitle>
+  <notes>
+    <note>Johannes Marers udvalg omfatter 21 af Charles Baudelaires <i>Petits poëmes en prose</i>, i <i>Œuvres complètes de Charles Baudelaire</i>, bind IV, Michel Lévy frères, Paris, 1869, s. 7–145 <a href="https://archive.org/details/petitspoemesenp00baudgoog">↬</a>.</note>
+  </notes>
   <source pages="213-237" facsimile-pages="219-243"/>
   <keywords>marer</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -466,304 +445,176 @@ Nu vil jeg lære af Bækken.
 <body>
 <prose>
 <nonum><center>Den Fremmede.</center></nonum>
-
-— Sig mig, gaadefulde Mand, hvem elsker du højest? Din Fader, din Moder, din Søster eller din Broder?
-
-— Jeg har hverken Fader eller Moder og ingen Søster og ingen Broder.
-
-— Dine Venner da?
-
-— Venner? Det er et Ord, hvis Betydning jeg aldrig har kendt.
-
-— Dit Fædreland?
-
-— Jeg ved ikke, under hvilken Breddegrad det ligger.
-
-— Skønheden da?
-
-— Jeg vilde saa gærne elske den, den store, den udødelige.
-
-— Guld da?
-
-— Jeg hader det, som du Gud.
-
-— Men hvad elsker du da, sælsomme Fremmede?
-
-— Skyerne elsker jeg . . . de drivende Skyer . . . der nede . . . de dejlige Skyer!
+  — Sig mig, gaadefulde Mand, hvem elsker du højest? Din Fader, din Moder, din Søster eller din Broder?
+  — Jeg har hverken Fader eller Moder og ingen Søster og ingen Broder.
+  — Dine Venner da?
+  — Venner? Det er et Ord, hvis Betydning jeg aldrig har kendt.
+  — Dit Fædreland?
+  — Jeg ved ikke, under hvilken Breddegrad det ligger.
+  — Skønheden da?
+  — Jeg vilde saa gærne elske den, den store, den udødelige.
+  — Guld da?
+  — Jeg hader det, som du Gud.
+  — Men hvad elsker du da, sælsomme Fremmede?
+  — Skyerne elsker jeg . . . de drivende Skyer . . . <w>der</w> nede . . . de dejlige Skyer!
 
 <pb n="214" facs="219.jpg"/><nonum><center>Maanens Velgærninger.</center></nonum>
-
-Maanen, der er Lunefuldheden selv, saa ned gennem Vinduet, medens du laa og sov i din Vugge, og den sagde: »Dette Barn synes jeg om«.
-
-Og den ilede blødt ned ad sin Skytrappe, lydløst ind gennem Ruderne. Saa bøjede den sig hen over dig med en Moders klyngende Ømhed, og den lagde sine Farver over dit Ansigt. Derfor er dine Pupiller nu grønne, og dine Kinder saa blodløst blege. Medens du stirrede paa denne natlige Gæst er dine Øjne blevne saa besynderlig store, og hun har trykket din Hals saa ømt, at du nu for stedse har Lyst til at græde.
-
-Imidlertid fyldte Maanen i sin jublende Glæde hele Værelset som en fosforagtig Atmosfære, som en lysende Gift; og alt dette levende Lys tænkte og sagde: »Evindelig skal Du ligge under for Magten af mit Kys. Du skal blive smuk, som jeg vil det. Du skal elske det, som jeg elsker, og som elsker mig: Vandet, Skyerne, Stilheden, Natten; det vidtstrakte grønlige Hav; Vandet uden Form, som antager alle Former; det Sted, hvor du ikke er; den Elsker, du aldrig skal kende; de uhyggelige Blomster; den Duft, der bringer os fra Sind og Sans; og Kattene, der krummer Ryg og spinder, naar de hører Klaverets Musik, og klager sig som en Kvinde, langtrukkent og ømt!
-
-»Og du skal blive elsket af mine Elskere, modtage Kur af mine Kurmagere. Du skal herske over de Mænd med grønne Øjne, hvem jeg har kvalt med natlige Kærtegn; over dem, der elsker Havet, det vidtstrakte, oprørske, grønlige Hav; Vandet uden Form, som antager alle Former; det Sted, hvor de ikke er; den Kvinde, som de ikke kender; de skæbnesvangre Blomster, hvis Vellugt minder om Røgelsen i Kar, svungne for en ukendt Gud; den Duft, som sløver Viljen; og de vellystsyge Rovdyr, Billeder paa den grumme Drift«.
-
-Og derfor, du stygge, kære, forkælede Barn, ligger<pb n="215" facs="220.jpg"/>jeg nu her for dine Fødder og søger i dig et Genskin af alle de Maanesyges forfærdelige Guddom, forudsigende Fadder og forgiftende Amme.
+  Maanen, der er Lunefuldheden selv, saa ned gennem Vinduet, medens du laa og sov i din Vugge, og den sagde: »Dette Barn synes jeg om«.
+  Og den ilede blødt ned ad sin Skytrappe, lydløst ind gennem Ruderne. Saa bøjede den sig hen over dig med en Moders klyngende Ømhed, og den lagde sine Farver over dit Ansigt. Derfor er dine Pupiller nu grønne, og dine Kinder saa blodløst blege. Medens du stirrede paa denne natlige Gæst er dine Øjne blevne saa besynderlig store, og hun har trykket din Hals saa ømt, at du nu for stedse har Lyst til at græde.
+  Imidlertid fyldte Maanen i sin jublende Glæde hele Værelset som en fosforagtig Atmosfære, som en lysende Gift; og alt dette levende Lys tænkte og sagde: »Evindelig skal Du ligge under for Magten af mit Kys. Du skal blive smuk, som <w>jeg</w> vil det. Du skal elske det, som <w>jeg</w> elsker, og som elsker <w>mig</w>: Vandet, Skyerne, Stilheden, Natten; det vidtstrakte grønlige Hav; Vandet uden Form, som antager alle Former; det Sted, hvor du ikke er; den Elsker, du aldrig skal kende; de uhyggelige Blomster; den Duft, der bringer os fra Sind og Sans; og Kattene, der krummer Ryg og spinder, naar de hører Klaverets Musik, og klager sig som en Kvinde, langtrukkent og ømt!
+  »Og du skal blive elsket af mine Elskere, modtage Kur af mine Kurmagere. Du skal herske over de Mænd med grønne Øjne, hvem jeg har kvalt med natlige Kærtegn; over dem, der elsker Havet, det vidtstrakte, oprørske, grønlige Hav; Vandet uden Form, som antager alle Former; det Sted, hvor de ikke er; den Kvinde, som de ikke kender; de skæbnesvangre Blomster, hvis Vellugt minder om Røgelsen i Kar, svungne for en ukendt Gud; den Duft, som sløver Viljen; og de vellystsyge Rovdyr, Billeder paa den grumme Drift«.
+  Og derfor, du stygge, kære, forkælede Barn, ligger<pb n="215" facs="220.jpg"/>jeg nu her for dine Fødder og søger i dig et Genskin af alle de <w>Maanesyges</w> forfærdelige Guddom, forudsigende Fadder og forgiftende Amme.
 
 <nonum><center>Hunden og Flaconen.</center></nonum>
-
-— Du smukke Hund, du rare Hund, du kære Vovvov, kom hen til mig, saa skal du bare lugte en dejlig Parfume, som jeg har købt hos den bedste Parfumehandler i Byen.
-
-Og Hunden logrer med Halen — hvad der vel hos disse stakkels Væsener svarer til vor Latter og vort Smil — og den nærmer sig og sætter nysgerrigt sin fugtige Snude paa Flaconen, som jeg imidlertid har taget Proppen af; men pludselig springer den forfærdet tilbage og gøer ligesom bebrejdende ad mig.
-
-— Aa, din elendige Hund! dersom jeg havde givet dig en Pakke med Uhumskheder, saa vilde du med Velbehag have lugtet til den, ja, maaske vilde du have slugt den. I den Henseende ligner du, mit sørgelige Livs foragtelige Ledsager, Publikum, hvem man aldrig bør byde fine Parfumer, der ophidser det, men omhyggelig valgte Smudsigheder!
+  — Du smukke Hund, du rare Hund, du kære Vovvov, kom hen til mig, saa skal du bare lugte en dejlig Parfume, som jeg har købt hos den bedste Parfumehandler i Byen.
+  Og Hunden logrer med Halen — hvad der vel hos disse stakkels Væsener svarer til vor Latter og vort Smil — og den nærmer sig og sætter nysgerrigt sin fugtige Snude paa Flaconen, som jeg imidlertid har taget Proppen af; men pludselig springer den forfærdet tilbage og gøer ligesom bebrejdende ad mig.
+  — Aa, din elendige Hund! dersom jeg havde givet dig en Pakke med Uhumskheder, saa vilde du med Velbehag have lugtet til den, ja, maaske vilde du have slugt den. I den Henseende ligner du, mit sørgelige Livs foragtelige Ledsager, Publikum, hvem man aldrig bør byde fine Parfumer, der ophidser det, men omhyggelig valgte Smudsigheder!
 
 <nonum><center>Paa Kirkegaarden.</center></nonum>
-
-— Beværtning lige overfor Kirkegaarden. — »Det var da et besynderligt Skilt«, sagde han, »men det er ganske godt til at blive tørstig af! Den Vært forstaar sikkert at skatte Horats og de Digtere, der var Epikurs Elever. Han har maaske studeret de gamle, raffinerede Ægyptere, for de syntes jo ikke, at et Gilde var rigtigt, som det skulde være, naar der ikke var et Skelet i Stuen eller et andet Sindbillede paa det korte Menneskeliv«.
-
-Og han traadte ind, drak et Glas Øl, medens han saa ud over Gravene og langsomt røg en Cigar. Saa fik han Lyst til at gaa ned paa Kirkegaarden, hvis Græs<pb n="216" facs="221.jpg"/>var saa højt og saa indbydende, og hvor Solen skinnede saa velsignet.
-
-Ja, Lyset og Varmen var virkelig næsten ikke til at holde ud, og man skulde have troet, at Solen havde faaet sig en Rus og laa og boltrede sig, saa lang den var, paa et Tæppe af prægtige Blomster, velnærede og fede af en Jord, som Døden gødede: — En Summen af Liv fyldte Luften — Summen af Naturens uendelig smaa Existenser — med regelmæssige Mellemrum afbrudt af Bøsseknald fra en Skydebane ved Siden af; og Skuddene lød som Knald af Champagnepropper i en dæmpet summende Symfoni.
-
-Og medens Solen brændte hans Pande og den berusende Vellugt fra Dødens Have opfyldte Luften, hørte han en Stemme hviske under den Grav, hvorpaa han havde sat sig, og Stemmen sagde: »Forbandet være Eders Skiver og Bøsser, I støjende Mennesker, som bekymrer Jer saa lidt om de Døde og deres salige Hvile! Forbandet være Eders Ærgjerrighed, forbandet være Eders Beregninger, I utaalmodige Dødelige, der studerer Kunsten at dræbe tæt ved Dødens Allerhelligste! Naar I blot vidste, hvor Prisen er let at vinde, hvor Maalet er let at naa, og hvor alt er tomt, undtagen Døden, saa vilde I ikke anstrænge Eder saa meget, I travle Levende, og I vilde ikke saa ofte forstyrre os i vor Søvn, os, som allerede længe har fundet Hvile i »Maalet«, i det afskyelige Livs eneste, sande Maal!«
+  — <w>Beværtning lige overfor Kirkegaarden.</w> — »Det var da et besynderligt Skilt«, sagde han, »men det er ganske godt til at blive tørstig af! Den Vært forstaar sikkert at skatte Horats og de Digtere, der var Epikurs Elever. Han har maaske studeret de gamle, raffinerede Ægyptere, for de syntes jo ikke, at et Gilde var rigtigt, som det skulde være, naar der ikke var et Skelet i Stuen eller et andet Sindbillede paa det korte Menneskeliv«.
+  Og han traadte ind, drak et Glas Øl, medens han saa ud over Gravene og langsomt røg en Cigar. Saa fik han Lyst til at gaa ned paa Kirkegaarden, hvis Græs<pb n="216" facs="221.jpg"/>var saa højt og saa indbydende, og hvor Solen skinnede saa velsignet.
+  Ja, Lyset og Varmen var virkelig næsten ikke til at holde ud, og man skulde have troet, at Solen havde faaet sig en Rus og laa og boltrede sig, saa lang den var, paa et Tæppe af prægtige Blomster, velnærede og fede af en Jord, som Døden gødede. En Summen af Liv fyldte Luften — Summen af Naturens uendelig smaa Existenser — med regelmæssige Mellemrum afbrudt af Bøsseknald fra en Skydebane ved Siden af; og Skuddene lød som Knald af Champagnepropper i en dæmpet summende Symfoni.
+  Og medens Solen brændte hans Pande og den berusende Vellugt fra Dødens Have opfyldte Luften, hørte han en Stemme hviske under den Grav, hvorpaa han havde sat sig, og Stemmen sagde: »Forbandet være Eders Skiver og Bøsser, I støjende Mennesker, som bekymrer Jer saa lidt om de Døde og deres salige Hvile! Forbandet være Eders Ærgjerrighed, forbandet være Eders Beregninger, I utaalmodige Dødelige, der studerer Kunsten at dræbe saa nær ved Dødens Allerhelligste! Naar I blot vidste, hvor Prisen er let at vinde, hvor Maalet er let at naa, og hvor alt er tomt, undtagen Døden, saa vilde I ikke anstrænge Eder saa meget, I travle Levende, og I vilde ikke saa ofte forstyrre os i vor Søvn, os, som allerede længe har fundet Hvile i »Maalet«, i det afskyelige Livs eneste, sande Maal!«
 
 <nonum><center>Kunstnerens Confiteor.</center></nonum>
-
-Hvor Efteraarsaftenerne er gribende skønne! Saa skønne, at de volder Smerte! Thi der er vellystfulde Stemninger, hvis Vaghed kun forhøjer deres Styrke; og ingen Dolk gennemborer mer sviende vort Legeme, end Følelsen af det uendelige vor Sjæl.
-
-Vellyst at drukne sit Blik i Havets og Himlens Umaalelighed! Alt, Ensomhed, Stilhed, Azurens urørlige<pb n="217" facs="222.jpg"/>Kyskhed! en lille Sky, der dirrer i Horisonten, og som, ensom og lille, ligner min hjælpeløse Tilværelse, Brændingens monotone Melodi, alt tænker som jeg, eller jeg som det (thi i Drømmenes store Hav taber Jeg'et sig hastigt!); alt det skaber Tanker, men det er Musik og Billeder, og der kendes ikke til Omsvøb, Syllogismer og Deduktioner.
-
-Og alligevel bliver disse Tanker, hvad enten de fødes af mig eller tvinger sig frem af de Ting, der omgiver mig, snart alt for overvældende. Nydelsens Overmaal skaber Ubehag, ja fysisk Liden. Mine spændte Nervers Strenge giver kun skrigende og smertefulde Lyd.
-
-Nu stivner min Sjæl overfor Himlens Dyb, og dens Klarhed bringer mig til Fortvivlelse. Havets Ufølsomhed, Naturens Et og det Samme oprører mig. Aa! skal man da evindelig lide eller flygte for det skønne? Natur, ubarmhjærtige Tryllerske, du altid sejrrige, lad mig i Ro! Hør op at friste min Attraa og min ubændige Drift! At forske det skønne er en Tvekamp, hvor Kunstneren skriger af Rædsel, før han falder besejret.
+  Hvor Efteraarsaftenerne er gribende skønne! Saa skønne, at de volder Smerte! Thi der er vellystfulde Stemninger, hvis Vaghed kun forhøjer deres Styrke; og ingen Dolk gennemborer mer sviende vort Legeme, end Følelsen af det uendelige vor Sjæl.
+  Vellyst at drukne sit Blik i Havets og Himlens Umaalelighed! Alt, Ensomhed, Stilhed, Azurens urørlige<pb n="217" facs="222.jpg"/>Kyskhed! en lille Sky, der dirrer i Horisonten, og som, ensom og lille, ligner min hjælpeløse Tilværelse, Brændingens monotone Melodi, alt tænker som jeg, eller jeg som det (thi i Drømmenes store Hav taber Jeg'et sig hastigt!); alt det skaber Tanker, men det er Musik og Billeder, og der kendes ikke til Omsvøb, Syllogismer og Deduktioner.
+  Og alligevel bliver disse Tanker, hvad enten de fødes af mig eller tvinger sig frem af de Ting, der omgiver mig, snart alt for overvældende. Nydelsens Overmaal skaber Ubehag, ja fysisk Liden. Mine spændte Nervers Strenge giver kun skrigende og smertefulde Lyd.
+  Nu stivner min Sjæl overfor Himlens Dyb, og dens Klarhed bringer mig til Fortvivlelse. Havets Ufølsomhed, Naturens Et og det Samme oprører mig . . . Aa! skal man da evindelig lide eller flygte for det skønne? Natur, ubarmhjærtige Tryllerske, du altid sejrrige, lad mig i Ro! Hør op at friste min Attraa og min ubændige Drift! At forske det skønne er en Tvekamp, hvor Kunstneren skriger af Rædsel, før han falder besejret.
 
 <nonum><center>Klokken et om Morgenen.</center></nonum>
-
-Endelig er jeg da alene! Man hører endnu kun et Par forsinkede og udslukte Vognes Rullen. I nogle Timer kan vi nyde Stilheden, selv om vi ikke finder Hvile. Endelig er Menneskehedens tyranniske Aasyn forsvundet, og jeg skal nu kun lide mine egne Lidelser.
-
-Endelig kan jeg da faa Lov til at komme til Kræfter igen i dette Bad af Mørke! Først maa Nøglen i Døren drejes to Gange om. Det er mig, som vil det forøge min Ensomhed og gøre de Barrikader stærkere, der i Øjeblikket skiller mig fra Verdenen.
-
-Afskyelige Liv! Afskyelige By! Lad os gøre Dagens Regnskab op: jeg har talt med flere Literater — en af dem spurgte mig, om man kunde komme over Land til Rusland (han tænkte sig vel, at Rusland var<pb n="218" facs="223.jpg"/>en Ø); jeg har disputeret højmodigt med Redaktøren af et Tidsskrift, som til enhver af mine Indvendinger svarede: »Alle hæderlige Mænd staar paa vor Side«, hvoraf følger, at alle andre Blade redigeres af Slyngler; jeg har hilst paa en Snes Personer, hvoraf jeg ikke kender de femten; jeg har vekslet Haandtryk med lige saa mange uden engang at have været saa forsigtig at tage et Par Handsker paa; jeg har, for at fordrive Tiden medens det regnede, været oppe hos en Badutspringerske, der bad mig om at tegne hende et Venuskostume; jeg har været henne at sledske for en Theaterdirektør, som tog Afsked med mig med de Ord: »De gjorde dog maaske bedst i at henvende Dem til Z....; han er den tungnemmeste, den dummeste og den berømteste af de Forfattere, der arbejder for mig; sammen med ham kan De maaske drive det til noget. Søg ham op, og saa kan vi jo senere tales ved igen«; jeg har (Gud skal vide hvorfor?) rost mig af forskellige Nederdrægtigheder, som jeg aldrig har begaaet, og har fejgt nægtet nogle andre Misgerninger, som jeg med Glæde har gjort mig skyldig i, som f. Ex. Skryderi og Krænkelse af den Ærbødighed, man skylder Menneskeheden; jeg har sagt nej til at gøre en Ven en ganske lille Tjeneste, og endelig har jeg til syvende og sidst skrevet en rigtig Kæltring en Anbefaling; uh! er det ikke net til at slutte af med?
-
-Utilfreds med mig selv og med alle, vilde jeg gærne samle mig og stramme mig moralsk op i Nattens Stilhed og Ensomhed. I Sjæle af de Væsener, som jeg har elsket, I Sjæle af dem, som jeg har besunget, styrk mig, hold mig oppe og fjærn mig fra Løgnen og Verdens fordærvelige Indflydelse! Og du, Herre min Gud! tilstaa mig i din Naade at skrive nogle skønne Vers, der kan overbevise mig selv om, at jeg ikke er den laveste menneskelige Skabning, og at jeg ikke er ringere end alle de, som jeg foragter.
+  Endelig er jeg da alene! Man hører endnu kun et Par forsinkede og udslukte Vognes Rullen. I nogle Timer kan vi nyde Stilheden, selv om vi ikke finder Hvile. Endelig er Menneskehedens tyranniske Aasyn forsvundet, og jeg skal nu kun lide mine egne Lidelser.
+  Endelig kan jeg da faa Lov til at komme til Kræfter igen i dette Bad af Mørke! Først maa Nøglen i Døren drejes to Gange om. Det er mig, som vil det forøge min Ensomhed og gøre de Barrikader stærkere, der i Øjeblikket skiller mig fra Verdenen.
+  Afskyelige Liv! Afskyelige By! Lad os gøre Dagens Regnskab op: jeg har talt med flere Literater — en af dem spurgte mig, om man kunde komme over Land til Rusland (han tænkte sig vel, at Rusland var<pb n="218" facs="223.jpg"/>en Ø); jeg har disputeret højmodigt med Redaktøren af et Tidsskrift, som til enhver af mine Indvendinger svarede: »Alle hæderlige Mænd staar paa vor Side«, hvoraf følger, at alle andre Blade redigeres af Slyngler; jeg har hilst paa en Snes Personer, hvoraf jeg ikke kender de femten; jeg har vekslet Haandtryk med lige saa mange uden engang at have været saa forsigtig at tage et Par Handsker paa; jeg har, for at fordrive Tiden medens det regnede, været oppe hos en Badutspringerske, der bad mig om at tegne hende et Venuskostume; jeg har været henne at sledske for en Theaterdirektør, som tog Afsked med mig med de Ord: »De gjorde dog maaske bedst i at henvende Dem til Z . . . .; han er den tungnemmeste, den dummeste og den berømteste af de Forfattere, der arbejder for mig; sammen med ham kan De maaske drive det til noget. Søg ham op, og saa kan vi jo senere tales ved igen«; jeg har (Gud skal vide hvorfor?) rost mig af forskellige Nederdrægtigheder, som jeg aldrig har begaaet, og har fejgt nægtet nogle andre Misgerninger, som jeg med Glæde har gjort mig skyldig i, som f. Ex. Skryderi og Krænkelse af den Ærbødighed, man skylder Menneskeheden; jeg har sagt nej til at gøre en Ven en ganske lille Tjeneste, og endelig har jeg til syvende og sidst skrevet en rigtig Kæltring en Anbefaling; uh! er det ikke net til at slutte af med?
+  Utilfreds med mig selv og med alle, vilde jeg gærne samle mig og stramme mig moralsk op i Nattens Stilhed og Ensomhed. I Sjæle af de Væsener, som jeg har elsket, I Sjæle af dem, som jeg har besunget, styrk mig, hold mig oppe og fjærn mig fra Løgnen og Verdens fordærvelige Indflydelse! Og du, Herre min Gud! tilstaa mig i din Naade at skrive nogle skønne Vers, der kan overbevise mig selv om, at jeg ikke er den laveste menneskelige Skabning, og at jeg ikke er ringere end alle de, som jeg foragter.
 
 <pb n="219" facs="224.jpg"/><nonum><center>En Verden i dine Lokker.</center></nonum>
-
-Lad mig længe, længe indaande Duften af dine Lokker, begrave mit Ansigt deri, som den tørstige bøjer sig ned mod Kildens Vand, og lad mig brede dem ud med min Haand som et duftende Klæde, for at ryste Minderne ud i Luften.
-
-Naar du blot vidste, alt hvad jeg ser! alt hvad jeg føler! alt hvad jeg hører i dine Lokker! Min Sjæl glider hen ad Duftens Bølger som andres Sjæle ad Musikens Strøm.
-
-Dine Lokker er en Drøm: jeg ser Master og Sejl, store Have, hvis Vande bære mig til herlige Egne, hvor Rummet er dybere og mere blaat, og Atmosfæren mættet med Duft af Frugter, Blade og Dunsten fra friske menneskelige Legemer.
-
-I dine Lokkers Ocean skimter jeg en Havn, hvis Luft er fuld af melankolske Sange, og hvor der er Mylr af muskelstærke Mænd af alle Nationer og Skibe af alle Former, tegnende deres fine indviklede Takkelage mod den vidtstrakte Himmel, hvor den evindelige Varme hersker.
-
-Kærtegnet af dine Lokker mindes jeg atter lange Timers Hensmægten paa Divanen i et smukt Fartøjs Kahyt, vugget af Havnens umærkelige Bølgegang mellem fyldte Blomsterkummer og Østerlands kvægende Kølere.
-
-Hidset af dine Lokkers Glød indaander jeg Duft af Tobak blandet med Opium og Sukker; i dine Lokkers Nat ser jeg Tropernes Himmel i en straalende Uendelighed; i dine Lokkers Strøm beruser jeg mig i Duft, sammensat af Tjære, Moskus og Kokosolie.
-
-Lad mig længe bide i dine tunge sorte Fletninger; med dine krusede, smidige Lokker mellem mine Læber smelter jeg hen i Erindren.
+  Lad mig længe, længe indaande Duften af dine Lokker, begrave mit Ansigt deri, som den tørstige bøjer sig ned mod Kildens Vand, og lad mig brede dem ud med min Haand som et duftende Klæde, for at ryste Minderne ud i Luften.
+  Naar du blot vidste, alt hvad jeg ser! alt hvad jeg føler! alt hvad jeg hører i dine Lokker! Min Sjæl glider hen ad Duftens Bølger som andres Sjæle ad Musikens Strøm.
+  Dine Lokker er en Drøm: jeg ser Master og Sejl, store Have, hvis Vande bære mig til herlige Egne, hvor Rummet er dybere og mere blaat, og Atmosfæren mættet med Duft af Frugter, Blade og Dunsten fra friske menneskelige Legemer.
+  I dine Lokkers Ocean skimter jeg en Havn, hvis Luft er fuld af melankolske Sange, og hvor der er Mylr af muskelstærke Mænd af alle Nationer og Skibe af alle Former, tegnende deres fine indviklede Takkelage mod den vidtstrakte Himmel, hvor den evindelige Varme hersker.
+  Kærtegnet af dine Lokker mindes jeg atter lange Timers Hensmægten paa Divanen i et smukt Fartøjs Kahyt, vugget af Havnens umærkelige Bølgegang mellem fyldte Blomsterkummer og Østerlands kvægende Kølere.
+  Hidset af dine Lokkers Glød indaander jeg Duft af Tobak blandet med Opium og Sukker; i dine Lokkers Nat ser jeg Tropernes Himmel i en straalende Uendelighed; i dine Lokkers Strøm beruser jeg mig i Duft, sammensat af Tjære, Moskus og Kokosolie.
+  Lad mig længe bide i dine tunge sorte Fletninger; med dine krusede, smidige Lokker mellem mine Læber smelter jeg hen i Erindren.
 
 <nonum><center>Slaa de Fattige ned!</center></nonum>
-
-I fjorten Dage havde jeg ikke været udenfor en<pb n="220" facs="225.jpg"/>Dør, jeg havde begravet mig i Bøger; der dengang (for sexten, sytten Aar siden) var paa Moden, jeg mener de Bøger, der handlede om Kunsten at gøre alle Mennesker lykkelige, vise og rige i Løbet af fire og tyve Timer. Jeg havde fordøjet — det vil sige: slugt — alle disse Produkter af alle disse Spekulanter i det almene Velfærd — baade de, der raader alle Fattige til at lade sig trællebinde og de, som bilder dem ind, at de alle ere detroniserede Konger. — Man vil da ikke finde det besynderligt, at jeg var i en Tilstand, der grænsede til Svimmelhed eller Idiotisme.
-
-Men en Gang imellem var det forekommet mig, at der, paa Bunden af min Hjærnekiste, laa skjult en Spire til en Ide, som stod langt over alle de pjankede Formler, hvis Ordbog jeg nu havde gennemløbet. Men det var kun en Ide til en Ide, noget uendeligt ubestemt.
-
-Og jeg gik forfærdelig tørstig ud. Thi faar man rigtig Smag for dærlig Lekture, afføder denne en i Forhold dertil staaende Trang til frisk Luft og Forfriskninger.
-
-Lige da jeg skulde til at gaa ind i et Værtshus, rakte en Tigger sin Hat ud imod mig med et af disse uforglemmelige Blik, som vilde styrte Troner i Støvet, dersom Sjælen bevægede Materien, og dersom en Magnetisørs Blik fik Druer til at modnes.
-
-Samtidig hørte jeg en Stemme hviske mig noget i Øret, en Stemme, som jeg godt kjendte; det var min gode Engels eller gode Dæmons, som følger mig overalt. Hvorfor skulde jeg ikke have min gode Engel, naar Sokrates havde sin gode Dæmon?
-
-Men der er den Forskel paa Sokrates' Dæmon og min, at Sokrates' kun aabenbarede sig for ham for at forhindre, underrette og forbyde, medens min er saa venlig at raade, overbevise og give Indskydelser. Den stakkels Sokrates havde kun en forbydende Dæmon;<pb n="221" facs="226.jpg"/>min er en stor Bekræfter, min er en Handlingens, en Kampens Dæmon.
-
-Dens Stemme tilhviskede mig: »Kun den er en andens Lige, som beviser det, og kun den er værdig til Friheden, som ved at erhverve sig den«.
-
-Strax sprang jeg løs paa min Tigger. Jeg plantede min ene Næve i hans Øje, saa det i et Sekund svulmede op og blev ganske kuglerundt. Jeg brækkede en af mine Negle ved at støde to af hans Tænder ud, og da jeg er spinkelt bygget og aldrig har øvet mig videre i Boxning, og derfor ikke følte mig stærk nok til hurtigt at dræbe den gamle Mand, tog jeg ham med den ene Haand i Frakkekraven, og med den anden greb jeg ham i Struben, og gav mig til at slaa hans Hoved voldsomt imod en Mur. Jeg maa dog tilstaa, at jeg i Forvejen med et Øjekast havde overset Terrænet og var kommet til det Resultat, at jeg i dette øde Kvarter i nogen Tid var udenfor Politiets Rækkevidde.
-
-Derpaa kastede jeg den gamle tredsindstyveaarige Mand til Jorden, og efterat have sparket ham saaledes i Ryggen, saa det var mer end nok til at knuse hans Skulderblade, greb jeg en vældig Gren, som laa paa Gaden, og gennembankede ham ligesaa udholdende dermed, som en Kokkepige, der vil gøre en Bøfsteg mør.
-
-Pludselig — o Mirakel! og hvilken Glæde for en Filosof, naar hans fortræffelige Teori bekræftes — pludselig saa jeg dette gamle Kadaver vende sig om og rejse sig op med en Energi, som jeg aldrig havde tiltænkt en saa lemlæstet Tingest, og med et hadefuldt Blik, der spaaede godt, kastede den affældige Stodder sig over mig, gav mig to blaa Øjne, slog fire Tænder ind paa mig og gennempryglede mig med den samme Gren. — Ved min energiske Kurmetode havde jeg vakt hans Selvbevidsthed til Live igen.
-
-Derpaa gjorde jeg en Masse Tegn til ham for at gøre ham forstaaelig, at jeg betragtede Diskussionen som<pb n="222" facs="227.jpg"/>afsluttet; jeg rejste mig op og sagde til ham med en Stoikers Tilfredshed: »De er nu min Ligemand! vis mig den Ære at dele min Pung med mig; og, dersom De er en virkelig Filantrop, saa husk paa at docere for alle Deres Kollegaer, naar de beder Dem om Almisse, den Teori, som jeg har havt den Sorg at forsøge første Gang paa Deres Ryg«.
-
-Han svor paa, at han havde forstaaet min Teori, og at han skulde følge mine Raad.
+  I fjorten Dage havde jeg ikke været udenfor en<pb n="220" facs="225.jpg"/>Dør, jeg havde begravet mig i Bøger, der dengang (for sexten, sytten Aar siden) var paa Moden, jeg mener de Bøger, der handlede om Kunsten at gøre alle Mennesker lykkelige, vise og rige i Løbet af fire og tyve Timer. Jeg havde fordøjet — det vil sige: slugt — alle disse Produkter af alle disse Spekulanter i det almene Velfærd — baade de, der raader alle Fattige til at lade sig trællebinde og de, som bilder dem ind, at de alle ere detroniserede Konger. — Man vil da ikke finde det besynderligt, at jeg var i en Tilstand, der grænsede til Svimmelhed eller Idiotisme.
+  Men en Gang imellem var det forekommet mig, at der, paa Bunden af min Hjærnekiste, laa skjult en Spire til en Ide, som stod langt over alle de pjankede Formler, hvis Ordbog jeg nu havde gennemløbet. Men det var kun en Ide til en Ide, noget uendeligt ubestemt.
+  Og jeg gik forfærdelig tørstig ud. Thi faar man rigtig Smag for daarlig Lekture, afføder denne en i Forhold dertil staaende Trang til frisk Luft og Forfriskninger.
+  Lige da jeg skulde til at gaa ind i et Værtshus, rakte en Tigger sin Hat ud imod mig med et af disse uforglemmelige Blik, som vilde styrte Troner i Støvet, dersom Sjælen bevægede Materien, og dersom en Magnetisørs Blik fik Druer til at modnes.
+  Samtidig hørte jeg en Stemme hviske mig noget i Øret, en Stemme, som jeg godt kjendte; det var min gode Engels eller gode Dæmons, som følger mig overalt. Hvorfor skulde jeg ikke have min gode Engel, naar Sokrates havde sin gode Dæmon?
+  Men der er den Forskel paa Sokrates' Dæmon og min, at Sokrates' kun aabenbarede sig for ham for at forhindre, underrette og forbyde, medens min er saa venlig at raade, overbevise og give Indskydelser. Den stakkels Sokrates havde kun en forbydende Dæmon;<pb n="221" facs="226.jpg"/>min er en stor Bekræfter, min er en Handlingens, en Kampens Dæmon.
+  Dens Stemme tilhviskede mig: »Kun den er en andens Lige, som beviser det, og kun den er værdig til Friheden, som ved at erhverve sig den«.
+  Strax sprang jeg løs paa min Tigger. Jeg plantede min ene Næve i hans Øje, saa det i et Sekund svulmede op og blev ganske kuglerundt. Jeg brækkede en af mine Negle ved at støde to af hans Tænder ud, og da jeg er spinkelt bygget og aldrig har øvet mig videre i Boxning, og derfor ikke følte mig stærk nok til hurtigt at dræbe den gamle Mand, tog jeg ham med den ene Haand i Frakkekraven, og med den anden greb jeg ham i Struben, og gav mig til at slaa hans Hoved voldsomt imod en Mur. Jeg maa dog tilstaa, at jeg i Forvejen med et Øjekast havde overset Terrænet og var kommet til det Resultat, at jeg i dette øde Kvarter i nogen Tid var udenfor Politiets Rækkevidde.
+  Derpaa kastede jeg den gamle tredsindstyveaarige Mand til Jorden, og efterat have sparket ham saaledes i Ryggen, saa det var mer end nok til at knuse hans Skulderblade, greb jeg en vældig Gren, som laa paa Gaden, og gennembankede ham ligesaa udholdende dermed, som en Kokkepige, der vil gøre en Bøfsteg mør.
+  Pludselig — o Mirakel! og hvilken Glæde for en Filosof, naar hans fortræffelige Teori bekræftes — pludselig saa jeg dette gamle Kadaver vende sig om og rejse sig op med en Energi, som jeg aldrig havde tiltænkt en saa lemlæstet Tingest, og med et hadefuldt Blik, der spaaede godt, kastede den affældige Stodder sig over mig, gav mig to blaa Øjne, slog fire Tænder ind paa mig og gennempryglede mig med den samme Gren. — Ved min energiske Kurmetode havde jeg vakt hans Selvbevidsthed til Live igen.
+  Derpaa gjorde jeg en Masse Tegn til ham for at gøre ham forstaaelig, at jeg betragtede Diskussionen som<pb n="222" facs="227.jpg"/>afsluttet; jeg rejste mig op og sagde til ham med en Stoikers Tilfredshed: »<w>De er nu min Ligemand!</w> vis mig den Ære at dele min Pung med mig; og, dersom De er en virkelig Filantrop, saa husk paa at docere for alle Deres Kollegaer, naar de beder Dem om Almisse, den Teori, som jeg har havt den <w>Sorg</w> at forsøge første Gang paa Deres Ryg«.
+  Han svor paa, at han havde forstaaet min Teori, og at han skulde følge mine Raad.
 
 <nonum><center>Den galante Skytte.</center></nonum>
-
-Da Vognen kørte gennem Boulogneskoven, lod han den holde foran en Skydeindretning og sagde, at han vilde skyde et Par Gange, for at slaa Tiden ihjel. Man tager sig jo i Reglen aldrig andet for, end at slaa det Uhyre ihjel, og er det ikke ogsaa saa rimeligt? — Og galant bød han sin kære, sin dejlige, sin afskyelige Hustru Haanden, denne mystiske Kvinde, hvem han har saa meget at takke for, saa mange Nydelser, saa mange Sorger og maaske ogsaa en stor Del af sit Geni.
-
-Flere Kugler forfejlede Maalet; en af dem gik endogsaa op i Loftet; men da den skønne Skabning var nærved at dø af Latter over sin Mands Ubehændighed, vendte han sig heftigt om imod hende og sagde:
-
-— Kan du se den Dukke der til højre, den stikker Næsen i Vejret og ser saa vigtig ud. Kære Ven, nu tænker jeg mig, at det er dig!
-
-Han sigtede og trykkede af, og Dukken havde ikke noget Hoved mere.
-
-Saa bukkede han for sin kære, sin dejlige, sin afskyelige Hustru, sin uundgaaelige og ubarmhjærtige Muse, og idet han ærbødigt kyssede hende paa Haanden, sagde han:
-
-— Kære Ven, dig alene kan jeg takke for, at jeg ramte!
+  Da Vognen kørte gennem Boulogneskoven, lod han den holde foran en Skydeindretning og sagde, at han vilde skyde et Par Gange, for at slaa <w>Tiden ihjel</w>. Man tager sig jo i Reglen aldrig andet for, end at slaa det Uhyre ihjel, og er det ikke ogsaa saa rimeligt? — Og galant bød han sin kære, sin dejlige, sin afskyelige Hustru Haanden, denne mystiske Kvinde, hvem han har saa meget at takke for, saa mange Nydelser, saa mange Sorger og maaske ogsaa en stor Del af sit Geni.
+  Flere Kugler forfejlede Maalet; en af dem gik endogsaa op i Loftet; men da den skønne Skabning var nærved at dø af Latter over sin Mands Ubehændighed, vendte han sig heftigt om imod hende og sagde:
+  — Kan du se den Dukke der til højre, den stikker Næsen i Vejret og ser saa vigtig ud. Kære Ven, <w>nu tænker jeg mig, at det er dig!</w>
+  Han sigtede og trykkede af, og Dukken havde ikke noget Hoved mere.
+  Saa bukkede han for sin kære, sin dejlige, sin afskyelige Hustru, sin uundgaaelige og ubarmhjærtige Muse, og idet han ærbødigt kyssede hende paa Haanden, sagde han:
+  — Kære Ven, dig alene kan jeg takke for, at jeg ramte!
 
 <pb n="223" facs="228.jpg"/><nonum><center>Berus Jer!</center></nonum>
-
-Berus Jer altid. Derpaa kommer det an, paa det alene. For ikke at føle Tidens frygtelige og blytunge Byrde, der knuser Eders Skuldre og trykker Eder til Jorden, maa I strax, uopholdelig beruse Jer.
-
-Men hvori? I Vin, i Poesi, i Dyd, i hvad I vil. Men berus Jer.
-
-Og naar I saa en Gang vaagner paa et Palads' Trapper, paa en Grøftekants grønne Græs, i Eders Stues døde Stilhed, og Rusen allerede er minsket eller helt forsvunden, spørg saa Vinden, Bølgen, Stjærnen, Fuglen, Uhret, alt, det der flygter, alt, det der klager, alt, hvad der lever, alt, hvad der synger, alt, hvad der taler — spørg hvilken Time paa Døgnet det er: og Vinden, Bølgen, Stjærnen, Fuglen og Uhret, alle ville svare: »Det er Berusningens Time! Berus Jer, for ikke at blive Slaver af den tyranniske Tid; berus Jer strax! I Vin, i Poesi, i Dyd, i hvad I vil!«
+  Berus Jer altid. Derpaa kommer det an, paa det alene. For ikke at føle Tidens frygtelige og blytunge Byrde, der knuser Eders Skuldre og trykker Eder til Jorden, maa I strax, uopholdelig beruse Jer.
+  Men hvori? I Vin, i Poesi, i Dyd, i hvad I vil. Men berus Jer.
+  Og naar I saa en Gang vaagner paa et Palads' Trapper, paa en Grøftekants grønne Græs, i Eders Stues døde Stilhed, og Rusen allerede er minsket eller helt forsvunden, spørg saa Vinden, Bølgen, Stjærnen, Fuglen, Uhret, alt, det der flygter, alt, det der klager, alt, hvad der lever, alt, hvad der synger, alt, hvad der taler — spørg hvilken Time paa Døgnet det er: og Vinden, Bølgen, Stjærnen, Fuglen og Uhret, alle ville svare: »Det er Berusningens Time! Berus Jer, for ikke at blive Slaver af den tyranniske Tid; berus Jer strax! I Vin, i Poesi, i Dyd, i hvad I vil!«
 
 <nonum><center>Gid jeg kunde male!</center></nonum>
+  Maaske er det Menneske ulykkeligt, hvem Ønsket sønderslider, Kunstneren er det ikke!
+  Jeg brænder efter at male denne Kvinde, som jeg saa sjældent saa, og som forsvandt saa hurtigt, ligesom et skønt Lys, der glider bort bag den Rejsende i Natten Aa — hvor er det længe siden det svandt!
+  Hun er skøn, ja, mer end skøn; hun er overvældende. Mørk er hun: og alt, hvad hun i Sjælen kalder til Live, har Nattens Mørke og Nattens Dyb. I hendes Øjnes Grotter funkler det svagt og hemmelighedsfuldt dybt nede, og hendes Blik lyser op som et Lynglimt: et pludseligt Skær midt i Mørke.
+  Jeg vilde sammenligne hende med en sort Sol, dersom man kunde tænke sig en sort Stjærne, fra hvilken Lys og Lykke udstrømmede. Men snarere faar hun En til at tænke paa Maanen, der uden Tvivl har<pb n="224" facs="229.jpg"/>mærket hende med sin frygtelige Magt, ikke Idyllernes hvide Maane, der ligner en kold Brud, men den uheldsvangre, berusende Maane, som hænger paa Himlen i Uvejrsnætter puffet til af de drivende Skyer; ikke den fredelige og diskrete Maane, der titter ned til de afholdende Menneskers rene Søvn, nej, men den fra Himlen nedrevne, besejrede, oprørske Maane, som de grusomme thessalske Troldkvinder tvinge til at danse paa det forfærdede Jordsmon!
+  I hendes lille Pande bor den haardnakkede Vilje og Lysten til Rov. Men i Underansigtet, hvor dirrende Næseboer spiler sig op mod det ukendte og det uopnaaelige, klinger usigeligt yndefuldt en Latter fra en stor Mund, rød, hvid og henrivende, der betager som en straalende Blomst, underfuldt udsprungen paa vulkansk Jordbund.
+  Der er Kvinder, som vækker Attraa — som man vil besejre og nyde. Men <w>hun</w> forlener os kun ét Ønske: at dø — dø langsomt under hendes Blik.
 
-Maaske er det Menneske ulykkeligt, hvem Ønsket sønderslider, Kunstneren er det ikke!
-
-Jeg brænder efter at male denne Kvinde, som jeg saa sjældent saa, og som forsvandt saa hurtigt, ligesom et skønt Lys, der glider bort bag den Rejsende i Natten Aa — hvor er det længe siden det svandt!
-
-Hun er skøn, ja, mer end skøn; hun er overvældende. Mørk er hun: og alt, hvad hun i Sjælen kalder til Live, har Nattens Mørke og Nattens Dyb. I hendes Øjnes Grotter funkler det svagt og hemmelighedsfuldt dybt nede, og hendes Blik lyser op som et Lynglimt: et pludseligt Skær midt i Mørke.
-
-Jeg vilde sammenligne hende med en sort Sol, dersom man kunde tænke sig en sort Stjærne, fra hvilken Lys og Lykke udstrømmede. Men snarere faar hun En til at tænke paa Maanen, der uden Tvivl har<pb n="224" facs="229.jpg"/>mærket hende med sin frygtelige Magt, ikke Idyllernes hvide Maane, der ligner en kold Brud, men den uheldsvangre, berusende Maane, som hænger paa Himlen i Uvejrsnætter puffet til af de drivende Skyer; ikke den fredelige og diskrete Maane, der titter ned til de afholdende Menneskers rene Søvn, nej, men den fra Himlen nedrevne, besejrede, oprørske Maane, som de grusomme thessalske Troldkvinder tvinge til at danse paa det forfærdede Jordsmon!
-
-I hendes lille Pande bor den haardnakkede Vilje og Lysten til Rov. Men i Underansigtet, hvor dirrende Næseboer spiler sig op mod det ukendte og det uopnaaelige, klinger usigeligt yndefuldt en Latter fra en stor Mund, rød, hvid og henrivende, der betager som en straalende Blomst, underfuldt udsprungen paa vulkansk Jordbund.
-
-Der er Kvinder, som vækker Attraa — som man vil besejre og nyde. Men hun forlener os kun ét Ønske: at dø — dø langsomt under hendes Blik.
-
-<nonum><center>Thyrsosstaven. Til Franz Liszt.</center></nonum>
-
-Hvad er en Thyrsos? I moralsk og poétisk Betydning: et Symbol i Præsternes og Præstindernes Haand, naar de fejrer den Guddom, hvis Fortolkere og Tjenere de er. Men rent bogstavelig taget er den kun en Stok, en blot og bar Stok, en Humlestang, en Vingaardsstav, tør, haard og lige. Om denne Stav i vildsom Slyngning leger og narres Stængler og Blomster, hine i flygtende Bugtninger, disse hængende som Klokker eller omvendte Bægere. Og en forbavsende Glans strømmer ud fra dette Virvar af Linjer og Farver, sarte eller straalende. Kunde man ikke fristes til at sige, at den krumme Linje og Spiralen gør den lige Linje en Erklæring og svæver om den i stum Beundring? Kunde man ikke fristes til at sige, at alle disse fine Blomsterkroner, alle disse<pb n="225" facs="230.jpg"/>Blomsterbægere, der gløder af Vellugt og Farver, opfører en mystisk Fandango om den hellige Stav? Og dog — hvilken Dødelig vilde formastelig vove at afgøre, om Blomster og Ranker er skabte for Staven, eller om Staven kun er et Paaskud for at vise Rankers og Blomsters Skønhed?
-
-Thyrsosstaven er et Billede paa din forbavsende Dobbelthed, mægtige, høje Mester, du den lidenskabsfyldte Skønheds stolte Bakkant! Aldrig har en Nymfe, ophidset af den ubetvingelige Bakkus, svunget sin Thyrsos over sine vilde Søstres Hoveder med større Raseri og vildere Ild, end du svinger Geniets Fakkel over dine Brødres Sjæl. — Staven, det er din Vilje, stærk, fast, urokkelig; Blomsterne er din Fantasis Væv, slyngende sig om denne din Vilje; det er Kvindens Attraa, der koglende snor sig om Manden. Du rette Linje og du Arabskens Bugtning, Hensigt og Udtrykkets Mangfoldighed, Viljens tørre Kraft, Udtrykkets smidige Middel, det ene Maal, det meget, ved hvilket det naas, du Geniets almægtige og udelelige Væsen, hvilken Kemiker har det formastelige Mod at udskille og adskille dig?
-
-Kære Liszt, gennem Taagerne hinsides Floderne, udover Byerne, hvor Klavererne synger din Lov, hvor Bogtrykkerkunsten tolker din Visdom, hvorsomhelst du er, i den evige Stads Glans eller i de taagede Drømmelande, som Gambrinus skænker sin Trøst, hilser jeg dig, — jeg hilser dig, medens du improviserer Sange, fulde af Jubel eller af usigelig Smerte, medens du betror Nodearket dine dybe Tanker, du, den evige Vellysts, de evige Angsters Sanger, Filosof, Digter og Kunstner, jeg hilser dig, du Udødelige!
+<nonum><center>Thyrsosstaven.</center></nonum>
+<nonum><center>Til Franz Liszt.</center></nonum>
+  Hvad er en Thyrsos? I moralsk og poetisk Betydning et Symbol i Præsternes og Præstindernes Haand, naar de fejrer den Guddom, hvis Fortolkere og Tjenere de er. Men rent bogstavelig taget er den kun en Stok, en blot og bar Stok, en Humlestang, en Vingaardsstav, tør, haard og lige. Om denne Stav i vildsom Slyngning leger og narres Stængler og Blomster, hine i flygtende Bugtninger, disse hængende som Klokker eller omvendte Bægere. Og en forbavsende Glans strømmer ud fra dette Virvar af Linjer og Farver, sarte eller straalende. Kunde man ikke fristes til at sige, at den krumme Linje og Spiralen gør den lige Linje en Erklæring og svæver om den i stum Beundring? Kunde man ikke fristes til at sige, at alle disse fine Blomsterkroner, alle disse<pb n="225" facs="230.jpg"/>Blomsterbægere, der gløder af Vellugt og Farver, opfører en mystisk Fandango om den hellige Stav? Og dog — hvilken Dødelig vilde formastelig vove at afgøre, om Blomster og Ranker er skabte for Staven, eller om Staven kun er et Paaskud for at vise Rankers og Blomsters Skønhed?
+  Thyrsosstaven er et Billede paa din forbavsende Dobbelthed, mægtige, høje Mester, du den lidenskabsfyldte Skønheds stolte Bakkant! Aldrig har en Nymfe, ophidset af den ubetvingelige Bakkus, svunget sin Thyrsos over sine vilde Søstres Hoveder med større Raseri og vildere Ild, end du svinger Geniets Fakkel over dine Brødres Sjæl. — Staven, det er din Vilje, stærk, fast, urokkelig; Blomsterne er din Fantasis Væv, slyngende sig om denne din Vilje; det er Kvindens Attraa, der koglende snor sig om Manden. Du rette Linje og du Arabskens Bugtning, Hensigt og Udtrykkets Mangfoldighed, Viljens tørre Kraft, Udtrykkets smidige Middel, det ene Maal, det meget, ved hvilket det naas, du Geniets almægtige og udelelige Væsen, hvilken Kemiker har det formastelige Mod at udskille og adskille dig?
+  Kære Liszt, gennem Taagerne hinsides Floderne, udover Byerne, hvor Klavererne synger din Lov, hvor Bogtrykkerkunsten tolker din Visdom, hvorsomhelst du er, i den evige Stads Glans eller i de taagede Drømmelande, som Gambrinus skænker sin Trøst, hilser jeg dig, — jeg hilser dig, medens du improviserer Sange, fulde af Jubel eller af usigelig Smerte, medens du betror Nodearket dine dybe Tanker, du, den evige Vellysts, de evige Angsters Sanger, Filosof, Digter og Kunstner, jeg hilser dig, du Udødelige!
 
 <nonum><center>Havnen.</center></nonum>
-
-En Havn er et herligt Opholdssted for en Sjæl, der er træt af Livets Kampe. Den vidtstrakte Himmel, Skyernes vekslende Arkitektur, Havets skiftende Farvespil<pb n="226" facs="231.jpg"/>og Fyrtaarnenes Blinken danner tilsammen et Prisme, som har den beundringsværdige Evne at fryde Øjnene uden nogensinde at trætte dem. De slanke Fartøjer med den indviklede Takkelage, som Bølgen harmonisk vugger, nærer Sjælens Sans for Skønhed og Rhytme. Og den, som ikke længer er nyfigen eller ærgerrig, er der skænket en egen, fornem Nyden: at ligge i Belvederet eller at støtte sig til Moloen og betragte alle dem, der drage bort og komme tilbage, alle dem, der endnu have Kraft til at ville og Lyst til at rejse eller til at berige sig.
+  En Havn er et herligt Opholdssted for en Sjæl, der er træt af Livets Kampe. Den vidtstrakte Himmel, Skyernes vekslende Arkitektur, Havets skiftende Farvespil<pb n="226" facs="231.jpg"/>og Fyrtaarnenes Blinken danner tilsammen et Prisme, som har den beundringsværdige Evne at fryde Øjnene uden nogensinde at trætte dem. De slanke Fartøjer med den indviklede Takkelage, som Bølgen harmonisk vugger, nærer Sjælens Sans for Skønhed og Rhytme. Og den, som ikke længer er nyfigen eller ærgerrig, er der skænket en egen, fornem Nyden: at ligge i Belvederet eller at støtte sig til Moloen og betragte alle dem, der drage bort og komme tilbage, alle dem, der endnu have Kraft til at ville og Lyst til at rejse eller til at berige sig.
 
 <nonum><center>Strikken.</center></nonum>
-
-»Mennesket fanger ligesaa mange Illusioner, — sagde min Ven til mig, — som der findes Mennesker og Ting. Og naar Illusionen forsvinder, det vil sige, naar vi se et Væsen eller en Handling i det rette Lys, gribes vi af en underlig Følelse, halvt Bedrøvelse over det forsvundne Fantom, halvt beklagelig Overraskelse overfor Nyheden, overfor den krasse Virkelighed. Hvis der i det hele taget existerer noget iøjnefaldende, almindeligt Fænomen, der altid er det samme og af en Natur, som det er umuligt at tage fejl af, saa er det: Moderkærligheden. Man kan lige saa vanskeligt tænke sig en Moder uden Moderkærlighed, som et Lys uden Varme; er det derfor ikke ganske naturligt at skrive alle en Moders Ord og Handlinger overfor sit Barn paa Moderkærlighedens Regning? Men nu skal De dog høre, hvorledes jeg en Gang blev ganske besynderlig mystificeret.
-
-»Min Stilling som Maler frister mig ofte til opmærksomt at betragte de Ansigter og Fysiognomier, jeg møder paa min Vej, og De ved, hvor glade vi Malere er over at besidde denne Evne, som i vore Øjne giver Livet mere Liv og mere Betydning, end det har for andre Mennesker. I det afsides Kvarter, hvor jeg bor, og hvor store og græsbegroede Pladser endnu skiller Bygningerne<pb n="227" facs="232.jpg"/>fra hinanden, lagde jeg ofte Mærke til et Barn, der strax indtog mig ved sit muntre og skælmske Ansigt. Han har mere end en Gang staaet Model for mig; snart har han forestillet en Zigeunerdreng, snart en Engel og snart en mythologisk Amor. Jeg har ladet ham bære Vagabondens Violin, Jesus' Tornekrone og Eros' Fakkel. Jeg morede mig endogsaa saa meget over Drengens lystige Væsen, at jeg en Dag bad hans Forældre, nogle fattige Folk, om de vilde afstaa ham til mig, med Løfte om at klæde ham godt paa, og give ham nogle Penge og ikke forlange andet af ham end at rense mine Pensler og besørge mine Smaaærinder. Da han havde faaet alt Snavset af sig, var han ligefrem nydelig, og det Liv, han førte hos mig, syntes ham et helt Paradis i Sammenligning med, hvad han havde maattet gaa igennem i det Hul, hvor hans Forældre boede. Jeg maa kun sige, at jeg blev forbavset over, at den lille Fyr undertiden havde ganske besynderlige Anfald af Melankoli, og at han efter kort Tids Forløb lagde en forunderlig Smag for Sukker og Likører for Dagen; ja, det gik endog saa vidt, at jeg en Dag, da jeg opdagede, at han, trods mine mange Advarsler, igen havde stukket nogle Lækkerier til sig, truede med at sende ham tilbage til hans Forældre.
-
-»Hvad skildrer derfor min Forfærdelse og min Forbavselse, da det første, jeg faar Øje paa, da jeg træder ind i min Stue, er min lille Dreng, min lystige Kammerat, der har hængt sig paa Skabsdøren! Hans Fødder rørte næsten ved Gulvet; en Stol, han rimeligvis havde sparket bort med Foden, laa væltet ved Siden af ham; hans Hoved hang konvulsivisk ned paa den ene Skulder; men hans opsvulmede Ansigt og hans Øjne, der stod vidt opspilede, rædselsfuldt stive, fik mig til at tro, at han ikke var død endnu. At tage ham ned, var ikke saa let, som De maaske tror. Han var allerede meget stiv, og jeg havde en uforklarlig Skræk for pludselig at lade ham falde ned paa Gulvet. Jeg maatte holde paa ham<pb n="228" facs="233.jpg"/>med den ene Haand, medens jeg med den anden skar Snoren over. Men dermed var ikke alt til Ende; det lille Uhyre havde hængt sig i et meget tyndt Stykke Sejlgarn, der var trængt dybt ind i Kødet paa ham, og nu maatte jeg med en fin Sax søge efter Snoren mellem de opsvulmede Dele af Halsen for at faa den klippet over.
-
-»Jeg glemte at sige Dem, at jeg havde raabt om Hjælp af alle Kræfter; men ingen af mine Naboer vilde hjælpe mig: de var civiliserede Mennesker, og som saadanne vilde de ikke blande sig i en hængt Mands Affærer — Gud skal vide, hvorfor civiliserede Mennesker aldrig vil det? Endelig kom der én Læge til, som erklærede, at Barnet havde været død i flere Timer. Da vi senere hen skulde klæde det af, var det saa stivt, at vi maatte sprætte Klæderne af det; da det var os umuligt at bøje dets Lemmer.
-
-»Den Politimand, til hvem jeg var nødt til at gøre Anmeldelse om Selvmordet, skævede til mig og sagde: »Det er virkelig noget mistænkeligt!« Rimeligvis var det en Vane hos ham, eller han nærede et indgroet Ønske om at gøre alle, saavel skyldige som uskyldige, forskrækkede.
-
-»Endnu havde jeg et vanskeligt Hverv at udføre, og alene Tanken om det, voldte mig en forfærdelig Angst: Jeg maatte underrette Forældrene om, hvad der var sket. Mine Fødder nægtede mig deres Brug. Endelig tog jeg dog Mod til mig. Men til min store Forbavselse blev Moderen ikke det mindste bevæget, hun fældede ikke en Gang en Taare. Jeg tænkte mig, at hendes besynderlige Opførsel skrev sig fra den Rædsel, hun maatte føle, og jeg huskede det gamle Ord: »Den dybeste Sorg er altid stum«. Faderen sagde blot halvt sløv, halvt drømmende: »Naar alt kommer til alt, saa var det dog maaske det bedste, det var dog altid blevet Daarligdom med ham!«
-
-<pb n="229" facs="234.jpg"/>»Imidlertid laa Liget paa min Sofa, og jeg stod netop med en Tjenestepige og gjorde de sidste Forberedelser, da Moderen traadte ind i mit Atelier. Hun vilde se sin Søns Lig, sagde hun. Om jeg ogsaa vilde, kunde jeg dog ikke hindre hende i at hengive sig til Sorgen og nægte hende den højtidelige, sørgelige Trøst. Derpaa bad hun mig om at vise hende det Sted, hvor hendes Lille havde hængt sig. »Nej, nej, — svarede jeg hende — det kan De ikke taale at se«. Og da jeg uvilkaarlig saa hen imod det skæbnesvangre Skab, bemærkede jeg, greben af en Væmmelse, der var blandet med Rædsel og Harme, at Sømmet endnu sad der, og at der hang en lang Ende Sejlgarn derved. Jeg styrtede hurtig hen og rev det ned, men da jeg vilde kaste det ud af Vinduet, holdt den stakkels Kone min Arm tilbage og sagde bønfaldende til mig: »Aa, Herre, lad mig beholde det! jeg beder Dem saa inderligt derom!« Hendes Fortvivlelse havde rimeligvis gjort hende saa overspændt, mente jeg, at hun nu kastede sin Kærlighed paa det, der havde været Redskabet ved hendes Søns Død, og vilde opbevare det som en forfærdelig, men kær Relikvie. — Og hun rev Sømmet og Sejlgarnet ud af mine Hænder.
-
-»Endelig! endelig! alt var forbi. Nu skulde jeg kun med endnu mere Iver end sædvanlig tage fat paa mit Arbejde, for lidt efter lidt at faa det lille Lig med dets store stive Øjne ud af Tankerne. Men den næste Dag fik jeg en hel Bunke Breve, nogle fra mit eget Hus, andre fra Husene i Nærheden; et fra første Sal; et fra anden Sal; et fra tredje Sal osv.; nogle i halv spøgende Form, ligesom for under en tilsyneladende Vittighed at skjule, hvor oprigtig ment deres Forlangende var; andre uorthografiske og ligefrem frække; men alle gik de ud paa det samme at faa en lille bitte Stump af den sørgelige, men saliggørende<pb n="230" facs="235.jpg"/>Strikke<footnote>Et Stykke af en Snor, hvori et Menneske har hængt sig, betragtes i Syden som en Talisman. O. A.</footnote>). Jeg maa tilføje, at de fleste Ansøgninger vare fra Kvinder, og jeg kan forsikre Dem om, at de ikke alle hørte til den simplere Klasse. Jeg har gemt de Breve.
-
-»Men pludselig gik der et Lys op for mig, det foer mig som et Lyn gennem Hovedet; jeg forstod nu, hvorfor Moderen endelig vilde have Sejlgarnet, og ved hvilken Handel hun vilde søge at trøste sig.
+  »Mennesket fanger ligesaa mange Illusioner, — sagde min Ven til mig, — som der findes Mennesker og Ting. Og naar Illusionen forsvinder, det vil sige, naar vi se et Væsen eller en Handling i det rette Lys, gribes vi af en underlig Følelse, halvt Bedrøvelse over det forsvundne Fantom, halvt beklagelig Overraskelse overfor Nyheden, overfor den krasse Virkelighed. Hvis der i det hele taget existerer noget iøjnefaldende, almindeligt Fænomen, der altid er det samme og af en Natur, som det er umuligt at tage fejl af, saa er det: Moderkærligheden. Man kan lige saa vanskeligt tænke sig en Moder uden Moderkærlighed, som et Lys uden Varme; er det derfor ikke ganske naturligt at skrive alle en Moders Ord og Handlinger overfor sit Barn paa Moderkærlighedens Regning? Men nu skal De dog høre, hvorledes jeg en Gang blev ganske besynderlig mystificeret.
+  »Min Stilling som Maler frister mig ofte til opmærksomt at betragte de Ansigter og Fysiognomier, jeg møder paa min Vej, og De ved, hvor glade vi Malere er over at besidde denne Evne, som i vore Øjne giver Livet mere Liv og mere Betydning, end det har for andre Mennesker. I det afsides Kvarter, hvor jeg bor, og hvor store og græsbegroede Pladser endnu skiller Bygningerne<pb n="227" facs="232.jpg"/>fra hinanden, lagde jeg ofte Mærke til et Barn, der strax indtog mig ved sit muntre og skælmske Ansigt. Han har mere end en Gang staaet Model for mig; snart har han forestillet en Zigeunerdreng, snart en Engel og snart en mythologisk Amor. Jeg har ladet ham bære Vagabondens Violin, Jesus' Tornekrone og Eros' Fakkel. Jeg morede mig endogsaa saa meget over Drengens lystige Væsen, at jeg en Dag bad hans Forældre, nogle fattige Folk, om de vilde afstaa ham til mig, med Løfte om at klæde ham godt paa, og give ham nogle Penge og ikke forlange andet af ham end at rense mine Pensler og besørge mine Smaaærinder. Da han havde faaet alt Snavset af sig, var han ligefrem nydelig, og det Liv, han førte hos mig, syntes ham et helt Paradis i Sammenligning med, hvad han havde maattet gaa igennem i det Hul, hvor hans Forældre boede. Jeg maa kun sige, at jeg blev forbavset over, at den lille Fyr undertiden havde ganske besynderlige Anfald af Melankoli, og at han efter kort Tids Forløb lagde en forunderlig Smag for Sukker og Likører for Dagen; ja, det gik endog saa vidt, at jeg en Dag, da jeg opdagede, at han, trods mine mange Advarsler, igen havde stukket nogle Lækkerier til sig, truede med at sende ham tilbage til hans Forældre.
+  »Hvad skildrer derfor min Forfærdelse og min Forbavselse, da det første, jeg faar Øje paa, da jeg træder ind i min Stue, er min lille Dreng, min lystige Kammerat, der har hængt sig paa Skabsdøren! Hans Fødder rørte næsten ved Gulvet; en Stol, han rimeligvis havde sparket bort med Foden, laa væltet ved Siden af ham; hans Hoved hang konvulsivisk ned paa den ene Skulder; men hans opsvulmede Ansigt og hans Øjne, der stod vidt opspilede, rædselsfuldt stive, fik mig til at tro, at han ikke var død endnu. At tage ham ned, var ikke saa let, som De maaske tror. Han var allerede meget stiv, og jeg havde en uforklarlig Skræk for pludselig at lade ham falde ned paa Gulvet. Jeg maatte holde paa ham<pb n="228" facs="233.jpg"/>med den ene Haand, medens jeg med den anden skar Snoren over. Men dermed var ikke alt til Ende; det lille Uhyre havde hængt sig i et meget tyndt Stykke Sejlgarn, der var trængt dybt ind i Kødet paa ham, og nu maatte jeg med en fin Sax søge efter Snoren mellem de opsvulmede Dele af Halsen for at faa den klippet over.
+  »Jeg glemte at sige Dem, at jeg havde raabt om Hjælp af alle Kræfter; men ingen af mine Naboer vilde hjælpe mig: de var civiliserede Mennesker, og som saadanne vilde de ikke blande sig i en hængt Mands Affærer — Gud skal vide, hvorfor civiliserede Mennesker aldrig vil det? Endelig kom der én Læge til, som erklærede, at Barnet havde været død i flere Timer. Da vi senere hen skulde klæde det af, var det saa stivt, at vi maatte sprætte Klæderne af det; da det var os umuligt at bøje dets Lemmer.
+  »Den Politimand, til hvem jeg var nødt til at gøre Anmeldelse om Selvmordet, skævede til mig og sagde: »Det er virkelig noget mistænkeligt!« Rimeligvis var det en Vane hos ham, eller han nærede et indgroet Ønske om at gøre alle, saavel skyldige som uskyldige, forskrækkede.
+  »Endnu havde jeg et vanskeligt Hverv at udføre, og alene Tanken om det, voldte mig en forfærdelig Angst: Jeg maatte underrette Forældrene om, hvad der var sket. Mine Fødder nægtede mig deres Brug. Endelig tog jeg dog Mod til mig. Men til min store Forbavselse blev Moderen ikke det mindste bevæget, hun fældede ikke en Gang en Taare. Jeg tænkte mig, at hendes besynderlige Opførsel skrev sig fra den Rædsel, hun maatte føle, og jeg huskede det gamle Ord: »Den dybeste Sorg er altid stum«. Faderen sagde blot halvt sløv, halvt drømmende: »Naar alt kommer til alt, saa var det dog maaske det bedste, det var dog altid blevet Daarligdom med ham!«
+<pb n="229" facs="234.jpg"/>  »Imidlertid laa Liget paa min Sofa, og jeg stod netop med en Tjenestepige og gjorde de sidste Forberedelser, da Moderen traadte ind i mit Atelier. Hun vilde se sin Søns Lig, sagde hun. Om jeg ogsaa vilde, kunde jeg dog ikke hindre hende i at hengive sig til Sorgen og nægte hende den højtidelige, sørgelige Trøst. Derpaa bad hun mig om at vise hende det Sted, hvor hendes Lille havde hængt sig. »Nej, nej, — svarede jeg hende — det kan De ikke taale at se«. Og da jeg uvilkaarlig saa hen imod det skæbnesvangre Skab, bemærkede jeg, greben af en Væmmelse, der var blandet med Rædsel og Harme, at Sømmet endnu sad der, og at der hang en lang Ende Sejlgarn derved. Jeg styrtede hurtig hen og rev det ned, men da jeg vilde kaste det ud af Vinduet, holdt den stakkels Kone min Arm tilbage og sagde bønfaldende til mig: »Aa, Herre, lad mig beholde det! jeg beder Dem saa inderligt derom!« Hendes Fortvivlelse havde rimeligvis gjort hende saa overspændt, mente jeg, at hun nu kastede sin Kærlighed paa det, der havde været Redskabet ved hendes Søns Død, og vilde opbevare det som en forfærdelig, men kær Relikvie. — Og hun rev Sømmet og Sejlgarnet ud af mine Hænder.
+  »Endelig! endelig! alt var forbi. Nu skulde jeg kun med endnu mere Iver end sædvanlig tage fat paa mit Arbejde, for lidt efter lidt at faa det lille Lig med dets store stive Øjne ud af Tankerne. Men den næste Dag fik jeg en hel Bunke Breve, nogle fra mit eget Hus, andre fra Husene i Nærheden; et fra første Sal; et fra anden Sal; et fra tredje Sal osv.; nogle i halv spøgende Form, ligesom for under en tilsyneladende Vittighed at skjule, hvor oprigtig ment deres Forlangende var; andre uorthografiske og ligefrem frække; men alle gik de ud paa det samme at faa en lille bitte Stump af den sørgelige, men saliggørende<pb n="230" facs="235.jpg"/>Strikke<footnote>Et Stykke af en Snor, hvori et Menneske har hængt sig, betragtes i Syden som en Talisman. O. A.</footnote>. Jeg maa tilføje, at de fleste Ansøgninger vare fra Kvinder, og jeg kan forsikre Dem om, at de ikke alle hørte til den simplere Klasse. Jeg har gemt de Breve.
+  »Men pludselig gik der et Lys op for mig, det foer mig som et Lyn gennem Hovedet; jeg forstod nu, hvorfor Moderen endelig vilde have Sejlgarnet, og ved hvilken Handel hun vilde søge at trøste sig.
 
 <nonum><center>Allerede!</center></nonum>
-
-Hundrede Gange allerede havde Solen, enten straalende eller sørgmodig, svunget sig op af Havets umaadelige Kar, hvis Grænser næppe kan øjnes; hundrede Gange var den, enten funklende eller tungsindig, dykket ned igen i sit umaadelige Aftenbad. I mange, mange Dage kunde vi betragte den anden Side af Firmamentet og tyde Antipodernes himmelske Alfabet. Og alle Passagererne klagede og knurrede. Man skulde tro, at deres Lidelser øgedes, jo nærmere de kom Maalet.
-
-— Naar, sagde de, skal vi dog høre op med at sove en Søvn, som rystes af Bølgen, og som forstyrres af en Blæst, der snorker højere end vi selv? Naar kan vi dog komme til at fordøje i en Lænestol, der ikke bevæger sig?
-
-Der var nogle, som tænkte paa deres hjemlige Arne og længtes efter deres utro og vrantne Koner og deres skrigende Børneflok. Alle var saa forhippede paa at se Land, saa jeg tror, at de vilde have spist Græs med større Begejstring end Dyr.
-
-Endelig blev der meldt, at der var en Kyst i Sigte; og alt eftersom vi kom nærmere, saa vi, at det var et herligt, vidunderlig skønt Land. Det var, som om Livets harmoniske Vellyd slog os i Møde derfra som en sagte<pb n="231" facs="236.jpg"/>Brusen, det var, som om disse Kyster, der bugnede af alskens Træer og Planter, udaandede, flere Mile bort, en herlig Duft af Blomster og Frugt.
-
-Straks blev de alle glade, og deres daarlige Humør svandt bort. Al Kiv og Tvist var glemt, alle Fornærmelser tilgivne; de aftalte Dueller blev strøgne ud af Hukommelsen, og al Nag forsvandt som Dug for Solen.
-
-Jeg alene var sørgmodig, ufattelig sørgmodig. Som en Præst, hvem man vil berøve hans Guddom, kunde jeg ikke uden en nagende Bitterhed løsrive mig fra dette Hav, der er saa forfærdeligt daarende, saa uendeligt forskelligt i sin skrækindjagende Simpelhed, og som i sig synes at rumme og ved sin Bølgeleg, sit Væsen, sin Vrede og sit Smil at være et Udtryk for enhver Sindsstemning, Angst og Begejstring hos alle de Sjæle, som har levet, som leve, og som vil komme til at leve!
-
-Og idet jeg sagde Farvel til denne uforlignelige Skønhed, følte jeg mig bedrøvet indtil Døden, og derfor kunde jeg kun raabe: »Allerede!«, da alle mine Rejsesfæller udbrød: »Endelig!«
-
-Og det var dog Landjorden, Landet med sin Larm, sine Lidenskaber, sine Bekvemmeligheder, sine Fester; det var et rigt og prægtigt Land, fuldt af Løfter, et Land, som hilsede os med en mystisk Duft af Roser og Moskus, og hvorfra Livets Musik lød ud til os som en Forelskets Mumlen.
+  Hundrede Gange allerede havde Solen, enten straalende eller sørgmodig, svunget sig op af Havets umaadelige Kar, hvis Grænser næppe kan øjnes; hundrede Gange var den, enten funklende eller tungsindig, dykket ned igen i sit umaadelige Aftenbad. I mange, mange Dage kunde vi betragte den anden Side af Firmamentet og tyde Antipodernes himmelske Alfabet. Og alle Passagererne klagede og knurrede. Man skulde tro, at deres Lidelser øgedes, jo nærmere de kom Maalet.
+  — Naar, sagde de, skal vi dog høre op med at sove en Søvn, som rystes af Bølgen, og som forstyrres af en Blæst, der snorker højere end vi selv? Naar kan vi dog komme til at fordøje i en Lænestol, der ikke bevæger sig?
+  Der var nogle, som tænkte paa deres hjemlige Arne og længtes efter deres utro og vrantne Koner og deres skrigende Børneflok. Alle var saa forhippede paa at se Land, saa jeg tror, at de vilde have spist Græs med større Begejstring end Dyr.
+  Endelig blev der meldt, at der var en Kyst i Sigte; og alt eftersom vi kom nærmere, saa vi, at det var et herligt, vidunderlig skønt Land. Det var, som om Livets harmoniske Vellyd slog os i Møde derfra som en sagte<pb n="231" facs="236.jpg"/>Brusen, det var, som om disse Kyster, der bugnede af alskens Træer og Planter, udaandede, flere Mile bort, en herlig Duft af Blomster og Frugt.
+  Straks blev de alle glade, og deres daarlige Humør svandt bort. Al Kiv og Tvist var glemt, alle Fornærmelser tilgivne; de aftalte Dueller blev strøgne ud af Hukommelsen, og al Nag forsvandt som Dug for Solen.
+  <w>Jeg</w> alene var sørgmodig, ufattelig sørgmodig. Som en Præst, hvem man vil berøve hans Guddom, kunde jeg ikke uden en nagende Bitterhed løsrive mig fra dette Hav, der er saa forfærdeligt daarende, saa uendeligt forskelligt i sin skrækindjagende Simpelhed, og som i sig synes at rumme og ved sin Bølgeleg, sit Væsen, sin Vrede og sit Smil at være et Udtryk for enhver Sindsstemning, Angst og Begejstring hos alle de Sjæle, som har levet, som leve, og som vil komme til at leve!
+  Og idet jeg sagde Farvel til denne uforlignelige Skønhed, følte jeg mig bedrøvet indtil Døden, og derfor kunde jeg kun raabe: »<w>Allerede!</w>«, da alle mine Rejsesfæller udbrød: »Endelig!«
+  Og det var dog Landjorden, Landet med sin Larm, sine Lidenskaber, sine Bekvemmeligheder, sine Fester; det var et rigt og prægtigt Land, fuldt af Løfter, et Land, som hilsede os med en mystisk Duft af Roser og Moskus, og hvorfra Livets Musik lød ud til os som en Forelskets Mumlen.
 
 <nonum><center>Hver sin Kimære.</center></nonum>
-
-Under en graa Himmel, paa en vidtstrakt, støvet Slette, uden Veje, uden Græs, uden en Tidsel og uden en Nælde, mødte jeg flere vandrende, krumbøjede Mænd.
-
-Enhver af dem bar paa sin Ryg en stor Kimære, der var ligesaa tung som en Sæk Mel eller Kul eller en romersk Soldats Oppakning.
-
-Men det afskylige Dyr var ikke nogen livløs Byrde;<pb n="232" facs="237.jpg"/>tværtimod, det omslyngede Manden og trykkede ham til Jorden med sine elastiske, kraftige Arme; det hagede sig med sine to umaadelige Kløer fast i hans Bryst; og dets græsselige Hoved ragede op over Mandens Pande som en af de forfærdelige Hjelme, med hvilke Oldtidens Krigere søgte at indjage Fjenden Skræk.
-
-Jeg spurgte en af Mændene om, hvor de vandrede hen. Han svarede, at det vidste hverken han eller de andre; men rimeligvis kom de nok et eller andet Sted hen, thi de dreves frem af en uimodstaaelig Trang.
-
-Men det besynderligste var, at ikke en af disse Vandringsmænd saa ud til at bære Nag til det grusomme Dyr, der klamrede sig fast ved hans Hals og klistrede sig til hans Ryg; man skulde tro, at han betragtede det som en Del af sig selv. Alle disse trætte, alvorlige Ansigter viste ingen Fortvivlelse. Under Spleentaagens Himmel, vadende i en Jord, som var Støv og atter Støv og ligesaa trøstesløs som Himlen, vandrede de afsted, resignerede som Folk, der ere fordømte til altid at haabe.
-
-Og Skaren drog forbi mig og forsvandt i Horisonten, der hvor Planetens Runding dølger sig for Menneskenes Blik.
-
-I nogle Øjeblikke gav jeg mig til at gruble derover: dette Mysterium vilde jeg forstaa; men snart sænkede den fuldkomne Ligegyldighed sig over mig, og jeg overvældedes endnu mere af den end de af deres Kimærer.
+  Under en graa Himmel, paa en vidtstrakt, støvet Slette, uden Veje, uden Græs, uden en Tidsel og uden en Nælde, mødte jeg flere vandrende, krumbøjede Mænd.
+  Enhver af dem bar paa sin Ryg en stor Kimære, der var ligesaa tung som en Sæk Mel eller Kul eller en romersk Soldats Oppakning.
+  Men det afskylige Dyr var ikke nogen livløs Byrde;<pb n="232" facs="237.jpg"/>tværtimod, det omslyngede Manden og trykkede ham til Jorden med sine elastiske, kraftige Arme; det hagede sig med sine to umaadelige Kløer fast i hans Bryst; og dets græsselige Hoved ragede op over Mandens Pande som en af de forfærdelige Hjelme, med hvilke Oldtidens Krigere søgte at indjage Fjenden Skræk.
+  Jeg spurgte en af Mændene om, hvor de vandrede hen. Han svarede, at det vidste hverken han eller de andre; men rimeligvis kom de nok et eller andet Sted hen, thi de dreves frem af en uimodstaaelig Trang.
+  Men det besynderligste var, at ikke en af disse Vandringsmænd saa ud til at bære Nag til det grusomme Dyr, der klamrede sig fast ved hans Hals og klistrede sig til hans Ryg; man skulde tro, at han betragtede det som en Del af sig selv. Alle disse trætte, alvorlige Ansigter viste ingen Fortvivlelse. Under Spleentaagens Himmel, vadende i en Jord, som var Støv og atter Støv og ligesaa trøstesløs som Himlen, vandrede de afsted, resignerede som Folk, der ere fordømte til altid at haabe.
+  Og Skaren drog forbi mig og forsvandt i Horisonten, der hvor Planetens Runding dølger sig for Menneskenes Blik.
+  I nogle Øjeblikke gav jeg mig til at gruble derover: dette Mysterium vilde jeg forstaa; men snart sænkede den fuldkomne Ligegyldighed sig over mig, og jeg overvældedes endnu mere af <w>den</w> end de af deres Kimærer.
 
 <nonum><center>Suppen og Skyerne.</center></nonum>
-
-Jeg spiste til Middag hos min lille viltre Elskerinde, og gennem det aabne Spisestuevindu betragtede jeg de skiftende Arkitekturer, som Gud skaber af Dampene, Lys og Skyggers vidunderlige Spil. Og medens jeg betragtede dette, sagde jeg til mig selv:
-
-— Alt dette skiftende Skær er næsten lige saa skønt som min Elskedes Øjne, den lille grumme Vildkat med de grønne Øjne.
-
-<pb n="233" facs="238.jpg"/>Men pludselig fik jeg et voldsomt Næveslag bag i Ryggen, og jeg hørte en raa og henrivende Stemme, en Stemme, hysterisk og ligesom hæs af Alkohol, min Elskedes Stemme, som sagde:
-
-— Naa, skal du snart til at spise din Suppe, din fjollede Skykræmmer?
+  Jeg spiste til Middag hos min lille viltre Elskerinde, og gennem det aabne Spisestuevindu betragtede jeg de skiftende Arkitekturer, som Gud skaber af Dampene, Lys og Skyggers vidunderlige Spil. Og medens jeg betragtede dette, sagde jeg til mig selv:
+  — Alt dette skiftende Skær er næsten lige saa skønt som min Elskedes Øjne, den lille grumme Vildkat med de grønne Øjne.
+<pb n="233" facs="238.jpg"/>  Men pludselig fik jeg et voldsomt Næveslag bag i Ryggen, og jeg hørte en raa og henrivende Stemme, en Stemme, hysterisk og ligesom hæs af Alkohol, min Elskedes Stemme, som sagde:
+  — Naa, skal du snart til at spise din Suppe, din fjollede Skykræmmer?
 
 <nonum><center>Den Fattiges Legetøj.</center></nonum>
-
-Jeg vil give Eder en Ide til en uskyldig Fornøjelse; der er saa faa Fornøjelser, der er uskyldige.
-
-Naar I gaar Eders Morgentur og har i Sinde at drive om paa Landevejene, saa fyld Eders Lommer med billigt Legetøj til en Skilling, — f. Ex. en Sprællemand, de to Smede, der slaar paa en Ambolt, eller ogsaa en Hest med en Fløjte bagi — og forær dem til de ukendte, fattige Børn, som I træffer udenfor Værtshusene eller ved Foden af et Træ. I skal se, hvor deres Øjne bliver store. Strax tør de slet ikke tage imod det; de tvivler om deres Lykke. Derpaa griber de hurtigt Foræringen og løber bort med den, ligesom Kattene, som først i lang Afstand fra Eder spiser det, I har givet dem, thi de har lært, at man altid bør mistro Mennesket.
-
-Indenfor Gitteret til en stor Have, i hvis Udkant man saa et smukt, hvidt solbeskinnet Landsted, stod en rask lille Dreng i en køn Sommerdragt.
-
-Overdaadighed, Sorgløshed og stadig Staaen Ansigt til Ansigt med Rigdom gør disse Børn saa smukke, at man skulde tro, at de var af et andet Stof end de simple eller de fattige Børn.
-
-Ved Siden af ham i Græsset laa der et dejligt Stykke Legetøj, ligesaa straalende som dets Ejermand, ferniseret, forgyldt, klædt i Purpurkappe og oversaaet med Fjer og Glasperler. Men Barnet brød sig slet ikke om sit Yndlingslegetøj; dets Opmærksomhed var rettet paa noget helt andet.
-
-Udenfor Gitteret, ude paa Vejen, imellem Tisler og<pb n="234" facs="239.jpg"/>Brændenælder, stod en anden Dreng, lurvet og smudsig; det var en af disse smaa Pariaer, i hvilken et upartisk Øje vilde kunne opdage en Skønhed, hvis det rensede ham fra Elendighedens frastødende Snavs, ligesom en Kender strax aner et Mesterværk, selv under den tykkeste Vognsmørelse.
-
-Gennem disse symbolske Gitterstænger, som adskilte to Verdener, Landevejen og Landstedet, viste det fattige Barn det rige sit eget Legetøj, hvilket denne begærligt betragtede som en sjælden og ukendt Genstand. Dette Legetøj, som den lille snavsede Unge trillede og rystede frem og tilbage i en tilgitret Kasse, var en levende Rotte! Forældrene havde taget Legetøjet, sagtens af Økonomi, midt i Livet.
-
-Og de to Børn lo broderligt til hinanden og viste fire Række Tænder, der var lige hvide.
+  Jeg vil give Eder en Ide til en uskyldig Fornøjelse; der er saa faa Fornøjelser, der er uskyldige.
+  Naar I gaar Eders Morgentur og har i Sinde at drive om paa Landevejene, saa fyld Eders Lommer med billigt Legetøj til en Skilling, — f. Ex. en Sprællemand, de to Smede, der slaar paa en Ambolt, eller ogsaa en Hest med en Fløjte bagi — og forær dem til de ukendte, fattige Børn, som I træffer udenfor Værtshusene eller ved Foden af et Træ. I skal se, hvor deres Øjne bliver store. Strax tør de slet ikke tage imod det; de tvivler om deres Lykke. Derpaa griber de hurtigt Foræringen og løber bort med den, ligesom Kattene, som først i lang Afstand fra Eder spiser det, I har givet dem, thi de har lært, at man altid bør mistro Mennesket.
+  Indenfor Gitteret til en stor Have, i hvis Udkant man saa et smukt, hvidt solbeskinnet Landsted, stod en rask lille Dreng i en køn Sommerdragt.
+  Overdaadighed, Sorgløshed og stadig Staaen Ansigt til Ansigt med Rigdom gør disse Børn saa smukke, at man skulde tro, at de var af et andet Stof end de simple eller de fattige Børn.
+  Ved Siden af ham i Græsset laa der et dejligt Stykke Legetøj, ligesaa straalende som dets Ejermand, ferniseret, forgyldt, klædt i Purpurkappe og oversaaet med Fjer og Glasperler. Men Barnet brød sig slet ikke om sit Yndlingslegetøj; dets Opmærksomhed var rettet paa noget helt andet.
+  Udenfor Gitteret, ude paa Vejen, imellem Tisler og<pb n="234" facs="239.jpg"/>Brændenælder, stod en anden Dreng, lurvet og smudsig; det var en af disse smaa Pariaer, i hvilken et upartisk Øje vilde kunne opdage en Skønhed, hvis det rensede ham fra Elendighedens frastødende Snavs, ligesom en Kender strax aner et Mesterværk, selv under den tykkeste Vognsmørelse.
+  Gennem disse symbolske Gitterstænger, som adskilte to Verdener, Landevejen og Landstedet, viste det fattige Barn det rige sit eget Legetøj, hvilket denne begærligt betragtede som en sjælden og ukendt Genstand. Dette Legetøj, som den lille snavsede Unge trillede og rystede frem og tilbage i en tilgitret Kasse, var en levende Rotte! Forældrene havde taget Legetøjet, sagtens af Økonomi, midt i Livet.
+  Og de to Børn lo broderligt til hinanden og viste fire Række Tænder, der var lige hvide.
 
 <nonum><center>En Spøgefugl.</center></nonum>
-
-Det var Nytaarsdag: et Kaos af Snavs og Sne, gjennempløjet af Tusinder af Vogne, straalende af Legetøj og lækre Sager, summende af Havesyge og Fortvivlelse, en stor Bys officielle Delirium, skabt til at forvirre den stærkeste Eneboers Hjærne.
-
-Gennem alt dette Virvar og Spektakel travede et Æsel hurtigt afsted, drevet frem af en grov Tølpers sviende Piskeslag.
-
-Ligesom Æslet skulde dreje om et Hjørne, kom der gaaende en pæn Herre; han havde fine Hansker paa, lakerede Støvler, det dejligste Halstørklæde og var klemt ind i flunkende ny Klæder; meget ceremonielt bukkede han for det stakkels Dyr, tog Hatten af og sagde til det: »Maa jeg ønske Dem glædeligt Nytaar!« Derpaa vendte han sig lapset om mod nogle Kammerater, som for at anmode dem om at bifalde hans Spøg.
-
-Æslet saa ikke den nette Spasmager; ivrigt blev det ved at løbe videre, derhen hvor Pligten kaldte det.
-
-<pb n="235" facs="240.jpg"/>Men jeg blev pludselig grebet af et ubændigt Raseri mod denne pyntede Idiot, der forekom mig at være en Fuldblods Repræsentant for hele Frankrigs Aandrighed.
+  Det var Nytaarsdag: et Kaos af Snavs og Sne, gjennempløjet af Tusinder af Vogne, straalende af Legetøj og lækre Sager, summende af Havesyge og Fortvivlelse, en stor Bys officielle Delirium, skabt til at forvirre den stærkeste Eneboers Hjærne.
+  Gennem alt dette Virvar og Spektakel travede et Æsel hurtigt afsted, drevet frem af en grov Tølpers sviende Piskeslag.
+  Ligesom Æslet skulde dreje om et Hjørne, kom der gaaende en pæn Herre; han havde fine Hansker paa, lakerede Støvler, det dejligste Halstørklæde og var klemt ind i flunkende ny Klæder; meget ceremonielt bukkede han for det stakkels Dyr, tog Hatten af og sagde til det: »Maa jeg ønske Dem glædeligt Nytaar!« Derpaa vendte han sig lapset om mod nogle Kammerater, som for at anmode dem om at bifalde hans Spøg.
+  Æslet saa ikke den nette Spasmager; ivrigt blev det ved at løbe videre, derhen hvor Pligten kaldte det.
+<pb n="235" facs="240.jpg"/>  Men <w>jeg</w> blev pludselig grebet af et ubændigt Raseri mod denne pyntede Idiot, der forekom mig at være en Fuldblods Repræsentant for hele Frankrigs Aandrighed.
 
 <nonum><center>En Racehest.</center></nonum>
+  Hun er grim. Og dog er hun allerkæreste!
+  Tiden og Kærligheden har mærket hende med deres Klør og grusomt lært hende, hvad hvert Minut og hvert Kys berøver hende af Ungdom og Friskhed.
+  Hun er virkelig grim; hun er en Myre, en Edderkop, ja, et Skelet, om du vil; men hun kender Lægedom, hun kender Lægedrik, hun er en Tryllerske! kort sagt, hun er dejlig.
+  Tiden har ikke kunnet bryde hendes svævende Gangs Harmoni eller hendes Skikkelses evigunge Ynde. Kærligheden har ikke forandret hendes barnlige Aandedræts Sødme, og Tiden har intet røvet hende af hendes fyldige Haar, hvor hele Sydfrankrigs Levekraft i rødgule Parfumer aander ud i djævelsk forvirrende Duft: Nimes, Aix, Arles, Avignon, Narbonne og Toulouse, dejlige Byer, velsignede af Solen, mættede med Elskov!
+  Tiden og Kærligheden har forgæves sat Tænder i hende; de har ikke kunnet forminske hendes Drengebrysts vage, men evige Skønhed.
+  Maaske er hun medtaget, men hun er ikke træt, og altid er hun beredt, saa at man ved Synet af hende kommer til at tænke paa de ægte Raceheste, som den virkelige Kenders Blik strax opdager, selv foran Drosken eller Kærren.
+  Og saa er hun saa blid og saa glødende! Hun elsker, som man elsker om Efteraaret; man skulde næsten tro, at Vinterens Nærmelse tænder ny Ild i hendes Hjærte, og hendes slaviske Ømhed trætter aldrig.
 
-Hun er grim. Og dog er hun allerkæreste!
-
-Tiden og Kærligheden har mærket hende med deres Klør og grusomt lært hende, hvad hvert Minut og hvert Kys berøver hende af Ungdom og Friskhed.
-
-Hun er virkelig grim; hun er en Myre, en Edderkop, ja, et Skelet, om du vil; men hun kender Lægedom, hun kender Lægedrik, hun er en Tryllerske! kort sagt, hun er dejlig.
-
-Tiden har ikke kunnet bryde hendes svævende Gangs Harmoni eller hendes Skikkelses evigunge Ynde. Kærligheden har ikke forandret hendes barnlige Aandedræts Sødme, og Tiden har intet røvet hende af hendes fyldige Haar, hvor hele Sydfrankrigs Levekraft i rødgule Parfumer aander ud i djævelsk forvirrende Duft: Nimes, Aix, Arles, Avignon, Narbonne og Toulouse, dejlige Byer, velsignede af Solen, mættede med Elskov!
-
-Tiden og Kærligheden har forgæves sat Tænder i hende; de har ikke kunnet forminske hendes Drengebrysts vage, men evige Skønhed.
-
-Maaske er hun medtaget, men hun er ikke træt, og altid er hun beredt, saa at man ved Synet af hende kommer til at tænke paa de ægte Raceheste, som den virkelige Kenders Blik strax opdager, selv foran Drosken eller Kærren.
-
-Og saa er hun saa blid og saa glødende! Hun elsker, som man elsker om Efteraaret; man skulde næsten tro, at Vinterens Nærmelse tænder ny Ild i hendes Hjærte, og hendes slaviske Ømhed trætter aldrig.
-
-<pb n="236" facs="241.jpg"/><nonum><center>Any where out of the world.</center></nonum>
-
-Dette Liv er et Hospital, hvor hver Syg begærlig higer efter at skifte Seng. En vilde lide ved at komme til at ligge ligeoverfor Ovnen, og en anden tror, at han vilde blive rask, dersom han laa henne ved Vinduet.
-
-Jeg for mit Vedkommende har en Følelse af, at jeg altid vilde befinde mig vel der, hvor jeg ikke er, og dette Spørgsmaal om at skifte Opholdssted er et af dem, jeg bestandig drøfter med min Sjæl.
-
-— Sig mig, Sjæl, stakkels forkomne Sjæl, hvad mener du om at bo i Lissabon? Der maa der være varmt, og der kan du igen tø op og blive livlig som et Firben. Denne By ligger ved Havets Bred; man fortæller, at den er bygget af Marmor, og at Folket der bærer et saadant Nag til Planteriget, at det river alle Træer op med Rode. Det maa være et Land for dig, et Land skabt af Lys og Sten, og Vandet, for at spejle dem begge!
-
-Min Sjæl svarer ikke.
-
-— Jeg véd, du elsker Hvile og skiftende Billeder. Vil du da til Holland og slaa Bo i dette saliggørende Land? Maaske vil du finde Glæde i denne Egn; du har jo saa ofte beundret Afbildninger deraf i vore Musæer. Hvad mener du om Rotterdam, du, der elsker Masteskove og Skibe, fortøjede ved Husenes Fod?
-
-Min Sjæl er stadig stum.
-
-— Maaske vilde du synes bedre om Batavia? Der vilde vi finde Europas Aand, viet til Tropernes Skønhed.
-
-Ikke et Ord. — Er min Sjæl da død?
-
-— Er du da bleven saa dorsk og sløv, at du kun finder Behag i din egen Elendighed? Hvis saa er, da lad os fly til de Lande, der er i Slægt med Døden. — Nu véd jeg, hvad vi bør! Vi rejser til Torneå. Længere endnu, til Østersøens yderste Krog; endnu længere bort fra Livet, om vi kan; lad os slaa os ned ved Nordpolen; der strejfer Solen kun Jorden paa skraa, og Lysets og<pb n="237" facs="242.jpg"/>Nattens langsomme Skiften undertrykker enhver Afvexling og forøger Ensformigheden, dette det Halve af det store Intet. Der kan vi længe bade os i Mørke, medens Nordlysene, til vor Lyst, prange med rosenrøde Straaler, ligesom Genskin af et Fyrværkeri i Helvede!
-
-Endelig bryder min Sjæl ud, og viseligen raaber den til mig:
-
-— Ligemeget hvor! ligemeget hvor! naar det blot er udenfor denne Verden!
+<pb n="236" facs="241.jpg"/><nonum><center><span lang="en">Any where out of the world.</span></center></nonum>
+  Dette Liv er et Hospital, hvor hver Syg begærlig higer efter at skifte Seng. En vilde lide ved at komme til at ligge ligeoverfor Ovnen, og en anden tror, at han vilde blive rask, dersom han laa henne ved Vinduet.
+  Jeg for mit Vedkommende har en Følelse af, at jeg altid vilde befinde mig vel <w>der</w>, hvor jeg ikke er, og dette Spørgsmaal om at skifte Opholdssted er et af dem, jeg bestandig drøfter med min Sjæl.
+  — Sig mig, Sjæl, stakkels forkomne Sjæl, hvad mener du om at bo i Lissabon? <w>Der</w> maa der være varmt, og der kan du igen tø op og blive livlig som et Firben. Denne By ligger ved Havets Bred; man fortæller, at den er bygget af Marmor, og at Folket der bærer et saadant Nag til Planteriget, at det river alle Træer op med Rode. Det maa være et Land for dig, et Land skabt af Lys og Sten, og Vandet, for at spejle dem begge!
+  Min Sjæl svarer ikke.
+  — Jeg véd, du elsker Hvile og skiftende Billeder. Vil du da til Holland og slaa Bo i dette saliggørende Land? Maaske vil du finde Glæde i denne Egn; du har jo saa ofte beundret Afbildninger deraf i vore Musæer. Hvad mener du om Rotterdam, du, der elsker Masteskove og Skibe, fortøjede ved Husenes Fod?
+  Min Sjæl er stadig stum.
+  — Maaske vilde du synes bedre om Batavia? Der vilde vi finde Europas Aand, viet til Tropernes Skønhed.
+  Ikke et Ord. — Er min Sjæl da død?
+  — Er du da bleven saa dorsk og sløv, at du kun finder Behag i din egen Elendighed? Hvis saa er, da lad os fly til de Lande, der er i Slægt med Døden. — Nu véd jeg, hvad vi bør! Vi rejser til Torneå. Længere endnu, til Østersøens yderste Krog; endnu længere bort fra Livet, om vi kan; lad os slaa os ned ved Nordpolen; der strejfer Solen kun Jorden paa skraa, og Lysets og<pb n="237" facs="242.jpg"/>Nattens langsomme Skiften undertrykker enhver Afvexling og forøger Ensformigheden, dette det Halve af det store Intet. Der kan vi længe bade os i Mørke, medens Nordlysene, til vor Lyst, prange med rosenrøde Straaler, ligesom Genskin af et Fyrværkeri i Helvede!
+  Endelig bryder min Sjæl ud, og viseligen raaber den til mig:
+  — Ligemeget hvor! ligemeget hvor! naar det blot er udenfor denne Verden!
 </prose>
 </body>
 </text>
@@ -794,14 +645,14 @@ jeg vil i stolte Stunder
 bestige Dionysos' Karm
 og tæmme Løvehunner.
 
-Jeg vilej tumle Hest og Hørs,
+Jeg vil ej tumle Hest og Hors,
 hvis jeg kan klappe Tigre;
 saa fæst mig til dit Favntags Kors
 med Nagler og med Spigre!«
 
 Hun snurrer blot paa Hælen rundt,
-mens du, i Hjertekranked,
-gad køle Kindenet Sekund
+mens <w>du</w>, i Hjærtekrankhed,
+gad køle Kinden et Sekund
 mod hendes høje Slankhed!
 
 . . . Herre Gud fri os naadeligst
@@ -844,16 +695,16 @@ som ruged hun stum paa en Drøm, der gik under.
 Den fine Pande bag brunsort Haar
 og disse Øjne saa trofast-sære
 synes at huske en Ven, hun har kær,
-som er langt herfra, ej værdig sin Ære! —
+som er langt herfra, ej værdig sin Ære!
 
 . . . Og naar vi har danset den sidste Tur,
 de klapper i Hænderne kaade.
 Og Rheinlænder-Polkaen fejer dem med,
-til Kinderne ler og dugges vaade;
+til Kinderne ler og dugges vaade.
 
 Naar Ballet er endt, er det sildig Nat;
 vor Klynge ned ad Trapperne famler.
-Kathinka'træder først ud i Sneen paa Taa,
+Kathinka træder først ud i Sneen paa Taa,
 mens Skørterne med Haanden hun samler.
 
 Saa gyser hun, trykker den kærestes Arm
@@ -866,7 +717,7 @@ der kradser elektrisk, med Ynde.
 Men Frøken Johanne er stille og mild,
 hun véd: »Kun muntre Mennesker kan synde«.
 
-<pb n="260" facs="265.jpg"/>Dog han, som er med hende, tog hendes Haand:
+<pb n="260" facs="265.jpg"/>Dog <w>han</w>, som er <w>med</w> hende, tog hendes Haand:
 »Hvad Lykke ved Tummel og Latter?
 Nej den, som er venligst og dybest i Sorg,
 sin Vellyst vidunderligst fatter«.
@@ -888,31 +739,31 @@ sit fine og tænksomme Hoved —?
 
 <pb n="261" facs="266.jpg"/><nonum><center>Aaret rundt.</center></nonum>
 
-Saa snart jeg Violer kan sanse,
-da længes jeg tyst efter Græs,
-efter krusede Bukar-Kranse
-og Landsbyers Pile og Gæs —
+  Saa snart jeg Violer kan sanse,
+  da længes jeg tyst efter Græs,
+  efter krusede Bukar-Kranse
+  og Landsbyers Pile og Gæs —
 fjærnt ud over Fodtrins-Dønningen
 mellem Søndermarken og Grønningen!
 
-Paa frodige Sommeregne
-gaar Dagen i Eng sig varm,
-og Korn alle vide Vegne
-blotter sin solbrændte Barm.
+  Paa frodige Sommeregne
+  gaar Dagen i Eng sig varm,
+  og Korn alle vide Vegne
+  blotter sin solbrændte Barm.
 Det dufter af Mjødurt; og Bygget faldt
 i drukne Drømme om Malt — om Malt!
 
-Men i den grønne Oktober
-med Solskin af plettet Guld
-jeg drømmer om Urskov og Cooper
-blandt Blade og fugtig Muld
+  Men i den grønne Oktober
+  med Solskin af plettet Guld
+  jeg drømmer om Urskov og Cooper
+  blandt Blade og fugtig Muld
 og gaar til en Dam bag Østerbro
-at fiske <i>Alger og Krebseklo.</i>
+at fiske <i>Alger</i> og <i>Krebseklo.</i>
 
-Ved Lygter i taaget Vinter
-er alle Hexe graa.
-Men vaarlige Hyacinter
-bag snehvide Ruder staa.
+  Ved Lygter i taaget Vinter
+  er alle Hexe graa.
+  Men vaarlige Hyacinter
+  bag snehvide Ruder staa.
 Og Stjærnekaaben sit Dronningeblaa
 vil om Frostnattens Marmorskuldre slaa.
 
@@ -935,9 +786,9 @@ vil om Frostnattens Marmorskuldre slaa.
 <body>
 <poetry>
 Der sad tre Digtere og en halv:
-en Solgud, en Alf, en Nervøs, som skjælv,
+en Solgud, en Alf, en Nervøs, som skjalv,
 og den halve, som spillede Loke,
-for han gjorde ikke Epoke.
+for <w>han</w> gjorde ikke Epoke.
 
 Saa talte den halve dem til paa Stand:
 »Du Solgud, du Alf, du nervøse Mand!
@@ -947,7 +798,7 @@ hvad om vi i Aften begynder
 at haane hverandres Synder?«
 
 Men Solguden vrissede: »lad os i Fred!«
-og Alfen blev bleg og blev rød deraf,
+og Alfen blev bleg og blev rød derved,
 den nervøse hued det ilde,
 dog ikke tav Loke stille:
 
@@ -956,17 +807,17 @@ skønt ingen Sind' vi hverandre forstod.
 Jeg mener, den Glæde er liden;
 vi skal jo dog misunde siden«.
 
-»Naa«, svarede Solguden, jeg byder dig Fred,
-for dig er der intet at misunde ved.«
+»Naa«, svared den Solgud, <w>jeg</w> byder dig Fred,
+for <w>dig</w> er der intet at misunde ved.«
 Da greb ham Loke behænd' ved hans Knap:
-»Du Sollys-Herald og Skribent for »de mange«,
+»Du Sollys-Herold og Skribent for »de mange«,
 om <i>hvordan en Solstraale lader sig fange!</i>
 Stilen er »Landevej«, Solen af Pap«.
 
 »Haa haa!« og »naa naa!« lo de andre baade,
 men Solguden harmedes over al Maade.
 
-<pb n="288" facs="293.jpg"/>Men Loke før fort: »Men du, nervøse!
+<pb n="288" facs="293.jpg"/>Men Loke fôr fort: »Men <w>du</w>, nervøse!
 dine Vers, disse <i>malende, melodiøse,</i>
 er som et Tempel, et stolt Monument;
 paa Indgangen staar med højtideligt Prent:
@@ -974,10 +825,10 @@ Her ligger — lad Verden dem aldrig savne —
 dødfødte Kongebørn kongeligt begravne!«
 
 »Haa haa!« og »naa naa!« lod de andre to,
-men han, som det gjaldt, var lidet fro.
+men <w>han</w>, som det gjaldt, var lidet fro.
 
 »Og Alf, du vege, vemodige Væsen,
-dine <i>odes barbarés</i> mig kiler i Næsen;
+dine <i><span lang="fr">odes barbares</span></i> mig kiler i Næsen;
 dine Vers, som jeg har et uendeligt Grin a',
 forsætter mig helt til det indre Kina«.
 
@@ -994,15 +845,14 @@ Nu har du Spot, som kan ætse og bide,
 men dine Værker er fjottede blide.
 Og derfor med Uret du kom herhen
 at haane os, som er bedre Mænd!«
-
-— — —
+<nonum>— — —</nonum>
 
 Men ogsaa var der en Maler til Stede,
 det voldte ham liden Gammen og Glæde.
 Og den Gang Striden tog bedst paa Vej,
 han maatte i Gaarden at brække sig.
 
-<nonum><right>1885.</right></nonum>
+<nonum>1885.</nonum>
 <nonum><right>Antonius Gynt.</right></nonum>
 </poetry>
 </body>
@@ -1029,7 +879,7 @@ han har vist en Skjælm bag sit Øre?
 
 Jeg sadler op min raske Hest
 hvert Aar ved Foraarstid;
-den er lidt vild og gør lidt Blæst,
+den er lidt vild og gjør lidt Blæst,
 men jeg er god og blid.
 
 Jeg synger ud min friske Sang
@@ -1040,17 +890,21 @@ vaagn op du fri Natur.
 — Og fandt jeg paa en Skalkestreg,
 kom mangen en tilkort;
 men møder jeg den unge Maj,
-hul hej — saa maa jeg bort.
+hu! hej — saa maa jeg bort.
+
+----
 
 <pb n="335" facs="340.jpg"/>Nu kommer den unge straalende Maj,
 hun ager i gylden Karm;
 en Blomstervind fra Mark og Vej
-gør Kinden smilende varm.
+gjør Kinden smilende varm.
 
 Og Solen tænder sin lyseste Glød
 i Pigens duftende Haar;
 den enes Liv er den andens Død,
 nu sejred den unge Vaar.
+
+----
 
 Kom lad os tage vort fejreste Skrud
 til Dans under Skovens Kroner,
@@ -1079,24 +933,28 @@ og gav os sin lyse Daab.
 Der svømmer en Stjærne i Nathimlens dunkelblaa Flod,
 den kaster sit Glimmerskær over Taarne og Kupler,
 den lyser mod Maalet frem for min hastende Fod,
-mens mit Hjerte Gensynets Fryd i Møde alt jubler.
+mens mit Hjærte Gensynets Fryd i Møde alt jubler.
 Jeg øjner en Skikkelse, mørk mod et lysnet Gardin,
 jeg skimter en Flig af et let og flagrende Lin,
 der vifter imod mig hist oppe fra som et Banner.
-Jeg svinger mig over Balkonens gitrrede Karm
+Jeg svinger mig over Balkonens gitrede Karm
 og kender det bløde Tryk af en favnende Arm,
+
 mens to Læbepars stammende Elskovsord i hinanden sig blander.
+
 
 Verona nu kalder sin Ungdom til ridderlig Færd,
 de rustes at drage til Kampen med Spyd og med Lanse.
 Jeg bliver alene tilbage, hvor du er mig nær, —
-hvad anser jeg Slagmarkens Hæder og Sejrenes Kranse?
+hvad ænser jeg Slagmarkens Hæder og Sejrenes Kranse?
 Din Elskov har drukket mig Blodet af Aarerne ud,
 har døvet og blindet min Hu for hvert manende Bud,
 dine Kys mit Mod og min Manddom uhjælpelig stjæler.
 Min Kamp er imod dine Øjnes betagende Magt —
-sløres de for mig, da viger jeg veg og forsagt;
+sløres <w>de</w> for mig, da viger jeg veg og forsagt;
+
 men min skønneste Sejr er, naar dig for Fode besejret jeg knæler.
+
 
 <pb n="381" facs="386.jpg"/>O elskte, dit Blik er som Sydlandets glødende Kvæld
 med Ildfluer tændt' paa hver Kvist af de sorte Cypresser.
@@ -1107,7 +965,9 @@ er din mejslede Skønheds Glans udødelig prud,
 naar du sænker dit Klædebons Flig fra den blændende Skulder.
 I din Latter bor der en Tarantella saa kaad,
 men Lavaglød i din Lidenskabs tunge Graad —
+
 og din Længsel blaaner som Middelhavet, der langeligt ruller.
+
 
 Der svømmer en Stjærne i Nathimlens dunkelblaa Flod
 mellem drivende Vrag af Solrødens synkende Skyer.
@@ -1118,6 +978,7 @@ og kender det bløde Tryk af din favnende Arm,
 medens Mund imod Mund i forventningsfuld Andagt sig bøje.
 Saa steder til Glemsel vi Timernes Uro og Kiv,
 og udenfor — fjærnt fra os — lever Verden sit Liv —
+
 mens mit Liv er din Favn, og min vide Verden dit straalende Øje.
 
 <nonum><right>Oscar Madsen.</right></nonum>
@@ -1131,7 +992,7 @@ mens mit Liv er din Favn, og min vide Verden dit straalende Øje.
   <subtitle>Af Mikajl Lermontov.</subtitle>
   <firstline>Med Sorg jeg ser paa vor unge Slægt!</firstline>
   <notes>
-    <note>Trykket angiver oversætteren som Knud Berlin i signaturen »Fra Russisk ved Knud Berlin«.</note>
+    <note>Knud Berlins oversættelse af Mikhail Lermontovs »<span lang="ru">Дума</span>«. Se <i><span lang="ru">Сочинения М. Ю. Лермонтова</span></i>, udg. Pavel Viskovatov, bind I, V. F. Richter, Moskva, 1891, s. 272–273 <a href="https://imwerden.de/pdf/lermontov_sochineniya_tom1_1891_text.pdf#page=297">↬</a>.</note>
   </notes>
   <source pages="388-389" facsimile-pages="394-395"/>
   <keywords>berlin</keywords>
@@ -1227,11 +1088,11 @@ den evige Kællingefrygt for at faa
 en friskende Braadsø, en blæstsplintret Raa,
 alt —: saa fornuftigt, saa tamt!
 
-Vi vil ikke ligge forsigtig i Havn
+<w>Vi</w> vil ikke ligge forsigtig i Havn
 og vente til Stormen bli'r træt!
 nej, før vil vi døje lidt Kulde og Savn,
 og vende mod Braadsø og Brænding vor Stavn
-og slaa for, hvad vi kalder — Ret! —
+og <w>slaa for</w>, hvad <w>vi</w> kalder — <w>Ret</w>! —
 
 Halloj: Kammerater! saa støder vi fra!
 med Lyst og Humør skal det gaa;
