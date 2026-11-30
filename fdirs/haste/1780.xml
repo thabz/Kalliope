@@ -97,7 +97,8 @@ Dette Stykke blev til for en Leilighed, som en stor Deel af mine Arbeider: derfo
 </text>
 
 <!-- Side 2 er registreret særskilt som Forerindring. -->
-<text id="haste2026112905" ignore-tests="pagebreak-count">
+<!-- Trykket har »den den« på side 5. -->
+<text id="haste2026112905" ignore-tests="pagebreak-count,repeated-adjacent-word">
 <head>
   <title>Udsigt over Livet</title>
   <subtitle>
@@ -959,7 +960,8 @@ hvo hindrer da vor Fryd?
 </body>
 </text>
 
-<text id="haste2026112909">
+<!-- Trykket har »de de« på side 41. -->
+<text id="haste2026112909" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Havars Klage</title>
   <subtitle>et Monodrama</subtitle>
