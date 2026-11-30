@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jacobijg" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Johann Georg</firstname>
+    <lastname>Jacobi</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1740-09-02</date>
+      <place>Düsseldorf</place>
+    </born>
+    <dead>
+      <date>1814-01-04</date>
+      <place>Freiburg im Breisgau</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q68209</wikidata>
+  </identifiers>
+</person>
