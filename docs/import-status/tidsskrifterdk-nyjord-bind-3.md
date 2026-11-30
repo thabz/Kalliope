@@ -183,6 +183,26 @@ bind. Deres personposter har `biography-status status="not-found"` med
 dokumenteret søgning, og de skal have en synlig biografi, hvis en kilde
 senere identificeres.
 
+## Rettelser efter CI
+
+Første CI-kørsel fandt to kategorier af fejl, som er rettet:
+
+- »Musik« havde »forgår«; facsimilet (blad 137, s. 132) viser tydeligt
+  »forgaar« med to a'er, og teksten er rettet dertil.
+- »Digte i Prosa« har stednavnet »Torneå« (s. 236, blad 241), som er trykt
+  med å. Den kildebekræftede særform er bevaret med
+  `ignore-tests="single-a-ring-in-text"` på teksten; begrundelsen hører til
+  denne overlevering og PR'en, ikke til en læserrettet note.
+- Fallströms litterære periode er ændret til `se-nittitalisme`, og Lermontovs
+  personpost følger den gældende konvention for udenlandske digtere
+  (`country="un" nationality="ru"`), så `build-static` kan registrere
+  perioderne inden for landeområdet. Et ikke understøttet `wikipedia-sv`-id er
+  fjernet, og Strange og Rud har fået `?`-datoer og en dokumenteret litterær
+  periode, som korpustesten kræver for personposter med ukendte livsdata.
+- De to prosadigte har ikke længere `<firstline>`, da de har trykt titel og
+  kun prosablokke. Et `<pb>` i »Københavnske Vers« stod sidst på forrige
+  XML-linje; det er flyttet til første tegn på den nye side (trykt s. 259).
+
 ## Validering
 
 - `xmllint --noout --relaxng schemas/kalliopework.rng`: OK for begge nye
@@ -198,7 +218,10 @@ senere identificeres.
   genkontrolleret, ét dokumentationsfund afvist.
 - `npm test -- --runInBand --runTestsByPath __tests__/corpus/pagebreaks.test.js`:
   42/42 bestået.
-- `make test`: 153 test suites bestået (1 sprunget over), 2.806 tests bestået,
+- `npm run check-text-quality -- --min-date=2021-01-01`: ingen
+  tekstkvalitetsfejl (15 eksisterende advarsler andetsteds i korpusset).
+- `npm run build-static` med CI-flag: exit 0.
+- `make test`: 153 test suites bestået (1 sprunget over), 2.812 tests bestået,
   9 sprunget over, exit 0.
 
 ## Usikkerheder

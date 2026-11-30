@@ -109,7 +109,6 @@ och sagan börjar, der jag trott den slutad.
 <text id="michaelis2026113011" author="michaelis">
 <head>
   <title>Et Digt i Prosa</title>
-  <firstline>Ingen gør rig med saa lidt som en Kvinde</firstline>
   <source pages="65-67" facsimile-pages="71-73"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -252,7 +251,7 @@ sank vi ned i det brusende Hav,
 i det tonende, vuggende Dyb,
 hvor Savn ej lever,
 hvor Angst ej kendes,
-hvor Tvivl forgår
+hvor Tvivl forgaar
 i Elskovens straalende Nat.
 
 <nonum><right>Gustav Wied.</right></nonum>
@@ -453,14 +452,13 @@ Nu vil jeg lære af Bækken.
 </body>
 </text>
 
-<text id="baudelaire2026113011" author="baudelaire">
+<text id="baudelaire2026113011" author="baudelaire" ignore-tests="single-a-ring-in-text">
 <head>
   <title>Digte i Prosa</title>
   <subtitle>
     <line>Af Charles Baudelaire.</line>
     <line>Oversatte af Johannes Marer.</line>
   </subtitle>
-  <firstline>Sig mig, gaadefulde Mand, hvem elsker du højest?</firstline>
   <source pages="213-237" facsimile-pages="219-243"/>
   <keywords>marer</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -838,7 +836,7 @@ Kathinka, den fejende ranke, sig vender,
 trykker i Haanden os alle en Gang
 og dobbelt sin Kærestes Hænder.
 
-Johanne — den blege Kusine — staar<pb n="259" facs="264.jpg"/>
+<pb n="259" facs="264.jpg"/>Johanne — den blege Kusine — staar
 i Silke med Hoved paa skraa og grunder;
 Øjnenes Mørke spørger saa fjærnt,
 som ruged hun stum paa en Drøm, der gik under.
