@@ -382,6 +382,14 @@
     <type>mountain range</type>
     <parent ref="germany"/>
   </place>
+  <place id="bohemia">
+    <name>Bøhmen</name>
+    <canonical-name>Bohemia</canonical-name>
+    <wikidata>Q39193</wikidata>
+    <type>historical-region</type>
+    <alias>Bøhmens</alias>
+    <!-- Identifikation: https://www.wikidata.org/wiki/Q39193 ; omtalt i Minerva 1790, s. 365 og 367. -->
+  </place>
   <place id="bois-de-la-batie">
     <name>Bois de la Bâtie</name>
     <type>wooded hill</type>
@@ -775,6 +783,15 @@
     <name>Drammen</name>
     <wikidata>Q26525</wikidata>
     <type>city/municipality</type>
+  </place>
+  <place id="dronninggaard">
+    <name>Dronninggård</name>
+    <type>estate</type>
+    <alias>Dronninggaard</alias>
+    <alias>Dronningaard</alias>
+    <alias>Næsseslottet</alias>
+    <parent ref="denmark"/>
+    <!-- Drevons gravskrift i parken: https://museer.rudersdal.dk/drevon-obelisken ; identifikation med Næsseslottet: https://lex.dk/Dronningg%C3%A5rd -->
   </place>
   <place id="duchy-schleswig">
     <name>Slesvig</name>
@@ -3714,6 +3731,13 @@
     <type>town/comune</type>
     <alias>Sorrent</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="south-pole">
+    <name>Sydpolen</name>
+    <wikidata>Q933</wikidata>
+    <type>geographic-point</type>
+    <alias>Sydpol</alias>
+    <!-- Identifikation: https://www.wikidata.org/wiki/Q933 ; omtalt i Minerva 1790, s. 244. -->
   </place>
   <place id="southern-jutland">
     <name>Sønderjylland</name>
