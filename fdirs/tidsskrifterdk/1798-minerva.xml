@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1798-minerva" author="tidsskrifterdk" status="complete" type="periodical" parent="1785-1807-minerva">
+<kalliopework id="1798-minerva" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1785-1807-minerva">
 <workhead>
   <title>Minerva</title>
   <breadcrumbtitle>1798</breadcrumbtitle>
   <year>1798</year>
-  <notes>
-    <note editorial="true">Delimport af bind 54: oktober, s. 1–120, og november, s. 121–248. December, s. 249–372, er udeladt og behandles i #2454. S. 294–295 i decemberhæftets »Om Forberedelse til Skoleembeder« mangler i skanningen, jf. <a href="https://books.google.com/books?id=iFo3AAAAMAAJ&amp;pg=PA293">↬</a> og <a href="https://books.google.com/books?id=iFo3AAAAMAAJ&amp;pg=PA296">↬</a>.</note>
-  </notes>
   <pictures>
     <picture src="1798-minerva-54-p1.jpg" type="titlepage" primary="true">
       <transcription>Minerva / et / Maanedsskrift // October, November, December / 1798 // Kiøbenhavn / Trykt hos Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
@@ -15,6 +12,7 @@
   <pagebreaks/>
   <proofreadings>
     <proofreading model="hy4-flash-free" datetime="2026-11-29T05:10:20+01:00"/>
+    <proofreading model="gpt-6.2-sol" datetime="2026-12-01T22:41:55+01:00"/>
   </proofreadings>
   <errata status="none"/>
   <source id="bd51" href="https://uforbederlig.dk/tidsskrifter/Minerva-13aarg.htm">
@@ -52,37 +50,38 @@
 
 <text id="rahbek2026112901" author="rahbek">
 <head>
-  <title>Til Sverrigs Regent efter den Forordning hvorved Trykkefrihed viises Sverrig</title>
+  <title>Til Sverrigs Regent efter den Forordning hvorved Trykkefrihed viistes Sverrig</title>
   <firstline>Mit Fædreland end aldrig har</firstline>
   <notes>
-    <note editorial="true">I Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801) er digtet opført under Knud Lyne Rahbek, s. 201 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=216">↬</a>. Trykket er signeret »Mød.« på s. 78 og »R. R.« på s. 80.</note>
+    <note editorial="true">I Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801) er digtet opført under Knud Lyne Rahbek, s. 201 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=216">↬</a>. Trykket er signeret »K. R.« på s. 80.</note>
   </notes>
   <source in="bd54" pages="78-80" facsimile-pages="86-88"/>
+  <places>
+    <place ref="sweden" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="la">
-Atque utinam hic jam possent hac vota valere!
-Pro illo duros non tetigere Deos.
-Ov. Trist.
+Atque utinam hic jam possent hæc vota valere!
+Pro illo duros non terigere Deos.
+<right><i>Ov. Trist.</i></right>
 </epigraph>
 <poetry>
   Mit Fædreland end aldrig har
-Bort Smigger lyde fra min Tunge;
-Men naar af Dyd jeg tryklet var,
+Hørt Smigger lyde fra min Tunge;
+Men naar af Dyd jeg tryllet var,
 Jeg maatte den til Ære sjunge.
 
   Prinds! du som paa Fornuftens Vei
-Vil Tankens frie Gang ombegne;
+Vil Tankens frie Gang omhegne;
 Om ei til dig, hvem skulde jeg
-Frie Tankers Førstegrede egne:
-
-<right>Mød.</right>
+Frie Tankers Førstegrøde egne.
 
 <pb n="79" facs="086.jpg"/>  Modtag den huld, jeg vel det veed
 Dig bedre Skialder Offer yde;
 Men skulde du forsmaae, forskyde
-Et arligt Brysts Erkiendtlighed.
+Et ærligt Brysts Erkiendtlighed.
 
   Du sagde, da Alfaders Haand
 Gav Sjælen Frihed til at tænke;
@@ -92,7 +91,7 @@ Var Menneskelighed at krænke.
   Dit Fædreland har du bekiendt,
 At Sandhed er dets Ret og Lykke,
 Og, at hvor Lyset vel er tændt,
-Ei Volden meer tør undertrykke.
+Ei Vælden meer tør undertrykke.
 
   Du skienkte Uskyld Dyd igien
 Sin Ret at trænge frem til Thronen,
@@ -106,10 +105,7 @@ Hvor Sandheds Hære samle sig.
 
   Prinds! den maae være dydig Mand,
 Der kan i Sandhed see sin Ære.
-
-<right>Overs.</right>
-
-<pb n="80" facs="087.jpg"/>  O værdige mit Fædreland
+<pb n="80" facs="087.jpg"/>O værdiges mit Fædreland
 Endnu een Tryghed at beskiere.
 
   Lad aldrig Dommeren faae Magt
@@ -128,11 +124,11 @@ Lod du os slutte, o Regent!
 Hvad os din Middag har tilrede!
 
   Bliv ved, og paa din tunge Bane
-Er Sandheden og Mennesker,
-Dig altid Dyder være Bane,
+Ær Sandheden og Mennesker,
+Dig altid Dyder være Vane,
 Og Hæder vorde skal din Ret! —
 
-R. R.
+<nonum><right>K. R.</right></nonum>
 </poetry>
 </body>
 </text>
@@ -148,76 +144,80 @@ R. R.
 
 <text id="lundca2026112901" author="lundca">
 <head>
-  <title>Reidar Griotgiordson</title>
-  <firstline>Stor var du, Normand! i din Vaabens Ruste</firstline>
+  <title>Reidar Grotgiordson</title>
+  <firstline>Stor var du, Normand! i din Vadmels Kofte</firstline>
   <dates>
     <written>1796-11-01</written>
   </dates>
   <notes>
-    <note editorial="true">Indholdsfortegnelsen tilbind 54, november, s. IV, angiver »Hr. C. Lund«. Nyerups register fører en anden bearbejdelse af samme emne på s. 198 under Jens Zetlitz.</note>
+    <note editorial="true">Indholdsfortegnelsen til bind 54, november, s. IV, angiver »Hr. C. Lund«. Nyerups register fører en anden bearbejdelse af samme emne på s. 198 under Jens Zetlitz.</note>
   </notes>
   <source in="bd54" pages="194-197" facsimile-pages="202-205"/>
+  <places>
+    <place ref="norway" relation="subject"/>
+    <place ref="dovrefjell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-  Stor var du, Normand! i din Vaabens Ruste,
-Da, som din Dovre stolt, og frie som den,
-Du for din Konge stod i Nødens Løfte,
-Og helste ham, som Venmen hilser Ven.
+  Stor var du, Normand! i din Vadmels Kofte,
+Da, som din Dovre stolte, og frie som den,
+Du for din Konge stod i Høye-Lofte,
+Og helste ham, som Vennen hilser Ven.
 
-  Eent fik blodfindet Spilling dig at lære
-Med kryber Sprog at nærmes Kronens Fod.
-Dit mandige: Guds Fred, Fader min! var Ære
+  Seent fik blødsindet Spyling dig at lære
+Med Kryber-Sprog at nærmes Tronens Fod.
+Dit mandige: Guds Fred, Faer min! var Ære
 For Konge og den Mand, som for ham stod.
 
-<pb n="195" facs="202.jpg"/>  Eent nam du ordrigt Vaas og Hofmands Læder,
+<pb n="195" facs="202.jpg"/>  Seent nam du ordrigt Vaas og Hofmands Lader,
 Og allerunderdanigst dig at snøe;
 Men hedrede din Konge, som din Fader,
-Og var, som Ven, ham end i Døden true.
+Og var, som Ven, ham end i Døden troe.
 
   Paa Tinge sad du der, og mandig dømte
-Din Herskeres Dom, og Rettighed, og Magt:
+Din Herskeres Dont, og Rettighed, og Magt:
 Blev han end vreed, du ei dit Sæde rømte;
-Dig, som fribaaren Mand, han skylder Agt.
+Dig, som Fribaaren Mand, han skylder Agt.
 
   Og gialdt det Land, at værge eller vinde,
 Du tog din faste Hielm og gode Sværd:
 Besoldet gik du ei mod Landets Fiende;
-Men fred, som Kongen frie, for eget Værd.
+Men stred, som Kongen frie, for eget Værd.
 
   Var end den Mand, dig Skiebnen underlagde,
 I alt ei god og retviis, dog du slog
-Som erlig Mand for den, du Troe tilsagde,
-Naar Uheld ham af Fædres Throne jog.
+Som ærlig Mand for den, du Troe tilsagde,
+Naar Uheld ham af Fædres Trone jog. —
 
   Saa Harald Gilles Æt fandt Reidar stride
 For fordums Konge. Ham ei sviger han.
-Ussat, ulykkelig, han trøste dog lide
-Paa prøvet brave Ven og Kriger ham.
+Afsat, ulykkelig, han trygt dog lide
+Paa prøvet brave Ven og Kriger kan.
 
-<pb n="196" facs="203.jpg"/>  Mishandlet Magnus var<footnote>Magnus Sigurdsen, siden kaldet Blinde, blev af sin Medbeiler, Harald Gille, efter at være overvunden i et Søeslag, afsat fra Regieringen, og af hans Trelle blindet og i andre Maader lemlæstet og mishandlet. Anledningen af Snorre Sturlesen, og af store og gode Handlinger. See Side 167.</footnote>; dog, Hersker Bølde
-Har end Tillokkelser. Han vove gil
+<pb n="196" facs="203.jpg"/>  Mishandlet Magnus var<footnote>Magnus Sigurdsen, siden kaldet Blinde, blev af sin Medbeiler, Harald Gille, efter at være overvunden i et Søeslag, afsat fra Regieringen, og af hans Trelle blindet og i andre Maader lemlæstet og mishandlet. Anledningen af Snorre Sturlesen, og af store og gode Handlinger. See Side 167.</footnote>; dog, Hersker Vælde
+Har end Tillokkelser. Han vove vil
 Mod Haralds Sønner Dyst: det da skal gielde,
 Om Tronen ham endnu ei hører til.
 
   Af Sigurd Slembidegn forledt, han prøver
 Ved Søeslag at gienvinde Fortids Værd;
 Men Slaget ham hans bedste Folk berøver,
-Og gamle Uheld iler i hans Færd.
+Og vante Uheld iler i hans Færd.
 
-  Omfonst hans Mænd de stærke Buer spende
-Med senet Arm, og Piil og Blide-Kast<footnote>Skud af Steenblider eller Steen-Tyffer, Ballistæ, v. catapultæ.</footnote>
-Som Hagelstyring ind paa Fienden sende,
-Og verge Stavn, til troefast Hierte brast:
+  Omsonst hans Mænd de stærke Buer spende
+Med sened’ Arm, og Piil og Blide-Kast<footnote>Skud af Steenblider eller Steen-Stykker, Ballistæ, v. catapultæ.</footnote>
+Som Hageliilning ind paa Fienden sende,
+Og værge Stavn, til troefast Hierte brast:
 
   Alt entrer Fienden hans forgyldte Drage,
-Og stænker Silke, Segl med slagnies Blod,
+Og stænker Silke-Segl med slagnes Blod,
 <pb n="197" facs="204.jpg"/>Og alt er tabt; dog, Reidar er tilbage.
 Sin Herre end at redde han har Mod.
 
   Til næste Skib han vover ham at bære;
-Mens Spyd og Pile føi om værgeløs Barm,
+Mens Spyd og Pile fløi om værgløs Barm, —
 De giennembores. — Reidar faldt med Ære,
 Og Magnus døde i hans hulde Arm.
 
@@ -227,7 +227,7 @@ Og priser ham lyksalig, som saa faldt:
 Ei svigted' han naar det om Prøver gialdt.«
 
 <nonum>Første Nov. 1796.</nonum>
-<right>C. Lund.</right>
+<nonum><right><w>C. Lund.</w></right></nonum>
 </poetry>
 </body>
 </text>
@@ -238,64 +238,68 @@ Ei svigted' han naar det om Prøver gialdt.«
   <title>Reidar Griotgårdson</title>
   <subtitle>
     <line>(En Vise om Troeskab mod Kongen).</line>
-    <line>Melodie: Jeg kiendte en Alder.</line>
+    <line>Melodie: Jeg kiender en Alder.</line>
   </subtitle>
-  <firstline>Af Harald den gilße Kong Magnus den Blinde</firstline>
+  <firstline>Af Harald den gilske Kong Magnus den Blinde</firstline>
   <notes>
-    <note editorial="true">Indholdsfortegnelsen angiver »Samme Helt besiungne af Hr. J. Zetlitz i sine Sange for den norske Bondestand«. Nyerups register fører visa under Jens Zetlitz.</note>
+    <note>Ved at meddele dette Digt, troer undertegnede det ikke upassende at tilføie en anden Bearbeidelse af samme Æmne, der fandtes i en Samling, som langt fra ikke synes at være optaget med fortient Opmærksomhed, eller rettere næsten at være ganske ukiendt her, nemlig Zetlitzes Sange for den norske Bondestand, udkomne 1795, der ustridig have Fordring paa et Sted ved Siden af Edvard Storms, og Cl. Frimanns deilige Almuesange. <i>K. R.</i></note>
+    <note editorial="true">Indholdsfortegnelsen angiver »Samme Helt besiungne af Hr. J. Zetlitz i sine Sange for den norske Bondestand«. Nyerups register fører visen under Jens Zetlitz.</note>
   </notes>
   <source in="bd54" pages="198-200" facsimile-pages="206-208"/>
+  <places>
+    <place ref="norway" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-  Af Harald den gilße Kong Magnus den Blinde
+  Af Harald den gilske Kong Magnus den Blinde;
 Nedstødt fra sin Throne, til Kloster drog hen.
 Da Harald var død, tænkte Magnus at vinde
 Af Sigurd og Ingi sit Rige igien. —
 Trods staalsatte Hierte og hadefuldt Sind,
 For Reidar flød Taarer paa fiendtlige Kind.
 
-  Men Magnus var fod til at sørge og lide,
+  Men Magnus var fød til at sørge og lide,
 Og Vanheld ledsagede alle hans Fied;
 Dog Reidar var troefast; med Magnus at stride,
-Med Magnus at falde var Reidar bereed. —
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Med Magnus at falde var Reidar bereed.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
-  Hinside et Søe-Slag skal Striden afgiøre,
-Hvalom ved Holmen den Kampen gik an;
+  Omsider et Søe-Slag skal Striden afgiøre,
+I Hvalom ved Holmen den Kampen gik an;
 Mod Snekkerne, Sigurd og Ingi anføre,
 Den svagere Magnus ei længe holdt Stand.
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
 <pb n="199" facs="206.jpg"/>  Nu Haralds de seirende Sønner sig trænge
-Til Magnuses Skib — snart i Fiendens Haand
-Elendige Magnus mage falde — ei længe
-Bethænker sig Reidars beskyttede Aand.
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Til Magnusses Skib — Snart i Fiendens Haand
+Elendige Magnus maae falde — Ei længe
+Bethænker sig Reidars besluttede Aand.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
   Han glemmer sin Fare, sit Vaaben bortkaster,
 Fra Skiendsel, en Nordmand langt værre end Død,
 At redde sin Konge han broderlig haster,
-Afmægtige Magnus han bar i sit Skjød.
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Afmægtige Magnus han bær i sit Skiød.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
   »Gud følge dig Reidar!« — Nei Vanheld dig truer,
 Kong Magnus du redder ei selv ved din Dyd.
 Hør! sorgelig klinge de dødende Buer,
-Hør! sorgelig hvine de drebende Spyd.
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Hør! sorgelig hvine de dræbende Spyd.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
-  De ramme de Pile, de Eyd ikke svige!
+  De ramme de Pile, de Spyd ikke svige!
 Du Magnus seer døe i dit døende Favn.
 Da hørte man Sigurd og Ingi at sige:
 »Stort Norge, men større er, Reidar! dit Navn.
-Trods staalsatte Hierte og hadefuldt Sind, 2c.
+Trods staalsatte Hierte og hadefuldt Sind, &amp;c.
 
-<pb n="200" facs="207.jpg"/>  Om Reidar jeg qvad, og Hoiagtelses-Taare
+<pb n="200" facs="207.jpg"/>  Om Reidar jeg qvad, og Høiagtelses Taare
 Den troefaste Normand skal yde mit Qvad.
 Vee over den Usling, ham kalder en Daare,
-Han fraver, ham rammer den Dydiges Had. —
+Han kræver, ham rammer den Dydiges Had.
 Trods staalsatte Hierte, trods hadefuldt Sind,
 For Reidar flød Taarer paa fiendtlige Kind.
 </poetry>
@@ -305,7 +309,7 @@ For Reidar flød Taarer paa fiendtlige Kind.
 <text id="liebenbergmf2026112901" author="liebenbergmf">
 <head>
   <suptitle>
-    <line>Peter Friderich Suhms Minde.</line>
+    <line>Peter Fredrik Suhms Minde.</line>
     <line>En Tale, holden i det foreenede Selskab, hvis Formand han var.</line>
   </suptitle>
   <title>For Talen</title>
@@ -314,6 +318,9 @@ For Reidar flød Taarer paa fiendtlige Kind.
     <note editorial="true">Nyerups register fører »Cantate over Suhm« på s. 200 og 218 under Michael Friderich Liebenberg. Den trykte tale på s. 201–217 er prosa og er ikke transskriberet.</note>
   </notes>
   <source in="bd54" pages="200-201" facsimile-pages="208-209"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -333,15 +340,15 @@ I at skabe Lys og Gavn
 Ham til Mønster kaarer!
 
 <pb n="201" facs="208.jpg"/>O Sandheds unge Dyrker! viid,
-hans Aand paa Banen dig om svæver.
+hans Aand paa Banen dig omsvæver.
 Den søger Frugten af sin Id,
-Og af din Haand sin Stræbens Løn den fraver;
+Og af din Haand sin Stræbens Løn den kræver;
 Dens ædle Maal var Kundskab at udbrede,
 Og Yndlingens de end usikkre Trin
-Velddigen at lede
+Veldædigen at lede
 Til Sandheds Tempel ind.
 Mod denne Skytsaand du erkiendtlig vær!
-Du vorde ædel, god, og viis!
+Du vorde ædel, god; og viis!
 Da værdigen du sene Slægt skal lære
 Vor Suhms, vor Skytsaands Priis!
 </poetry>
@@ -360,7 +367,7 @@ Vor Suhms, vor Skytsaands Priis!
 Til Nordens Tvillingfolk
 Athene sørgende sit Blik henvender,
 En bitter Taare hendes Øie blænder. —
-Ak! dine Lovs bedste Tolk —
+Ak! dine Loves bedste Tolk —
 Din Yndling mellem Nordens Mænd,
 Og dine Venners faderligste Ven
 Den ædle Suhm — du her forgieves søger! —
@@ -370,27 +377,27 @@ Saa umiskiendt et Værd
 Som Menneske, som Borger, og som Lærd?
 Hvo grandsker nu i mørke Oldtids Bøger?
 Hvo drager Hedenolds de giæve Helte frem
-Fra Glemfels lange Nat, der skiulte dem,
+Fra Glemsels lange Nat, der skiulte dem,
 Og byder deres Minde hædret leve?
 Hvo griber Bragas Harpe nu igien? —
 Suhm! i din Gravhøi vi nedlægge den,
 Og aldrig, aldrig meer dens Strænge bæve!
 
-Græder, Nordens Sønner! græder,
-I, som have Viisdom kiær!
-Han — vort Danmarks bedste Fader —
-Suhm — vor Suhm er ikke meer!
-Prøver ei med Ord at male,
-Hvad I tabte her!
-Eders tause Graad skal tale
-Sandest, varmest om hans Værd!
-Eders veemodsfulde Taarer
-<pb n="219" facs="226.jpg"/>Vidne høit om Nordens Savn!
-Nævner takkende hans Navn!
-I at skabe Lys og Gavn
-Ham til eders Mønster kaarer!
+  Græder, Nordens Sønner! græder,
+  I, som have Viisdom kiær!
+  Han — vort Danmarks bedste Hæder —
+  Suhm — vor Suhm er ikke meer!
+  Prøver ei med Ord at male,
+  Hvad I tabte her!
+  Eders tause Graad skal tale
+  Sandest, varmest om hans Værd!
+  Eders veemodsfulde Taarer
+<pb n="219" facs="226.jpg"/>  Vidne høit om Nordens Savn!
+  Nævner takkende hans Navn!
+  I at skabe Lys og Gavn
+  Ham til eders Mønster kaarer!
 
-<right>M. Liebenberg.</right>
+<nonum><right><w>M. Liebenberg.</w></right></nonum>
 </poetry>
 </body>
 </text>
