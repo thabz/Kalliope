@@ -7,6 +7,7 @@
   <pagebreaks count-by="facsimile"/>
   <proofreadings>
     <proofreading model="hy4-flash-free" datetime="2026-11-28T22:35:33Z"/>
+    <proofreading model="gpt-6.2-sol" datetime="2026-12-01T22:40:55+01:00"/>
   </proofreadings>
   <pictures>
     <picture src="1792-minerva-27-p1.jpg" type="titlepage" primary="true">
@@ -54,9 +55,17 @@
 <head>
   <title>Hymne</title>
   <titleblock><part type="main" align="center"><line>Hymne</line></part><part type="sub" align="center"><line>Daniens Barde .... helliget.</line></part></titleblock>
-  <subtitle>Daniens Barde .... helliget.</subtitle>
-  <firstline>Com naar, søbt i rødsomt, chaotisk Mulm</firstline>
+  <firstline>Som naar, svøbt i rædsomt, chaotisk Mulm</firstline>
+  <notes>
+    <note editorial="true">Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 179, tilskriver digtet Claus Pavels <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=194">↬</a>.</note>
+  </notes>
   <source in="bd27" pages="281-282" facsimile-pages="287-288"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="mount-etna" relation="mentioned"/>
+    <place ref="niagara-falls" relation="mentioned"/>
+    <place ref="dovrefjell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -65,50 +74,50 @@ Ego mira poemata pango.
 <nonum><right>Horat.</right></nonum>
 </epigraph>
 <poetry>
-Com naar, søbt i rødsomt, chaotisk Mulm,
+Som naar, svøbt i rædsomt, chaotisk Mulm,
 Seraph Eloah, stor blandt Myriaders Hær,
 Med et frygteligt Harmblik
 Brat udsender bevinget Lyn;
 
-Verdner faae han — see, hvor de rulled bort —
+Verdner saae han — saae, hvor de rulled bort —
 Rullede bort — og sank mellem Æoner hen,
 Men, som dødsvangre Ætna
-Stod han evig, uroffet fast;
+Stod han evig, urokket fast;
 
-Tordners Knittren, stærkfuldt zidrende Lyn
+Tordners Knittren, skrækfuldt zidslende Lyn
 Over den gandske Jord spreder ægyptisk Nat:
 Sagte, lispende vover
-Støvet neppe et stammende: Ø!
+Støvet neppe et stamlende: O!
 
 <pb n="282" facs="287.jpg"/>Hist, hvor før blandt duftende Blomsterbed
-Mumlende Kildevæld risled' harmonisk frem;
+Mumlende Kildevæld risled' harmonisk frem:
 Voldsom, liig Niagara,
 Nu en Bjergstrøm fremvælter sig:
 
-Saa er Din Sang, Barde fra Danien!
+Saa er Diin Sang, Barde fra Danien!
 Liig Mæonidens Qvad lyder den stærk og fri:
 Phoebus vinked', da greb Du
-Norgens Olding den gyldne Luth,
+Nordens Oldings den gyldne Luth,
 
-Ha! hvor er jeg? Synen omspænder mig!
-Hult, som blandt Stormes Brøl, varlende Uglers Skrig
+Ha! hvor er jeg? Gysen omspænder mig!
+Huult, som blandt Stormes Brøl, varslende Uglers Skrig
 Skialdens dristige Toner
 Giennembæve min bange Aand.
 
-Dog! hvad hellig — uselt elysisk Fryd!
-Luftende Zephyr liig blandt hyacintne Væld,
-Sød, unævnelig Baande
-Langsomt fryber omfring mit Bryst!
+Dog! hvad hellig — usælt elysisk Fryd!
+Luftende Zephyr liig blant hyacintne Væld,
+Sød, unævnelig Vaande
+Langsomt kryber omkring mit Bryst!
 
 Dig — o Barde! ei tør jeg nævne Dig —
 O! i hver Cimbrers Barm prægedes dybt Dit Navn
-Det er Dig, som fremloffer
+Det er Dig, som fremlokker
 Cherubtoner af gyldne Stræng!
 
 Sammenudbasuner i Herthas Lund,
 Sønner af Braga: Hil! Daniens høie Skiald!
 Lyde festlige Pæan!
-Vores Echo gjentage det!!!
+Dovres Echo gientage det!!!
 </poetry>
 </body>
 </text>
@@ -135,7 +144,7 @@ Og Glædens Qvadrille man stiller sig i.
 Saa dandser! I Skiønne! Hop, hejsasa, hop!
 Rask svinger i Dandsen den yndige Krop!
 Til engang I valses af elskede Ven
-Med kjerlige Arme, I beed nok hvor hen.
+Med kierlige Arme, I veed nok hvor hen.
 
 Da hendandser Dagene froe og tilfreds
 I huuslige Glæders fortryllende Kreds,
@@ -143,21 +152,19 @@ Snart danner opvoxende Døttre igien
 Til engang som I at forherlige den.
 
 Og dandser, I Ynglinger! glade og froe!
-Ei søge vi Viisdom i sorgelig Roe!
+Ei søge vi Viisdom i sørgelig Roe!
 Hvo Glæderne søger blandt Venner, er viis,
 Og synger til Dandsens og Vennelags Priis.
 
-<pb n="284" facs="289.jpg"/>Selv Livet er iffun en underlig Dands,
+<pb n="284" facs="289.jpg"/>Selv Livet er ikkun en underlig Dands,
 Musiken dertil er Fornuft og lidt Sands;
-Af! tit af Naturen den Skiebne er fik,
+Ak! tit af Naturen den Skiebne er skik,
 I Livet at dandse foruden Musik.
 
 En Dands iblandt Venner den beste dog er,
 Saa dandser, I Piger og Ynglinger! her,
 Hvo Himlen om Sundhed og Glæde kun bad,
 Kan dandse sig sund og kan dandse sig glad.
-
-<nonum><right>Cælo</right></nonum>
 </poetry>
 </body>
 </text>

@@ -56,3 +56,24 @@ de ligger uden for denne delimport. Øvrige bind i årgangen er ikke en del af
 denne leverance. `bd27` og billedpositionerne genbruges ved senere
 delimport, så samme tekst ikke indlæses to gange. Årgangsværket forbliver
 `incomplete`, indtil de øvrige aftalte hæfter er indlagt.
+
+## Fornyet korrektur 1. december 2026
+
+Alle fire tekstsider er læst på ny i en uafhængig session, og 23 konkrete
+rettelser er efterkontrolleret mod farvefacsimilet. Blandt rettelserne er
+førstelinjens »Som naar, svøbt i rædsomt«, »Dovres Echo gientage det!!!« og
+fjernelse af den falske signatur »Cælo«, som var en fejllæst kustode.
+De to digte har henholdsvis ni og syv firlinjede strofer uden indryk.
+Alle strofegrænser, de to interne sideskift og typografien er visuelt kontrolleret.
+
+Pavels-tilskrivningen er desuden kontrolleret direkte på Nyerups trykte s. 179
+(PDF-side 194) og forsynet med kildehenvisning i teksten. Dubleret undertitel
+ved titelblokken er fjernet. Hymnen har stedrelationer til Danmark, Ætna,
+Niagara og Dovrefjell. Ætna og Niagara er registreret efter UNESCO og Wikidata;
+Niagara er vandfaldene, ikke en af byerne med samme navn.
+
+Variantkontrollen er gentaget på de korrigerede førstelinjer mod JSONL-korpusset
+og gav ingen kandidater. Ingen af de to digte kan dokumenteres som oversættelse.
+Eksterne genoptryk af Bal-Vise er fundet i KB's digitaliseringer af sangbøgerne
+`115308012378.pdf` (PDF-side 163) og `11530801303B.pdf` (PDF-side 55); de er ikke
+oprettet som nye tekstforekomster i denne korrektur.

@@ -2496,6 +2496,14 @@
     <alias>Circello</alias>
     <parent ref="italy"/>
   </place>
+  <!-- Kilder: https://whc.unesco.org/en/list/1427/ og https://www.wikidata.org/wiki/Q16990 -->
+  <place id="mount-etna">
+    <name>Ætna</name>
+    <wikidata>Q16990</wikidata>
+    <type>volcano</type>
+    <alias>Etna</alias>
+    <parent ref="sicily"/>
+  </place>
   <place id="mount-lebanon">
     <name>Libanon</name>
     <type>mountain range</type>
@@ -2608,6 +2616,15 @@
     <type>river</type>
     <alias>Nevastrømmen</alias>
     <parent ref="russia"/>
+  </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q34221 -->
+  <place id="niagara-falls">
+    <name>Niagara</name>
+    <wikidata>Q34221</wikidata>
+    <type>waterfall</type>
+    <alias>Niagaravandfaldene</alias>
+    <alias>Niagara Falls</alias>
+    <parent ref="america"/>
   </place>
   <place id="nidau">
     <name>Nidau</name>
