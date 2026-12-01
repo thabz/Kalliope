@@ -74,6 +74,14 @@
     <type>strait</type>
     <parent ref="denmark"/>
   </place>
+  <place id="altes-bad-pfaefers">
+    <name>Altes Bad Pfäfers</name>
+    <type>spa</type>
+    <alias>Bad-Pfäffers</alias>
+    <alias>Bad Pfäfers</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
   <place id="amager">
     <name>Amager</name>
     <wikidata>Q210396</wikidata>
@@ -240,6 +248,13 @@
     <name>Babylon</name>
     <type>ancient city</type>
     <alias>Babel</alias>
+  </place>
+  <place id="bad-ragaz">
+    <name>Bad Ragaz</name>
+    <type>town</type>
+    <alias>Ragaz</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="baerum">
     <name>Bærum</name>
@@ -1659,6 +1674,14 @@
     <type>palace</type>
     <alias>Hirschholm</alias>
   </place>
+  <place id="hjorungavag">
+    <name>Hjørungavåg</name>
+    <type>bay</type>
+    <alias>Hjorungevaag</alias>
+    <alias>Hjørungevaag</alias>
+    <parent ref="norway"/>
+    <!-- Sagafortællingens Hjorungevaag, ikke en sikker bestemmelse af den omstridte slagplads. Kilder: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=122 og https://lex.dk/Hj%C3%B8rungav%C3%A5g -->
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12317772 -->
   <place id="hojbro-plads">
     <name>Højbro Plads</name>
@@ -1750,6 +1773,12 @@
     <alias>Isefiorden</alias>
     <alias>Isefiord</alias>
   </place>
+  <place id="isted">
+    <name>Isted</name>
+    <type>village</type>
+    <parent ref="duchy-schleswig"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
   <place id="italy">
     <name>Italien</name>
     <canonical-name>Italy</canonical-name>
@@ -1794,6 +1823,12 @@
     <type>city</type>
     <alias>Hjerusalem</alias>
     <alias>Jorsal</alias>
+  </place>
+  <place id="jomsborg">
+    <name>Jomsborg</name>
+    <type>historical-settlement</type>
+    <parent ref="wendland-baltic"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=117 -->
   </place>
   <place id="jordan-river">
     <name>Jordan</name>
@@ -2102,6 +2137,13 @@
     <alias>Lac de Bienne</alias>
     <parent ref="switzerland"/>
   </place>
+  <place id="lake-constance">
+    <name>Bodensøen</name>
+    <type>lake</type>
+    <alias>Bodensøe</alias>
+    <alias>Bodensee</alias>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
   <place id="lake-esrum">
     <name>Esrum Sø</name>
     <canonical-name>Lake Esrum</canonical-name>
@@ -2167,6 +2209,13 @@
     <type>manor</type>
     <parent ref="funen"/>
   </place>
+  <place id="laufen-castle">
+    <name>Schloss Laufen</name>
+    <type>castle</type>
+    <alias>Laufen</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
   <place id="leipzig">
     <name>Leipzig</name>
     <type>city</type>
@@ -2196,6 +2245,13 @@
     <type>fjord</type>
     <alias>Liimfjorden</alias>
     <parent ref="jutland"/>
+  </place>
+  <place id="linth-canal">
+    <name>Linthkanalen</name>
+    <type>canal</type>
+    <alias>Linth-Canalen</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="liselund">
     <name>Liselund</name>
@@ -2765,6 +2821,12 @@
     <alias>Slottet</alias>
     <parent ref="odense"/>
   </place>
+  <place id="olten">
+    <name>Olten</name>
+    <type>town</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
   <place id="opplandene">
     <name>Oplandene</name>
     <canonical-name>Opplandene</canonical-name>
@@ -2881,6 +2943,13 @@
     <wikidata>Q3437</wikidata>
     <type>city</type>
     <alias>Peruggia</alias>
+  </place>
+  <place id="pfaefers-abbey">
+    <name>Kloster Pfäfers</name>
+    <type>monastery</type>
+    <alias>St. Pirminsberg</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
   </place>
   <place id="piazza-del-popolo">
     <name>Piazza del Popolo</name>
@@ -3014,6 +3083,13 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="rendsburg">
+    <name>Rendsborg</name>
+    <type>town</type>
+    <alias>Rendsburg</alias>
+    <parent ref="holstein"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
   <place id="reykjavik">
     <name>Reykjavík</name>
     <wikidata>Q1764</wikidata>
@@ -3146,6 +3222,12 @@
     <wikidata>Q177695</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="rorschach">
+    <name>Rorschach</name>
+    <type>town</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="rosenborg-castle">
     <name>Rosenborg Slot</name>
@@ -3342,6 +3424,13 @@
     <wikidata>Q51177</wikidata>
     <type>basilica</type>
     <parent ref="florence"/>
+  </place>
+  <place id="sargans">
+    <name>Sargans</name>
+    <type>town</type>
+    <alias>Sarganz</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="saxony">
     <name>Sachsen</name>
@@ -3813,6 +3902,20 @@
     <wikidata>Q402692</wikidata>
     <type>island</type>
     <alias>Thorsing</alias>
+  </place>
+  <place id="tamina">
+    <name>Tamina</name>
+    <type>river</type>
+    <alias>Taminafloden</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=41 -->
+  </place>
+  <place id="tamina-gorge">
+    <name>Taminakløften</name>
+    <type>gorge</type>
+    <alias>Taminaschlucht</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=41 -->
   </place>
   <place id="tangier">
     <name>Tanger</name>
@@ -4347,6 +4450,19 @@
     <type>village</type>
     <parent ref="jutland"/>
     <!-- Vrønding i Tamdrup Sogn ved Horsens. Kilde: https://kommuneplan2021.horsens.dk/tillaeg/2021-12-tematillaeg-for-landsbyerne/opslagsvaerk-over-fremtidige-muligheder-i-landsbyerne/vroending/ -->
+  </place>
+  <place id="walensee">
+    <name>Walensee</name>
+    <type>lake</type>
+    <alias>Wallenstädtersøe</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="wartenstein-castle">
+    <name>Wartenstein</name>
+    <type>castle</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
   </place>
   <place id="wendland-baltic">
     <name>Venden</name>
