@@ -5,28 +5,13 @@
   <breadcrumbtitle>1790</breadcrumbtitle>
   <year>1790</year>
   <notes>
-    <note editorial="true">Denne delimport omfatter november–december 1790 i bind 22, s. 137–398. Januar–oktober 1790 er ikke indlagt her. I den anvendte skanning af bind 22 mangler oktobers s. 22–23 mellem <a href="https://books.google.com/books?id=m143AAAAMAAJ&amp;pg=PA21">↬</a> og <a href="https://books.google.com/books?id=m143AAAAMAAJ&amp;pg=PA24">↬</a>.</note>
+    <note editorial="true">Denne delimport omfatter november–december 1790 i bind 22, s. 137–398. Januar–oktober 1790 er ikke indlagt her. I den anvendte skanning af bind 22 mangler oktobers s. 22–23, men da Kalliope i øjeblikket kun medtager digte er dette uden betydning.</note>
   </notes>
   <pictures>
     <picture src="1790-minerva-22-p1.jpg" type="titlepage" primary="true">
       <transcription>Minerva, / et / Maanedsskrivt // October, November og December / 1790. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof- og Universitets-Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <source id="bd19" href="https://uforbederlig.dk/tidsskrifter/Minerva-5aarg.htm">
-    <title>Minerva</title>
-    <volume>19</volume>
-    <year>1790</year>
-  </source>
-  <source id="bd20" href="https://uforbederlig.dk/tidsskrifter/Minerva-5aarg.htm">
-    <title>Minerva</title>
-    <volume>20</volume>
-    <year>1790</year>
-  </source>
-  <source id="bd21" href="https://uforbederlig.dk/tidsskrifter/Minerva-6aarg.htm">
-    <title>Minerva</title>
-    <volume>21</volume>
-    <year>1790</year>
-  </source>
   <!-- Michigan-eksemplaret mdp.39015065143078. Google Books' fulde billedrækkefølge er bevaret, inklusive fejlplacerede s. 263–264 før titelrækken. I det importerede udvalg er facsimileside = trykt side + 6. -->
   <source id="bd22" href="https://books.google.com/books?id=m143AAAAMAAJ" facsimile="1790-minerva-22" facsimile-pages-num="410" facsimile-pages-offset="6">
     <title>Minerva, et Maanedsskrivt. October, November og December</title>
@@ -174,6 +159,9 @@ En sand hengiven trofast Ven.
 <head>
   <title>Til et Brudepar</title>
   <firstline>Fra Norske Alpers Yndigheder</firstline>
+  <notes>
+    <note editorial="true">Signeret »C. D.«. Tilskrevet Oluf Christian Olufsen i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 174 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=189">↬</a>.</note>
+  </notes>
   <source in="bd22" pages="247-249"/>
   <places>
     <place ref="norway" relation="mentioned"/>
@@ -247,6 +235,9 @@ Frembaaren af den Elskets Haand.
   <title>Til en ung Pige</title>
   <subtitle>paa hendes Fødselsdag.</subtitle>
   <firstline>Endnu med lette muntre Skridt</firstline>
+  <notes>
+    <note editorial="true">Signeret »bb.«. Tilskrevet Michael Frederik Liebenberg i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 140 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=155">↬</a>.</note>
+  </notes>
   <source in="bd22" pages="249"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -276,6 +267,7 @@ Din Glæde ei skal flye med dem.
   <title>Oversættelse af Indskriften paa Eremitens Gravsteen ved Dronningaard</title>
   <firstline>Her hviler den engang, der langt fra Verdens Larm</firstline>
   <notes>
+    <note editorial="true">Signeret »bb.«. Tilskrevet Michael Frederik Liebenberg i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 140 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=155">↬</a>.</note>
     <note editorial="true">Oversættelse af Jean Frédéric Henry de Drevons <xref type="translation" poem="drevon2026120101"/>.</note>
   </notes>
   <source in="bd22" pages="250"/>
@@ -549,12 +541,12 @@ Du er; dit blide milde Aasyn alt
 Har strax tildeelt dig mit Fortroelighed.
 Du vil, jeg seer det alt, ifald du kan,
 Meddeele mig din Hielp.«
-<nonum>Sigard.</nonum>
+<nonum><w>Sigard.</w></nonum>
  »Jeg sværger dig,
 Saa sandt som Dyd og Mod blandt Norges Fielde boe,
 Ulykkeliges Lod jeg aldrig saae
 Med urørt Bryst. Du er ulykkelig?«
-<nonum>Den Fremmede.</nonum>
+<nonum><w>Den Fremmede.</w></nonum>
  Ja, vist; jeg er ei vant til Striid og Jagt,
 Til tunge Spyd min Styrke er for svag;
 Gulhindy er mit Navn. Min Fader hist
@@ -640,7 +632,7 @@ Ved Fader Zeus! jeg mig bedrog!
 </body>
 </text>
 
-<text id="bruunmc2026120101" author="bruunmc">
+<text id="bruunmc2026120101" author="bruunmc" variant="bruunmc2018062378">
 <head>
   <title>Til Orgon</title>
   <subtitle>Efter Horats:</subtitle>
@@ -730,13 +722,16 @@ Forgiæves bag hundrede Laase forvarer
 <head>
   <title>Cantate ved Universitetets Høitidelighed i Anledning af Hs. K. H. Kronprindsens Formæling</title>
   <firstline>Naar Dyd og Elskov Hierterne forbinde</firstline>
+  <notes>
+    <note editorial="true">Tilskrevet Frederik Plum i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 183 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=198">↬</a>.</note>
+  </notes>
   <source in="bd22" pages="357-360"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>For Talen.</center></nonum>
-<nonum><center>Chor.</center></nonum>
+<nonum><center><w>For Talen.</w></center></nonum>
+<nonum><center><w>Chor.</w></center></nonum>
 Naar Dyd og Elskov Hierterne forbinde,
 Og lige Siele her hverandre finde,
     Da glæde Dydens Venner sig derved.
@@ -746,7 +741,7 @@ En Krones Vægt, og Folkets Haab at være,
 Dens Smiil er Lyst og Fryd og Magt og Ære,
     Dens Bifald er Lyksalighed.
 
-<nonum><center>Recitativ.</center></nonum>
+<nonum><center><w>Recitativ.</w></center></nonum>
 Vor <w>Frederik</w> var stedse Nordens Lyst;
 Vi følte dybt, hvor stor en Deel
 <pb n="358" facs="363.jpg"/>Vi skyldte ham af denne gyldne Frihed,
@@ -764,13 +759,13 @@ Og ledte <w>Fredriks</w> Hierte til <w>Marie</w>!
 Og derfor glæder Folket sig, og Jubler
 Igiennem Musers Helligdomme lyde.
 
-<nonum><center>Arioso.</center></nonum>
+<nonum><center><w>Arioso.</w></center></nonum>
 Lyder, glade, høitidsfulde Toner!
     Hæver Cimbrers Bryst!
 Elskov, Glædens Skaberinde, kroner
     <w>Fredriks</w> Dage med sin Lyst!
 
-<nonum><center>Aria.</center></nonum>
+<nonum><center><w>Aria.</w></center></nonum>
 <w>Fredrik</w> og <w>Marie</w> skal formeere
 <w>Christians</w> Aar og Kongehusets Ære;
     Op til Dem skal Musens Lovsang naae!
@@ -778,37 +773,37 @@ Og beskyttet Flid og Kunst skal bygge
 Dem et Tempel her i Viisdoms Skygge;
     Evigt skal det staae.
 
-<nonum><center>Chor.</center></nonum>
+<nonum><center><w>Chor.</w></center></nonum>
 Lyder, glade, høitidsfulde Toner!
     Hæver Cimbrers Bryst!
 <pb n="359" facs="364.jpg"/>Elskov, Glædens Skaberinde, kroner
     <w>Fredriks</w> Dage med sin Lyst.
 
-<nonum><center>For den theologiske Promotion.</center></nonum>
+<nonum><center><w>For den theologiske Promotion.</w></center></nonum>
 Urania med himmelsk Lære
     Skal undervise Dan og Nor;
 Dens Sendebud skal Brødre være,
     Og Fred skal gaae i Sandheds Spor.
 
-<nonum><center>For den juridiske Promotion.</center></nonum>
+<nonum><center><w>For den juridiske Promotion.</w></center></nonum>
 Det Folk skal Themis mild betrygge
     Hvis Land hun valgte sig til Hiem:
 Ei Magtsprog Lovene skal rygge,
     Ei Svaghed skal forkrænke dem.
 
-<nonum><center>For den medicinske Promotion.</center></nonum>
+<nonum><center><w>For den medicinske Promotion.</w></center></nonum>
 Forstyrret var Naturens Orden.
     Men blid Hygæa saae vor Nød;
 Hun fik en Helligdom i Norden,
     Og Lægedom fra Himlen flød.
 
-<nonum><center>For den philosophiske Promotion.</center></nonum>
+<nonum><center><w>For den philosophiske Promotion.</w></center></nonum>
 Athene Sandhed skal udbrede
     Ved tænksom Flid og renset Smag,
 Og giennem Mørkheds Egne lede
     Sin Ven til Lys og evig Dag.
 
-<nonum><center>Chor.</center></nonum>
+<nonum><center><w>Chor.</w></center></nonum>
 Fra Tronen Friheds Stemme lød,
 Da svandt den Tvang, som Sandhed dølger,
 <pb n="360" facs="365.jpg"/>Da flygted’ Iver, som forfølger,
@@ -817,7 +812,7 @@ Det skal opklare vore Dage,
 Og kaste Straalerne tilbage
     Til ham, hvis Haand dets Glands udgød.
 
-<nonum><center>Almindeligt Chor.</center></nonum>
+<nonum><center><w>Almindeligt Chor.</w></center></nonum>
 Hans Aand skal huuslig Glæde smage,
     Og frydes ved det Held, vi nød’.
 </poetry>
@@ -905,6 +900,7 @@ Uden Pige, uden Ven.
   <subtitle>Efter Bürger.</subtitle>
   <firstline>Ved Hanegal af Drømmes Skiød</firstline>
   <notes>
+    <note editorial="true">Signeret »C. D.«. Tilskrevet Oluf Christian Olufsen i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 174 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=189">↬</a>.</note>
     <note editorial="true">Oversættelse af Gottfried August Bürgers <xref type="translation" poem="burger2018041201"/>.</note>
   </notes>
   <source in="bd22" pages="362-372"/>
