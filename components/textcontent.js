@@ -697,7 +697,7 @@ const TextContent = (props) => {
           display: grid;
           grid-template-columns: minmax(0, 1fr) minmax(4.5em, 25%);
           column-gap: 1em;
-          align-items: start;
+          align-items: first baseline;
           position: relative;
         }
         :global(.line-with-right-margin::before),
