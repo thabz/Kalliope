@@ -90,6 +90,11 @@ describe('kalliopework RELAX NG schema', () => {
     expect(() => validate(poetryWork('Vers').replace('<head>', `<head><identifiers>${identifier}</identifiers>`))).toThrow();
   });
 
+  it('accepts right margin text and rejects unsupported sides', () => {
+    expect(() => validate(poetryWork('<margin side="right"><i>Gen. VII.</i></margin>Vers'))).not.toThrow();
+    expect(() => validate(poetryWork('<margin side="above">Gen. VII.</margin>Vers'))).toThrow();
+  });
+
   it('accepts documented quotation margins', () => {
     expect(() => validate(poetryWork(
       '<blockquote left="10%" right="0">Citat med <i>kursiv</i>.</blockquote>',

@@ -1532,7 +1532,8 @@ Disse tags paavirker linjenummerering eller linjelayout:
 
 - `<nonum>...</nonum>`: linjen faar ikke automatisk nummer.
 - `<num>...</num>`: manuelt visningsnummer for linjen.
-- `<margin>...</margin>`: margintekst/visningsnummer.
+- `<margin>...</margin>`: margintekst/visningsnummer i venstre side.
+- `<margin side="right">...</margin>`: kildens højre margintekst i en poesiblok.
 - `<resetnum/>`: nulstiller automatisk linjenummerering til 1.
 - `<wrap>...</wrap>`: undgaar poesilinje-layout for lange linjer.
 
@@ -1549,7 +1550,19 @@ En linje må højst have én linjejustering og må derfor aldrig indeholde både
 `<right>` og `<center>`. Typografiske markører som `<i>`, `<small>`, `<w>`,
 `<b>` og `<sc>` kan indlejres i vilkårlig rækkefølge.
 
-Hvis en linje indeholder `<num>` eller `<margin>`, regnes teksten for at have egne
+Højre margintekst skrives på samme XML-linje som det vers, den hører til:
+
+```xml
+<margin side="right">Gen. VII.</margin>ſom byllien ey kwndhæ brydhæ,
+```
+
+Den udtrækkes til linjens `rightMargin` i `content_html` og vises i en særskilt
+kolonne til højre. Både vers og margintekst ombrydes på smalle skærme uden
+overlap. Marginteksten bevarer inline-typografi og slår ikke automatiske
+linjenumre fra. Udeladt `side` bevarer den eksisterende venstremargin;
+andre værdier end `right` understøttes ikke.
+
+Hvis en linje indeholder `<num>` eller `<margin>` uden `side`, regnes teksten for at have egne
 visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
