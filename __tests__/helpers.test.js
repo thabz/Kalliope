@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { htmlToXml } from '../tools/libs/helpers.js';
 import { parseXMLFragment, safeGetInnerXML } from '../tools/build-static/xml.js';
 
@@ -219,6 +220,30 @@ describe('helpers', () => {
           { num: 1, html: true },
         ],
       ]);
+    });
+
+    it('keeps automatic numbers in the Rosenkrands block with references on pages 11–13', () => {
+      const xml = readFileSync('fdirs/michael/1836.xml', 'utf8');
+      const poetry = xml.match(/<poetry>([\s\S]*?)<\/poetry>/)[1].trim();
+      const lines = htmlToXml(poetry, collected, true);
+      expect(lines.filter(line => line[1]?.rightMargin != null)).toHaveLength(18);
+      expect(lines.some(line => line[1]?.displayNum === 5)).toBe(true);
+      expect(lines.some(line => line[1]?.margin != null)).toBe(false);
+    });
+
+    it('keeps automatic numbers with right margin text and inline typography', () => {
+      const lines = htmlToXml('Et\nTo\nTre\nFire\n<margin side="right"><i>Gen. VII.</i></margin>Fem', collected, true);
+      expect(lines[4]).toEqual(['Fem', { num: 5, displayNum: 5, rightMargin: '<i>Gen. VII.</i>' }]);
+    });
+
+    it.each(['<margin>Eget mærke</margin>', '<num>7</num>'])('preserves suppression for %s together with right margin text', marker => {
+      const lines = htmlToXml(`${marker}Et\nTo\nTre\nFire\n<margin side="right">Gen. VII.</margin>Fem`, collected, true);
+      expect(lines[4]).toEqual(['Fem', { num: 5, rightMargin: 'Gen. VII.' }]);
+    });
+
+    it('keeps page markers, alignment and unnumbered right margin lines', () => {
+      expect(htmlToXml('<pb n="11" facs="023.jpg"/><margin side="right">Eze. XLII.</margin><nonum><center>Vers</center></nonum>', collected, true))
+        .toEqual([['<pb n="11" facs="023.jpg"/>Vers', { rightMargin: 'Eze. XLII.', center: true, html: true }]]);
     });
 
     it('continues to extract margin markers from poetry lines', () => {

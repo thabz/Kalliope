@@ -729,7 +729,12 @@
       <ref name="inlineWithoutLineMarkers"/>
     </element>
   </define>
-  <define name="margin"><element name="margin"><ref name="simpleElement"/></element></define>
+  <define name="margin">
+    <element name="margin">
+      <optional><attribute name="side"><value>right</value></attribute></optional>
+      <ref name="simpleElement"/>
+    </element>
+  </define>
   <define name="metrik"><element name="metrik"><ref name="simpleElement"/></element></define>
   <define name="wrap"><element name="wrap"><ref name="inlineWithoutLineMarkers"/></element></define>
   <define name="line">
