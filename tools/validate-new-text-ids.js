@@ -1,6 +1,7 @@
 import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import {
+  hasPublicationPrefix,
   parseWorkTextIds,
   textIdError,
   textIdParts,
@@ -99,8 +100,8 @@ export const newTextIdErrors = (baseTexts, headTexts) => {
 
   headTexts
     .filter(text => baseIds.has(text.id) !== true ||
-      text.id.startsWith('antologier') === true ||
-      text.poetId.startsWith('antologier') === true)
+      hasPublicationPrefix(text.id) === true ||
+      hasPublicationPrefix(text.poetId) === true)
     .forEach(text => {
       const error = textIdError(text);
       if (error != null) {
