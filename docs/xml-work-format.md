@@ -577,7 +577,7 @@ winther2018081002
 
 Det effektive digter-id findes i elementets eget `author`, derefter i den
 nærmeste omsluttende sektions `author` og ellers i værkets
-`kalliopework/@author`. Antologi-id’er som `antologierdk` må aldrig bruges
+`kalliopework/@author`. Antologi- og tidsskrift-id’er (præfikserne `^antologier` og `^tidsskrifter`) må aldrig bruges
 som præfiks for tekst- eller section-id’er. Ved ukendt forfatter angives en
 passende `anonym*`-post som `author`, fx `author="anonym1700dk"` og
 `id="anonym1700dk2026081501"`. Løbenumre må ikke genbruges, hvis en tekst slettes
@@ -596,8 +596,8 @@ historiske id-formater fortsat kan bevares uændret.
 Korpustesten sammenligner arbejdsfilerne med den fælles base for `origin/master`
 og `HEAD`, så nye id'er også kontrolleres lokalt inden commit.
 Korpustesten afviser desuden eksisterende tekst- og section-id'er med
-antologipræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
-Id-generatoren afviser ligeledes antologipræfikser.
+antologi- eller tidsskriftpræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
+Id-generatoren afviser ligeledes antologi- og tidsskriftpræfikser.
 
 ### Text head
 
