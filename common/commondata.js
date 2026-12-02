@@ -87,6 +87,42 @@ export const countries = [
     },
   },
   {
+    code: 'es',
+    adjective: {
+      da: 'spanske',
+      en: 'Spanish',
+      fr: 'espagnols',
+      de: 'spanische',
+    },
+  },
+  {
+    code: 'is',
+    adjective: {
+      da: 'islandske',
+      en: 'Icelandic',
+      fr: 'islandais',
+      de: 'isländische',
+    },
+  },
+  {
+    code: 'ancgr',
+    adjective: {
+      da: 'oldgræske',
+      en: 'Ancient Greek',
+      fr: 'grecs anciens',
+      de: 'altgriechische',
+    },
+  },
+  {
+    code: 'ancrom',
+    adjective: {
+      da: 'oldromerske',
+      en: 'Ancient Roman',
+      fr: 'romains antiques',
+      de: 'altrömische',
+    },
+  },
+  {
     code: 'un',
     adjective: {
       da: 'andre',
