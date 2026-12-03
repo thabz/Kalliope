@@ -37,11 +37,21 @@
   <subtitle>(En Slags Fortale til denne Digtsamling).</subtitle>
   <firstline>Jeg fik Besøg — et kjært og helt uventet</firstline>
   <source pages="I-XXXIX" facsimile-pages="17-55"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+    <place ref="jaegersborg-deer-park" relation="setting" primary="true"/>
+    <place ref="klampenborg" relation="setting"/>
+    <place ref="oresund" relation="setting"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+    <place ref="switzerland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
+
 Jeg fik Besøg — et kjært og helt uventet;
 en Kammerat og Ven fra hine Aar,
 hvorfra endog de mindste Smaatræk staar
@@ -160,6 +170,7 @@ mens Fantasien klimpred Mandolin.
 ---
 
 <nonum><center>II.</center></nonum>
+
 Med gratiøs og katteagtig Lusken
 saa kjælent strøg den lune Sommervind
 i Bugtninger sig rundt om Hvidtjørnsbusken,
@@ -841,6 +852,7 @@ den Tid, da han stod Fadder til din Sang.
 ---
 
 <pb n="XXXVI" facs="051.jpg"/><nonum><center>III.</center></nonum>
+
 Jeg rejste mig, førend jeg havde svaret.
 Jeg værgede mig mod at drives ud
 i dette Følelsernes brede Flud,
@@ -993,15 +1005,14 @@ Langt sundere der er i Vorherres fri Natur
 </body>
 </text>
 
-<section id="schandorph2026112403">
+<section>
 <head>
   <title>Vinduesfantasier</title>
 </head>
 <content>
 <text id="schandorph2026112457" variant="schandorph2018092411">
 <head>
-  <title>I</title>
-
+  <title><num>I</num>Mig gribe lyse Tanker, og med dem jeg flyver væk</title>
   <firstline>Mig gribe lyse Tanker, og med dem jeg flyver væk</firstline>
   <source pages="6-7" facsimile-pages="62-63"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1063,8 +1074,7 @@ Aa, Herregud! Jeg sidder jo i Vinduet og glor;
 
 <text id="schandorph2026112458" variant="schandorph2018092417">
 <head>
-  <title>II</title>
-
+  <title><num>II</num>Naar fast jeg har stirret i Bogen mig blind</title>
   <firstline>Naar fast jeg har stirret i Bogen mig blind</firstline>
   <source pages="8-9" facsimile-pages="64-65"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1817,6 +1827,9 @@ at gruble og sørge er slet ingen Dyd.
   <title>En Flaske Tokajer</title>
   <firstline>Ved et sælsomt Mirakel</firstline>
   <source pages="37-39" facsimile-pages="93-95"/>
+  <places>
+    <place ref="hungary" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2036,6 +2049,9 @@ saa bliver han saa glad, den Nar.
   <title>Rejseindtryk</title>
   <firstline>Her ser man kun saa lidt, saa lidt</firstline>
   <source pages="45" facsimile-pages="101"/>
+  <places>
+    <place ref="lolland" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2068,6 +2084,10 @@ man finder hos den brave Slægt.
   <title>Et Gjensyn</title>
   <firstline>Nej! Velkommen! Er det dig, du Gamle?</firstline>
   <source pages="46-48" facsimile-pages="102-104"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2184,7 +2204,13 @@ slibe blanke dine gode Vaaben!
   <title>Madonna i Palmelunden</title>
   <subtitle>(Efter Lope de Vegas: <i>Las palmas de Belen</i>).</subtitle>
   <firstline>Naar I flagre om Palmerne</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Lope de Vega Carpios <xref type="translation" poem="vegacarpio2026120301"/>.</note>
+  </notes>
   <source pages="50-51" facsimile-pages="106-107"/>
+  <places>
+    <place ref="bethlehem" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2313,6 +2339,9 @@ paa Badekassens Bund.
   <title>Etatsraaden</title>
   <firstline>Etatsraaden drager fra Gilde</firstline>
   <source pages="55-64" facsimile-pages="111-120"/>
+  <places>
+    <place ref="regensen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2632,6 +2661,12 @@ og hvisked til Kancellisten:
   <subtitle>(August 1870).</subtitle>
   <firstline>Den klare, høje Høstdag mig nylig randt i Sind</firstline>
   <source pages="65-68" facsimile-pages="121-124"/>
+  <places>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="africa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2732,6 +2767,10 @@ da skal <w>vor</w> Fane vaje fra Taarn og fra Hus.
   <subtitle>(Januar 1871).</subtitle>
   <firstline>Hvo forstaar de dunkle Runer, Tiden ridser paa sit Skjold?</firstline>
   <source pages="69-72" facsimile-pages="125-128"/>
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2873,15 +2912,14 @@ Vel, vi rejse til den gamle Have.
 </body>
 </text>
 
-<section id="schandorph2026112429">
+<section>
 <head>
   <title>Konfessioner</title>
 </head>
 <content>
 <text id="schandorph2026112459" variant="schandorph2018080547">
 <head>
-  <title>I</title>
-
+  <title><num>I</num>Jeg har sukket længe, længe</title>
   <firstline>Jeg har sukket længe, længe</firstline>
   <source pages="75-78" facsimile-pages="131-134"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2889,6 +2927,7 @@ Vel, vi rejse til den gamle Have.
 <body>
 <poetry>
 <nonum><center>1.</center></nonum>
+
 Jeg har sukket længe, længe
 efter Frihed, efter Luft,
 efter Klang af stærke Strænge
@@ -2930,6 +2969,7 @@ tøjle det, som rask vil løbe,
 Sjælens høje, unge Mod.
 
 <nonum><center>2.</center></nonum>
+
 Saadan lød saa tidt min Klage,
 og mit Sind blev tungt og koldt.
 Det at savne og forsage
@@ -2990,8 +3030,7 @@ frejdig paa min Latterbro.
 
 <text id="schandorph2026112460" variant="schandorph2018080548">
 <head>
-  <title>II</title>
-
+  <title><num>II</num>Jo længere jeg lever, des mere blir jeg glad</title>
   <firstline>Jo længere jeg lever, des mere blir jeg glad</firstline>
   <source pages="78-79" facsimile-pages="134-135"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3160,11 +3199,17 @@ mod Solens Lys over Jordens Rund.
   <title>Landliggeri</title>
   <firstline>Vognen er færdig. Vi rejse</firstline>
   <source pages="84-91" facsimile-pages="140-147"/>
+  <places>
+    <place ref="frederiksdal" relation="setting" primary="true"/>
+    <place ref="furesoe" relation="setting"/>
+    <place ref="bagsvaerd-lake" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>1.</center></nonum>
+
 Vognen er færdig. Vi rejse
 bort fra den sværtede By,
 ud, hvor Bøgene knejse
@@ -3191,6 +3236,7 @@ Kamret i Kroen er lille,
 men Skoven har vi til Sal.
 
 <nonum><center>2.</center></nonum>
+
 Morgenen langsomt letter
 Taagen fra Mose og Aa,
 Myller af Lyspailletter
@@ -3262,6 +3308,7 @@ og snart en sprællende Gjede
 han fanged — paa elleve Pund.
 
 <nonum><center>3.</center></nonum>
+
 Hist, hvor Terrassernes Trapper
 sig breder i Solens Skin,
 hvor Bagsværsøbølgen klapper
@@ -3313,6 +3360,7 @@ Gud signe Jer Tre, som bygge
 det kjærligste Hjem, der er til!
 
 <nonum><center>4.</center></nonum>
+
 Helt ud over Fursøen spænder
 Aftnen sit Karmoisin,
 Vandet i Purpur brænder
@@ -3384,6 +3432,7 @@ til Afsked gevaltig da klinger
 Polskdansen paa Grønalund.
 
 <nonum><center>5.</center></nonum>
+
 Hil Eder Sommerens Dage!
 Til Fursøens skovrige Rand
 søger min Hu tilbage
@@ -3455,11 +3504,17 @@ det er usaligt at eje kun
   <firstline>Søvnig drev man langs de gamle Stier</firstline>
   <source pages="97-101" facsimile-pages="153-157"/>
   <keywords>brandes</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="spree" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>1.</center></nonum>
+
 Søvnig drev man langs de gamle Stier,
 nynned hæst de gamle Litanier,
 højt beundrende sin Storhed selv,
@@ -3496,6 +3551,7 @@ Pebermøer — Gouvernanter, Tanter
 hvined: ,,Ægteskabet gaar i Røg!''
 
 <nonum><center>2.</center></nonum>
+
 Vilde du da plante Blodstandarten,
 jævne, lig Pariserkommunarden
 Tempelfriserne med Tuen lav?
@@ -3518,6 +3574,7 @@ selv sit visne Hylster bort den kaster,
 dvæler aldrig ved den døde Krop.
 
 <nonum><center>3.</center></nonum>
+
 Rundt i Landet nogle Stille boede
 som paa Landets Guder ikke troede;
 krummede de sad ved deres Bog.
@@ -3561,6 +3618,7 @@ lad til Dydstrompeters Harme gjalde
 Hurra for Jer Doktor hist ved Spree!
 
 <nonum><center>4.</center></nonum>
+
 Da du Landets Guder ej behaged,
 blev du af ,,den sorte Skole'' vraget;
 vore bedste Mænd den vraged tidt.
@@ -3598,6 +3656,12 @@ over Hav og Land. Det er din Hævn!
   <subtitle>(Juni 1879).</subtitle>
   <firstline>I Aandstemplets Haller sad Slendrian som Gjæst</firstline>
   <source pages="102-104" facsimile-pages="158-160"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="london" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="ferney-voltaire" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3681,12 +3745,23 @@ lad frit i dine Sale de Luftstrømme lege!
   <subtitle>1877—78.</subtitle>
   <firstline>Det røde Lys paa Søen danser</firstline>
   <source pages="105-112" facsimile-pages="161-168"/>
+  <places>
+    <place ref="chillon-castle" relation="setting" primary="true"/>
+    <place ref="lake-geneva" relation="setting"/>
+    <place ref="veytaux" relation="setting"/>
+    <place ref="geneva" relation="mentioned"/>
+    <place ref="savoy" relation="mentioned"/>
+    <place ref="yvorne" relation="mentioned"/>
+    <place ref="switzerland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center><w>Chillon.</w></center></nonum>
+
 <nonum><center>1.</center></nonum>
+
 Det røde Lys paa Søen danser
 som Blodstænk paa et staalblankt Panser
 hinsides Vandet Fjeldets Top
@@ -3758,6 +3833,7 @@ mod Lænker, smedede om Tanker
 af Konge, Pøbel eller Præst.
 
 <nonum><center>2.</center></nonum>
+
 Jeg nærmer mig. Jeg ser da skride
 en Mand med Lys, i Klæder hvide;
 hans Skridt af Gulvet tage Maal.
@@ -3892,6 +3968,7 @@ med Ekko gjennem Taarnets Haller
 i dette lille Ord: ,,<i><span lang="fr">Cochon!</span></i>''
 
 <nonum><center>3.</center></nonum>
+
 Mon det er Byrons Sanggudinde,
 som har endnu sit Ly derinde?
 <pb n="112" facs="167.jpg"/>— Det ler fra hvert et Skydeskaar.
@@ -3915,6 +3992,12 @@ Grimacer ad hinanden skar.
   <subtitle>ved Skandinavernes Julefest.</subtitle>
   <firstline>Drag til Rom, du Frysende der hjemme</firstline>
   <source pages="113-114" facsimile-pages="169-170"/>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="pincian-hill" relation="setting"/>
+    <place ref="roman-forum" relation="setting"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3965,6 +4048,19 @@ maa du møde, klædt i Bryllupsdragt.
   <firstline>Hør — Du har sagtens set et gammelt Tæppe</firstline>
   <source pages="115-126" facsimile-pages="171-182"/>
   <keywords>borchsenius</keywords>
+  <places>
+    <place ref="rome" relation="writtenAt" primary="true"/>
+    <place ref="alps" relation="setting"/>
+    <place ref="frejus-rail-tunnel" relation="setting"/>
+    <place ref="st-marks-basilica" relation="setting"/>
+    <place ref="venice" relation="setting"/>
+    <place ref="sistine-chapel" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4014,6 +4110,7 @@ skjønt det er noget siden, det var Mode
 at dyrke dem i Kongens Kjøbenhavn.
 
 <nonum><center>1.</center></nonum>
+
 <nonum><center><w>Mellem Alperne.</w></center></nonum>
 Oppe paa Bjerget sin højtstemte Fedel
     Vindguden stryger.
@@ -4058,6 +4155,7 @@ hil dig naar yppigst du udfolder Pragten,
     store Natur!
 
 <nonum><center>2.</center></nonum>
+
 <nonum><center><w>Gjennem Mont-Cenis.</w></center></nonum>
 Dog har vi Kraft at lempe
 din Vælde til vor Tarv,
@@ -4114,6 +4212,7 @@ det slukker ej den Funke
 af Gud, som i os bôr.
 
 <pb n="120" facs="175.jpg"/><nonum><center>3.</center></nonum>
+
 <nonum><center><w>San Marco.</w></center></nonum>
 Pansret tykt med Marmorplader
 og med Bladguld tæt belagt,
@@ -4204,6 +4303,7 @@ spil til Marche ad Lysets Bane
 under Aandens Frihedsfane!
 
 <pb n="123" facs="178.jpg"/><nonum><center>4.</center></nonum>
+
 <nonum><center><w>Gallerier.</w></center></nonum>
 Snart i Hvilens milde
 Liniefortoning,
@@ -4320,6 +4420,10 @@ Hør — tror du ogsaa, at vi gjør det hjemme?
   <firstline>Ved du, jeg har gjennem Aarene fulgt</firstline>
   <source pages="127-129" facsimile-pages="183-185"/>
   <keywords>drachmann</keywords>
+  <places>
+    <place ref="rome" relation="writtenAt" primary="true"/>
+    <place ref="north-sea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4409,6 +4513,10 @@ raaber Hurra, mens han sænker sin Kaarde.
   <title>La Scala di Spagna</title>
   <firstline>Du brave Poet, som endelig kom</firstline>
   <source pages="130" facsimile-pages="186"/>
+  <places>
+    <place ref="spanish-steps" relation="subject" primary="true"/>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4450,11 +4558,24 @@ og Lopperne frit dem bide.
   <firstline>Maanen har tændt sit hvide Fyr</firstline>
   <source pages="131-142" facsimile-pages="187-198"/>
   <keywords>bellman</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="colosseum" relation="setting"/>
+    <place ref="roman-forum" relation="setting"/>
+    <place ref="piazza-santi-apostoli" relation="setting"/>
+    <place ref="palazzo-colonna" relation="mentioned"/>
+    <place ref="montefiascone" relation="mentioned"/>
+    <place ref="stockholm" relation="mentioned"/>
+    <place ref="holstein" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
+
 Maanen har tændt sit hvide Fyr,
 men kantes tæt af en Ramme,
 flettet af Disens luftige Sky’r
@@ -4519,6 +4640,7 @@ det er, som Braget sprængte
 Kolossen fra Fod til Top.
 
 <nonum><center>II.</center></nonum>
+
     Du har et Fjæs som Heraklitus
         — Aa lad med Fred
     de Herrer Vespasian og Titus!
@@ -4547,6 +4669,7 @@ Afsted gjennem Gaderne, bugtede, dunkle,
         at drikke Est-Est!
 
 <nonum><center>III.</center></nonum>
+
 Nu aabnes Døren, Dampen stryger
 saa tæt ud i den kolde Luft;
 paa Bordet Kalvestegen ryger
@@ -4665,6 +4788,7 @@ et Epos, der vist bedst er egnet
 til Tydning i den næste Sang.
 
 <nonum><center>IV.</center></nonum>
+
 <nonum><center><w>Est-Est-Romance.</w></center></nonum>
 Hr. Nikolaus Fugger
 af Pengekongeslægten,
@@ -4766,6 +4890,7 @@ hvad Mange der har læst:
 <i><span lang="la">Fuggerus non est.</span></i>
 
 <nonum><center>V.</center></nonum>
+
 Saa vanker da hjemad vor Vennekrans
 igjennem de dødstille Gader,
 hvor tidt sig blotter i Maaneglans
@@ -4819,11 +4944,19 @@ og ærligt vort Sværd vi maa svinge!
   <firstline>Du maner Helte op fra Dødens Rige</firstline>
   <source pages="143-164" facsimile-pages="199-220"/>
   <keywords>kaalund,oehlenschlaeger,byron,holberg</keywords>
+  <places>
+    <place ref="florence" relation="setting" primary="true"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="dybbol" relation="mentioned"/>
+    <place ref="als" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
+
 <nonum><center><w>Sonet.</w></center></nonum>
 Du maner Helte op fra Dødens Rige
 til Idealets Liv og Lys bag Rampen,
@@ -4844,6 +4977,7 @@ Et Vindstød fejed Kapperne til Side:
 Hvad saâ jeg? Bockskins Buxer, Fedtlæ’rs Støvler!
 
 <pb n="144" facs="199.jpg"/><nonum><center>II.</center></nonum>
+
 <nonum><center><w>Til min gamle Ven H. V. Kaalund.</w></center></nonum>
 Min Ven! Du kaster Handsken — med Reservation —
 til os yngre Poeter — nævner ingen Person.
@@ -5014,6 +5148,7 @@ Min Kjærlighed til <w>dig</w> slukkes ej i min Aand.
 før Livsgnisten slukkes med det Samme.
 
 <nonum><center>III.</center></nonum>
+
 <nonum><center><w>Livets Ret.</w></center></nonum>
 <nonum><center>Gjenmæle til Digteren <w>H. V. Kaalund.</w></center></nonum>
 <nonum><center>(1879).</center></nonum>
@@ -5324,6 +5459,7 @@ med den skjønne Psykevinge,
 som du fik i Vuggegave!
 
 <pb n="160" facs="215.jpg"/><nonum><center>IV.</center></nonum>
+
 <nonum><center><w>Kampens Ret.</w></center></nonum>
 <nonum><center>(Til H. V. <w>Kaalund</w>).</center></nonum>
 <nonum><center>Februar 1880.</center></nonum>
@@ -5486,6 +5622,17 @@ og trykke kjærlig begge dine Hænder.
   <firstline>Sommervarmen sitrer i Luften</firstline>
   <source pages="165-176" facsimile-pages="221-232"/>
   <keywords>bellman</keywords>
+  <places>
+    <place ref="rome" relation="setting"/>
+    <place ref="rhone" relation="setting"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+    <place ref="palazzo-farnese" relation="mentioned"/>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="piazza-navona" relation="setting"/>
+    <place ref="spanish-steps" relation="setting"/>
+    <place ref="frascati" relation="mentioned"/>
+    <place ref="vesuvius" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5509,6 +5656,7 @@ flette hver Blomst, jeg i Tanken kan finde,
 sammen i Krans til den bedste Kvinde.
 
 <nonum><center>I.</center></nonum>
+
 Sværmende stille
 i Havens Gange,
 saa blød i Sindet
@@ -5587,6 +5735,7 @@ atter udflyde
 i Lystaagedisen.
 
 <nonum><center>II.</center></nonum>
+
     Ja vist! Paa Vingeheste
     kom vi nok op at ride!
     Vi fik nok Lov at gjæste
@@ -5651,6 +5800,7 @@ gaa med paa Frimænds Togt til Sandheds Kilde.
 som siden gjorde Fyldest i Geledet.
 
 <nonum><center>III.</center></nonum>
+
 Igjennem Skyer Solen brød;
 det blæste op med Himmel rød,
 og Vinden drev med lodret Stød
@@ -5697,6 +5847,7 @@ i Kamp for Sandhed og Natur
 hos dig, bag Hjemmets Mur.
 
 <pb n="172" facs="227.jpg"/><nonum><center>IV.</center></nonum>
+
 Saa snørte vi vor Ransel. Vi drog saa vidt omkring,
 til staalblaa Søer, som spændes i Klippers brune Ring,
 saâ Bjergets Krop drapere sig i hvide Skyers Dampe
@@ -5773,6 +5924,7 @@ ved dit Førstesyns Friskhed, din ærlige Glæde
 læsked sig min Sjæl som en Urt i Duggens Væde.
 
 <nonum><center>V.</center></nonum>
+
 Fra Bjergluft og Sol,
 fra Oranger og Sang,
 fra Kaktus, Agaver
@@ -5824,7 +5976,7 @@ velsignede Grund!
 </body>
 </text>
 
-<section id="schandorph2026112444">
+<section>
 <head>
   <title>Fra Landet</title>
 </head>
@@ -6188,7 +6340,7 @@ den snilde Tyv, den dumme Birkedommer.
 </body>
 </text>
 
-<section id="schandorph2026112448">
+<section>
 <head>
   <title>Festsange</title>
 </head>
@@ -6442,7 +6594,7 @@ og Hæderstitlen bære: <w>En gammel, brav Student.</w>
 </content>
 </section>
 
-<section id="schandorph2026112449">
+<section>
 <head>
   <title>Billedtexter</title>
 </head>
@@ -6452,6 +6604,9 @@ og Hæderstitlen bære: <w>En gammel, brav Student.</w>
   <title><num>I.</num>Udenfor og inde i Sigbrits Hus</title>
   <subtitle>(Til H. N. <w>Hansens</w> Billede).</subtitle>
   <firstline>Se, Sneen ligger saa haard og hvid</firstline>
+  <pictures>
+    <picture artwork="kunst/hansenhn-udenfor-sigbrits-port-1916"/>
+  </pictures>
   <source pages="197-200" facsimile-pages="253-256"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6551,6 +6706,9 @@ paa Ageren Leerne klinge.
   <title><num>II.</num>Vaskerkonelogik</title>
   <subtitle>(Til et Billede af <w>Carl Bloch</w>).</subtitle>
   <firstline>Ja, om det saa skal være det sidste Ord, jeg siger</firstline>
+  <pictures>
+    <picture artwork="bloch/to-koner-1874"/>
+  </pictures>
   <source pages="200-201" facsimile-pages="256-257"/>
   <keywords>bloch</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -6793,6 +6951,9 @@ til Klø hos Inspektøren.
 
   <firstline>Det gamle Danmark gaar der og arbejder haardt</firstline>
   <source pages="207-208" facsimile-pages="263-264"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6839,6 +7000,9 @@ og Ørefignen rammer kun Luften.
   <subtitle>(Død d. 5. Juni 1879).</subtitle>
   <firstline>Vi kjender den, den kostelige Skare</firstline>
   <source pages="209-211" facsimile-pages="265-267"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7037,6 +7201,10 @@ og ønsked dig en gylden Aftenrøde.
   <firstline>Hvor mon bedst din Aand jeg træffer?</firstline>
   <source pages="216-219" facsimile-pages="272-275"/>
   <keywords>rydberg</keywords>
+  <places>
+    <place ref="sweden" relation="setting"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7321,11 +7489,15 @@ skab os en Fylking, til Frihedskamp rede,
   <title>Til mine unge Venner</title>
   <firstline>I Ungdommens Dage alene</firstline>
   <source pages="226-236" facsimile-pages="282-292"/>
+  <places>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
+
   I Ungdommens Dage alene
 jeg sneg mig ad afsides Stier saa trist,
   jeg tro’de, paa Livets Scene
@@ -7372,6 +7544,7 @@ at jeg faar set Jer i Sejerstog
       <i><span lang="la">ecclesia militans!</span></i>
 
 <nonum><center>II.</center></nonum>
+
 Det var et eget
 syngende, talende,
 lattermildt Slægtled.
@@ -7457,6 +7630,7 @@ for ej at bedrøve
 en ydmyg Aand.
 
 <nonum><center>III.</center></nonum>
+
 Der sad de Herrer om breden Bord
 med Festsangens Ekko i Øre;
 det lød: Det frie, herlige Nord
@@ -7549,6 +7723,7 @@ langs Skibenes Pillerader
 rislende Tonekaskader.
 
 <pb n="234" facs="289.jpg"/><nonum><center>IV.</center></nonum>
+
 Der lever stille, gamle Mænd der gaa
 med Blikket rettet mod Erindringskysten
 og ikkun løfte det med Hovedrysten
@@ -7582,6 +7757,7 @@ derom tør vi endnu vel ikke tviste;
 førend Historien har Dommen sagt.
 
 <nonum><center>V.</center></nonum>
+
 De Dage er ikke saa fjerne,
 da mine Haar blive graa,
 de Dage, som ikke gjerne
