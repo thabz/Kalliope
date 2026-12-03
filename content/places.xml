@@ -274,6 +274,14 @@
     <wikidata>Q57076</wikidata>
     <type>municipality</type>
   </place>
+  <place id="bagsvaerd-lake">
+    <name>Bagsværd Sø</name>
+    <wikidata>Q3360834</wikidata>
+    <type>lake</type>
+    <alias>Bagsværsø</alias>
+    <parent ref="zealand"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="baiae">
     <name>Baiae</name>
     <wikidata>Q290097</wikidata>
@@ -632,6 +640,14 @@
     <type>palace</type>
     <alias>Charlottenlund</alias>
     <parent ref="denmark"/>
+  </place>
+  <place id="chillon-castle">
+    <name>Chillon</name>
+    <wikidata>Q372647</wikidata>
+    <type>castle</type>
+    <alias>Château de Chillon</alias>
+    <parent ref="switzerland"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="christiansdal">
     <name>Christiansdal</name>
@@ -1004,6 +1020,14 @@
     <alias>Fakse</alias>
     <parent ref="zealand"/>
   </place>
+  <place id="ferney-voltaire">
+    <name>Ferney-Voltaire</name>
+    <wikidata>Q233733</wikidata>
+    <type>town</type>
+    <alias>Ferney</alias>
+    <parent ref="france"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="ferrara">
     <name>Ferrara</name>
     <type>city</type>
@@ -1163,6 +1187,14 @@
     <parent ref="zealand"/>
     <note>Lokaliteten ved Furesøen nordvest for København.</note>
   </place>
+  <place id="frejus-rail-tunnel">
+    <name>Mont-Cenis-tunnelen</name>
+    <wikidata>Q537800</wikidata>
+    <type>railway tunnel</type>
+    <alias>Fréjus-tunnelen</alias>
+    <alias>Mont-Cenis</alias>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="fribourg-prealps">
     <name>Freiburgeralperne</name>
     <canonical-name>Fribourg Prealps</canonical-name>
@@ -1180,6 +1212,14 @@
     <alias>Fyen</alias>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q1154899 -->
+  <place id="furesoe">
+    <name>Furesø</name>
+    <wikidata>Q2181714</wikidata>
+    <type>lake</type>
+    <alias>Fursøen</alias>
+    <parent ref="zealand"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="fyris">
     <name>Fyrisån</name>
     <wikidata>Q1154899</wikidata>
@@ -2066,6 +2106,13 @@
     <name>Kison</name>
     <type>river</type>
   </place>
+  <place id="klampenborg">
+    <name>Klampenborg</name>
+    <wikidata>Q904469</wikidata>
+    <type>town</type>
+    <parent ref="zealand"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="kniebis">
     <name>Kniebis</name>
     <wikidata>Q1342341</wikidata>
@@ -2239,6 +2286,13 @@
     <alias>Esromsø</alias>
     <alias>Esrom Sø</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="lake-geneva">
+    <name>Genèvesøen</name>
+    <wikidata>Q6403</wikidata>
+    <type>lake</type>
+    <alias>Lac Léman</alias>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="lake-lauerz">
     <name>Lauerzersøen</name>
@@ -2629,6 +2683,12 @@
     <alias>Somma</alias>
     <parent ref="italy"/>
   </place>
+  <place id="montefiascone">
+    <name>Montefiascone</name>
+    <type>town</type>
+    <parent ref="italy"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="montenegro">
     <name>Montenegro</name>
     <type>country</type>
@@ -3009,6 +3069,20 @@
     <alias>Palatino</alias>
     <parent ref="rome"/>
   </place>
+  <place id="palazzo-colonna">
+    <name>Palazzo Colonna</name>
+    <type>palace</type>
+    <alias>Palazzo di Colonna</alias>
+    <parent ref="rome"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="palazzo-farnese">
+    <name>Palazzo Farnese</name>
+    <type>palace</type>
+    <alias>Palazzo Farneses</alias>
+    <parent ref="rome"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="paris">
     <name>Paris</name>
     <wikidata>Q90</wikidata>
@@ -3051,6 +3125,18 @@
     <wikidata>Q824997</wikidata>
     <type>square</type>
     <parent ref="rome"/>
+  </place>
+  <place id="piazza-navona">
+    <name>Piazza Navona</name>
+    <type>square</type>
+    <parent ref="rome"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="piazza-santi-apostoli">
+    <name>Piazza dei Santi Apostoli</name>
+    <type>square</type>
+    <parent ref="rome"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="pincian-hill">
     <name>Pincio</name>
@@ -3534,6 +3620,14 @@
     <alias>Sarpen</alias>
     <parent ref="norway"/>
   </place>
+  <place id="savoy">
+    <name>Savojen</name>
+    <wikidata>Q14118</wikidata>
+    <type>region</type>
+    <alias>Savoie</alias>
+    <parent ref="france"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="saxony">
     <name>Sachsen</name>
     <canonical-name>Saxony</canonical-name>
@@ -3685,6 +3779,14 @@
     <wikidata>Q471166</wikidata>
     <type>mountain pass</type>
     <alias>Simplon</alias>
+  </place>
+  <place id="sistine-chapel">
+    <name>Det Sixtinske Kapel</name>
+    <wikidata>Q2943</wikidata>
+    <type>chapel</type>
+    <alias>San Sisto</alias>
+    <parent ref="vatican-city"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="skagen">
     <name>Skagen</name>
@@ -3842,6 +3944,14 @@
     <type>country</type>
     <alias>España</alias>
   </place>
+  <place id="spanish-steps">
+    <name>Den Spanske Trappe</name>
+    <wikidata>Q848072</wikidata>
+    <type>staircase</type>
+    <alias>La Scala di Spagna</alias>
+    <parent ref="rome"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="sparta">
     <name>Sparta</name>
     <type>city</type>
@@ -3853,6 +3963,13 @@
     <wikidata>Q20571</wikidata>
     <type>city</type>
     <alias>Spoletto</alias>
+  </place>
+  <place id="spree">
+    <name>Spree</name>
+    <wikidata>Q1684</wikidata>
+    <type>river</type>
+    <parent ref="germany"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="st-canutes-cathedral">
     <name>Sankt Knuds Kirke</name>
@@ -3868,6 +3985,14 @@
     <alias>Sancta Clara Kloster</alias>
     <parent ref="roskilde"/>
     <!-- Kilde: https://romu.dk/georadarafslorerkloster/ -->
+  </place>
+  <place id="st-marks-basilica">
+    <name>Markuskirken</name>
+    <wikidata>Q172988</wikidata>
+    <type>basilica</type>
+    <alias>San Marco</alias>
+    <parent ref="venice"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="st-marks-campanile">
     <name>Markuskirkens Campanile</name>
@@ -4423,6 +4548,13 @@
     <alias>Vesuvius</alias>
     <parent ref="italy"/>
   </place>
+  <place id="veytaux">
+    <name>Veytaux</name>
+    <wikidata>Q68071</wikidata>
+    <type>village</type>
+    <parent ref="switzerland"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
   <place id="via-aurora-rome">
     <name>Via Aurora i Rom</name>
     <canonical-name>Via Aurora</canonical-name>
@@ -4616,6 +4748,13 @@
     <name>Worms</name>
     <wikidata>Q3852</wikidata>
     <type>city</type>
+  </place>
+  <place id="yvorne">
+    <name>Yvorne</name>
+    <wikidata>Q70240</wikidata>
+    <type>village</type>
+    <parent ref="switzerland"/>
+    <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
   <place id="zaragoza">
     <name>Zaragoza</name>

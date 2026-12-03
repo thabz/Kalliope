@@ -225,6 +225,21 @@ Titelfelter kan bruge `<num>` som prefix:
 
 Det bliver splittet i `prefix` og egentlig titel i indholdsfortegnelsen.
 
+Teksters `<title>`, `<toctitle>`, `<linktitle>` og `<indextitle>` må ikke
+bestå af et løbenummer alene (arabertal eller romertal), heller ikke når et
+andet titelfelt er udfyldt. Et `<num>`-prefix skal efterfølges af en titel.
+Firecifrede arabertal tillades som årstalstitler, fx `1836`.
+Ved et unavngivet, nummereret digt bruges førstelinjen efter nummeret:
+
+```xml
+<title><num>I</num>Mig gribe lyse Tanker, og med dem jeg flyver væk</title>
+<firstline>Mig gribe lyse Tanker, og med dem jeg flyver væk</firstline>
+```
+
+`<firstline>` bevares uden `<num>`. Korpustjekket håndhæver reglen i hvert
+af de fire titelfelter, også på tekster med `skip-index="true"`.
+
+
 ### Workhead pagebreaks
 
 Nye værker, der er transskriberet fra et komplet facsimile, skal erklære den

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="vegacarpio" country="un" nationality="es" lang="es" type="poet">
+  <name>
+    <firstname>Lope de</firstname>
+    <lastname>Vega Carpio</lastname>
+    <fullname>Félix Lope de Vega Carpio</fullname>
+  </name>
+  <!-- Navn, fødsel og død kontrolleret mod Biblioteca Virtual Miguel de Cervantes: https://www.cervantesvirtual.com/portales/lope_de_vega/autor_cronologia/ og det spanske kulturministeriums autoritetspost: https://www.mcu.es/ccbae/es/consulta_aut/registro.cmd?id=54984. -->
+  <period>
+    <born>
+      <date>1562-11-25</date>
+      <place>Madrid</place>
+    </born>
+    <dead>
+      <date>1635-08-27</date>
+      <place>Madrid</place>
+    </dead>
+  </period>
+  <literary-periods>es-guldalder</literary-periods>
+  <identifiers>
+    <wikidata>Q165257</wikidata>
+    <gnd>118626353</gnd>
+  </identifiers>
+</person>
