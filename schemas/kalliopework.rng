@@ -427,7 +427,21 @@
       <optional><attribute name="lang"><text/></attribute></optional>
       <optional><attribute name="ignore-tests"><text/></attribute></optional>
       <optional><attribute name="font-size"><text/></attribute></optional>
-      <ref name="mixed"/>
+      <zeroOrMore>
+        <choice>
+          <ref name="mixedWithoutNote"/>
+          <ref name="note"/>
+          <element name="p">
+            <attribute name="hanging-indent">
+              <data type="string"><param name="pattern">[1-9][0-9]?ch</param></data>
+            </attribute>
+            <optional><attribute name="first-line-indent">
+              <data type="string"><param name="pattern">[1-9][0-9]?ch</param></data>
+            </attribute></optional>
+            <ref name="mixed"/>
+          </element>
+        </choice>
+      </zeroOrMore>
     </element>
   </define>
 
