@@ -19,7 +19,8 @@
     <place>Kiøbenhavn</place>
     <publisher>Simon Poulsen</publisher>
     <printer>P. Poulsen</printer>
-    <year>[1801]</year>
+    <year>1802</year>
+    <publication-year>1801</publication-year>
   </source>
   <proofreadings>
     <proofreading model="gpt-6" datetime="2026-10-22T21:01:14+00:00"/>
@@ -3093,6 +3094,9 @@ Og med Smiil hans Vildhed overvinder.
   <title><num>III.</num>Den anden Endymion</title>
   <firstline>Rig ved meer end Phantasos formaaer</firstline>
   <source pages="158-158"/>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

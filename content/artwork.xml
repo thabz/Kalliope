@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pictures>
+  <picture id="sankt-annae-plads-oehlenschlaegers-statue-ca-1870" subject="oehlenschlaeger" year="ca. 1870" href="https://commons.wikimedia.org/wiki/File:Sankt_Ann%C3%A6_Plads%2C_Oehlenschl%C3%A4gers_statue.jpg">
+    <description>
+      Ukendt fotograf: <i>Sankt Annæ Plads</i>, ca. 1870. I forgrunden ses H.W. Bissens siddende bronzestatue af Adam Oehlenschläger.
+    </description>
+    <!-- Commons daterer fotografiet til ca. 1870 og henviser til Københavns Museums billedpost https://kbhbilleder.dk/kbh-museum/85268. Den konkrete museumspost kunne ikke åbnes under gennemgangen. Fotografiets fysiske mål, fotografiske teknik, eventuelle inventarnummer og et selvstændigt Wikidata-id kunne ikke verificeres. -->
+    <!-- Weilbach dokumenterer billedhugger, materiale og datering 1854–1861: https://weilbach.lex.dk/H.W._Bissen. Billedhuggeren er registreret som bissen i Kalliope. Kraks Vejviser 1911, 1. del, s. II-167, dokumenterer statuens afsløring og flytning: https://cld.bz/fvCHoue/160/. -->
+    <!-- Digital gengivelse fra Wikimedia Commons, Public Domain Mark 1.0. Den visuelt kontrollerede original-JPEG på 1989 × 2532 pixels er bevaret uændret. -->
+    <!-- metadata checked: 2026-11-24 -->
+  </picture>
   <picture id="kai-nielsen-aarhuspigen-1921" year="1921" museum="smk" invnr="KMS5830" href="https://open.smk.dk/artwork/image/KMS5830">
     <description>
       Kai Nielsen: <i>Århuspigen</i> (<i>Vågnende Kvinde</i>), 1921, cement, 178,5 × 53,4 × 46,2 cm (højde × bredde × dybde).
@@ -340,6 +349,15 @@
     <!-- Hans Nikolaj Hansen (1853–1923) blev ikke fundet i Kalliopes JSONL-personkorpus ved søgning på navn og navnevarianter. -->
     <!-- 1878-versionen er katalogiseret som nr. 375, s. 47 i Charlottenborgs udstillingsfortegnelse: https://kunstbiblioteket.kb.dk/objekter/udstillingskataloger/Udst_0714.pdf#page=47. Den gengivne 1916-version er identificeret som en gentagelse på https://commons.wikimedia.org/wiki/File:Hans_Nikolaj_Hansen_-_Udenfor_Sigbrits_Port_-_1916.png. -->
     <!-- Digital gengivelse: Bruun Rasmussen via Wikimedia Commons; Commons angiver PD-Art og public domain. Affotografens navn er ikke oplyst. PNG-originalen på 2190 × 1649 pixels er konverteret til JPEG med kvalitet 92 uden beskæring og visuelt kontrolleret. -->
+    <!-- metadata checked: 2026-12-03 -->
+  </picture>
+  <picture id="jeanniot-efter-middagen-1881" year="1881" type="illustration" href="https://archive.org/details/Ude-og-Hjemme-Aarg-4/page/n273/mode/1up">
+    <description>
+      Jeanniot: <i>Efter Middagen</i>. Illustration i <i>Ude og Hjemme</i>, 27. marts 1881, s. 264, trykt sammen med Sophus Schandorphs digt.
+    </description>
+    <!-- Signaturen Jeanniot er visuelt kontrolleret på billedet. Årgangens billedfortegnelse angiver »Jeanniot: Efter Middagen ... 264«: https://archive.org/stream/Ude-og-Hjemme-Aarg-4/Ude_og_Hjemme_Aarg4_djvu.txt. Tidsskriftssiden er mærket nr. 182 og s. 264 og viser digtet med S. Schandorphs signatur. -->
+    <!-- Året 1881 gælder den danske publicering. Jeanniot blev ikke fundet i JSONL-personkorpusset. Kunstnerens fulde identitet, den franske originaltitel, forlæggets datering og teknik, en eventuel xylograf, fysiske billedmål, originalens nuværende samling og identifikatorer er ikke dokumenteret i de gennemgåede kilder. -->
+    <!-- Digital gengivelse: Internet Archives offentligt tilgængelige scanning af Ude og Hjemme, 4. årgang. Det historiske tryk fra 1881 gengives; affotograf og særskilt digital licens er ikke oplyst. Beskåret med ImageMagick fra tidsskriftssiden til hele illustrationen med den trykte overskrift og talerangivelse, uden indgreb i det trykte motiv; beskæringen er visuelt kontrolleret. -->
     <!-- metadata checked: 2026-12-03 -->
   </picture>
 </pictures>

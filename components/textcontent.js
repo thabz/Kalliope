@@ -512,6 +512,8 @@ const TextContent = (props) => {
       const lineOptions = l.length > 1 ? l[1] : {};
       return lineOptions.displayNum != null || lineOptions.margin != null;
     }) != null;
+  const hasRightMargin = type === 'poetry' &&
+    contentHtml.some(line => line[1]?.rightMargin != null);
   const verseLineCount = contentHtml.filter((l) => {
     const lineOptions = l.length > 1 ? l[1] : {};
     return lineOptions.num != null;
@@ -577,6 +579,14 @@ const TextContent = (props) => {
         rendered = <br />;
       }
     }
+    const rightMargin = lineOptions.rightMargin != null ? (
+      <span className="poem-right-margin-text" role="note">
+        {renderXmlString(lineOptions.rightMargin, lang)}
+      </span>
+    ) : null;
+    if (hasRightMargin === true) {
+      className += ' line-with-right-margin';
+    }
     let lineInnerClass = '';
     if (lineOptions.center) {
       lineInnerClass += ' centered-text';
@@ -609,6 +619,7 @@ const TextContent = (props) => {
             </span>
           )}
           <div className={lineInnerClass}>{rendered}</div>
+          {rightMargin}
         </div>
       );
     } else if (lineOptions.hr) {
@@ -635,6 +646,7 @@ const TextContent = (props) => {
           data-num={lineOptions.displayNum}>
           {anchor}
           <div className={lineInnerClass}>{rendered}</div>
+          {rightMargin}
         </div>
       );
     }
@@ -680,6 +692,46 @@ const TextContent = (props) => {
           margin-left: -2.5em;
           vertical-align: top;
           margin-top: 0.25em;
+        }
+        :global(.line-with-right-margin) {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(4.5em, 25%);
+          column-gap: 1em;
+          align-items: first baseline;
+          position: relative;
+        }
+        :global(.line-with-right-margin::before),
+        :global(.line-with-right-margin > .poem-margin-text) {
+          position: absolute;
+          left: 0;
+        }
+        :global(.line-with-right-margin > a) {
+          position: absolute;
+        }
+        :global(.line-with-right-margin > .inner-prose-line) {
+          min-width: 0;
+          overflow-wrap: anywhere;
+        }
+        :global(.line-with-right-margin > .inner-poem-line),
+        :global(.line-with-right-margin > .inner-prose-line) {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        :global(.line-with-right-margin > .inner-poem-line) {
+          min-width: 0;
+          width: auto;
+          margin-left: 0;
+          padding-left: min(2em, 10%);
+          text-indent: calc(-1 * min(2em, 10%));
+          overflow-wrap: anywhere;
+        }
+        :global(.poem-right-margin-text) {
+          grid-column: 2;
+          grid-row: 1;
+          font-size: 0.8em;
+          overflow-wrap: anywhere;
+          white-space: normal;
+          text-indent: 0;
         }
         :global(.poem-line.with-margin-text::before) {
           display: none;

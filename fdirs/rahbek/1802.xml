@@ -890,6 +890,9 @@ Og Sandhed denne Gravskrift sætte ham:
   <title>Den fortvivlende Elsker</title>
   <subtitle>(Efter Theocrits tre og tyvende Idylle.)</subtitle>
   <firstline>Skiøn Nais var, som Kærligheds Gudinde</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Theokrits <xref type="translation" poem="theokrit2026112523"/>.</note>
+  </notes>
   <source pages="48-51"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2886,7 +2889,14 @@ Fordi den sendes af en Ven.
 <head>
   <title>Bions Klagesang over Adonis</title>
   <firstline>For Adonis er min Klage</firstline>
+  <notes>
+    <note editorial="true">Fri oversættelse af Bion fra Smyrnas <xref type="translation" poem="bion2026112601"/>.</note>
+  </notes>
   <source pages="138-145"/>
+  <keywords>bion</keywords>
+  <places>
+    <place ref="cocytus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

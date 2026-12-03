@@ -39,6 +39,13 @@
     <alias>Adria</alias>
     <alias>Mare Adriatico</alias>
   </place>
+  <place id="aegean-sea">
+    <name>Det Ægæiske Hav</name>
+    <canonical-name>Aegean Sea</canonical-name>
+    <type>sea</type>
+    <alias>Ægæerhavet</alias>
+    <parent ref="mediterranean-sea"/>
+  </place>
   <place id="africa">
     <name>Afrika</name>
     <canonical-name>Africa</canonical-name>
@@ -66,6 +73,14 @@
     <name>Alssund</name>
     <type>strait</type>
     <parent ref="denmark"/>
+  </place>
+  <place id="altes-bad-pfaefers">
+    <name>Altes Bad Pfäfers</name>
+    <type>spa</type>
+    <alias>Bad-Pfäffers</alias>
+    <alias>Bad Pfäfers</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="amager">
     <name>Amager</name>
@@ -98,6 +113,13 @@
     <wikidata>Q828</wikidata>
     <type>continental region</type>
     <alias>America</alias>
+  </place>
+  <place id="ancient-corinth">
+    <name>Det antikke Korinth</name>
+    <wikidata>Q1363688</wikidata>
+    <type>city</type>
+    <alias>Korinth</alias>
+    <parent ref="greece"/>
   </place>
   <place id="andalusia">
     <name>Andalusien</name>
@@ -180,6 +202,12 @@
     <wikidata>Q633819</wikidata>
     <type>river</type>
   </place>
+  <place id="asgard">
+    <name>Asgård</name>
+    <type>mythical place</type>
+    <alias>Asgaard</alias>
+    <!-- Kilde: https://openedda.is/is/worlds/ -->
+  </place>
   <place id="asia">
     <name>Asien</name>
     <canonical-name>Asia</canonical-name>
@@ -190,6 +218,12 @@
     <name>Askov</name>
     <type>village</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="athens">
+    <name>Athen</name>
+    <wikidata>Q1524</wikidata>
+    <type>city</type>
+    <parent ref="greece"/>
   </place>
   <place id="atlantic-ocean">
     <name>Atlanterhavet</name>
@@ -227,6 +261,13 @@
     <name>Babylon</name>
     <type>ancient city</type>
     <alias>Babel</alias>
+  </place>
+  <place id="bad-ragaz">
+    <name>Bad Ragaz</name>
+    <type>town</type>
+    <alias>Ragaz</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="baerum">
     <name>Bærum</name>
@@ -362,6 +403,14 @@
     <type>mountain range</type>
     <parent ref="germany"/>
   </place>
+  <place id="bohemia">
+    <name>Bøhmen</name>
+    <canonical-name>Bohemia</canonical-name>
+    <wikidata>Q39193</wikidata>
+    <type>historical-region</type>
+    <alias>Bøhmens</alias>
+    <!-- Identifikation: https://www.wikidata.org/wiki/Q39193 ; omtalt i Minerva 1790, s. 365 og 367. -->
+  </place>
   <place id="bois-de-la-batie">
     <name>Bois de la Bâtie</name>
     <type>wooded hill</type>
@@ -378,6 +427,13 @@
     <name>Bolsena</name>
     <wikidata>Q159685</wikidata>
     <type>town/comune</type>
+    <parent ref="italy"/>
+  </place>
+  <place id="bolzano">
+    <name>Bolzano</name>
+    <wikidata>Q6526</wikidata>
+    <type>city</type>
+    <alias>Bozen</alias>
     <parent ref="italy"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q769680 -->
@@ -521,6 +577,13 @@
     <alias>Karthago</alias>
     <alias>Carthago</alias>
   </place>
+  <place id="castalian-spring">
+    <name>Kastaliakilden</name>
+    <canonical-name>Castalian Spring</canonical-name>
+    <type>spring</type>
+    <alias>Castales Væld</alias>
+    <parent ref="greece"/>
+  </place>
   <place id="castel-gandolfo">
     <name>Castel Gandolfo</name>
     <wikidata>Q242105</wikidata>
@@ -540,10 +603,29 @@
     <type>region</type>
     <parent ref="spain"/>
   </place>
+  <place id="cayster">
+    <name>Kaystros</name>
+    <canonical-name>Küçük Menderes</canonical-name>
+    <type>river</type>
+    <alias>Caystrios</alias>
+    <parent ref="turkey"/>
+  </place>
   <place id="celle">
     <name>Celle</name>
     <wikidata>Q3933</wikidata>
     <type>city</type>
+  </place>
+  <place id="central-jutland">
+    <name>Midtjylland</name>
+    <type>region</type>
+    <parent ref="jutland"/>
+    <!-- Det centrale Jylland som geografisk område. Kilde: https://dcapub.au.dk/djfpublikation/djfpdf/DCArapport135.pdf -->
+  </place>
+  <place id="charlottenborg-exhibition-building">
+    <name>Charlottenborg Udstillingsbygning</name>
+    <type>building</type>
+    <alias>Kunsthal Charlottenborg</alias>
+    <parent ref="copenhagen"/>
   </place>
   <place id="charlottenlund">
     <name>Charlottenlund</name>
@@ -601,11 +683,27 @@
     <alias>Tomba di Cicerone</alias>
     <parent ref="formia"/>
   </place>
+  <place id="city-of-london">
+    <name>City of London</name>
+    <wikidata>Q23311</wikidata>
+    <type>district</type>
+    <alias>City</alias>
+    <parent ref="london"/>
+  </place>
   <place id="civita-castellana">
     <name>Civita Castellana</name>
     <wikidata>Q160954</wikidata>
     <type>town</type>
     <alias>Civita Caskellana</alias>
+  </place>
+  <place id="cocytus">
+    <name>Kokytos</name>
+    <canonical-name>Cocytus</canonical-name>
+    <type>mythical river</type>
+    <alias>Cocyti</alias>
+    <alias>Cocytus</alias>
+    <parent ref="greek-underworld"/>
+    <!-- Homer, Odysseen 10, vers 513–515. -->
   </place>
   <place id="cologne">
     <name>Køln</name>
@@ -660,6 +758,13 @@
     <parent ref="italy"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 26. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="dagmar-theatre">
+    <name>Dagmarteatret</name>
+    <wikidata>Q4568001</wikidata>
+    <type>theatre</type>
+    <alias>Dagmar Teatret</alias>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="dangleterre">
     <name>Hotel d’Angleterre</name>
     <type>hotel</type>
@@ -673,6 +778,11 @@
     <type>fortification</type>
     <alias>Danewerk</alias>
     <parent ref="duchy-schleswig"/>
+  </place>
+  <place id="danube">
+    <name>Donau</name>
+    <wikidata>Q1653</wikidata>
+    <type>river</type>
   </place>
   <place id="darmstadt">
     <name>Darmstadt</name>
@@ -706,16 +816,37 @@
     <alias>Diurgaarden</alias>
     <parent ref="stockholm"/>
   </place>
+  <place id="dover">
+    <name>Dover</name>
+    <wikidata>Q179224</wikidata>
+    <type>town</type>
+    <parent ref="england"/>
+  </place>
   <place id="dovrefjell">
     <name>Dovrefjell</name>
     <type>mountain-range</type>
     <alias>Dovre</alias>
     <parent ref="norway"/>
   </place>
+  <place id="drachmanns-grav">
+    <name>Drachmanns grav</name>
+    <type>grave</type>
+    <parent ref="grenen-skagen"/>
+    <!-- Kilde: https://skulpturguide.frederikshavn.dk/skagen/40-drachmanns-grav -->
+  </place>
   <place id="drammen">
     <name>Drammen</name>
     <wikidata>Q26525</wikidata>
     <type>city/municipality</type>
+  </place>
+  <place id="dronninggaard">
+    <name>Dronninggård</name>
+    <type>estate</type>
+    <alias>Dronninggaard</alias>
+    <alias>Dronningaard</alias>
+    <alias>Næsseslottet</alias>
+    <parent ref="denmark"/>
+    <!-- Drevons gravskrift i parken: https://museer.rudersdal.dk/drevon-obelisken ; identifikation med Næsseslottet: https://lex.dk/Dronningg%C3%A5rd -->
   </place>
   <place id="duchy-schleswig">
     <name>Slesvig</name>
@@ -777,6 +908,13 @@
     <alias>Maria Einsideln</alias>
     <alias>Einsideln</alias>
   </place>
+  <place id="eisack">
+    <name>Eisack</name>
+    <wikidata>Q596901</wikidata>
+    <type>river</type>
+    <alias>Eisach</alias>
+    <parent ref="italy"/>
+  </place>
   <place id="el-puerto-de-santa-maria">
     <name>El Puerto de Santa María</name>
     <wikidata>Q203040</wikidata>
@@ -789,6 +927,13 @@
     <type>river</type>
     <alias>Elbe</alias>
   </place>
+  <place id="elysium">
+    <name>Elysium</name>
+    <type>mythical place</type>
+    <alias>De elysiske marker</alias>
+    <parent ref="greek-underworld"/>
+    <!-- Vergil, Æneiden 6, vers 637–641. -->
+  </place>
   <place id="england">
     <name>England</name>
     <wikidata>Q21</wikidata>
@@ -796,6 +941,11 @@
     <alias>Engelland</alias>
     <alias>Engeland</alias>
     <parent ref="great-britain"/>
+  </place>
+  <place id="etna">
+    <name>Etna</name>
+    <type>volcano</type>
+    <parent ref="sicily"/>
   </place>
   <place id="euganean-hills">
     <name>De euganeiske Bjerge</name>
@@ -819,6 +969,11 @@
     <wikidata>Q46</wikidata>
     <type>continent</type>
     <alias>Evropa</alias>
+  </place>
+  <place id="eurotas">
+    <name>Eurotas</name>
+    <type>river</type>
+    <parent ref="greece"/>
   </place>
   <place id="eutin">
     <name>Eutin</name>
@@ -858,6 +1013,13 @@
     <type>town</type>
     <parent ref="zealand"/>
   </place>
+  <place id="faxe">
+    <name>Faxe</name>
+    <wikidata>Q777334</wikidata>
+    <type>town</type>
+    <alias>Fakse</alias>
+    <parent ref="zealand"/>
+  </place>
   <place id="ferney-voltaire">
     <name>Ferney-Voltaire</name>
     <wikidata>Q233733</wikidata>
@@ -877,6 +1039,18 @@
     <wikidata>Q82670</wikidata>
     <type>city</type>
     <parent ref="italy"/>
+  </place>
+  <place id="finnmark">
+    <name>Finnmark</name>
+    <type>historical region</type>
+    <alias>Finmark</alias>
+    <parent ref="norway"/>
+  </place>
+  <place id="finsta">
+    <name>Finsta</name>
+    <type>village</type>
+    <alias>Finsta-By</alias>
+    <parent ref="sweden"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q234 -->
   <place id="flanders">
@@ -912,6 +1086,12 @@
     <alias>Duomo di Firenze</alias>
     <parent ref="florence"/>
   </place>
+  <place id="folketeatret">
+    <name>Folketeatret</name>
+    <wikidata>Q3075039</wikidata>
+    <type>theatre</type>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="fondi">
     <name>Fondi</name>
     <wikidata>Q128084</wikidata>
@@ -932,6 +1112,16 @@
     <type>fort</type>
     <alias>Fort l’Ecluse</alias>
     <parent ref="france"/>
+  </place>
+  <place id="franangr">
+    <name>Franangerfjord</name>
+    <type>mythical fjord</type>
+  </place>
+  <place id="franangr-falls">
+    <name>Franangerfos</name>
+    <canonical-name>Franangrsfors</canonical-name>
+    <type>mythical waterfall</type>
+    <parent ref="franangr"/>
   </place>
   <place id="france">
     <name>Frankrig</name>
@@ -1037,15 +1227,39 @@
     <alias>Fyris</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="fyris-river">
+    <name>Fyrisåen</name>
+    <canonical-name>Fyrisån</canonical-name>
+    <type>river</type>
+    <alias>Fyrisaaen</alias>
+    <parent ref="uppsala"/>
+  </place>
   <place id="galdhopiggen">
     <name>Galdhøpiggen</name>
     <wikidata>Q203942</wikidata>
     <type>mountain</type>
     <parent ref="jotunheimen"/>
   </place>
+  <place id="galilee">
+    <name>Galilæa</name>
+    <canonical-name>Galilee</canonical-name>
+    <type>historical region</type>
+  </place>
+  <place id="gammel-dok">
+    <name>Gammel Dok</name>
+    <type>dry dock</type>
+    <parent ref="christianshavn"/>
+    <!-- Kilde: https://www.kb.dk/e-mat/dod/130020578743.pdf#page=19 -->
+  </place>
   <place id="ganges">
     <name>Ganges</name>
     <type>river</type>
+  </place>
+  <place id="gardariki">
+    <name>Gardarige</name>
+    <canonical-name>Garðaríki</canonical-name>
+    <type>historical region</type>
+    <alias>Garderik</alias>
   </place>
   <place id="garderhoj-fort">
     <name>Garderhøjfortet</name>
@@ -1124,6 +1338,12 @@
     <type>commune</type>
     <alias>Gens</alias>
   </place>
+  <place id="gimle">
+    <name>Gimle</name>
+    <type>mythical place</type>
+    <alias>Gimlé</alias>
+    <!-- Kilde: https://www.heimskringla.no/wiki/Edda_(Nyerup)_-_Gylfaginning -->
+  </place>
   <place id="giottos-campanile">
     <name>Giottos Campanile</name>
     <canonical-name>Giotto's Campanile</canonical-name>
@@ -1197,6 +1417,12 @@
     <alias>Gøtheborg</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="gotland">
+    <name>Gotland</name>
+    <type>island</type>
+    <alias>Gulland</alias>
+    <parent ref="sweden"/>
+  </place>
   <place id="gotthard-pass">
     <name>Sankt Gotthard-passet</name>
     <canonical-name>Gotthard Pass</canonical-name>
@@ -1265,6 +1491,15 @@
     <alias>Grækeland</alias>
     <alias>Grikland</alias>
     <parent ref="europe"/>
+  </place>
+  <place id="greek-underworld">
+    <name>Den græske underverden</name>
+    <canonical-name>Greek underworld</canonical-name>
+    <type>mythical place</type>
+    <alias>Hades</alias>
+    <alias>Erebos</alias>
+    <alias>Aidos Borg</alias>
+    <alias>Orkus</alias>
   </place>
   <place id="greenland">
     <name>Grønland</name>
@@ -1356,6 +1591,14 @@
     <alias>Gurre Slotsruin</alias>
     <parent ref="helsingor"/>
   </place>
+  <place id="gurre-lake">
+    <name>Gurre Sø</name>
+    <type>lake</type>
+    <alias>Gurresø</alias>
+    <alias>Gurresøen</alias>
+    <parent ref="helsingor"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/tikoeb-sogn-lynge-kronborg-herred/ -->
+  </place>
   <place id="haga-park">
     <name>Hagaparken</name>
     <canonical-name>Haga Park</canonical-name>
@@ -1409,6 +1652,20 @@
     <wikidata>Q1715</wikidata>
     <type>city</type>
   </place>
+  <place id="hansted-skov">
+    <name>Hansted Skov</name>
+    <type>forest</type>
+    <parent ref="jutland"/>
+    <!-- Hansted Skov ved Horsens. Kilde: https://lokalplaner.horsens.dk/439-boliger-banevej-hansted-horsens/formaal-indhold/beliggenhed-eksisterende-forhold/ -->
+  </place>
+  <place id="haraldsted">
+    <name>Haraldsted</name>
+    <type>village</type>
+    <alias>Harrestad</alias>
+    <alias>Harrested</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/haraldsted-sogn-ringsted-herred/ -->
+  </place>
   <place id="haran">
     <name>Harran</name>
     <wikidata>Q199547</wikidata>
@@ -1457,10 +1714,28 @@
     <alias>Helene Kilde</alias>
     <parent ref="tisvilde"/>
   </place>
+  <place id="helheim">
+    <name>Helheim</name>
+    <canonical-name>Hel</canonical-name>
+    <type>mythical place</type>
+  </place>
+  <place id="helicon">
+    <name>Helikon</name>
+    <type>mountain</type>
+    <alias>Helicon</alias>
+    <parent ref="greece"/>
+    <!-- Kilde: https://lex.dk/Helikon -->
+  </place>
   <place id="heligoland">
     <name>Helgoland</name>
     <type>island</type>
     <alias>Hælgoland</alias>
+  </place>
+  <place id="hellebaek">
+    <name>Hellebæk</name>
+    <type>town</type>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap.lex.dk/Helsing%C3%B8r_Kommune -->
   </place>
   <place id="helsingborg">
     <name>Helsingborg</name>
@@ -1481,6 +1756,12 @@
     <alias>Herschberg</alias>
     <parent ref="schierensee"/>
     <note>Stedet for lysthuset Bellevue ifølge undertitlen til Schmidts »Paa en Pille af Bellevue«, Nytaarsgave for Damer 1795, s. 164. Navneformen er bevaret fra trykket.</note>
+  </place>
+  <place id="hillerod">
+    <name>Hillerød</name>
+    <wikidata>Q27425</wikidata>
+    <type>city</type>
+    <parent ref="zealand"/>
   </place>
   <place id="himalayas">
     <name>Himalaya</name>
@@ -1513,6 +1794,14 @@
     <wikidata>Q1810963</wikidata>
     <type>palace</type>
     <alias>Hirschholm</alias>
+  </place>
+  <place id="hjorungavag">
+    <name>Hjørungavåg</name>
+    <type>bay</type>
+    <alias>Hjorungevaag</alias>
+    <alias>Hjørungevaag</alias>
+    <parent ref="norway"/>
+    <!-- Sagafortællingens Hjorungevaag, ikke en sikker bestemmelse af den omstridte slagplads. Kilder: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=122 og https://lex.dk/Hj%C3%B8rungav%C3%A5g -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12317772 -->
   <place id="hojbro-plads">
@@ -1583,6 +1872,12 @@
     <type>city</type>
     <alias>Ingelheim</alias>
   </place>
+  <place id="innsbruck">
+    <name>Innsbruck</name>
+    <wikidata>Q1735</wikidata>
+    <type>city</type>
+    <parent ref="tyrol"/>
+  </place>
   <place id="isar">
     <name>Isar</name>
     <wikidata>Q106588</wikidata>
@@ -1605,12 +1900,24 @@
     <alias>Isefiorden</alias>
     <alias>Isefiord</alias>
   </place>
+  <place id="isted">
+    <name>Isted</name>
+    <type>village</type>
+    <parent ref="duchy-schleswig"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
   <place id="italy">
     <name>Italien</name>
     <canonical-name>Italy</canonical-name>
     <wikidata>Q38</wikidata>
     <type>country</type>
     <alias>Italia</alias>
+  </place>
+  <place id="ithaca">
+    <name>Ithaka</name>
+    <canonical-name>Ithaca</canonical-name>
+    <type>island</type>
+    <parent ref="greece"/>
   </place>
   <place id="itri">
     <name>Itri</name>
@@ -1643,6 +1950,12 @@
     <type>city</type>
     <alias>Hjerusalem</alias>
     <alias>Jorsal</alias>
+  </place>
+  <place id="jomsborg">
+    <name>Jomsborg</name>
+    <type>historical-settlement</type>
+    <parent ref="wendland-baltic"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=117 -->
   </place>
   <place id="jordan-river">
     <name>Jordan</name>
@@ -1686,6 +1999,14 @@
     <wikidata>Q25389</wikidata>
     <type>peninsula/region</type>
     <parent ref="denmark"/>
+  </place>
+  <place id="jutulberget">
+    <name>Jutulberget</name>
+    <type>mountain</type>
+    <alias>Jutuls Bierg</alias>
+    <alias>Jutulsbierget</alias>
+    <parent ref="gudbrandsdalen"/>
+    <!-- Jutulberget ved Vågå: https://nbl.snl.no/Edvard_Storm -->
   </place>
   <place id="kaerehave-forest">
     <name>Kærehave Skov</name>
@@ -1760,6 +2081,21 @@
     <wikidata>Q1707</wikidata>
     <type>city</type>
   </place>
+  <place id="kingdom-of-naples">
+    <name>Kongeriget Napoli</name>
+    <canonical-name>Kingdom of Naples</canonical-name>
+    <type>historical kingdom</type>
+    <alias>Neapels Land</alias>
+    <parent ref="italy"/>
+  </place>
+  <place id="kings-garden-copenhagen">
+    <name>Kongens Have</name>
+    <canonical-name>King's Garden</canonical-name>
+    <type>garden</type>
+    <alias>Rosenborghave</alias>
+    <parent ref="copenhagen"/>
+    <!-- Kilde: https://slks.dk/omraader/slotte-og-ejendomme/slotte-og-anlaeg/rosenborg-slot-og-kongens-have/ -->
+  </place>
   <place id="kinnekulle">
     <name>Kinnekulle</name>
     <wikidata>Q1355999</wikidata>
@@ -1822,6 +2158,20 @@
     <wikidata>Q3916095</wikidata>
     <type>town</type>
   </place>
+  <place id="kongsted-faxe">
+    <name>Kongsted</name>
+    <type>village</type>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/kongsted-sogn-fakse-herred/ -->
+  </place>
+  <place id="kongsvadet">
+    <name>Kongsvadet</name>
+    <type>river</type>
+    <alias>Kongsvad Å</alias>
+    <alias>Kongsvad Aa</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://www.kb.dk/e-mat/dod/130025705344-color.pdf#page=181 -->
+  </place>
   <place id="konstanz">
     <name>Konstanz</name>
     <type>city</type>
@@ -1832,6 +2182,12 @@
     <wikidata>Q1784816</wikidata>
     <type>city</type>
     <alias>Corsøer</alias>
+  </place>
+  <place id="krakow">
+    <name>Kraków</name>
+    <type>city</type>
+    <alias>Krakau</alias>
+    <parent ref="poland"/>
   </place>
   <place id="krokkleiva">
     <name>Krokkleiva</name>
@@ -1879,6 +2235,14 @@
     <alias>Läckö</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="laesoe">
+    <name>Læsø</name>
+    <type>island</type>
+    <alias>Hlésey</alias>
+    <alias>Hlesey</alias>
+    <parent ref="kattegat"/>
+    <!-- Kilde: https://trap5.lex.dk/herred/laesoe-hjoerring-amt/ -->
+  </place>
   <place id="lake-albano">
     <name>Albanersøen</name>
     <canonical-name>Lake Albano</canonical-name>
@@ -1906,6 +2270,13 @@
     <alias>Bieler-Søe</alias>
     <alias>Lac de Bienne</alias>
     <parent ref="switzerland"/>
+  </place>
+  <place id="lake-constance">
+    <name>Bodensøen</name>
+    <type>lake</type>
+    <alias>Bodensøe</alias>
+    <alias>Bodensee</alias>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="lake-esrum">
     <name>Esrum Sø</name>
@@ -1979,6 +2350,18 @@
     <type>manor</type>
     <parent ref="funen"/>
   </place>
+  <place id="laufen-castle">
+    <name>Schloss Laufen</name>
+    <type>castle</type>
+    <alias>Laufen</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="leipzig">
+    <name>Leipzig</name>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="lejre">
     <name>Lejre</name>
     <wikidata>Q2689028</wikidata>
@@ -1986,11 +2369,36 @@
     <alias>Leire</alias>
     <parent ref="zealand"/>
   </place>
+  <place id="lethe">
+    <name>Lethe</name>
+    <type>mythical river</type>
+    <parent ref="greek-underworld"/>
+  </place>
   <place id="lille-grundet-hulvej">
     <name>Lille Grundet Hulvej</name>
     <type>street</type>
     <parent ref="vejle"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 28. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="limfjord">
+    <name>Limfjorden</name>
+    <canonical-name>Limfjord</canonical-name>
+    <type>fjord</type>
+    <alias>Liimfjorden</alias>
+    <parent ref="jutland"/>
+  </place>
+  <place id="linth-canal">
+    <name>Linthkanalen</name>
+    <type>canal</type>
+    <alias>Linth-Canalen</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="liselund">
+    <name>Liselund</name>
+    <type>manor</type>
+    <parent ref="moen"/>
+    <!-- https://trap.lex.dk/Liselund%2C_Magleby -->
   </place>
   <place id="little-belt">
     <name>Lillebælt</name>
@@ -2018,6 +2426,12 @@
     <wikidata>Q12325428</wikidata>
     <type>manor</type>
   </place>
+  <place id="lofoten">
+    <name>Lofoten</name>
+    <type>archipelago</type>
+    <alias>Lofod</alias>
+    <parent ref="norway"/>
+  </place>
   <place id="loire">
     <name>Loire</name>
     <type>river</type>
@@ -2041,6 +2455,12 @@
     <wikidata>Q84</wikidata>
     <type>city</type>
     <parent ref="england"/>
+  </place>
+  <place id="loreto">
+    <name>Loreto</name>
+    <type>town</type>
+    <alias>Loretto</alias>
+    <parent ref="italy"/>
   </place>
   <place id="lovstakken">
     <name>Løvstakken</name>
@@ -2068,6 +2488,11 @@
     <type>landscape</type>
     <alias>Lyneborg Hede</alias>
   </place>
+  <place id="luetzen">
+    <name>Lützen</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
   <place id="lund">
     <name>Lund</name>
     <wikidata>Q2167</wikidata>
@@ -2079,6 +2504,18 @@
     <name>Lüneburg</name>
     <wikidata>Q3920</wikidata>
     <type>city</type>
+  </place>
+  <place id="lydia">
+    <name>Lydien</name>
+    <canonical-name>Lydia</canonical-name>
+    <type>historical region</type>
+    <alias>Mæonien</alias>
+    <parent ref="turkey"/>
+  </place>
+  <place id="maastricht">
+    <name>Maastricht</name>
+    <type>city</type>
+    <parent ref="netherlands"/>
   </place>
   <place id="madeleine-paris">
     <name>La Madeleine</name>
@@ -2140,6 +2577,20 @@
     <type>waterfall</type>
     <alias>Marmore-vandfaldet</alias>
     <parent ref="terni"/>
+  </place>
+  <place id="mecklenburg">
+    <name>Mecklenburg</name>
+    <type>historical region</type>
+    <alias>Meklenborgerland</alias>
+    <parent ref="germany"/>
+  </place>
+  <place id="medieval-st-albani-church">
+    <name>Middelalderens Sankt Albani Kirke</name>
+    <canonical-name>Medieval St Alban's Church</canonical-name>
+    <type>former church</type>
+    <alias>Sanct Albani</alias>
+    <parent ref="odense"/>
+    <!-- Kilde: https://museumodense.dk/udgivelser/skt-albani-kirke-og-kirkegaard/ -->
   </place>
   <place id="mediterranean-sea">
     <name>Middelhavet</name>
@@ -2226,6 +2677,12 @@
     <type>mountain</type>
     <alias>Albanerbjerg</alias>
   </place>
+  <place id="monte-somma">
+    <name>Monte Somma</name>
+    <type>mountain</type>
+    <alias>Somma</alias>
+    <parent ref="italy"/>
+  </place>
   <place id="montefiascone">
     <name>Montefiascone</name>
     <type>town</type>
@@ -2253,6 +2710,21 @@
     <type>country</type>
     <alias>Morocco</alias>
     <parent ref="africa"/>
+  </place>
+  <place id="mosken">
+    <name>Mosken</name>
+    <type>island</type>
+    <alias>Moskø</alias>
+    <parent ref="lofoten"/>
+    <!-- Kilde: https://snl.no/Moskstraumen -->
+  </place>
+  <place id="moskstraumen">
+    <name>Moskstraumen</name>
+    <type>tidal current</type>
+    <alias>Moskenesstraumen</alias>
+    <alias>Malstrømmen</alias>
+    <parent ref="lofoten"/>
+    <!-- Kilde: https://snl.no/Moskstraumen -->
   </place>
   <place id="moulin-rouge">
     <name>Moulin Rouge</name>
@@ -2309,6 +2781,13 @@
     <type>mountain</type>
     <alias>Thabor</alias>
   </place>
+  <place id="mount-tmolus">
+    <name>Tmolos</name>
+    <canonical-name>Bozdağ</canonical-name>
+    <type>mountain</type>
+    <alias>Timolos</alias>
+    <parent ref="lydia"/>
+  </place>
   <place id="munkebjerg">
     <name>Munkebjerg</name>
     <type>hill</type>
@@ -2348,6 +2827,12 @@
     <alias>Napoli</alias>
     <parent ref="italy"/>
   </place>
+  <place id="nastrond">
+    <name>Nåstrand</name>
+    <canonical-name>Náströnd</canonical-name>
+    <type>mythical place</type>
+    <alias>Nastrond</alias>
+  </place>
   <place id="nazareth">
     <name>Nazareth</name>
     <type>city</type>
@@ -2370,6 +2855,12 @@
     <name>Neuwied</name>
     <wikidata>Q3967</wikidata>
     <type>city</type>
+  </place>
+  <place id="neva">
+    <name>Neva</name>
+    <type>river</type>
+    <alias>Nevastrømmen</alias>
+    <parent ref="russia"/>
   </place>
   <place id="nidau">
     <name>Nidau</name>
@@ -2411,6 +2902,13 @@
     <wikidata>Q52062</wikidata>
     <type>region</type>
   </place>
+  <place id="norre-herlev-parish">
+    <name>Nørre Herlev Sogn</name>
+    <type>parish</type>
+    <alias>Herløv</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/noerre-herlev-sogn-lynge-frederiksborg-herred/ -->
+  </place>
   <place id="norreskoven-vejle">
     <name>Nørreskoven ved Vejle</name>
     <type>forest</type>
@@ -2443,6 +2941,22 @@
     <alias>Notterdame</alias>
     <parent ref="paris"/>
   </place>
+  <place id="novaya-zemlya">
+    <name>Novaja Zemlja</name>
+    <wikidata>Q80413</wikidata>
+    <type>archipelago</type>
+    <alias>Zembla</alias>
+    <alias>Nova Zembla</alias>
+    <parent ref="russia"/>
+  </place>
+  <place id="novgorod">
+    <name>Velikij Novgorod</name>
+    <canonical-name>Veliky Novgorod</canonical-name>
+    <type>city</type>
+    <alias>Holmgaard</alias>
+    <alias>Holmgård</alias>
+    <parent ref="russia"/>
+  </place>
   <place id="nyborg">
     <name>Nyborg</name>
     <wikidata>Q3530435</wikidata>
@@ -2461,6 +2975,19 @@
     <type>palace</type>
     <alias>Slottet</alias>
     <parent ref="odense"/>
+  </place>
+  <place id="olten">
+    <name>Olten</name>
+    <type>town</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="opplandene">
+    <name>Oplandene</name>
+    <canonical-name>Opplandene</canonical-name>
+    <type>historical region</type>
+    <alias>Opland</alias>
+    <parent ref="norway"/>
   </place>
   <place id="oresund">
     <name>Øresund</name>
@@ -2525,6 +3052,14 @@
     <alias>Pæstum</alias>
     <parent ref="italy"/>
   </place>
+  <place id="palace-of-westminster">
+    <name>Westminsterpaladset</name>
+    <canonical-name>Palace of Westminster</canonical-name>
+    <wikidata>Q62408</wikidata>
+    <type>palace</type>
+    <alias>Houses of Parliament</alias>
+    <parent ref="london"/>
+  </place>
   <place id="palatine-hill">
     <name>Palatinerhøjen</name>
     <canonical-name>Palatine Hill</canonical-name>
@@ -2559,6 +3094,13 @@
     <wikidata>Q2683</wikidata>
     <type>city</type>
   </place>
+  <place id="parnassus">
+    <name>Parnassos</name>
+    <canonical-name>Mount Parnassus</canonical-name>
+    <type>mountain</type>
+    <alias>Parnas</alias>
+    <parent ref="greece"/>
+  </place>
   <place id="pavia">
     <name>Pavia</name>
     <wikidata>Q6259</wikidata>
@@ -2570,6 +3112,13 @@
     <wikidata>Q3437</wikidata>
     <type>city</type>
     <alias>Peruggia</alias>
+  </place>
+  <place id="pfaefers-abbey">
+    <name>Kloster Pfäfers</name>
+    <type>monastery</type>
+    <alias>St. Pirminsberg</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
   </place>
   <place id="piazza-del-popolo">
     <name>Piazza del Popolo</name>
@@ -2715,6 +3264,13 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="rendsburg">
+    <name>Rendsborg</name>
+    <type>town</type>
+    <alias>Rendsburg</alias>
+    <parent ref="holstein"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
   <place id="reykjavik">
     <name>Reykjavík</name>
     <wikidata>Q1764</wikidata>
@@ -2738,11 +3294,42 @@
     <alias>Rheinfall</alias>
     <parent ref="schaffhausen"/>
   </place>
+  <place id="rhodes">
+    <name>Rhodos</name>
+    <canonical-name>Rhodes</canonical-name>
+    <type>island</type>
+    <parent ref="greece"/>
+  </place>
   <place id="rhone">
     <name>Rhône</name>
     <wikidata>Q602</wikidata>
     <type>river</type>
     <alias>Rhone</alias>
+  </place>
+  <place id="ribe">
+    <name>Ribe</name>
+    <type>city</type>
+    <parent ref="jutland"/>
+  </place>
+  <place id="riberhus">
+    <name>Riberhus</name>
+    <type>castle ruin</type>
+    <alias>Riberslot</alias>
+    <parent ref="ribe"/>
+  </place>
+  <place id="riddarholmen">
+    <name>Riddarholmen</name>
+    <type>island</type>
+    <alias>Ridderholmen</alias>
+    <parent ref="stockholm"/>
+  </place>
+  <place id="riddarholmen-church">
+    <name>Riddarholmskyrkan</name>
+    <canonical-name>Riddarholmen Church</canonical-name>
+    <type>church</type>
+    <alias>Ridderholmens Kirke</alias>
+    <alias>Ridderkirken</alias>
+    <parent ref="riddarholmen"/>
   </place>
   <place id="rigi">
     <name>Rigi</name>
@@ -2816,6 +3403,12 @@
     <wikidata>Q177695</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="rorschach">
+    <name>Rorschach</name>
+    <type>town</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
   <place id="rosenborg-castle">
     <name>Rosenborg Slot</name>
@@ -2896,6 +3489,12 @@
     <type>meadow / historic site</type>
     <alias>Rütly</alias>
   </place>
+  <place id="rugen">
+    <name>Rügen</name>
+    <type>island</type>
+    <alias>Rygen</alias>
+    <parent ref="baltic-sea"/>
+  </place>
   <place id="rungsted">
     <name>Rungsted</name>
     <type>locality</type>
@@ -2913,6 +3512,12 @@
     <name>Rusland</name>
     <wikidata>Q159</wikidata>
     <type>country</type>
+  </place>
+  <place id="saale">
+    <name>Saale</name>
+    <wikidata>Q1678</wikidata>
+    <type>river</type>
+    <parent ref="germany"/>
   </place>
   <place id="sahara">
     <name>Sahara</name>
@@ -2944,6 +3549,13 @@
     <wikidata>Q1970602</wikidata>
     <type>peninsula</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="sampi">
+    <name>Sápmi</name>
+    <wikidata>Q62132</wikidata>
+    <type>region</type>
+    <alias>Lapland</alias>
+    <alias>Sameland</alias>
   </place>
   <place id="samso">
     <name>Samsø</name>
@@ -2981,12 +3593,32 @@
     <alias>St. Pietro Montorio</alias>
     <parent ref="rome"/>
   </place>
+  <place id="sankt-annae-plads">
+    <name>Sankt Annæ Plads</name>
+    <type>square</type>
+    <parent ref="copenhagen"/>
+    <!-- Kilde: https://tidsskrift.dk/fundogforskning/article/download/41221/46993/92518 -->
+  </place>
   <place id="santa-croce-florence">
     <name>Santa Croce i Firenze</name>
     <canonical-name>Basilica of Santa Croce</canonical-name>
     <wikidata>Q51177</wikidata>
     <type>basilica</type>
     <parent ref="florence"/>
+  </place>
+  <place id="sargans">
+    <name>Sargans</name>
+    <type>town</type>
+    <alias>Sarganz</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="sarpsfossen">
+    <name>Sarpsfossen</name>
+    <wikidata>Q2225091</wikidata>
+    <type>waterfall</type>
+    <alias>Sarpen</alias>
+    <parent ref="norway"/>
   </place>
   <place id="savoy">
     <name>Savojen</name>
@@ -2995,6 +3627,18 @@
     <alias>Savoie</alias>
     <parent ref="france"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="saxony">
+    <name>Sachsen</name>
+    <canonical-name>Saxony</canonical-name>
+    <type>historical region</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="scandinavia">
+    <name>Skandinavien</name>
+    <wikidata>Q21195</wikidata>
+    <type>region</type>
+    <alias>Skandien</alias>
   </place>
   <place id="scania">
     <name>Skåne</name>
@@ -3043,6 +3687,12 @@
     <wikidata>Q691758</wikidata>
     <type>island</type>
     <parent ref="lake-lauerz"/>
+  </place>
+  <place id="scotland">
+    <name>Skotland</name>
+    <canonical-name>Scotland</canonical-name>
+    <type>country</type>
+    <parent ref="great-britain"/>
   </place>
   <place id="sea-of-galilee">
     <name>Genesaret Sø</name>
@@ -3165,6 +3815,15 @@
     <type>park</type>
     <parent ref="jutland"/>
   </place>
+  <place id="skjern-aa">
+    <name>Skjern Å</name>
+    <wikidata>Q2025017</wikidata>
+    <type>river</type>
+    <alias>Skjern Aa</alias>
+    <alias>Skjernaa</alias>
+    <alias>Skjernåen</alias>
+    <parent ref="jutland"/>
+  </place>
   <place id="skokloster-castle">
     <name>Skokloster Slot</name>
     <canonical-name>Skokloster Castle</canonical-name>
@@ -3206,6 +3865,11 @@
     <name>Sofiero</name>
     <type>palace</type>
     <parent ref="helsingborg"/>
+  </place>
+  <place id="sogn">
+    <name>Sogn</name>
+    <type>historical region</type>
+    <parent ref="norway"/>
   </place>
   <place id="sognefjord">
     <name>Sognefjorden</name>
@@ -3261,6 +3925,13 @@
     <alias>Sorrent</alias>
     <parent ref="italy"/>
   </place>
+  <place id="south-pole">
+    <name>Sydpolen</name>
+    <wikidata>Q933</wikidata>
+    <type>geographic-point</type>
+    <alias>Sydpol</alias>
+    <!-- Identifikation: https://www.wikidata.org/wiki/Q933 ; omtalt i Minerva 1790, s. 244. -->
+  </place>
   <place id="southern-jutland">
     <name>Sønderjylland</name>
     <type>region</type>
@@ -3280,6 +3951,12 @@
     <alias>La Scala di Spagna</alias>
     <parent ref="rome"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="sparta">
+    <name>Sparta</name>
+    <type>city</type>
+    <alias>Lakedaimon</alias>
+    <parent ref="greece"/>
   </place>
   <place id="spoleto">
     <name>Spoleto</name>
@@ -3301,6 +3978,13 @@
     <type>cathedral</type>
     <alias>Sanct Knuds Kirken</alias>
     <parent ref="odense"/>
+  </place>
+  <place id="st-clare-roskilde">
+    <name>Sankt Clara Kloster i Roskilde</name>
+    <type>former monastery</type>
+    <alias>Sancta Clara Kloster</alias>
+    <parent ref="roskilde"/>
+    <!-- Kilde: https://romu.dk/georadarafslorerkloster/ -->
   </place>
   <place id="st-marks-basilica">
     <name>Markuskirken</name>
@@ -3326,6 +4010,13 @@
     <alias>Marcuspladsen</alias>
     <alias>Piazza San Marco</alias>
     <parent ref="venice"/>
+  </place>
+  <place id="st-pauls-cathedral-london">
+    <name>St. Paul’s Cathedral</name>
+    <wikidata>Q173882</wikidata>
+    <type>cathedral</type>
+    <alias>St. Paul</alias>
+    <parent ref="city-of-london"/>
   </place>
   <place id="st-peters-basilica">
     <name>Peterskirken</name>
@@ -3353,6 +4044,11 @@
     <type>cliff</type>
     <alias>Stevens Klint</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="stiklestad">
+    <name>Stiklestad</name>
+    <type>village</type>
+    <parent ref="norway"/>
   </place>
   <place id="stjerneborg">
     <name>Stjerneborg</name>
@@ -3447,6 +4143,20 @@
     <type>island</type>
     <alias>Thorsing</alias>
   </place>
+  <place id="tamina">
+    <name>Tamina</name>
+    <type>river</type>
+    <alias>Taminafloden</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=41 -->
+  </place>
+  <place id="tamina-gorge">
+    <name>Taminakløften</name>
+    <type>gorge</type>
+    <alias>Taminaschlucht</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=41 -->
+  </place>
   <place id="tangier">
     <name>Tanger</name>
     <canonical-name>Tangier</canonical-name>
@@ -3454,6 +4164,12 @@
     <type>city</type>
     <alias>Tangier</alias>
     <parent ref="morocco"/>
+  </place>
+  <place id="taygetus">
+    <name>Taygetos</name>
+    <canonical-name>Taygetus</canonical-name>
+    <type>mountain range</type>
+    <parent ref="greece"/>
   </place>
   <place id="terni">
     <name>Terni</name>
@@ -3466,6 +4182,19 @@
     <type>town/comune</type>
     <alias>Teracina</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="thames">
+    <name>Themsen</name>
+    <canonical-name>Thames</canonical-name>
+    <wikidata>Q19686</wikidata>
+    <type>river</type>
+    <parent ref="england"/>
+  </place>
+  <place id="thessaly">
+    <name>Thessalien</name>
+    <canonical-name>Thessaly</canonical-name>
+    <type>region</type>
+    <parent ref="greece"/>
   </place>
   <place id="third-christiansborg-palace">
     <name>Det tredje Christiansborg</name>
@@ -3486,6 +4215,12 @@
     <type>historical region</type>
     <alias>Tracien</alias>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
+  </place>
+  <place id="thuringia">
+    <name>Thüringen</name>
+    <wikidata>Q1205</wikidata>
+    <type>region</type>
+    <parent ref="germany"/>
   </place>
   <place id="thy">
     <name>Thy</name>
@@ -3559,6 +4294,13 @@
     <parent ref="florence"/>
     <!-- Kilde: Musei Civici Fiorentini, https://bigliettimusei.comune.fi.it/31_torre-di-arnolfo/. -->
   </place>
+  <place id="tower-of-london">
+    <name>Tower of London</name>
+    <wikidata>Q62378</wikidata>
+    <type>fortress</type>
+    <alias>Tower</alias>
+    <parent ref="london"/>
+  </place>
   <place id="trekroner-fort">
     <name>Trekroner Søfort</name>
     <canonical-name>Trekroner Fort</canonical-name>
@@ -3594,6 +4336,13 @@
     <type>city</type>
     <alias>Trolhättan</alias>
     <parent ref="sweden"/>
+  </place>
+  <place id="trondheim">
+    <name>Trondheim</name>
+    <type>city</type>
+    <alias>Trondhjem</alias>
+    <alias>Nidaros</alias>
+    <parent ref="norway"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q43 -->
   <place id="turkey">
@@ -3645,6 +4394,12 @@
     <wikidata>Q12404</wikidata>
     <type>canton</type>
   </place>
+  <place id="utgard">
+    <name>Udgård</name>
+    <canonical-name>Útgarðr</canonical-name>
+    <type>mythical place</type>
+    <alias>Utgard</alias>
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q177860 -->
   <place id="valhalla">
     <name>Valhal</name>
@@ -3653,6 +4408,13 @@
     <alias>Valhalle</alias>
     <alias>Valhalla</alias>
     <alias>Walhalla</alias>
+  </place>
+  <place id="vallekilde">
+    <name>Vallekilde</name>
+    <type>village</type>
+    <alias>Wallekilde</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://trap5.lex.dk/sogn/vallekilde-sogn-ods-herred/ -->
   </place>
   <place id="valley-of-jehoshaphat">
     <name>Josafats Dal</name>
@@ -3772,6 +4534,11 @@
     <type>city</type>
     <parent ref="italy"/>
   </place>
+  <place id="vestervig">
+    <name>Vestervig</name>
+    <type>town</type>
+    <parent ref="jutland"/>
+  </place>
   <place id="vesuvius">
     <name>Vesuv</name>
     <canonical-name>Mount Vesuvius</canonical-name>
@@ -3824,6 +4591,18 @@
     <alias>Vierland</alias>
     <parent ref="hamburg"/>
   </place>
+  <place id="vieux-craonne">
+    <name>Vieux Craonne</name>
+    <type>ruins</type>
+    <parent ref="france"/>
+    <!-- Det historiske landsbysted. Kilde: https://pop.culture.gouv.fr/notice/merimee/PA02000048 -->
+  </place>
+  <place id="viken-historical">
+    <name>Viken</name>
+    <type>historical region</type>
+    <alias>Vigen</alias>
+    <parent ref="norway"/>
+  </place>
   <place id="vikersund">
     <name>Vikersund</name>
     <wikidata>Q988426</wikidata>
@@ -3870,11 +4649,34 @@
     <type>town</type>
     <parent ref="sweden"/>
   </place>
+  <place id="vistula">
+    <name>Wisła</name>
+    <canonical-name>Vistula</canonical-name>
+    <type>river</type>
+    <alias>Weichsel</alias>
+    <alias>Weichselfloden</alias>
+    <parent ref="poland"/>
+  </place>
   <place id="volturno">
     <name>Volturno</name>
     <wikidata>Q572191</wikidata>
     <type>river</type>
     <parent ref="italy"/>
+  </place>
+  <place id="vordingborg-castle">
+    <name>Vordingborg Slot</name>
+    <canonical-name>Vordingborg Castle</canonical-name>
+    <type>castle ruin</type>
+    <alias>Vordingborg Borg</alias>
+    <parent ref="zealand"/>
+    <!-- Kilde: https://museerne.dk/pages/danmarks-borgcenter-gaasetaarnet -->
+  </place>
+  <place id="vossavangen">
+    <name>Vossavangen</name>
+    <type>town</type>
+    <alias>Vossevangen</alias>
+    <parent ref="norway"/>
+    <!-- Kilde: https://snl.no/Vossavangen -->
   </place>
   <place id="vreta-abbey">
     <name>Vreta kloster</name>
@@ -3889,6 +4691,37 @@
     <type>locality</type>
     <parent ref="denmark"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 55. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="vroending">
+    <name>Vrønding</name>
+    <type>village</type>
+    <parent ref="jutland"/>
+    <!-- Vrønding i Tamdrup Sogn ved Horsens. Kilde: https://kommuneplan2021.horsens.dk/tillaeg/2021-12-tematillaeg-for-landsbyerne/opslagsvaerk-over-fremtidige-muligheder-i-landsbyerne/vroending/ -->
+  </place>
+  <place id="walensee">
+    <name>Walensee</name>
+    <type>lake</type>
+    <alias>Wallenstädtersøe</alias>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="wartenstein-castle">
+    <name>Wartenstein</name>
+    <type>castle</type>
+    <parent ref="switzerland"/>
+    <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
+  </place>
+  <place id="wendland-baltic">
+    <name>Venden</name>
+    <type>historical region</type>
+    <alias>Det vendiske land</alias>
+    <parent ref="baltic-sea"/>
+  </place>
+  <place id="westminster-abbey">
+    <name>Westminster Abbey</name>
+    <wikidata>Q5933</wikidata>
+    <type>abbey</type>
+    <parent ref="london"/>
   </place>
   <place id="wetterhorn">
     <name>Wetterhorn</name>

@@ -339,9 +339,15 @@ Bibliografiske oplysninger kan angives struktureret på både værk- og tekstniv
 </source>
 ```
 
-- `title` er obligatorisk. `edition`, `volume`, `place`, `publisher`, `printer`
-  og `year` er valgfrie og kan forekomme højst én gang. Alle felter indeholder
-  ikke-tom ren tekst. År kan bevare usikkerhed, fx `[1804]`.
+- `title` er obligatorisk. `edition`, `volume`, `place`, `publisher`, `printer`,
+  `year` og `publication-year` er valgfrie og kan forekomme højst én gang. Alle
+  felter indeholder ikke-tom ren tekst. Uden `publication-year` kan `year` bevare
+  usikkerhed, fx `[1804]`.
+- `publication-year` angiver det faktiske udgivelsesår, når det afviger fra
+  titelbladets årstal i `year`. Begge gemmes som rene årstal. Kildevisningen
+  føjer `year` til den kursiverede titel og viser `publication-year` i kantede
+  parenteser sidst i kildeangivelsen. Uden `publication-year` er visningen
+  uændret, og feltet bruges hverken i værklister, navigation eller sortering.
 - `author`, `editor` og `translator` kan gentages. `id` er valgfrit og bevares
   i metadata. Kildevisningen gengiver personnavne og publikationstitler uden
   links; digitaliseringen linkes med kildeikonet fra `source/@href`. Det gælder
@@ -586,7 +592,7 @@ winther2018081002
 
 Det effektive digter-id findes i elementets eget `author`, derefter i den
 nærmeste omsluttende sektions `author` og ellers i værkets
-`kalliopework/@author`. Antologi-id’er som `antologierdk` må aldrig bruges
+`kalliopework/@author`. Antologi- og tidsskrift-id’er (præfikserne `^antologier` og `^tidsskrifter`) må aldrig bruges
 som præfiks for tekst- eller section-id’er. Ved ukendt forfatter angives en
 passende `anonym*`-post som `author`, fx `author="anonym1700dk"` og
 `id="anonym1700dk2026081501"`. Løbenumre må ikke genbruges, hvis en tekst slettes
@@ -605,8 +611,8 @@ historiske id-formater fortsat kan bevares uændret.
 Korpustesten sammenligner arbejdsfilerne med den fælles base for `origin/master`
 og `HEAD`, så nye id'er også kontrolleres lokalt inden commit.
 Korpustesten afviser desuden eksisterende tekst- og section-id'er med
-antologipræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
-Id-generatoren afviser ligeledes antologipræfikser.
+antologi- eller tidsskriftpræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
+Id-generatoren afviser ligeledes antologi- og tidsskriftpræfikser.
 
 ### Text head
 
@@ -741,6 +747,18 @@ entydig i et indeks. `<toctitle>`, `<linktitle>` og `<indextitle>` kan bruges,
 når Kalliopes visning kræver en særskilt dokumenteret titelvariant, men de må
 ikke erstatte eller begrunde en omskrivning af de kildebaserede titelfelter.
 
+Kvalitetskontrollen advarer med `subtitle-slash`, når `subtitle` eller
+`suptitle` indeholder en skråstreg med blanktegn på begge sider, også inde i
+et `line`-element. Kontrollér, om skråstregen erstatter et trykt linjeskift;
+i så fald bruges særskilte `line`-elementer. En dokumenteret trykt skråstreg
+kan undtages med `ignore-tests="subtitle-slash"` på den konkrete tekst eller
+sektion, eller på værkroden for værkhovedet. Begrund undtagelsen i en
+XML-kommentar. Undtagelsen arves ikke af underliggende tekster.
+Advarslen vises i korpustesten og `npm run check-text-quality`, men giver
+ikke fejlstatus. JSON-rapportens `summary.warnings` tæller advarsler,
+mens `summary.qualityIssues` kun tæller blokerende fund. Titelbladets
+`transcription` er ikke omfattet.
+
 En overskrift, der typografisk er sat helt med versaler eller kapitæler,
 normaliseres til læsbar brug af store og små bogstaver; den typografiske
 fremhævelse må ikke transskriberes som fulde versaler. Skriv eksempelvis
@@ -748,6 +766,15 @@ fremhævelse må ikke transskriberes som fulde versaler. Skriv eksempelvis
 blandet brug af store og små bogstaver, når den er tekstligt betydningsfuld,
 herunder egennavne og egentlige initialord. Reglen gælder både titelfelter og
 interne overskrifter i brødteksten.
+
+Korpustesten håndhæver normaliseringen i `title`, `indextitle`, `toctitle`,
+`linktitle`, `breadcrumbtitle`, `subtitle` og `suptitle`, også linjevis i
+flerlinjede over- og undertitler. Romertal og initialrækker er tilladt.
+Et dokumenteret initialord kan undtages med `ignore-tests="uppercase-heading"`
+på den konkrete tekst eller sektion; på værkroden gælder undtagelsen kun
+værkhovedet. Skriv begrundelsen i en XML-kommentar. Titelblokke og titelbladets
+`transcription` bevarer kildens typografi og er ikke omfattet af testen.
+Interne overskrifter uden entydig strukturel markering kontrolleres manuelt.
 
 Hvis hierarkiet ikke kan afgøres sikkert fra kilden, bevares de sikre
 oplysninger, og tvivlen markeres med en eksplicit `TODO:`-note i stedet for at
@@ -982,6 +1009,24 @@ Indhold i tekstens `<source>` override'r kildeteksten:
 
 ### Text dates
 
+Korpustesten kræver datometadata for entydige, fulde datoer i tekstens `title`,
+`subtitle` og `suptitle` samt afsluttende dateringslinjer i `body`. Den genkender
+månedsnavne og almindelige forkortelser på dansk, svensk, norsk, engelsk, tysk
+og fransk, historiske dagendelser som `5te` og `1ste` samt ISO-datoer.
+Delvise datoer, usikre datoer og datoer i noter eller bibliografiske kilder
+udløser ikke kontrollen. Almindelige datoomtaler inde i brødteksten samt
+dateringer fulgt af en signatur kræver fortsat manuel kontrol.
+Testen kontrollerer datoens tilstedeværelse; dens type skal vurderes ud fra
+kildens sammenhæng. Den trykte ordlyd bevares.
+
+Registrér alle sikre datoer i én `dates`-beholder. En type kan gentages, fx
+`<event>1800-01-01</event><event>1880-02-02</event>` for fødsel og død.
+Alle gentagelser indgår i datorelationerne og korpusdatasættets `events`.
+Buildets interne metadata bevarer de hidtidige første-dato-felter; yderligere
+datoer gemmes i `additional` som objekter med `type` og `date`.
+Datoer placeret direkte i `head` uden en `dates`-beholder bruges ikke af buildet.
+
+
 ```xml
 <dates>
   <written>1871-03-12</written>
@@ -1213,7 +1258,9 @@ fritager ikke den enkeltstående dobbelte afstand.
 
 ## Sections
 
-Sektioner grupperer tekster og kan nestes:
+Sektioner grupperer tekster og kan nestes. Hver sektion skal have et
+`<head>` efterfulgt af ét `<content>`, som omslutter teksterne og eventuelle
+undersektioner. RELAX NG-valideringen håndhæver strukturen:
 
 ```xml
 <section id="hansenfj2026081501" author="hansenfj" level="2">
@@ -1518,7 +1565,8 @@ Disse tags paavirker linjenummerering eller linjelayout:
 
 - `<nonum>...</nonum>`: linjen faar ikke automatisk nummer.
 - `<num>...</num>`: manuelt visningsnummer for linjen.
-- `<margin>...</margin>`: margintekst/visningsnummer.
+- `<margin>...</margin>`: margintekst/visningsnummer i venstre side.
+- `<margin side="right">...</margin>`: kildens højre margintekst i en poesiblok.
 - `<resetnum/>`: nulstiller automatisk linjenummerering til 1.
 - `<wrap>...</wrap>`: undgaar poesilinje-layout for lange linjer.
 
@@ -1535,7 +1583,19 @@ En linje må højst have én linjejustering og må derfor aldrig indeholde både
 `<right>` og `<center>`. Typografiske markører som `<i>`, `<small>`, `<w>`,
 `<b>` og `<sc>` kan indlejres i vilkårlig rækkefølge.
 
-Hvis en linje indeholder `<num>` eller `<margin>`, regnes teksten for at have egne
+Højre margintekst skrives på samme XML-linje som det vers, den hører til:
+
+```xml
+<margin side="right">Gen. VII.</margin>ſom byllien ey kwndhæ brydhæ,
+```
+
+Den udtrækkes til linjens `rightMargin` i `content_html` og vises i en særskilt
+kolonne til højre. Både vers og margintekst ombrydes på smalle skærme uden
+overlap. Marginteksten bevarer inline-typografi og slår ikke automatiske
+linjenumre fra. Udeladt `side` bevarer den eksisterende venstremargin;
+andre værdier end `right` understøttes ikke.
+
+Hvis en linje indeholder `<num>` eller `<margin>` uden `side`, regnes teksten for at have egne
 visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
@@ -1669,6 +1729,11 @@ Ved PR-forberedelsen efter tekstimport afstemmes tekstønsker med scriptet i
 opdages. Rapporten køres ikke af `build-static`. Se `docs/person-editorial.md`.
 
 ## Udførlige titelpartier
+
+Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
+flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
+titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
+Brug de almindelige titelfelter til øvrige overskrifter.
 
 Et valgfrit `<titleblock>` efter `<title>` i `<head>` eller `<workhead>`
 erstatter visningen af titel, overtitel og undertitel på læsesiden.

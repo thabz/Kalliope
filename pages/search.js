@@ -266,6 +266,10 @@ const collectionLabels = {
     fr: 'nord-américaine',
     de: 'nordamerikanisch',
   },
+  es: { da: 'spansk', en: 'Spanish', fr: 'espagnole', de: 'spanisch' },
+  is: { da: 'islandsk', en: 'Icelandic', fr: 'islandaise', de: 'isländisch' },
+  ancgr: { da: 'oldgræsk', en: 'Ancient Greek', fr: 'de la Grèce antique', de: 'altgriechisch' },
+  ancrom: { da: 'oldromersk', en: 'Ancient Roman', fr: 'de la Rome antique', de: 'altrömisch' },
   un: { da: 'anden', en: 'other', fr: 'autre', de: 'sonstige' },
 };
 

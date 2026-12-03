@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { countries } from '../../common/commondata.js';
 import { flagMap } from '../../common/flags.js';
 import { catalogFilename, literaryPeriods } from './literary-periods.js';
 import {
@@ -22,6 +23,8 @@ import {
 } from './xml.js';
 import { hasExternalIdentifiers } from './external-identifiers.js';
 import { worksForPoet } from './anthologies.js';
+
+const knownPoetCountries = new Set(countries.map(({ code }) => code));
 
 const knownPoetLanguages = new Set([
   'da',
@@ -189,7 +192,7 @@ const build_poets_first_pass = async collected => {
       country,
       safeGetText(p, 'literary-periods')
     );
-    if (!country.match(/^(dk|se|no|is|cz|gb|de|fr|us|it|un)$/)) {
+    if (knownPoetCountries.has(country) === false) {
       throw `${id} har ukendt land: ${country}`;
     }
     if (!isKnownPoetLanguage(lang)) {
