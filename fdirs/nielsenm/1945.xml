@@ -6,7 +6,29 @@
   <notes>
     <note editorial="true">Førsteudgave ved Paul la Cour, Athenæum, København 1945. <a href="https://soeg.kb.dk/permalink/45KBDK_KGL/1pioq0f/alma99122786259505763">↬</a></note>
   </notes>
-  <source href="https://www.gyldendal.dk/produkter/samlede-digte-9788702233551">
+  <pictures>
+    <picture src="1945-p1.jpg" type="titlepage" primary="true"><transcription>Morten Nielsen / Efterladte / Digte // Athenæum / København 1945</transcription></picture>
+    <picture src="1945-p2.jpg" type="frontpage" year="1945" href="https://archive.org/details/morten-nielsen-efterladte-digte-1945/page/n94/mode/1up">
+      Det røde typografiske foromslag til <i>Efterladte Digte</i>, Athenæum, 1945.
+      <!-- Kilde: Farvescanningen af førsteudgaven, facsimileside 95, fra Biblioteket for Vejle By og Amt. Omslagstegner, trykteknik og fysiske mål er ikke dokumenteret. Internet Archive markerer digitaliseringen som Public Domain. -->
+      <!-- metadata checked: 2026-12-03 -->
+    </picture>
+    <picture src="1945-p3.jpg" type="portrait" href="https://archive.org/details/morten-nielsen-efterladte-digte-1945/page/n6/mode/1up">
+      Fotografisk portræt af Morten Nielsen på tavlen over for titelbladet i <i>Efterladte Digte</i> (1945).
+      <!-- Kilde: Farvescanningen af førsteudgaven, facsimileside 7, fra Biblioteket for Vejle By og Amt. Dansk Forfatterleksikon registrerer portrættet i udgaven. Fotograf, fotograferingsdato og fysiske mål er ikke dokumenteret. Internet Archive markerer digitaliseringen som Public Domain. -->
+      <!-- metadata checked: 2026-12-03 -->
+    </picture>
+  </pictures>
+  <source href="https://archive.org/details/morten-nielsen-efterladte-digte-1945" facsimile="1945" facsimile-pages-num="95" facsimile-pages-offset="5">
+    <author id="nielsenm">Morten Nielsen</author>
+    <title>Efterladte Digte</title>
+    <editor>Paul la Cour</editor>
+    <place>København</place>
+    <publisher>Athenæum</publisher>
+    <year>1945</year>
+  </source>
+  <!-- Den eksisterende tekst stammer fra EPUB-udgaven. Sidetallene henviser til førsteudgaven. -->
+  <source id="epub" href="https://www.gyldendal.dk/produkter/samlede-digte-9788702233551">
     <author id="nielsenm">Morten Nielsen</author>
     <title>Samlede digte</title>
     <edition>EPUB</edition>
@@ -26,7 +48,7 @@
 <head>
   <title>Jeg ser nu i Nat –</title>
   <firstline>Jeg ser nu i Nat, at hans udstrakte Haand</firstline>
-  <source in="default"/>
+  <source pages="17-18"/>
 
 </head>
 <body>
@@ -71,7 +93,7 @@ Du er endnu for ringe til at dø.
 <head>
   <title>En Sommer over Væggen</title>
   <firstline>Det er et Mørke af en Nat</firstline>
-  <source in="default"/>
+  <source pages="21-22"/>
 
 </head>
 <body>
@@ -107,7 +129,7 @@ og tar som Hænder ned om deres Bryster.
 <head>
   <title>R</title>
   <firstline>Jeg bringer saa meget fortabt</firstline>
-  <source in="default"/>
+  <source pages="23-25"/>
 
 </head>
 <body>
@@ -163,7 +185,7 @@ Modtar du mig.
 <head>
   <title>De spiller Bold paa Vejen</title>
   <firstline>Luften er juniagtig og klar og øm</firstline>
-  <source in="default"/>
+  <source pages="26-27"/>
 
 </head>
 <body>
@@ -195,7 +217,7 @@ og er jeg en Dreng paa tolv eller enogtyve?
 <head>
   <title>Nu er de andre gaaet</title>
   <firstline>Nu er de andre gaaet</firstline>
-  <source in="default"/>
+  <source pages="28-29"/>
 
 </head>
 <body>
@@ -239,7 +261,7 @@ og blaaner og gør os kolde –
 <head>
   <title>Aftenens Stjerne mod Nord</title>
   <firstline>Kølige Striber af Aar</firstline>
-  <source in="default"/>
+  <source pages="30-31"/>
 
 </head>
 <body>
@@ -287,7 +309,7 @@ det, der er Hemmelighed.
 <head>
   <title>Stilhed fra længe – siden</title>
   <firstline>Man bliver sig selv saa fortrolig</firstline>
-  <source in="default"/>
+  <source pages="32-33"/>
 
 </head>
 <body>
@@ -326,7 +348,7 @@ mens jeg er mig selv saa nær.
 <head>
   <title>Nu er du med –</title>
   <firstline>Nu er du med</firstline>
-  <source in="default"/>
+  <source pages="34-36"/>
 
 </head>
 <body>
@@ -378,7 +400,7 @@ Nervøst staar blandet Grøde eller Død.
 <head>
   <title>Du var betydningsfuld</title>
   <firstline>Du var betydningsfuld</firstline>
-  <source in="default"/>
+  <source pages="37"/>
 
 </head>
 <body>
@@ -403,7 +425,7 @@ min Ryg er en syngende Glæde,
 <head>
   <title>Vi kunde ikke blive fra hinanden</title>
   <firstline>Din Hud, den dufter som en Eng. Og dine Fødder</firstline>
-  <source in="default"/>
+  <source pages="38-39"/>
 
 </head>
 <body>
@@ -443,7 +465,7 @@ Du er saa smuk, som dine Øjne er –
 <head>
   <title>Den grønne Udsigt</title>
   <firstline>Den grønne Udsigt ind til Pladsens Hjerte</firstline>
-  <source in="default"/>
+  <source pages="40-41"/>
 
 </head>
 <body>
@@ -475,7 +497,7 @@ Og Vejen ligger bleg og lys og tom.
 <head>
   <title>Nær</title>
   <firstline>Pludselig gik der et Efteraar</firstline>
-  <source in="default"/>
+  <source pages="42-43"/>
 
 </head>
 <body>
@@ -516,7 +538,7 @@ uden at tale, uden at se.
 <head>
   <title>Næstsidst</title>
   <firstline>Her gaar de udad, udad</firstline>
-  <source in="default"/>
+  <source pages="47"/>
 
 </head>
 <body>
@@ -541,7 +563,7 @@ og ingen af dem fik levet sit Liv,
 <head>
   <title>Dette er Sangen om jer og mig selv</title>
   <firstline>Dette er Sangen om jer og mig selv</firstline>
-  <source in="default"/>
+  <source pages="48-49"/>
 
 </head>
 <body>
@@ -573,7 +595,7 @@ og den handler om Frygt og Foragt.
 <head>
   <title>Augustnat Enogfyrre</title>
   <firstline>En Stue i Halvmørke. Stemmer</firstline>
-  <source in="default"/>
+  <source pages="50-51"/>
 
 </head>
 <body>
@@ -621,7 +643,7 @@ i Toner og Sten og Ord.
 <head>
   <title>Underklang</title>
   <firstline>Jeg gaar med en Blomst i Frakken</firstline>
-  <source in="default"/>
+  <source pages="52-53"/>
 
 </head>
 <body>
@@ -653,7 +675,7 @@ staar Budskabet om din Død.
 <head>
   <title>Ventetid</title>
   <firstline>Ved Gud, vi faar lært at vente</firstline>
-  <source in="default"/>
+  <source pages="54-56"/>
 
 </head>
 <body>
@@ -713,7 +735,7 @@ ikke det vilde Sekund,
 <head>
   <title>Øjeblik</title>
   <firstline>Vilde Roser i Dagregn!</firstline>
-  <source in="default"/>
+  <source pages="57-58"/>
 
 </head>
 <body>
@@ -751,7 +773,7 @@ og Buskenes vilde Lys
 <head>
   <title>Høstdigt</title>
   <firstline>Det mørkner i vort Aar</firstline>
-  <source in="default"/>
+  <source pages="59"/>
 
 </head>
 <body>
@@ -781,7 +803,7 @@ skal vinde Sejren gennem os.
 <head>
   <title>Skæbne</title>
   <firstline>Hurtige, lyse Stemmer</firstline>
-  <source in="default"/>
+  <source pages="60-62"/>
 
 </head>
 <body>
@@ -838,7 +860,7 @@ for nu vil du dræbe, Tykke,
 <head>
   <title>Grunden har svigtet</title>
   <firstline>Grunden har svigtet for dem, der stod</firstline>
-  <source in="default"/>
+  <source pages="63-65"/>
 
 </head>
 <body>
@@ -899,7 +921,7 @@ Livet itu med et Knojernsslag.
 <head>
   <title>Hundrede Kilometer</title>
   <firstline>Grene i tæt, blaa Luft. En Fuglelyd</firstline>
-  <source in="default"/>
+  <source pages="66-67"/>
 
 </head>
 <body>
@@ -936,7 +958,7 @@ Dette, som <i>ogsaa</i> er sandt.
 <head>
   <title>Feber</title>
   <firstline>Vejenes Børn gaar til Skole</firstline>
-  <source in="default"/>
+  <source pages="68-69"/>
 
 </head>
 <body>
@@ -983,7 +1005,7 @@ det rene, og det i mig selv,
 <head>
   <title>Mere –</title>
   <firstline>Mere ene i Lygtelys</firstline>
-  <source in="default"/>
+  <source pages="70-71"/>
 
 </head>
 <body>
@@ -1015,7 +1037,7 @@ Dyb i det kommendes klare Duft.
 <head>
   <title>Det er en Hilsen fra en af os</title>
   <firstline>Det er en Hilsen fra en af os</firstline>
-  <source in="default"/>
+  <source pages="72-73"/>
 
 </head>
 <body>
@@ -1062,7 +1084,7 @@ Livet i Tø.
 <head>
   <title>44</title>
   <firstline>Gitre af Foraar staar rejst i de kolde Alleer</firstline>
-  <source in="default"/>
+  <source pages="74-75"/>
 
 </head>
 <body>
@@ -1094,7 +1116,7 @@ da jeg i Aftes begav mig op til din Femtesal?
 <head>
   <title>Jeg hører kun mit eget Hjerte slaa –</title>
   <firstline>Her vokser Gran og hvide Birketrær</firstline>
-  <source in="default"/>
+  <source pages="76-77"/>
 
 </head>
 <body>
@@ -1141,7 +1163,7 @@ og staar som Dybder om de vaade Straa.
 <head>
   <title>Ingen skal flygte herfra</title>
   <firstline>Husk da for Fanden</firstline>
-  <source in="default"/>
+  <source pages="78-83"/>
 
 </head>
 <body>
@@ -1274,7 +1296,7 @@ Halshvirvlen –
 <head>
   <title>Dette er ikke Døden</title>
   <firstline>Dette er ikke Døden</firstline>
-  <source in="default"/>
+  <source pages="84-85"/>
 
 </head>
 <body>
