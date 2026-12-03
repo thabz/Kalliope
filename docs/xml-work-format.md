@@ -577,7 +577,7 @@ winther2018081002
 
 Det effektive digter-id findes i elementets eget `author`, derefter i den
 nærmeste omsluttende sektions `author` og ellers i værkets
-`kalliopework/@author`. Antologi-id’er som `antologierdk` må aldrig bruges
+`kalliopework/@author`. Antologi- og tidsskrift-id’er (præfikserne `^antologier` og `^tidsskrifter`) må aldrig bruges
 som præfiks for tekst- eller section-id’er. Ved ukendt forfatter angives en
 passende `anonym*`-post som `author`, fx `author="anonym1700dk"` og
 `id="anonym1700dk2026081501"`. Løbenumre må ikke genbruges, hvis en tekst slettes
@@ -596,8 +596,8 @@ historiske id-formater fortsat kan bevares uændret.
 Korpustesten sammenligner arbejdsfilerne med den fælles base for `origin/master`
 og `HEAD`, så nye id'er også kontrolleres lokalt inden commit.
 Korpustesten afviser desuden eksisterende tekst- og section-id'er med
-antologipræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
-Id-generatoren afviser ligeledes antologipræfikser.
+antologi- eller tidsskriftpræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
+Id-generatoren afviser ligeledes antologi- og tidsskriftpræfikser.
 
 ### Text head
 
@@ -731,6 +731,18 @@ præpositioner, bøjninger eller talformer for at gøre titlen tydeligere eller
 entydig i et indeks. `<toctitle>`, `<linktitle>` og `<indextitle>` kan bruges,
 når Kalliopes visning kræver en særskilt dokumenteret titelvariant, men de må
 ikke erstatte eller begrunde en omskrivning af de kildebaserede titelfelter.
+
+Kvalitetskontrollen advarer med `subtitle-slash`, når `subtitle` eller
+`suptitle` indeholder en skråstreg med blanktegn på begge sider, også inde i
+et `line`-element. Kontrollér, om skråstregen erstatter et trykt linjeskift;
+i så fald bruges særskilte `line`-elementer. En dokumenteret trykt skråstreg
+kan undtages med `ignore-tests="subtitle-slash"` på den konkrete tekst eller
+sektion, eller på værkroden for værkhovedet. Begrund undtagelsen i en
+XML-kommentar. Undtagelsen arves ikke af underliggende tekster.
+Advarslen vises i korpustesten og `npm run check-text-quality`, men giver
+ikke fejlstatus. JSON-rapportens `summary.warnings` tæller advarsler,
+mens `summary.qualityIssues` kun tæller blokerende fund. Titelbladets
+`transcription` er ikke omfattet.
 
 En overskrift, der typografisk er sat helt med versaler eller kapitæler,
 normaliseres til læsbar brug af store og små bogstaver; den typografiske
@@ -1213,7 +1225,9 @@ fritager ikke den enkeltstående dobbelte afstand.
 
 ## Sections
 
-Sektioner grupperer tekster og kan nestes:
+Sektioner grupperer tekster og kan nestes. Hver sektion skal have et
+`<head>` efterfulgt af ét `<content>`, som omslutter teksterne og eventuelle
+undersektioner. RELAX NG-valideringen håndhæver strukturen:
 
 ```xml
 <section id="hansenfj2026081501" author="hansenfj" level="2">
@@ -1518,7 +1532,8 @@ Disse tags paavirker linjenummerering eller linjelayout:
 
 - `<nonum>...</nonum>`: linjen faar ikke automatisk nummer.
 - `<num>...</num>`: manuelt visningsnummer for linjen.
-- `<margin>...</margin>`: margintekst/visningsnummer.
+- `<margin>...</margin>`: margintekst/visningsnummer i venstre side.
+- `<margin side="right">...</margin>`: kildens højre margintekst i en poesiblok.
 - `<resetnum/>`: nulstiller automatisk linjenummerering til 1.
 - `<wrap>...</wrap>`: undgaar poesilinje-layout for lange linjer.
 
@@ -1535,7 +1550,19 @@ En linje må højst have én linjejustering og må derfor aldrig indeholde både
 `<right>` og `<center>`. Typografiske markører som `<i>`, `<small>`, `<w>`,
 `<b>` og `<sc>` kan indlejres i vilkårlig rækkefølge.
 
-Hvis en linje indeholder `<num>` eller `<margin>`, regnes teksten for at have egne
+Højre margintekst skrives på samme XML-linje som det vers, den hører til:
+
+```xml
+<margin side="right">Gen. VII.</margin>ſom byllien ey kwndhæ brydhæ,
+```
+
+Den udtrækkes til linjens `rightMargin` i `content_html` og vises i en særskilt
+kolonne til højre. Både vers og margintekst ombrydes på smalle skærme uden
+overlap. Marginteksten bevarer inline-typografi og slår ikke automatiske
+linjenumre fra. Udeladt `side` bevarer den eksisterende venstremargin;
+andre værdier end `right` understøttes ikke.
+
+Hvis en linje indeholder `<num>` eller `<margin>` uden `side`, regnes teksten for at have egne
 visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
@@ -1669,6 +1696,11 @@ Ved PR-forberedelsen efter tekstimport afstemmes tekstønsker med scriptet i
 opdages. Rapporten køres ikke af `build-static`. Se `docs/person-editorial.md`.
 
 ## Udførlige titelpartier
+
+Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
+flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
+titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
+Brug de almindelige titelfelter til øvrige overskrifter.
 
 Et valgfrit `<titleblock>` efter `<title>` i `<head>` eller `<workhead>`
 erstatter visningen af titel, overtitel og undertitel på læsesiden.

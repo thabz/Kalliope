@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { localeForCountry } from '../../common/sorting.js';
 import { isFileModified } from '../libs/caching.js';
 import {
   safeMkdir,
@@ -42,7 +43,8 @@ const selectPoetLines = (poetTexts, poet, collected) =>
 const build_global_lines_json = (collected) => {
   safeMkdir('public/api/alltexts');
   let changed_langs = {};
-  let found_changes = (collected.changedWorkPoetIds?.size ?? 0) > 0;
+  let found_changes = (collected.changedWorkPoetIds?.size ?? 0) > 0 ||
+    (collected.poetMetadataDirty?.size ?? 0) > 0;
   collected.workids.forEach((workIds, poetId) => {
     workIds.forEach((workId) => {
       const workFilename = `fdirs/${poetId}/${workId}.xml`;
@@ -164,7 +166,7 @@ const build_global_lines_json = (collected) => {
     };
     collected_lines.forEach((per_country, country) => {
       per_country.forEach((per_linetype, linetype) => {
-        const locale = compareLocales[country] || 'da-DK';
+        const locale = compareLocales[country] ?? localeForCountry(country);
         const collator = new Intl.Collator(locale, {
           numeric: true,
           sensitivity: 'base',

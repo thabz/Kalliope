@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="nicolay" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Ludwig Heinrich von</firstname>
+    <lastname>Nicolay</lastname>
+  </name>
+  <!-- Kilderne anfører forskellige fødselsdage og dødsdatoer: Neue Deutsche Biographie (25. december 1737 og 18. november 1820) og BnF (27. december 1737 og 28. november 1820). -->
+  <period>
+    <born>
+      <date>1737</date>
+      <place>Strasbourg</place>
+    </born>
+    <dead>
+      <date>1820</date>
+      <place>Monrepos ved Viborg</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q89709</wikidata>
+    <viaf>41855552</viaf>
+    <gnd>118587722</gnd>
+  </identifiers>
+</person>

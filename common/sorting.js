@@ -13,10 +13,14 @@ const localesByLang = {
 };
 
 const localesByCountry = {
+  ancgr: 'el',
+  ancrom: 'la',
   de: 'de',
   dk: daDK,
   fr: 'fr-FR',
+  es: 'es',
   gb: 'en-GB',
+  is: 'is',
   it: 'it-IT',
   no: 'nb-NO',
   se: 'sv-SE',
