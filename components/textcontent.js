@@ -219,8 +219,20 @@ const renderXmlString = (inputString) => {
         return <b key={keySeq++}>{handle_nodes(node.childNodes)}</b>;
       case 'u':
         return <u key={keySeq++}>{handle_nodes(node.childNodes)}</u>;
-      case 'p':
-        return <p key={keySeq++}>{handle_nodes(node.childNodes)}</p>;
+      case 'p': {
+        const hangingIndent = node.getAttribute('hanging-indent');
+        const firstLineIndent = node.getAttribute('first-line-indent');
+        const style = hangingIndent != null && /^[1-9][0-9]?ch$/.test(hangingIndent)
+          ? {
+            margin: 0,
+            paddingInlineStart: hangingIndent,
+            textIndent: firstLineIndent != null && /^[1-9][0-9]?ch$/.test(firstLineIndent)
+              ? firstLineIndent
+              : `-${hangingIndent}`,
+          }
+          : undefined;
+        return <p key={keySeq++} style={style}>{handle_nodes(node.childNodes)}</p>;
+      }
       case 'sup':
         return <sup key={keySeq++}>{handle_nodes(node.childNodes)}</sup>;
       case 'sub':
