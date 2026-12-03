@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="molina" country="es" lang="es" type="poet">
+  <name>
+    <firstname>Tirso de</firstname>
+    <lastname>Molina</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1579</date>
+      <place>Madrid</place>
+    </born>
+    <dead>
+      <date>1648</date>
+      <place>Almazán</place>
+    </dead>
+  </period>
+  <literary-periods>es-guldalder</literary-periods>
+</person>

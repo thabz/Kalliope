@@ -2,9 +2,17 @@
 <kalliopework id="1879-1882-ude-og-hjemme" author="tidsskrifterdk" status="incomplete" type="periodical">
 <workhead>
   <title>Ude og Hjemme</title>
-  <subtitle>Nordisk illustreret Ugeblad. Udvalgte bidrag 1879-1882</subtitle>
-  <year>1879-1882</year>
-  <!-- Udvalg af digte samt prosaskitsen Gaaet bort; tidsskriftets øvrige indhold er ikke transskriberet. -->
+  <subtitle>Nordisk illustreret Ugeblad. Udvalgte bidrag 1878-1883</subtitle>
+  <year>1878-1883</year>
+  <!-- Udvalg af digte og prosa; tidsskriftets øvrige indhold er ikke transskriberet. -->
+  <source id="aarg1" href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
+    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
+    <editor type="editor">F. Hendriksen</editor>
+    <volume>1. Aargang</volume>
+    <place>Kjøbenhavn</place>
+    <printer>J. Jørgensen &amp; Co.</printer>
+    <year>1877-1878</year>
+  </source>
   <source id="aarg2" href="https://archive.org/details/ude-og-hjemme-aarg-2" facsimile="ude-og-hjemme-aarg-2" facsimile-pages-num="547">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
@@ -40,15 +48,50 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1881-1882</year>
   </source>
+  <source id="aarg6" href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
+    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
+    <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
+    <editor type="editor">F. Hendriksen</editor>
+    <volume>6. Aargang</volume>
+    <place>Kjøbenhavn</place>
+    <printer>J. Jørgensen &amp; Co.</printer>
+    <year>1882-1883</year>
+  </source>
+  <source id="aarg7" href="https://archive.org/details/ude-og-hjemme-aarg-7" facsimile="ude-og-hjemme-aarg-7" facsimile-pages-num="665">
+    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
+    <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
+    <editor type="editor">F. Hendriksen</editor>
+    <volume>7. Aargang</volume>
+    <place>Kjøbenhavn</place>
+    <printer>J. Jørgensen &amp; Co.</printer>
+    <year>1883-1884</year>
+  </source>
 </workhead>
 <workbody>
+<subwork ref="1878-ude-og-hjemme-39"/>
+<subwork ref="1878-ude-og-hjemme-40"/>
+<subwork ref="1878-ude-og-hjemme-42"/>
+<subwork ref="1878-ude-og-hjemme-45"/>
 <subwork ref="1879-ude-og-hjemme-66"/>
+<subwork ref="1879-ude-og-hjemme-74"/>
+<subwork ref="1879-ude-og-hjemme-80"/>
+<subwork ref="1879-ude-og-hjemme-85"/>
+<subwork ref="1880-ude-og-hjemme-119"/>
+<subwork ref="1880-ude-og-hjemme-120"/>
+<subwork ref="1880-ude-og-hjemme-122"/>
 <subwork ref="1880-ude-og-hjemme-146"/>
+<subwork ref="1880-ude-og-hjemme-168"/>
+<subwork ref="1880-ude-og-hjemme-169"/>
 <subwork ref="1881-ude-og-hjemme-170"/>
+<subwork ref="1881-ude-og-hjemme-172"/>
 <subwork ref="1881-ude-og-hjemme-179"/>
 <subwork ref="1881-ude-og-hjemme-182"/>
 <subwork ref="1881-ude-og-hjemme-191"/>
 <subwork ref="1881-ude-og-hjemme-221"/>
+<subwork ref="1882-ude-og-hjemme-222"/>
 <subwork ref="1882-ude-og-hjemme-235"/>
+<subwork ref="1883-ude-og-hjemme-288"/>
+<subwork ref="1883-ude-og-hjemme-294"/>
+<subwork ref="1883-ude-og-hjemme-325"/>
 </workbody>
 </kalliopework>

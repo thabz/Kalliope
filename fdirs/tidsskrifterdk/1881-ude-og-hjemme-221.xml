@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1881-ude-og-hjemme-221" author="tidsskrifterdk" status="complete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1881-ude-og-hjemme-221" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 221</title>
-  <subtitle>Udvalgt bidrag. 25. december 1881</subtitle>
+  <subtitle>Udvalgte bidrag. 25. december 1881</subtitle>
   <breadcrumbtitle>Nr. 221 (25. december 1881)</breadcrumbtitle>
   <year>1881</year>
   <dates><published>1881-12-25</published></dates>
@@ -11,7 +11,7 @@
   <proofreadings>
     <proofreading model="gpt-6" datetime="2026-12-03T10:38:40+00:00"/>
   </proofreadings>
-  <!-- Udvalg: kun det navngivne bidrag er medtaget fra dette nummer. -->
+  <!-- Udvalg: de navngivne bidrag er medtaget fra dette nummer. -->
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5/page/n167/mode/1up" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -23,6 +23,57 @@
   </source>
 </workhead>
 <workbody>
+<text id="drachmann2026120302" author="drachmann">
+<head>
+  <title>En Jakobiner</title>
+  <firstline>I Farten var jeg standset</firstline>
+  <dates><published>1881-12-25</published></dates>
+  <source pages="158" facsimile-pages="166" href="https://archive.org/details/ude-og-hjemme-aarg-5/page/n165/mode/1up"/>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Farten var jeg standset,
+    nybygget stod min faste Bo,
+Jeg havde mig forskanset
+    bag Arbejdslivets Ro;
+paa Vintrens Storm var fulgt en Vaar,
+som havde lægt mine Saar.
+          da kom en Jakobiner
+          ind i min stille Gaard.
+
+Med stor Staahøj han meldte
+    sin Ankomst just en Junidag,
+da over Skovens Telte
+    Vaarguden svang sit Flag;
+lidt ængstelig tog jeg paa ham Sigt
+og ymted lidt om Arbejdspligt,
+          han afbrød mig med Skraalen
+          midt i et „dejligt“ Digt.
+
+Paa Freden og paa Huset,
+    paa Alt han vendte op og ned,
+i Bøgerne han snused’,
+    i Pennene han bed.
+Han brugte Magt, han brugte List
+og kujonered mig tilsidst;
+          han var, det skal jeg sande,
+          den værste Terrorist.
+
+I Skægget han mig rusker
+    og trækker i min Tommeltot,
+bogstavelig han kusker
+    mig, denne Sans culot:
+„Hør, den Fyr! jeg ej forstaar,
+en Mand sig gennem Verden <u>slaar</u>!“
+          og denne Jakobiner
+          er kun — halvandet Aar.
+
+<nonum><right>Holger Drachmann</right></nonum>
+</poetry>
+</body>
+</text>
+
 <text id="jacobsen2026120301" author="jacobsen" variant="jacobsenandrea20">
 <head>
   <title>Landskab</title>
