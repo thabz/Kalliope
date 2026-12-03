@@ -30,11 +30,21 @@
   <suptitle>En</suptitle>
   <title>dansk Orlogs-Mands Sang i Fred</title>
   <subtitle>Oplæst i det danske Litteraturselskab den 3 Juli 1778.</subtitle>
+  <toctitle>En dansk Orlogs-Mands Sang i Fred</toctitle>
+  <indextitle>En dansk Orlogs-Mands Sang i Fred</indextitle>
+  <linktitle>En dansk Orlogs-Mands Sang i Fred</linktitle>
+  <breadcrumbtitle>En dansk Orlogs-Mands Sang i Fred</breadcrumbtitle>
   <firstline>Hvorfor skal jeg Dannemand sidde</firstline>
   <dates>
     <event>1778-07-03</event>
   </dates>
   <source pages="1-8"/>
+  <keywords>det-danske-litteraturselskab,orlogsflaaden</keywords>
+  <places>
+    <place ref="great-belt" relation="setting" primary="true"/>
+    <place ref="little-belt" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -187,6 +197,16 @@ Da vil jeg leve og kiempe — O Gud!
     <event>1778-12-19</event>
   </dates>
   <source pages="9-24"/>
+  <keywords>epos,nordisk-mytologi,det-danske-litteraturselskab,ewald</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+    <place ref="scandinavia" relation="setting"/>
+    <place ref="sarpsfossen" relation="mentioned"/>
+    <place ref="gimle" relation="mentioned"/>
+    <place ref="valhalla" relation="mentioned"/>
+    <place ref="dovrefjell" relation="mentioned"/>
+    <place ref="nastrond" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -515,6 +535,16 @@ Skiøndt i hvælvede Luft hørtes Gienlyde spille
     <event>1780-01-15</event>
   </dates>
   <source pages="25-42"/>
+  <keywords>kvad,nordisk-mytologi,det-danske-litteraturselskab</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="scandinavia" relation="mentioned"/>
+    <place ref="great-belt" relation="mentioned"/>
+    <place ref="little-belt" relation="mentioned"/>
+    <place ref="valhalla" relation="mentioned"/>
+    <place ref="asgard" relation="mentioned"/>
+    <place ref="gimle" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -901,6 +931,11 @@ I Slag, som myrde tykt — i Slag, som varer længe —
     <event>1780-03-18</event>
   </dates>
   <source pages="43-54"/>
+  <keywords>ballade,det-danske-litteraturselskab</keywords>
+  <places>
+    <place ref="isefjord" relation="setting" primary="true"/>
+    <place ref="zealand" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1154,6 +1189,13 @@ Der lade vi dennem fare. —<num>192</num>
   <subtitle>Anden Sang.</subtitle>
   <firstline>Dankonning han sidder i høien Sal</firstline>
   <source pages="55-72"/>
+  <keywords>ballade</keywords>
+  <places>
+    <place ref="lejre" relation="setting" primary="true"/>
+    <place ref="isefjord" relation="setting"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1568,6 +1610,10 @@ Nu svæver paa Havet den Konge.<num>316</num>
     <event>1779-09-18</event>
   </dates>
   <source pages="73-88"/>
+  <keywords>kaerlighed,soefart,det-danske-litteraturselskab</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1929,6 +1975,7 @@ Kun hans Hjerte skue du.
     <event>1775-12-30</event>
   </dates>
   <source pages="89-96"/>
+  <keywords>soefart,storme,det-danske-litteraturselskab</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2051,7 +2098,7 @@ Høit raaber han: "Kan Skræk en Søemands Hierte bøie,
 </body>
 </text>
 
-<section id="sneedorffhc2026112908">
+<section>
 <head>
   <title>Blandede Digte</title>
 </head>
@@ -2067,6 +2114,12 @@ Høit raaber han: "Kan Skræk en Søemands Hierte bøie,
   <linktitle>Til Strephon</linktitle>
   <firstline>Du, som i Cirklen boer, som muntre Venner forme</firstline>
   <source pages="99-104"/>
+  <keywords>gerner,skibsbygning,alexandriner</keywords>
+  <places>
+    <place ref="norway" relation="setting" primary="true"/>
+    <place ref="dovrefjell" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2181,6 +2234,13 @@ For høi til Harpen, og fortiet af Camoene.
   </subtitle>
   <firstline>Er det fornærmende, o Konge! for din trygge</firstline>
   <source pages="104-108"/>
+  <keywords>orlogsflaaden,fosterland</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="scandinavia" relation="mentioned"/>
+    <place ref="great-belt" relation="mentioned"/>
+    <place ref="little-belt" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2279,6 +2339,13 @@ Og du, o Fontenay! smelt ved den store Tanke,
   <subtitle>fra Havets yngste Skiald.</subtitle>
   <firstline>Hvad vandt jeg om ved høie stærke</firstline>
   <source pages="108-114"/>
+  <keywords>digtekunst,nordisk-mytologi,ewald,bull</keywords>
+  <places>
+    <place ref="scandinavia" relation="mentioned"/>
+    <place ref="great-belt" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2437,6 +2504,7 @@ Mærk da, udødelige Lærer!
   <subtitle>1775.</subtitle>
   <firstline>Gaa hyl, min trætte Aand, i rædselsvangre Huler</firstline>
   <source pages="114-116"/>
+  <keywords>elegi,sorg</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2499,6 +2567,7 @@ Den Fryd — hvor er den høi! — dog tie indskrænte Tunge,
   <subtitle>1776.</subtitle>
   <firstline>Ha Dydens unge Ven! Neptuni Yndling! Taare</firstline>
   <source pages="117-118"/>
+  <keywords>elegi,orlogsflaaden</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2556,6 +2625,7 @@ Da hør de tunge Suk, og see de hede Taare,
   <title>Ode til Venskab</title>
   <firstline>Du høieste Gode</firstline>
   <source pages="119-121"/>
+  <keywords>ode,venskab</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2638,6 +2708,11 @@ Frit gyde min Fryd og min Sorg i hiins Bryst,
   <title>Ode i Anledning af Indfødsretten</title>
   <firstline>Held Dig, Du, Christian! som følte Guders Glæde</firstline>
   <source pages="122-123"/>
+  <keywords>ode,indfoedsretten,christian7</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2679,6 +2754,10 @@ Og vældig ruste sig til Sang; men paa hans Læbe
   <title>Ode til de danske Krigere</title>
   <firstline>Held den, som langt fra Ro, i evig Kamp mon væbne</firstline>
   <source pages="123-124"/>
+  <keywords>ode,krig</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2731,6 +2810,11 @@ Da æres i hvert Bryst, og i hver Taar, der triller
   </subtitle>
   <firstline>O du vort Rigdoms Væld, vor Æres Ven, vor Moder!</firstline>
   <source pages="125-134"/>
+  <keywords>elegi,orlogsflaaden</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2948,6 +3032,10 @@ Af Heltens Lovsang, og af Navnet; Evigheden
   <title>Ved Conferenceraad Sewels Død</title>
   <firstline>Nei flye dig vil jeg, du forhadte Fryd, og følge</firstline>
   <source pages="134-136"/>
+  <keywords>elegi,ewald</keywords>
+  <places>
+    <place ref="dovrefjell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3005,6 +3093,12 @@ Thi du gav Brystet Suk, og Øiet hede Taarer,
   <title>Ewald</title>
   <firstline>Sorg krandser Nordens Poel — nær svæver den om Jorden</firstline>
   <source pages="137-139"/>
+  <keywords>ewald,elegi,digtekunst</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="novaya-zemlya" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3070,6 +3164,10 @@ Og — Jubelsang! ton høit, som Stormen — Ewald døde!
   <title>Elegie ved Henrik Gerners Død</title>
   <firstline>Det var mit elskte Kald, ved festlige Sange</firstline>
   <source pages="140-141"/>
+  <keywords>gerner,elegi,skibsbygning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3122,6 +3220,10 @@ Som hele Danneriget græder for.
     <written>1789-06-23</written>
   </dates>
   <source pages="142-145"/>
+  <keywords>elegi,mission</keywords>
+  <places>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3211,6 +3313,7 @@ Den — ach! Den meer end synger — den velsigner dig.
   <title>Henriette Kratzenstein</title>
   <firstline>Skiøndt det ei blev min Lod at eie selv en Pige</firstline>
   <source pages="145-146"/>
+  <keywords>venskab,kvinder</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3252,6 +3355,11 @@ Med Jubel, Daare! nu, som du maa snart begræde,
   <title>Til Danmarks yngre Søekrigere</title>
   <firstline>Skiøndt hver, som elsker Dannebroges Ære</firstline>
   <source pages="147-151"/>
+  <keywords>elegi,orlogsflaaden</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3370,6 +3478,10 @@ Os alle, skal oplyse dette meer.
   <title>Paa Søelieutenant Smiths Grav</title>
   <firstline>Naar paa Salpeterskyer Danmarks Vimpler flyde</firstline>
   <source pages="151-152"/>
+  <keywords>elegi,orlogsflaaden</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3410,6 +3522,10 @@ Kun denne Blomst, som hede Taarer væde:
   <title>Carl Frederik Bagger</title>
   <firstline>Tung er Ungdommen i den tænkende Opdragers Haand. —</firstline>
   <source pages="153-154"/>
+  <keywords>opdragelse,thorvaldsen</keywords>
+  <places>
+    <place ref="apennines" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3456,6 +3572,7 @@ Gyd os din Livskraft i vor dannende Haand.
   <title>Winterfeldt og Thaarup</title>
   <firstline>Ei mens de leve blot, og i der' Minde, virke</firstline>
   <source pages="154-157"/>
+  <keywords>thaarup,ewald,elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3528,6 +3645,12 @@ Lyksaligt er det Land, hvor skiønnes, naaes af flere,
   <title>Klubsang</title>
   <firstline>I Axelstad der stander en Gaard</firstline>
   <source pages="157-161"/>
+  <keywords>vise,selskaber,indfoedsretten</keywords>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3644,6 +3767,12 @@ Kommer vist den Glæde, som den spaaer,
   </subtitle>
   <firstline>Herr Henrik han sidder saa tankefuld</firstline>
   <source pages="162-168"/>
+  <keywords>vise,omkvaed,gerner</keywords>
+  <places>
+    <place ref="gammel-dok" relation="setting" primary="true"/>
+    <place ref="copenhagen" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3815,6 +3944,10 @@ Nu bruges kun Skioldungens Stridsmænd til Strid,
   </subtitle>
   <firstline>Herr Ove var een udaf Kongens Mænd</firstline>
   <source pages="169-176"/>
+  <keywords>vise,omkvaed,frieri</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3999,6 +4132,11 @@ En Lillie saa ædel, saa ven, og saa troe,
   </subtitle>
   <firstline>Herr Gottlieb han var en Viismand heel</firstline>
   <source pages="176-185"/>
+  <keywords>kvad,omkvaed,parodi</keywords>
+  <places>
+    <place ref="england" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4237,6 +4375,10 @@ Maa lønne og lønnes ved Sømands Troe,
     <event>1781-03-09</event>
   </dates>
   <source pages="186-186"/>
+  <keywords>lejlighedsdigtning,bryllup</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4270,6 +4412,10 @@ Festlig til Krandsen, naar eengang det skarpe,
     <event>1789-03-06</event>
   </dates>
   <source pages="187-189"/>
+  <keywords>lejlighedsdigtning,bryllup</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4333,6 +4479,7 @@ Var for din Klogskab meer end Rygte — var Beviis.
   <title>Til — —</title>
   <firstline>Pige! du, hvis unge lette Fod indtræder</firstline>
   <source pages="189-191"/>
+  <keywords>laeredigt,dyd</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4406,6 +4553,10 @@ Og din Salighed skal krandse Sangeren.
     <event>1788-12-01</event>
   </dates>
   <source pages="192-193"/>
+  <keywords>lejlighedsdigtning,venskab</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4454,6 +4605,11 @@ Dine røde Blade hvide,
   <subtitle>I en Venindes Navn.</subtitle>
   <firstline>Kielne, raske, bløde Lise</firstline>
   <source pages="194-201"/>
+  <keywords>lejlighedsdigtning,afsked,gerner</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4640,6 +4796,7 @@ Aldrig brændte Himlens Maane,
     <written>1791-05-12</written>
   </dates>
   <source pages="202-203"/>
+  <keywords>erindring,livsaldre</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4698,6 +4855,10 @@ I Glæders Ocean, skal jeg erindre dig.
     <event>1801-01-28</event>
   </dates>
   <source pages="204-204"/>
+  <keywords>lejlighedsdigtning,orlogsflaaden</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4733,6 +4894,12 @@ At seire eller døe deri.
   <subtitle>med Kongens Portrait, tegnet af Cadet Erichsen.</subtitle>
   <firstline>O du! den himmelske Marias ædle Frænde</firstline>
   <source pages="205-205"/>
+  <keywords>lejlighedsdigtning,orlogsflaaden</keywords>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="great-britain" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4755,6 +4922,14 @@ For Frederik og for Danmarks rene Flag.
   <subtitle>1796.</subtitle>
   <firstline>Men Asa Thor sidder i Gimle Sal</firstline>
   <source pages="205-210"/>
+  <keywords>ballade,nordisk-mytologi</keywords>
+  <places>
+    <place ref="gimle" relation="setting" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="great-britain" relation="mentioned"/>
+    <place ref="lejre" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4882,6 +5057,7 @@ Saa tryg, som bag hundrede Borge?
   <title>Drikkesang</title>
   <firstline>Jeg var tilfreds, at Fanden han vilde</firstline>
   <source pages="210-212"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4948,6 +5124,14 @@ Trallera! Trallerala! Tralleralle!
   <title>Frederik Lütken</title>
   <firstline>Den gamle Stridsmand sank; til Fredens blide Himle</firstline>
   <source pages="213-215"/>
+  <keywords>elegi,orlogsflaaden</keywords>
+  <places>
+    <place ref="baltic-sea" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5012,6 +5196,10 @@ Og ikkun den, der ikke frygter den, er Mand. —
   <subtitle>Et Fragment.</subtitle>
   <firstline>Til skiøn, til herlig Sorg indbyder Harpens Klage</firstline>
   <source pages="215-217"/>
+  <keywords>elegi,fragment,orlogsflaaden</keywords>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5063,6 +5251,10 @@ Omsider kaldte Kongens, kaldte Folkets Stemme — —<footnote>Slutningen har, a
   <subtitle>1777.</subtitle>
   <firstline>See Skyen svandt — som grumt min rene Fryd indhylte</firstline>
   <source pages="217-219"/>
+  <keywords>lejlighedsdigtning,helbredelse</keywords>
+  <places>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5129,6 +5321,7 @@ Skal lyde høit blandt os, saa længe Harpens Strenge
     <event>1777-12-16</event>
   </dates>
   <source pages="220-222"/>
+  <keywords>lejlighedsdigtning,foedselsdag</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5190,6 +5383,7 @@ Dyden styrke, Manden fryde
   <title>Elegie til Skiebnen</title>
   <firstline>O du! som alt bød Vidne bære</firstline>
   <source pages="222-225"/>
+  <keywords>elegi,skaebne</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5197,7 +5391,7 @@ Dyden styrke, Manden fryde
 O poggi, o valli, o fiumi, o selve, o campi,
 O testimon della mia grave vita,
 Qvante volte m’ udiste chiamar morte?
-<right><i>Canzone</i> XVIII (?) di <i>Petrarca</i>.</right>
+<right><i>Canzone</i> XVIII (?) di <i>Petrarca</i>.<footnote editorial="true">Mottoet citerer <a poem="petrarca2026120201,37-39">»Perché la vita è breve«, vers 37–39</a> fra Petrarcas <i>Canzoniere</i>, nr. 71.</footnote></right>
 </epigraph>
 <poetry>
 O du! som alt bød Vidne bære
@@ -5274,6 +5468,7 @@ Med grumme Plager dig at væbne,
   <subtitle>1780.</subtitle>
   <firstline>Mon du begierer det, o evig strenge Dommer!</firstline>
   <source pages="225-228"/>
+  <keywords>elegi,sorg</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
