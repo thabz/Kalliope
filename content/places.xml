@@ -449,6 +449,12 @@
     <alias>Börsen</alias>
     <parent ref="copenhagen"/>
   </place>
+  <!-- Kilde: https://www.danskeherregaarde.dk/nutid/brahesborg -->
+  <place id="brahesborg">
+    <name>Brahesborg</name>
+    <type>manor</type>
+    <parent ref="funen"/>
+  </place>
   <place id="bredgade-copenhagen">
     <name>Bredgade</name>
     <wikidata>Q3432537</wikidata>
@@ -2748,6 +2754,14 @@
     <alias>Circes Tryllebjerg</alias>
     <alias>Circello</alias>
     <parent ref="italy"/>
+  </place>
+  <!-- Kilder: https://whc.unesco.org/en/list/1427/ og https://www.wikidata.org/wiki/Q16990 -->
+  <place id="mount-etna">
+    <name>Ætna</name>
+    <wikidata>Q16990</wikidata>
+    <type>volcano</type>
+    <alias>Etna</alias>
+    <parent ref="sicily"/>
   </place>
   <place id="mount-lebanon">
     <name>Libanon</name>
