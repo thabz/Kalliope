@@ -198,8 +198,10 @@ forfatter. Carmen og *Viin og Skrivefrihed* er tilskrevet Edvard Storm efter
 Nyerup 1801, s. 6 og 245; de øvrige usikre signaturer (X., H., F. og Litz.) er
 bevaret i brødteksten uden gættet opløsning.
 
-Alle 128 interne `<pb>`-markører i de nye tekster har facsimilfilnavne afledt af
-den verificerede skanning, og værket har `<pagebreaks/>`. De to lange
+Alle 132 `<pb>`-markører i de nye tekster, inklusive dem i fodnoterne,
+følger billedrækkefølgen i Google Books. I de importerede hæfter svarer
+trykt side P til facsimileside P + 6 og filnummer P + 5. Værket har
+`<pagebreaks/>`. De to lange
 *Krigskunsten*-poster bruger `ignore-tests="pagebreak-count"`, fordi de trykte
 anmærkninger er samlet bagerst i hæftet og derfor har egne sideskift ved siden
 af versets. Friheds- og sangtekster med trykt `aaa` i *Fryderaaab* har
@@ -211,7 +213,7 @@ springes over af den normale opsætning). `npm run check-text-quality --
 (s. 174) og »som som« (s. 350, andet ord med langt s) er bevaret med en
 afgrænset `repeated-adjacent-word`-undtagelse på de tre berørte tekstposter.
 XML'en validerer med `xmllint`, og `git diff --check` består. Titelbladets analyse, render og QA er gennemført
-efter `prepare-kalliope-titlepage` med status `pass`. Facsimilebillederne er
-genereret lokalt under `facsimiles/tidsskrifterdk/1788-minerva-14`, men
-synkronisering til Kalliopes interne facsimileserver er ikke mulig fra dette
-miljø; kildens `<source>` har derfor kun det eksterne Google Books-link.
+efter `prepare-kalliope-titlepage` med status `pass`. Alle 406 farvebilleder
+fra Google Books og deres miniaturebilleder er publiceret som
+[`1788-minerva-14`](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/000.jpg)
+og tilknyttet værkets kilde `bd14`.
