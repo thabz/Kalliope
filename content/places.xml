@@ -195,6 +195,12 @@
     <wikidata>Q633819</wikidata>
     <type>river</type>
   </place>
+  <place id="asgard">
+    <name>Asgård</name>
+    <type>mythical place</type>
+    <alias>Asgaard</alias>
+    <!-- Kilde: https://openedda.is/is/worlds/ -->
+  </place>
   <place id="asia">
     <name>Asien</name>
     <canonical-name>Asia</canonical-name>
@@ -1153,6 +1159,12 @@
     <canonical-name>Galilee</canonical-name>
     <type>historical region</type>
   </place>
+  <place id="gammel-dok">
+    <name>Gammel Dok</name>
+    <type>dry dock</type>
+    <parent ref="christianshavn"/>
+    <!-- Kilde: https://www.kb.dk/e-mat/dod/130020578743.pdf#page=19 -->
+  </place>
   <place id="ganges">
     <name>Ganges</name>
     <type>river</type>
@@ -1239,6 +1251,12 @@
     <wikidata>Q202451</wikidata>
     <type>commune</type>
     <alias>Gens</alias>
+  </place>
+  <place id="gimle">
+    <name>Gimle</name>
+    <type>mythical place</type>
+    <alias>Gimlé</alias>
+    <!-- Kilde: https://www.heimskringla.no/wiki/Edda_(Nyerup)_-_Gylfaginning -->
   </place>
   <place id="giottos-campanile">
     <name>Giottos Campanile</name>
@@ -2811,6 +2829,14 @@
     <alias>Notterdame</alias>
     <parent ref="paris"/>
   </place>
+  <place id="novaya-zemlya">
+    <name>Novaja Zemlja</name>
+    <wikidata>Q80413</wikidata>
+    <type>archipelago</type>
+    <alias>Zembla</alias>
+    <alias>Nova Zembla</alias>
+    <parent ref="russia"/>
+  </place>
   <place id="novgorod">
     <name>Velikij Novgorod</name>
     <canonical-name>Veliky Novgorod</canonical-name>
@@ -3449,11 +3475,24 @@
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
+  <place id="sarpsfossen">
+    <name>Sarpsfossen</name>
+    <wikidata>Q2225091</wikidata>
+    <type>waterfall</type>
+    <alias>Sarpen</alias>
+    <parent ref="norway"/>
+  </place>
   <place id="saxony">
     <name>Sachsen</name>
     <canonical-name>Saxony</canonical-name>
     <type>historical region</type>
     <parent ref="germany"/>
+  </place>
+  <place id="scandinavia">
+    <name>Skandinavien</name>
+    <wikidata>Q21195</wikidata>
+    <type>region</type>
+    <alias>Skandien</alias>
   </place>
   <place id="scania">
     <name>Skåne</name>
