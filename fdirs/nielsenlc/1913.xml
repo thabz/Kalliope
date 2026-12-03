@@ -101,6 +101,9 @@ forgæves er din Godhed, forgæves din Graad.
   <title><num>II.</num>Floden buldrer</title>
   <firstline>Floden buldrer</firstline>
   <source pages="12-13" facsimile-pages="17-18"/>
+  <places>
+    <place ref="eisack" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -206,6 +209,9 @@ i Ferskentræets Grene.
   <title><num>V.</num>Dalen dunkles saa stille</title>
   <firstline>Dalen dunkles saa stille</firstline>
   <source pages="18" facsimile-pages="23"/>
+  <places>
+    <place ref="bolzano" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -235,6 +241,9 @@ jeg er et bortblæst Blad!
   <title><num>I.</num>Hvilken vidunderlig Skæbne</title>
   <firstline>Hvilken vidunderlig Skæbne</firstline>
   <source pages="19-22" facsimile-pages="24-27"/>
+  <places>
+    <place ref="innsbruck" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -310,6 +319,9 @@ Ventesalen forlod jeg,
   <title><num>II.</num>Morgenluften mødte mig i Forhallens Dør</title>
   <firstline>Morgenluften mødte mig i Forhallens Dør</firstline>
   <source pages="23" facsimile-pages="28"/>
+  <places>
+    <place ref="innsbruck" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -342,6 +354,9 @@ Og midt i denne Stilhed den ustandselige Fugl!
   <title><num>III.</num>Paa Toppen af et Monument</title>
   <firstline>Paa Toppen af et Monument</firstline>
   <source pages="24" facsimile-pages="29"/>
+  <places>
+    <place ref="innsbruck" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -369,6 +384,10 @@ den slynged ud sin gyldne Morgenglæde!
   <title><num>IV.</num>En Fuglerøst</title>
   <firstline>En Fuglerøst</firstline>
   <source pages="25-26" facsimile-pages="30-31"/>
+  <places>
+    <place ref="innsbruck" relation="setting"/>
+    <place ref="mount-ararat" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -411,6 +430,9 @@ og fløjter sit God Morgen gennem Regnen!
   <title><num>V.</num>Det var en Foraarsmorgen i Innsbrucks stille By</title>
   <firstline>Det var en Foraarsmorgen i Innsbrucks stille By</firstline>
   <source pages="27" facsimile-pages="32"/>
+  <places>
+    <place ref="innsbruck" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -472,6 +494,11 @@ ubekendte Riger!
   </subtitle>
   <firstline>Hvidt er Lyset som et Lyn</firstline>
   <source pages="29-32" facsimile-pages="34-37"/>
+  <keywords>jensenjv</keywords>
+  <places>
+    <place ref="athens" relation="setting"/>
+    <place ref="greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -547,6 +574,9 @@ i en Kunstkramhandlers Bod.
   <title><num>II.</num>Blandt Skaar og Skrammel af Sten og Træ</title>
   <firstline>Blandt Skaar og Skrammel af Sten og Træ</firstline>
   <source pages="33-34" facsimile-pages="38-39"/>
+  <places>
+    <place ref="athens" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -592,6 +622,9 @@ som Segl og Stempel, som Brevsignet:
   <title><num>III.</num>Den sorte Lava engang var Glød</title>
   <firstline>Den sorte Lava engang var Glød</firstline>
   <source pages="35" facsimile-pages="40"/>
+  <places>
+    <place ref="ancient-corinth" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -622,6 +655,9 @@ det Smil, hans Elskede smiled hedt:
   <title><num>IV.</num>Siden, som Signet benyttet</title>
   <firstline>Siden, som Signet benyttet</firstline>
   <source pages="36-37" facsimile-pages="41-42"/>
+  <places>
+    <place ref="athens" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -660,6 +696,9 @@ jeg Symbolets tabte Tegn,
   <title><num>I.</num>Det regner i Dag i Dover</title>
   <firstline>Det regner i Dag i Dover</firstline>
   <source pages="38-39" facsimile-pages="43-44"/>
+  <places>
+    <place ref="dover" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -707,6 +746,10 @@ er Himlen og uden Naade!
   <title><num>II.</num>Hvor du er rød om Øjnene, Kong Lear</title>
   <firstline>Hvor du er rød om Øjnene, Kong Lear</firstline>
   <source pages="40-43" facsimile-pages="45-48"/>
+  <keywords>shakespeare</keywords>
+  <places>
+    <place ref="dover" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -796,6 +839,9 @@ og jeg har hjemme i det vilde Vejr. —
   <title><num>III.</num>De bar en druknet Matros forbi</title>
   <firstline>De bar en druknet Matros forbi</firstline>
   <source pages="44-45" facsimile-pages="49-50"/>
+  <places>
+    <place ref="dover" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1090,7 +1136,12 @@ og trang blir med et
   <title>Vibekes Sang</title>
   <subtitle>(Af Skuespillet „Willemoes“)</subtitle>
   <firstline>Jeg mødte en Sang paa den alfare Vej</firstline>
+  <!-- Kilde til opførelsesdato: https://www.kb.dk/dcm/cnw/document.xq?n=8 -->
+  <dates><performed>1908-02-07</performed></dates>
   <source pages="60" facsimile-pages="65"/>
+  <places>
+    <place ref="folketeatret" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1350,7 +1401,12 @@ Drømmer og Seer, men Menneske størst!
 <head>
   <title>Sang for Danmark</title>
   <firstline>Hvor Livet ikke løfter</firstline>
+  <dates><written>1909-02-11</written></dates>
   <source pages="75-76" facsimile-pages="80-81"/>
+  <places>
+    <place ref="denmark" relation="subject"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1386,7 +1442,15 @@ men dog af Dødens Snare
   <title>Mylius-Erichsen</title>
   <subtitle>(Prolog ved en Mindeforestilling paa „Folketeatret“).</subtitle>
   <firstline>Først kun Drøm — og siden Handling</firstline>
+  <!-- Kilde til mindeforestillingens dato: https://danskforfatterleksikon.dk/1850t/pnr2735.htm -->
+  <dates><performed>1909-02-02</performed></dates>
   <source pages="77-83" facsimile-pages="82-88"/>
+  <keywords>mylius</keywords>
+  <places>
+    <place ref="folketeatret" relation="mentioned"/>
+    <place ref="greenland" relation="setting"/>
+    <place ref="oresund" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1532,15 +1596,22 @@ I en Tid af Svaghed var de stærke!
 
 <text id="nielsenlc20261124035">
 <head>
-  <suptitle>P. S. Krøyer</suptitle>
-  <title><num>I.</num>Med dig gik noget mægtigt bort</title>
+  <title>P. S. Krøyer</title>
   <subtitle>(Ved Sørgefesten paa Charlottenborg 4. Dec. 1909.)</subtitle>
   <firstline>Med dig gik noget mægtigt bort</firstline>
-  <source pages="84-85" facsimile-pages="89-90"/>
+  <dates><performed>1909-12-04</performed></dates>
+  <source pages="84-95" facsimile-pages="89-100"/>
+  <keywords>kroyer</keywords>
+  <places>
+    <place ref="charlottenborg-exhibition-building" relation="mentioned"/>
+    <place ref="skagen" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center>I</center></nonum>
 <nonum><center>KOR:</center></nonum>
 
 Med dig gik noget mægtigt bort,
@@ -1558,19 +1629,8 @@ Vi fik dig mer end nogen kær,
 Din Farves Sol, din Lykkes Fryd
 omfavner os som Sagn fra Syd
       og skinner paa vort Hjærte!
-</poetry>
-</body>
-</text>
 
-<text id="nielsenlc20261124036">
-<head>
-  <title><num>II.</num>Lys! Lys! — sukker vi, beder vi</title>
-  <firstline>Lys! Lys! — sukker vi, beder vi</firstline>
-  <source pages="86-87" facsimile-pages="91-92"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+<pb n="86" facs="090.jpg"/><nonum><center>II</center></nonum>
 <nonum><center>SOLO:</center></nonum>
 
 Lys! Lys! — sukker vi, beder vi,
@@ -1598,19 +1658,8 @@ gennem vort nattilhyllede Liv,
 
 Vi avler af Mørket: — Lyset!
 Af Lyset: — Levende Liv!
-</poetry>
-</body>
-</text>
 
-<text id="nielsenlc20261124037">
-<head>
-  <title><num>III.</num>Solen ser vi alle</title>
-  <firstline>Solen ser vi alle</firstline>
-  <source pages="88-93" facsimile-pages="93-98"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+<pb n="88" facs="092.jpg"/><nonum><center>III</center></nonum>
 <nonum><center>RECITATION:</center></nonum>
 
 Solen ser vi alle.
@@ -1722,19 +1771,8 @@ paany igennem Taagesløret bryde
     og genfødt gyde
 sin gyldne Glans om nye Slægters Bane —
     Du Solens Søn! Du festligt svungne Fane!
-</poetry>
-</body>
-</text>
 
-<text id="nielsenlc20261124038">
-<head>
-  <title><num>IV.</num>Barnet leger, finder</title>
-  <firstline>Barnet leger, finder</firstline>
-  <source pages="94-95" facsimile-pages="99-100"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+<pb n="94" facs="098.jpg"/><nonum><center>IV</center></nonum>
 <nonum><center>KOR:</center></nonum>
 Barnet leger, finder
     Lykken tit foran sin Fod.
@@ -1777,6 +1815,12 @@ din Sol vil straale skønt og ungt
   <subtitle>In Memoriam. December 1910.</subtitle>
   <firstline>I Dagens graa Decemberdis et Syn</firstline>
   <source pages="96-100" facsimile-pages="101-105"/>
+  <keywords>bjoernson,grundtvig,heibergjl</keywords>
+  <places>
+    <place ref="norway" relation="setting"/>
+    <place ref="denmark" relation="setting"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1888,7 +1932,14 @@ til Livets Kamp, hvor de i Verden stævner:
   <title>Frederik VIII</title>
   <subtitle>(Kantate ved Universitetets Mindefest.)</subtitle>
   <firstline>Fik vi Agt som vi fik Evner</firstline>
+  <!-- Kilde til opførelsesdato: https://jura.ku.dk/jurabog/pdf/festskrifter/Munch_Petersen_Festskrift_Universitetets_aarsfest_1913_1913.pdf#page=74 -->
+  <dates><performed>1912-11-14</performed></dates>
   <source pages="101-106" facsimile-pages="106-111"/>
+  <keywords>frederik8</keywords>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2020,6 +2071,7 @@ og Mindet vil det løfte i sin Favn!
   <title>Thomas Krag</title>
   <firstline>Tungsindige Fugl fra de yderste Skær</firstline>
   <source pages="107-109" facsimile-pages="112-114"/>
+  <keywords>obstfelder</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2088,7 +2140,15 @@ der visner i Hverdagens Nød!
   <title>For Bjørnstjerne Bjørnson</title>
   <subtitle>(skrevet til det kgl. Teaters Mindeforestilling).</subtitle>
   <firstline>Ja, Arvik, det var Smil til sidste Time</firstline>
+  <!-- Kilde til opførelsesdato: https://slaegtsbibliotek.dk/2025/947703.pdf#page=34 -->
+  <dates><performed>1910-05-06</performed></dates>
   <source pages="113-128" facsimile-pages="118-133"/>
+  <keywords>bjoernson</keywords>
+  <places>
+    <place ref="norway" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="royal-danish-theatre" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2435,6 +2495,10 @@ Hos hans Mor!
   <subtitle>(Efter Opførelsen af Vognmand Henschel paa Dagmarteatret i Anledning af Digterens 50 Aars-Dag.)</subtitle>
   <firstline>Igen de samme Toner paa mig kalder</firstline>
   <source pages="129-139" facsimile-pages="134-144"/>
+  <places>
+    <place ref="dagmar-theatre" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

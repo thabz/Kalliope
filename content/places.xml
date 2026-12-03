@@ -114,6 +114,13 @@
     <type>continental region</type>
     <alias>America</alias>
   </place>
+  <place id="ancient-corinth">
+    <name>Det antikke Korinth</name>
+    <wikidata>Q1363688</wikidata>
+    <type>city</type>
+    <alias>Korinth</alias>
+    <parent ref="greece"/>
+  </place>
   <place id="andalusia">
     <name>Andalusien</name>
     <canonical-name>Andalusia</canonical-name>
@@ -414,6 +421,13 @@
     <type>town/comune</type>
     <parent ref="italy"/>
   </place>
+  <place id="bolzano">
+    <name>Bolzano</name>
+    <wikidata>Q6526</wikidata>
+    <type>city</type>
+    <alias>Bozen</alias>
+    <parent ref="italy"/>
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q769680 -->
   <place id="bornholm">
     <name>Bornholm</name>
@@ -599,6 +613,12 @@
     <parent ref="jutland"/>
     <!-- Det centrale Jylland som geografisk område. Kilde: https://dcapub.au.dk/djfpublikation/djfpdf/DCArapport135.pdf -->
   </place>
+  <place id="charlottenborg-exhibition-building">
+    <name>Charlottenborg Udstillingsbygning</name>
+    <type>building</type>
+    <alias>Kunsthal Charlottenborg</alias>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="charlottenlund">
     <name>Charlottenlund</name>
     <wikidata>Q1373658</wikidata>
@@ -722,6 +742,13 @@
     <parent ref="italy"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 26. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="dagmar-theatre">
+    <name>Dagmarteatret</name>
+    <wikidata>Q4568001</wikidata>
+    <type>theatre</type>
+    <alias>Dagmar Teatret</alias>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="dangleterre">
     <name>Hotel d’Angleterre</name>
     <type>hotel</type>
@@ -772,6 +799,12 @@
     <type>island/urban district</type>
     <alias>Diurgaarden</alias>
     <parent ref="stockholm"/>
+  </place>
+  <place id="dover">
+    <name>Dover</name>
+    <wikidata>Q179224</wikidata>
+    <type>town</type>
+    <parent ref="england"/>
   </place>
   <place id="dovrefjell">
     <name>Dovrefjell</name>
@@ -858,6 +891,13 @@
     <type>municipality</type>
     <alias>Maria Einsideln</alias>
     <alias>Einsideln</alias>
+  </place>
+  <place id="eisack">
+    <name>Eisack</name>
+    <wikidata>Q596901</wikidata>
+    <type>river</type>
+    <alias>Eisach</alias>
+    <parent ref="italy"/>
   </place>
   <place id="el-puerto-de-santa-maria">
     <name>El Puerto de Santa María</name>
@@ -1021,6 +1061,12 @@
     <alias>Santa Maria del Fiore</alias>
     <alias>Duomo di Firenze</alias>
     <parent ref="florence"/>
+  </place>
+  <place id="folketeatret">
+    <name>Folketeatret</name>
+    <wikidata>Q3075039</wikidata>
+    <type>theatre</type>
+    <parent ref="copenhagen"/>
   </place>
   <place id="fondi">
     <name>Fondi</name>
@@ -1785,6 +1831,12 @@
     <wikidata>Q159548</wikidata>
     <type>city</type>
     <alias>Ingelheim</alias>
+  </place>
+  <place id="innsbruck">
+    <name>Innsbruck</name>
+    <wikidata>Q1735</wikidata>
+    <type>city</type>
+    <parent ref="tyrol"/>
   </place>
   <place id="isar">
     <name>Isar</name>
