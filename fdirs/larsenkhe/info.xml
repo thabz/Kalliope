@@ -6,13 +6,20 @@
     <pseudonym>Carsten Falk</pseudonym>
   </name>
   <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/dbl/10/0091.html -->
+  <!-- Supplerende livsdata: https://biografiskleksikon.lex.dk/Karl_Larsen_-_forfatter -->
   <period>
     <born>
       <date>1860-07-28</date>
+      <place>Rendsborg</place>
     </born>
     <dead>
       <date>1931-07-11</date>
+      <place>København</place>
     </dead>
   </period>
   <!-- Identitet og livsdata: https://danskforfatterleksikon.dk/1850bib/LKarlLarsen.htm; https://litteraturpriser.dk/hbog/dsf.htm; https://runeberg.org/dbl/10/0091.html; https://biografiskleksikon.lex.dk/Karl_Larsen_-_forfatter -->
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Karl_Larsen_-_forfatter</biografisk-leksikon-lex-dk>
+  </identifiers>
 </person>

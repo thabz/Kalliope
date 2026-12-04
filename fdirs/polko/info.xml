@@ -3,16 +3,21 @@
   <name>
     <firstname>Elise</firstname>
     <lastname>Polko</lastname>
+    <christened>Elise Vogel</christened>
   </name>
   <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Supplerende livsdata: https://saebi.isgv.de/biografie/Elise_Polko_(1823-1899) -->
   <period>
     <born>
       <date>1823-01-31</date>
+      <place>Wackerbarths Ruhe ved Radebeul</place>
     </born>
     <dead>
       <date>1899-05-15</date>
+      <place>München</place>
     </dead>
   </period>
+  <!-- Fødselsoplysninger følger Sächsische Biografie. ADB angiver Leipzig; Hessische Biografie har 1822. -->
   <identifiers>
     <wikidata>Q87487</wikidata>
     <gnd>116263008</gnd>
