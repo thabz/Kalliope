@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1879-ude-og-hjemme-85" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1879-ude-og-hjemme-85" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1878-1879-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 85</title>
   <subtitle>Udvalgt bidrag. 18. maj 1879</subtitle>
@@ -15,6 +15,9 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1879</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="anonym1800dk20261204521" author="anonym1800dk">
@@ -26,13 +29,15 @@
     <note>Anm. Efter Aprilhæftet af „The Nineteenth Century“, hvor Digtet indledes med et „Dedicatory Poem to the Princess Alice“. — Da i Maj 1857 Opstanden i Indien udbrød, og der viste sig Tegn til Frafald blandt de indfødte Tropper i Lucknow, begyndte Sir Henry Lawrence, som var Øverstbefalende dér, at forberede sig paa at forsvare sin Embedsbolig og de nærmest liggende Bygninger, som han befæstede, saa godt det lod sig gjøre. Den 30. Maj brød Opstanden ud i Lucknow. Oprørerne indesluttede Sir Henry’s i Hast opkastede Forskansninger og begyndte en Belejring, som Besætningen, der bestod af Englændere og af de indfødte Soldater, som vare blevne Englænderne tro, udholdt uden Hjælp til Slutningen af September. Hvad der gjorde Forsvarernes Stilling saa meget desto farligere, var Angribernes store Nærhed og den Omstændighed, at de med stor Fordel kunde benytte den omgivende Bys Bygninger, navnlig de højere, f. Ex. Moskeerne, til at skyde fra. Den 1. Juli faldt en Bombe ned i Sir Henry’s Værelse uden at skade ham; paa sine Venners indstændige Opfordring indvilligede han nu i at flytte til en mindre udsat Del af Bygningen; men inden Flytningen blev iværksat, faldt igjen en Bombe ned i hans Værelse, og dens Sprængning saarede ham dødeligt. Den 4. døde han. At der under Belejringen herskede stor Knaphed i Lucknow, kan sés af efterfølgende Priser. Den 10. Septbr. betaltes en Flaske Kognac med 31 Kroner, den 12. en lille Kylling med 36 Kr., en Flaske Curaçao 29 Kr., 2 Pund Sukker 29 Kr., en ny Flonelskjorte 52 Kr., 5 gamle Flonelskjorter 202 Kr.; den 19. Septbr. betaltes en Flaske Kognac med 36 Kr. Den 25. Septbr. lykkedes det Sir Henry Havelock og Sir James Outram at slaa sig igjennem Belejrerne og undsætte Forsvarerne, som imidlertid først bleve befriede i November af Sir Collin Campbell. — Næsten alle de Træk, Tennyson har benyttet i Digtet, ere historiske; Flaget blev saaledes virkelig gjentagne Gange skudt ned og atter hejst. (Se G. B. Malleson: History of the Indian Mutiny 1857—1858. London 1878.) <right><w>Oversætteren.</w></right></note>
     <note editorial="true">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2026120302"/>. Oversættelsen er signeret „A. Boysen“.</note>
   </notes>
+  <!-- Trykt byline: Af Alfred Tennyson. Oversat af A. Boysen. -->
   <source pages="332-333" facsimile-pages="350-351" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n349/mode/1up">
+    <author id="tennyson">Alfred Tennyson</author>
+    <translator>A. Boysen</translator>
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <translator id="anonym1800dk">A. Boysen</translator>
     <volume>2. Aargang</volume>
     <year>1879</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>
@@ -59,7 +64,7 @@ Død for de Døende, Saar for de Saarede; mangen en Gang
 knusende blev Hospitalet ramt af en Bombe, der sprang;
 Død — thi Spioners, Forræderes Kugler skaanede ej
 dem, der ved Tankens Lys skulde vise de Øvrige Vej.
-<pb n="333" facs="342.jpg"/>Kuglerne sang om vor Pande og regnede ned for vor Fod,
+<pb n="333" facs="350.jpg"/>Kuglerne sang om vor Pande og regnede ned for vor Fod
 Ild fra ti tusend Rebeller paa én Gang, som rundt om os laa;
 kun et Par Skridt os skilte fra Døden, som lurende stod,
 Død fra Moskeens Tinde, fra Jorden selv, hvorpaa vi gaa. —
@@ -119,7 +124,8 @@ Faa kun I var; men trofast I stred ved vor Side som Mænd,
 saa højt paa det højeste Tag vort Banner i Indien vajede end.
 
 <nonum><center>VI.</center></nonum>
-Hvad vi har lidt vil man glemme, men ikke vor Daad. Vi kan slaa;
+Hvad vi har lidt vil man glemme, men ikke vor Daad.
+Vi kan slaa;
 men har vi kæmpet om Dagen, om Natten vi Skildvagt maa staa.
 Stadig Miner og Angreb og Udfald og blind Allarm;
 Trommer og Horn os kaldte i Mørket til Dysten saa varm.
@@ -151,11 +157,32 @@ Pibrochen’s<footnote>Skotsk krigersk Musik, som spilles paa Sækkepiben.</foot
 Havelock’s højlandske Mænd med Sejrsraab hilse paa dem;
 Kvinder og Børn nu vove sig ud fra Skjul og fra Gjem,
 kysse med Taarer Befriernes Haand med den hornhaarde Hud.
-Dans til Pibrochen! Frelst! vi er frelst! Er det dig, gamle Ven?
+Dans til Pibrochen!  Frelst! vi er frelst! Er det dig, gamle Ven?
 Frelst ved Havelock’s Tapperhed, frelst ved Himmelens Naade!
 „Hold eder femten Dage!“ Ja, syv og firs vare gaaede,
 og øverst paa Slottets Tag vort gamle Banner vajede end.
 </poetry>
+</body>
+</text>
+
+<text id="holberg2026120402" author="holberg" lang="da">
+<head>
+  <title>Jeppe paa Bjærget</title>
+  <subtitle>1ste Akt 4de Scene.</subtitle>
+  <dates><published>1879-05-18</published></dates>
+  <notes>
+    <note editorial="true">Citat.</note>
+  </notes>
+  <source pages="334" facsimile-pages="352" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n351/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<w>Jeppe.</w> Lad mig faa for en Skilling Brændevin, Jacob!
+</prose>
+<prose>
+<w>Jacob.</w> Ja nok, fly mig Skillingen. — — Jacob Skomager skjænker ikke paa Borg; — — —
+</prose>
 </body>
 </text>
 

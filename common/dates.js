@@ -61,7 +61,7 @@ const parseDate = (date) => {
     day = parseInt(m[1]);
     month = parseInt(m[2]);
     year = parseInt(m[3]);
-  } else if ((m = date.match(/(-?\d\d\d\d)/))) {
+  } else if ((m = date.match(/(-?\d{3,4})/))) {
     year = parseInt(m[1]);
   }
   return { prefix, year, month, day };
@@ -148,7 +148,7 @@ const extractYear = (date, unknownYear = 'Ukendt år', lang = 'da') => {
     bce = false;
   if (date == null || date === '?') {
     return [unknownYear, null, true];
-  } else if ((m = date.match(/(-?\d\d\d\d)/))) {
+  } else if ((m = date.match(/(-?\d{3,4})/))) {
     numericYear = parseInt(m[1]);
   }
   if ((m = date.match(/ca/i))) {

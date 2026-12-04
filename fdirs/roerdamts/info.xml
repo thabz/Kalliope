@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="roerdamts" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Thomas Skat</firstname>
+    <lastname>Rørdam</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1832-02-11</date>
+      <place>Låstrup</place>
+    </born>
+    <dead>
+      <date>1909-09-25</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder fastlagt ved denne kildegennemgang."/>
+  <!-- Kilde til identitet og levetid: https://lex.dk/Thomas_Skat_R%C3%B8rdam. Fuld historisk biografi i separat bio.xml; se research-agent3.json for kontrol af det konkrete tidsskriftcitat. -->
+</person>

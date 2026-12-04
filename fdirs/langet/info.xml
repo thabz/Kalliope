@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="langet" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Thomas</firstname>
+    <lastname>Lange</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1829-11-30</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1887-08-25</date>
+      <place>Lyngby</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede kilder omtaler romantisk og naturpræget digtning, men dokumenterer ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Thomas_Lange</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>LThomasLange</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://runeberg.org/dbl/10/0043.html til0047.html; https://biografiskleksikon.lex.dk/Thomas_Lange. Efternavns-idlange er optaget af ThorLange; ThomasLange får derfor fornavneinitialt. -->
+  <!-- Arbejdsspecifik identifikation: https://danskforfatterleksikon.dk/1850bib/LThomasLange.htm dokumenterer EnForlovelse, UdeogHjemme142, s.381–385, og genoptrykket i SkitserogEventyr1881. -->
+  <!-- Bibliografisøgning: hovedudgivelser samt konkret1880tredjeoplag og1906–07posthumt udvalg er registreret. Det posthume udvalg betegnes ikke forfatterautoriseret; ingen nyere videnskabelig standardudgave er dokumenteret i den kontrollerede forfatterbibliografi. Historiske biografiens Smaaskitser/1862 er bevaret, mens bibliografien følger de dokumenterede titel- og årformer Smaaskrifter1860/PoetiskeNaturer1863. -->
+</person>

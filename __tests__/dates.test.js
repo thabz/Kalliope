@@ -1,6 +1,12 @@
 import * as Dates from '../common/dates.js';
 
 describe('shared date helpers', () => {
+  it('normalizes approximate three-digit years used in medieval biographies', () => {
+    expect(Dates.normalizeTimelineDate('ca. 900')).toBe('0900-01-01');
+    expect(Dates.normalizeTimelineDate('ca. 983')).toBe('0983-01-01');
+    expect(Dates.normalizeTimelineDate('-900')).toBe('-0900-01-01');
+  });
+
   it('keeps precise date formatting available for real dates', () => {
     expect(Dates.formattedDate('1818-06-07')).toBe('7/6 1818');
   });

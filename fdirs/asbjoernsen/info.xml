@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="asbjoernsen" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Peter Christen</firstname>
+    <lastname>Asbjørnsen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1812-01-15</date>
+      <place>Kristiania</place>
+    </born>
+    <dead>
+      <date>1885-01-06</date>
+      <place>Kristiania</place>
+    </dead>
+  </period>
+  <literary-periods>no-nationalromantik</literary-periods>
+  <!-- Identitet, normal navneform og livsdata: https://snl.no/Peter_Christen_Asbjørnsen og https://runeberg.org/salmonsen/2/2/0205.html . Salmonsens historiske navneform Peter Christian er bevaret i biografien. -->
+  <!-- Bibliografiarbejde: litterære hovedsamlinger samt 1870-revisionen, den illustrerede 1879-udgave og Eventyrbog for børn er registreret efter den fulde Salmonsen-biografi. 1887/1911–14 er posthume og betegnes ikke forfatterautoriserede. Videnskabelig tekstudgave ved Olav Solberg 2010 er dokumenteret separat; videre udgaveaudit er ikke erstattet med en påstand om en samlet autoriseret sidsteudgave. -->
+</person>

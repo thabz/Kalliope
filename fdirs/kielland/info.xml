@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kielland" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Alexander Lange</firstname>
+    <lastname>Kielland</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1849-02-18</date>
+      <place>Stavanger</place>
+    </born>
+    <dead>
+      <date>1906-04-06</date>
+      <place>Bergen</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Forfatterskabet er undersøgt i biografien og Bokselskap; der er endnu ikke dokumenteret en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <!-- Livsdata: https://runeberg.org/salmonsen/2/13/0832.html; kontrolleret mod https://www.bokselskap.no/forfattere/kielland og https://snl.no/Alexander_Kielland. -->
+</person>

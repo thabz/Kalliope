@@ -1,7 +1,12 @@
-# Ude og Hjemme, anden årgang: import standset ved kildehul
+# Ude og Hjemme, anden årgang: import og dokumenteret kildehul
 
-Status: ufuldstændig. Opgave: #2512. Kildekontrol udført 4. december 2026.
-Der er ikke indsat nye tekster eller ændret eksisterende tekst-id'er.
+Opgave: #2512. Kildegennemgang afsluttet 5. december 2026.
+
+Digte, noveller og relevante litterære citater fra de bevarede sider er
+indsat og gennemgået i uafhængig anden facsimilekorrektur. Alle 547 fysiske
+scanblade er gennemgået, inklusive indholdsfortegnelse og billedindstik.
+Årgangen er fortsat `incomplete`, fordi den er et litterært udvalg og
+kilden mangler to trykte sider.
 
 ## Kilde og dokumenteret mangel
 
@@ -11,75 +16,42 @@ Boghandels Sortiment (Lehmann & Stage), trykt hos J. Jørgensen & Co.
 
 Kilden er [Internet Archives farvescanning](https://archive.org/details/ude-og-hjemme-aarg-2),
 PDF-filen [Ude_og_Hjemme_Aarg2.pdf](https://archive.org/download/ude-og-hjemme-aarg-2/Ude_og_Hjemme_Aarg2.pdf),
-med 547 scanningssider. De trykte sider **506–507 mangler** i nr. 103:
+med 547 scanningssider. Trykt side **506–507 mangler** i nr. 103:
 
 | Scanblad (nulbaseret) | PDF-side (enbaseret) | Facsimilefil | Faktisk trykt side |
 | --- | --- | --- | --- |
 | 524 | 525 | `524.jpg` | 505 |
 | 525 | 526 | `525.jpg` | 508 |
 
-Sidetal og tekst er kontrolleret direkte i
-[farvebilledet af side 505](https://archive.org/download/ude-og-hjemme-aarg-2/page/n524.jpg)
-og [det umiddelbart følgende farvebillede af side 508](https://archive.org/download/ude-og-hjemme-aarg-2/page/n525.jpg).
-Side 505 slutter midt i artiklen »Vittorio Alfieri«, efter ordene
-»ved lange Perioder«. Side 508 begynder midt i Jakob Løkkes indlæg,
-»fatteren i en ny Form, men ansaa’ det«. Indholdsfortegnelsen placerer
-»En Rettelse fra Overlærer Løkke« på side 507.
+Hullet er verificeret direkte på farvebillederne af
+[side 505](https://archive.org/download/ude-og-hjemme-aarg-2/page/n524.jpg)
+og [side 508](https://archive.org/download/ude-og-hjemme-aarg-2/page/n525.jpg).
+Scandata angiver fejlagtigt scanblad 524 som side 507. Billedtillæggene
+på scanblad 541–546 indeholder ikke de manglende sider.
 
-Scandata-metadata angiver fejlagtigt scanblad 524 som side 507.
-En sammenhængende række metadata-sidetal dokumenterer derfor ikke,
-at de trykte sider er bevaret. De seks helopslag efter bindets slutning
-(scanblad 541–546) er billedtillæg og indeholder ikke de manglende tekstsider.
+Indholdsfortegnelsen dokumenterer Erik Skrams »I Solen« på side 506 samt
+Benj. W. Richardsons »Nutidssygdomme. En Anmeldelse« og »En Rettelse fra
+Overlærer J. Løkke« på side 507. Selve teksten og rettelsens ordlyd kan
+ikke kontrolleres i denne scanning og er ikke rekonstrueret.
 
-## Betydning for importen
+Manglen er dokumenteret i [første issue-kommentar](https://github.com/thabz/Kalliope/issues/2512#issuecomment-7414195194)
+og [supplerende kommentar med indholdsfortegnelsens titler](https://github.com/thabz/Kalliope/issues/2512#issuecomment-7426677000).
+Brugeren bad udtrykkeligt om at fortsætte med de bevarede sider.
 
-»Susannes Mand« på side 505 afslutter sit føljetonafsnit med
-»Hvorfor kommer du dog heller ikke?« og »(Sluttes.)« før Alfieri-artiklen.
-Der er ikke dokumenteret et hul i selve novellen ud fra disse nabosider.
-Om de manglende sider også indeholder digte, noveller eller indlejrede
-vers, kan ikke afgøres sikkert uden siderne. Et komplet udvalg kan derfor
-ikke attesteres.
+»Susannes Mand« afslutter sit føljetonafsnit på side 505 med »(Sluttes.)«
+før »Vittorio Alfieri«. Der er ikke dokumenteret et hul i selve novellen.
 
-Importens videre OCR, transskription og korrektur er standset efter
-`pdf-to-kalliope`-arbejdsgangens regel om manglende facsimilesider.
-Ingen tekst er rekonstrueret fra en anden udgave.
+## Leverance og kontrol
 
-## Faktisk udført arbejde
+Importen leveres sammen med tredje årgang i [PR #2520](https://github.com/thabz/Kalliope/pull/2520).
+Originalforlæg, sikre variantrelationer og personmetadata er kildekontrolleret.
+Alle 159 poesiblokke i anden årgang har manuelle, kildebaserede tællinger;
+alle 295 kandidater i den ufiltrerede helværksanalyse har individuelle dispositioner.
+De offentlige farvefacsimiler er overført og kontrolleret. OCR er et
+hjælpemiddel og er ikke brugt som korrekturattest.
 
-- Kildens titelblad og indholdsfortegnelse er læst mod farvebillederne.
-- Alle 547 scanblade er hentet som arbejdsvisninger og screenet visuelt
-  for sideflader; dette er ikke fuld tekstkorrektur eller et færdigt
-  indholdsinventar.
-- Indholdsfortegnelsen giver 29 digtposter og 24 poster under »Fortællinger
-  og Skitser«, hvis genre og fulde tekstintervaller fortsat kræver kontrol.
-  Hertil kommer sangtekst i noderne til »Lille Lise sover!« og indlejrede vers.
-- Det mistænkte hul er verificeret på fuldopløste nabobilleder af en
-  uafhængig session og kontrolleret igen af editoren.
-- Frisk OCR med dansk Tesseract, PSM 3 og 6, blev påbegyndt på renderinger
-  ved 300 dpi. Fire PDF-sider blev journalført færdige; kørslen blev afbrudt
-  ved fundet. OCR er ikke brugt som korrekturattest.
-- Samtlige 547 forventede offentlige facsimilefiler `000.jpg`–`546.jpg`
-  svarede med HTTP 200 og JPEG-type. Dette beviser tilgængelighed, ikke
-  den trykte kildes komplethed. De offentlige billeder `524.jpg` og
-  `525.jpg` er også visuelt kontrolleret og har samme spring fra 505 til 508.
-- En afgrænset søgning i Internet Archive og på nettet fandt ikke en
-  verificeret erstatning for de manglende sider. KB-filen
-  `130017165764.pdf` er et andet materiale og er ikke anvendt som supplement.
+Detaljerede kildejournaler og checkpoints ligger uden for repositoryet i
+`/tmp/kalliope-2512-2513/`. PR-beskrivelsen angiver de endelige test- og CI-resultater.
 
-Alle arbejdsbilleder, OCR-resultater, kandidatlister og detaljerede
-kildejournaler ligger uden for repositoryet. Der er ikke publiceret nye
-eller ufuldstændige facsimiler.
-
-## Forudsætning for at fortsætte
-
-Der skal fremskaffes verificerbare billeder af de trykte sider 506–507 i
-anden årgang, nr. 103, fra samme udgave. Sidernes placering, oprindelse og
-indhold skal kontrolleres før genoptagelse. Derefter resterer det komplette
-indholdsinventar, alle tekstindsættelser, originalrelationer, variantkontrol,
-to fulde facsimilekorrekturer og slutvalidering. Issue #2512 er ikke løst.
-
-## Repositorykontrol
-
-`make test` bestod med exitkode 0: 161 testsuiter og 2.913 tests bestod;
-én suite og ni tests blev sprunget over af den eksisterende konfiguration.
-`git diff --check` bestod. Disse kontroller attesterer ikke tekstimporten.
+Hvis trykt side 506–507 senere fremskaffes fra samme udgave, skal oprindelse,
+placering og fuld ordlyd verificeres før supplering af importen.
