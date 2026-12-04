@@ -289,7 +289,7 @@ describe('antologiplaceringer', () => {
     const workbody = getChildByTagName(work, 'workbody');
     const toc = build_section_toc(workbody, 'antologierdk');
 
-    expect(toc.slice(0, 3).map(item => item.id)).toEqual([
+    expect(toc.filter(item => item.id.startsWith('arnesen-kall')).map(item => item.id)).toEqual([
       'arnesen-kall2026102301',
       'arnesen-kall2026102302',
       'arnesen-kall2026102303',

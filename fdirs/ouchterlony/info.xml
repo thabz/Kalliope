@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ouchterlony" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Elisabet</firstname>
+    <lastname>Ouchterlony</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1842-05-15</date>
+    </born>
+    <dead>
+      <date>1890-03-21</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte kilder dokumenterer ikke en sikker litterær periodetilknytning."/>
+  <!-- Navn og livsdata: https://kvindebiografiskleksikon.lex.dk/Elisabet_Ouchterlony -->
+  <identifiers>
+    <kvindebiografisk-leksikon-lex-dk>Elisabet_Ouchterlony</kvindebiografisk-leksikon-lex-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-04">
+    <checked-source id="dbl1">Ouchterlony mangler i bind XII og i det samlede register hos litteraturpriser.dk.</checked-source>
+    <checked-source id="dbl2">Det samlede personregister hos litteraturpriser.dk angiver ingen artikel i anden udgave.</checked-source>
+    <checked-source id="salmonsen2">Intet opslag om Elisabet Ouchterlony i bind XVIII.</checked-source>
+    <note>Den identificerede biografi findes i Dansk Kvindebiografisk Leksikon, som ikke er en tilladt transskriptionskilde. Ingen brugbar ældre personartikel fundet; der indsættes derfor ingen biografitekst.</note>
+  </biography-status>
+</person>

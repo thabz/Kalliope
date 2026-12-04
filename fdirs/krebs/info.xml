@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="krebs" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johanne Louise</firstname>
+    <lastname>Krebs</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1813-06-21</date>
+    </born>
+    <dead>
+      <date>1879-01-04</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte kilder dokumenterer ikke en sikker litterær periodetilknytning."/>
+  <!-- Livsdata efter DBL1, bind IX, s. 479: https://runeberg.org/dbl/9/0481.html. Dansk Forfatterleksikon angiver afvigende fødselsmåned (juli). -->
+</person>
