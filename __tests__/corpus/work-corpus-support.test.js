@@ -10,6 +10,7 @@ import {
   collectStandaloneFootnoteIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
 } from '../../tools/work-validation.js';
@@ -156,6 +157,23 @@ describe('work corpus support', () => {
     </kalliopework>`;
 
     expect(collectSingleLineSubtitleIssues('work.xml', parseWorkXml(xml))).toEqual([]);
+  });
+
+  it('rejects direct and nested subtitle links in text and work headers', () => {
+    const xml = `<kalliopework id="work">
+      <workhead><subtitle><line><a href="https://example.org">Link</a></line></subtitle></workhead>
+      <text id="poem"><head><subtitle>Subtitle<footnote><xref poem="other"/></footnote></subtitle></head></text>
+    </kalliopework>`;
+    expect(collectSubtitleLinkIssues('work.xml', parseWorkXml(xml))).toEqual([
+      'work.xml: work has <a> in <subtitle>; move the link to a note outside the subtitle.',
+      'work.xml: poem has <xref> in <subtitle>; move the link to a note outside the subtitle.',
+    ]);
+  });
+
+  it('allows subtitle typography and links in separate notes', () => {
+    const xml = `<kalliopework><workhead><subtitle><i>Subtitle</i></subtitle>
+      <notes><note><xref poem="other"/></note></notes></workhead></kalliopework>`;
+    expect(collectSubtitleLinkIssues('work.xml', parseWorkXml(xml))).toEqual([]);
   });
 
   it('rejects redundant text title metadata', () => {

@@ -1473,6 +1473,10 @@ til interne redaktionelle kommentarer.
 
 ## Links og inline-tags
 
+`<subtitle>` må aldrig indeholde `<a>` eller `<xref>`, heller ikke i indlejret
+markup. Bevar undertitlens ordlyd og placér henvisningen i en særskilt note i
+`<head>` eller `<workhead>`. Korpustesten håndhæver forbuddet.
+
 Inline XML bliver renderet client-side af `components/textcontent.js`.
 
 Layout- og typografitags skal have indhold. Tomme `<center>`, `<right>`,

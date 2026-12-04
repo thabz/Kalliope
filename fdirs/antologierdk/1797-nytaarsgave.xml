@@ -2146,12 +2146,15 @@ For min unge Sjel saa dyrebar.
 <head>
   <title>Lille Hans,</title>
   <subtitle>
-    <line>en sjælandsk Idyl<footnote>Fortsættelse af <xref poem="anonym1700dk2026110801"/>, see Nytaarsg. 1795. S. 3. ff.</footnote>.</line>
+    <line>en sjælandsk Idyl<footnote>Fortsættelse af »Birthe«, see Nytaarsg. 1795. S. 3. ff.</footnote>.</line>
     <line>min gode Ven, C. H., tilegnet.</line>
   </subtitle>
   <toctitle>Lille Hans</toctitle>
   <linktitle>Lille Hans</linktitle>
   <firstline>Blød, skyefri glimter Morgenrøden frem</firstline>
+  <notes>
+    <note editorial="true">Fortsættelse af <xref poem="anonym1700dk2026110801"/>.</note>
+  </notes>
   <source pages="97-111" facsimile-pages="104-118"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3992,8 +3995,11 @@ Jeg fandt i Livets værste Dage her!
 <text id="baggesen2026110304" author="baggesen" variant="baggesen2002012802">
 <head>
   <title>Til de ni Muser</title>
-  <subtitle>Apollo den Syttende.<footnote>See: <a poem="baggesen2026102206"><w>Til de ni Muser af Apollo den Sextende</w></a> i Nytaarsgave for Damer 1792. S. 214.</footnote></subtitle>
+  <subtitle>Apollo den Syttende.<footnote>See: <w>Til de ni Muser af Apollo den Sextende</w> i Nytaarsgave for Damer 1792. S. 214.</footnote></subtitle>
   <firstline>For fire Sekler siden (fire Aar</firstline>
+  <notes>
+    <note editorial="true">Se <xref poem="baggesen2026102206"/>.</note>
+  </notes>
   <source pages="180-185" facsimile-pages="187-192"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

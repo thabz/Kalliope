@@ -5,7 +5,7 @@ import {
   pageOnlySourceError,
   parsePageInterval,
 } from './build-static/source-validation.js';
-import { safeGetInnerXML } from './build-static/xml.js';
+import { getElementsByTagNames, safeGetInnerXML } from './build-static/xml.js';
 import { parseSourceBibliography } from './build-static/source.js';
 
 const directChildren = (element, name) =>
@@ -250,6 +250,17 @@ const collectRedundantTextTitleMetadataIssues = (filename, document) => {
     });
   });
 
+  return issues;
+};
+
+const collectSubtitleLinkIssues = (filename, document) => {
+  const issues = [];
+  for (const subtitle of Array.from(document.getElementsByTagName('subtitle'))) {
+    for (const link of getElementsByTagNames(subtitle, ['a', 'xref'])) {
+      const ownerId = subtitle.parentNode?.parentNode?.getAttribute('id') ?? '(missing id)';
+      issues.push(`${filename}: ${ownerId} has <${link.nodeName}> in <subtitle>; move the link to a note outside the subtitle.`);
+    }
+  }
   return issues;
 };
 
@@ -754,6 +765,7 @@ export {
   collectAnthologySourceIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
 };
