@@ -323,6 +323,12 @@ CI, at hvert inkluderet teksthoved har kvalitetsflagene
 Senere note-, metadata- og tekstændringer udløser ikke automatisk krav om en ny
 attest.
 
+Et indholdsbind med `<subwork>`-henvisninger kan markeres komplet, når alle
+henviste underværker er komplette. Færdigkontrollen opløser henvisningerne i
+den validerede Git-version og kontrollerer tekstkvalitet, attester og
+rettelsesark rekursivt. Manglende, ufuldstændige eller cykliske henvisninger
+afvises; en tom oversigtsfil uden henvisninger er fortsat ugyldig.
+
 ### Workhead source
 
 Bibliografiske oplysninger kan angives struktureret på både værk- og tekstniveau:
@@ -1473,6 +1479,10 @@ til interne redaktionelle kommentarer.
 
 ## Links og inline-tags
 
+`<subtitle>` må aldrig indeholde `<a>` eller `<xref>`, heller ikke i indlejret
+markup. Bevar undertitlens ordlyd og placér henvisningen i en særskilt note i
+`<head>` eller `<workhead>`. Korpustesten håndhæver forbuddet.
+
 Inline XML bliver renderet client-side af `components/textcontent.js`.
 
 Layout- og typografitags skal have indhold. Tomme `<center>`, `<right>`,
@@ -1749,3 +1759,17 @@ sprogmarkeringer og fodnoter understøttes. De erstattede subtitle/suptitle-
 felter udelades, så den fulde gengivelse kun vedligeholdes ét sted.
 Buildets tekst- og værk-JSON har et valgfrit `title_block` med delene og deres
 indholdsblokke; det offentlige JSONL-format er uændret.
+
+### Parallelle sangstrofer over et nodeopslag
+
+Når flere strofer hver især begynder på samme fysiske side og fortsætter på
+opslagets næste side, kan hver strofe stå i sin egen `<poetry facs="397.jpg">`.
+Attributten angiver denne parallelle tekststrøms første facsimile; den er ikke
+et sideskift. Bevar sideskiftet inde i hver strofe som almindelig `<pb>` på det
+præcise sted, også midt i en verslinje. Sideskift skal gå fremad inden for hver
+strøm. Startfacsimilet skal ligge inden for tekstens `source/@facsimile-pages`
+(som er enbaseret, mens JPEG-filnavnet er nulbaseret). Uden `facs` arver et
+poetry-element fortsat den almindelige sidestrøm. Brug kun denne form, når
+kilden faktisk har parallelle sangtekster; den må ikke skjule fejlagtig
+læserækkefølge. Korrekturværktøjerne samler alle fragmenter på deres fysiske
+side og kontrollerer hver strofe mod det rigtige facsimile.

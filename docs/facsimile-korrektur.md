@@ -533,3 +533,18 @@ godkendelse til at publicere den.
 - [ ] XML validerer, og hele testsuiten består.
 - [ ] Scratch-filer er fjernet.
 - [ ] PR'en indeholder kun den aftalte ændring.
+
+### Fysiske tekstfragmenter ved flerspaltet tryk
+
+OCR-rækkefølge og XML-versrækkefølge er forskellige identiteter. Geometriværktøjerne
+bevarer `source_verse_line` og en dokumenteret `reading_order`. Ved avisspalter
+kan `prepare-poetry-geometry.js` og `analyze-whole-work.js` modtage et tredje
+argument med et visuelt verificeret fragmentmanifest. Hvert fragment angiver
+`page`, `id`, `order` og `window: [left, top, right, bottom]` i de originale
+OCR-koordinater. Manifestet hører til korrekturens scratchmateriale.
+
+Ord fra sammenflettede OCR-rækker fordeles kun ved entydig placering inden for
+et fragment; rå ordkoordinater bevares. Ufordelte ord, ufuldstændig dækning og
+fragmentovergange kræver særskilt visuel afgørelse. Et kolonnehop kan ikke
+måle et strofemellemrum. Indryksbaseline beregnes særskilt for hvert fysisk
+fragment og hver logisk sektion. Et manifest er ikke en korrekturattest.

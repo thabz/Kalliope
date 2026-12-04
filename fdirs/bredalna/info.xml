@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bredalna" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Niels Andreas</firstname>
+    <lastname>Bredal</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/dbl/3/0033.html -->
+  <!-- Supplerende livsdata: https://biografiskleksikon.lex.dk/Niels_Bredal -->
+  <period>
+    <born>
+      <date>1841-06-22</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1888-02-14</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q5585682</wikidata>
+    <viaf>12262574</viaf>
+    <gnd>1223793613</gnd>
+    <biografisk-leksikon-lex-dk>Niels_Bredal</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Niels_Bredal; https://commons.wikimedia.org/wiki/Category:Niels_Bredal; https://ibsen.uio.no/REGINFO_peNB.html -->
+</person>

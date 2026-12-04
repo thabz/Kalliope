@@ -107,6 +107,27 @@ const extract_subworks = (poetId, workbody, collected) => {
   });
 };
 
+// Subworks follow their parent's explicit TOC order, independently of dates.
+export const resolveWorkPaging = (collected, poetId, work, pageWorks, siblingCache = new Map()) => {
+  let works = pageWorks;
+  if (work.parent != null) {
+    const parentKey = `${poetId}/${work.parent.id}`;
+    if (siblingCache.has(parentKey) === false) {
+      const doc = loadXMLDoc(`fdirs/${parentKey}.xml`);
+      const parent = getChildByTagName(doc, 'kalliopework');
+      siblingCache.set(parentKey, extract_subworks(
+        poetId, getChildByTagName(parent, 'workbody'), collected
+      ).filter(sibling => sibling.has_content === true));
+    }
+    works = siblingCache.get(parentKey);
+  }
+  const index = works.findIndex(candidate => candidate.id === work.id);
+  return {
+    prev: index > 0 ? works[index - 1] : null,
+    next: index >= 0 && index < works.length - 1 ? works[index + 1] : null,
+  };
+};
+
 const build_works_toc = async (collected) => {
   let modifiedDates = null;
   const getModifiedDates = () => {
@@ -134,16 +155,6 @@ const build_works_toc = async (collected) => {
       .filter((work) => work != null && work.parent == null)
       .filter((work) => work.has_content);
     return sortWorks(poet, works);
-  };
-
-  const resolvePrevNextWork = (works, workId) => {
-    const index = works.findIndex((work) => {
-      return work.id === workId;
-    });
-    return {
-      prev: index > 0 ? works[index - 1] : null,
-      next: index >= 0 && index < works.length - 1 ? works[index + 1] : null,
-    };
   };
 
   // Returns {toc, subworks, notes, pictures}
@@ -194,6 +205,7 @@ const build_works_toc = async (collected) => {
     return { lines, toc, subworks, notes, pictures, errata };
   };
 
+  const siblingCache = new Map();
   const poetData = new Map();
   const jobs = [];
   collected.poets.forEach((poet, poetId) => {
@@ -246,7 +258,7 @@ const build_works_toc = async (collected) => {
           prefix: text.tocPrefix,
         })),
       }));
-      const { prev, next } = resolvePrevNextWork(pageWorks, workId);
+      const { prev, next } = resolveWorkPaging(collected, poetId, workMeta, pageWorks, siblingCache);
       const modified = workMeta.sourceFiles
         .map(filename => getModifiedDates().get(filename))
         .filter(date => date != null)
@@ -279,7 +291,7 @@ const build_works_toc = async (collected) => {
     const work_data = await extract_work_data(work);
 
     if (work_data) {
-      const { prev, next } = resolvePrevNextWork(pageWorks, workId);
+      const { prev, next } = resolveWorkPaging(collected, poetId, workMeta, pageWorks, siblingCache);
       const toc_file_data = {
         poet,
         toc: work_data.toc,

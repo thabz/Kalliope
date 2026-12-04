@@ -16,6 +16,16 @@ describe('info.xml RELAX NG schema', () => {
       input: xml, stdio: 'pipe',
     })).toThrow();
   });
+  it('accepts a documented unclassified period without inventing membership', () => {
+    const validate = period => execFileSync('xmllint', ['--noout', '--relaxng', 'schemas/info-xml.rng', '-'], {
+      input: `<person id="test" country="dk" lang="da" type="poet"><name><lastname>Test</lastname></name>${period}</person>`,
+      stdio: 'pipe',
+    });
+    expect(() => validate('<literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker placering i de undersøgte kilder."/>')).not.toThrow();
+    expect(() => validate('<literary-periods status="unclassified"/>')).toThrow();
+    expect(() => validate('<literary-periods status="unclassified" checked-on="2026-12-04" reason=""/>')).toThrow();
+    expect(() => validate('<literary-periods status="unclassified" checked-on="2026-12-04" reason="Uafklaret">dk-det-moderne-gennembrud</literary-periods>')).toThrow();
+  });
   const people = () => infoXmlFiles().map(filename => {
     const person = new DOMParser().parseFromString(
       fs.readFileSync(filename, 'utf8'), 'text/xml'
@@ -102,7 +112,9 @@ describe('info.xml RELAX NG schema', () => {
       const isPoet = /<person\b[^>]*\btype=["']poet["']/.test(xml);
       const literaryPeriods = xml.match(/<literary-periods>([\s\S]*?)<\/literary-periods>/)?.[1]?.trim();
 
-      return isPoet === true && (literaryPeriods == null || literaryPeriods.length === 0);
+      const explicitlyUnclassified = /<literary-periods\b[^>]*\bstatus=["']unclassified["']/.test(xml);
+      return isPoet === true && explicitlyUnclassified === false &&
+        (literaryPeriods == null || literaryPeriods.length === 0);
     });
 
     expect(missingLiteraryPeriods).toEqual([]);

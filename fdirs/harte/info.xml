@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="harte" country="us" lang="en" type="poet">
+  <name>
+    <firstname>Bret</firstname>
+    <lastname>Harte</lastname>
+    <fullname>Francis Brett Hart</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1836-08-25</date>
+      <place>Albany, New York</place>
+    </born>
+    <dead>
+      <date>1902-05-05</date>
+      <place>Camberley</place>
+    </dead>
+  </period>
+  <literary-periods>us-realisme-og-naturalisme</literary-periods>
+  <!-- Livsdata og fødenavn: https://oac.cdlib.org/findaid/ark:/13030/ft7c6006sf -->
+</person>

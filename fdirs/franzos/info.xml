@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="franzos" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Karl Emil</firstname>
+    <lastname>Franzos</lastname>
+  </name>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <!-- Periodetilknytning: https://www.enciklopedija.hr/clanak/franzos-karl-emil -->
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/salmonsen/2/8/0852.html -->
+  <period>
+    <born>
+      <date>1848-10-25</date>
+      <place>Czortków</place>
+    </born>
+    <dead>
+      <date>1904-01-28</date>
+      <place>Berlin</place>
+    </dead>
+  </period>
+  <identifiers>
+    <gnd>118702599</gnd>
+  </identifiers>
+  <!-- Identitet og livsdata: https://www.deutsche-biographie.de/sfz16988.html; https://snl.no/Karl_Emil_Franzos -->
+</person>

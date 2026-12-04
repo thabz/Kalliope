@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="boeck" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Christopher Nyholm</firstname>
+    <lastname>Boeck</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/salmonsen/2/3/0578.html -->
+  <!-- Supplerende livsdata: https://biografiskleksikon.lex.dk/Christopher_Boeck -->
+  <period>
+    <born>
+      <date>1850-09-18</date>
+      <place>Ulstrup ved Nibe</place>
+    </born>
+    <dead>
+      <date>1932-02-22</date>
+      <place>Fredensborg</place>
+    </dead>
+  </period>
+  <identifiers>
+    <viaf>41822617</viaf>
+    <gnd>1158759096</gnd>
+    <biografisk-leksikon-lex-dk>Christopher_Boeck</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Christopher_Boeck; https://www.danskforfatterleksikon.dk/1850bib/BChristopherBoeck.htm -->
+</person>

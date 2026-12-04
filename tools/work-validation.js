@@ -5,7 +5,7 @@ import {
   pageOnlySourceError,
   parsePageInterval,
 } from './build-static/source-validation.js';
-import { safeGetInnerXML } from './build-static/xml.js';
+import { getElementsByTagNames, safeGetInnerXML } from './build-static/xml.js';
 import { parseSourceBibliography } from './build-static/source.js';
 
 const directChildren = (element, name) =>
@@ -34,6 +34,16 @@ const noteAncestor = node => {
     if (current.nodeName === 'note' || current.nodeName === 'footnote') {
       return current;
     }
+    current = current.parentNode;
+  }
+  return null;
+};
+
+// A score may print several lyric stanzas in parallel across the same spread.
+const poetryStreamAncestor = node => {
+  let current = node.parentNode;
+  while (current != null) {
+    if (current.nodeName === 'poetry' && current.hasAttribute('facs') === true) return current;
     current = current.parentNode;
   }
   return null;
@@ -250,6 +260,17 @@ const collectRedundantTextTitleMetadataIssues = (filename, document) => {
     });
   });
 
+  return issues;
+};
+
+const collectSubtitleLinkIssues = (filename, document) => {
+  const issues = [];
+  for (const subtitle of Array.from(document.getElementsByTagName('subtitle'))) {
+    for (const link of getElementsByTagNames(subtitle, ['a', 'xref'])) {
+      const ownerId = subtitle.parentNode?.parentNode?.getAttribute('id') ?? '(missing id)';
+      issues.push(`${filename}: ${ownerId} has <${link.nodeName}> in <subtitle>; move the link to a note outside the subtitle.`);
+    }
+  }
   return issues;
 };
 
@@ -595,7 +616,7 @@ const collectPageBreakIssues = (
   pageBreaks.forEach(pageBreak => {
     const facs = pageBreak.getAttribute('facs');
     const facsimilePage = facs == null ? null : parseFacsimilePageNumber(facs);
-    const sourceId = noteAncestor(pageBreak) ?? facsimileSourceId(pageBreak);
+    const sourceId = noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak) ?? facsimileSourceId(pageBreak);
     const previousFacsimilePage = previousFacsimilePages.get(sourceId) ?? null;
     if (
       facsimilePage != null &&
@@ -635,9 +656,25 @@ const collectPageBreakIssues = (
         label: firstLabelIsValid === true ? `${firstLabel} [${interval.from}]` : String(interval.from),
       });
     }
+    Array.from(text.getElementsByTagName('poetry')).forEach(poetry => {
+      if (poetry.hasAttribute('facs') !== true) return;
+      const start = parseFacsimilePageNumber(poetry.getAttribute('facs'));
+      const physical = parsePhysicalPageInterval(source?.getAttribute('facsimile-pages'));
+      if (start == null || physical == null || start < physical.from - 1 || start > physical.to - 1) {
+        issues.push(`${filename}: poetry/@facs requires a numeric JPEG within the text's facsimile-pages interval.`);
+      }
+      if (start != null) {
+        Array.from(poetry.getElementsByTagName('pb')).forEach(pb => {
+          const next = parseFacsimilePageNumber(pb.getAttribute('facs') ?? '');
+          if (next != null && next <= start) {
+            issues.push(`${filename}: a parallel poetry stream must advance beyond poetry/@facs.`);
+          }
+        });
+      }
+    });
     const visitedPagesByStream = new Map();
     Array.from(text.getElementsByTagName('pb')).forEach(pageBreak => {
-      const stream = noteAncestor(pageBreak) ?? text;
+      const stream = noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak) ?? text;
       const visited = visitedPagesByStream.get(stream) ?? new Set();
       const facs = pageBreak.getAttribute('facs');
       if (facs != null && facs !== '') {
@@ -754,6 +791,7 @@ export {
   collectAnthologySourceIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
 };

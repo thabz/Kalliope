@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="molina" country="es" lang="es" type="poet">
+  <name>
+    <firstname>Tirso de</firstname>
+    <lastname>Molina</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1579</date>
+      <place>Madrid</place>
+    </born>
+    <baptized>
+      <date>1579-03-29</date>
+      <place>Madrid, San Sebastián</place>
+    </baptized>
+    <dead>
+      <date>1648</date>
+      <place>Almazán</place>
+    </dead>
+  </period>
+  <!-- Dåb, ikke fødselsdag: https://cervantesvirtual.com/portales/tirso_de_molina/cronologia/ . Kilden angiver døden omtrent 20. februar 1648; derfor bevares kun det sikre dødsår. -->
+  <literary-periods>es-guldalder</literary-periods>
+</person>

@@ -166,7 +166,19 @@
   <define name="latin"><element name="latin"><text/></element></define>
   <define name="note"><element name="note"><text/></element></define>
   <define name="date"><element name="date"><text/></element></define>
-  <define name="literary-periods"><element name="literary-periods"><text/></element></define>
+  <define name="literary-periods">
+    <element name="literary-periods">
+      <choice>
+        <text/>
+        <group>
+          <attribute name="status"><value>unclassified</value></attribute>
+          <attribute name="checked-on"><data type="date" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"/></attribute>
+          <attribute name="reason"><data type="string" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"><param name="minLength">1</param></data></attribute>
+          <empty/>
+        </group>
+      </choice>
+    </element>
+  </define>
   <define name="wikidata"><element name="wikidata"><text/></element></define>
   <define name="wikipedia-da"><element name="wikipedia-da"><text/></element></define>
   <define name="wikipedia-en"><element name="wikipedia-en"><text/></element></define>
