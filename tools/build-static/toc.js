@@ -17,7 +17,7 @@ import {
   stripTitleNotes,
 } from './parsing.js';
 import { poetNameString } from '../../components/poetname-helpers.js';
-import { publicationHeading } from './formatting.js';
+import { workName } from './formatting.js';
 import { sortWorks } from '../../common/worksort.js';
 import {
   loadXMLDoc,
@@ -225,7 +225,6 @@ const build_works_toc = async (collected) => {
         !poetWorksModified &&
         !isFileModified(
           'tools/build-static/toc.js',
-          'tools/build-static/formatting.js',
           'common/worksort.js',
           'tools/errata.js',
           'tools/build-static/anthologies.js',
@@ -238,7 +237,7 @@ const build_works_toc = async (collected) => {
         type: 'section',
         id: null,
         level: 1,
-        title: htmlToXml(publicationHeading(section.work)),
+        title: htmlToXml(workName(section.work)),
         content: section.texts.map(text => ({
           type: 'text',
           id: text.id,
