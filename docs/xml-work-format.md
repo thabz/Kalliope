@@ -323,6 +323,12 @@ CI, at hvert inkluderet teksthoved har kvalitetsflagene
 Senere note-, metadata- og tekstændringer udløser ikke automatisk krav om en ny
 attest.
 
+Et indholdsbind med `<subwork>`-henvisninger kan markeres komplet, når alle
+henviste underværker er komplette. Færdigkontrollen opløser henvisningerne i
+den validerede Git-version og kontrollerer tekstkvalitet, attester og
+rettelsesark rekursivt. Manglende, ufuldstændige eller cykliske henvisninger
+afvises; en tom oversigtsfil uden henvisninger er fortsat ugyldig.
+
 ### Workhead source
 
 Bibliografiske oplysninger kan angives struktureret på både værk- og tekstniveau:
