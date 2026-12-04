@@ -697,6 +697,38 @@ and answer both questions from the facsimile: what visibly ends the preceding
 text, and what positively begins the next one? An unsupported answer on either
 side is an open finding; merge or split only from source evidence.
 
+### Føljetoner i indbundne tidsskrifter
+
+Placér hver novelle og hvert føljetonafsnit under det nummer, hvor det er
+trykt, i kildens rækkefølge. Saml ikke afsnittene som et selvstændigt værk
+ved siden af numrene. Kontrollér afsnitsgrænser, nummerplacering og samlet
+antal mod facsimilerne; interne kapitler og indlejrede digte tælles ikke
+som separate føljetonafsnit.
+
+Tilføj en redaktionel note i hvert afsnits `<head><notes>` med
+`editorial="true"`. Brug faktisk antal og direkte interne tekstlinks til
+naboafsnittene. Eksempler for en føljeton med fem afsnit:
+
+- Første: »Der er 5 afsnit i alt. Føljetonen fortsættes i nr. 2.«
+- Mellemliggende: »Der er 5 afsnit i alt. Forrige afsnit: nr. 2. Næste afsnit: nr. 4.«
+- Sidste: »Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: nr. 4.«
+
+Nummerangivelserne er links til de konkrete afsnit, også når der er spring
+mellem numrene. Noveller i ét afsnit får ingen føljetonnote. Bevar kildens
+overskrifter, tekst og noter; tilføj ikke links i brødtekst eller undertitler.
+Kontrollér gensidige nabolinks, antal, rækkefølge og fravær af dubletter.
+
+Ved oversættelser skal den danske tekst knyttes til den dokumenterede
+oversætter, mens originalforfatteren forbindes gennem originalrelationen.
+En oversættelsesrelation alene korrigerer ikke tekstens effektive `author`.
+Ved uafklarede danske bidragydere, herunder oversættere, bruges
+`anonym1800dk`; bevar den trykte navne- eller oversætterangivelse i
+kildemetadata. Opret ikke en ukendt personpost til
+signaturen, og erstat den ikke med en gættet identitet. Tilføj i forlægsnoten
+»Oversættelsen er signeret „A. B.“.« med kildens faktiske signatur, som i
+`anonym1800dk20261101801`. Hvis originalen ikke er identificeret, står
+signaturoplysningen i en selvstændig redaktionel note.
+
 ## 7. Create the complete Kalliope XML
 
 Create one complete work XML according to `docs/xml-work-format.md` and related
@@ -1858,6 +1890,7 @@ For a complete import, all applicable items below must be true:
       crosses a page boundary and the work consequently has no `<pb>`.
 - [ ] Every relevant poem was included.
 - [ ] Every relevant prose text was included as its own text entry.
+- [ ] Tidsskriftsafsnit står under deres trykte numre med kontrolleret afsnitsantal og gensidige føljetonlinks; oversættelser er knyttet til oversætteren.
 - [ ] Every prose paragraph's boundaries, first-line indentation and
       inter-paragraph spacing were visually checked in both proofreading
       passes; paragraph spacing follows the facsimile, with the signature/source

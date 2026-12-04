@@ -1,30 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1877-ude-og-hjemme-en-druekur" author="tidsskrifterdk" status="complete" type="periodical" parent="1877-1878-ude-og-hjemme">
+<kalliopework id="1877-ude-og-hjemme-06" author="tidsskrifterdk" status="complete" type="periodical" parent="1877-1878-ude-og-hjemme">
 <workhead>
-  <title>En Druekur</title>
-  <subtitle>Novelle i Ude og Hjemme, første årgang</subtitle>
+  <title>Ude og Hjemme, nr. 6</title>
   <year>1877</year>
-  <pagebreaks/>
+  <dates><published>1877-11-11</published></dates>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
     <volume>1. Aargang</volume>
     <place>Kjøbenhavn</place>
+    <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1877-1878</year>
   </source>
+  <pagebreaks/>
   <proofreadings>
     <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:34:08+00:00"/>
   </proofreadings>
   <errata status="reviewed" pages="418" facsimile-pages="436"/>
 </workhead>
 <workbody>
-<text id="goltz2026120401" author="goltz" lang="da">
+<text id="anonym1800dk20261204526" author="anonym1800dk" lang="da">
 <head>
   <title>En Druekur</title>
   <subtitle>Efter <b>W. von Dünheim</b> ved <b>F. Christensen.</b> Med Tegning af <b>Carl Thomsen.</b></subtitle>
   <dates><published>1877-11-11</published></dates>
-  <source pages="53-58" facsimile-pages="59-64"><title>Ude og Hjemme</title><translator>F. Christensen.</translator></source>
+  <notes>
+    <note editorial="true">Oversættelsen er signeret „F. Christensen.“.</note>
+  </notes>
+  <source pages="53-58" facsimile-pages="59-64"><title>Ude og Hjemme</title><translator id="anonym1800dk">F. Christensen.</translator></source>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
