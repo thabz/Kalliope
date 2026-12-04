@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="droz" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Antoine Gustave</firstname>
+    <lastname>Droz</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <period>
+    <born>
+      <date>1832-06-09</date>
+    </born>
+    <dead>
+      <date>1895-10-22</date>
+    </dead>
+  </period>
+  <!-- Identitet og livsdata: https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/gustave-droz-11336; https://runeberg.org/salmonsen/2/6/0466.html -->
+</person>

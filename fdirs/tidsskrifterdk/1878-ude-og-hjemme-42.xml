@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1878-ude-og-hjemme-42" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1878-ude-og-hjemme-42" author="tidsskrifterdk" status="complete" type="periodical" parent="1877-1878-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 42</title>
   <subtitle>Udvalgte bidrag. 21. juli 1878</subtitle>
@@ -15,12 +15,21 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1878</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:01:42+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
+
+<section>
+<head>
+  <title>Digte af Bret Harte</title>
+  <subtitle>Oversatte af <b>A. B.</b></subtitle>
+</head>
+<content>
 <text id="harte2026120313" author="harte">
 <head>
-  <suptitle>Digte af Bret Harte</suptitle>
-  <title>Hvad Maskinerne sagde</title>
+  <title><num>III.</num>Hvad Maskinerne sagde</title>
   <subtitle>Ved Aabningen af Pacifikbanen.</subtitle>
   <firstline>Véd du, hvad de talte om</firstline>
   <dates><published>1878-07-21</published></dates>
@@ -33,7 +42,7 @@
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -110,8 +119,7 @@ fløjted, da det var forbi.
 
 <text id="harte2026120314" author="harte">
 <head>
-  <suptitle>Digte af Bret Harte</suptitle>
-  <title>San Francisco fra Søsiden</title>
+  <title><num>IV.</num>San Francisco fra Søsiden</title>
   <firstline>Hvor klar og rolig! Skjæbnen kan</firstline>
   <dates><published>1878-07-21</published></dates>
   <notes>
@@ -123,7 +131,7 @@ fløjted, da det var forbi.
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -194,8 +202,7 @@ er gjemt og glemt i Gravens Skjød.
 
 <text id="harte2026120315" author="harte">
 <head>
-  <suptitle>Digte af Bret Harte</suptitle>
-  <title>Tyveaarig Vin</title>
+  <title><num>V.</num>Tyveaarig Vin</title>
   <firstline>Om Forladelse! Ja, det er sandt</firstline>
   <dates><published>1878-07-21</published></dates>
   <notes>
@@ -207,7 +214,7 @@ er gjemt og glemt i Gravens Skjød.
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -249,6 +256,9 @@ det var dem, der gav Vinen Buket.
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
 
 </workbody>
 </kalliopework>

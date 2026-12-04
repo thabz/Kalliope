@@ -1753,3 +1753,17 @@ sprogmarkeringer og fodnoter understøttes. De erstattede subtitle/suptitle-
 felter udelades, så den fulde gengivelse kun vedligeholdes ét sted.
 Buildets tekst- og værk-JSON har et valgfrit `title_block` med delene og deres
 indholdsblokke; det offentlige JSONL-format er uændret.
+
+### Parallelle sangstrofer over et nodeopslag
+
+Når flere strofer hver især begynder på samme fysiske side og fortsætter på
+opslagets næste side, kan hver strofe stå i sin egen `<poetry facs="397.jpg">`.
+Attributten angiver denne parallelle tekststrøms første facsimile; den er ikke
+et sideskift. Bevar sideskiftet inde i hver strofe som almindelig `<pb>` på det
+præcise sted, også midt i en verslinje. Sideskift skal gå fremad inden for hver
+strøm. Startfacsimilet skal ligge inden for tekstens `source/@facsimile-pages`
+(som er enbaseret, mens JPEG-filnavnet er nulbaseret). Uden `facs` arver et
+poetry-element fortsat den almindelige sidestrøm. Brug kun denne form, når
+kilden faktisk har parallelle sangtekster; den må ikke skjule fejlagtig
+læserækkefølge. Korrekturværktøjerne samler alle fragmenter på deres fysiske
+side og kontrollerer hver strofe mod det rigtige facsimile.

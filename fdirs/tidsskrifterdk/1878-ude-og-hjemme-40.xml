@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1878-ude-og-hjemme-40" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1878-ude-og-hjemme-40" author="tidsskrifterdk" status="complete" type="periodical" parent="1877-1878-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 40</title>
   <subtitle>Udvalgte bidrag. 7. juli 1878</subtitle>
@@ -15,12 +15,22 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1878</year>
   </source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:01:42+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
+
+<section>
+<head>
+  <title>Digte af Bret Harte</title>
+  <subtitle>Oversatte af <b>A. B.</b></subtitle>
+</head>
+<content>
 <text id="harte2026120311" author="harte">
 <head>
-  <suptitle>Digte af Bret Harte</suptitle>
-  <title>Diligencekuskens Fortælling</title>
+  <title><num>I.</num>Diligencekuskens Fortælling</title>
   <firstline>Kusken stod og fortalte; med Ryggen mod Stanghesteparret</firstline>
   <dates><published>1878-07-07</published></dates>
   <notes>
@@ -32,7 +42,7 @@
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -91,8 +101,7 @@ siden De nøder mig saadan — for Deres Skyld — Tak, uden Sukker!
 
 <text id="harte2026120312" author="harte">
 <head>
-  <suptitle>Digte af Bret Harte</suptitle>
-  <title>Et Tilfælde</title>
+  <title><num>II.</num>Ét Tilfælde</title>
   <firstline>Saa skyfuld er Himlen, og Brændingen svær</firstline>
   <dates><published>1878-07-07</published></dates>
   <notes>
@@ -104,7 +113,7 @@ siden De nøder mig saadan — for Deres Skyld — Tak, uden Sukker!
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -126,57 +135,67 @@ den slugte et pludseligt Jordskjælv op.
 </body>
 </text>
 
+</content>
+</section>
+
 <text id="moe2026120301" author="moe">
 <head>
   <title>Ungbirken</title>
-  <subtitle>Melodi af Chr. Barnekow</subtitle>
+  <subtitle>
+    <line>Digt af <b>Jørgen Moe.</b> — Melodi af <b>Chr. Barnekow.</b></line>
+    <line>Med Tegning af <b>Vilh. Kyhn.</b></line>
+  </subtitle>
   <firstline>En Ungbirk stander ved Fjorden</firstline>
   <dates><published>1878-07-07</published></dates>
   <source pages="380-381" facsimile-pages="398-399" href="https://archive.org/details/ude-og-hjemme-aarg-1/page/n397/mode/1up"></source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<poetry>
+<poetry facs="397.jpg">
 En Ungbirk stander ved Fjorden
     og Vandspejlet ganske nær.
 Hvor stor og smuk den er vorden
-    de Aar, jeg har boet her!
+    de <pb n="381" facs="398.jpg"/>Aar, jeg har boet her!
 Nu løfter den hvide Stamme
     Kronen fra Bredden lav.
 Men tro dog ej, den vil bramme,
     den véd ikke selv deraf.
-
+</poetry>
+<poetry facs="397.jpg">
 I Guds og i Hvermands Øjne
     den voxer fra Dag til Dag,
 og Kvistene, som sig højne,
-    nu byde hver Sangfugl Tag.
+    nu <pb n="381" facs="398.jpg"/>byde hver Sangfugl Tag.
 Men Birken undres derover,
     den kjender slet ej sin Rang;
 den bøjer mod Vandets Vover
     saa ydmyg Bladenes Hang.
-
+</poetry>
+<poetry facs="397.jpg">
 Just dette kan den forlene
     Skjønhed for andre Træ’r,
 og lokker hen i dens Grene
-    al Himlens vingede Hær.
+    al <pb n="381" facs="398.jpg"/>Himlens vingede Hær.
 Just det, at den ikke tænker
     at løfte sin Krone op,
 men stille Kvistene sænker,
     gjør skyggende lun dens Top.
-
+</poetry>
+<poetry facs="397.jpg">
 Hvad kommer det af? Den skuer
     sig daglig i Bølgens Spejl
-ved Siden af Krat og Tuer, og —
-    skuer saa dejlig fejl.
+ved Siden af Krat og Tuer,
+    og <pb n="381" facs="398.jpg"/>skuer saa dejlig fejl.
 Thi alt som mod Lysets Riger
     den hæver sin Krones Stav,
 den synes, den nedad stiger
     og voxer sig mere lav.
-
+</poetry>
+<poetry facs="397.jpg">
 Du dejlige Birk, du Kjære!
     paa dig vil jeg ofte se.
 Gud give, jeg maatte lære,
-    hvad du mig saa smukt kan te:
+    hvad <pb n="381" facs="398.jpg"/>du mig saa smukt kan te:
 at voxe i eget Øje
     nedad med hver en Dag, —
 at krone og at ophøje,

@@ -11,6 +11,9 @@
     <place>Paris</place>
     <!-- Det digitaliserede eksemplar er udateret. Pagineringen svarer til Rudolf Schmidts kildeangivelse. -->
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:02:03+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="coppee2026120301" lang="fr">
@@ -18,7 +21,7 @@
   <title>L’Hirondelle du Bouddha</title>
   <firstline>Quand son enseignement eut consolé le monde</firstline>
   <source pages="14-16" facsimile-pages="26-28" href="https://archive.org/details/lesrcitsetles00coppuoft/page/n25/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1878-ude-og-hjemme-45" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1878-ude-og-hjemme-45" author="tidsskrifterdk" status="complete" type="periodical" parent="1877-1878-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 45</title>
   <subtitle>Udvalgt bidrag. 11. august 1878</subtitle>
@@ -15,12 +15,15 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1878</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:01:42+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="schmidt2026120301" author="schmidt">
 <head>
   <title>Buddha og Svalen</title>
-  <subtitle>Efter François Coppée<footnote>„Recits et élégies“ Juli 1878. S. 14—16.</footnote></subtitle>
+  <subtitle>Efter <b>François Coppée</b><footnote>„Recits et élégies“ Juli 1878. S. 14—16.</footnote> ved <b>Rudolf Schmidt.</b></subtitle>
   <firstline>Da Buddhas Lære havde trøstet Verden</firstline>
   <dates><published>1878-08-11</published></dates>
   <notes>
@@ -32,7 +35,7 @@
     <volume>1. Aargang</volume>
     <year>1878</year>
   </source>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -91,8 +94,7 @@ mens blændet helt af det Uendelige
 med brændte Bryn og blodigt Øjelaag
 han stirred ufravendt mod Himlen ud;
 — de fyldtes pludselig, hans slukte Øjne
-af tvende hede Taarer.
-                  — Han, hvis Aand
+af tvende hede Taarer. — Han, hvis Aand
 var fangen helt af Længsel mod det Tomme,
 af Haabet om det Intet, hvori alt
 Forkrænkeligt skal sluges, han, som flygted

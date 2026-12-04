@@ -3,14 +3,10 @@
 <workhead>
   <title>Los amantes de Teruel</title>
   <year>1635</year>
-  <source href="https://www.cervantesvirtual.com/obra/los-amantes-de-teruel--1/">
-    <author id="molina">Tirso de Molina</author>
-    <title>Segvnda parte de las comedias</title>
-    <place>Madrid</place>
-    <publisher>Hermandad de Mercaderes de Libros</publisher>
-    <printer>Imprenta del Reino</printer>
-    <year>1635</year>
-  </source>
+  <source href="https://www.cervantesvirtual.com/obra/los-amantes-de-teruel--1/"><author id="molina">Tirso de Molina</author><title>Los amantes de Teruel</title><edition>Edición digital a partir de Segvnda parte de las comedias, Madrid, Imprenta del Reino, 1635; TESO</edition><place>Alicante</place><publisher>Biblioteca Virtual Miguel de Cervantes</publisher><year>2006</year></source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:02:03+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="molina2026120301" lang="es">
@@ -21,7 +17,7 @@
   <!-- Teksten står på fol. 113v. -->
 
   <source pages="113" href="https://www.cervantesvirtual.com/obra-visor/los-amantes-de-teruel--1/html/0043c3ba-82b2-11df-acc7-002185ce6064_4.html"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

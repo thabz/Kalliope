@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="polko" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Elise</firstname>
+    <lastname>Polko</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <period>
+    <born>
+      <date>1823-01-31</date>
+    </born>
+    <dead>
+      <date>1899-05-15</date>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q87487</wikidata>
+    <gnd>116263008</gnd>
+  </identifiers>
+  <!-- Identitet og livsdata: https://www.deutsche-biographie.de/gnd116263008.html; https://saebi.isgv.de/biografie/Elise_Polko_(1823-1899) -->
+</person>

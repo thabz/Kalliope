@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bauditz" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Sophus Gustav</firstname>
+    <lastname>Bauditz</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <period>
+    <born>
+      <date>1850-10-23</date>
+    </born>
+    <dead>
+      <date>1915-08-16</date>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q5567266</wikidata>
+    <gnd>11756821X</gnd>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Sophus_Bauditz; https://prize.litteraturpriser.dk/aut/BSophusBauditz.htm -->
+</person>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="boeck" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Christopher Nyholm</firstname>
+    <lastname>Boeck</lastname>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <period>
+    <born>
+      <date>1850-09-18</date>
+    </born>
+    <dead>
+      <date>1932-02-22</date>
+    </dead>
+  </period>
+  <identifiers>
+    <viaf>41822617</viaf>
+    <gnd>1158759096</gnd>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Christopher_Boeck; https://www.danskforfatterleksikon.dk/1850bib/BChristopherBoeck.htm -->
+</person>

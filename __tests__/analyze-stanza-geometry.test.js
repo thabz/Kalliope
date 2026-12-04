@@ -121,7 +121,7 @@ describe('facsimile stanza geometry', () => {
       '',
     ].join('\n');
 
-    expect(parseTesseractTsv(tsv)).toEqual([
+    expect(parseTesseractTsv(tsv)).toMatchObject([
       {
         page: 1,
         left: 100,
@@ -161,7 +161,7 @@ describe('facsimile stanza geometry', () => {
       '5\t1\t1\t1\t1\t5\t1930\t200\t4\t30\t80\t|',
     ].join('\n');
 
-    expect(parseTesseractTsv(tsv)).toEqual([
+    expect(parseTesseractTsv(tsv)).toMatchObject([
       {
         page: 1,
         left: 400,

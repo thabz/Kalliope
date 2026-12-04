@@ -12,6 +12,9 @@
     <publisher>Houghton, Mifflin and Company</publisher>
     <year>[1882]</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T06:02:03+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="harte2026120301" lang="en">
@@ -19,6 +22,7 @@
   <title>The Stage-Driver’s Story</title>
   <firstline>It was the stage-driver’s story, as he stood with his back to the wheelers</firstline>
   <source pages="179-181" facsimile-pages="211-213" href="https://archive.org/details/poeticalworksofbhartrich/page/n210/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -45,12 +49,12 @@ The off hind wheel of the coach, just loosed from its axle, and following.
 “One glance alone I gave, then gathered together my ribbons,
 Shouted, and flung them, outspread, on the straining necks of my cattle;
 Screamed at the top of my voice, and lashed the air in my frenzy,
-While down the Geiger Grade, on three wheels, the vehicle thundered.
+While down the Geiger Grade, on <i>three</i> wheels, the vehicle thundered.
 
 “Speed was our only chance, when again came the ominous rattle:
 Crack, and another wheel slipped away, and was lost in the darkness.
-Two only now were left; yet such was our fearful momentum,
-Upright, erect, and sustained on two wheels, the vehicle thundered.
+<i>Two</i> only now were left; yet such was our fearful momentum,
+Upright, erect, and sustained on <i>two</i> wheels, the vehicle thundered.
 
 “As some huge bowlder, unloosed from its rocky shelf on the mountain,
 Drives before it the hare and the timorous squirrel, far leaping,
@@ -60,7 +64,7 @@ Leaped the wild horses, and shrieked in advance of the danger impending.
 “But to be brief in my tale. Again, ere we came to the level,
 Slipped from its axle a wheel; so that, to be plain in my statement,
 A matter of twelve hundred yards or more, as the distance may be,
-We travelled upon one wheel, until we drove up to the station.
+We travelled upon <i>one</i> wheel, until we drove up to the station.
 
 “Then, sir, we sank in a heap; but, picking myself from the ruins,
 I heard a noise up the grade; and looking, I saw in the distance
@@ -81,6 +85,7 @@ Perhaps I don’t care if I do: you may give me the same, Jim,—no sugar.”
   <subtitle>(From the Sea.)</subtitle>
   <firstline>Serene, indifferent of Fate</firstline>
   <source pages="190-191" facsimile-pages="224-225" href="https://archive.org/details/poeticalworksofbhartrich/page/n223/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -99,6 +104,8 @@ Thy angry winds and sullen skies,
 Thou drawest all things, small or great,
 To thee, beside the Western Gate.
 
+<nonum><center>· · · · ·</center></nonum>
+
 O lion’s whelp, that hidest fast
 In jungle growth of spire and mast!
 
@@ -109,7 +116,7 @@ And all thy glory loves to tell
 Of specious gifts material.
 
 <pb n="191" facs="224.jpg"/>Drop down, O Fleecy Fog, and hide
-Her sceptic sneer, and all her pride!
+Her sceptic sneer and all her pride!
 
 Wrap her, O Fog, in gown and hood
 Of her Franciscan Brotherhood.
@@ -136,7 +143,7 @@ When Art shall raise and Culture lift
 The sensual joys and meaner thrift,
 
 And all fulfilled the vision we
-Who watch and wait shall never see.
+Who watch and wait shall never see,
 
 Who, in the morning of her race,
 Toiled fair or meanly in our place,
@@ -152,6 +159,7 @@ Lie unrecorded and forgot.
   <title>Twenty Years</title>
   <firstline>Beg your pardon, old fellow! I think</firstline>
   <source pages="204-205" facsimile-pages="238-239" href="https://archive.org/details/poeticalworksofbhartrich/page/n237/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -171,7 +179,7 @@ Then the apple-bloom shook on the hill;
 And the mullein-stocks tilted each lance;
 And the sun behind Rapalye’s mill
 Was my uttermost West, and could thrill
-Like some fanciful land of romance;
+Like some fanciful land of romance:
 
 Then my friend was a hero, and then
 My girl was an angel. In fine,
@@ -186,7 +194,7 @@ Of the years that slow fashioned the crust
 On that bottle whose seal you last broke.
 
 Twenty years was its age, did you say?
-Twenty years? Ah! my friend, it is true!
+Twenty years? Ah! my friend, it is true?
 All the dreams that have flown since that day,
 All the hopes in that time passed away,
 Old friend, I’ve been drinking with you!
@@ -199,10 +207,11 @@ Old friend, I’ve been drinking with you!
   <title>Fate</title>
   <firstline>The sky is clouded, the rocks are bare</firstline>
   <source pages="206" facsimile-pages="240" href="https://archive.org/details/poeticalworksofbhartrich/page/n239/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-“The sky is clouded, the rocks are bare;
+“The sky is clouded, the rocks are bare!
 The spray of the tempest is white in air;
 The winds are out with the waves at play,
 And I shall not tempt the sea to-day.
@@ -226,6 +235,7 @@ Was swallowed up in the earthquake shock.
   <subtitle>(Opening of the Pacific Railroad.)</subtitle>
   <firstline>What was it the Engines said</firstline>
   <source pages="283-285" facsimile-pages="319-321" href="https://archive.org/details/poeticalworksofbhartrich/page/n318/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -269,8 +279,8 @@ Said the Western Engine, “Phew!”
 And a long low whistle blew.
 “Come now, really that’s the oddest
 Talk for one so very modest.
-You brag of your East! You do?
-Why, <i>I</i> bring the East to you!
+You brag of your East! <i>You</i> do?
+Why, <i>I</i> bring the East to <i>you!</i>
 All the Orient, all Cathay,
 Find through me the shortest way;
 And the sun you follow here
@@ -283,9 +293,9 @@ I’ll run over some Director.”
 Said the Central, “I’m Pacific;
 But, when riled, I’m quite terrific.
 Yet to-day we shall not quarrel,
-Just to show these folks this moral.
+Just to show these folks this moral,
 <pb n="285" facs="320.jpg"/>How two Engines—in their vision—
-Once have met without collision,”
+Once have met without collision.”
 That is what the Engines said,
 Unreported and unread;
 Spoken slightly through the nose,

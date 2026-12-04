@@ -225,6 +225,12 @@ periodens angivne landeområde. Det redaktionelle katalog ligger i
 `content/literary-periods.json` og valideres under `build-static`; XML-feltet
 refererer kun til id'erne.
 
+Hvis undersøgte kilder ikke dokumenterer en sikker tilknytning til katalogets
+perioder, bruges en eksplicit uafklaret status frem for en placering efter
+leveår: `<literary-periods status="unclassified" checked-on="2026-12-04"
+reason="Ingen sikker periodetilknytning i de undersøgte biografiske kilder."/>`.
+Dato og en konkret begrundelse kræves. Status giver intet periodemedlemskab.
+
 Feltet bruges til `/literary-periods` og til at gruppere digtere efter periode.
 
 ## Automatisk værkregistrering
