@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="berendsen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ivar</firstname>
+    <lastname>Berendsen</lastname>
+    <fullname>Ivar Maurice Berendsen</fullname>
+    <pseudonym>Dr. Judæus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1865</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1939-11-13</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods>dk-halvfemserne-og-symbolismen</literary-periods>
+  <identifiers>
+    <wikidata>Q11865387</wikidata>
+    <wikipedia-da>Ivar Berendsen</wikipedia-da>
+    <gravsted-dk>ivarberendsen</gravsted-dk>
+    <viaf>16122293</viaf>
+    <lex-dk>Ivar_Berendsen</lex-dk>
+    <danskforfatterleksikon-dk>BIvarBerendsen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
