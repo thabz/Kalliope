@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="thoresenvks" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Valdemar</firstname>
+    <lastname>Thoresen</lastname>
+    <fullname>Valdemar Karl Schoubye Thoresen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1859-01-20</date>
+      <place>Lyngby ved Grenaa</place>
+    </born>
+    <dead>
+      <date>1936-03-24</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <biography-status status="not-found" checked-on="2026-12-04">
+    <checked-source id="dbl1">Registeret til bind XVII har kun Anne Magdalene Thoresen, ikke Valdemar Thoresen: https://runeberg.org/dbl/17/</checked-source>
+    <checked-source id="dbl2">Det samlede DBL-register hos Litteraturpriser har kun Magdalene Thoresen under efternavnet, ikke Valdemar: https://www.litteraturpriser.dk/hbog/dblt.htm</checked-source>
+    <checked-source id="salmonsen2">Registeret til bind XXIII nævner Magdalene, Niels Windfelt og Otto Keiser Thoresen, ikke Valdemar: https://runeberg.org/salmonsen/2/23/</checked-source>
+    <checked-source id="salmonsen-supplement">Supplementets register er undersøgt efter Thoresen uden fund: https://runeberg.org/salmonsen/2/26/</checked-source>
+    <checked-source id="salmonsen4">Den alfabetiske passage sp.4564–4566 har Magdalene Thoresen mellem Thorén og Thorez, ikke Valdemar: https://runeberg.org/salmonsen/4/1694.html</checked-source>
+    <note>Ingen brugbar biografi fundet i de foretrukne leksika. Erslew og Ehrencron-Müller dækker ikke hans aktive forfatterskab, som ligger efter deres tidsmæssige afgrænsning.</note>
+  </biography-status>
+  <!-- Identitet og livsdata: https://danskforfatterleksikon.dk/1850/TValdemarThoresen.htm -->
+  <!-- De 17 Martial-oversættelser i Ude og Hjemme, nr.142, s.389–390, identificeres eksplicit her: https://danskforfatterleksikon.dk/1850u/u9012.htm -->
+</person>

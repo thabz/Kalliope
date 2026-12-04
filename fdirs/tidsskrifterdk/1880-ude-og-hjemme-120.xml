@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880-ude-og-hjemme-120" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1880-ude-og-hjemme-120" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1880-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 120</title>
   <subtitle>Udvalgt bidrag. 18. januar 1880</subtitle>
@@ -16,17 +16,20 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1880</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="schandorph2026120305" author="schandorph">
 <head>
   <title>Kampens Ret</title>
-  <subtitle><i>Til H. V. Kaalund.</i></subtitle>
+  <subtitle>Til H. V. Kaalund.</subtitle>
   <firstline>Hver Gang din Stemme løfter sig til Sang</firstline>
   <dates><published>1880-01-18</published></dates>
-  <source pages="165-166" facsimile-pages="175-176" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n174/mode/1up"></source>
+  <source pages="165–166" facsimile-pages="175-176" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n174/mode/1up"></source>
   <keywords>kaalund</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>
@@ -37,7 +40,7 @@ og vil jeg ruste mig mod dig til Strid,
 strax Tanken paa vort Venskabs lange Tid
 med milde Billeder befolker Mindet.
 
-Jeg siger til de Unge; Denne Mand
+Jeg siger til de Unge: Denne Mand
 er blandt de bedste Gamle i vort Land;
 højt er hans Sind, hans Tanke adelsbaaren!
 Og hvis til Kamp med ham I føler Lyst,
@@ -69,7 +72,7 @@ Du selv har ogsaa været med en Gang;
 af Harmen over Aaget, som os tvang,
 Satirens Ord har sprudlet fra din Tunge.
 Der var en Tid, jeg troede du kom med
-til Kampen, naar den maatte finde Sted,
+til Kampen, naar den <w>maatte</w> finde Sted,
 og stilled dig ved Siden af de Unge.
 
 Det føjed sig ej saa. Men tro kun ej,
@@ -170,7 +173,7 @@ Jeg slynger ikke her en Frase hen,
 men vis os, som de Yngres sande Ven,
 hvor er den Ret, som ikke vi vil ænse?
 
-----
+---
 
 Da sidst vi taltes ved, min Ven, jeg saa’
 en Taare i dit skjønne Øje staa —
@@ -181,6 +184,90 @@ og gribe kjærligt begge dine Hænder.
 
 <nonum><right><b>S. Schandorph.</b></right></nonum>
 </poetry>
+</body>
+</text>
+
+<text id="anonym1800dk20261204651" author="anonym1800dk">
+<head>
+  <title>Den hellige Giovanni</title>
+  <subtitle>Italiensk Novelle</subtitle>
+  <dates><published>1880-01-18</published></dates>
+  <notes>
+    <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
+    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204652"/>.</note>
+  </notes>
+  <!-- Trykt byline: af Heinrich Homberger. -->
+  <source pages="166-169" facsimile-pages="176-179" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n175/mode/1up">
+    <author>Heinrich Homberger</author>
+    <title>Ude og Hjemme</title>
+  </source>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Paa hans Højhed Hertug Cosimo den Førstes Tid fandtes der i det bjærgfulde Distrikt Pistoia ingen mere formuende Mand end Oreste Ammanati. Thi da han altid havde været en tro Tilhænger af Familien Medici og under Belejringen havde holdt sig borte fra Florens, blev han derfor senere rigelig belønnet af Hertugen, og navnlig fik han de inddragne Godser, som havde tilhørt begge hans udvandrede og banlyste Svogre, Alessandro og Federigo Balducci. Endvidere kjøbte han mange Villaer og Bondegaarde, saa at han, som sagt, var den rigeste Godsbesidder i Egnen mellem Ombrone og Lima.
+    Over en Del af sine Besiddelser, nemlig over alle de Gaarde, som laa i Limadalen, havde denne Oreste Ammanati sat en Overforvalter, en streng og redelig Mand, ved Navn Zanoli Fratti, som skulde have Opsyn med Underforvalterne og bringe det Korn, den Olie og Vin, som Bønderne levered, til Torvs enten i Pistoia eller i Lucca. Naar Zanobi atter kom ridende hjem fra Torvet til Bjærgene, saa plejede han at bringe en anselig Sum Penge med sig i sin Rejsetaske; <pb n="167" facs="176.jpg"/>det vidste alle Mennesker. Men skjønt han ofte tilbagelagde Vejen ganske alene og midt om Natten, havde han dog ikke en eneste Gang havt nødig at forsvare sit eget Liv og sin Herres Penge imod Røverne. Han var en stor, stærk Mand, gik altid vel bevæbnet, og Banditterne vare bange for ham, trods hans fem og tresindstyve Aar.
+    Men hjemme gjemte Zanobi de Gylden, han havde faaet paa Torvet, i et sikkert Egetræs Skab, som stod i hans Sovekammer, og hvis Nøgle han hele Dagen bar hos sig i sin Vams og om Natten lagde under sin Hovedpude. Hver anden eller tredje Maaned rejste Zanobi til Florens for at aflevere de i Mellemtiden indkomne Penge til sin Herre, Oreste Ammanati, og hver Gang han traadte ud af Paladset i Via dei Pepi, hvor hans Herre boede, og forlod Florens igjennem Porta al Prato, følte han sig let om Hjærtet, fordi han var de mange Penge kvit og havde faaet Ros af sin Herre for sin Troskab og Flid.
+    Saaledes var det gaaet i mange Aar; bestandig havde Zanobi Fratti udført sit Arbejde med lige stor Orden og Redelighed, og aldrig havde der, naar han rejste til Florens og leverede Pengene af, manglet en Quattrino i den Sum, han skulde svare — indtil en skjøn Dag, da Zanobi som sædvanlig en Gang talte Pengene efter i sit Skab og fandt fem Fioriner mindre, end han efter sin Beregning skulde have fundet. Zanobi brød sit Hoved med at udfinde, om han maaske skulde have taget fejl i sit Regnskab. Men jo mere han tænkte efter, des usandsynligere forekom en saadan Fejltagelse ham, og da det var fuldstændig utænkeligt, at de fem Fioriner kunde være stjaalne ud af det lukkede Skab, saa blev han endelig staaende ved, at den Mand, hvem han sidst i Lucca havde solgt tredive Bariler Olie, maatte have snydt ham for de fem Fioriner. Zanobi besluttede at undersøge Sagen nøje næste Gang, han kom til Lucca, og erstattede imidlertid af sin egen Lomme, hvad der manglede i den Sum, som tilhørte hans Herre.
+    Men han blev som lynslagen, da han to Maaneder derpaa, ved atter at tælle Pengene efter, igjen opdagede et Deficit og denne Gang endog paa halvsjette Fiorin. I første Øjeblik vilde Zanobi, hvis Blod maaske kom noget lettere i Kog end det passede sig for en Mand med hvide Haar, bryde ud i rasende Forbitrelse. Dog betvang han sig, før hans Kone Piera og hans Datter Clarice, som heldigvis netop vare ude, kom hjem, og disse mærkede intet til den Harme, der kogte i ham. Zanobi skammede sig ved at bekjende for sin Kone Piera, at han savnede nogle Penge. Thi han havde først ægtet hende for et Aar siden, og da hun var fra det Bolognesiske paa den anden Side Bjærgene, saa kunde hun ikke kjende ham saa nøje som hans Naboer og vilde maaske have ansét ham for en uordentlig og forsømmelig Forvalter. Ogsaa en anden Betragtning afholdt ham fra at tale med sin Kone om Sagen. Han troede nu ikke mere, at han var blevet bedraget i Lucca; et Tyveri, ja endog et gjentaget Tyveri forekom ham nu som før umuligt; der var Intet beskadiget ved Skabet; naar han en Gang havde glemt at stikke Nøglen i Lommen paa sin Vams, saa havde han stedse fundet den under sin Hovedpude; det kunde altsaa ikke være anderledes: han selv og ingen Anden maatte bære Skylden, han maatte have regnet galt. Noget Lignende var ganske vist ikke tidligere hændet ham, men maaske var han allerede begyndt at blive angreben af Alderdomssvaghed, som gjør Oldinge til Børn igjen; maaske brændte hans Forstands Lys allerede mindre klart, maaske var Hukommelsens Kilde standset i ham. Ved denne Tanke løb det Zanobi koldt ned ad Ryggen, som om Tramontanen rystede ham, og han følte hurtig paa sine Arme og Ben, som for at overbevise sig om, at hans Knogler endnu sad fast i Leddene. Men om det skulde have kostet hans evige Salighed, vilde han dog ikke have kunnet vække den Mistanke hos sin Kone, der var en ung Kvinde paa nitten Aar, at hendes Mand allerede var hjemsøgt af den Svagelighed, der følger med Alderen. Han tog sig altsaa sammen, erstattede i Stilhed de halvsjette Fioriner, ligesom han tidligere havde erstattet de fem, og rejste øjeblikkelig til Florens, for saa hurtig som muligt at blive Pengene kvit. Zanobi havde halvt haabet, halvt frygtet, det vilde vise sig, at han bragte ti og en halv Fiorino for meget med; men da Skriveren udbrød: „Deres Regnskaber, Zanobi, stemme sandelig altid!“ saa var det dog den gamle Mand kjærere at lide det betydelige Tab, end at maatte tro, at han ikke længer kunde regne. Han tænkte vel endnu et Par Maaneder paa Pengenes uforklarlige Forsvinden, men lidt efter lidt tog han sig dog i, ikke at kunne finde Forklaringen, og var kun saa meget des gladere over ikke at have talt til sin Kone Piera om Sagen.
+    Dagen før Corpus Domini Festen gik Clarice, Zanobis Datter, ned ad Lima til; hun skulde den følgende Dag for første Gang høre med til de Piger, som pleje at bære Madonnabilledet ved den store Procession, og nu mente hun, at hun ikke kunde forberede sig nok til en saa hellig Handling. Hun havde just skriftet i San Taddeo Kirken og faaet Syndsforladelse og løb nu let til Bens ned ad den stenede Sti til Bækken, for ogsaa at vaske sit Legeme rent. Hun kjendte dernede i Engkrattet en stille, skyggefuld lille Plet, hvor Vandet løb sagte rislende mellem Stenene; dér havde hun tidligere holdt saa meget af at bade sig.
+    Det var en hed Dag, og det varede længe, inden Clarice vilde op af den kjølige Flod i den brændende Luft. Da hun endelig besluttede sig dertil, havde hun dog ikke Lyst til at klæde sig fuldstændig paa, men lagde sig paa Bredden i Skyggen af et Kastanietræ, og i Stedet for at tage sine Strømper og de Sko paa, hendes Fader sidst havde bragt med til hende fra Florens, foretrak hun at lade sine Fødder, paa hvilke endnu Vandperlerne glimrede, tørres af Eftermiddagsvinden. Hun laa saaledes i én, maaske endog to Timer; hun syntes, det var meget fornøjeligt at betragte Træets underlige Forgreninger og igjennem disse at se Himlen; endelig blev hendes Opmærksomhed vakt ved en Larm i Nærheden; hun saa’ sig om og opdagede to Tiggerbørn, der nysgjerrig stirrede paa Strømperne og Skoene, som hun havde lagt ved Siden af sig i Græsset.
+    „Saadant Noget har I nok aldrig før sét, kan jeg tænke,“ sagde Clarice til begge Børnene og lagde Armen om den lille Drengs Hoved og kyssede ham paa den snavsede Mund. Det største af Børnene, en Pige, spurgte, hvad det var for nogle Ting, og Clarice forklarede hende det.
+    „Jeg gad nok en Gang se,“ sagde Pigen, „hvordan det er at have saadan nogle Sko paa Fødderne,“ og uden flere Spørgsmaal stak hun Fødderne i Skoene, der næsten ikke vare for store til hende. Nu sprang hun lystig om i Græsset og paa Stenene; derpaa kom hun tilbage og sagde, at naar man havde saadanne Sko paa, saa kunde man ikke rive sine Fødder itu paa Stenene. Med det Samme viste hun en bred, endnu ikke lægt Rift paa sin højre store Taa.
+    „Hvor det maa gjøre ondt,“ udbrød Clarice. „Og du kan gaa med det Saar paa Foden!“
+    „Ja, naar jeg blot skulde gaa her i Græsset eller endog paa de stenede Veje, det gjør ikke saa ondt. Men vi maa samle tørt Kvas i Skoven, og dér træder man hvert Øjeblik paa Kastanierne med de spidse Torne, og de blive siddende i Kjødet.“
+    „Tag du Skoene med dig!“ raabte Clarice hurtig, „jeg har endnu mine gamle og behøver dem ikke.“
+    Den lille Pige lod sig det ikke sige to Gange, i et Nu havde hun atter Skoene paa og løb saa sin Vej. Men hendes Broder, den lille Dreng, rørte sig ikke af Pletten; han saa’ ufravendt paa Clarice med sine alvorlige, sorte Øjne.
+    „Gaa med din Søster,“ sagde Clarice.
+    Da begyndte Barnet at græde.
+    „Jeg kan ikke ogsaa give dig Sko,“ sagde hun ganske forlegen. „Men naar jeg nu forærer dig disse Strømper, vil du saa holde op med at græde?“
+    Den Lille blev strax rolig, lod Clarice give sig Strømperne paa de tynde smaa Ben og trippede, dog ikke uden at snuble, efter sin Søster.
+    Da Clarice atter befandt sig alene, var hun endnu gladere til Mode end før; hun tænkte slet ikke paa, at <pb n="168" facs="177.jpg"/>hendes Fader eller hendes Stifmoder kunde blive vrede paa hende, fordi hun havde givet sine nye Sko bort; hun lo ad, at hun nu maatte gaa barfodet hjem og saa igjen vaske Fødderne rene; skjønt hun lige havde taget sig et Bad. Leende skyndte hun sig op ad den Bakke, paa Toppen af hvilken Forvalter Zanobi Frattis Vaaningshus laa ved Siden af Ser Oreste Ammanatis Villa.
+    Hun var naaet halvvejs op, da pludselig en bred Skikkelse spærrede hende Vejen. Det var den tykke Fortunata, en Kusine til hendes afdøde Moder og hendes egen Gudmoder.
+    „Santa Vergine, hvordan er det, du sér ud, Bambina! Det er en rar Stifmoder det, som ikke en Gang giver dig Strømper og Sko.“
+    „Aa, Fortunata, Strømper og Sko har jeg ingen Mangel paa.“
+    „Og dog løber du her omkring paa bare Ben, som om du var et Daglejerbarn.“
+    „Jeg tør vædde paa, at mine Ben er smukkere end dine, Fortunata,“ vedblev Pigen leende.
+    „Madonna bevare dig,“ raabte den tykke Kone; hun vidste ikke Andet at sige, og dog var hun højst forbitret.
+    Netop i samme Øjeblik kom Santi Cecconi, lige tilpas for hende, gaaende paa Vejen.
+    „Aa, Santi!“ raabte hun til ham, „fortæl du denne uopdragne og uanstændige Demonio, om det passer sig for en stor Pige at løbe halvnøgen om paa aaben Gade. Hun fylder snart sine fjorten Aar.“
+    Santi Cecconi var en af Zanobi Fratti’s Karle, og Clarice saa’ ham daglig i sin Faders Hus. Hun havde aldrig været bange for ham, skjønt hun tidt havde drømt om ham om Natten. Saa store Øjne og saa smukt, krøllet Haar som Santi’s havde ingen Anden, mente Clarice, og hun var fast overbevist om, at den hellige Giovanni netop maatte se ud som Santi. Og naar hun drømte om ham om Natten, saa vidste hun ikke næste Morgen, om hun havde drømt om Santi eller om den hellige Giovanni.
+    Men idag var hun saa bange for ham, som hun aldrig før havde været for nogen Anden. Hendes Lystighed var pludselig blevet til den hæftigste Angst; hun vilde hellere have ligget paa Bunden af Limafloden og aldrig mere se Dagens Lys, end staa saaledes for Santi’s store Øjne. Havde hun bare kunnet løbe sin Vej! Men hendes Fødder skjælvede og kunde ikke gjøre et Skridt.
+    „Din slemme Tøs,“ begyndte den ivrige Fortunata igjen. „Du har altsaa ingen Skam i Livet, fordi du er smuk. Jeg vil bare sige dig, det vilde have været bedre for dig, om du var saa sort og mager som Fanden selv.“
+    „Hvoraf véd du da, at Fanden er mager, tykke Fortunata?“ raabte Santi og lo den arrige Kone lige op i Ansigtet.
+    Clarice kunde ellers godt lide Santi’s klare Latter, men denne Gang hørte hun ikke Andet, end hvorledes hendes eget Blod bankede, idet det paa én Gang glødende hedt steg op i hendes Kinder og Pande. Endelig kunde hun atter røre sig, hun løb derfra, op ad Bjærget, hurtigere end hun ellers plejede at løbe ned ad det.
+    „Tag dig i Agt, at du ikke taber Skoene,“ raabte Fortunata efter hende.
+    Da Clarice aandeløs naaede Husdøren, mærkede hun, at Santi kom bag efter hende. Hvorfor kom han nu? Clarice styrtede ind i Stuen og skjulte sig bag ved den Seng, som hendes Fader og Stifmoder sov i, og skjønt der nu ikke var Nogen, der kunde se hende, lukkede hun dog Øjnene.
+    Saaledes sad hun en god Stund med lukkede Øjne og vovede næppe at trække Vejret. Og nu traadte der En ind i Stuen; det var vist Santi. Hun klemte Øjenlaagene endnu tættere sammen, og idet hun satte sig helt ned paa Hug, søgte hun at trække sin korte Kjole ned over sine Ben og Fødder. Naar Santi blot ikke hørte, at det raslede bag Sengen! Men han hørte det; i to Skridt traadte han hen til Sengen og trak Omhænget til Side.
+    „Hvorfor skjuler du dig der?“ spurgte en kraftig Stemme. Men det var ikke Santi’s Stemme, det var hendes Faders.
+    Clarice saa’ forskrækket op og rørte sig ikke.
+    „Vil du behage at staa op og komme frem,“ raabte Zanobi for anden Gang til hende.
+    Pigen rejste sig meget langsomt.
+    „Hvorfor har du hverken Strømper eller Sko paa?“
+    Clarice mente, at hun paa ingen Maade turde sige, at hun havde løbet barfodet omkring ude paa Gaden; hun betænkte sig og sagde, at hun var bleven saa varm, og saa havde hun trukket Sko og Strømper af, lagt sig bag ved Sengen og var faldet i Søvn.
+    Men hun stammede, og Zanobi opdagede, at hun løj. Han saa’ stift paa hende; hun slog Øjnene ned. Og nu raabte han pludselig: „Hvad for noget? sér jeg ret? Nøglen sidder i Laasen dér! Ved Kristi Blod!“
+    Med rasende Hast rev Zanobi den uaflaasede men lukkede Dør til Skabet op; dér, imellem sine Klæder, plejede han at gjemme den Læderpung, som indeholdt de Penge, han havde faaet ind til Ser Ammanati. Øjeblikkelig opdagede han, at en fremmed Haand havde været i Skabet; han rev Pungens Snore fra hinanden, talte Pengene; der manglede tre Fioriner.
+    Zanobi udstødte et dumpt Skrig. Derpaa vendte han sig til Clarice, som troede, at hendes Fader blot vilde tage et Par Strømper til hende i Skabet. „Hvorledes har du faaet fat i Nøglen?“ spurgte han hende. „Har du stjaalet den ud af min Lomme? eller har du fundet den i Sengen?“
+    Pigen forstod ikke et Ord og svarede ikke.
+    „Har du været alene her i Stuen?“
+    „Ganske alene,“ hviskede Clarice, som kun tænkte paa, hvorledes hun skulde skjule for sin Fader, at Santi havde sét hende med bare Ben.
+    „Og Pengene? hvor har du gjort af Pengene?“ spurgte Zanobi med skjælvende Stemme.
+    Han tror, jeg har solgt mine Sko og Strømper, sagde Clarice ved sig selv og tænkte, nu var det dog bedst at tilstaa Sandheden. Efter en lille Pavse sagde hun tøvende: „Ak, Babbo, det gjorde mig saa ondt for den stakkels Pige; hun havde et Saar paa Taaen, saa bredt, at jeg kunde have lagt min Finger i det; og Kastaniernes Torne de stikke saa slemt, og du giver jo ogsaa Fattigfolk noget, naar de bede dig om en Pose Kastanier eller en Fiasco Vin —“
+    Clarice var ved de sidste Ord traadt nærmere hen til sin Fader for nu at fortælle ham oprigtig Alt, hvad der var gaaet for sig imellem hende og Tiggerbørnene nede ved Lima. Men da hun nu for første Gang vovede at se op paa ham, saa’ hun, at hans Øjne rullede og at Aarerne paa hans Hals svulmede. Hun standsede i sin Tale. Men hendes Fader spændte den Rem op, han bar om Livet som Bælte, slog en tyk Knude paa den ene Ende af den og skreg, idet han greb det skjælvende Barn: „Saa har jeg da endelig Tyven!“
+    Men endnu før det første Slag ramte Pigens skjælvende Legeme, holdt den fortørnede Fader inde. Det var ganske vist nok hændt, selv i den sidste Tid, at han havde revset sin Datter, som strænge Fædre pleje at revse deres Børn. Og om Clarice end havde grædt, saa havde hun dog fundet sig i Pryglene. I Dag brast hun ikke i Graad, men var derimod, medens hun sank paa Knæ foran Faderen, bleven saa bleg og strakte Armene saa bønfaldende ud imod ham, at Zanobi holdt Remmen hævet i Vejret uden at slaa til.
+    I samme Øjeblik traadte hans Kone Piera ind i Værelset. Siden Zanobi havde giftet sig anden Gang, havde han gjort sig det til en Regel, aldrig at straffe Clarice i hendes Stifmoders Nærværelse; han sænkede nu Remmen.
+    „Kom med mig, Clarice!“ raabte han. Clarice stod op; hendes Fader gik foran, hun fulgte efter. Ude i Gaarden sad Santi paa Bænken under Cypressen. Da de gik forbi ham, syntes Clarice atter, at hun maatte forgaa af Skam. Zanobi vendte sig imod den Villa, i hvilken Ser Oreste boede, naar han en Gang om Foraaret eller om Efteraaret kom dertil Egnen. Efter at Zanobi havde lukket den store, smukt udskaarne Dør op, traadte de ind <pb n="169" facs="178.jpg"/>og steg op ad den brede Trappe. Da de vare komne op i den store Sal, hvor der hang flere end hundrede Billeder paa de høje Vægge, blev Zanobi staaende og vendte sig om.
+    „Sig mig nu, hvorledes du har faaet fat i Nøglen?“
+    Clarice svarede igjen ikke.
+    „Vil du tale?“ skreg han, og atter svulmede Aarerne paa hans Hals.
+    „Jeg véd ikke, hvad du vil, Babbo.“
+    „Ved Kristi Blod, jeg slaar dig ihjel, Ragazzaccia,“ raabte han ude af sig selv af Raseri.
+    „Slaa mig ikke, Babbo, slaa mig ikke. Jeg vil gjærne dø, men slaa mig ikke.“
+    „Har du givet Tiggerne alle Pengene?“
+    „Jeg har ikke givet Nogen Penge, jeg har ingen Penge havt.“
+    „Begynder du nu at lyve igjen, din Tyvekvind? — Men jeg skal nok lære dig at tale!“
+    Han sendte hende et ondt Blik og forlod Salen. Hun hørte, at han laasede først Indgangsdøren til Salen, derpaa nedenunder den Dør, som førte ud i det Fri.
+</prose>
 </body>
 </text>
 

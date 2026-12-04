@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="daponte" country="it" lang="it" type="poet">
+  <name>
+    <firstname>Lorenzo</firstname>
+    <lastname>Da Ponte</lastname>
+    <christened>Emanuele Conegliano</christened>
+  </name>
+  <period>
+    <born>
+      <date>1749-03-10</date>
+    </born>
+    <dead>
+      <date>1838-08-17</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder i de undersøgte kilder."/>
+  <identifiers>
+    <wikidata>Q268166</wikidata>
+    <gnd>118678841</gnd>
+  </identifiers>
+  <!-- Kilde: https://catalogue.bnf.fr/ark:/12148/cb118983814 (navn, fødenavn og livsdatoer). Se scratchmanifest for dokumenteret uafhængig kildekontrol. -->
+</person>

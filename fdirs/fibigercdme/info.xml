@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="fibigercdme" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Elfride</firstname>
+    <lastname>Fibiger</lastname>
+    <fullname>Christine Dorothea Michelle Elfride Fibiger</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1832-07-17</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1911-01-02</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer skønlitterær virksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <wikidata>Q15955139</wikidata>
+    <kvindebiografisk-leksikon-lex-dk>Elfride_Fibiger</kvindebiografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>FElfrideFibiger</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Moderne navneorden og livsdata: https://kvindebiografiskleksikon.lex.dk/Elfride_Fibiger. DBL1biografiens anderledes fornavneorden bevares i historisk tekst. Efternavns-id fibiger er optaget af JohannesFibiger; nyt id bruger alle fire fornavneinitialer i den dokumenterede navneorden. -->
+  <!-- Arbejdsspecifik identifikation: https://danskforfatterleksikon.dk/1850bib/FElfrideFibiger.htm dokumenterer SorteStefan i UdeogHjemme99/100 som kortere udgave af1879bogen. Bibliografi efter DFL og DBL1; ingen forfatterautoriseret samletudgave eller nyere videnskabelig standardudgave dokumenteret i de kontrollerede bibliografier. -->
+</person>

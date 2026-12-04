@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880-ude-og-hjemme-146" author="tidsskrifterdk" status="complete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1880-ude-og-hjemme-146" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1880-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 146</title>
   <subtitle>Udvalgt bidrag. 18. juli 1880</subtitle>
@@ -10,6 +10,7 @@
   <errata status="none"/>
   <proofreadings>
     <proofreading model="gpt-6" datetime="2026-12-03T13:42:48+00:00"/>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
   </proofreadings>
   <!-- Udvalg: kun det navngivne bidrag er medtaget fra dette nummer. -->
   <source href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n440/mode/1up" facsimile="ude-og-hjemme-aarg-3" facsimile-pages-num="540">
@@ -39,7 +40,11 @@
     <picture artwork="kunst/en-romersk-nat-1880-7"/>
     <picture artwork="kunst/en-romersk-nat-1880-8"/>
   </pictures>
-  <source pages="423-428" facsimile-pages="441-446" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n440/mode/1up"/>
+  <!-- Trykt byline: Digt-Cyklus af S. Schandorph. -->
+  <source pages="423-428" facsimile-pages="441-446" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n440/mode/1up">
+    <author id="schandorph">Digt-Cyklus af S. Schandorph</author>
+    <title>Ude og Hjemme</title>
+  </source>
   <keywords>bellman</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -50,7 +55,7 @@ men kantes tæt af en Ramme,
 flettet af Disens luftige Sky’r
 om Perlemorscirkelens Flamme.
 Marsch! Afsted til Kolossen,
-hvis Murrings skaarede Rand
+hvis Murrings skaarrede Rand
 længe har bidt med Trodsen
 igjen imod Tidens Tand.
 
@@ -65,7 +70,7 @@ som Fjer paa en Ridderhat.
 
 Nu er vi oppe. Kredsens Tragt
 er opfyldt af blaalige Taager;
-nede, som i en Fjældkatarakt,
+nede, som i en Fjællkatarakt,
 det damper, syder og koger.
 Bjærgenes Snetoppe skyder
 sig frem i en bleg Horisont;
@@ -103,42 +108,44 @@ om Jødernes blodige Stad.
 og Haanden tæt sig har knyttet
 ud mod det store Blodmonument,
 der svælged i Menneskebyttet.
-Det er, som Hævnkrav slængte
+Det er, som Hævnkrav slangte
 Raab mod Buerne op;
 det er, som Braget sprængte
 Kolossen fra Fod til Top.
+</poetry>
 
-<nonum>II.</nonum>
-
-  Du har et Fjæs som Heraklitus —
-      — aa lad med Fred
-  de Herrer Vespasian og Titus!
-      og følg nu med!
+<poetry>
+<nonum><center>II.</center></nonum>
+    Du har et Fjæs som Heraklitus —
+          — aa lad med Fred
+    de Herrer Vespasian og Titus!
+          og følg nu med!
 Paa Piazza dei Santi Apostoli ligger
 et Værtshus, og dér har paa Skiltet jeg læst,
 endogsaa personlig erfaret, man drikker
-      en prægtig Est-Est.
+          en prægtig Est-Est.
 
-  Skraas for Palazzo di Colonna
-      dér gaar man ind.
-  Den trivelige Kromadonna
-      er from af Sind.
+    Skraas for Palazzo di Colonna
+          dér gaar man ind.
+    Den trivelige Kromadonna
+          er from af Sind.
 Dér flyder vel Blodet, det milde, det søde,
 men hverken af fir- eller tobenet Bæst,
 kun Fade fra Montefiascone maa bløde
-      med gylden Est-Est.
+          med gylden Est-Est.
 
-  Den virker paa dit Sind saa herligt;
-      har den du smagt,
-  Alverden vil du favne kjærligt
-      med Vold og Magt.
+    Den virker paa dit Sind saa herligt;
+          har den du smagt,
+    Alverden vil du favne kjærligt
+          med Vold og Magt.
 Afsted over Forum, hvor Søjlerne funkle,
 nu Vinden hvert Skyfnug fra Maanen har blæst.
 Afsted gjennem Gaderne, bugtede, dunkle,
-      at drikke Est-Est!
+          at drikke Est-Est!
+</poetry>
 
-<pb n="425" facs="442.jpg"/><nonum>III.</nonum>
-
+<poetry>
+<pb n="425" facs="442.jpg"/><nonum><center>III.</center></nonum>
 Nu aabnes Døren. Dampen stryger
 saa tæt ud i den kolde Luft;
 paa Bordet Kalvestegen ryger
@@ -162,13 +169,13 @@ Den er vel god?“ — „O, superfin!
 Min Mand, vort Osteris Padrone,
 er netop Bysbarn med den Vin.
 Nu gjør han Tjeneste ved Sprøjten
-— De véd maaske, han er <i><span lang="it">Pompiere</span></i>,
+— De véd maaske, han er <i>Pompiere</i>,
 men han har altid stræbt i Højden
-og ender nok som <i><span lang="it">Brigadiere</span></i>.
+og ender nok som <i>Brigadiere</i>.
 
-. . . <i><span lang="it">Oh Cristo!</span></i> Sover du, <i><span lang="it">ragazza</span></i>?
+. . . <i>Oh Cristo!</i> Sover du, <i>ragazza?</i>
 Ja saadan er en Snesaars Krop!
-Om med Kanoner paa <i><span lang="it">la piazza</span></i>
+Om med Kanoner paa <i>la piazza</i>
 man skød, hun vaagned ikke op!“
 — Med Nød fra Øjet Laaget falder,
 vi sér paa hende, hun paa os;
@@ -202,7 +209,7 @@ snart runger den med Malmets Klang,
 snart leger den som Vind paa Fjælde,
 der fanges under Birkehang.
 
-„<span lang="sv">Ur svenska hjertans djup</span>“ gaar Klangen
+„Ur svenska hjertans djup“ gaar Klangen
 med fire Stemmers brede Pragt,
 og uvilkaarlig bringer Sangen
 de danske Hjærter med i Takt.
@@ -221,7 +228,7 @@ og unisont et Bravo klinger
 fra Fa’rs og Mo’rs og Datters Mund.
 
 Men tys! — Nu fra den anden Stue
-der synges Tysk — en Mozartsk Sang.
+der synges Tysk — en Mozartsk Sang,
 saa kvægende som Rhinens Drue,
 halv fremmed, halv med hjemlig Klang.
 Ak — i min Fryd mig Noget tynger!
@@ -232,7 +239,7 @@ min Politik bli’r rent nevtral.
 <pb n="426" facs="443.jpg"/>Paany som fra Fontænens Vase
 ud sprudler Tonestrømmen klar:
 De Svenske lade Vintren rase
-fra deres „<span lang="sv">fjällar</span>“ ud til Svar.
+fra deres „fjällar“ ud til Svar.
 Saa svares fra de Tyskes Side,
 men danske Ord vort Øre naa’r
 om Skoven, som ved Vintertide
@@ -242,7 +249,6 @@ Hvem sang den? Kun en enkelt Stemme,
 og det var vist en gammel Mand,
 som havde havt i Holsten hjemme
 og venlig mindedes vort Land.
-
 Som Rimdug stikkende der falder
 en bitter Smerte paa min Hu:
 jeg tænker paa vor Spydtidsalder,
@@ -256,9 +262,10 @@ hvor paa Zinobergrund staar tegnet
 i Hvidt vor Est-Vins Sagas Gang,
 et Epos, der vel bedst er egnet
 til Tydning i den næste Sang.
+</poetry>
 
-<nonum>IV.</nonum>
-
+<poetry>
+<nonum><center>IV.</center></nonum>
 Hr. Nikolaus Fugger
 af Pengekongeslægten,
 der forhen i Augsburg vejed
@@ -302,7 +309,7 @@ Da kaldte han paa sin Famulus
 „Rejs forud trende Døgn,
 og paa Krosteder allevegne,
 hvor Vinen staar dig an, du skal
-<i><span lang="la">Est vinum</span></i> paa Døren tegne!“
+<i>Est vinum</i> paa Døren tegne!“
 
 <pb n="427" facs="444.jpg"/>I Montefiascone
 ud fra den dybe Kjælder
@@ -311,7 +318,7 @@ den guldgule Muskateller.
 Jeg tør det ej fordølge:
 fuld han blev som et Bæst,
 og maled om Morgnen paa Døren
-med Kridtet: <i><span lang="la">Est, est, est!</span></i>
+med Kridtet: <i>Est, est, est!</i>
 
 Hans Eminence kom
 og Vinen proberede,
@@ -324,7 +331,7 @@ uendelige Dybder.
 
 Han mente, han vilde vorde
 Konciliet til megen Ære,
-saasom af <i><span lang="la">Sanctus Spiritus</span></i>
+saasom af <i>Sanctus Spiritus</i>
 propfuld han maatte være.
 Men Kroppen ej kunde rumme
 Aandsfylden i sig;
@@ -354,17 +361,18 @@ jordedes Kjød og Ben;
 den grædende Famulus
 lod ridse paa Gravens Sten,
 hvad Mange dér har læst:
-<i><span lang="la">Propter nimium Est</span></i>
-<i><span lang="la">reverendus meus Dominus</span></i>
-<i><span lang="la">Fuggerus non est.</span></i>
+<i>Propter nimium Est</i>
+<i>reverendus meus Dominus</i>
+<i>Fugerus non est.</i>
+</poetry>
 
+<poetry>
 <pb n="428" facs="445.jpg"/><nonum><center>V.</center></nonum>
-
 Saa vanker da hjemad vor Vennekrans
 igjennem de dødsstille Gader,
 hvor tidt sig blotter i Maaneglans
 de store Paladsfaçader.
-Fontanens glitrende Straaler brat
+Fontænens glitrende Straaler brat
 med Skum i Bassinet brister
 og stænker ud i den hvide Nat
 en Regn af blaalige Gnister.
@@ -403,6 +411,137 @@ og hviler sig dér for paa Nutids Val
 at møde, naar Lurerne klinge.
 I gode Venner! gid uden Pral
 og ærligt vort Sværd vi maa svinge.
+</poetry>
+</body>
+</text>
+
+<text id="juelhansen2026120402" author="juelhansen">
+<head>
+  <title>Lotis Kjærlighedshistorie</title>
+  <subtitle>
+    <line>Erindringer fra et Ophold paa Tahiti med Fregatten „Rendeer“.</line>
+    <line>Efter „<i>La nouvelle revue</i>“ oversat af Erna Juel Hansen.</line>
+  </subtitle>
+  <dates><published>1880-07-18</published></dates>
+  <notes>
+    <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
+    <note editorial="true">Fortsættelse fra <xref poem="juelhansen2026120401"/>. Fortsættes i <xref poem="juelhansen2026120403"/>.</note>
+  </notes>
+  <!-- Trykt byline: Efter „La nouvelle revue“ oversat af Erna Juel Hansen. -->
+  <source pages="429-431" facsimile-pages="447-449" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n446/mode/1up">
+    <author>Pierre Loti</author>
+    <translator id="juelhansen">Erna Juel-Hansen</translator>
+    <title>Ude og Hjemme</title>
+  </source>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<nonum><center>VIII.</center></nonum>
+    Rarahu og jeg havde allerede tilbragt mange Timer sammen ved Fataoua Floden, i vor Badesal under Guavatræerne, da Pomare overraskede mig med den besynderlige Giftermaalsplan. Og Pomare, der vidste Alt, hvad hun vilde vide, var ogsaa vel bekjendt hermed.
+    Jeg havde nølet meget længe. Jeg havde staaet imod af alle Kræfter, og dette mærkelige Forhold havde forlænget sig ud over alle rimelige Grænser og havde allerede varet i adskillige Dage. Naar vi strakte os i Græsset for at sove til Middag sammen efter vort Bad, og Rarahu slyngede sine Arme om mig, faldt vi i Søvn ved Siden af hinanden som to Søskende.
+    Det var en meget barnagtig Komedie, vi spillede begge to, og Ingen vilde nogensinde have troet os. At lade sig betage af en lignende Følelse som den, der fik Faust til at standse paa Margaretes Dørtærskel, overfor en lille tahistisk Pige, vilde maaske nogle Aar senere have bragt mig til at smile over mig selv, den vilde i alle Tilfælde have moret Chefen paa Rendeer meget og vilde have gjort mig fuldkommen latterlig i Negerinden, Tétouaras Øjne.
+    Rarahus gamle Slægtninge, som jeg først havde været bange for at saare og bedrøve, havde om disse Ting nogle ganske besynderlige Meninger, som i Evropa aldeles ikke vilde have havt nogen Kurs.
+    De sagde til hinanden, at en stor Pige paa fjorten Aar ikke længere er et Barn og ikke er skabt til at leve alene. Hun maatte blot ikke gaa hen og gjøre Spilopper i Papeete, det var Alt, hvad de forlangte af hendes Moralitet. De vare blevne enige om, at Loti var bedre end mangen Anden. Han var meget ung ligesom hun, var god og blid og syntes at holde af hende — naar Alt kom til Alt, havde de Gamle fundet, at det var et godt Parti, og at Alt var i Orden.
+    Selv John, min gode Ven John Plumket, der saa’ paa Alt med saa forbavsende rene Øjne, og som havde følt en smertelig Overraskelse, da man fortalte ham om mine natlige Spasereture med Taïmana i Dronningens Haver — selv han var fuld af Godhed for denne lille Pige, som havde vidst at behage ham, og tilgav sin Ven Harry Alt, naar det handlede om hende. Han holdt af hende for hendes barnlige Frimodigheds Skyld og for hendes store Hengivenhed for mig.
+    Da Dronningen foreslog mig at ægte den lille Rarahu fra Apiré, var det tahitiske Giftermaal saaledes kun en ren Formalitetssag imellem os.
+<nonum><center>IX.</center></nonum>
+    For at kunne tale med Rarahu og forstaa hendes Tanker, baade de taabeligste og de dybsindigste, havde jeg besluttet at lære det maoriske Sprog. I denne Hensigt havde jeg i Papeete skaffet mig Brødrene Pictus’ Ordbog, en lille gammel Bog, som kun oplevede én Udgave, og hvoraf det nu næsten er umuligt at opdrive et Exemplar. Gjennem denne Bog aabnedes en ny og hidtil ukjendt Verden for mig, og jeg fordybede mig i Studier og Drømmerier over dette forunderlige Land, hvori jeg var hensat.
+    De, som have levet dernede midt imellem Papeetes halvt civiliserede Befolkning, og som blandt den have lært det lette tahitiske Kystsprogs Sladder og optaget den koloniserede Bys Sæder, de, der kun betragte Tahiti som en Ø, hvor Alt er skabt til Sansenydelse og materielle Drifters Tilfredsstillelse — de forstaa ikke dette Lands forunderlige Ynde.
+    Selv den — uden Tvivl det største Flertal —, der se med mere forstaaende og kunstneriske Øjne, mene at finde paa Tahiti et evigt Foraars smilende Poesi, et Blomsternes og de skjønne Kvinders Land — selv disse forstaa det ikke. Dette Lands sande Ynde er andensteds at finde og er ikke tilgængeligt for Alle.
+    Gaa langt bort fra Papeete, derhen, hvor Civilisationen endnu ikke er naaet, hvor de tahitiske Distrikter, Landsbyerne med de bladtækte Huse befinde sig under Kokospalmernes Skygge, foran det øde, umaadelige Hav, ved Bredderne af de flade Koralkyster. Betragt denne drømmende Befolkning, se ved Foden af de store Træer disse tavse, magelig henstrakte, hvilende Grupper, der kun synes at leve for Kontemplationens Ro. Lyt til denne store Naturs dybe Stilhed, til den evige, ensformige Lyd af Bølgernes Brusen, naar de bryde sig over Koralrevene; se ud over disse storartede Landskaber, disse mørke Basalt Klipper, lad Øjet følge disse Skove, der hænge ud over stejle Fjældvægge — og tænk dig saa alt dette hvilende i det stille Oceans majestætiske og grænseløse Ensomhed.
+<nonum><center>X.</center></nonum>
+    Den første Gang, Rarahu blandede sig mellem Papeetes unge Kvinder, var en Aften, da der var stor Fest. Dronningen gav et Bal for Kommandøren paa en Fregat, som netop var paa Forbisejling.
+    I den store, aabne Sal vare allerede de evropæiske Gjæster forsamlede, Hofdamerne og alle Koloniens Honoratiores vare tilstede i Galladragt.
+    Udenfor i Haverne herskede der stor Larm og Forvirring. Alle Dronningens Tjenerinder og de unge, tahitiske Kvinder vare mødte i Festdragter med Blomsterkranse i Haaret og ordnede sig allerede til Festdansen, den store Upa-Upa. De beredte sig paa at danse til den lyse Morgen med nøgne Fødder og ved Tam-Tam’ens Lyd, mens man inde hos Dronningen skulde danse efter et Fortepiano og i Silkestøvler.
+    Officererne, som allerede havde Veninder baade ude og inde i de to forskjellige Kvindelejre, gik fra den ene til den anden med den ejendommelige Lethed, som er saa karakteristisk for alle tahitiske sociale Former.
+    Nysgjerrighed og Skinsyge havde i Forening bragt Rarahu til at foretage denne Udflugt, som længe havde været forberedt. Skinsygen, der ellers kun er lidet almindelig i disse Egne, havde sat sig sørgelig fast i hendes lille vilde Hjærte.
+    Naar hun var alene midt i sine Skove, hvor hun lagde sig til Ro, paa samme Tid som Solen, i sine Plejeforældres Hytte, spurgte hun sig selv, hvad der vel egentlig gik for sig paa disse Aftenselskaber i Papeete, hvor Loti tilbragte Tiden sammen med Taïmana eller Teria, Dronningens Tjenerinder? Og saa var der desuden denne Prinsesse Ariïtea, i hvem hun med kvindelig Skarpsindighed anede en Rivalinde?
+    „<span lang="ty">Ia ora na Loti</span>“ (jeg hilser dig, Loti) lød pludselig bagved mig en lille velbekjendt Stemme, der syntes at være altfor ungdommelig og frisk til at blandes med Larmen af denne støjende Fest.
+    Og jeg svarede forbavset: „<span lang="ty">Ia ora na Rarahu.</span>“ Det var ganske rigtig hende i hvid Kjole og med Tiahoui ved Haanden. De lod til at være lidt forskrækkede ved at befinde sig i disse uvante Omgivelser, udsatte for saa mange nysgjerrige Blikke. De stode overfor mig, halvt smilende, halvt surmulende, og det var let at se paa dem, at der var Uvejr i Luften. „Vil du ikke spasere med os, Loti? Kjender du os maaske ikke her? Ere vi ikke lige saa pyntede og ligesaa smukke som alle de Andre?“
+    De vidste nu godt, at de baade vare smukkere og mere smagfuldt klædte end de fleste af de andre unge Kvinder — og uden denne Overbevisning havde de næppe vovet sig ud paa denne Expedition. „Lad os gaa nærmere,“ sagde Rarahu, „jeg vil se, hvad de tage sig for i Dronningens Sal.“
+<pb n="430" facs="447.jpg"/>    Vi banede os Vej imellem flagrende Musselinskjoler og duftende Blomsterkranse og nærmede os alle tre Haand i Haand de aabne Vinduer i Dronningens Sal for sammen at betragte det besynderlige Skuespil, der gik for sig indenfor.
+    „Loti,“ spurgte Tiahoui først, „hvad foretager de sig dér?“
+    Hun pegede paa en Gruppe af Kvinder med mørktfarvede Ansigter og iførte lange brogede Tunikaer. De sade sammen med nogle Officerer omkring et Bord med et grønt Tæppe. De lode Guldstykkerne rulle paa Bordet, idet nogle malede firkantede Stykker Papir hurtig glede mellem deres Fingre, medens deres sorte Øjne bevarede det stillestaaende Udtryk af doven Smægten, der er karakteristisk for den hede Zones indsmigrende Flegma.
+    Tiahoui var fuldstændig uvidende om Écartéspillets Hemmeligheder og forstod kun ufuldkomment mine Forklaringer.
+    Da Pianoets første Toner begyndte at give Gjenlyd i den varme, stille Luft, blev der pludselig Tavshed omkring os, og Rarahu lyttede henrykt til. Aldrig havde en lignende Velklang naaet hendes Øren, Glæde og Overraskelse straalede ud af hendes besynderlige Øjne. Tam-Tam’en havde ogsaa ophørt at lyde, og rundt om os bevægede Grupperne sig lydløst, man hørte kun den sagte Hvislen af lette, bløde Stoffer, de store Natsværmeres Vingeslag, naar de flagrede ind i Lysenes Flammer, og langt borte Oceanets dumpe Brusen.
+    Ariitea viste sig, støttet paa en engelsk Officers Arm. Valsen skulde begynde.
+    „Hun er meget smuk, Loti,“ sagde Rarahu ganske sagte.
+    „Ja, meget smuk, Rarahu,“ svarede jeg.
+    „Og du skal med til denne Fest; din Tur vil ogsaa komme til at valse med hende og holde hende i dine Arme, mens Rarahu maa gaa ganske alene hjem med Tiahoui og lægge sig bedrøvet til at sove i Apiré! Nej, nej,“ udbrød hun pludselig hæftig. „Du maa ikke gaa fra mig. Jeg er kommen for at hente dig!“ — —
+    „Du skal faa at høre, Rarahu,“ sagde jeg beroligende, „hvor smukt Pianoet vil lyde, naar jeg spiller paa det. Du skal høre mig spille, og aldrig har saa skjøn Musik lydt i dine Øren. Saa skal du gaa hjem, naar Natten falder paa. Der er ikke længe til imorgen, og imorgen ville vi være sammen.“
+    „Nej, nej, Loti, du maa ikke gaa derind, du maa ikke,“ gjentog hun atter med sin Barnestemme, som Sindsbevægelsen bragte til at skjælve. Og med en Kattekillings vilde, lidenskabelige Hastighed krøllede hun min Halslinning sammen og sønderrev fra øverst til nederst mit ulastelige engelske Skjortebryst.
+    Der kunde ikke mere være Tale om saaledes tilredt at fremstille mig paa Ballet hos Dronningen. Jeg var nødt til at gjøre gode Miner til slet Spil og at følge Rarahu og Tiahoui ind i Skoven til Distriktet Apiré. Men da vi vare alene, langt borte fra Festens Larm, midt i Skoven og Mørket, fandt jeg Alt omkring mig taabeligt og kjedeligt, baade Nattens Stilhed, Himlens glimrende ubekjendte Stjærnehær, de tahitiske Blomsters berusende Duft, ja, selv det yndige Barns Stemme, som lød ved Siden af mig. Jeg forestillede mig Ariitea i en lang blaa Silketunika, saaledes som jeg havde sét hende ved Festen, og et hæftigt Ønske om at være i hendes Nærhed drog mine Tanker til hende. Rarahu havde denne Gang gjort Regning uden Vært ved at drage mig med sig ind i Ensomheden.
+<nonum><center>XI.</center></nonum>
+    De tahitiske Folks Karakter ligner noget smaa Børns. De ere lunefulde, fantastiske og kunne uden rimelig Aarsag pludselig give sig til at surmule. De ere ubestikkelig retskafne og gjæstfrie i Ordets allervideste Forstand.
+    Den kontemplative Evne er stærkt udviklet hos dem; de ere enten overordenlig muntre eller meget melankolske og i høj Grad hengivne til Drømmeri. Skovenes Ensomhed og Mørke hidser deres Fantasi, og de befolke dem uophørlig med Spøgelser og Aander.
+    Natlige Bade ere meget yndede paa Tahiti. Ved Maanens Skin drage de unge Piger ind i Skovene for at plaske i de naturlige Bassiners friske, kjølige Vand. Men ved den første Lyd af Ordet Toupapahou flygte de Badende bort som Afsindige. (Toupapahou er Navnet paa visse tatoverede Spøgelser, som ere alle polynesiske Folkeslags Rædsel. Det er i sig selv et besynderligt, afskrækkende, uoversætteligt Ord.)
+    Paa de avstralske Øer er Arbejde en ukjendt Ting. Skovene frembringe af sig selv det, der ibehøves for at ernære disse sorgløse Skabninger. Brødfrugttræets Frugt og vilde Bananer voxe frit for Alle og ere tilstrækkelige til Enhvers Fornødenhed. Aarene forløbe for Tahitierne i absolut Lediggang og bestandigt Drømmeri, og disse store Børn have ingen Anelse om, at saa mange stakkels Mennesker i vort skjønne Evropa henslæbe deres Liv med surt at fortjene det daglige Brød.
+<nonum><center>XII.</center></nonum>
+    Det muntre og dovne Selskab ved Flodbredden var fuldtalligt, og Tétouara, som var i glimrende Humør, lod sine Vittigheder regne ned over os Alle, der laa halvt sovende omkring hende i Græsset, mens hun selv uafbrudt proppede sig med Kokosnødder og Appelsiner.
+    Man hørte ingen anden Lyd end hendes skrattende Stemme og nogle svirrende Cikader, der sang deres Middagshymne paa samme Tid som mine Venner paa den anden Side af Jordkloden, indhyllede i deres Pelse og gjennemisnede af Vinternattens raakolde Taage, gik ud af Theatrene i Paris.
+    Naturen var stille og søvnig ligesom vi Andre. En lun Luftning susede i Trætoppene, og en Mængde smaa runde Solpletter, i det uendelige mangfoldiggjorte af Guavatræernes og Mimosernes lette Bevægelser, dansede muntert henover os. Da saa’ vi pludselig en Skikkelse nærme sig os, klædt i en slæbelang, søgrøn Flors Tunika, med langt sort omhyggelig flettet Haar og en Jasminkrans om Panden.
+    Gjennem det tynde Stof blev man den unge Piges rene, skjønne Former vár, hvis frie Væxt Intet nogensinde havde hindret. Om Hofterne havde hun slynget et prægtigt Skjørt, hvis store, hvide Blomster paa ildrød Bund skinnede gjennem det lette Flor.
+    Jeg havde aldrig sét Rarahu saa smuk og heller aldrig saa alvorlig. Et højt Beundringsudraab havde fulgt hendes Fremtræden. Hun var virkelig skjøn saaledes, og hendes kokette Forlegenhed gjorde hende endnu yndigere.
+    Forvirret og frygtsom kom hun hen til mig og satte sig i Græsset ved Siden af mig. Der sad hun ubevægelig med Kinderne blussende under den mørke Hud og med nedslagne Øjne som et Barn, der frygter for at blive udspurgt og irettesat.
+    „Loti, du har gjort dine Sager godt,“ hviskedes der omkring os, og de unge Kvinder, der laa i det høje Græs, og hvem min Forbavselse og Beundring ikke var undgaaet, brød nu og da ud i smaa skjælmske Latterudbrud, for hvis ondskabsfulde, drillende Klang jeg ikke kunde være døv. Men Tétouara udtalte ubarmhjærtig Dommen over den smukke Kjole i disse mystiske, betydningsfulde Ord:
+    „Den er lavet af kinesisk Tøj!“
+    Og Latteren fordobledes. Den kom fra Guavatræernes Stammer, den lød fra Flodens Vand, den hørtes overalt, og den stakkels lille Rarahu var lige ved at bryde ud i Taarer.
+<nonum><center>XIII.</center></nonum>
+    Den er lavet af kinesisk Tøj! havde Tetouara sagt. Det var hæslige Ord med en giftig Betydning, og de løb mig ofte rundt i Hovedet.
+    Denne grønne Florskjole var mig virkelig meget gaadefuld. Det var afgjort, at Rarahus gamle Plejeforældre, der boede næsten nøgne i deres Hytte i Skoven, aldrig havde tilladt sig en saadan Ødselhed.
+<pb n="431" facs="448.jpg"/>    De kinesiske Kjøbmænd i Papeete ere Gjenstand for Tahitierindernes største Afsky og Rædsel. Der gives ikke større Skjændsel for en ung Kvinde end at blive overbevist om at have optaget en Kinesers Galanteri med Velvilje.
+    Men Kineserne ere listige og rige, og det er en Kjendsgjerning, at adskillige af dem undertiden ved Gaver og Guldstykker opnaa saadanne hemmelige Gunstbevisninger, der holde dem skadesløse for den offenlige Foragt.
+    Jeg tog mig vel i Agt for at meddele denne min Mistanke til John, som maaske vilde have udtalt en Fordømmelse over min lille Veninde Rarahu. Jeg havde saa megen sund Sans, at jeg hverken gjorde hende Bebrejdelser eller afstedkom Skandale, idet jeg forbeholdt mig at anstille Iagttagelser og afvente videre Begivenheder.
+<nonum><center>XIV.</center></nonum>
+    Da jeg naaede vort eget Badested under Guavatræerne, var Klokken omtrent tre om Eftermiddagen, en usædvanlig Tid for mit Besøg. Jeg var kommen lydløst derhen, jeg skilte Grenene ad og saa’ mig om.
+    Overraskelsen naglede mig til Stedet.
+    Et afskyeligt Syn mødte mit Øje paa det Sted, vi plejede at betragte som tilhørende os alene. En gammel nøgen Kineser badede sit hæslige, gule Legeme i vort klare Vand. Han lod til at føle sig hjemme der og generede sig ikke. Han havde løst sin lange Haarpisk og rullet den op om sin skaldede Isse som en Kvindes Chignon. Velbehagelig strakte han sine knoklede, safranfarvede Lemmer i vort kølige Flodvand. Solen kastede som altid sit hemmelighedsfulde Skjær ned paa ham gjennem det tætte Løvværk, og det friske Vand rislede henover ham med ligesaa megen Munterhed, som det havde kunnet gjøre for os.
+<nonum><center>XV.</center></nonum>
+    Jeg blev paa min Post, opmærksom og ubevægelig. Jeg havde lovet mig selv at være Tilskuer ved dette Bad, ventende i ængstelig Spænding paa, hvad der vilde komme.
+    Jeg ventede ikke længe. En let Raslen af Bladene, Lyden af sagte Stemmer forkyndte mig snart, at de smaa Piger vare i Nærheden.
+    Kineseren, som ogsaa havde hørt dem, rejste sig med et Spring og løb hen til sine Klæder. De talrige Musselinskjoler, hvoraf hans Klædedragt bestod, hængte hist og her paa Buskene og i Træernes Grene.
+    Han fik Tid til at tage en to tre Stykker Tøj paa, inden Smaapigerne nærmede sig.
+    Rarahus Kat, som altid fulgte hende, gjorde et højt og meget sigende Spring, da den bemærkede den gule Mand, og gjorde kort omkring med en fornærmet Mine.
+    Derefter fulgte Tiahoui; hun standsede, tog sig med Haanden om Hagen og lo hemmelig som En, der sér noget meget Morsomt. Rarahu kiggede hende over Skulderen og lo ogsaa. Hvorefter de begge to gik fremad med raske Skridt, idet de sagde med indsmigrende Stemme:
+    „<span lang="ty">Ia ora na Tseen-Lee. Ia ora na tinito, matfa tu meiti.</span>“ (Goddag Tseen-Lee, Goddag Kineser, mit lille Hjærte).
+    De kjendte ham altsaa ved Navn, og han havde kaldt hende Rarahu. Han havde ladet sin graasprængte Haarpisk falde med en koket Mine, og hans gamle lystne Øjne blinkede paa en hæslig Maade.
+<nonum><center>XVI.</center></nonum>
+    Han trak op af sine Lommer en hel Mængde Sager, som han forærede de to Piger: smaa Æsker med hvidt og rødt Pudder, forskjellige Toiletsager, smaa Sølv Spateler til at rense Tungen med og andre slige Ting, som han altsammen forklarede dem Brugen af; Æsker med kinesisk Bonbon, kandiserede Frugter med Peber og Ingefær o. s. v.
+    Det var især Rarahu, som var Gjenstand for hans ivrige Opmærksomhed. De to smaa Piger toge imod alle hans Gaver, men lode sig dog bede lidt først og ledsagede Forhandlingerne med det behørige skjælmske Surmuleri og kokette Grimacer.
+    Der var et langt rosenrødt Baand, for hvilket Rarahu lod ham kysse sin nøgne Skulder. — Saa vilde Tseen-Lee gaa endnu videre og nærmede sine hæslige Læber til min lille Venindes Mund. Men i samme Nu flygtede hun afsted over Hals og Hoved, fulgt af Tiahoui. De forsvandt begge to saa hurtig som Gazeller med Hænderne fulde af deres Foræringer, og man hørte dem le af Hjærtens Lyst, mens de ilede henover Grønsværet. Men Tseen-Lee, som ikke kunde indhente dem, maatte flov og nedslaaet gaa bort med uforrettet Sag.
+<nonum><center>XVII.</center></nonum>
+    Den næste Dag græd Rarahu hede Taarer med Ansigtet gjemt i mit Skjød.
+    Hos dette stakkels Barn, opvoxet paa Maa og Faa i Skovene, vare Begreberne om Godt og Ondt kun meget ufuldkomne. Hun havde Hovedet fuldt af alle Slags baade barokke og sublime Ideer, som vare opstaaede af sig selv hos hende under Træernes Skygge. Men de rene og gode Følelser vare fremherskende i hendes Sind, og inde imellem disse havde ogsaa nogle kristelige Begreber forvildet sig, som hun tilfældigvis havde opsnappet i sine gamle Plejeforældres Bibel.
+    Hendes medfødte Koketteri og Slikvornhed havde lokket hende bort fra den lige Vej; men jeg var vis paa, fuldkommen vis paa, at hun Intet havde givet i Bytte for disse besynderlige Foræringer, og Fejlen kunde endnu udslettes med Taarer.
+    Hun forstod, at det, hun havde gjort, var meget slemt; hun forstod især godt, at det havde voldet mig Smerte — og at John, min alvorlige Ven John, vilde vende sine blaa Øjne bort fra hende, dersom han fik det at vide.
+    Hun tilstod Alt, Historien med den grønne Florskjole og det røde Skjørt. Hun græd, den stakkels Lille, af hele sit Hjærte; hendes Hulken sammenpressede hendes Bryst, og Tiahoui græd med — fordi hun saa’ sin Venindes Taarer.
+    Disse Taarer, de første, som Rarahu havde udgydt i sit Liv, førte til det Resultat imellem os, som Taarer sædvanlig gjøre: de bragte os til at elske hinanden højere. I den Følelse, jeg nærede for hende, fik Hjærtet en større Del, og Ariïteas Billede udslettedes for en Tid.
+    Den mærkværdige lille Skabning, som græd her i mit Skjød i en avstralsk Skovs Ensomhed, viste sig for mig i en ny Skikkelse. For første Gang forekom hun mig at være en Personlighed, og jeg begyndte at ane den beundringsværdige Kvinde, hun kunde være bleven, hvis Andre end disse to vilde Oldinge havde draget Omsorg for hendes unge Sjæl.
+<nonum><center>XVIII.</center></nonum>
+    Fra denne Dag af ophørte Rarahu at vise sig med nøgent Bryst ved Solens Lys, fordi hun ikke mere blev betragtet som et Barn. Selv om Hverdagen bar hun nu Kjoler og flettede sit lange Haar. Fra denne Dag af saa’ man mig ikke oftere i Aftenselskaberne i Papeete. Jeg blev til sent paa Aftenen i Skovene ved Apiré og delte endogsaa undertiden Brødfrugttræets Frugt med den gamle Tahaapaïru. Naar Natten faldt paa, var der trist i denne Ensomhed; men denne Tristhed havde sin store Ynde, og Rarahus Stemme lød fortryllende under Træernes høje Hvælving. Jeg blev indtil den Time, da de Gamle bad deres Aftenbøn — en Bøn, fremsagt i et vildt og forunderligt Tungemaal, men som var den samme, man havde lært mig i min Barndom. „Fader vor, du, som er i Himlen“, Kristi evige, opløftende Bøn havde en egen hemmelighedsfuld Klang her ved den gamle Verdens Antipoder, i disse Skoves Mørke, i disse Nætters Tavshed, fremsagt med denne spøgelseagtige Oldings alvorlige, slæbende Stemme.
+</prose>
+</body>
+</text>
+
+<text id="oehlenschlaeger2026120401" author="oehlenschlaeger">
+<head>
+  <firstline>Mænd dig omringed’, og dog</firstline>
+  <dates><published>1880-07-18</published></dates>
+  <source pages="432" facsimile-pages="450" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n449/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Mænd dig omringed’, og dog
+Palnatoke du døde;
+daarlig du Kvinden forjog,
+dyrt saa maatte du bøde.
+
+Liv er af dobbelt Natur,
+helt kun i Mand og i Kvinde;
+skiller dem grusomt en Mur,
+Livet af begge maa rinde.
 </poetry>
 </body>
 </text>

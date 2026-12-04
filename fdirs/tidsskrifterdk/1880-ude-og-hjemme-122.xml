@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880-ude-og-hjemme-122" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1880-ude-og-hjemme-122" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1880-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 122</title>
   <subtitle>Udvalgt bidrag. 1. februar 1880</subtitle>
@@ -16,20 +16,27 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1880</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="drachmann2026120301" author="drachmann">
 <head>
   <title>Johannes Ewald</title>
+  <subtitle>Rungsted i Januar 1880.</subtitle>
   <firstline>Nu trykker Vintren med det kolde Smil</firstline>
-  <dates><published>1880-02-01</published></dates>
-  <source pages="185" facsimile-pages="195" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n194/mode/1up"></source>
+  <dates><written>1880-01</written><published>1880-02-01</published></dates>
+  <!-- Trykt byline: Et Digt af Holger Drachmann. Med Tegning af Pietro Krohn. -->
+  <source pages="185-186" facsimile-pages="195-196" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n194/mode/1up">
+    <author id="drachmann">Holger Drachmann</author>
+    <title>Ude og Hjemme</title>
+  </source>
   <keywords>ewald</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>
-<nonum><right><b>Rungsted i Januar 1880.</b></right></nonum>
 Nu trykker Vintren med det kolde Smil
 sin Krans, Johannes Ewald, om din Pande;
 og Iskrystallen med den spidse Pil
@@ -38,7 +45,7 @@ det er den Tornekrone, som du bærer
 i Døden, som i Livet du den bar.
 Saa grænseløs ulykkelig du var,
 saa pint af Mennesker og pint af Smerter,
-som kun foruden dig <w>den</w> stolte Helt,
+som kun foruden dig den stolte Helt,
 hvem du var Fanebærer for og Væbner
 i Stridens Felt,
 du Foraarsbud blandt haarde, frosne Hjærter.
@@ -58,7 +65,187 @@ en Skjald, hvis spinkle Haand paa Strængen leder,
 mens Fugle bygge under Blomsterduft
 og Fløjtesang i Skyggen deres Reder,
 hvor Rosenhækken sig om Højen breder.
+
+<pb n="186" facs="195.jpg"/>Saa sad du her, Camoenernes Ven,
+den stakkels, følsomme Sanger.
+Stakkel! det Ord maa tages igjen,
+skjønt ingen Stjærne paa Brystet pranger,
+skjønt ikke, fyldig om Bug og Lænd
+og lavrbærkronet, paa Sanggudens Ganger
+du red dig en Promenade
+ned ad Gentilernes Gade.
+Rig var du, rig til din sidste Stund,
+da Navnet „Arense“ steg fra din Mund
+og vidned blandt dem, som i Verden kun stride,
+at du var blandt dem, som elske mest,
+og derfor mest maatte lide.
+
+Saa sad du her paa din skyggede Høj
+og drømte, som hist du ved Floden drømte,
+og ofte — ak ofte — en Skaal du tømte
+for Alt, hvad i Verden var ædelt og stort.
+Den glødende Sjæl i den skøre Skal,
+den stormer saa tidt mod sit eget Fald.
+Som Puppen den vil jo sit Hylster bryde,
+en Sommerfugldag i Solglansen nyde;
+den svinger sig op — hvor flagrer den smukt!
+men Sjælen forlanger en Ørneflugt;
+da ryger af Vingen det lette Støv,
+da ligger der mat paa Jorden
+et Ler mellem krympet Løv.
+
+Et skrøbeligt Ler! Camoene, din Gunst
+kun kjøbes for dyreste Hjærteblod.
+Og den, som i Gudernes Forhal stod
+og øjned et Glimt af Banketten derinde,
+han maatte vel rave, naar atter han kom
+til Jorden, omkring iblinde.
+Men den, som har pukkende hovmestereret,
+saa ofte Poeten Ewald grassered’,
+og snæret hans Sjæl i saa ydmyge Baand,
+hans Synd er en Synd mod Hjærte og Aand.
+Et skrøbeligt Ler; et forkrænkeligt Muld! —
+Ja, Ewald, dit Hjærte var Vox, men din Sjæl
+var prøvet Guld.
+
+---
+
+Kong Kristian stod ved højen Mast
+i Røg og Damp —.
+Der gled en Sky, og Skyen brast
+hen over Sundets Bælte blaa,
+som nedenunder Højen laa;
+og Søen brød saa mørk og tung
+ind over Stranden med den jævne Flade,
+hvor Fiskerbaaden har sit gamle Stade.
+
+Det sang derop fra Bølgens Vej
+om Baad og Skib.
+Alverden hørte det, men ej
+en Eneste slog Lyd dertil;
+i intet andet Strængespil
+blev vundet ind for Dag og Tid,
+hvad der for Danmark alle Tider gjælder:
+en Kamp imellem Dybets Enten-Eller.
+
+Han sad, den blege Theolog,
+med Barnets Sind,
+og saa’, hvor Søen vældig slog,
+og Bygen fór og Skummet jog,
+og Baaden sejge Tilløb tog,
+og Stævnen sank og Modet steg,
+og alle Gutter haled ud paa Aaren,
+og Baaden over Revlens Ryg blev baaren.
+
+Han saa’ et Sejl at tone op
+med Orlogssnit.
+Da aned han din Heltekrop,
+du Danmarks store Kristian,
+og Juel med Øjets stærke Brand,
+og Wessel under Tordenglimt; —
+og Synet blev hans Slagsang til Kanoner,
+som ryster hver en Dansk med sine Toner.
+
+Han sad i Fiskerlejets Kro,
+krum af sin Gigt,
+og hørte, hvor de sang og lo;
+trohjærtigt var det simple Liv
+omkring ham, uden Had og Kiv
+og i hans syge Digtersind
+gled Livets Toner fra den jævne Færden
+og kaldte ham fra Skyen ned til Verden.
+
+---
+
+Hvor Alt er stivnet under Skoletugt,
+hvor Pietisten svøber sig i Purpur,
+hvor Psalmen har af Lig og Død en Lugt,
+dér tager Digtet tidt saa høj en Flugt,
+mens der med Himlens Klokker bliver kimet,
+at Livet næppe kommer med i Rimet.
+
+Hvor Slægten betler under Tronens Fod
+og Kirkens Alter, og hvor Poesien
+er husvild Fugl, om ej den tjener begge
+og farver begge med sit bedste Blod:
+dér klukker Flasken i Poetens Kammer.
+Han sover ind i Rus, staar op i Jammer.
+
+Men stundom føler han sin stolte Sjæl,
+som gik et Livets Adelspust igjennem
+dens fine Spind, med Klarhed, Kraft og Styrke,
+som Havet — og kun Havet — avler dem.
+
+Da er der ingen „Fiskere“ med Sange,
+med Arier og Ha! og Graad og Skrig.
+Han sér sig ikke længer som et Lig,
+der driver paa Fortvivlelsernes Strøm. —
+Han er en Mand, som kalder paa sin Sjæl.
+
+<w>Den</w> Ode, Ewald, smager ej af „Skolen“.
+„Ved Vrimlet væmmet“, hæver du dig op,
+utrættet, vild, og springer som en Hval
+højt, imod Evigheden, op mod Solen!
 </poetry>
+</body>
+</text>
+
+<text id="anonym1800dk20261204649" author="anonym1800dk">
+<head>
+  <title>Min Onkel Bernhard</title>
+  <dates><published>1880-02-01</published></dates>
+  <notes>
+    <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
+    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204650"/>.</note>
+  </notes>
+  <!-- Trykt byline: Af K. E. Franzos. Ved F. Christensen. -->
+  <source pages="186-189" facsimile-pages="196-199" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n195/mode/1up">
+    <author id="franzos">K. E. Franzos</author>
+    <translator>F. Christensen.</translator>
+    <title>Ude og Hjemme</title>
+  </source>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+    Onkel Bernhard var egentlig ikke min Onkel og hed heller ikke Bernhard. Hans Søster havde ægtet en Mand, der daarlig nok kunde kaldes min Fætter — det var hele Slægtskabet. Men selv om han saaledes ikke var knyttet til os ved Blodets Baand, var han dog i sit Hjærte Onkel for os Alle. Hele den Del af Familien, der endnu gik i korte Klæder eller Trøje, henvendte sig til ham, naar der var Noget, den vilde opnaa; thi han var stedse dybt overbevist om Nødvendigheden af brogede Billedbøger og smukke Dukker eller havde dog let ved at komme til denne Overbevisning: der behøvedes kun ét eneste bedende Blik fra et Barneøje. Og var der Noget, som En ikke vilde have, f. Ex. Prygl eller Skjænd, søgte han strax Tilflugt hos denne lille, stille Mand. Onkel Bernhard rystede paa Hovedet, holdt en kort, men fyndig Tale og gik saa som Mægler til Forældrene. I Reglen lykkedes det ham ogsaa at afvende Uvejret; thi, <pb n="187" facs="196.jpg"/>ganske bortsét fra de bløde Mødre, var der heller intet Faderhjærte i hele Familien, der kunde staa imod, naar han paa sin milde, alvorlige Maade sagde: „Slaa ikke Børnene! Glæd dig over, at du har dem levende og blomstrende! Det er ikke Enhver, der har det saa godt!“ . . .
+    Dette var maaske ikke meget logiskt, ej heller laa der nogen sær pædagogisk Visdom i det. Men, som sagt, intet Hjærte kunde modstaa disse Ord, og skadet Nogen af dem, der søgte Beskyttelse hos ham, tror jeg ikke de har. Den mest uvorne Lømmel skammede sig over, at Onkel Bernhard <w>for</w> ofte maatte bede for ham, og mere ondt end det skarpeste Ris gjorde det Enhver, naar denne Mand endelig en Gang blev vred paa ham. Hvorfor han havde saa stor Indflydelse paa os, var os ikke selv klart. Thi imponerende var han ikke, hverken i sin ydre Fremtræden eller hvad Livsstilling angik. En højst uanselig, krumbøjet lille Mand med et langt, magert, gjennemfuret Ansigt, som et graat Fipskjæg kun gjorde endnu længere og magrere. Dette Fipskjæg blev efterhaanden hvidt, iøvrigt forandredes Ansigtet ikke, ligesom Klædningen stadig var den samme: en lang, mørkegul Frakke, om Sommeren af Nanking, om Vinteren af Uld. Med Undtagelse af Onkel Bernhard var der intet Menneske i hele Byen Czernowitz, der bar en saadan Frakke, og der var heller Ingen, der levede som han. Tidlig om Morgenen og sent om Aftenen gjorde han lange, ensomme Spasereture, og hele Dagen igjennem sad han i sin lille Stue og skrev paa langagtige Papirstrimler sære hebraiske Tegn. Det var Bidrag til hebraiske Blade, fortalte Folk, politiske Artikler, og det var egentlig stor Skade, at den lille Mand ikke havde lært Tysk saa godt, at han kunde arbejde for Wiener-Bladene; thi han var ikke blot en stor Talmudist, men førte ogsaa en „skarp Pen“. Og en anden, virkelig Onkel, Salomon Brunnstein, plejede altid at sige: „Czaren i Petersborg kan daglig takke sin Gud for, at vor Bernhard ikke kan Tysk!“ Af Udbyttet af disse Arbejder og af de Renter, som en lille Formue indbragte ham, levede denne Mand og lagde dog saa meget til Side, at han hyppig kunde glæde alle de Børn, han kjendte, ved Gaver. Men det var ogsaa den eneste Glæde, han havde i sit mørke, ensomme Liv, og naar vi, et halvt Dusin Knægte, styrtede ind i hans Stue, kunde han lege med os og være glad og le saa hjærtelig, at Taarerne traadte ham i Øjnene. Vi forstode slet ikke, hvorfor de Voxne altid sagde, at Onkel Bernhard dog egentlig var det ulykkeligste Menneske paa Jorden.
+    Børn ere sjældent gode Iagttagere. Maaske vare de Taarer, som ved en saadan Lejlighed pludselig løb ned ad Kinderne paa ham, heller ikke Glædestaarer. Maaske var hans stakkels, sønderknuste Hjærte aldrig mere smærtelig bevæget, end naar han lo og legede med fremmede Børn . . .
+    Alt paa denne Mand havde sin Historie: Furerne i Ansigtet, den lange, gule Frakke og de langagtige Papirstrimler. Det skal ogsaa Alt blive fortalt, og det omhyggelig i Rækkefølge; kun om den lange gule Frakke maa jeg først afgive Beretning. Dette besynderlige Klædningsstykke var fremgaaet af et Kompromis, som Onkel Bernhard havde sluttet med sin Søster Henriette: han havde sejret med Hensyn til Snittet, og hun med Hensyn til Farven. Da han for mange Aar siden var kommen fra den By, hvor han havde hjemme (i Russisk-Podolien), til Czernowitz, fordi han nu ikke havde nogen Anden paa Jorden end netop denne Søster, da gik han med saadan en lang, sort Talar, som Jøderne i Orienten pleje at bære, og kaldte sig, hvad han havde hedt fra Fødslen, Berisch Reinmann. Men Søsteren havde ikke forgjæves levet fulde femten Aar i den tyske By, hun var fra en slet og ret Hende Reinmann bleven en emanciperet Henriette Schwarzenthal, og gjorde sig nu Umage for ogsaa at lyksaliggjøre Broderen med en fremskreden Kulturs Velsignelser. „Du maa kalde dig Bernhard“, sagde hun til ham; den lille Mand gjorde lidt Modstand, men føjede sig saa og hed Bernhard. „Du maa gaa med en tysk Frakke“, bød hun; men der imod gjorde han haardnakket Modstand, ikke af Uvilje mod Kulturen, men fordi han hele sit Liv igjennem havde gaaet med den lange, vide, magelige Frakke. Men hun blev ved at bestorme ham, og Resultatet blev, at Bernhard lod sin nye Talar lave af mørkegult Klæde. Den Dragt var ikke mere „jødisk“, og Henriette var tilfreds. Videre Forsøg paa at gjøre sin Broder „tysk“ lod hun være med. Men selv gjorde han sig ganske vist, stille og undselig, Umage i samme Retning, uden at Nogen vidste rigtig Besked dermed. Han tog Undervisning i det Sprog, som han hidtil kun havde talt i en fordærvet Jargon. Den aldrende Mand anvendte mange Aar paa at lære Højtysk. Mange have vist længselsfuldt sukket efter denne Kilde til occidentalsk Dannelse, Mange have vistnok smærtelig kæmpet for den, men maaske har aldrig Nogen gjort det saa inderlig, saa ivrig, som denne lille „jødiske Skriver“. Hvorfor? Det var ikke Tørst efter Viden, der drev ham, ikke Haabet om en Gang at kunne gjøre god Omsætning med det møjsommelig Tilkæmpede, ikke Forfængelighed — det var hans <w>Hjærte</w>, det sønderknuste Hjærte, der vilde skaffe sig Hævn og advare Andre. Bernhard Reinmann vilde være en „tysk Skriver“, han vilde skrive i tyske Aviser mod Rusland. „Hvad nytter det“, sukkede han, „at jeg arbejder for „Hamagid“ og „Ibri“? (de to Hovedblade i det hebraiske Sprog). Palmerston læser ikke „Hamagid“, og Thiers læser ikke „Ibri“. Ja, naar jeg kunde skrive for „Ostdeutsche Post“, for Dr. Kuranda!“ Men dette hans Hjærtensønske skulde ikke gaa i Opfyldelse. Han lærte saa meget Højtysk, at han kunde læse og forstaa enhver Bog; men at skrive i det naaede han ikke, hvad enten det nu var, fordi han manglede Mod, eller han virkelig havde taget for sent fat til at kunne magte Vanskelighederne. Jo ældre han blev, desto mere pinte denne Længsel, der ikke skulde tilfredsstilles, hans Hjærte. „Hvad“ — spurgte han ofte dem, der besøgte ham, idet han vemodig saa’ op fra de sære Skrifttegn, — „hvad gjør jeg nu? Jeg <w>hvisker!</w> men gid jeg kunde <w>skrige</w>, at de Vældige paa denne Jord kunde høre mig og forbarmes over deres Brødre“ . . .
+    Nu er det længe siden denne hans Tørst pinte ham, og hans Sjæl er befriet for enhver Sorg og Smærte, ogsaa for den bitreste, som trykkede den: den nagende Erindring om hans myrdede Lykke. Thi Onkel Bernhard er død, det er allerede tolv Aar siden. Børnene græd meget, da han blev begravet; thi Børn ere egoistiske i deres Kjærlighed. Men de ældre Folk og hans Venner mente: „Døden havde Medlidenhed med ham! Nu sér han igjen Hustru og Børn, som han har længtes saa inderlig efter!“ Ogsaa Onkel Brunnstein talte saaledes, kun føjede han endnu til: Czaren i Petersborg kan glæde sig over, at Berisch Reinmann er død, før han har fortalt sin Historie i „Ostdeutsche Post“.
+    Onkel Brunnstein var en god og klog Mand; men jeg tror, at han, naar han udtalte sig saaledes, har tillagt denne Historie for stor Betydning. Jeg, som nu fortæller den, véd mig fri for det. Og hvad nu Czaren i Petersborg angaar, saa har han slet ikke Noget at gjøre med den. Men jeg tror, at det dog nok kan lønne Umagen at fortælle, hvorledes Berisch Reinmann blev det ulykkeligste Menneske paa Jorden.
+<w>Hvorledes?</w> I Grunden kun ved en Misforstaaelse. Men en Stat, i hvilken en saadan Misforstaaelse kan hændes! „Det er den værste Forbandelse ved slette Mennesker,“ siger et Visdomsord i Orienten, „at de ikke kunne blive gode, selv naar de ville det.“ Det er den Forbandelse, som klæber ved tyranniske Stater, at de ikke kunne være retfærdige, selv naar de ville være det, at de ogsaa maa sønderknuse dér, hvor de ville gjøre sig Umage for at give Oprejsning og bringe Lykke . . . .
+    Utallige have, ligesom jeg, hørt om denne Mands Historie. Selv om Sandheden ikke overhovedet evig og altid var den eneste Gudinde, som jeg tjener, saa vilde dog alene denne ydre Grund tvinge mig til ikke at føje Noget til, ikke at fortie Noget.
+    Berisch Reinmann var til i sit fyrretyvende Aar et lykkeligt Menneske. Skjønt Søn af fattige Forældre havde <pb n="188" facs="197.jpg"/>han ved egen Ihærdighed erhvervet sig betydelig Gods og Formue og et lykkeligt Hjem. Han var Kornhandler i en lille By i Russisk-Podolien, tæt ved den østrigske Grænse. Det er en Handel, hvortil der hører megen Klogskab og megen Lykke. Sæden bliver paa Grund af de derboende Landmænds uordentlige Forhold, der ikke tilsteder dem at vente, sædvanligvis allerede om Foraaret solgt til Kornhandleren, saa at det altsaa bliver ham, og ikke Landmanden, der kommer til at lide under Misvæxt, men som ganske vist ogsaa kommer til at nyde godt af et frugtbart Aars Velsignelser. Saaledes kan man, hvor forsigtig man end har været, blive fattig, men paa den anden Side ogsaa i Løbet af kort Tid komme i Besiddelse af Rigdom. Reinmann blev rig. Derhos havde han en elskelig Kone og to blomstrende Børn. Konen var sygelig, Ægteskabet havde i mange og lange Aar været barnløst, des ængsteligere bar Manden Omsorg for og fredede om den Velsignelse, der var bleven ham saa sent til Del, og som han næsten ikke mere havde haabet. Ogsaa i andre Henseender havde han al Grund til at være fornøjet med sin Skjæbne. Han nød en udmærket Agtelse blandt sine Medborgere og var sig bevidst at have fortjent den fuldt ud ved sin Velgjørenhed og Ærlighed. Med Øvrigheden stod han sig godt, fordi han tog Verden, som den var. Han vidste, at de to Vældige i den By, hvor han boede, Dommeren og Politimesteren, ikke vare berettigede til at fordre Gaver af ham, men naar de gjorde det, gav han dem den Tribut, som de ønskede, og som just ikke var lavt ansat. Han havde ingen Grund til at frygte dem; men han vidste, at de let kunde gjøre ham Livet surt, naar de vilde det. „Enhver gjør det“, sagde han, „og jeg vil ikke kunne forandre Rusland.“
+    Da døde den gamle Politimester, og en ny kom i hans Sted. Jeg vilde gjerne nævne hans Navn, men det er i Aarenes Løb gaaet mig af Glemme. Mennesket var et griskt Uhyre; den, der vilde bruge et mildere Udtryk, vilde lyve. Han havde tjent i Armeen, fra hvilken han var bleven afskediget paa Grund af sin Drukkenskab og for en smudsig, utugtig Histories Skyld. Men en af de mægtigste Embedsmænd i Gouvernementet Podolien var hans Fætter. Den, der har en saadan Fætter, behøver i Rusland ikke at gjøre sig Bekymringer; den infamt Afskedigede fik det omtalte Embede, der ogsaa kunde have ernæret ham hæderlig og rigelig. Til et udsvævende Liv, som han førte det, vare ganske vist de regelmæssige Indtægter ikke tilstrækkelige, og heller ikke hin ulovlige Tribut, som Folk uden nogen Indvending ydede ham, ligesom hans Formand. Han forhøjede Tributen; han lod sig betale for enhver Embedsforretning, hvortil han var forpligtet — Folk knurrede, men de gave efter.
+    Reinmann var den rigeste Jøde paa Stedet, han maatte derfor lide mere end de Andre; han maatte ikke blot ofre de største Summer, men ogsaa i Forhold til sin Formue større Summer end hans Trosfæller; men dog var han den Eneste, der ikke knurrede. „Jeg vil ikke kunne forandre Rusland“, gjentog han resigneret og betalte.
+    Men det var netop denne Resignation, der blev hans Ulykke. „Betaler denne Jøde“, tænkte Politimesteren, „tusend Rubler uden at fortrække en Mine, saa vil han hyle, naar jeg kræver to tusend; men han vil betale dem.“ Og efter dette Ræsonnement handlede denne ædle Mand ved den første den bedste Lejlighed, som han vidste at skaffe sig.
+    Men han tog fejl. Jøden hylede ikke. Men rigtignok sagde han efter at have talt Pengene op paa Bordet: „Herre, De ødelægger mig i Bund og Grund. Det er ingen Overdrivelse, — jeg kan paavise Dem det. Deres Højmodighed vil jeg ikke paakalde; men De skulde være klog! En klog Husholder slagter ikke den Ko, der giver ham Mælk!“
+    Politimesteren blev forlegen. Men saa redte han sig ud af det med en fin Spøg: „I er jo ikke nogen Ko, Berisch, men en Jøde, følgelig et Svin! He! he!“
+    Berisch fortrak ikke en Mine. Den, der er voxet op i Rusland eller Polen som Jøde, er vant til den Slags Spøg. „Læg Dem mine Ord paa Hjærte“, sagde han kun endnu til Afsked.
+<pb n="189" facs="198.jpg"/>    Og Politimesteren lagde sig virkelig disse Ord paa Hjærte — i fulde fire Uger. Efter den Tids Forløb sendte han Bud til Reinmann og lod ham anmode om et lille Laan.
+    „Hvor meget?“ spurgte Jøden Budet.
+    „Tusend Rubler!“
+    „Dem giver jeg ikke. Gaa!“
+    Budet, en ung, underordnet Embedsmand, stod stiv som en Støtte af Forbavselse. Saaledes havde endnu aldrig en Jøde vovet at tale til ham, naar han kom i den Vældiges Ærinde. „Er du forrykt?“ spurgte han.
+    „Gaa!“
+    Der var Noget i denne Stemme og i Udtrykket i Øjnene, som næsten gjorde et uhyggeligt Indtryk paa det unge Menneske. Han gik hurtigere, end han var kommen.
+    Politimesteren skummede af Raseri. En Time efter fik Reinmann en officiel Tilsigelse til at møde for Politiet.
+    Han indfandt sig ogsaa strax.
+    „Hvorfor vil du ikke laane mig de tusend Rubler?“ begyndte Politimesteren.
+    „Hvis dette Spørgsmaal rettes til mig officielt“, var Svaret, „ønsker jeg mit Svar tilføjet Protokollen.“
+    „Jeg skal ruinere dig!“
+    „Det har De allerede gjort til Halvten. Den anden Halvdel agter jeg at forsvare!“
+    „Forsvare? — <w>imod mig!</w> Ved du, hvem der er min Fætter?“
+    „Czaren er det ikke!“
+    Jøden blev dimitteret; Politimesteren kunde nemlig, hvor meget han end tænkte sig om, ikke komme efter, hvad det egentlig var, hvorfor han paa Embedsvegne havde givet Manden Tilsigelse.
+    Nogle Dage efter — det var hen imod Enden af Juni — vidste han det. En saa godt som glemt Forordning, der ikke var bleven anvendt i Mands Minde, forbyder Jøderne at holde kristne Tjenere og Daglejere. Og Reinmann sysselsatte hele Aaret igjennem henved halvtredsindstyve kristne Karle og Fragtmænd og i Høsten ofte et halvt Tusend Høstfolk.
+    Da Politimesteren gjorde ham bekjendt med Forbudet, blegnede han, men fattede sig hurtig.
+    „Jeg vil indanke Sagen for Gouvernementet“, erklærede han. „Baade for min Skyld og for mine Folks Skyld. Jeg bliver fuldstændig ruineret, men ogsaa de blive brødløse. Og de ere jo rettroende Kristne!“
+    Afgjørelsen kom allerede efter en Uges Forløb. Politimesteren havde handlet efter Loven; for ubeføjet Klagemaal blev der idømt Reinmann en Bøde.
+    Jøden var fortvivlet; men hans Trosfæller frelste ham af Nøden. De stode sig jo godt med Politimesteren, de turde holde kristne Arbejdere. Saaledes overtoge de da alle Reinmanns Rettigheder og Forpligtelser. Han led naturligvis ved denne Lejlighed et betydeligt Tab, men det Værste blev forebygget.
+    Til Høsten gik Alt rolig. Politimesteren syntes ikke mere at tænke paa den Mand, han havde svoret et dødeligt Had.
+</prose>
 </body>
 </text>
 

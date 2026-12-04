@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="muller" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Sigurd</firstname>
+    <lastname>Müller</lastname>
+    <fullname>Sigurd Hjorth Müller</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1844-12-21</date>
+      <place>Snedsted</place>
+    </born>
+    <dead>
+      <date>1918-12-02</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer ikke en sikker tilknytning til katalogets konkrete litterære periode-id'er."/>
+  <!-- Identitet/fødsel: https://runeberg.org/dbl/11/0612.html; fuldt navn og dødsdato: https://biografiskleksikon.lex.dk/Sigurd_Müller_-_forfatter/; dødssted: https://www.gravsted.dk/person.php?navn=sigurdmuller. Den konkrete Barbarone og Squadronaccio identificeres i https://danskforfatterleksikon.dk/1850bib/MSigurdMuller.htm. -->
+</person>

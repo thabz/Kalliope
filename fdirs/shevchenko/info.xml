@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="shevchenko" country="un" nationality="ua" lang="uk" type="poet">
+  <name>
+    <firstname>Taras</firstname>
+    <lastname>Shevchenko</lastname>
+    <fullname>Taras Sjevtjenko</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1814-03-09</date>
+    </born>
+    <dead>
+      <date>1861-03-10</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder i de undersøgte kilder."/>
+  <identifiers>
+    <wikidata>Q134958</wikidata>
+  </identifiers>
+  <!-- Kilde: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CH%5CShevchenkoTaras.htm (gregorianske livsdatoer og ukrainsk identitet). Se scratchmanifest for dokumenteret uafhængig kildekontrol. -->
+</person>

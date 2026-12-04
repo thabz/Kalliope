@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="skallagrimsson" country="is" lang="is" type="poet">
+  <name>
+    <firstname>Egil</firstname>
+    <lastname>Skallagrímsson</lastname>
+  </name>
+  <period>
+    <born>
+      <date>ca. 900</date>
+    </born>
+    <dead>
+      <date>ca. 983</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Den kontrollerede historiske kilde placerer forfatterskabet i den islandske skjaldedigtning; ingen tilknytning til katalogets konkrete periode-id'er er verificeret."/>
+  <!-- Navn og omtrentlige livsår: Salmonsens Konversationsleksikon,2.udgave,VI,1917,s.765–766, https://runeberg.org/salmonsen/2/6/0807.html og0808.html. -->
+</person>

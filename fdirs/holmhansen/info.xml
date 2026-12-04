@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="holmhansen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan</firstname>
+    <lastname>Holm Hansen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1841-04-24</date>
+      <place>Ribe</place>
+    </born>
+    <dead>
+      <date>1920-07-20</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Johan_Holm_Hansen</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://runeberg.org/dbl/7/0054.html; https://biografiskleksikon.lex.dk/Johan_Holm_Hansen -->
+  <!-- Digtet Møens Klint er signeret J. Holm Hansen i Ude og Hjemme, anden årgang, nr. 54, s. 13. -->
+</person>
