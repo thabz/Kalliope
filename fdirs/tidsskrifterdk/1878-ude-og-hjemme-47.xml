@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 47, 25. august 1878</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1878</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -28,9 +28,9 @@
 
   <notes>
     <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204508">nr. 46</a>. Næste afsnit: <a poem="petersencfv20261204599">nr. 48</a>.</note>
-    <note editorial="true">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
-  <source pages="441-445" facsimile-pages="459-463"><title>Ude og Hjemme. Nordisk illustreret Ugeblad</title><editor type="editor">F. Hendriksen</editor><translator id="petersencfv">Viggo Petersen</translator><volume>1. Aargang</volume><place>Kjøbenhavn</place><publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher><printer>J. Jørgensen &amp; Co.</printer><year>1877-1878</year></source>
+  <source pages="441-445" facsimile-pages="459-463"/>
   <keywords>stormhtw</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -84,9 +84,10 @@ Der er ofte en hel sælsom Modstrid i Menneskehjærtet. Junkeren maatte alt vide
   <firstline>Lykke i Elskov</firstline>
   <dates><published>1878-08-25</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af <xref type="translation" poem="anonym1800de2026120434"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af Viggo Petersen. -->
+    <note editorial="true" type="translation-source">Oversættelse af Anonym: <xref type="translation" poem="anonym1800de2026120434"/>, in: <i>Aquis Submersus. Novelle</i>, 1877, s. 73.</note>
   </notes>
-  <source pages="444" facsimile-pages="462"><title>Ude og Hjemme. Nordisk illustreret Ugeblad</title><editor type="editor">F. Hendriksen</editor><translator id="petersencfv">Viggo Petersen</translator><volume>1. Aargang</volume><place>Kjøbenhavn</place><publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher><printer>J. Jørgensen &amp; Co.</printer><year>1877-1878</year></source>
+  <source pages="444" facsimile-pages="462"/>
   <keywords>gnome</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -123,7 +124,7 @@ Lad Maleren her fortælle dig om din smukke Brud! Han kan hende udenad; der faar
   <subtitle><b>Chr. Richardt.</b></subtitle>
   <firstline>Den lille Dumrian, det stakkels Skind</firstline>
   <dates><published>1878-08-25</published></dates>
-  <source pages="445" facsimile-pages="463"></source>
+  <source pages="445" facsimile-pages="463"/>
   <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

@@ -23,13 +23,11 @@
 <text id="drachmann2026120480" author="drachmann">
 <head>
   <title>Foraar 1880</title>
+  <subtitle>Digt af Holger Drachmann.</subtitle>
   <firstline>Hvem nægter din Magt, stormægtigste Højhed?</firstline>
   <dates><published>1880-04-04</published></dates>
   <!-- Trykt byline: Digt af Holger Drachmann. -->
-  <source pages="273-274" facsimile-pages="287-288" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n286/mode/1up">
-    <author id="drachmann">Digt af Holger Drachmann</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="273-274" facsimile-pages="287-288" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n286/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -139,18 +137,17 @@ og Lyset er over os Alle hernede,
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 279. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Viola tricolor</title>
-  <subtitle>Novelle</subtitle>
+  <subtitle>Novelle af Theodor Storm. Oversat af Viggo Petersen. (Fortsat.)</subtitle>
   <dates><published>1880-04-04</published></dates>
   <notes>
+    <!-- Original og oversættelse sammenholdt: begyndelsen med husjomfruen, Nesis rose ved moderportrættet og samtalen mellem Rudolf og Ines. Bibliografi: https://de.wikisource.org/wiki/Viola_tricolor ; bind 35 kontrolleret i https://books.google.com/books?id=FikVAAAAYAAJ . -->
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Storm: <i>Viola tricolor</i>, in: <i>Westermanns Monatshefte</i>, bind 35, nr. 210, marts 1874, Braunschweig: Westermann, 1874, s. 561–576. <a href="https://commons.wikimedia.org/wiki/Category:Storm_Viola_tricolor">↬</a></note>
+    <!-- Trykt oversætterangivelse: Oversat af Viggo Petersen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="petersencfv20261204600"/>. Fortsættes i <xref poem="petersencfv20261204602"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="petersencfv20261204600">nr. 130</a>. Fortsættes i <a poem="petersencfv20261204602">nr. 132</a>.</note>
   </notes>
   <!-- Trykt byline: af Theodor Storm. Oversat af Viggo Petersen. -->
-  <source pages="277-281" facsimile-pages="291-295" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n290/mode/1up">
-    <author id="stormhtw">Theodor Storm</author>
-    <translator id="petersencfv">Viggo Petersen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="277-281" facsimile-pages="291-295" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n290/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -236,68 +233,6 @@ Da Rudolf havde forladt hende, gik hun ud i den store Have. Idet hun traadte der
     „Nu, Ines, vil du ikke tage imod, hvad jeg har givet dig?“
     Hun rystede paa Hovedet. „Endnu ikke, Rudolf, jeg kan ikke endnu; senere — senere; da vil vi gaa derind sammen.“ Og idet hendes skjønne mørke Øjne saa’ bedende op til ham, lagde hun stille Nøglen paa Bordet.
 </prose>
-</body>
-</text>
-
-<text id="heibergjl2026120408" author="heibergjl" lang="da">
-<head>
-  <firstline>Den Gud, du søger, er din egen Gud</firstline>
-  <dates><published>1880-04-04</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="277" facsimile-pages="291" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n290/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Den Gud, du søger, er din egen Gud;
-hvad vil du mere?
-Han træder ikke som en Gjenstand ud
-blandt andre, flere.
-Du føler ham, hver Gang dit Hjærte banker
-af hellig Lyst;
-du hører ham i dine bedste Tanker
-som evig Røst.
-Idet du søger, du ham alt har fundet,
-idet du spørger, er alt Svaret vundet. —
-</poetry>
-</body>
-</text>
-
-<text id="horats2026120401" author="horats" lang="la">
-<head>
-  <firstline>Si fractus illabatur orbis, impavidum ferient ruinæ</firstline>
-  <dates><published>1880-04-04</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="274" facsimile-pages="288" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n287/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Si fractus illabatur orbis, impavidum ferient ruinæ
-</poetry>
-</body>
-</text>
-
-<text id="moliere2026120401" author="moliere" lang="fr">
-<head>
-  <firstline>et je hais tous les hommes</firstline>
-  <dates><published>1880-04-04</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="281" facsimile-pages="295" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n294/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-                    <b>et je hais tous les hommes:</b>
-<b>Les uns, parcequ’ils sont méchants et malfaisants</b>
-<b>Et les autres, pour être aux méchants complaisants.</b>
-</poetry>
 </body>
 </text>
 

@@ -136,7 +136,8 @@ Understøttede felter:
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.
 - `<sortname>`: eksplicit sorteringsnavn.
-- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data.
+- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data; alle navne vises
+  kommasepareret på biografisiden og i API-feltet `name.pseudonym`.
 - `<christened>`: døbenavn/fødenavn.
 - `<realname>`: egentligt navn bag pseudonym.
 

@@ -23,18 +23,17 @@
 <text id="petersencfv20261204603" author="petersencfv">
 <head>
   <title>Viola tricolor</title>
-  <subtitle>Novelle</subtitle>
+  <subtitle>Novelle af Theodor Storm. Oversat af Viggo Petersen. (Sluttet.)</subtitle>
   <dates><published>1880-04-18</published></dates>
   <notes>
+    <!-- Original og oversættelse sammenholdt: begyndelsen med husjomfruen, Nesis rose ved moderportrættet og samtalen mellem Rudolf og Ines. Bibliografi: https://de.wikisource.org/wiki/Viola_tricolor ; bind 35 kontrolleret i https://books.google.com/books?id=FikVAAAAYAAJ . -->
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Storm: <i>Viola tricolor</i>, in: <i>Westermanns Monatshefte</i>, bind 35, nr. 210, marts 1874, Braunschweig: Westermann, 1874, s. 561–576. <a href="https://commons.wikimedia.org/wiki/Category:Storm_Viola_tricolor">↬</a></note>
+    <!-- Trykt oversætterangivelse: Oversat af Viggo Petersen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="petersencfv20261204602"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="petersencfv20261204602">nr. 132</a>.</note>
   </notes>
   <!-- Trykt byline: af Theodor Storm. Oversat af Viggo Petersen. -->
-  <source pages="303-304" facsimile-pages="317-318" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n316/mode/1up">
-    <author id="stormhtw">Theodor Storm</author>
-    <translator id="petersencfv">Viggo Petersen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="303-304" facsimile-pages="317-318" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n316/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -118,55 +117,6 @@
     „At <w>leve</w>, Ines; leve saa skjønt og saa længe, som vi formaa!“ —
     Da hørte de Barnestemmer fra Porten af, svage Lyd, der endnu ikke vare Ord, men dog gik til Hjærtet, og et højt „hyp, hyp!“ af Nesi's kraftige Røst. Og, med den tro Nero som Forspand, under det gamle Tyendes Varetægt, holdt Husets lyse Fremtid sit Indtog i Fortidens Have.
 </prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204737" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Intet er saa frydeligt, som naar vi Sæden vel har lagt</firstline>
-  <dates><published>1880-04-18</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="299" facsimile-pages="313" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n312/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Intet er saa frydeligt, som naar vi Sæden vel har lagt,
-og naar Gud den giver Væde, og en Nabo taler saa:
-Hør, hvad skal vi nu bestille? Sig mig det, Komarchides!
-Jeg har rigtig Lyst at drikke, da nu Gud gjør Alt saa vel.
-Hejda, Mo’er, hør, sæt paa Ilden nu tre Potter Bønner strax!
-bland saa Hvedemel deri, og søg de bedste Figen ud!
-Lad saa Syra kalde Manes ind fra Marken, hvor han er,
-thi det plat umuligt er at stævne Ranker nu idag
-eller hyppe dem, da Jorden jo er ganske vaad endnu.
-Lad et Bud saa hente mig en Drossel og to Siskener;
-Raamælk har jeg i mit Hus og fire Stykker Haresteg,
-hvis nu ellers ikke Katten har dem stjaalet bort i Nat;
-Noget støjed, hvad var det, i Huset og rumstered slemt.
-Bring nu, Dreng, tre Stykker Kjød til os, og bring til Fader ét!
-Skaf dig hos Æschinades en Myrtekrans med fine Bær,
-og indbyd paa samme Vej tillige hid Charinades,
-                om med os han her vil drikke,
-                da nu Himlen skjænker Sæden
-                frodig og velsignet Væxt!
-</poetry>
-
-<poetry>
-Naar Cicaden da
-kvæder sin søde Sang,
-skuer med Fryd jeg hen
-over de lemniske Rankers Flor,
-om de nu vil modnes snart,
-tidlig er jo denne Væxt.
-Ogsaa sér jeg sjæleglad,
-Figenfrugten svulmer alt,
-og naar saa den moden er,
-smager jeg og spiser den,
-raaber glad: „O hulde Sommer! — —<footnote>Dorphs Oversættelse V. 1148–1177.</footnote>
-</poetry>
 </body>
 </text>
 

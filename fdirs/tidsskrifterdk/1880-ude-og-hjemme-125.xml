@@ -23,12 +23,10 @@
 <text id="kielland2026120402" author="kielland" ignore-tests="smaa">
 <head>
   <title>En god Samvittighed</title>
+  <subtitle>Af Alexander L. Kielland.</subtitle>
   <dates><published>1880-02-22</published></dates>
   <!-- Trykt byline: Af Alexander L. Kielland. -->
-  <source pages="213-216" facsimile-pages="223-226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n222/mode/1up">
-    <author id="kielland">Alexander L. Kielland</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="213-216" facsimile-pages="223-226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n222/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -145,19 +143,16 @@
 
 <text id="preetzmann2026120402" author="preetzmann">
 <head>
-  <suptitle>To Digte af Robert Burns.</suptitle>
+  <suptitle><line>To Digte af Robert Burns.</line><line>Oversatte af Caralis.</line></suptitle>
   <title>Saa falsk som smuk</title>
   <firstline>Ak! ømt og længe holdt jeg ved</firstline>
   <dates><published>1880-02-22</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Robert Burns’ <xref type="translation" poem="burns2026120401"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af Caralis. -->
+    <note editorial="true" type="translation-source">Oversættelse af Robert Burns: <xref type="translation" poem="burns2026120401"/>, in: <i>The Scotish Musical Museum</i>, bind 4, 1839, s. 411.</note>
   </notes>
   <!-- Trykt byline: Oversatte af Caralis. -->
-  <source pages="216" facsimile-pages="226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up">
-    <author id="burns">Robert Burns</author>
-    <translator id="preetzmann">Caralis</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="216" facsimile-pages="226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -185,19 +180,16 @@ vel var det, at du ej fik mer —
 
 <text id="preetzmann2026120401" author="preetzmann">
 <head>
-  <suptitle>To Digte af Robert Burns.</suptitle>
+  <suptitle><line>To Digte af Robert Burns.</line><line>Oversatte af Caralis.</line></suptitle>
   <title>Hvem pusler ved min Kammerdør?</title>
   <firstline>Hvem pusler ved min Kammerdør?</firstline>
   <dates><published>1880-02-22</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Robert Burns’ <xref type="translation" poem="burns2001052503"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af Caralis. -->
+    <note editorial="true" type="translation-source">Oversættelse af Robert Burns: <xref type="translation" poem="burns2001052503"/>, in: <i>The Scots Musical Museum, bind 4</i>, 1792.</note>
   </notes>
   <!-- Trykt byline: Oversatte af Caralis. -->
-  <source pages="216" facsimile-pages="226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up">
-    <author id="burns">Robert Burns</author>
-    <translator id="preetzmann">Caralis</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="216" facsimile-pages="226" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -240,14 +232,13 @@ Betro det aldrig til en Sjæl!
   <indextitle>Paillette</indextitle>
   <dates><published>1880-02-22</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Hans Hopfen: <i><span lang="de">Flinserls Glück und Ende</span></i> in: <i>Die Geschichten des Majors</i>, 1879.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204654"/>.</note>
+    <note editorial="true">Fortsættes i <a poem="anonym1800dk20261204654">nr. 126</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0080/sknr80772.htm -->
   <!-- Trykt byline: Fortælling af Hans Hopfen. -->
-  <source pages="216-221" facsimile-pages="226-231" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up">
-    <author id="hopfen">Hans Hopfen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="216-221" facsimile-pages="226-231" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n225/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -312,23 +303,6 @@ Betro det aldrig til en Sjæl!
     Naa, naa! tænkte Caspar, det lader du nok være! men han tog sig vel i Agt for at tænke højt. Og da han maatte træde af, bar han Paillette hen bag Linjen. Saaledes kom den i Bagagevognen. Og dér blev den.
     Og derfor har den ikke været med i Slaget ved Wörth og ikke sét Myrderiet ved Bazeilles.
     Hvor meget Forfærdeligt oplever Mennesket ikke og gjemmer det i sit stille Sind og tænker siden ikke videre derpaa, hvis ikke en pludselig Erindring maner gamle Dage frem. Første Akt af den mindeværdige Krig var forbi. Kejserdømmets Hære var ødelagte, Napoleon fanget, den første, ganske vist skuffende Anelse om en nær forestaaende Fred gik i Ønskets lokkende Skikkelse igjennem vore Sjæle, der mod vor Vilje vare blevne raaere.
-</prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204727" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Men Gud ske Lov i vor Herres Stad for evig samles de Hjærtenskjære</firstline>
-  <dates><published>1880-02-22</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="221-222" facsimile-pages="231-232" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n230/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-Men Gud ske Lov i vor Herres Stad for evig<pb n="222" facs="231.jpg"/> samles de Hjærtenskjære.
 </prose>
 </body>
 </text>

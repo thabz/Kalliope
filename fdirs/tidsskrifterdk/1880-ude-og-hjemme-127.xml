@@ -24,18 +24,17 @@
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 239. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>„Paillette“</title>
-  <subtitle>Fortælling af Hans Hopfen.</subtitle>
+  <subtitle>Fortælling af Hans Hopfen. (Fortsat.)</subtitle>
   <indextitle>Paillette</indextitle>
   <dates><published>1880-03-07</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Hans Hopfen: <i><span lang="de">Flinserls Glück und Ende</span></i> in: <i>Die Geschichten des Majors</i>, 1879.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204654"/>. Fortsættes i <xref poem="anonym1800dk20261204656"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204654">nr. 126</a>. Fortsættes i <a poem="anonym1800dk20261204656">nr. 128</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0080/sknr80772.htm -->
   <!-- Trykt byline: Fortælling af Hans Hopfen. (Fortsat). -->
-  <source pages="236-240" facsimile-pages="246-250" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n245/mode/1up">
-    <author id="hopfen">Hans Hopfen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="236-240" facsimile-pages="246-250" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n245/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -145,77 +144,6 @@ pudset op saa højt deroppe!?“
     Jeg trykkede hendes Haand, og da hun ikke vægrede sig derved, sagde jeg, at jeg imidlertid glædede mig ved at leve. Og til Bevis herpaa kyssede jeg hende paa Haanden og saa et Par Gange til, indtil hun pludselig trak den tilbage.
     „Har De ikke en Brud i Deres Hjem?“ spurgte hun. Og da jeg overensstemmende med Sandheden benægtede dette, blev hun purpurrød, hendes Læber bævede, og hun løb med glødende Kinder ud af Stuen.
 </prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204733" author="anonym1800dk" lang="da">
-<head>
-  <title>En Sneppejæger</title>
-  <firstline>I Luften sés en Sneppe</firstline>
-  <dates><published>1880-03-07</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="239" facsimile-pages="249" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n248/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-I Luften sés en Sneppe;
-i Tasken kommer den vel neppe.
-<nonum><right>(Frit efter Chr. Richardt.)</right></nonum>
-</poetry>
-</body>
-</text>
-
-<text id="mueller2026120403" author="mueller" lang="da">
-<head>
-  <firstline>Det var en Drøm, men dog det Sandhed var</firstline>
-  <dates><published>1880-03-07</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="233" facsimile-pages="243" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n242/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Det var en Drøm<footnote>I det Foregaaende er skildret, hvorledes den fraværende Alma viser sig for Adam Homo i Drømme.</footnote>, men dog det Sandhed var.
-Og her det Spørgsmaal af sig selv paatrænger,
-hvordan det egentlig vel sammenhænger
-med, hvad der Navn af Drøm og Sandhed har.
-Om Drømme spørger ingen klog Mand længer,
-ham i Beslag det Virkelige ta’er;
-men hvad vil Drøm, og hvad det Virkelige,
-der gribes kan med Hænder, da vel sige?
-
-O Barndomsdrøm, knap kjendt, før alt forsvunden,
-o, fagre Ungdomsdrøm, saa snart forbi,
-o, Kjærlighedens Drøm, hvoraf oprunden
-er Livets hele Lyst og Poesi;
-o, Haabets Drøm, til Net om Sjælen spunden,
-hvoraf den aldrig ganske løses fri;
-o Lykkens, Ærens, Friheds gyldne Drømme!
-Hvo gad ej helt Jert Tryllebæger tømme?
-
-Dets Duft som Livets Drøm os bliver sendt,
-Sandheds Kilder i dets Bund udstrømme,
-saa den, der ej til Bunds har lært at drømme,
-har aldrig Livet i dets Sandhed kjendt.
-Paa Overfladen hen de Sjæle svømme,
-som mod det Virkelige sig har vendt;
-de drømme vel, naar de vil tale redelig —
-Forskjellen er, at Drømmen den er kjedelig.
-
-Thi drømme maa vi Alle. Vor Natur,
-endskjønt dens Trang er Sandhed, dog ej taaler
-den fulde Glans af Lysets stærke Straaler,
-af Sandheds-Solens Flamme ren og pur.
-Thi laaner Sandhed Drømmenes Figur,
-og, mens et farvet Lys den os tilmaaler,
-den stiller Sjælens Trang fra Døgn til Døgn;
-men hvad der kun er virkeligt, er Løgn.
-</poetry>
 </body>
 </text>
 

@@ -23,18 +23,17 @@
 <text id="petersencfv20261204600" author="petersencfv">
 <head>
   <title>Viola tricolor</title>
-  <subtitle>Novelle</subtitle>
+  <subtitle>Novelle af Theodor Storm. Oversat af Viggo Petersen.</subtitle>
   <dates><published>1880-03-28</published></dates>
   <notes>
+    <!-- Original og oversættelse sammenholdt: begyndelsen med husjomfruen, Nesis rose ved moderportrættet og samtalen mellem Rudolf og Ines. Bibliografi: https://de.wikisource.org/wiki/Viola_tricolor ; bind 35 kontrolleret i https://books.google.com/books?id=FikVAAAAYAAJ . -->
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Storm: <i>Viola tricolor</i>, in: <i>Westermanns Monatshefte</i>, bind 35, nr. 210, marts 1874, Braunschweig: Westermann, 1874, s. 561–576. <a href="https://commons.wikimedia.org/wiki/Category:Storm_Viola_tricolor">↬</a></note>
+    <!-- Trykt oversætterangivelse: Oversat af Viggo Petersen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <xref poem="petersencfv20261204601"/>.</note>
+    <note editorial="true">Fortsættes i <a poem="petersencfv20261204601">nr. 131</a>.</note>
   </notes>
   <!-- Trykt byline: af Theodor Storm. Oversat af Viggo Petersen. -->
-  <source pages="265-267" facsimile-pages="275-277" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n274/mode/1up">
-    <author id="stormhtw">Theodor Storm</author>
-    <translator id="petersencfv">Viggo Petersen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="265-267" facsimile-pages="275-277" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n274/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -187,7 +186,7 @@ de andre er Bjørneunger.
 </body>
 </text>
 
-<text id="anonym1800dk2026120501" author="anonym1800dk">
+<text id="boysen2026120513" author="boysen" aliases="anonym1800dk2026120501">
 <head>
   <suptitle>
     <line>Digte af Bret Harte.</line>
@@ -198,14 +197,11 @@ de andre er Bjørneunger.
   <firstline>Karakteristisk? Mener De, at</firstline>
   <dates><published>1880-03-28</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Bret Hartes <xref type="translation" poem="harte2026120403"/>.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Bret Harte: <xref type="translation" poem="harte2026120403"/>, in: <i>The Poetical Works of Bret Harte</i>, 1896, s. 141–143 (senere tekstudgave).</note>
   </notes>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Oversatte af A. Boysen. -->
-  <source pages="270" facsimile-pages="284" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n283/mode/1up">
-    <author>Bret Harte</author>
-    <translator>A. Boysen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="270" facsimile-pages="284" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n283/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -294,7 +290,7 @@ Se, Hjærtet — sér De — det er karakteristisk.
 </body>
 </text>
 
-<text id="anonym1800dk20261204606" author="anonym1800dk">
+<text id="boysen2026120512" author="boysen" aliases="anonym1800dk20261204606">
 <head>
   <suptitle>
     <line>Digte af Bret Harte.</line>
@@ -305,14 +301,11 @@ Se, Hjærtet — sér De — det er karakteristisk.
   <firstline>Se Dem om. Her er Stedet. De hessiske laa</firstline>
   <dates><published>1880-03-28</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Bret Hartes <xref type="translation" poem="harte2026120402"/>.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Bret Harte: <xref type="translation" poem="harte2026120402"/>, in: <i>The Poetical Works of Bret Harte</i>, 1896, s. 43–44 (senere tekstudgave).</note>
   </notes>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Oversatte af A. Boysen. -->
-  <source pages="270-271" facsimile-pages="284-285" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n283/mode/1up">
-    <author>Bret Harte</author>
-    <translator>A. Boysen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="270-271" facsimile-pages="284-285" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n283/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

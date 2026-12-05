@@ -20,19 +20,19 @@
   </proofreadings>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204665" author="anonym1800dk">
+<text id="markman2026120503" author="markman" aliases="anonym1800dk20261204665">
 <head>
   <title>To Fodgængere mødes</title>
+  <subtitle>Af C. M. Havn. (Sluttet.)</subtitle>
   <dates><published>1880-06-06</published></dates>
   <notes>
+    <!-- Tilskrivning: https://danskforfatterleksikon.dk/1850bib/MCarlMarkman.htm#titelnr163721 . -->
+    <note editorial="true">Trykt under Carl Markmans pseudonym C. M. Havn. Fortællingen udkom i tre afsnit i <i>Ude og Hjemme</i>, nr. 138–140, 23. maj–6. juni 1880.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204664"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="markman2026120502">nr. 139</a>.</note>
   </notes>
   <!-- Trykt byline: Af C. M. Havn. -->
-  <source pages="362-365" facsimile-pages="376-379" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n375/mode/1up">
-    <author>C. M. Havn.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="362-365" facsimile-pages="376-379" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n375/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -177,16 +177,14 @@
 <text id="hansena2026120401" author="hansena" variant="hansena2019091218">
 <head>
   <title>Visne Blade</title>
+  <subtitle>Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen.</subtitle>
   <dates><published>1880-06-06</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Matthew Arnolds <xref type="translation" poem="arnold2019091207"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
+    <note editorial="true" type="translation-source">Oversættelse af Matthew Arnold: <xref type="translation" poem="arnold2019091207"/>, in: <i>Poems. Second Series</i>, 1855.</note>
   </notes>
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -195,12 +193,9 @@
   <title><num>I.</num>Floden</title>
   <firstline>Tyst Baaden gaar langs stille Strømme</firstline>
   <dates><published>1880-06-06</published></dates>
+  <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -238,12 +233,9 @@ død for hvert Haab om Fremtidstrøst.
   <title><num>II.</num>For sent</title>
   <firstline>Hver maa sin strænge Bane gaa</firstline>
   <dates><published>1880-06-06</published></dates>
+  <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -266,12 +258,9 @@ naar de for sent hinanden sér:
   <title><num>III.</num>Adskillelse</title>
   <firstline>Stands! — thi til mig kun forgjæves du taler</firstline>
   <dates><published>1880-06-06</published></dates>
+  <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -304,12 +293,9 @@ med de graa Øjne, det nødbrune Haar?“
   <title><num>IV.</num>Paa Rhinen</title>
   <firstline>Forgjæves søger Glemsel jeg</firstline>
   <dates><published>1880-06-06</published></dates>
+  <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -352,12 +338,9 @@ dybt kvæger Freden dem.
   <title><num>V.</num>Længsel</title>
   <firstline>O kom til mig i Drømme, — saa</firstline>
   <dates><published>1880-06-06</published></dates>
+  <!-- Trykt oversætterangivelse: Oversat af Ad. Hansen. -->
   <!-- Trykt byline: Af Matthew Arnold. Oversat fra Engelsk af Ad. Hansen. -->
-  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up">
-    <author id="arnold">Matthew Arnold</author>
-    <translator id="hansena">Ad. Hansen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="368" facsimile-pages="382" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n381/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -385,72 +368,6 @@ for Længslen, jeg om Dagen led.
 </body>
 </text>
 
-</body>
-</text>
-
-<text id="fibiger2026120502" author="fibiger" lang="da">
-<head>
-  <firstline>Fast sidder du saa dér og byder</firstline>
-  <dates><published>1880-06-06</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Graabroderen«. Diodoros er Johannes Fibigers pseudonym. <a href="https://biografiskleksikon.lex.dk/Johannes_Fibiger_-_præst">↬</a></note>
-  </notes>
-  <source pages="369" facsimile-pages="383" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n382/mode/1up"><author id="fibiger">Diodoros</author><title>Ude og Hjemme</title></source>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-— Fast sidder du saa dér og byder
-din Tro og altid Tro og intet Andet —
-Hvor er dit Hjærte? Det blev forbandet,
-for det var stridigt, haardt og koldt.
-</poetry>
-</body>
-</text>
-
-<text id="fibiger2026120503" author="fibiger" lang="da">
-<head>
-  <firstline>Jeg tror, Gud gav os Klosterfolk en Naade</firstline>
-  <dates><published>1880-06-06</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Graabroderen«. Diodoros er Johannes Fibigers pseudonym. <a href="https://biografiskleksikon.lex.dk/Johannes_Fibiger_-_præst">↬</a></note>
-  </notes>
-  <source pages="369" facsimile-pages="383" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n382/mode/1up"><author id="fibiger">Diodoros</author><title>Ude og Hjemme</title></source>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Jeg tror, Gud gav os Klosterfolk en Naade,
-der faldt paa Ordets Sæd som Vaarens Regn.
-I hugged Skoven om, en træløs Egn
-faar liden Regn, det vil ej Høsten baade.“
-„Du er en Tvivler, tro paa Herrens Aand.“
-„Jeg tvivler paa, at Troen er en Haand,
-skjønt gamle Peder Ploug<footnote>En Læge. Se 11te Sang.</footnote> beviser bedre
-end eders Viser, hvad det er sin Tro at hædre.
-Jeg tror for vist, dens Haand er Kjærlighed,
-blæs den ej bort, da visner Havens Bed.
-</poetry>
-</body>
-</text>
-
-<text id="fibiger2026120504" author="fibiger" lang="da">
-<head>
-  <firstline>og da hans røde Aasyn raktes frem</firstline>
-  <dates><published>1880-06-06</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Graabroderen«. Diodoros er Johannes Fibigers pseudonym. <a href="https://biografiskleksikon.lex.dk/Johannes_Fibiger_-_præst">↬</a></note>
-  </notes>
-  <source pages="369" facsimile-pages="383" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n382/mode/1up"><author id="fibiger">Diodoros</author><title>Ude og Hjemme</title></source>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-og da hans røde Aasyn raktes frem
-igjennem blaagrønt Bladegjem,
-som paa et Billed af Guds Have
-man Æblet sér i Livets Træ
-</poetry>
 </body>
 </text>
 

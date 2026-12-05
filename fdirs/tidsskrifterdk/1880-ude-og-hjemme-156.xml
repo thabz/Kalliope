@@ -23,13 +23,15 @@
 <text id="michelsenca2026120406" author="michelsenca">
 <head>
   <title>En urimelig Forelskelse</title>
+  <subtitle>Af Émile Taboureux. Oversat af C. Michelsen.</subtitle>
   <dates><published>1880-09-26</published></dates>
+  <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-3/page/n530/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse af en fortælling af Émile Taboureux.</note>
+  </notes>
+  <!-- Trykt oversætterangivelse: Oversat af C. Michelsen. -->
   <!-- Trykt byline: Af Émile Taboureux. Oversat af C. Michelsen. -->
-  <source pages="513-515" facsimile-pages="531-533" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n530/mode/1up">
-    <author>Émile Taboureux</author>
-    <translator id="michelsenca">C. Michelsen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="513-515" facsimile-pages="531-533" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n530/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -83,11 +85,13 @@ I et af vore Provinsblade læstes forleden Dag med en vis Deltagelse Efterretnin
   <subtitle>Russisk Folkevise.</subtitle>
   <firstline>Ak, min Stjerne Du, Du min Stjerne klar</firstline>
   <dates><published>1880-09-26</published></dates>
+  <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-3/page/n535/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse af en russisk folkevise.</note>
+  </notes>
+  <!-- Trykt oversætterangivelse: Oversat af Thor Lange. -->
   <!-- Trykt byline: Oversat af Thor Lange. -->
-  <source pages="518" facsimile-pages="536" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n535/mode/1up">
-    <translator id="lange">Thor Lange</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="518" facsimile-pages="536" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n535/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -120,41 +124,6 @@ Slaa Du ned paa Jord, knus min Svigermor!
 
 <nonum><right><b>Oversat af Thor Lange.</b></right></nonum>
 </poetry>
-</body>
-</text>
-
-<text id="schiller2026120405" author="schiller" lang="de">
-<head>
-  <firstline>Der Menschheit Würde ist in eure Hand gegeben</firstline>
-  <dates><published>1880-09-26</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="520" facsimile-pages="538" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n537/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Der Menschheit Würde ist in eure Hand gegeben;
-bewahret sie!
-</poetry>
-</body>
-</text>
-
-<text id="daponte2026120401" author="daponte" lang="it">
-<head>
-  <firstline>Ma Signor Cavaliere, è ver quel ch’ella dice?</firstline>
-  <dates><published>1880-09-26</published></dates>
-  <notes>
-    <note editorial="true">Uddrag af »Don Juan«.</note>
-  </notes>
-  <source pages="519" facsimile-pages="537" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n536/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-<i>Ma Signor Cavaliere, è ver quel ch’ella dice?</i>
-</prose>
 </body>
 </text>
 

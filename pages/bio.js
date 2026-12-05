@@ -67,6 +67,8 @@ export const PersonMeta = ({ poet, lang }) => {
     return null;
   }
   const name = <PoetName poet={poet} />;
+  const pseudonymCount = poet.name.pseudonym?.split(',')
+    .filter(name => name.trim().length > 0).length ?? 0;
 
   // Age when dead
   let age = formattedAge(poet.period, lang);
@@ -99,7 +101,7 @@ export const PersonMeta = ({ poet, lang }) => {
       <PersonMetaLine value={christened} label={_('Døbenavn', lang)} />
       <PersonMetaLine
         value={poet.name.pseudonym}
-        label={_('Pseudonym', lang)}
+        label={_(pseudonymCount > 1 ? 'Pseudonymer' : 'Pseudonym', lang)}
       />
       <PersonMetaLine value={born} label={_('Født', lang)} />
       <PersonMetaLine value={baptized} label={_('Døbt', lang)} />

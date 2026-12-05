@@ -19,6 +19,7 @@ import {
   safeGetText,
   safeGetAttr,
   getChildByTagName,
+  getChildrenByTagName,
   getElementsByTagName,
 } from './xml.js';
 import { hasExternalIdentifiers } from './external-identifiers.js';
@@ -203,7 +204,10 @@ const build_poets_first_pass = async collected => {
     const firstname = safeGetText(nameE, 'firstname');
     const lastname = safeGetText(nameE, 'lastname');
     const fullname = safeGetText(nameE, 'fullname');
-    const pseudonym = safeGetText(nameE, 'pseudonym');
+    const pseudonyms = getChildrenByTagName(nameE, 'pseudonym')
+      .map(element => element.textContent.trim())
+      .filter(name => name.length > 0);
+    const pseudonym = pseudonyms.length > 0 ? pseudonyms.join(', ') : null;
     const christened = safeGetText(nameE, 'christened');
     const realname = safeGetText(nameE, 'realname');
     const sortname = safeGetText(nameE, 'sortname');
@@ -301,7 +305,11 @@ const build_poets_first_pass = async collected => {
 
 const build_poets_json = collected => {
   const poetMetadataDirty = new Set(collected.changedWorkPoetIds ?? []);
+  const parserModified = isFileModified('tools/build-static/poets.js');
   collected.poets.forEach((poet, id) => {
+    if (parserModified === true) {
+      poetMetadataDirty.add(id);
+    }
     const mentions = collected.person_or_keyword_refs.get(id);
     const has_mentions =
       (mentions != null &&

@@ -27,7 +27,7 @@
   <subtitle>Til H. V. Kaalund.</subtitle>
   <firstline>Hver Gang din Stemme løfter sig til Sang</firstline>
   <dates><published>1880-01-18</published></dates>
-  <source pages="165–166" facsimile-pages="175-176" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n174/mode/1up"></source>
+  <source pages="165–166" facsimile-pages="175-176" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n174/mode/1up"/>
   <keywords>kaalund</keywords>
   <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
@@ -190,17 +190,16 @@ og gribe kjærligt begge dine Hænder.
 <text id="anonym1800dk20261204651" author="anonym1800dk">
 <head>
   <title>Den hellige Giovanni</title>
-  <subtitle>Italiensk Novelle</subtitle>
+  <subtitle>Italiensk Novelle af <b>Heinrich Homberger.</b></subtitle>
   <dates><published>1880-01-18</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Heinrich Homberger: <i><span lang="de">Der heilige Giovanni</span></i> in: <i>Italienische Novellen</i>, 1880.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204652"/>.</note>
+    <note editorial="true">Fortsættes i <a poem="anonym1800dk20261204652">nr. 121</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u1656.htm -->
   <!-- Trykt byline: af Heinrich Homberger. -->
-  <source pages="166-169" facsimile-pages="176-179" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n175/mode/1up">
-    <author>Heinrich Homberger</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="166-169" facsimile-pages="176-179" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n175/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

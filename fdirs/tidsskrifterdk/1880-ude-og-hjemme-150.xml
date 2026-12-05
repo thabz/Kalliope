@@ -24,13 +24,15 @@
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 463. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Prometheus</title>
+  <subtitle>Af Lukianos fra Samosata (c. 120—200 eft. Kr.), oversat af M. C. Gertz.</subtitle>
   <dates><published>1880-08-15</published></dates>
+  <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-3/page/n477/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse af Lukianos fra Samosata: <i>Prometheus</i>.</note>
+  </notes>
+  <!-- Trykt oversætterangivelse: Oversat af M. C. Gertz. -->
   <!-- Trykt byline: Af Lukianos fra Samosata (c. 120—200 eft. Kr.), oversat af M. C. Gertz. -->
-  <source pages="460-464" facsimile-pages="478-482" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n477/mode/1up">
-    <author>Lukianos fra Samosata</author>
-    <translator id="gertz">M. C. Gertz</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="460-464" facsimile-pages="478-482" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n477/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -80,17 +82,16 @@ Thi ogsaa dette maa jeg sige: havde jeg skabt dette Væsen til en Ejendom for mi
 <text id="anonym1800dk20261204668" author="anonym1800dk" ignore-tests="space-before-comma-with-markup">
 <head>
   <title>Trille’s Boldt</title>
-  <subtitle>Novelle af Hans Hopfen.</subtitle>
+  <subtitle>Novelle af Hans Hopfen. (Fortsat.)</subtitle>
   <dates><published>1880-08-15</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Hans Hopfen: <i><span lang="de">Trudel’s Ball</span></i> in: <i>Kleine Leute</i>, 1880.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204667"/>. Fortsættes i <xref poem="anonym1800dk20261204669"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204667">nr. 149</a>. Fortsættes i <a poem="anonym1800dk20261204669">nr. 151</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0093/sknr93240.htm -->
   <!-- Trykt byline: Novelle af Hans Hopfen. -->
-  <source pages="464-467" facsimile-pages="482-485" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n481/mode/1up">
-    <author id="hopfen">Hans Hopfen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="464-467" facsimile-pages="482-485" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n481/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->

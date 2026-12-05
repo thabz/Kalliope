@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 10, 9. december 1877</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1877</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -20,7 +20,7 @@
   <errata status="reviewed" pages="418" facsimile-pages="436"/>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204529" author="anonym1800dk" lang="da">
+<text id="christensen2026120504" author="christensen" aliases="anonym1800dk20261204529" lang="da">
 <head>
   <title>Opstanden i Wolowce</title>
   <subtitle>
@@ -30,11 +30,14 @@
   <dates><published>1877-12-09</published></dates>
 
   <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk20261204515">nr. 9</a>. Næste afsnit: <a poem="anonym1800dk20261204528">nr. 11</a>.</note>
-    <note editorial="true">Oversættelsen er signeret „F. Christensen.“.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
+    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="christensen2026120503">nr. 9</a>. Næste afsnit: <a poem="christensen2026120505">nr. 11</a>.</note>
+    <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
-  <source pages="91-95" facsimile-pages="97-101"><title>Ude og Hjemme</title><translator id="anonym1800dk">F. Christensen.</translator></source>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
+  <source pages="91-95" facsimile-pages="97-101"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
 <body>
 <prose>
@@ -79,7 +82,7 @@
     <note editorial="true">Philippus identificeres som Andreas Julius Nielsen i <i>Studenterne fra 1884. Tillæg til Biografien 1910</i> (1924), s. 40, hvor netop hans digt i <i>Ude og Hjemme</i> den 9. december 1877 omtales som „Svar til Holger Drachmann“ <a href="https://slaegtsbibliotek.dk/927182.pdf#page=40">↬</a>.</note>
     <note editorial="true">Svar på Holger Drachmanns <xref poem="drachmann2026120403"/>.</note>
   </notes>
-  <source pages="95-96" facsimile-pages="101-102"></source>
+  <source pages="95-96" facsimile-pages="101-102"/>
   <keywords>goethe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

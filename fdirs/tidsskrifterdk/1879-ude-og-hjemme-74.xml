@@ -43,22 +43,19 @@ i Folkets Sværm forgaar.
 </body>
 </text>
 
-<text id="anonym1800dk20261204524" author="anonym1800dk">
+<text id="boysen2026120508" author="boysen" aliases="anonym1800dk20261204524">
 <head>
   <title>Leonora</title>
+  <subtitle>Af E. A. Poe. Oversat af A. B.</subtitle>
   <firstline>Nu ligger hun i Kisten trang, hun vender ej tilbage</firstline>
   <dates><published>1879-03-02</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Edgar Allan Poes <xref type="translation" poem="poe2001070301"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af A. B. -->
+    <note editorial="true" type="translation-source">Oversættelse af Edgar Allan Poe: <xref type="translation" poem="poe2001070301"/>, in: <i>The Raven and Other Poems</i>, 1845.</note>
   </notes>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Af E. A. Poe. Oversat af A. B. -->
-  <source pages="233" facsimile-pages="243" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n242/mode/1up">
-    <author id="poe">E. A. Poe</author>
-    <translator>A. B</translator>
-    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <volume>2. Aargang</volume>
-    <year>1879</year>
-  </source>
+  <source pages="233" facsimile-pages="243" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n242/mode/1up"/>
   <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>

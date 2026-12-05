@@ -23,16 +23,14 @@
 <text id="fibiger2026120501" author="fibiger">
 <head>
   <title>Myrto</title>
+  <subtitle>Af Diodoros. Med Tegning af Frans Schwartz.</subtitle>
   <firstline>Ilde det staar sig med Sæderne, du! Se, nu har en Borger</firstline>
   <dates><published>1880-02-29</published></dates>
   <notes>
     <note editorial="true">Johannes Fibiger omtaler sit digt »Myrto« i <i>Mit Liv og Levned</i>. <a href="https://www.gutenberg.org/cache/epub/46335/pg46335-images.html">↬</a></note>
   </notes>
   <!-- Trykt byline: Af Diodoros. Med Tegning af Frans Schwartz. -->
-  <source pages="225-227" facsimile-pages="235-237" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n234/mode/1up">
-    <author id="fibiger">Diodoros</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="225-227" facsimile-pages="235-237" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n234/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -302,18 +300,17 @@ gik og saa’ ud som en moderlig Fugl, der kan værge sin Rede.
 <text id="anonym1800dk20261204654" author="anonym1800dk" ignore-tests="repeated-adjacent-word">
 <head>
   <title>„Paillette“</title>
-  <subtitle>Fortælling af Hans Hopfen.</subtitle>
+  <subtitle>Fortælling af Hans Hopfen. (Fortsat.)</subtitle>
   <indextitle>Paillette</indextitle>
   <dates><published>1880-02-29</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Hans Hopfen: <i><span lang="de">Flinserls Glück und Ende</span></i> in: <i>Die Geschichten des Majors</i>, 1879.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204653"/>. Fortsættes i <xref poem="anonym1800dk20261204655"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204653">nr. 125</a>. Fortsættes i <a poem="anonym1800dk20261204655">nr. 127</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0080/sknr80772.htm -->
   <!-- Trykt byline: Fortælling af Hans Hopfen. (Fortsat). -->
-  <source pages="227-231" facsimile-pages="237-241" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n236/mode/1up">
-    <author id="hopfen">Hans Hopfen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="227-231" facsimile-pages="237-241" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n236/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -21,9 +21,9 @@
 <text id="schandorph2026120306" author="schandorph">
 <head>
   <title>Victor Hugo i Newport</title>
-  <subtitle>Novellette</subtitle>
+  <subtitle>Novellette af S. Schandorph.</subtitle>
   <dates><published>1881-01-16</published></dates>
-  <source pages="165-172" facsimile-pages="175-182" href="https://archive.org/details/Ude-og-Hjemme-Aarg-4/page/n174/mode/1up"></source>
+  <source pages="165-172" facsimile-pages="175-182" href="https://archive.org/details/Ude-og-Hjemme-Aarg-4/page/n174/mode/1up"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -189,21 +189,18 @@ S’il est un charmant gazon
 </body>
 </text>
 
-<text id="anonym1800dk20261204530" author="anonym1800dk">
+<text id="boysen2026120511" author="boysen" aliases="anonym1800dk20261204530">
 <head>
   <title>Hvad Prangeren fortalte Præsten</title>
+  <subtitle>Af George R. Sims. Oversat af A. Boysen.</subtitle>
   <firstline>Nej, hør, véd De hvad, Hr. Pastor! Nu bliver De Skam for slem</firstline>
   <dates><published>1881-01-16</published></dates>
   <notes>
     <note>Af Sims’ Digtsamling »The Dagonet Ballads«, London 1879. I Bladet »The Referee«, hvis Medarbejdere alle havde taget deres Forfattermærker fra Sagnet om Kong Arthur og hans Riddere ved det runde Bord, opkaldte Sims sig efter Dagonet, Kong Arthurs Nar, og offentliggjorde under dette Navn en Række Digte, af hvilke flere vare stærkt farvede af Slangsproget. Fortælleren i det her oversatte Digt er en af de saakaldte <i>costermongers</i>, ɔ: Folk, som sælge Fisk, Frugt, Grøntsager o. lign. paa Gaden.</note>
-    <note editorial="true">Oversættelse af George Robert Sims’ <xref type="translation" poem="sims2026120301"/>. Oversættelsen er signeret „A. Boysen“.</note>
+    <note editorial="true" type="translation-source">Oversættelse af George Robert Sims: <xref type="translation" poem="sims2026120301"/>, in: <i>The Dagonet Ballads</i>, 1879, s. 1–7. Oversættelsen er signeret „A. Boysen“.</note>
   </notes>
-  <source pages="172-173" facsimile-pages="182-183" href="https://archive.org/details/Ude-og-Hjemme-Aarg-4/page/n181/mode/1up">
-    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <translator id="anonym1800dk">A. Boysen</translator>
-    <volume>4. Aargang</volume>
-    <year>1881</year>
-  </source>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
+  <source pages="172-173" facsimile-pages="182-183" href="https://archive.org/details/Ude-og-Hjemme-Aarg-4/page/n181/mode/1up"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

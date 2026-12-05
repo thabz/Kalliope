@@ -26,11 +26,16 @@
   <subtitle>Efter Maleri af den engelske Maler Briton Revière</subtitle>
   <firstline>Konkurrence, Konkurrence!“</firstline>
   <dates><published>1880-02-15</published></dates>
+  <notes>
+    <note editorial="true">Trykt under signaturen „Chr. R.“, som muligvis dækker over <a person="richardt">Christian Richardt (1831–1892)</a>. Der mangler belæg for tilskrivningen.</note>
+  </notes>
+  <pictures>
+    <picture artwork="kunst/riviere-stern-chase-1876"/>
+  </pictures>
+  <!-- Kunstnernavnet i trykket er Briton Revière; billedregistreringen bruger Briton Rivière. -->
   <!-- Trykt byline: Chr. R. -->
-  <source pages="205" facsimile-pages="215" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n214/mode/1up">
-    <author>Chr. R.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="205" facsimile-pages="215" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n214/mode/1up"/>
+  <keywords>helpwanted</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -48,6 +53,8 @@ og i Brødnid vældig kappes
 om en Frø, saa godt de kan, —
 snart til Gjengjæld vil Avisen
 nappes om en sølle „And“.
+
+<nonum><right><b>Chr. R.</b></right></nonum>
 </poetry>
 </body>
 </text>
@@ -156,13 +163,10 @@ og — indtil i Aften — at bevare det!
 <text id="bang2026120401" author="bang" ignore-tests="period-space">
 <head>
   <title>En Historie fra Skumringen</title>
-  <subtitle>Skitse</subtitle>
+  <subtitle>Skitse af Herman Bang.</subtitle>
   <dates><published>1880-02-15</published></dates>
   <!-- Trykt byline: af Herman Bang. -->
-  <source pages="211-212" facsimile-pages="221-222" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n220/mode/1up">
-    <author id="bang">Herman Bang</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="211-212" facsimile-pages="221-222" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n220/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -213,70 +217,6 @@ og — indtil i Aften — at bevare det!
 </body>
 </text>
 
-<text id="ibsen2026120401" author="ibsen">
-<head>
-  <firstline>Thi jeg har en Skræk for Sværmen</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="210" facsimile-pages="220" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n219/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Thi jeg har en Skræk for Sværmen,
-vil ej stænkes til af Bærmen,
-vil forvente Tidens Nærmen
-i en pletfri Bryllupsklædning,
-</poetry>
-</body>
-</text>
-
-<text id="ibsen2026120402" author="ibsen">
-<head>
-  <firstline>I Huset var stille, paa Gaden dødt</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="206" facsimile-pages="216" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n215/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-I Huset var stille, paa Gaden dødt.
-Jeg sad med Skærm over Lampen;
-Stuen var hyllet i Skygger blødt; —
-ind kom Børnene, nikkende sødt
-under Slør af Havana-Dampen . . .
-
-De kom, mine vingede Børn, paa Rad,
-viltre Gutter og Piger — —
-</poetry>
-</body>
-</text>
-
-<text id="ibsen2026120403" author="ibsen">
-<head>
-  <firstline>Mod Snelandets Hytter</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="210" facsimile-pages="220" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n219/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Mod Snelandets Hytter
-fra Solstrandens Krat
-rider en Rytter
-hver eneste Nat.
-</poetry>
-</body>
-</text>
-
 <text id="ibsen2026120404" author="ibsen">
 <head>
   <title>Tak</title>
@@ -306,86 +246,6 @@ Hendes Maal er at tænde
 mit Syn i Glød,
 saa Ingen fik kjende,
 hvo Hjælpen bød — —
-</poetry>
-</body>
-</text>
-
-<text id="ovid2026120401" author="ovid" lang="la">
-<head>
-  <firstline>Quis vetet apposito, lumen de lumine tolli</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="209" facsimile-pages="219" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n218/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-<i>Quis vetet apposito, lumen de lumine tolli.
-    Mille licet capiant, deperit inde nihil.</i>
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204729" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Vilde du nægte din Næste lidt Lys fra Lyset, du bærer?</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Oversættelse af Ovids <xref type="translation" poem="ovid2026120401"/>.</note>
-  </notes>
-  <source pages="209" facsimile-pages="219" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n218/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Vilde du nægte din Næste lidt Lys fra Lyset, du bærer?
-Del kun til Tusender ud! Intet du taber derved!
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204735" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Han vendte sine Skuders</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="205" facsimile-pages="215" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n214/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Han vendte sine Skuders
-Stavne fra Nord,
-søgte lysere Guders
-legende Spor.
-Snelandets Bauner
-slukned i Hav;
-Solstrandens Fauner
-stilled hans Krav.
-</poetry>
-</body>
-</text>
-
-<text id="collettjc2026120401" author="collettjc" lang="da">
-<head>
-  <firstline>der, med et Kvindehverv, et stort, benaadet</firstline>
-  <dates><published>1880-02-15</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="207" facsimile-pages="217" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n216/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-der, med et Kvindehverv, et stort, benaadet,
-har dette Hvervs Betydning fuldt forstaaet,
-dets Magter kjærlig mildt, og kraftig raadet —
-og det har du, Susannah . . . Det har du.
 </poetry>
 </body>
 </text>

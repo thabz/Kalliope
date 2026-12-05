@@ -22,17 +22,14 @@
 <text id="nielsenz2026120402" author="nielsenz" ignore-tests="period-space">
 <head>
   <title>En Historie fra Vraaby Vandmølle</title>
-  <subtitle>Med Tegninger af E. Henningsen.</subtitle>
+  <subtitle>Af Zakarias Nielsen. Med Tegninger af E. Henningsen. (Fortsat.)</subtitle>
   <dates><published>1878-11-24</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="nielsenz2026120401"/>. Fortsættes i <xref poem="nielsenz2026120403"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="nielsenz2026120401">nr. 59</a>. Fortsættes i <a poem="nielsenz2026120403">nr. 61</a>.</note>
   </notes>
   <!-- Trykt byline: Af Zakarias Nielsen. -->
-  <source pages="77-82" facsimile-pages="83-88" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n82/mode/1up">
-    <author id="nielsenz">Zakarias Nielsen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="77-82" facsimile-pages="83-88" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n82/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -141,7 +138,7 @@ Vinteren gled hen, og der kom Varme i Luften. Sneen smeltede, Aaen flommede over
 <head>
   <firstline>Jeg kjender en Pige, en blomstrende Mø</firstline>
   <dates><published>1878-11-24</published></dates>
-  <source pages="81" facsimile-pages="87" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n86/mode/1up"></source>
+  <source pages="81" facsimile-pages="87" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n86/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -266,13 +263,12 @@ thi <w>Pigen er min</w>, maa I vide!“
   <firstline>Højt paa Bjærget staa de hvide Birke</firstline>
   <dates><published>1878-11-24</published></dates>
   <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-2/page/n83/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse fra tjekkisk.</note>
     <note>(Af en om kort Tid paa den Gyldendalske Boghandels Forlag udkommende Digtsamling: „Nogle Folkeviser“, oversatte og efterlignede af Thor Lange.)</note>
   </notes>
   <!-- Trykt byline: Efter det Czechiske oversat af Thor Lange. -->
-  <source pages="78" facsimile-pages="84" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n83/mode/1up">
-    <translator id="lange">Thor Lange</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="78" facsimile-pages="84" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n83/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

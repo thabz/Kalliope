@@ -27,14 +27,10 @@
   <firstline>Træg og tung</firstline>
   <dates><published>1879-12-14</published></dates>
   <notes>
-    <note editorial="true">Originaldigt af Egil Skallagrímsson: <xref type="translation" poem="skallagrimsson2026120401"/>.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Egil Skallagrímsson: <xref type="translation" poem="skallagrimsson2026120401"/>, in: <i>Den norsk-islandske skjaldedigtning</i>, bind B. I, 1912, s. 34–37 (senere tekstudgave).</note>
   </notes>
   <!-- Trykt byline: Tegninger af Lorenz Frølich med Text af Svend Grundtvig. -->
-  <source pages="112–115" facsimile-pages="118-121" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n117/mode/1up">
-    <author>Egil Skallegrimssøn</author>
-    <translator id="grundtvigsh">Svend Grundtvig</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="112–115" facsimile-pages="118-121" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n117/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -243,23 +239,6 @@ skjønt villig jeg følger;
 lægge Odin da Lodden
 for Liv eller Død!
 </poetry>
-</body>
-</text>
-
-<text id="oehlenschlaeger2026120426" author="oehlenschlaeger" lang="da">
-<head>
-  <firstline>den ædle Jarl i Nord</firstline>
-  <dates><published>1879-12-14</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="117" facsimile-pages="123" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n122/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-den ædle Jarl i Nord<footnote>Af Tilegnelsesdigtet til ham i „Hugo v. Rheinberg“.</footnote>
-</prose>
 </body>
 </text>
 

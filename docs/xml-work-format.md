@@ -1065,6 +1065,9 @@ Datohjaelperne kender også negative år og enkelte `ca.`-udtryk i andre sammenh
 
 ### Prosaafsnit
 
+Indlagte afsnitsoverskrifter i prosa, fx `IV.`, skal altid have en blank linje
+før og efter overskriften, så den står tydeligt adskilt fra brødteksten.
+
 Facsimilet bestemmer prosaens afsnitsgrænser, førstelinjeindryk og afstand
 mellem afsnit. Skriv hvert sammenhængende afsnit på én XML-linje i `<prose>`;
 repræsentér trykte førstelinjeindryk med indledende mellemrum. Kontrollér
@@ -1557,6 +1560,14 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref keyword="romantikken"/>.</note>
 <note>Se <xref dict="..."/>.</note>
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
+```
+
+En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
+`type="translation-source"`, så den vises under »Forlæg«. Markeringen bruges
+også, når originalteksten ikke er indsat på Kalliope:
+
+```xml
+<note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i>Mein Onkel Bernhard</i> in: <i>Vom Don zur Donau</i>, 1878.</note>
 ```
 
 `type="translation"` paa digtlinks bruges til oversaettelsesrelationer.

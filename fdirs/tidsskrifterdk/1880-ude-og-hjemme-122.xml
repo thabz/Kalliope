@@ -24,14 +24,15 @@
 <text id="drachmann2026120301" author="drachmann">
 <head>
   <title>Johannes Ewald</title>
-  <subtitle>Rungsted i Januar 1880.</subtitle>
+  <subtitle>
+    <line>Et Digt af Holger Drachmann.</line>
+    <line>Med Tegning af Pietro Krohn.</line>
+    <line>Rungsted i Januar 1880.</line>
+  </subtitle>
   <firstline>Nu trykker Vintren med det kolde Smil</firstline>
   <dates><written>1880-01</written><published>1880-02-01</published></dates>
   <!-- Trykt byline: Et Digt af Holger Drachmann. Med Tegning af Pietro Krohn. -->
-  <source pages="185-186" facsimile-pages="195-196" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n194/mode/1up">
-    <author id="drachmann">Holger Drachmann</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="185-186" facsimile-pages="195-196" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n194/mode/1up"/>
   <keywords>ewald</keywords>
   <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
@@ -190,21 +191,22 @@ højt, imod Evigheden, op mod Solen!
 </body>
 </text>
 
-<text id="anonym1800dk20261204649" author="anonym1800dk">
+<text id="christensen2026120509" author="christensen" aliases="anonym1800dk20261204649">
 <head>
   <title>Min Onkel Bernhard</title>
+  <subtitle>Af K. E. Franzos. Ved F. Christensen.</subtitle>
   <dates><published>1880-02-01</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Mein Onkel Bernhard</span></i> in: <i>Vom Don zur Donau</i>, 1878.</note>
+    <!-- Trykt oversætterangivelse: Oversat af F. Christensen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204650"/>.</note>
+    <note editorial="true">Fortsættes i <a poem="christensen2026120510">nr. 123</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u966.htm -->
   <!-- Trykt byline: Af K. E. Franzos. Ved F. Christensen. -->
-  <source pages="186-189" facsimile-pages="196-199" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n195/mode/1up">
-    <author id="franzos">K. E. Franzos</author>
-    <translator>F. Christensen.</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="186-189" facsimile-pages="196-199" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n195/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren i Ude og Hjemme er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . For Min Onkel Bernhard registrerer https://www.danskforfatterleksikon.dk/1850tit/0081/sknr81720.htm særskilt denne oversætter; bogudgaven er oversat af Anna Winkel Horn. -->
 </head>
 <body>
 <prose>

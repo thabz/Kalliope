@@ -42,15 +42,18 @@ naar Regnskabets Time er kommen.
 </body>
 </text>
 
-<text id="anonym1800dk20261204674" author="anonym1800dk" ignore-tests="loose-letters">
+<text id="borchsenius2026120501" author="borchsenius" aliases="anonym1800dk20261204674" ignore-tests="loose-letters">
 <head>
   <title>Aviskonsortiet „Graakappen“</title>
+  <subtitle>Af August Strindberg.</subtitle>
   <dates><published>1880-04-25</published></dates>
+  <notes>
+    <!-- Otto Borchsenius identificeres som oversætter af tidsskrifttrykket i https://litteraturbanken.se/txt/lb99909006/lb99909006.pdf#page=12 . -->
+    <!-- Tekstgrundlag: https://sv.wikisource.org/wiki/R%C3%B6da_rummet/Kapitel_10 -->
+    <note editorial="true" type="translation-source">Oversættelse af August Strindberg: <i>Tidningsaktiebolaget Gråkappan</i>, kapitel 10 i <i>Röda rummet</i>, 1879.</note>
+  </notes>
   <!-- Trykt byline: Af August Strindberg. -->
-  <source pages="310-312" facsimile-pages="324-326" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n323/mode/1up">
-    <author>August Strindberg</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="310-312" facsimile-pages="324-326" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n323/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->

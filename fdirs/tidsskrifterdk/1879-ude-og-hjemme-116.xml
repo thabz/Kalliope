@@ -24,16 +24,13 @@
 <head>
   <title>De 85 Snese Torsk og den store Kirkeklokke</title>
   <subtitle>
-    <line>Et Juleæventyr, gjenfortalt</line>
+    <line>Et Juleæventyr, gjenfortalt af Holger Drachmann.</line>
     <line>Med Titelvignet af Forfatteren og 2 Billeder.</line>
     <line>Tegnet af H. Tegner.</line>
   </subtitle>
   <dates><published>1879-12-21</published></dates>
   <!-- Trykt byline: af Holger Drachmann. -->
-  <source pages="121-125" facsimile-pages="127-131" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n126/mode/1up">
-    <author id="drachmann">Holger Drachmann</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="121-125" facsimile-pages="127-131" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n126/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -173,13 +170,17 @@
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 129. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Smaabilleder fra Vrevlhavn</title>
-  <subtitle>Med Billeder af H. Tegner.</subtitle>
+  <subtitle>
+    <line>Af Marcolfus.</line>
+    <line>Med Billeder af H. Tegner.</line>
+  </subtitle>
   <dates><published>1879-12-21</published></dates>
+  <notes>
+    <note editorial="true">Trykt under pseudonymet Marcolfus.</note>
+    <!-- Dansk Forfatterleksikons netopslag over Edvard Brandes registrerer teksten som hans: https://www.danskforfatterleksikon.dk/1850bib/BEdvardBrandes.htm -->
+  </notes>
   <!-- Trykt byline: Af Marcolfus. -->
-  <source pages="128-130" facsimile-pages="134-136" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n133/mode/1up">
-    <author id="brandescec">Marcolfus</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="128-130" facsimile-pages="134-136" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n133/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

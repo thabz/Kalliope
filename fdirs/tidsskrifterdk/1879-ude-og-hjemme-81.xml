@@ -25,10 +25,7 @@
   <firstline>Venezia hviler i Maaneskinsdrømme</firstline>
   <dates><published>1879-04-20</published></dates>
   <!-- Trykt byline: John Paulsen. -->
-  <source pages="293-294" facsimile-pages="311-312" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n310/mode/1up">
-    <author id="paulsen">John Paulsen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="293-294" facsimile-pages="311-312" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n310/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -132,18 +129,16 @@ Venezia hviler i Maaneskinsdrømme.
 <text id="ritto2026120402" author="ritto" ignore-tests="period-space">
 <head>
   <title>Kystsejleren ved Kap Fréhel</title>
-  <subtitle>Af <b>Th. Pavie.</b> Oversat af <b>O. P. Ritto.</b></subtitle>
+  <subtitle>Af Th. Pavie. Oversat af O. P. Ritto. (Fortsat.)</subtitle>
   <dates><published>1879-04-20</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="ritto2026120401"/>. Fortsættes i <xref poem="ritto2026120403"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="ritto2026120401">nr. 80</a>. Fortsættes i <a poem="ritto2026120403">nr. 82</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
   <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. (Fortsat.) -->
-  <source pages="294-295" facsimile-pages="312-313" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n311/mode/1up">
-    <author>Th. Pavie</author>
-    <translator id="ritto">O. P. Ritto</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="294-295" facsimile-pages="312-313" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n311/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -167,7 +162,9 @@ Venezia hviler i Maaneskinsdrømme.
     „Tyve Francs, min Gut! mere end jeg tjener i fjorten Dage.“
     Tyve Francs! En hel Formue for den Lille! Han stod længe og betragtede den med sær Beundring dette Pengestykke, der var mindre end en af hans Vesteknapper.
     Jean-Marie vandrede frem og tilbage paa Dækket. Han havde stor Lyst til at gaa i Land og vise sig for Folk som Dagens unge nys fejrede Helt: en Smule Stolthed, en Smule Forfængelighed steg ham til Hovedet. Drengen var allerede afsted; ovre paa Strandbredden tumlede han sig mellem en Flok pjaltede, støjende Unger, til hvem han under ivrig Gestikuleren fortalte om denne Morgens vidunderlige Hændelser. — Jean-Marie var nu fast bestemt paa at ville begive sig ind til Landsbyen; han hentede sin Trøje, børstede den og holdt den op mod Dagslyset. Ak! man kunde se Sol og Maane igjennem den! „Bah!“ sagde han halvhøjt, „jeg tager den under Armen, det er saa varmt!“<pb n="295" facs="312.jpg"/>Hans Støvler vare løbne op i Sømmene, følgelig vilde baade Støv, Sand og Snavs rask væk trænge ind i dem; hans røde uldne Bluse havde en mere ubestemmelig Farve end et gammelt Flag, der i Aaringer har siddet paa et Taarn. Stykke for Stykke mønstrede han sin Garderobe; mere og mere sank hans Mod. „Elendighed fra Først til Sidst!“ udbrød han sørgmodig; „skulde jeg virkelig gaa i Land med disse usle Pjalter! Er Victorine kommen tilbage og hun tilfældigvis møder mig — hun vil saamænd ikke værdige mig et Ord! De unge Piger, som selv holde saa meget af at pynte sig og se godt ud, kunne umulig lægge Mærke til en sølle luvslidt Djævel som mig, — det er aabenbart — naturligvis! — Man siger, jeg skal have en Medaille: ja, den fremhæver en smukt klædt Mand, men den passer kun daarlig for den, der ikke har noget Ordentligt at pynte Kadaveret med! — Sorg og Kummer og saa lidt Solskin — og saa Sorg og Kummer igjen — ak ja! det bliver aldrig anderledes! — Ja, men jeg mangler ogsaa Energi. . . For Fanden! Jean-Marie, sælg din Slup, sælg den for hvad man byder dig — og gaa saa paa de lange Rejser! . . . Tilforn var det anderledes! Ombord paa Fregatten — Hoho! da var der Liv i mig! Den Gang kunde jeg endda nok have hamlet op med denne sortsmudsede Fætter Luc, denne Svækling — denne Fyr, der lader sit Skjæg smøre ind i Pomade!“ — Haanlig stødte han med Foden til sit lille Fartøjs Kant, lagde Armene overkors og stirrede tankefuld ud over Havet mod de store Skibe, der for fulde Sejl strøg forbi i Horisonten.
+
 <center>III.</center>
+
     Da Grevinde R. og hendes Søn den næste Dag spaserede paa den solid anlagte Dæmning, som forbinder Klippeøen, paa hvilken Saint-Malo er bygget, med Fastlandet, fik de Øje paa en smuk Biscaier, der laa fortøjet ved Slæbestedet oppe i Havnen. Paa Bagstavnen var paaklistret en Plakat, hvorved det bekjendtgjordes, at Fartøjet samme Dag skulde bortsælges ved offentlig Auktion.
     „Om vi kjøbte denne lille Baad?“ sagde Vicomten til sin Moder. „Det vilde være en smuk Foræring til den brave Mand, som frelste mit Liv! . . .“
     „En fortræffelig Ide,“ udbrød Grevinden; „den er mig saa meget mere velkommen, som jeg forgjæves har spekuleret paa, hvorledes vi bedst kunne afbetale vor Gjæld til ham.“

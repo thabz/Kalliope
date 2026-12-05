@@ -24,18 +24,17 @@
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 291. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Viola tricolor</title>
-  <subtitle>Novelle</subtitle>
+  <subtitle>Novelle af Theodor Storm. Oversat af Viggo Petersen. (Fortsat.)</subtitle>
   <dates><published>1880-04-11</published></dates>
   <notes>
+    <!-- Original og oversættelse sammenholdt: begyndelsen med husjomfruen, Nesis rose ved moderportrættet og samtalen mellem Rudolf og Ines. Bibliografi: https://de.wikisource.org/wiki/Viola_tricolor ; bind 35 kontrolleret i https://books.google.com/books?id=FikVAAAAYAAJ . -->
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Storm: <i>Viola tricolor</i>, in: <i>Westermanns Monatshefte</i>, bind 35, nr. 210, marts 1874, Braunschweig: Westermann, 1874, s. 561–576. <a href="https://commons.wikimedia.org/wiki/Category:Storm_Viola_tricolor">↬</a></note>
+    <!-- Trykt oversætterangivelse: Oversat af Viggo Petersen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="petersencfv20261204601"/>. Fortsættes i <xref poem="petersencfv20261204603"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="petersencfv20261204601">nr. 131</a>. Fortsættes i <a poem="petersencfv20261204603">nr. 133</a>.</note>
   </notes>
   <!-- Trykt byline: af Theodor Storm. Oversat af Viggo Petersen. -->
-  <source pages="289-292" facsimile-pages="303-306" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n302/mode/1up">
-    <author id="stormhtw">Theodor Storm</author>
-    <translator id="petersencfv">Viggo Petersen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="289-292" facsimile-pages="303-306" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n302/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -108,12 +107,11 @@ Et Frøkorn var faldet i Jorden, men Spiringens Tid laa endnu fjærnt.
 <head>
   <title>Ved Constantin Hansens Død</title>
   <firstline>Nu er han død, den gamle Mand!</firstline>
-  <dates><published>1880-04-11</published></dates>
+  <!-- Anledning: Constantin Hansens død 29. marts 1880; https://weilbach.lex.dk/Constantin_Hansen . -->
+  <dates><event>1880-03-29</event><published>1880-04-11</published></dates>
   <!-- Trykt byline: V. -->
-  <source pages="292-293" facsimile-pages="306-307" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n305/mode/1up">
-    <author>V.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="292-293" facsimile-pages="306-307" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n305/mode/1up"/>
+  <keywords>hansenc</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -161,23 +159,6 @@ saa at tilsidst I synge kan,
 Mod Døden Livet Sejer vandt.
 
 <nonum><right><b>V.</b></right></nonum>
-</poetry>
-</body>
-</text>
-
-<text id="schiller2026120406" author="schiller" lang="de">
-<head>
-  <firstline>Auch ich war in Arkadien geboren</firstline>
-  <dates><published>1880-04-11</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra <xref poem="schiller2020050902"/>.</note>
-  </notes>
-  <source pages="287" facsimile-pages="301" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n300/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Auch ich war in Arkadien geboren
 </poetry>
 </body>
 </text>

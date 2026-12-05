@@ -23,18 +23,18 @@
 <text id="anonym1800dk20261204646" author="anonym1800dk">
 <head>
   <title>Avissælgersken</title>
-  <subtitle>Skitse fra Paris</subtitle>
+  <subtitle>
+    <line>Skitse fra Paris af François Coppée.</line>
+    <line>(Revue des Deux Mondes 15 November 1879.)</line>
+  </subtitle>
   <firstline>Avisen for idag! „le Moniteur“! — „le Soir“!“ —</firstline>
-  <dates><published>1880-03-14</published></dates>
+  <dates><published>1880-03-14</published><!-- Originalens publicering ifølge den trykte underoverskrift. --><published>1879-11-15</published></dates>
   <notes>
-    <note editorial="true">Kilden har angivelsen »Revue des Deux Mondes 15 November 1879.« under forfatterlinjen. <a href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n254/mode/1up">↬</a></note>
-    <note editorial="true">Oversættelse af François Coppées <xref type="translation" poem="coppee2026120401"/>.</note>
+
+    <note editorial="true" type="translation-source">Oversættelse af François Coppée: <xref type="translation" poem="coppee2026120401"/>, in: <i>Revue des Deux Mondes</i>, bind 3e période, tome36, 1879, s. 170–176.</note>
   </notes>
   <!-- Trykt byline: af François Coppée. -->
-  <source pages="245-247" facsimile-pages="255-257" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n254/mode/1up">
-    <author>François Coppée</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="245-247" facsimile-pages="255-257" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n254/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -323,18 +323,17 @@ saa faar det døde Barn jo Blomster i sin Have!
 <text id="anonym1800dk20261204656" author="anonym1800dk">
 <head>
   <title>„Paillette“</title>
-  <subtitle>Fortælling af Hans Hopfen.</subtitle>
+  <subtitle>Fortælling af Hans Hopfen. (Sluttet.)</subtitle>
   <indextitle>Paillette</indextitle>
   <dates><published>1880-03-14</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Hans Hopfen: <i><span lang="de">Flinserls Glück und Ende</span></i> in: <i>Die Geschichten des Majors</i>, 1879.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204655"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204655">nr. 127</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0080/sknr80772.htm -->
   <!-- Trykt byline: Fortælling af Hans Hopfen. (Sluttet). -->
-  <source pages="247-251" facsimile-pages="257-261" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n256/mode/1up">
-    <author id="hopfen">Hans Hopfen</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="247-251" facsimile-pages="257-261" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n256/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

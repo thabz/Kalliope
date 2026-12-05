@@ -23,17 +23,16 @@
 <text id="anonym1800dk20261204652" author="anonym1800dk">
 <head>
   <title>Den hellige Giovanni</title>
-  <subtitle>Italiensk Novelle</subtitle>
+  <subtitle>Italiensk Novelle af <b>Heinrich Homberger.</b> <small>(Sluttet.)</small></subtitle>
   <dates><published>1880-01-25</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Heinrich Homberger: <i><span lang="de">Der heilige Giovanni</span></i> in: <i>Italienische Novellen</i>, 1880.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204651"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204651">nr. 120</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u1656.htm -->
   <!-- Trykt byline: af Heinrich Homberger. -->
-  <source pages="177-179" facsimile-pages="187-189" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n186/mode/1up">
-    <author>Heinrich Homberger</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="177-179" facsimile-pages="187-189" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n186/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -108,22 +107,20 @@ Det var imidlertid blevet Aften. Clarice var alene i det store, store Rum, der b
 </body>
 </text>
 
-<text id="anonym1800dk20261204612" author="anonym1800dk">
+<text id="boysen2026120509" author="boysen" aliases="anonym1800dk20261204612">
 <head>
+  <suptitle><line>Digte af Bret Harte.</line><line>Oversatte af A. Boysen.</line></suptitle>
   <title>Afløsning</title>
   <subtitle><span lang="la">T. S. K. Obiit <sup>4</sup>/<sub>3</sub> 68.</span></subtitle>
   <firstline>Afløsning kom. „Du Skildvagt, hør!</firstline>
   <dates><published>1880-01-25</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Bret Hartes <xref type="translation" poem="harte2026120401"/>.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Bret Harte: <xref type="translation" poem="harte2026120401"/>, in: <i>The Poetical Works of Bret Harte</i>, 1896, s. 25 (senere tekstudgave).</note>
   </notes>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Oversatte af A. Boysen. -->
   <!-- Trykt byline: Digte af Bret Harte. Oversatte af A. Boysen. -->
-  <source pages="183" facsimile-pages="193" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n192/mode/1up">
-    <author id="harte">Bret Harte</author>
-    <translator>A. Boysen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="183" facsimile-pages="193" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n192/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -146,21 +143,19 @@ Afløsning til en Forpost sendte.“
 </body>
 </text>
 
-<text id="anonym1800dk20261204613" author="anonym1800dk">
+<text id="boysen2026120510" author="boysen" aliases="anonym1800dk20261204613">
 <head>
+  <suptitle><line>Digte af Bret Harte.</line><line>Oversatte af A. Boysen.</line></suptitle>
   <title>Kaminens Sang</title>
   <firstline>I Kaminen sang den natlige Blæst</firstline>
   <dates><published>1880-01-25</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Bret Hartes <xref type="translation" poem="harte2026120404"/>.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Bret Harte: <xref type="translation" poem="harte2026120404"/>, in: <i>The Poetical Works of Bret Harte</i>, 1896, s. 200–201 (senere tekstudgave).</note>
   </notes>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Oversatte af A. Boysen. -->
   <!-- Trykt byline: Digte af Bret Harte. Oversatte af A. Boysen. -->
-  <source pages="183" facsimile-pages="193" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n192/mode/1up">
-    <author id="harte">Bret Harte</author>
-    <translator>A. Boysen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="183" facsimile-pages="193" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n192/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -192,33 +187,6 @@ men Digteren lytted og smilte; thi han
 paa en Gang var Kvinde og Barn og Mand.
 „Det er Guds Harmoni, man høre kan,
 den Blæst igjennem Kaminen.“
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204732" author="anonym1800dk" lang="da">
-<head>
-  <title>Hundestudier</title>
-  <subtitle>Tegning af O. A. Hermansen.</subtitle>
-  <firstline>I disse hvasse Tider</firstline>
-  <dates><published>1880-01-25</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="181" facsimile-pages="191" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n190/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-I disse hvasse Tider,
-hvor alt det Smaa hos Mennesket er fremme,
-og hvor man, hensynsløs og grov,
-saa godt man kan det, fra sig bider,
-jeg foretrækker Karos Stemme
-og min Pasops Vovvov!
-Hvem trænger mest til Kurv for Mundene:
-Skabningens Herrer eller Hundene?
-<nonum><right><b>O. B.</b></right></nonum>
 </poetry>
 </body>
 </text>

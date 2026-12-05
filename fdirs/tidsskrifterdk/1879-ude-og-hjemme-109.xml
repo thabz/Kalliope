@@ -23,12 +23,10 @@
 <text id="borchsenius2026120401" author="borchsenius">
 <head>
   <title>F. L. Liebenberg</title>
+  <subtitle>Af Otto Borchsenius.</subtitle>
   <dates><published>1879-11-02</published></dates>
   <!-- Trykt byline: Af Otto Borchsenius. -->
-  <source pages="45-49" facsimile-pages="51-55" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n50/mode/1up">
-    <author id="borchsenius">Otto Borchsenius</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="45-49" facsimile-pages="51-55" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n50/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -118,22 +116,24 @@ Ungdommen vederkvæge.
 <text id="anonym1800dk20261204660" author="anonym1800dk">
 <head>
   <title>Taarnet paa Dagø</title>
-  <subtitle>Ny Fortælling af Maurus Jókai.</subtitle>
+  <subtitle>Ny Fortælling af Maurus Jókai. (Fortsat.)</subtitle>
   <dates><published>1879-11-02</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Mór Jókai: <i><span lang="hu">A dagői torony</span></i> in: <i>Targallyak</i>, 1896, senere optryk. Forfatteren kaldes Maurus Jókai i trykket; den danske oversætter er ikke navngivet.</note>
+    <!-- Kilder til oversættelsesnoten: https://danskforfatterleksikon.dk/1850u/u1569.htm ; https://www.gutenberg.org/files/57256/57256-h/57256-h.htm (Targallyak, 1896). -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204659"/>. Fortsættes i <xref poem="anonym1800dk20261204661"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204659">nr. 108</a>. Fortsættes i <a poem="anonym1800dk20261204661">nr. 110</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://www.gutenberg.org/files/57256/57256-h/57256-h.htm -->
   <!-- Trykt byline: Ny Fortælling af Maurus Jókai. (Fortsat.) -->
-  <source pages="53-55" facsimile-pages="59-61" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n58/mode/1up">
-    <author>Maurus Jókai</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="53-55" facsimile-pages="59-61" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n58/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
+
 <nonum><center>VIII.</center></nonum>
+
     Alexander var første Gang i sit Liv rigtigt glad, siden Barneglæderne vare svundne, da han kunde sige til sin unge Gjæst, medens han pegede paa Mashinka: „Se, det er min Moder“.
     Og det var hun virkelig for ham. I hans Børneaar var denne Kvinde traadt ham i Moders Sted; den virkelige Moder havde andet at tænke paa.
     Denne Kvinde holdt af ham; af hende fik han at vide, at der her i Verden ogsaa gives en anden Følelse end Had og Harme.
@@ -148,7 +148,9 @@ Ungdommen vederkvæge.
     Imedens fortalte Paul Alexander om den store Verden, han allerede kjendte saa godt. Han havde allerede været i Kamp <pb n="54" facs="059.jpg"/>med Piraterne ude paa Havet. Saa faldt det Alexander ind, at Piraterne brugte egne Kneb og Stik under Sabelfægtning; han hentede derfor Fægtevaaben og øvede tillige Paul i dette Mesterstykke: han kunde jo en Gang faa Brug for det, naar han kom i Kamp med Sørøverne.
     Hvor følte han sig ikke lykkelig ved en Gang at støde paa en Dreng, en Legekammerat! Hvor blev han ikke underlig til Mode, da han saa’ paa sin Broder! Hvor glædede han sig ikke ved, at denne var en saa smuk, stærk Knøs; mens de fægtede, passede han nøje paa, at han ikke kom til at ramme ham saa haardt med det stumpe Vaaben, at det kunde gjøre ham ondt: og naar han tilfældig bibragte ham et dygtigt Hug, lo han: „nej, det gjorde ikke ondt,“ og roste ham derfor.
     Mashinka iagttog dem fra sit Vindue, medens de tumlede sig i Haven og legede med Vaabnene, og hun tørrede samtidig Taarerne af sine Øjne; det var vel Glædestaarer.
+
 <nonum><center>IX.</center></nonum>
+
     Begge de Gamle underholdt sig ligeledes med hinanden.
     Marinesoldaterne havde allerede undersøgt alle Hjørner og Kroge i Taarnet, og den tilbagevendende Overbaadsmand meldte, at de aldeles ikke havde fundet noget mærkeligt.
     Feodor tog herpaa et Talerør i Haanden. „Tillad mig at give min Kastellan de nødvendige Ordrer angaaende de brave Soldaters Fortæring. Manden hører daarlig.“ Og han talte til Portneren gjennem Talerøret. Ingen uden denne kunde høre, hvad han sagde.
@@ -191,49 +193,6 @@ Ungdommen vederkvæge.
     Saa stillede Feodor sig koldblodig foran ham. „Nu har du altsaa faaet at vide, hvor man har ringet og for hvem man har ringet? Nu skal du ogsaa erfare, hvo der har ringet. Jeg er Kaptejn Feodor Ungern, som du har forraadt, anklaget og dømt til Landflygtighed, hvem du har gjort saa usigelig ulykkelig, hvis Hustru du har bortført, og hvis Barn du har brændemærket. Siden hin Tid har jeg ikke haft nogen anden Tanke end Hævn. Af den Grund lod jeg dette Taarn bygge, for at din Nations Skibe kunde gaa til Grunde her. Jeg har allerede ødelagt mangfoldige Skibe, dit stolte Linjeskib skal nu følge efter alle de andre. Da du trak i Klokkestrængen, styrtede mine Fæller frem af deres Skjul, kastede sig over dine Folk og have sikkert myrdet dem allesammen. Og nu ville de iføre sig deres Uniformer, og i din egen Baad ro over til dit Skib. Det bliver et dejligt Blodbad! Og naar ethvert Livsens Lys er udslukt, stikke de Ild paa Skibet og lade det brænde op. — Og du vil kunne se paa dette prægtige Skuespil fra et Vindue i dette Taarn og gotte dig over det, lige til Skibet med et vældigt Brag springer i Luften. Ved dette Bulder ville begge Drenge styrte frem halvt paaklædte. — Og saa vil jeg sige til min Dreng: „Se her, dette Brændemærke paa din Skulder, som for evig stænger dig ude fra Verden, som gjør det umuligt for dig nogensinde at kalde en ærlig Kvinde din Hustru, at bekjende dit Navn: dette Skændslens Mærke, der begraver dig levende og fordømmer dig, forinden du har syndet — det har den Mand bibragt dig. Han har røvet dig al din Formue, han røvede dig din Moders Hjærte, han røvede dig hele Verden. Han har gjort din Fader til en <pb n="55" facs="060.jpg"/>Djævel og skabt et Helvede for dig af denne Verden. — Og denne Mand har en Søn. Dér staar han! — Denne Yngel er Skyld i, at du nu er saa ulykkelig. Han havde ingen Ret til at komme til Verden: han har ene ved sin Fødsel tilintetgjort mig og dig. Han er en Tyv, som har stjaalet dit Navn fra dig. — Her er to Kaarder! Angriber hinanden! — Og saa vil du kunne more dig ved det Skuespil, at min Søn dræber dit Barn. Det kan være, at de dræbe hinanden begge to. — Det kommer ud paa et. — Vi ville se paa dem, rolige og tavse. — Og naar de saa ere færdige med hinanden, saa løser jeg dine Lænker. Saa kommer Turen til os. — Tro ikke, at jeg saa vil snigmyrde dig. Jeg giver dig dit Sværd i Haand, og saa skal Djævlen selv dømme os imellem. — Bær ham bort!“
     Den fængslede Mand vaandede sig i Sjæleve og hans Øjne stirrede bønfaldende paa Broderen. Denne forblev kold som Marmor.
 </prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204731" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Tro i Æde, tro i Drik</firstline>
-  <dates><published>1879-11-02</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="52" facsimile-pages="58" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n57/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Tro i Æde, tro i Drik,
-Indtil Maven siger Hik!
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204730" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Da Olaf sidste Ærkebisp fra Thrundhjem maatte rømme</firstline>
-  <dates><published>1879-11-02</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="52" facsimile-pages="58" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n57/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Da Olaf sidste Ærkebisp fra Thrundhjem maatte rømme,
-Blev Bispe Hatten af ham blæst paa Byens Fiord og Strømme.
-Dend Hatt var beder vandt til Win, hvorfor du dend seer
-Til Drikke Kar paa denne Gaard forvandlet udi Leer.
-
-Du Clemmens, Øvnes Eyermand, jeg Pave Clemmens sender
-Dig denne rare Bispe Hat, for Normand mig ey kiender.
-Der af dend gode røde Bisp I drikker, mens I taaler,
-Dog glemmer ikke Pavens og ey heller Bispens Skaaler.
-</poetry>
 </body>
 </text>
 

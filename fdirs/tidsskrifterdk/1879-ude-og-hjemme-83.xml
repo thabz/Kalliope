@@ -27,12 +27,12 @@
     <line>Oversat af <b>Carl Michelsen.</b></line>
   </subtitle>
   <dates><published>1879-05-04</published></dates>
+  <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-2/page/n329/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse fra fransk af en skitse af Émile Zola.</note>
+  </notes>
   <!-- Trykt byline: Af Émile Zola. Oversat af Carl Michelsen. -->
-  <source pages="312-314" facsimile-pages="330-332" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n329/mode/1up">
-    <author>Émile Zola</author>
-    <translator id="michelsenca">Carl Michelsen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="312-314" facsimile-pages="330-332" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n329/mode/1up"/>
   <!-- Sideintervallet omfatter sider uden denne tekst: 313. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <num>I.</num>
   <quality>korrektur1,korrektur2,kilde,side</quality>

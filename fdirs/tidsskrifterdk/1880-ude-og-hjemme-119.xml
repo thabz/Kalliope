@@ -26,7 +26,7 @@
   <title>Til den yngre Slægt</title>
   <firstline>Hvad er det, jeg hører? Der lyder jo Raab</firstline>
   <dates><published>1880-01-11</published></dates>
-  <source pages="157" facsimile-pages="167" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n166/mode/1up"></source>
+  <source pages="157" facsimile-pages="167" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n166/mode/1up"/>
   <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
@@ -102,15 +102,15 @@ da Fler end vi Gamle skal fejes afvejen:
 </body>
 </text>
 
-<text id="anonym1800dk20261204687" author="anonym1800dk">
+<text id="levison2026120501" author="levison" aliases="anonym1800dk20261204687">
 <head>
   <title>En ung Piges Fødselsdag</title>
   <dates><published>1880-01-11</published></dates>
-  <!-- Trykt byline: Silvia Bennet. -->
-  <source pages="162-163" facsimile-pages="172-173" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n171/mode/1up">
-    <author>Silvia Bennet.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <notes>
+    <note editorial="true">Trykt under Olivia Levisons pseudonym Silvia Bennet.</note>
+  </notes>
+  <!-- Trykt byline: Silvia Bennet. Tilskrivning af netop dette tryk: Dansk Forfatterleksikons netopslag, https://danskforfatterleksikon.dk/1850bib/lolivialevison.htm . Identitet: https://lex.dk/Olivia_Levison . -->
+  <source pages="162-163" facsimile-pages="172-173" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n171/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -194,74 +194,6 @@ Og hvis en Enkelt højt paa Sø
 har rakt til Kunstens stolte Ø;
 han nævner hist for Guden
 Den, som har kjølsat Skuden.
-</poetry>
-</body>
-</text>
-
-<text id="hertzh2026120401" author="hertzh">
-<head>
-  <firstline>Ja, det er Vaarens Nytaarsdag! Se kun</firstline>
-  <dates><published>1880-01-11</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="161" facsimile-pages="171" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n170/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Ja, det er Vaarens Nytaarsdag! Se kun,
-hvor festligt, hvor højtideligt, hvor stille
-med Dæmring-Lysning Solens Straaler spille
-blandt Stammer af den nyudsprungne Lund!
-Og Storken er fra fjærne Lande draget;
-han ønsker Bonden et lyksaligt Aar.
-Og Svalen titter ind til Jer fra Taget;
-Hvo véd? en Kjæreste kanske han spaar.
-O, det er tydeligt og godt at mærke,
-at det er en af Vaarens Nytaarsdage:
-Se, hvor de tynde, hvide Skyer flage!
-Hør! Aaret blæses ind fra Taarnet af en Lærke!
-</poetry>
-<prose>
-<right>(Af H. Hertz: „Foraarets Nytaarsdag“).</right>
-</prose>
-</body>
-</text>
-
-<text id="hauch2026120401" author="hauch" lang="da">
-<head>
-  <firstline>Med Eder, Hr. Dyring! forligtes jeg let</firstline>
-  <dates><published>1880-01-11</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="158" facsimile-pages="168" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n167/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Med Eder, Hr. Dyring! forligtes jeg let,
-Men I har der saa bedsker en Blomme;
-sér vel til, om hendes Kløgt kan Eder fromme.
-Farvel!
-</poetry>
-</body>
-</text>
-
-<text id="schiller2026120403" author="schiller" lang="de" variant="schiller2026120401">
-<head>
-  <firstline>Dem Mimen flicht die Nachwelt keine Kränze</firstline>
-  <dates><published>1880-01-11</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="162" facsimile-pages="172" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n171/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Dem Mimen flicht die Nachwelt keine Kränze
 </poetry>
 </body>
 </text>

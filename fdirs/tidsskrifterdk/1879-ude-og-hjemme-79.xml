@@ -22,13 +22,11 @@
 <text id="drachmann2026120476" author="drachmann" variant="drachmann2019101718">
 <head>
   <title>Longobarder</title>
+  <subtitle>Af Holger Drachmann.</subtitle>
   <firstline>Er det vel Danmark, det signede Land</firstline>
   <dates><published>1879-04-06</published></dates>
   <!-- Trykt byline: Af Holger Drachmann. -->
-  <source pages="269-270" facsimile-pages="283-284" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n282/mode/1up">
-    <author id="drachmann">Holger Drachmann</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="269-270" facsimile-pages="283-284" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n282/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -337,11 +335,12 @@ med et rungende Mandefald.
   <title>Hvorledes Barney Todd solgte sine Svin</title>
   <subtitle>Efter det Engelske.</subtitle>
   <dates><published>1879-04-06</published></dates>
+  <notes>
+    <!-- Kilde: https://archive.org/details/ude-og-hjemme-aarg-2/page/n292/mode/1up -->
+    <note editorial="true" type="translation-source">Oversættelse fra engelsk.</note>
+  </notes>
   <!-- Trykt byline: Efter det Engelske. -->
-  <source pages="275-276" facsimile-pages="293-294" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n292/mode/1up">
-    <author>Efter det Engelske</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="275-276" facsimile-pages="293-294" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n292/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

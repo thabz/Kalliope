@@ -25,15 +25,14 @@
   <title>Fest-Forspil</title>
   <subtitle>
     <line>ved Opførelsen af „Aladdin“ i Kasino paa Oehlenschlägers Hundredaarsdag.</line>
+    <line>Af Holger Drachmann.</line>
     <line>Med 2 Tegninger af Erik Henningsen og Carl Thomsen.</line>
   </subtitle>
   <firstline>Bryd Roser, Piger!</firstline>
-  <dates><published>1879-11-16</published></dates>
+  <!-- Opførelsesdato: undertitlens Oehlenschlägers Hundredaarsdag; født 14. november 1779, https://lex.dk/Adam_Oehlenschl%C3%A4ger . -->
+  <dates><performed>1879-11-14</performed><published>1879-11-16</published></dates>
   <!-- Trykt byline: Af Holger Drachmann. -->
-  <source pages="71-74" facsimile-pages="77-80" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n76/mode/1up">
-    <author id="drachmann">Holger Drachmann</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="71-74" facsimile-pages="77-80" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n76/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -330,186 +329,6 @@ Barn, i hvis Turban Frugterne falder:
 <prose>
 <nonum><wrap>(Tableau af „Aladdin“. Appelsinerne kastes ud til Drengene. Musik: „Evig Naturen skjænker sine Gaver“.)</wrap></nonum>
 </prose>
-</body>
-</text>
-
-<text id="grundtvig2026120411" author="grundtvig">
-<head>
-  <firstline>Efter Kongedybets Torden</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="70" facsimile-pages="76" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n75/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Efter Kongedybets Torden,
-efter Kongeskyens Lyn
-opgik Solen over Norden
-til et prægtigt Morgensyn
-Som en Glød, der havde ulmet
-under hele Verdens Mulmet,
-den sit Fængsel gjennembrød.
-</poetry>
-</body>
-</text>
-
-<text id="grundtvig2026120412" author="grundtvig">
-<head>
-  <firstline>Tidsaldrene har og en Nyaarsdag</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="70" facsimile-pages="76" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n75/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Tidsaldrene har og en Nyaarsdag,
-naar Solhvervs-Aander svæve over Jorden;
-da sidst de svæved under Tordenbrag,
-sig vendte Solen morgenrød mod Norden,
-og aarle vaagned da et Kæmpelkuld
-med Kronehjælme af det røde Guld.
-
-Ja, stolt oprandt en Gudealder ny
-med vort Aarhundrede for Nordens Stammer;
-af den skal over Hav og Bjærg gaa Ry,
-saa vidt som Øjet funkler, Hjærtet Hammer;
-i den opstaar ved Nordens Kæmpehaand
-alt Forbigangent, som var født af Aand.
-</poetry>
-</body>
-</text>
-
-<text id="oehlenschlaeger2026120409" author="oehlenschlaeger">
-<head>
-  <firstline>Her til Thors og Hakons Digter</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="71" facsimile-pages="77" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n76/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Her til Thors og Hakons Digter
-kaldte Nornen mig.
-</poetry>
-</body>
-</text>
-
-<text id="oehlenschlaeger2026120410" author="oehlenschlaeger">
-<head>
-  <firstline>Ofte denne Port, beruset</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="71" facsimile-pages="77" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n76/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Ofte denne Port, beruset
-af en kjærlig Ild,
-aabned jeg til Bakkehuset;
-da var Skjæbnen mild.
-Her sin Ungdoms bedste Glæde
-eders Fader fandt;
-eders Moder, hulde Spæde!
-her hans Hjerte vandt.
-</poetry>
-</body>
-</text>
-
-<text id="wilster2026120401" author="wilster">
-<head>
-  <firstline>det, som jeg elskede først, det elsker jeg renest og varmest</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="76" facsimile-pages="82" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n81/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-det, som jeg elskede først, det elsker jeg renest og varmest,
-og hvad jeg gjemmed som Barn, jeg aldrig forglemte som Ældre,
-thi jeg er ikke paa Moden, ej skifter jeg Sind efter Vejret.
-</poetry>
-</body>
-</text>
-
-<text id="wilster2026120402" author="wilster">
-<head>
-  <firstline>Tag da, elskede Skjald! som en Skjærv af den Tak, jeg dig skylder</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Verscitat.</note>
-  </notes>
-  <source pages="76" facsimile-pages="82" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n81/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Tag da, elskede Skjald! som en Skjærv af den Tak, jeg dig skylder,
-gamle Homers navnkundige Digt om Konning Odyssevs,
-som jeg paa Mødrenemaal har her omhyggelig udsat,
-ej saa godt som jeg ønsked, men vist saa godt som jeg evned!
-Tag med faderlig Hu den sønlige Gave, jeg rækker,
-medens jeg beder en Bøn saa fromt som jeg bad i min Barndom:
-Gud velsigne dig, Skjald! for de mange, de herlige Sange!
-Signe dit Hus, bevare dit Liv og glæde dit Hjærte
-højt med den skjønneste Løn, en Digter fortjener og haaber:
-Kjærlighed vidt og bredt i det Land, hvor hans Harpe har tonet,
-Kjærlighed dybt i de Hjærter, hans Kvad har glædet og henrykt!
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204728" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Se her! i denne Runddel sad</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="71" facsimile-pages="77" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n76/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Se her! i denne Runddel sad,
-vakt af de gamle Skrifter,
-den unge Skjald og nynned glad
-om Auka-Thors Bedrifter.
-</poetry>
-</body>
-</text>
-
-<text id="heibergjl2026120407" author="heibergjl" lang="da">
-<head>
-  <firstline>og derved har han faaet den Magt</firstline>
-  <dates><published>1879-11-16</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="80" facsimile-pages="86" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n85/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-og derved har han faaet den Magt,
-at hvor en Harpe klinger,
-er i dens Tone Noget lagt,
-som ham en Gjenlyd bringer
-</poetry>
 </body>
 </text>
 

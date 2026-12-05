@@ -36,6 +36,15 @@ describe('poet metadata after automatic work discovery', () => {
     loadText.mockImplementation(filename => filename.endsWith('info.xml') ? info : '<kalliopework><poetry>Vers</poetry></kalliopework>');
   });
 
+  it('includes all pseudonyms in the biography metadata', async () => {
+    loadText.mockImplementation(filename => filename.endsWith('info.xml')
+      ? info.replace('</name>', '<pseudonym>Karl Borel</pseudonym><pseudonym>Marcolfus</pseudonym></name>')
+      : '<kalliopework/>');
+    isFileModified.mockReturnValue(true);
+    const poets = await build_poets_first_pass({ workids: new Map([['poet', []]]) });
+    expect(poets.get('poet').name.pseudonym).toBe('Karl Borel, Marcolfus');
+  });
+
   it('recomputes flags for new works without an info.xml edit and preserves the registry', async () => {
     const workids = new Map([['poet', ['new']]]);
     const poets = await build_poets_first_pass({ workids, changedWorkPoetIds: new Set(['poet']) });

@@ -23,18 +23,16 @@
 <text id="bauditz2026120463" author="bauditz">
 <head>
   <title>Tapperhedsmedaljen</title>
-  <subtitle>Efter Edmondo de Amicis ved Sophus Bauditz.</subtitle>
+  <subtitle>Efter Edmondo de Amicis ved Sophus Bauditz. (Sluttet.)</subtitle>
   <dates><published>1880-09-19</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Edmondo De Amicis: <i><span lang="it">Una medaglia</span></i> in: <i>La vita militare</i>, 1869.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="bauditz2026120462"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="bauditz2026120462">nr. 154</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://it.wikisource.org/wiki/La_vita_militare -->
   <!-- Trykt byline: Efter Edmondo de Amicis ved Sophus Bauditz. -->
-  <source pages="510-512" facsimile-pages="528-530" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n527/mode/1up">
-    <author>Edmondo de Amicis</author>
-    <translator id="bauditz">Sophus Bauditz</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="510-512" facsimile-pages="528-530" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n527/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -125,85 +123,6 @@
     Soldaten pegede paa Kaptejnen og sagde:
     „Af ham der!“
 </prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204711" author="anonym1800dk" lang="da">
-<head>
-  <firstline>Saa længe Mennesket stræber, farer det vild</firstline>
-  <dates><published>1880-09-19</published></dates>
-  <notes>
-    <note unknown-original-by="goethe"/>
-  </notes>
-  <source pages="507" facsimile-pages="525" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n524/mode/1up"><author>Goethe</author><title>Ude og Hjemme</title></source>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-Saa længe Mennesket stræber, farer det vild,
-</prose>
-</body>
-</text>
-
-<text id="goethe2026120410" author="goethe" lang="de">
-<head>
-  <firstline>Die Menschen dauern mich in ihren Jammertagen</firstline>
-  <dates><published>1880-09-19</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Faust«.</note>
-  </notes>
-  <source pages="505" facsimile-pages="523" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n522/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Die Menschen dauern mich in ihren Jammertagen,
-ich mag sogar die Armen selbst nicht plagen.
-</poetry>
-</body>
-</text>
-
-<text id="goethe2026120406" author="goethe" lang="de">
-<head>
-  <firstline>Wenn er mir jetzt auch nur verworren dient</firstline>
-  <dates><published>1880-09-19</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Faust«.</note>
-  </notes>
-  <source pages="505" facsimile-pages="523" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n522/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Wenn er mir jetzt auch nur verworren dient,
-so werd’ ich ihn bald in die Klarheit führen.
-Weiss doch der Gärtner, wenn das Bäumchen grünt,
-dass Blüth’ und Frucht die künft’gen Jahre zieren.
-</poetry>
-</body>
-</text>
-
-<text id="goethe2026120408" author="goethe" lang="de">
-<head>
-  <firstline>Doch ist es jedem eingeboren</firstline>
-  <dates><published>1880-09-19</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra »Faust«.</note>
-  </notes>
-  <source pages="506" facsimile-pages="524" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n523/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Doch ist es jedem eingeboren,
-dass sein Gefühl hinauf und vorwärts dringt,
-wenn über uns, im blauen Raum verloren,
-ihr schmetternd Lied die Lerche singt,
-wenn über schroffen Fichtenhöhen
-der Adler ausgebreitet schwebt,
-und über Flächen, über Seen
-der Kranich nach der Heimat strebt.
-</poetry>
 </body>
 </text>
 

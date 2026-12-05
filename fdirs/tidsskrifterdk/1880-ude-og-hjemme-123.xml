@@ -20,21 +20,22 @@
   </proofreadings>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204650" author="anonym1800dk">
+<text id="christensen2026120510" author="christensen" aliases="anonym1800dk20261204650">
 <head>
   <title>Min Onkel Bernhard</title>
+  <subtitle>Af K. E. Franzos. Ved F. Christensen. (Sluttet.)</subtitle>
   <dates><published>1880-02-08</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Mein Onkel Bernhard</span></i> in: <i>Vom Don zur Donau</i>, 1878.</note>
+    <!-- Trykt oversætterangivelse: Oversat af F. Christensen. -->
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="anonym1800dk20261204649"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="christensen2026120509">nr. 122</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u966.htm -->
   <!-- Trykt byline: Af K. E. Franzos. Ved F. Christensen. -->
-  <source pages="196-197" facsimile-pages="206-207" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n205/mode/1up">
-    <author id="franzos">K. E. Franzos</author>
-    <translator>F. Christensen.</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="196-197" facsimile-pages="206-207" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n205/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren i Ude og Hjemme er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . For Min Onkel Bernhard registrerer https://www.danskforfatterleksikon.dk/1850tit/0081/sknr81720.htm særskilt denne oversætter; bogudgaven er oversat af Anna Winkel Horn. -->
 </head>
 <body>
 <prose>
@@ -95,18 +96,18 @@
 <text id="magnussen2026120401" author="magnussen">
 <head>
   <title>Broen over Tay</title>
-  <subtitle>(28. December 1879.)</subtitle>
+  <subtitle>
+    <line>(28. December 1879.)</line>
+    <line>Af Theodor Fontane, oversat af Johannes Magnussen.</line>
+  </subtitle>
   <firstline>Naar komme vi tre atter sammen?</firstline>
   <dates><published>1880-02-08</published><event>1879-12-28</event></dates>
   <notes>
-    <note editorial="true">Oversættelse af Theodor Fontanes <xref type="translation" poem="fontane2026120401"/>.</note>
+    <!-- Trykt oversætterangivelse: Oversat af Johannes Magnussen. -->
+    <note editorial="true" type="translation-source">Oversættelse af Theodor Fontane: <xref type="translation" poem="fontane2026120401"/>, in: <i>Die Gegenwart. Wochenschrift für Literatur, Kunst und öffentliches Leben</i>, bind 17, nr. 2, 1880, s. 20–21.</note>
   </notes>
   <!-- Trykt byline: Af Theodor Fontane, oversat af Johannes Magnussen. -->
-  <source pages="202" facsimile-pages="212" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n211/mode/1up">
-    <author id="fontane">Theodor Fontane</author>
-    <translator id="magnussen">Johannes Magnussen</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="202" facsimile-pages="212" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n211/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -197,53 +198,6 @@ mod Vandet det gløded’ . . . og saa blev det Nat.
       som Splinter gik det itu.“
                           „Tant, Tant
 er Alt, hvad Menneskekløgt udspandt!“
-</poetry>
-</body>
-</text>
-
-<text id="oehlenschlaeger2026120408" author="oehlenschlaeger">
-<head>
-  <firstline>De Nætter ruge saa lange og sorte</firstline>
-  <dates><published>1880-02-08</published></dates>
-  <notes>
-    <note editorial="true">Verscitat fra <xref poem="oehlenschlaeger1999062803"/>.</note>
-  </notes>
-  <source pages="195" facsimile-pages="205" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n204/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-De Nætter ruge saa lange og sorte,
-Syvstjærnen glimter saa mat.
-Ud stormer Vinden fra Nattens Porte,
-fælt knager Granen i kolde Nat —
-i Offerlundene Blæsten tuder
-om mosgroede Støtter af Valhals Guder:
-„Vor Tid er forbi . . .“
-</poetry>
-</body>
-</text>
-
-<text id="anonym1800dk20261204734" author="anonym1800dk" lang="da">
-<head>
-  <firstline>O Sankte Gertrudstræde</firstline>
-  <dates><published>1880-02-08</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="194" facsimile-pages="204" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n203/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-O Sankte Gertrudstræde,
-du er nu rent forglemt,
-du Aarsag har at græde
-og være hel forstemt,
-thi dine mange Buler
-og end ulægte Saar
-forvandle sig til Huler,
-og daglig fler du faar . . .
 </poetry>
 </body>
 </text>

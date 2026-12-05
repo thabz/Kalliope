@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="christensen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ferdinand</firstname>
+    <lastname>Christensen</lastname>
+    <alternative>Frederik Ferdinand Christensen</alternative>
+    <alternative>F. Christensen</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1848-05-07</date>
+      <place>Slagelse</place>
+    </born>
+    <dead>
+      <date>1908-01-08</date>
+    </dead>
+  </period>
+  <!-- Navn, fødsel, død og erhverv (lærer, cand.phil.): https://danskforfatterleksikon.dk/1850/CFerdinandChristensenf1848.htm . Lærer ved Schneekloths Latin- og Realskole og forfatter til Mindeblade om Schneekloths Latin- og Realskole 1854–1904: https://schneeklothianer-samfundet.dk/litteratur/ . Må ikke forveksles med revyskuespilleren Frederik Ferdinand Christensen (1847–1929). -->
+  <!-- Oversættervirksomhed og skoleudgaver: https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . Ingen selvstændig digtsamling fundet; skoleudgaver af andre forfatteres værker er ikke registreret som hans egne digteriske udgivelser. -->
+  <biography-status status="not-found" checked-on="2026-12-05">
+    <checked-source id="dbl1">Intet opslag om oversætteren i registeret til bind 3: https://runeberg.org/dbl/3/ .</checked-source>
+    <checked-source id="dbl2">Fællesregisteret har skuespilleren Frederik Christensen (1847–1929), men ikke oversætteren født 1848: https://www.litteraturpriser.dk/hbog/dblc.htm .</checked-source>
+    <checked-source id="salmonsen2">Intet opslag om oversætteren i registeret til bind 4: https://runeberg.org/salmonsen/2/4/ .</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om oversætteren i supplementets register: https://runeberg.org/salmonsen/2/26/index.html .</checked-source>
+    <note>Ingen biografi fundet i de undersøgte registre. Den nye Salmonsen er ikke gennemgået. De ældre reserveleksika dækker tiden før hans fødsel. Personoplysninger er dokumenteret i Dansk Forfatterleksikon, men opslaget er ikke indsat som en trykt biografi. Portrætsøgning på Ferdinand Christensen med leveår og skole samt det fulde navn gav intet sikkert identificeret portræt.</note>
+  </biography-status>
+</person>

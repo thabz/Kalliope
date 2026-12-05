@@ -27,10 +27,7 @@
   <firstline>Først er han Fisker; men rask sig forvandlende</firstline>
   <dates><published>1880-05-23</published></dates>
   <!-- Trykt byline: Chr. R. -->
-  <source pages="345" facsimile-pages="359" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n358/mode/1up">
-    <author>Chr. R.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="345" facsimile-pages="359" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n358/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -49,19 +46,19 @@ thi Fasten er Tiden til Fiske-Fordøjelse.
 </body>
 </text>
 
-<text id="anonym1800dk20261204663" author="anonym1800dk" ignore-tests="repeated-adjacent-word">
+<text id="markman2026120501" author="markman" aliases="anonym1800dk20261204663" ignore-tests="repeated-adjacent-word">
 <head>
   <title>To Fodgængere mødes</title>
+  <subtitle>Af C. M. Havn.</subtitle>
   <dates><published>1880-05-23</published></dates>
   <notes>
+    <!-- Tilskrivning: https://danskforfatterleksikon.dk/1850bib/MCarlMarkman.htm#titelnr163721 . -->
+    <note editorial="true">Trykt under Carl Markmans pseudonym C. M. Havn. Fortællingen udkom i tre afsnit i <i>Ude og Hjemme</i>, nr. 138–140, 23. maj–6. juni 1880.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <xref poem="anonym1800dk20261204664"/>.</note>
+    <note editorial="true">Fortsættes i <a poem="markman2026120502">nr. 139</a>.</note>
   </notes>
   <!-- Trykt byline: Af C. M. Havn. -->
-  <source pages="345-349" facsimile-pages="359-363" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n358/mode/1up">
-    <author>C. M. Havn.</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="345-349" facsimile-pages="359-363" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n358/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -144,23 +141,6 @@ Og til Hekkenfjeld Top —
     Borgsted meddelte, at han var her for første Gang i sit Liv.
     Dette lod til at forundre Manden.
 </prose>
-</body>
-</text>
-
-<text id="anonym1800dk20261204738" author="anonym1800dk" lang="da">
-<head>
-  <firstline>At være Homeride, selv den sidste, er skjønt</firstline>
-  <dates><published>1880-05-23</published></dates>
-  <notes>
-    <note editorial="true">Citat.</note>
-  </notes>
-  <source pages="350" facsimile-pages="364" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n363/mode/1up"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-At være Homeride, selv den sidste, er skjønt.
-</poetry>
 </body>
 </text>
 

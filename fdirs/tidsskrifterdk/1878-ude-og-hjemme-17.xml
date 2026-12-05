@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 17, 27. januar 1878</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1878</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -20,18 +20,21 @@
   <errata status="reviewed" pages="418" facsimile-pages="436"/>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204523" author="anonym1800dk" lang="da">
+<text id="christensen2026120506" author="christensen" aliases="anonym1800dk20261204523" lang="da">
 <head>
   <title>Schiller i Barnow</title>
   <subtitle>Efter K. E. <w>Franzos</w> ved <b>F. Christensen.</b></subtitle>
   <dates><published>1878-01-27</published></dates>
 
   <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk20261204520">nr. 18</a>.</note>
-    <note editorial="true">Oversættelsen er signeret „F. Christensen.“.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Schiller in Barnow</span></i> in: <i>Die Juden von Barnow</i>, 1877.</note>
+    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="christensen2026120507">nr. 18</a>.</note>
+    <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
-  <source pages="163-167" facsimile-pages="173-177"><title>Ude og Hjemme</title><translator id="anonym1800dk">F. Christensen.</translator></source>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
+  <source pages="163-167" facsimile-pages="173-177"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
 <body>
 <prose>
@@ -53,7 +56,7 @@
   <subtitle>Efter et ældre Æmne af <b>Mads Hansen.</b> Med Tegning af <b>Frans Schwartz.</b></subtitle>
   <firstline>Det var om Lørdag Kvælden</firstline>
   <dates><published>1878-01-27</published></dates>
-  <source pages="165" facsimile-pages="175"></source>
+  <source pages="165" facsimile-pages="175"/>
   <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="boysen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Adolph</firstname>
+    <lastname>Boysen</lastname>
+    <alternative>Malthe Adolph Boysen</alternative>
+    <alternative>A. Boysen</alternative>
+    <alternative>A. B.</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1857-09-07</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1935-01</date>
+    </dead>
+  </period>
+  <!-- Fuldt navn, fødsel og uddannelse: https://danskforfatterleksikon.dk/1850/BABoysen.htm . Død i januar 1935: Østre Borgerdydskoles årsberetning 1934–35, https://skolehistorie.dk/719333.pdf . Signaturernes forbindelse til de konkrete oversættelser: https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . A. B. er en signatur, ikke et entydigt pseudonym. -->
+  <biography-status status="not-found" checked-on="2026-12-05">
+    <checked-source id="dbl1">Intet opslag om Malthe Adolph Boysen i bind 2, navneregisteret: https://runeberg.org/dbl/2/ .</checked-source>
+    <checked-source id="dbl2">Intet personopslag i fællesregisteret til DBL's udgaver: https://www.litteraturpriser.dk/hbog/dblb.htm .</checked-source>
+    <checked-source id="salmonsen2">Intet opslag i navneregisteret til bind 3: https://runeberg.org/salmonsen/2/3/ .</checked-source>
+    <checked-source id="salmonsen-supplement">Supplementets register har Peter Boysen Jensen, men ikke Adolph Boysen: https://runeberg.org/salmonsen/2/26/index.html .</checked-source>
+    <note>Ingen biografi fundet i de undersøgte leksikonregistre. Den nye Salmonsen er ikke gennemgået. De ældre reserveleksika dækker tiden før hans fødsel. En nekrolog er lokaliseret i Østre Borgerdydskoles årsberetning 1934–35, https://skolehistorie.dk/719333.pdf ; den er ikke transskriberet. Portrætsøgning på det fulde navn og Adolph Boysen gav intet sikkert identificeret portræt. Dansk Forfatterleksikons bibliografi registrerer oversættelser og skoleudgaver; ingen selvstændig digtsamling er fundet.</note>
+  </biography-status>
+</person>

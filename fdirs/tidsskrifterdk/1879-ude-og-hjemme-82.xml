@@ -22,13 +22,11 @@
 <text id="bergsoe2026120404" author="bergsoe">
 <head>
   <title>I Skoven</title>
+  <subtitle>Af Vilhelm Bergsøe.</subtitle>
   <firstline>Vaaren er kommen, Luften er lind</firstline>
   <dates><published>1879-04-27</published></dates>
   <!-- Trykt byline: Af Vilhelm Bergsøe. -->
-  <source pages="297" facsimile-pages="315" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n314/mode/1up">
-    <author id="bergsoe">Vilhelm Bergsøe</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="297" facsimile-pages="315" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n314/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -122,18 +120,16 @@ Lovsang af tusende Blade.
 <text id="ritto2026120403" author="ritto" ignore-tests="period-space">
 <head>
   <title>Kystsejleren ved Kap Fréhel</title>
-  <subtitle>Af <b>Th. Pavie.</b> Oversat af <b>O. P. Ritto.</b></subtitle>
+  <subtitle>Af Th. Pavie. Oversat af O. P. Ritto. (Sluttet.)</subtitle>
   <dates><published>1879-04-27</published></dates>
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <xref poem="ritto2026120402"/>.</note>
+    <note editorial="true">Fortsættelse fra <a poem="ritto2026120402">nr. 81</a>.</note>
   </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
   <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. (Sluttet.) -->
-  <source pages="304-307" facsimile-pages="322-325" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n321/mode/1up">
-    <author>Th. Pavie</author>
-    <translator id="ritto">O. P. Ritto</translator>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="304-307" facsimile-pages="322-325" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n321/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
@@ -169,7 +165,9 @@ Det viste sig snart, at Jean-Maries Stilling var bleven betydelig forbedret, og 
 ---
 
 <pb n="305" facs="322.jpg"/>
+
 <center>IV.</center>
+
     Jean-Marie led virkelig meget. Han vidste ikke, at der i alle Samfundets Klasser gives Folk, hvis gode Egenskaber man skatter, hvis Fortjeneste man anerkjender, men som man alligevel ikke lader gjælde lige med Andre. Man har Tillid til deres Redelighed; man tager dem paa Raad med i kritiske Øjeblikke; man frygter ikke for at misbruge deres Tjenstvillighed; men i Glædens og Medgangens Dage skyder man dem til Side. De ligne de gode, solide Tøjer, hvis Vævning roses, men som ikke prange med pragtfulde Farver. Jean-Marie Domeneuc hørte til dem.
     Victorine, som aldrig generede sig ved at trække Vexler paa hans Imødekommenhed og snakkede familiært med ham om sine mest intime Sager, vilde have bristet i Latter, hvis man havde fortalt hende, at denne gode Fyr var forelsket i hende. Naar hun talte med en eller anden af sine Veninder, der var mindre smuk og mere fattig end hun, kom hun undertiden til at sige til hende: „Hvis du ægtede Jean-Marie, vilde du blive lykkelig; han er praktisk og forstandig; det er en brav Mand.“ Veninden rystede saa paa Hovedet med en haanlig Mine og gjentog senere den samme Ytring til en anden ung Pige, som bar sig lige saadan ad, og saa fremdeles. Med Medaillen paa Brystet tog Sømanden sig strax en hel Del bedre ud; Retskaffenhed og Besindighed stod præget i hans Aasyn, men han manglede dette fri, utvungne Væsen, disse flotte Manerer, som udmærkede Fætter Luc. Denne havde smaa sorte, dybtliggende Øjne, livfulde og funklende som Rovfuglenes; sin smukt skabte, lille Figur holdt han i uophørlig gyngende Bevægelse, som om han var færdig til at træde Dansen, naar det skulde være; det var en Vane, han havde faaet paa sine Togter, naar Skibet slingrede og vuggedes stærkt i Søgangen.
     De unge Piger frygtede i Grunden hans Blik, men satte stor Pris paa hans Galanterier. Saint-Malos gamle Ulke sagde, naar de saa’ ham gaa forbi: „Sikke’n Kapergast han vilde blive, hvis vi en Gang kom i Krig med Englænderne!“

@@ -23,13 +23,11 @@
 <text id="lie2026120401" author="lie">
 <head>
   <title>Af et Rimbrev til en Dramaturg</title>
+  <subtitle>fra Jonas Lie.</subtitle>
   <firstline>Det kaldes bramfrit dette — et Liv foruden Pragt!</firstline>
   <dates><published>1880-05-09</published></dates>
   <!-- Trykt byline: fra Jonas Lie. -->
-  <source pages="325" facsimile-pages="339" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n338/mode/1up">
-    <author id="lie">Jonas Lie</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="325" facsimile-pages="339" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n338/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -88,17 +86,21 @@ dér Tidens Troldstav holdes, hvor Handlingsknoppen vaarer.
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 329. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Erindringer fra tre Krige</title>
+  <subtitle>Af Emile Zola.</subtitle>
   <dates><published>1880-05-09</published></dates>
+  <notes>
+    <!-- Tekstgrundlag: https://fr.wikisource.org/wiki/Trois_guerres -->
+    <note editorial="true" type="translation-source">Oversættelse af Émile Zolas <i>Trois guerres</i>.</note>
+  </notes>
   <!-- Trykt byline: Af Emile Zola. -->
-  <source pages="326-331" facsimile-pages="340-345" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n339/mode/1up">
-    <author id="zola">Emile Zola</author>
-    <title>Ude og Hjemme</title>
-  </source>
+  <source pages="326-331" facsimile-pages="340-345" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n339/mode/1up"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
+
 <nonum><center>I.</center></nonum>
+
 Jeg var fjorten Aar gammel, da Krimkrigen udbrød. Jeg gik den Gang i Skole i Aix. Vi vare to eller tre hundrede Smaafyre, som vare indelukkede i et gammelt Karmeliterkloster, i hvis lange Korridorer og rummelige Sale der herskede en stor Melankoli. Men paa de to Gaardspladse var der muntert under den dejlige Himmel i dens sydblaa Uendelighed. Jeg har bevaret Skolen i venlig Erindring trods alle de Lidelser, jeg har udstaaet dér.
     Altsaa: jeg var fjorten Aar gammel, jeg var intet Barn længer, og dog er jeg mig nu ganske bevidst, at vi levede i en fuldkommen Uvidenhed om, hvad der foregik i Verden. Byen, der sørger over sin svundne Hovedstadsherlighed, ligger slumrende paa den golde Slette. Jeg erindrer ikke, at en eneste politisk Begivenhed naaede over Skolemurene, der omsluttede os. Kun Felttoget paa Krim vakte nogen Bevægelse, og dog forløb der vist Maaneder, inden vi fik Nys derom.
     Naar jeg gjenkalder mig disse fjærne Tider, saa maa jeg smile over, hvad Krigen da var for os Skoledrenge. Det vilde sikkert være lærerigt at undersøge, hvorledes en Krig føles og bedømmes af Børn i en Skole.
@@ -117,7 +119,9 @@ Jeg var fjorten Aar gammel, da Krimkrigen udbrød. Jeg gik den Gang i Skole i Ai
     Men ofte drev vi lidt endnu og satte os paa Rækværket for at se Regimentet stige opad den modsatte Skraaning. Vejen gik i lige Linje Bakke op i mer end en Kilometers Længde. Man saa’ Soldaterne blive mindre, medens Hestene bevægede sig frem med taktfaste Trit, endnu langsommere end før. Først var hvert Kyrads, hver Hjælm er Sol. Saa bleve Solene mindre, og snart var det kun en Hær af Stjærner paa March. De første Soldater kom til det Sted, hvor Vejen drejede om — de forsvandt. Og langsomt forsvandt efterhaanden de Andre. Det var, som om de gik ind i Himlen. Det sidste Geled var endnu tilbage, det drejede om, og Vejen var tom.
     Og medens Regimentet steg opad Bakken, sade vi ganske tavse med Blikket ufravendt hæftet paa det, fortvivlede over at miste det. Naar det saa var borte, betragtede vi endnu næsten grædefærdige den fjærne Klippe, bag hvilken det var forsvundet. Vilde det komme tilbage? Vilde det en Dag komme ned igjen ad Skraaningen? Disse Tanker, som vi kun tænkte vagt, gjorde os sørgmodige. Farvel, du smukke Regiment!
     Uger og Maaneder gik. Vi vare blevne trætte af Soldater, vi havde opfundet en ny Leg, der bestod i at fiske smaa hvide Fisk om Morgenen og spise vor Fangst i et lille usselt Værtshus. Julien fik en Brystbetændelse, som han var nær ved at dø af. I Skolen talte man ikke mere om Krigen, og vi fordybede os endnu ivrigere i Homer og Virgil. Pludselig erfarede vi, at Franskmændene vare gaaede af med Sejren, hvad vi fandt ganske naturligt; jeg tror endog, at vi fik fri en Dag. Men vi saa’ aldrig mere Regimenterne drage forbi. Farvel, I smukke Regimenter!
+
 <nonum><center>II.</center></nonum>
+
     I 1859 var jeg i Paris og skulde afslutte mine Studeringer i Saint-Louis-Gymnasiet.  Tilfældigvis var jeg dér truffet sammen med mine to Skolekammerater fra Aix, Louis og Julien. Louis forberedte sig til Adgangsexamen ved den polytekniske Læreanstalt, og Julien havde bestemt, at han vilde studere Jura. Vi boede alle Tre udenfor Gymnasiet.
     Paris havde emanciperet os. Vi vare ingenlunde længere de samme Vilde, som fordum levede udenfor den virkelige Verden. Da den italienske Krig brød ud, vare vi fuldkommen inde i de politiske Forhold, der havde hidført den. Vi diskuterede Krigen som Statsmænd og Politikere. Det var den Gang Mode paa Gymnasiet at følge Armeernes Bevægelser paa Kortet. Paa Salen sysselsatte vi os med at punktere de forskjellige Korpsers Stillinger og levere hinanden Slag.
     Men vor Hovedlidenskab var dog at læse Aviserne for at holde os <span lang="fr">à jour</span>. Vi, der boede udenfor Gymnasiet, paatog os at skaffe Blade af alle Formater og alle Farver. Vi kom med fulde Lommer, med vore Overfrakker forede med tykke Lag Papir, bepansrede fra Hoved til Fød. Aviserne cirkulerede fra Klasse til Klasse, man forsømte Stilene og slugte Nyhederne bag Naboens Ryg.
@@ -144,7 +148,9 @@ Jeg var fjorten Aar gammel, da Krimkrigen udbrød. Jeg gik den Gang i Skole i Ai
     Under den lange Fortælling betragtede Julien ufravendt sin Broder. Maaske hørte han slet ikke efter, han var blot glad over at se ham. Jeg glemmer aldrig den Aften, jeg tilbragte i denne elendige Kafé, der syntes saa fredelig. Langt borte hørte jeg Paris’ Festlarmen, jeg fornam den fanesmykkede og illuminerede uhyre By, imedens den unge Soldat førte os over Solferinos blodige Slagmark.
     Da Louis var færdig, rystede Julien paa Hovedet og sagde:
     „Jaja, jeg har dig igjen; Resten er mig ligegyldig!“
+
 <nonum><center>III.</center></nonum>
+
     Jeg maa ende disse Krigshistorier med at omtale vore Nederlag i 1870. Jeg kan sige, hvad Krigene have været for min Generation, for de Mænd, som nutildags nærme sig Fyrrerne og som siden de unyttige Sejre paa Krim og i Italien kun have kjendt de forfærdelige Ulykker i det sidste Felttog.
     I 1870, elleve Aar efter hvad jeg har omtalt, vare vi Mænd. Louis var avanceret til Kaptejn, Julien levede det halvt ørkesløse og halvt stundesløse Liv, som føres af rige Parisere, der omgaas meget med Kunstnere og Literater uden nogensinde selv at have Kraft til at røre en Pensel eller en Pen. Dog havde han offentliggjort en ganske net Digtsamling, men var blevet staaende derved. Vi saas hyppigt; han bragte mig Hilsener fra Broderen, som laa i Garnison ude i Provinserne.
     Krigen i 1870 var meget upopulær. Men paa Grund af den Nationalforfængelighed, jeg har omtalt, var dog den store Mængde fast overbevist om, at Sejren var os vis; man disputerede kun om, hvormange Dage vore Soldater behøvede for at komme til Berlin. Denne Sejrstryghed skrev sig fra den Tid, hvor vore Hære marcherede Evropa rundt som Sejerherrer. Ak! nutildags ere vi helbredede for denne Forfængelighed.

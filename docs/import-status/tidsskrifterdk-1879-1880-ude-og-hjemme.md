@@ -2,7 +2,7 @@
 
 Opgave: #2513. Kildegennemgang afsluttet 5. december 2026.
 
-Digte, noveller og relevante litterære citater fra de bevarede sider er
+Selvstændige digte og noveller fra de bevarede sider er
 indsat og gennemgået i uafhængig anden facsimilekorrektur. Efter brugerens
 særskilte ønske er hele Otto Borchsenius’ biografiske artikel om F. L.
 Liebenberg, trykt side 45–49, medtaget, inklusive brev og digte.
@@ -33,7 +33,7 @@ Eksisterende tekst-id’er er bevaret. Dokumenterede forfatteridentiteter,
 originalforlæg, oversættelsesrelationer, varianter, personmetadata og portrætter
 er indarbejdet; usikre konkrete forlæg er ikke gættet.
 
-Alle 192 poesiblokke i tredje årgang har manuelle, kildebaserede tællinger;
+Ved den oprindelige import fik alle 192 poesiblokke i tredje årgang manuelle, kildebaserede tællinger;
 alle 386 kandidater i den ufiltrerede helværksanalyse har individuelle dispositioner.
 De offentlige farvefacsimiler er overført og kontrolleret. OCR er et
 hjælpemiddel og er ikke brugt som korrekturattest.
@@ -44,3 +44,8 @@ Liebenberg-artiklen er den udtrykkeligt bestilte undtagelse.
 
 Detaljerede kildejournaler og checkpoints ligger uden for repositoryet i
 `/tmp/kalliope-2512-2513/`. PR-beskrivelsen angiver de endelige test- og CI-resultater.
+
+Efter brugerens review er løsrevne citatuddrag og deres korte oversættelser
+fjernet fra tekstudvalget. Citater inde i medtagne, sammenhængende tekster
+er bevaret i deres kontekst. Teksternes kildehenvisninger arver nu nummerets
+fulde bibliografi og bidrager selv med sidetal og facsimileoplysninger.
