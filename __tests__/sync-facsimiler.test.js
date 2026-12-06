@@ -60,7 +60,7 @@ describe('sync-facsimiler', () => {
       'digter med mellemrum/værk.pdf',
       'digter med mellemrum/værk/000.jpg',
       'digter med mellemrum/værk/1000.jpg',
-      'digter med mellemrum/værk/t/000-w100.jpg',
+      'digter med mellemrum/værk/t/000-w250.jpg',
       'digter med mellemrum/værk/t/1000-w800.jpg',
       'poet/UPPER.PDF',
     ];
@@ -68,7 +68,7 @@ describe('sync-facsimiler', () => {
       'poet/work/scan-001.ppm', 'poet/work/scan-002.pbm',
       'poet/work/image.jp2', 'poet/work/000.png', 'poet/work/000.webp',
       'poet/work/000.jpg.tmp-123.jpg', 'poet/work/cover.jpg',
-      'poet/work/t/000-w999.jpg', 'poet/work/t/000-w800.jpg.tmp-123.jpg',
+      'poet/work/t/000-w100.jpg', 'poet/work/t/000-w600.jpg', 'poet/work/t/000-w999.jpg', 'poet/work/t/000-w800.jpg.tmp-123.jpg',
       'poet/work/nested/000.jpg', 'poet/work/t/work.pdf',
       'poet/work/.AppleDouble/000.jpg', '.hidden/work/000.jpg',
       'poet/.work/000.jpg', 'poet/._work.pdf', 'poet/work/._000.jpg',

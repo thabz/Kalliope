@@ -5,7 +5,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { promisify } from 'util';
 import plimit from 'p-limit';
-import { buildThumbnails } from './libs/helpers.js';
+import { buildFacsimileThumbnails } from './libs/facsimile-thumbnails.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -26,12 +26,6 @@ const usage = () => {
   console.error(
     'Brug: npm run build-facsimiles -- <extract|reextract|thumbnails|all>'
   );
-};
-
-const facsimileThumbnailOutputPath = (fullFilename, width, ext) => {
-  return fullFilename
-    .replace(/\.jpg$/, `-w${width}.${ext}`)
-    .replace(/\/([^/]+)$/, '/t/$1');
 };
 
 const pageFilename = pageIndex => {
@@ -361,9 +355,7 @@ const extract = async force => {
 
 const thumbnails = async () => {
   console.log(`Genererer thumbnails i ${facsimilesDir}.`);
-  await buildThumbnails(facsimilesDir, null, {
-    thumbnailOutputPath: facsimileThumbnailOutputPath,
-  });
+  await buildFacsimileThumbnails(facsimilesDir);
 };
 
 const printSyncCommand = () => {

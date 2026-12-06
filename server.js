@@ -8,6 +8,7 @@ import { createServer } from 'http';
 import { dirname } from 'path';
 import { fileURLToPath } from 'url';
 import elasticSearchClient from './tools/libs/elasticsearch-client.js';
+import { facsimileThumbnailRedirect } from './common/facsimile-images.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const publicDirectory = resolve(__dirname, 'public');
@@ -254,6 +255,13 @@ app.prepare().then(() => {
     const { pathname } = requestUrl;
     const query = Object.fromEntries(requestUrl.searchParams);
     setCacheHeaders(pathname, res);
+
+    const facsimileRedirect = facsimileThumbnailRedirect(pathname);
+    if (facsimileRedirect !== null) {
+      res.writeHead(302, { Location: `${facsimileRedirect}${requestUrl.search}` });
+      res.end();
+      return;
+    }
 
     if (pathname.indexOf('/static/') === 0) {
       const location = req.url.replace(/^\/static/, '');

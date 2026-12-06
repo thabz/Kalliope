@@ -11,4 +11,9 @@ const fallbackThumbnailSrc = (src, postfix) => {
     .replace(/\/([^/]+)\.jpg$/, `/t/$1${postfix}`);
 };
 
-export { thumbnailSrc, fallbackThumbnailSrc };
+export { thumbnailSrc, fallbackThumbnailSrc, imageWidthsForSrc };
+import { facsimileImageWidths, isFacsimileImage } from './facsimile-images.js';
+import { availableImageWidths } from './commondata.js';
+
+const imageWidthsForSrc = src => isFacsimileImage(src) === true
+  ? facsimileImageWidths : availableImageWidths;

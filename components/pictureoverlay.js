@@ -44,17 +44,6 @@ const BiggerPicture = ({ picture, controls }) => {
     src,
     CommonData.fallbackImagePostfix
   );
-  const srcSet = CommonData.availableImageFormats
-    .map((ext) => {
-      return CommonData.availableImageWidths
-        .map((width) => {
-          const filename = ImagePaths.thumbnailSrc(src, width, ext);
-          return `${filename} ${width}w`;
-        })
-        .join(', ');
-    })
-    .join(', ');
-
   const alt = picture.content_html != null || picture.transcription != null
     ? '' //Strings.trimHtml(picture.content_html)
     : 'Billede';

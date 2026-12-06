@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { availableImageWidths } from '../common/commondata.js';
+import { facsimileImageWidths } from '../common/facsimile-images.js';
 
 const thumbnailPattern = new RegExp(
-  `^[^/.][^/]*\\/[^/.][^/]*\\/t\\/\\d{3,}-w(?:${availableImageWidths.join('|')})\\.jpg$`
+  `^[^/.][^/]*\\/[^/.][^/]*\\/t\\/\\d{3,}-w(?:${facsimileImageWidths.join('|')})\\.jpg$`
 );
 
 // Only the formats and paths published by the current facsimile builder.
