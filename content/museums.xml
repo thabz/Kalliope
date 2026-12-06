@@ -675,4 +675,10 @@
     <country>dk</country>
     <link>https://romu.dk/</link>
   </museum>
+  <museum id="carnavalet">
+    <name>Musée Carnavalet</name>
+    <country>fr</country>
+    <link>https://www.carnavalet.paris.fr/</link>
+    <deep-link>https://www.parismuseescollections.paris.fr/en/node/${objId}</deep-link>
+  </museum>
 </museums>
