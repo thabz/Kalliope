@@ -24,6 +24,8 @@ def safe_path(root, relative):
     if Path(relative).is_absolute() or '..' in parts:
         raise ValueError('Unsafe relative path: ' + relative)
     filename = root / relative
+    if filename.parent.name == '.AppleDouble' and filename.parent.is_symlink():
+        raise ValueError('Symbolic metadata directory: ' + relative)
     if os.path.commonpath([str(root), str(filename.parent.resolve())]) != str(root):
         raise ValueError('Path leaves the facsimile directory: ' + relative)
     return filename
@@ -84,6 +86,8 @@ def plan(root, index_file, manifest):
                             raise ValueError('Target no longer matches verified output: ' + target)
                         targets[target] = {'stat': actual, 'hash': expected['hash']}
                     for filename in (Path(item.path), thumb_dir / '.AppleDouble' / item.name):
+                        if filename.parent.name == '.AppleDouble' and filename.parent.is_symlink():
+                            continue
                         if not filename.exists() or filename.is_symlink():
                             continue
                         info = fingerprint(filename)

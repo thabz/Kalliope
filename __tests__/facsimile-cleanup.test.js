@@ -27,6 +27,26 @@ describe('targeted facsimile cleanup', () => {
     expect(fs.existsSync(path.join(root,'poet/work/t/000-w800.webp'))).toBe(false);
     for(const p of ['poet/work.pdf','poet/work/000.jpg','poet/work/t/000-w250.jpg','poet/work/t/000-w500.jpg','poet/work/t/000-w800.jpg','poet/work/t/000-w999.jpg','poet/work/t/unreviewed.jpg','poet/work/t/001-w100.jpg'])expect(fs.existsSync(path.join(root,p))).toBe(true);
   });
+  it('preserves metadata reached through a symbolic directory',()=>{
+    const metadata=path.join(root,'poet/work/t/.AppleDouble');
+    const unreviewed=path.join(root,'unreviewed-metadata');
+    fs.renameSync(metadata,unreviewed);fs.symlinkSync(unreviewed,metadata,'dir');
+    expect(run('plan',root,index,manifest).status).toBe(0);
+    expect(JSON.parse(fs.readFileSync(manifest+'.summary.json')).count).toBe(2);
+    expect(run('apply',root,manifest).status).toBe(0);
+    expect(fs.existsSync(path.join(root,'poet/work/t/000-w100.jpg'))).toBe(false);
+    expect(fs.lstatSync(metadata).isSymbolicLink()).toBe(true);
+    expect(fs.existsSync(path.join(unreviewed,'000-w100.jpg'))).toBe(true);
+  });
+  it('deletes nothing when a metadata directory becomes a symbolic link after planning',()=>{
+    expect(run('plan',root,index,manifest).status).toBe(0);
+    const metadata=path.join(root,'poet/work/t/.AppleDouble');
+    const unreviewed=path.join(root,'unreviewed-metadata');
+    fs.renameSync(metadata,unreviewed);fs.symlinkSync(unreviewed,metadata,'dir');
+    expect(run('apply',root,manifest).status).not.toBe(0);
+    expect(fs.existsSync(path.join(root,'poet/work/t/000-w100.jpg'))).toBe(true);
+    expect(fs.existsSync(path.join(unreviewed,'000-w100.jpg'))).toBe(true);
+  });
   it('deletes nothing if a replacement changes after the plan',()=>{
     expect(run('plan',root,index,manifest).status).toBe(0);
     fs.appendFileSync(path.join(root,'poet/work/t/000-w800.jpg'),'changed');

@@ -196,7 +196,8 @@ python3 tools/facsimile-cleanup.py apply ROOT DELETE_MANIFEST
 ```
 
 Planen omfatter kun kendte, udfasede miniaturer for verificerede sider samt
-deres konkrete AppleDouble-modparter. Ukendte navne, sider uden verificeret
+deres konkrete AppleDouble-modparter. Symbolske metadata-mapper følges ikke.
+Ukendte navne, sider uden verificeret
 erstatning, kilde-PDF'er og side-JPEG'er bevares. Manifestet og tilstandsmapper
 skal ligge uden for det offentlige billedtræ. Før første sletning verificeres
 hele planen, dens checksum, filernes identitet og erstatningsfilerne. Ændringer
