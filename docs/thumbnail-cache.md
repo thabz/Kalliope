@@ -145,9 +145,9 @@ Værktøjet bruger `jpegtran -copy all -optimize -progressive`, validerer APP-/C
 metadata og identiske afkodede RGB-pixels og erstatter kun med en mindre fil.
 Kildeændringer undervejs og encoder-/valideringsfejl stopper kørslen; originalen
 bevares ved den fejlede optimering. Historiske `.jpg`-filer, som reelt indeholder
-et andet afkodeligt billedformat, bevares byte for byte og registreres i
-`retainedSources`; deres JPEG-miniaturer kan stadig genbygges. Ugyldige eller
-beskadigede billeder afbryder kørslen. Færdige sider har checksum-checkpoints,
+PNG-data, bevares byte for byte og registreres i
+`retainedSources`; deres JPEG-miniaturer kan stadig genbygges. Andre formater og
+beskadigede billeder afbryder kørslen uden forsøg på PDF-rendering. Færdige sider har checksum-checkpoints,
 og de nye miniaturer bruger den normale miniaturecache. Alle nye miniaturer
 afprøves ved fuld afkodning og kontrol af pixelmål før et outputmanifest skrives.
 

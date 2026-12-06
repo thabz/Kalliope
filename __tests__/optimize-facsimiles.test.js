@@ -52,6 +52,15 @@ describe('facsimile maintenance', () => {
     }
   });
 
+  it('rejects PDF content disguised as .jpg without invoking an encoder', async () => {
+    const page = path.join(dir, '000.jpg'), before = Buffer.from('%PDF-1.4\nnot a raster image');
+    fs.writeFileSync(page, before);
+    await expect(optimizeFacsimileJpeg(page, path.join(dir, 'temp'), {
+      command: async () => { throw new Error('must not invoke an encoder'); },
+    })).rejects.toThrow('hverken JPEG eller PNG');
+    expect(fs.readFileSync(page)).toEqual(before);
+  });
+
   it('retains the original and clears work files if an encoder changes pixels', async () => {
     const page = path.join(dir,'000.jpg'); await createPage(page);
     const before = fs.readFileSync(page);
