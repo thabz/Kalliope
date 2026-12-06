@@ -160,7 +160,9 @@ skal være på samme filsystem, så validerede filer kan publiceres med atomisk
 rename. I Docker skal deres fælles overmappe bind-monteres én gang, fx
 `-v /data/job:/job`, med argumenterne `/job/root /job/state`; to separate
 bind-mounts kan give `EXDEV`, selv når værtsmapperne ligger på samme disk.
-Kør containeren med værtens bruger-id og en skrivbar cachemappe. `jpegtran`
+Kør containeren med værtens bruger-id og en skrivbar cachemappe. Compose-tjenesten
+`facsimile-builder` gemmer cachen i værtens `caches`, så checkpoints overlever
+containerens levetid. `jpegtran`
 findes i facsimile-builder-imaget; lokalt kan binæren vælges med
 `KALLIOPE_JPEGTRAN`.
 

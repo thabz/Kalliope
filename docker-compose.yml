@@ -82,6 +82,7 @@ services:
       KALLIOPE_SHARP_CACHE_MEMORY: 64
     volumes:
       - ./facsimiles:/app/facsimiles
+      - ./caches:/app/caches
     command: >
       sh -c "npm run build-facsimiles -- all"
 
