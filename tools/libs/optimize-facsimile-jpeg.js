@@ -66,9 +66,7 @@ export const optimizeFacsimileJpeg = async (filename, tempDir, options = {}) => 
       return { changed: false, before: before.length, after: before.length, originalHash, hash: originalHash };
     }
     const originalMetadata = jpegMetadata(before);
-    if (JSON.stringify(originalMetadata) !== JSON.stringify(jpegMetadata(candidate))) {
-      throw new Error(`JPEG-metadata ændret: ${filename}`);
-    }
+    const metadataPreserved = JSON.stringify(originalMetadata) === JSON.stringify(jpegMetadata(candidate));
     const a = await decoded(before);
     const b = await decoded(candidate);
     if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(`JPEG-pixels ændret: ${filename}`);
@@ -76,6 +74,11 @@ export const optimizeFacsimileJpeg = async (filename, tempDir, options = {}) => 
     if (currentStat.size !== originalStat.size || currentStat.mtimeMs !== originalStat.mtimeMs ||
         sha256(await fs.readFile(filename)) !== originalHash) {
       throw new Error(`Kildefil ændret under optimering: ${filename}`);
+    }
+    if (metadataPreserved === false) {
+      return { changed: false, before: before.length, after: before.length,
+        originalHash, hash: originalHash, pixels: a, retainedReason: 'jpeg-metadata-change',
+        metadata: sha256(JSON.stringify(originalMetadata)) };
     }
     await fs.chmod(temporary, originalStat.mode & 0o777);
     await fs.rename(temporary, filename);

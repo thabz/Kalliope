@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import sharp from 'sharp';
+import { execFileSync } from 'node:child_process';
 import { optimizeFacsimileJpeg, jpegMetadata } from '../tools/libs/optimize-facsimile-jpeg.js';
 import { buildFacsimileThumbnails, facsimileThumbnailOutputPath } from '../tools/libs/facsimile-thumbnails.js';
 import { buildThumbnails } from '../tools/libs/thumbnails.js';
@@ -69,6 +70,25 @@ describe('facsimile maintenance', () => {
     }})).rejects.toThrow(/pixels|metadata/);
     expect(fs.readFileSync(page)).toEqual(before);
     expect(fs.readdirSync(path.join(dir,'temp'))).toEqual([]);
+  });
+
+  it('discards a smaller pixel-identical candidate when its metadata differs', async () => {
+    const page = path.join(dir, '000.jpg'); await createPage(page);
+    const before = fs.readFileSync(page);
+    const result = await optimizeFacsimileJpeg(page, path.join(dir, 'temp'), {
+      command: async (cmd, args) => {
+        execFileSync(cmd, args);
+        const output = args[args.indexOf('-outfile') + 1], data = fs.readFileSync(output);
+        const comment = Buffer.from('new metadata');
+        fs.writeFileSync(output, Buffer.concat([data.subarray(0, 2),
+          Buffer.from([0xff, 0xfe, 0, comment.length + 2]), comment, data.subarray(2)]));
+      },
+    });
+    expect(result.changed).toBe(false);
+    expect(result.retainedReason).toBe('jpeg-metadata-change');
+    expect(result.hash).toBe(result.originalHash);
+    expect(fs.readFileSync(page)).toEqual(before);
+    expect(fs.readdirSync(path.join(dir, 'temp'))).toEqual([]);
   });
 
   it('retains the original if jpegtran fails after creating a temporary file', async () => {

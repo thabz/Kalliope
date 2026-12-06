@@ -143,8 +143,11 @@ regulære `ROOT/<digter>/<værk>/<side>.jpg`. Ingen PDF åbnes. Kør i afgrænse
 portioner med samme normale mappestruktur og en separat tilstandsmappe.
 Værktøjet bruger `jpegtran -copy all -optimize -progressive`, validerer APP-/COM-
 metadata og identiske afkodede RGB-pixels og erstatter kun med en mindre fil.
-Kildeændringer undervejs og encoder-/valideringsfejl stopper kørslen; originalen
-bevares ved den fejlede optimering. Historiske `.jpg`-filer, som reelt indeholder
+Kildeændringer undervejs, pixelafvigelser og encoder-/afkodningsfejl stopper
+kørslen; originalen bevares ved den fejlede optimering. Kandidater med ændrede
+metadata kasseres, originalen beholdes byte for byte, og undtagelsen registreres
+som `jpeg-metadata-change` i `retainedSources`. Det gælder også, når jpegtran
+alene tilføjer en JFIF-header til en fil, som ikke havde den. Historiske `.jpg`-filer, som reelt indeholder
 PNG-data, bevares byte for byte og registreres i
 `retainedSources`; deres JPEG-miniaturer kan stadig genbygges. Andre formater og
 beskadigede billeder afbryder kørslen uden forsøg på PDF-rendering. Færdige sider har checksum-checkpoints,
