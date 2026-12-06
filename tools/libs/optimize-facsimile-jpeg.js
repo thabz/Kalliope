@@ -45,6 +45,14 @@ const decoded = async buffer => {
 export const optimizeFacsimileJpeg = async (filename, tempDir, options = {}) => {
   const before = await fs.readFile(filename);
   const originalHash = sha256(before);
+  // Some historical .jpg files contain PNG data. Preserve their complete
+  // original bytes and record the exception; Sharp can still build JPEG thumbs.
+  if (before[0] !== 0xff || before[1] !== 0xd8) {
+    const metadata = await sharp(before, { failOn: 'warning' }).metadata();
+    const pixels = await decoded(before); // Reject corrupt/non-image inputs.
+    return { changed: false, before: before.length, after: before.length,
+      originalHash, hash: originalHash, pixels, retainedReason: `source-format-${metadata.format}` };
+  }
   const temporary = path.join(tempDir, `${randomUUID()}.jpg`);
   await fs.mkdir(tempDir, { recursive: true });
   const originalStat = await fs.stat(filename);

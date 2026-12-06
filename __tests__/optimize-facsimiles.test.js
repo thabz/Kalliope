@@ -29,6 +29,29 @@ describe('facsimile maintenance', () => {
     expect(fs.readdirSync(path.join(dir,'temp'))).toEqual([]);
   });
 
+  it('preserves a PNG disguised as .jpg and builds valid JPEG thumbnails from it', async () => {
+    process.chdir(dir);
+    const root = path.join(dir, 'facsimiles'), work = path.join(root, 'poet', 'work');
+    fs.mkdirSync(work, { recursive: true });
+    const page = path.join(work, '000.jpg');
+    const before = await sharp({ create: { width: 120, height: 200, channels: 3, background: '#ccbb99' } })
+      .png().toBuffer();
+    fs.writeFileSync(page, before);
+    const result = await optimizeFacsimileJpeg(page, path.join(dir, 'temp'), {
+      command: async () => { throw new Error('jpegtran must not receive PNG data'); },
+    });
+    expect(result.changed).toBe(false);
+    expect(result.retainedReason).toBe('source-format-png');
+    expect(fs.readFileSync(page)).toEqual(before);
+    expect((await buildFacsimileThumbnails(root)).generatedOutputs).toBe(3);
+    for (const width of [250, 500, 800]) {
+      const output = facsimileThumbnailOutputPath(page, width, 'jpg');
+      const { info } = await sharp(output).raw().toBuffer({ resolveWithObject: true });
+      expect([info.width, info.height]).toEqual([120, 200]);
+      expect((await sharp(output).metadata()).format).toBe('jpeg');
+    }
+  });
+
   it('retains the original and clears work files if an encoder changes pixels', async () => {
     const page = path.join(dir,'000.jpg'); await createPage(page);
     const before = fs.readFileSync(page);

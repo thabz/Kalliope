@@ -80,6 +80,8 @@ for (const filename of pages) {
 const stats = { pages: pages.length, optimized: [...previous.values()].filter(r => r.changed === true).length,
   sourceBeforeBytes: [...previous.values()].reduce((sum, r) => sum + r.before, 0),
   sourceAfterBytes: [...previous.values()].reduce((sum, r) => sum + r.after, 0),
+  retainedSources: [...previous.values()].filter(r => r.retainedReason != null)
+    .map(r => ({ path: r.path, reason: r.retainedReason })),
   thumbnailBytes: outputBytes, elapsedMs: performance.now() - start,
   profile: { widths: facsimileImageWidths, jpeg: facsimileJpegOptions }, versions: sharp.versions };
 fs.writeFileSync(path.join(stateDir, 'outputs.json'), JSON.stringify(outputs));
