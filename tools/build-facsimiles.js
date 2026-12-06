@@ -121,6 +121,13 @@ const validateExtractedPages = (imagesDir, pageCount) => {
       throw new Error(`${imagesDir} mangler ${filename}.`);
     }
   }
+
+  const jpgNames = new Set(jpgs);
+  const unexpected = fs.readdirSync(imagesDir, { withFileTypes: true })
+    .filter(entry => entry.isFile() === false || jpgNames.has(entry.name) === false);
+  if (unexpected.length > 0) {
+    throw new Error(`${imagesDir} indeholder ikke-godkendte filer: ${unexpected.map(entry => entry.name).join(', ')}.`);
+  }
 };
 
 const getPageCount = async (fullFilename, command = execFileAsync) => {

@@ -56,6 +56,7 @@ page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-pp
     const imagesDir = path.join(tmpdir, 'images');
     fs.mkdirSync(imagesDir);
     const calls = [];
+    let extractionDir;
     const command = async (cmd, args) => {
       calls.push({ cmd, args });
 
@@ -78,6 +79,9 @@ page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-pp
 
       if (cmd === 'pdfimages') {
         const prefix = args[args.length - 1];
+        extractionDir = path.dirname(prefix);
+        fs.writeFileSync(`${prefix}-001-000.ppm`, 'unused bitmap');
+        fs.writeFileSync(`${prefix}-001-000.pbm`, 'unused mask');
         const filename = `${prefix}-002-001.jpg`;
         fs.writeFileSync(filename, 'safe page 2');
         return { stdout: '' };
@@ -98,6 +102,7 @@ page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-pp
       { command }
     );
 
+    expect(fs.existsSync(extractionDir)).toBe(false);
     expect(fs.readdirSync(imagesDir).sort()).toEqual([
       '000.jpg',
       '001.jpg',
@@ -121,4 +126,19 @@ page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-pp
     expect(() => validateExtractedPages(tmpdir, 2)).not.toThrow();
     expect(() => validateExtractedPages(tmpdir, 3)).toThrow(/3 sider/);
   });
+
+  it.each(['scratch.ppm', 'scratch.pbm', '000.jpg.tmp-123', '.AppleDouble'])(
+    'rejects extraction residue %s before publication', filename => {
+      fs.writeFileSync(path.join(tmpdir, '000.jpg'), 'page');
+      fs.writeFileSync(path.join(tmpdir, filename), 'residue');
+      expect(() => validateExtractedPages(tmpdir, 1)).toThrow(/ikke-godkendte filer/);
+    }
+  );
+
+  it('rejects symlink pages before publication', () => {
+    fs.writeFileSync(path.join(tmpdir, 'target'), 'page');
+    fs.symlinkSync(path.join(tmpdir, 'target'), path.join(tmpdir, '000.jpg'));
+    expect(() => validateExtractedPages(tmpdir, 1)).toThrow(/ikke-godkendte filer/);
+  });
+
 });
