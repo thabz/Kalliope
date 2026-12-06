@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1879-ude-og-hjemme-80" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1879-ude-og-hjemme-80" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1878-1879-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 80</title>
   <subtitle>Udvalgte bidrag. 13. april 1879</subtitle>
@@ -15,89 +15,172 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1879</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204516" author="anonym1800dk">
+<text id="boysen2026120506" author="boysen" aliases="anonym1800dk20261204516">
 <head>
   <title>Fra min Lænestol</title>
   <firstline>Er jeg en Drot? Har Fødslen banet mig</firstline>
-  <dates><published>1879-04-13</published></dates>
+  <dates><published>1879-04-13</published><written>1879-02-27</written></dates>
   <notes>
-    <note editorial="true">Oversættelse af Henry Wadsworth Longfellows <xref type="translation" poem="longfellow2026120302"/>. Oversættelsen er signeret „A. Boysen“.</note>
+    <!-- Trykt oversætterangivelse: Oversat af A. B. -->
+    <note editorial="true" type="translation-source">Oversættelse af Henry Wadsworth Longfellow: <xref type="translation" poem="longfellow2026120302"/>, in: <i>Ultima Thule</i>, 1880, s. 17–20 (senere tekstudgave).</note>
   </notes>
-  <source pages="277-278" facsimile-pages="295-296" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n294/mode/1up">
-    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <translator id="anonym1800dk">A. Boysen</translator>
-    <volume>2. Aargang</volume>
-    <year>1879</year>
-  </source>
-  <quality>korrektur1,kilde,side</quality>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
+  <!-- Trykt byline: Henry W. Longfellow. -->
+  <source pages="277-278" facsimile-pages="295-296" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n294/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
+<prose>
+<center>Longfellows nyeste Digt</center>
+<center>Ved <b>A. B.</b></center>
+
+Den 27de Februar fejrede Longfellow sin Fødselsdag. Skjønt han fyldte 72 Aar, synes dog Alderen endnu ikke at have lagt sin Haand tungt paa ham; thi han sér efter en Korrespondents Beretning i „The Athenæum“ ud som en af de Mænd, der aldrig ældes. I Anledning af hans Fødselsdag havde alle Børnene i de offentlige Skoler i Cambridge (nær ved Boston), hvor Longfellow i 18 Aar var Lærer ved Harvard College, skillinget sammen (Bidragene varierede mellem 7 og 75 Øre) til en Hædersgave. Denne bestod i en Stol forfærdiget af det Kastanietræ, der omtales i Longfellow’s bekjendte Digt „The Village Blacksmith“. Træet var farvet sort og pragtfuldt udskaaret, Sædet var af grønt Læder. Longfellow kaldte Stolen sin Trone og takkede Børnene i nedenstaaende Digt, som „The Athenæum“s Korrespondent fik af Digteren, før det blev offentliggjort i Amerika.
+</prose>
 <poetry>
 Er jeg en Drot? Har Fødslen banet mig
-    til denne Trone Vej?
+  til denne Trone Vej?
 Hvad Grund, hvad hellig Rettighed mig gav
-    paa dette Sæde Krav?
+  paa dette Sæde Krav?
 
 Kun Sangens Guddomskrav mig give vil
-    maaske en Ret dertil,
+  maaske en Ret dertil,
 fordi Kastanietræet jeg en Gang
-    i fordums Tid besang.
+  i fordums Tid besang.
 
 Jeg husker det saa godt i al dets Pragt,
-    naar Grenens grønne Dragt
+  naar Grenens grønne Dragt
 mig skygged som en kjølig Grottes Tag
-    paa Somrens hede Dag.
+  paa Somrens hede Dag.
 
 Det stod ved Smedjens Indgang; Blomsten hvid
-    med Sødme lokked did
+  med Sødme lokked did
 hver lille Bi, til Summen fra dets Skjød
-    som fra en Kube lød.
+  som fra en Kube lød.
 
 Og naar saa Høstens Vind med Raab og Larm
-    rev i dets grønne Arm,
+  rev i dets grønne Arm,
 da bristed Hylstret, og Kastanien blank
-    til Jorden hurtig sank.
+  til Jorden hurtig sank.
 
 Her staa dets Rester; man til sidst for dem
-    fandt her hos mig et Hjem;
+  fandt her hos mig et Hjem;
 ved Arnen lyder deres Hvisken blid
-    om den forsvundne Tid.
+  om den forsvundne Tid.
 
 Med al sin Magt den danske Konge ej
-    fik standset Bølgens Vej;
+  fik standset Bølgens Vej;
 i denne Stol tilbage jeg i Sang
-    kan rulle Tidens Gang.
+  kan rulle Tidens Gang.
 
 Som Syner svæver mig igjen forbi
-    hver Blomst, hver Bi;
+  hver Blomst, hver Bi;
 jeg hører Børnestemmers muntre Gjald
-    de brune Frugters Fald.
+  de brune Frugters Fald.
 
 <pb n="278" facs="295.jpg"/>Jeg Smeden sér ved Essens Ild at staa;
-    jeg hører Bælgen gaa,
+  jeg hører Bælgen gaa,
 og Hamrene, som træffe tungt og tit
-    Jærnet af Hede hvidt.
+  Jærnet af Hede hvidt.
 
 En Jubelfest i Dag I har mig skabt;
-    min Ungdom har jeg tabt,
+  min Ungdom har jeg tabt,
 I, kjære Børn, gjengive mig den Vaar,
-    skjønt over „Støvets Aar“.
+  skjønt over „Støvets Aar“.
 
 Erindring ejer ikke Tanken blot,
-    nej, Hjærtet gjemmer godt
+  nej, Hjærtet gjemmer godt
 hvert Mindetegn, hvori en Givers Sind
-    er kjærligt virket ind.
+  er kjærligt virket ind.
 
 Jer Kjærlighed har kaldt til Liv igjen
-    det døde Træ; kun den
+  det døde Træ; kun den
 bevirked, at den Gren, som bladløs hang
-    blomstrer igjen i Sang.
+  blomstrer igjen i Sang.
 
 <nonum>D. 27de Febr. 79.</nonum>
 <nonum><right><b>Henry W. Longfellow.</b></right></nonum>
 </poetry>
+</body>
+</text>
+
+<text id="ritto2026120401" author="ritto" ignore-tests="period-space">
+<head>
+  <title>Kystsejleren ved Kap Fréhel</title>
+  <subtitle>Af <b>Th. Pavie.</b> Oversat af <b>O. P. Ritto.</b></subtitle>
+  <dates><published>1879-04-13</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
+    <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
+    <note editorial="true">Fortsættes i <a poem="ritto2026120402">nr. 81</a>.</note>
+  </notes>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
+  <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. -->
+  <source pages="278-282" facsimile-pages="296-300" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n295/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<!-- Kildens særpræg i ordformer og tegnfølger er bevaret efter fuld uafhængig facsimilekontrol. -->
+<body>
+<prose>
+
+<center>I.</center>
+
+En Søstads Havn er som en svømmende By med sine store, vigtige Handelskvarterer, sine travle Gader, hvor Smaahandelen florerer, og sine fattige Forstæder. Rigdommen og Velstanden ere repræsenterede dér af de langs Bolværket liggende og ved stærke Jærnkjæder fastsurrede store, smukt malede, kobberforhudede Handelsskibe med høje, slanke Master, og af alle Slags Smaaskibe af lavere Rang — Brigger, Goaletter, Fiskerbaade med røde Sejl og overstrøgne med et tykt Lag Tjære. Endelig ere de kluntede og ubestemmelige Smaafartøjer, som i al Ydmyghed have trukket sig tilbage til en afsides Krog af Havnebassinet, Billeder paa den Fattigdom, der skjuler sin Usselhed. Til den sidste Kategori hørte et lille Fartøj, der var tiltaklet som en Slup, og paa hvis Bagstavn en uøvet Haand, uden Tvivl Skipperens, havde forsøgt at male med hvide Bogstaver Navnet „Victorine“. Enten maa Pladsen have været ham for lille eller ogsaa har han ikke kunnet tilendebringe det for ham saa uvante Arbejde, — nok er det, Slutningsvokalen manglede. Desuden vare Bogstaverne hverken regelmæssige eller lige store — og Havet havde omtrent udslettet Halvdelen af dem. Skjønt altsaa Sluppens Navn var bleven saa omtrent ulæseligt, var der af de Folk, der i Saint-Malo færdedes ved Havnen, Ingen, der ikke kjendte „Victorine“ og dens Skipper, Jean-Marie Domeneuc. Det var en høj, ung Mand, stilfærdig i hele sin Optræden; i tre Aar havde han energisk kæmpet mod Stormen og ublide Kaar. Han tilbragte sine Dage og Nætter med at føre Skibsladninger Træ, Sten eller Sand, som han tog paa Højderne ved Rheden, ind i Saint-Malos Havn. Naar han havde udlosset her, vendte han tilbage til sin Landsby, der laa dybt inde i en af de Bugter, som Havet — jaget af Vestenvinden — har udhulet langs Klipperne, som strække sig lige fra Floden Rances Munding til Kap Fréhel. Naar han kom hjem, var der altid tre, fire unge Krabbefangere og Strandjægere, som hilste ham med muntre Tilraab. I denne afsides Bugt, hvor kun en eller anden ussel Fiskerjolle tilfældigvis kom hen, kunde „Victorine“ endelig nok tage sig ud af Noget, og Egnens unge Knøse stredes om den Ære at komme ombord til Jean-Marie og hjælpe ham med at øse den Mængde Saltvand, som efterhaanden trængte ind i Lasten.
+    En Dag var Jean-Marie tilligemed en lille Skibsdreng, der sejlede med ham mod at erholde Føden, i Færd med at opstable Knipper af Elmetræsrødder og Egekviste i Sluppen. Det var Lavvande, og Solstraalerne spillede i det fugtige Sand. „Victorine“, der laa paa Sandet tæt ved Klipperne, lignede et Marsvin, som de tilbagevigende Bølger forræderisk havde efterladt paa Strandbredden. Det var varmt; det var i Juli Maaned. Sveden perlede paa Jean-Maries Pande, og Drengen lignede en Hummer, som er bleven fanget, kogt og præpareret for at afgaa til Paris snarest mulig. Medens Sluppens Besætning — Manden og Drengen — saaledes ufortrødent arbejdede trods den brændende Sol, hørte man en Kvindestemme langt borte raabe: „Jean Marie, hej!“ Skjønt Jean-Marie er et meget almindeligt Navn paa Bretagnes Kyst, vendte Jean-Marie Domeneuc sig hurtig, men uden at slippe det tunge Brændeknippe, han holdt i Hænderne. Skibsdrengen satte sig ned, aftørrede sin Pande og benyttede dette lille Pusterum til at tage sig det lidt magelig. „Aa!“ raabte han, „det er Strandbetjentens Datter, den store Victorine . . Hvor mon hun skal hen med sin Paraply?“
+    Det var ganske rigtig Strandbetjentens Datter. Jean-Marie havde kjendt hende paa Stemmen. Forsigtig og varsom skred hun frem over de med et fugtigt Tanglag betrukne Stene og holdt sin Paraply op for Solen. En stor, skinnende hvid Hætte skjærmede hendes af smukt sort Haar ombølgede friske, smilende Ansigt; paa hendes fine, smaa Sko saa’ man, idet hun let løftede Kjolen for at kunne træde fast og sikkert paa de glatte Stene, et Par store, funklende Staalspænder. Da den unge Pige var naaet til Stedet, hvor den dyndede Jord ligesom gav efter for hendes Trin, opgav hun at naa videre frem, og kaldte igjen paa Jean-Marie. Denne kastede Brændeknippet, han bar, til Side og skyndte sig med stærke Skridt, dog uden at løbe, hen imod Victorine.
+    „Det er meget stygt af mig at forstyrre Dem i Deres Arbejde, Jean-Marie Domeneuc,“ sagde hun, „men jeg vilde gjærne spørge Dem, naar De sejler ned til Saint-Malo?“
+    „Ved Flodtid, ret snart, hen ad Klokken tre, tænker jeg,“ svarede Sømanden og kløede sig i Hovedet.
+    „Ja, for jeg vilde meget gjærne vide det. Min Gudmoder har skrevet mig til, at jeg skulde komme ned til hende snarest mulig. Jeg vilde nok sejle med Dem, hvis det da ikke foraarsager Dem nogen Ulempe. Vinden er god, ikke sandt?“
+    „Aa ja! Vinden er Sydsydvest. Havet er roligt. Jeg kan være i Saint-Malo, førend Solen gaar ned . . .“
+    „Naa ja, saa vil De nok tage mig med?“
+    „Ja, ganske vist!“ svarede Jean-Marie, som næppe vilde tro sine egne Øren; „men — der er kun det — De vil vist ikke kunne befinde Dem vel her ombord i Sluppen . . .“
+    „Aa, for en Tur paa tre, fire Timer, det betyder Intet! Ved Flodtid kommer jeg igjen med min Pakke. Farvel saa længe og Tak for Deres Venlighed.“
+    „Ingen Aarsag,“ svarede Jean-Marie.
+    Hensunken i Drømmerier blev Sømanden nogle Minuter staaende for at betragte den unge Pige, der langsomt fortsatte sin Vej op mellem Klipperne; saa gik han atter ned til sin lille Baad, tog energisk fat paa sit afbrudte Arbejde og var just færdig med at stuve Ladningen ombord, da Bølgernes Skvulpen forkyndte ham, at Floden vendte tilbage.
+    „Aa, hør du,“ sagde han til Drengen, „du maa feje der agterude, vaske, skrubbe og i det Hele taget gjøre mig Sluppen saa fin som en Admiralsbaad.“
+    „Det vil være vanskeligt, Skipper!“
+    „Mukker du, Dreng! Tag dig i Agt! . . . Hid med mit Barbervand! . . . du kan ogsaa selv trænge til at blive skrubbet, . . . og tag din røde Skjorte paa; det er jo Søndag idag. Giv mig min Overfrakke; stop lidt, se her! naar vi putte Ærmerne ind og lægger den nogle Gange sammen, saa har vi jo en Pude, som hun bekvemt kan sidde paa.“
+<pb n="279" facs="296.jpg"/>    „Hvem? Strandbetjentens Datter? . . . Sig mig, Skipper, er det efter hende at De kalder Sluppen Victorine?“
+    Med et Udtryk af krænket Værdighed vendte Jean-Marie Drengen Ryggen, knappede sin Uldtrøje helt op i Halsen og tog, for at skjule sine temmelig slidte Benklæder, et Par vide Sejldugsbuxer paa, som imidlertid ikke gik ham længer end til Knæerne. Hans Voxdugshat var paa flere Steder slemt medtaget af Sol og Regn, men da den blev skyllet over med Saltvand, fik den igjen en vis Glans. Jean-Marie tog den, trykkede den helt ned i Nakken og gav den et let Slag paa Pullen med sin flade Haand, som om han vilde sige: „Lad hende nu kun komme, den skjønne Victorine!“
+    Hun kom ogsaa ganske rigtig til den fastsatte Tid med sin lille Pakke under Armen og med Paraplyen opslaaet for Ansigtet. Da Jean-Marie saa’ hende, løb han øjeblikkelig hen til Rorstangen og plantede dér en pæn lille, hvid, nylig afbarket Pilekjæp, paa hvis Ende der vajede et Flag, rigtignok ikke større end en Haand. I dette Øjeblik følte Jean-Marie sig saa stolt og veltilfreds som en Admiral, der skal modtage en Suveræn ombord paa sin Tredækker. Sluppen blev halet tæt hen til Klipperevet, hvorfra Victorine, støttet til Skipperens kraftige Arm, kunde springe ombord; Storsejlet blev kantsat, Fokken hejst, og med en frisk vestlig Kuling strøg det lille Fartøj og dets lykkelige Skipper ned mod Saint-Malo.
+    Forhaabningsfulde Drømme, som kun Gud fornam, krydsede Jean-Marie Domeneucs Hjærne i den første halve Time af denne lykkelige Rejse. Den sjældne Ære, som den skjønne Victorine viste ham ved at gjøre Turen ombord paa hans Slup, fyldte ham med Henrykkelse; han glemte sine Anstrængelser og al sin Kummer. Han havde end ikke længer Øje for disse mange brogede Lapper, der næsten havde gjort hans Sejl til en Harlekinskaabe. Den unge Pige, der sad agterude paa det lille Fartøj, paa den snævre Plads, der var levnet mellem Skibsladningen og Roret, samlede sit Kjoleslæb og sit Silkeforklæde, som Blæsten haardnakket vedblev at slaa mod de tjærede Planker, op om sine Knæ. Bølgerne brødes mod Baadens Sider og kastede Skumperler op over Victorine. Vinden bragte kjendelig Uorden i den sirlige lille Kniplingskappes Stilling. Dersom hun havde læst Molière, vilde hun uden Tvivl have sagt: Hvad vilde jeg dog ogsaa paa den forbandede Galej! — Det varede heller ikke længe, før hun begyndte at se fortrædelig og misfornøjet ud. Jean-Marie blev overrasket og modfalden; han vidste ikke, hvad han skulde sige, og slog lidt beskjæmmet sit Øje ned. Senere hen paa Aftenen tog Blæsten til. Den lille Slup blev gynget temmelig stærkt, og Forstavnen dukkede flere Gange helt under Vand. Hvert Øjeblik gjennemblødt og kastet frem og tilbage, kunde det ikke være andet, end at Strandbetjentens Datter omsider maatte blive vred.
+    „Hvad fejler De?“ sagde Jean-Marie til hende. „Blæsten bliver stærkere, men Vejret er smukt: det har ingen Fare. Fryser De, saa hyl Dem ind i min Overfrakke.“
+    „Tak,“ svarede Victorine haanlig. „Deres Baad kommer ingen Vegne! Vi burde allerede nu have været der. . . . Se, hvor Vandet skyller ind!“
+    „Det er, fordi vi ere tæt ved Revlerne ved Moulinet, hvor Havet altid skummer lidt . . .“
+    I dette Øjeblik gav Skibsdrengen sig til at pumpe, hvilket han altid plejede at gjøre, naar de nærmede sig Saint-Malo. En sort, stinkende Vandmasse, som nær havde skaffet den unge Pige Kvalme, østes ud af Sluppens Bund.
+    „I Sandhed!“ udbrød hun med et Udtryk af Væmmelse, „De burde have forskaanet mig for dette, Jean-Marie! Jeg lader mig aldrig mere føre ombord i denne lille Slup, der siver Vand som en Vidiekurv!“
+    Jean-Marie sukkede. „Hvis jeg havde Raad dertil,“ svarede han halvhøjt, „vilde jeg lade bygge en smukkere, — man gjør, hvad man kan, for at bjærge Livet.“
+    Som han talte saaledes, kom et stolt Skib krydsende ud af Havnen og vendte tæt ved ham. Matroserne dér ombord vare „godt ladede“ og slyngede i deres Kaadhed de flaueste Vittigheder over mod den lille Slup. — „Oho! sikke’n Bøtte! Sikke’n Pæreskude! Sikke’n Trægrosserer! Halloj, Jean-Marie! hvor har du hentet den lille Frøken, som du skjuler saa pænt bag dine Brændestabler?“ — Det store Skib fortsatte majestætisk krydsende sin Vej, medens Jean-Marie med skjælvende Haand og blussende af Harme knugede Rorstangen. Krænket ved de spottende Bemærkninger, som ogsaa i Forbifarten naaede hende, vendte Victorine sig om med en vredladen Mine og stirrede længselsfuld mod Strandbredden.
+    Det var hen imod Aften; den synkende Sols Straaler funklede paa Vindusruderne i Saint-Malos høje Huse, der <pb n="280" facs="297.jpg"/>syntes at gjøre sig Umage for at rage op over Voldene. — Den lille Bys Havnedæmning plejer paa den Tid af Dagen og især om Sommeren at være opfyldt af Spaserende: gamle udtjente Søfolk, der fortælle hverandre om deres Eventyr og Togter der ude paa Havet, Rhedere og Mæglere, der med Kikkerten for Øjet ivrig spejde efter de ventede Skibe, hele Familier, der fra Landet ere komne her ud til Oceanets Bred for at bade og staa fortabte i Beskuelsen og grebne af det overraskende, prægtige Syn, som den umaadelige Havflade frembyder. Intet andet Sted naar Øjet saa vidt og langt ud over Havet som her fra Saint-Malos yderste Mole; intet Sted sér man ved Lavvande flere Revler, skarpe Klippepartier og Smaaøer tæt omgivne af Skjær; men heller intet andet Sted bliver lige saa hurtig igjen disse hemmelighedsfulde Grunde, som Jorden og Havet gjensidig fravriste hinanden, overskyllede af saa store Vandmasser. — Foruden de Spaserende, der hin Aften drev omkring paa Dæmningen, saa’ man ude paa Enden af denne nogle Fiskere, der sad og dinglede med Benene udenfor Brystværnet. Det var varmt i Vejret; de smaa Aborrer og Muller kappedes om at bide paa, ikke at tale om de lumske Krabber, som ret behændig forstode at bortsnappe Madingen, der var hængt paa Krogen. — Da det netop traf sig saa, at Jean-Maries Slup sejlede forbi Dæmningens yderste Ende, maatte følgelig Manges Blik komme til at hvile paa ham, og de Bemærkninger, han gav Anledning til, vare ikke alle velvillige.
+    „Kunde han nu ikke have holdt sig lidt længere borte!“ udbrød en Fisker, der maatte hale sin Snøre ind; „nu blev jeg dér snydt for en dejlig Fisk for hans raadne Prams Skyld!“
+    „Dette Fartøj tilhører uden Tvivl en fattig Mand,“ sagde i en medlidende Tone en venlig, før Dame, der var ledsaget af to unge Piger; „se, Sejlet er jo saa lappet som en Tiggers Trøje!“
+    „Aa, sagde nu en Herre, der stod og saa’ ud over Havet i en Theaterkikkert, „det er et ganske vakkert ungt Fruentimmer, hende der ovre i Skibet — se, se!“ Den lille, meget elegant klædte Dame, der var med ham, betragtede Victorine gjennem sin Lorgnet og gav sit Bifald tilkjende ved naadig at smile over til Bretagnerinden.
+    Alt, hvad der blev sagt paa Havnedæmningen, naaede ganske tydelig Jean-Maries og Victorines Øren. Takket være den Opmærksomhed, der skjænkedes hende af saa fine Folk, gjenvandt den unge Pige snart sit gode Humør, medens Jean-Marie, der nu for anden Gang var bleven Gjenstand for krænkende Ytringer, følte, hvor den giftige Braad borede sig ind i Hjærtet, og han tænkte med Bitterhed paa sin usle, fortrykte Stilling. Han strøg sig med Haanden over Panden; det var, som Vreden og Sorgen havde forvirret hans Forstand. I det Øjeblik, da han vilde lade Storsejlet falde, kom han, af Frygt for at støde til den fine Kniplingskappe, som den stolte Victorine sad og brystede sig med, uheldigvis til i sin Kejtethed at kaste det lille Flag, han i det sidste Øjeblik saa kjækt havde plantet i Bagstavnen, ud i Vandet. — „Det med!“ mumlede han sørgmodig. „Ja, lad det blot ligge! . . . Desuden, der havde ikke været andet for mig at gjøre end at stryge Flaget; denne Rejse, som jeg begyndte saa tillidsfuld og frejdig, har jo ikke bragt mig andet end Ydmygelse og Skuffelse . . .“ Den stakkels Jean-Marie talte sandere, end han i Grunden selv vidste. Han førte sin Baad helt ind til Kysten ved Slæbestedet, for at Victorine uden Vanskelighed kunde gaa fra Borde; en næt klædt Sømand med stort Skjæg over hele Ansigtet og endnu i sine bedste Aar stod der og rakte Haanden ud mod den unge Pige. — „Tak, Fætter Luc,“ sagde hun; „vil du ikke nok gaa med mig op til min Gudmoder?“
+    Fætter Luc tog Kusinens Arm, og de fulgtes ad op imod Huset. Den glemsomme Victorine gik hurtig hen ad Vejen, talte højt og ivrig med sin Ledsager og kastede med Hovedet som en Fugl, der ryster sine Fjer; hun fjærnede sig uden saa meget som at vende sig om mod Jean-Marie, der med rynket Bryn og fortrædelig Mine havde givet sig til at beslaa sit Sejl. Drengen var løbet bagefter den unge Pige for at bære hendes Tøj; han kom tilbage ved Nattens Frembrud med Huen fuld af „badios“<footnote>Saaledes kaldes søde Kirsebær paa Kysten af Saint-Malo.</footnote>, som han havde kjøbt for de 10 Centimer, Fætter Luc havde givet ham i Drikkepenge. „Skipper,“ sagde han, idet han steg over i Fartøjet, „De har da altsaa ingen Penge taget af Strandbetjentens Datter for den Rejse? — Aa, hvor hun saa’ fornøjet ud ved at være kommen i Land! Hun sagde ogsaa til Officeren, som tog hende under Armen: Det skal være sikkert; man skal aldrig mere faa mig til at rejse med Jean-Maries Baad!“
+    Jean-Marie svarede Intet. Ved at bringe Alt i Orden ombord fik han fat paa et Brød, der laa skjult i Bagstavnen, skar to Skiver af det, den ene til sig selv, den anden til Drengen, smurte et ganske tyndt Lag Smør paa, spiste det i Tavshed, drak et Glas Æblemost, aftørrede Kniven paa sit Knæ og tændte sig en Pibe. Ebben indtraadte; Havet sank tilbage fra Sluppen, der nu rolig, lig et indslumret Dyr, laa paa den mudrede Sandbred tæt op til Kysten. Det varede ikke længe, førend Drengen, der som en Kat havde rullet sig sammen under Brændestablen, snorkede dybt og langtrukkent. Jean-Marie derimod var aarvaagen. Søvnen kunde ikke faa Bugt med ham. Han havde lagt sig plat ud paa sin Madras og betragtede de funklende Stjærner. Rundt omkring ham, paa Jorden og paa Havet, var Alt stille og tyst, undtagen Bekkasinerne, som med skarpe, gjennemtrængende Skrig løb omkring paa det fugtige Sand, og Toldbetjenten, som vandrede frem og tilbage paa Kajen, saa regelmæssig og monotont som Perpendiklen paa et Uhr.
+
+<center>II.</center>
+
+    Selv hen til det usleste lille Bækløb, der taber sig i et snævert Dalstrøg, søger stundom en eller anden Isfugl, for i dens Vand at spejle sine Fjedres livfulde Farver. Som i Naturen saa og i Menneskelivet: til den Simpleste, Ubetydeligste, til den af Sorg og Savn, af Tidens og Arbejdets Vægt mest Nedbøjede finder stundom en gylden Drøm, en vækkende Solstraale Vej, som gjennembæver hans Hjærte og lyser op for hans Sjæl.
+    Ja, Jean-Marie Domeneuc, den brave Sømand, der pløjede Bølgen paa en gammel, forfalden Skude, ogsaa han havde et lysende Drømmebillede, som viste sig for ham midt under Livets Tryk: Victorine, Strandbetjentens Datter, beskjæftigede hans Tanker mere, end han vilde tilstaa for sig selv.
+    Han havde sét hende voxe op. Hvor ofte havde han ikke, mens hun var lille, klatret med hende omkring paa Klipperne! Hvor ofte havde han ikke med Fare for sit Liv opsporet Strandmaagerne paa Skjærene! Af de gule, sortplettede Æg dannede han Rosenkranse, som den unge Pige hængte mellem to Lyngbuketter omkring sin Jomfru Maria Figur af Gibs. — — Den skjønne Tid gled hurtig hen. Femten Aar gammel gav han sig til at være Sømand; senere gjorde han Tjeneste ombord paa en Fregat og forblev længe paa de fjærne Have. — Sømænd tilbringe deres bedste Aar mange, mange Mile fra den hjemlige Arne og fra det Sted, hvor de have efterladt dem, de elske, og dem, der elske dem igjen. Da Jean-Marie vendte tilbage, traf han atter Victorine. Hun var bleven voxen, høj og smuk; men da han saa’ hende komme i den rige, kokette Klædning, vovede han end ikke at give hende den lille Kokusnød, som han for hendes Skyld havde udskaaret og forsiret saa smukt, og hvortil han havde brugt et halvt Aars Tid. Den unge Pige med de straalende Smykker — Landsbyens Dronning — gik omkring med stolt Mine og knejsende Hoved. Hun vilde knap gjenkjende den unge Sømand, der, mager, gusten og anstrængt, var vendt hjem med sin Bylt paa Nakken og sine Papirer i et Blikhylster, der hang ham i en Snor over Skulderen. Jean-Marie forstod nok, at Victorine havde glemt ham, og at hun helst var fri for at mindes ham. For sine Sparepenge kjøbte han den gamle Slup, i hvilken vi have sét ham styre ned til Saint-Malo. Nu gav <pb n="281" facs="298.jpg"/>han sig til at sejle for egen Regning. Efter at have staaet under Andre saa længe, vilde han endelig en Gang prøve sine egne Vinger.
+    En uimodstaaelig Magt drog ham stedse til denne Kyst, mod hvilken hans længselsfulde Tanke saa ofte havde søgt, mens han færdedes ude paa de fjærne Have. Victorine havde ikke henvendt et eneste Ord til ham, siden han var vendt tilbage. Derfor stod han ogsaa et Øjeblik lige som betagen af Svimmelhed, da hun saa venligt kom hen og spurgte, om hun kunde rejse med ham ombord paa hans Skib og stille sig under hans Beskyttelse; men hans Henrykkelse varede kun kort; den Glæde, han følte i disse lykkelige Timer, mens Sejladsen stod paa, forbitredes fra det Øjeblik af, da han saa’ hende hurtig springe i Land og ile bort uden at bekymre sig om ham og uden at sige hverken Tak eller Farvel.
+    Den klare, lyse Dag brød frem, men i Jean-Maries Hjærte var der mørkt og trist. For at komme afsted saa hurtig som mulig, gav han sig til at udlosse sin Ladning og forberede sig til at gaa under Sejl. Det blæste stærkere end den foregaaende Dag og stødvis. Flodtiden kom; mørke, regnfulde Skyer drev ude fra Havet ind mod Land; Skummet af de Bølger, der brødes mod Skærene, tegnede sig klarere og tydeligere. Havet var den Dag i hæftigt Oprør. De vrede, urolige Bølger larmede højt. — „Vi ville faa nogle Søer over os, min Gut!“ sagde Jean-Marie til Drengen. „Søen gaar højt, og Vinden er stik imod.“
+    Uden at svare hjalp Barnet trolig til med at rebe Storsejlet. Tovværket, som holdt Masten, blev kraftig strammet, Rebene paa Bolværket gjorte los, og som en Pil skød den lille Slup ud i Vandet. I samme Øjeblik stødte en Jolle fra Bolværket, nejede for Vinden og kløvede Bølgerne i en saa rivende Fart, at de sprøjtede helt ind over den fra begge Sider. Ombord paa dette skrøbelige Fartøj, der var let og spidst som de Vildes Piroquer, befandt sig kun en ung, elegant klædt Mand; med den ene Haand holdt han om Rorpinden og med den anden tumlede han Sejlets Skjøde.
+    „Den Landkrabbe dér er ikke bange; han forstaar pænt at føre sin Jolle,“ sagde Skibsdrengen og trak sin uldne Kabuds ned over Ørene.
+    „Ja,“ svarede Jean-Marie, „man maa være svært lysten efter en Sejltur før Frokosttid, naar man vil krydse omkring i saadan en Jolle med den Vind, vi nu har. . . . Pas paa, om han ikke nok kommer til at gaa neden om og hjem, den Kavaler! . . . Det vilde være Skade, forresten . . . Han er rig, den Fyr, han er lykkelig! . . . Ræk mig det Brød, Dreng; lad os faa Noget at spise!“
+    Jean-Marie vilde lige til at skjære løs af Brødet; „Victorine“, der nu var naaet op til Molens Yderende, vippedes stærkt af de vældige Bølger, der her sloge den imøde fra det aabne Hav, da i det samme Jollen, der tumlede omkring Sluppen som en Strandmaage, ramtes sideværts af en stor Sø. Det var mer, end den kunde taale. Sejlet tørnede mod Masten og hæmmede Rorets Virksomhed. Jollen kuldsejlede og fyldtes øjeblikkelig med Vand. Manden ombord gav sig strax til at svømme. Hans Arm havde imidlertid viklet sig ind i et Reb; fortvivlet kæmpede han mod Bølgerne, der, jagne af Stormvinden, brusende skyllede hen over ham.
+    „Hej, Dreng!“ raabte Jean-Marie, „pas Roret og knib Luven . . . det maatte hellere have været mig . . . for mig har Livet intet Værd mere . . . Døden havde været en Befrielse . . . men denne unge Mand . . . nej, det vilde være en Ynk!“ og med disse Ord styrtede han sig rask ud i Havet med den sorgløse Dristighed, som Foragt for Tilværelsen giver. Ved kraftige Svømmetag stræbte han at naa den udmattede unge Mand, men det var vanskelig nok; de rasende Bølger slyngede ham frem og tilbage. Hver Gang de skyllede hen over hans Hoved, følte han sig næsten fristet til at dukke under og gjøre Ende paa sit usle Liv. Havets larmende Brusen var nær ved at bedøve ham; han lukkede Øjnene og følte, at det troløse Element gyngede ham viljeløst i sin Favn. Afgrunden under ham forekom ham som et gabende Svælg, i hvilket han, som hensunken i en Døs, droges dybere og dybere ned uden nogensinde at naa Bund. — — Han havde imidlertid næppe berørt den unge Mand, han var sprungen ud for at redde, før han igjen erholdt sin fulde Bevidsthed. Livskraften vendte atter tilbage i ham, men havde næsten forladt det andet omtrent synkefærdige Legeme; han tog det i sin stærke Arm, støttede det til sin Skulder, løftede det op over Vandfladen og førte det hen imod en lille Baad, som i belejlig Tid kom ham til Hjælp.
+    Just som den bevidstløse unge Mand frelst blev lagt over i Baaden, udbrød den paa Bolværket og Kajen forsamlede Menneskemængde i jublende Glædesskrig. „Bravo! Jean-Marie, Bravo!“ Og man vedblev at tilraabe ham Bifald. Den stakkels Sømand, som man Dagen i Forvejen kun havde skjænket et haanligt Smil, var nu Gjenstand for den mest levende Begejstring. Han var nu kommen ombord igjen i sin lille Slup, som Drengen ved en snild Manøvre havde forstaaet at holde tæt op til Baaden. — „Ikke en Gang et lille Glas Rom til at styrke sig paa,“ mumlede han. „Naa, lad saa være — han er frelst! . . . Søen bryder svært nok, jeg er dødstræt! . . . Ja, hvem skulde have sagt, at den gode Gud netop havde udsét en saa elendig og forpint sølle Djævel som mig til at redde denne fine Herre, som partout vilde tilbunds! . . . Hør, hvor de raabe Bravo dernede! Ellers Tak, mine Herrer og Damer; jeg har ikke Stunder til at gjøre Dem min Opvartning . . .“
+    Bevidstheden om at have udført en modig Daad styrkede Jean-Marie mere, end et Glas Rom vilde have gjort; det er en stor Lykke at føle sig dygtig til Livet just i det Øjeblik, da man mistvivler om sig selv. Da han havde faaet Sluppen sat i Fart igjen, gav han sig til at ryste sit vaade Haar og aftørre sine af Saltvand drivende Skuldre. En forfriskende Skylregn styrtede pludselig ned over ham: han lagde ikke Mærke dertil; uvilkaarlig faldt hans Øje paa Bolværket, hvor Mængden med opslaaede Paraplyer bølgede frem og tilbage og temmelig paatrængende stimlede sammen om den frelste unge Mand, der i Baaden var naaet ind til Land. Nu vilde man følge ham hjem. Mange, der vare komne for silde til at overvære dette bevægede Optrin, hvorom Rygtet allerede var fløjet Byen rundt, lode sig af de Andre fortælle de nærmere Omstændigheder derved. Man pegede ud mod det usle lille Fartøj, som nu krydsede op i Retning af Kap Fréhel, vugget stærkt af vældige Søer, snart slynget op som en Pil paa de skumklædte Toppe, snart dukkende ned igjen i Bølgernes Favntag. Hele Dagen talte man ikke om andet end om den uforsagte Jean-Marie Domeneuc, ja selv den skjønne Victorine glemte sin tidligere Spodskhed for at kunne rose sig vidt og bredt af, at hun længe havde kjendt ham og endog gjort en tre Timers Rejse med ham ombord paa hans Slup Dagen i Forvejen.
+    Jean-Marie kunde uheldigvis ikke opfange et eneste af de smukke Ord, han var Gjenstand for; men trods Stormens Tuden og Bølgernes Larm gjenlød Mængdens Hurraraab i hans Øre og bragte ham til at skjælve af Glæde. Hen imod Aften blev det stille og smukt; Solen smilte gjennem Skyerne; den udstrakte Havflade farvedes af en rødlig, svag violblaa Glans. Sluppen, der var gaaet til Ankers oppe i Bugten, gyngedes blidt af de rolige Bølger. Skipperen og hans Dreng sadde paa Rælingen ved Siden af hinanden, stille, tavst hensunkne i Drømmerier. Barnet gottede sig over, at han nu efter saa drøjt et Dagværk kunde sidde med korslagte Arme og varme sin Krop i den nedgaaende Sols Straaler. Jean-Marie overvejede, om det dog ikke var ham bedst tjenlig at opgive sin Kystsejlads og igjen tage Tjeneste paa de langt bortfarende Skibe. Han tænkte paa de milde Aftener i Tropelandene, naar Solen, omgiven af smaa forgyldte Skyer, der lig en glimrende Indfatning svæve omkring dens straalende Skive, udsender sine sidste Straaler, som brydes af Kokustræernes lange Blade.
+    Erindringen herom opfyldte saa ganske hans Sjæl, at han mere og mere hengav sig i den. Vore Tanker vexle med Tiderne: lidt Lys og lidt Varme er undertiden nok til <pb n="282" facs="299.jpg"/>at gjengive Hjærtets halvt udslettede Billeder fra fordums Dage en pludselig Ynde og en uventet Tillokkelse. . . . Jean-Marie blev hele Aftenen rolig liggende til Ankers oppe i Bugten; hans Tanker beskjæftigede sig med Planer til Afrejsen. Et Par Dage efter havde han atter lagt sig op under Sejlet, der var blevet udspændt som et Telt over Sluppens Dæk. Han laa halvt indslumret, som i en Døs. Solen stod højt paa Himlen. Klokken kunde vel være elleve; lette Vindpust krusede sagte Havets Flade. Et langt og skarpt Stød i Piben rev ham ud af hans Døsighed. Han rejste sig øjeblikkelig og saa’ sig om; en Kabellængde fra hans lille Skib opdagede han nu en smuk Orlogskutter, der langsomt sejlede op imod ham med de brede Sejl udspændte som store Vinger. Kutteren, der førte Navnet „Egernet“ og var stationeret dér paa Kysten, kastede nu Anker; en Baad firedes ned i Vandet; flere Personer stege ned i den og toge Plads agterude: en ældre Dame, smagfuldt og sirlig klædt, som med sin Parasol søgte at beskytte sig mod de brændende Solstraaler, en ung Mand af tiltalende Ydre, som kaldte hende Moder, og Baadsmanden, der kommanderede de sex Rorkarle. Baaden førtes over mod Sluppen; Damen og den unge Mand stege strax ombord i denne, ilede hen og omfavnede Jean-Marie, der stod maalløs af Befippelse og Overraskelse ved det uventede Besøg.
+<right><b>(Fortsættes.)</b></right>
+</prose>
 </body>
 </text>
 
@@ -107,8 +190,12 @@ bevirked, at den Gren, som bladløs hang
   <subtitle>Efter et Maleri af A. Helsted. Tegnet paa Træ af R. Hartnack.</subtitle>
   <firstline>Maaske de snart med Boldt hinanden rammer</firstline>
   <dates><published>1879-04-13</published></dates>
-  <source pages="283" facsimile-pages="301" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n300/mode/1up"></source>
-  <quality>korrektur1,kilde,side</quality>
+  <pictures>
+    <picture artwork="kunst/helsted-en-time-hos-praesten"/>
+  </pictures>
+  <!-- Trykt byline: Chr. Richardt. -->
+  <source pages="283" facsimile-pages="301" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n300/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>
@@ -127,6 +214,8 @@ og Livets Rosenhave stænges dem!
 naar de Guds Faderkjærlighed skal male,
 naar de til Mand og Viv og Barn skal tale,
 men aldrig selv tør eje Viv og Hjem.
+
+<nonum><right><b>Chr. Richardt.</b></right></nonum>
 </poetry>
 </body>
 </text>

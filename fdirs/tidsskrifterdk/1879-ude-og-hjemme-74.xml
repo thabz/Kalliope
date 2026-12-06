@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1879-ude-og-hjemme-74" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1879-ude-og-hjemme-74" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1878-1879-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 74</title>
   <subtitle>Udvalgt bidrag. 2. marts 1879</subtitle>
@@ -15,23 +15,25 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1879</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204524" author="anonym1800dk">
+<text id="boysen2026120508" author="boysen" aliases="anonym1800dk20261204524">
 <head>
   <title>Leonora</title>
+  <subtitle>Af E. A. Poe. Oversat af A. B.</subtitle>
   <firstline>Nu ligger hun i Kisten trang, hun vender ej tilbage</firstline>
   <dates><published>1879-03-02</published></dates>
   <notes>
-    <note editorial="true">Oversættelse af Edgar Allan Poes <xref type="translation" poem="poe2001070301"/>. Oversættelsen er signeret „A. Boysen“.</note>
+    <!-- Trykt oversætterangivelse: Oversat af A. B. -->
+    <note editorial="true" type="translation-source">Oversættelse af Edgar Allan Poe: <xref type="translation" poem="poe2001070301"/>, in: <i>The Raven and Other Poems</i>, 1845.</note>
   </notes>
-  <source pages="233" facsimile-pages="243" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n242/mode/1up">
-    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <translator id="anonym1800dk">A. Boysen</translator>
-    <volume>2. Aargang</volume>
-    <year>1879</year>
-  </source>
-  <quality>korrektur1,kilde,side</quality>
+  <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
+  <!-- Trykt byline: Af E. A. Poe. Oversat af A. B. -->
+  <source pages="233" facsimile-pages="243" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n242/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>

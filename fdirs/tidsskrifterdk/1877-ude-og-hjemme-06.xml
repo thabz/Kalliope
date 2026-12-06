@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 6, 11. november 1877</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1877</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -20,16 +20,19 @@
   <errata status="reviewed" pages="418" facsimile-pages="436"/>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204526" author="anonym1800dk" lang="da">
+<text id="christensen2026120501" author="christensen" aliases="anonym1800dk20261204526" lang="da">
 <head>
   <title>En Druekur</title>
   <subtitle>Efter <b>W. von Dünheim</b> ved <b>F. Christensen.</b> Med Tegning af <b>Carl Thomsen.</b></subtitle>
   <dates><published>1877-11-11</published></dates>
   <notes>
-    <note editorial="true">Oversættelsen er signeret „F. Christensen.“.</note>
+    <note editorial="true" type="translation-source">Oversættelse af W. von Dünheim: <i><span lang="de">Meine Traubenkur</span></i> in: <i>Daheim, 13. Jahrgang, nr. 11, 9. december</i>, 1876, s. 169–174.</note>
+    <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
-  <source pages="53-58" facsimile-pages="59-64"><title>Ude og Hjemme</title><translator id="anonym1800dk">F. Christensen.</translator></source>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0163/sknr163601.htm -->
+  <source pages="53-58" facsimile-pages="59-64"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
 <body>
 <prose>

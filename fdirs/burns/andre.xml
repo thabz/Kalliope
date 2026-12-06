@@ -2,6 +2,9 @@
 <kalliopework id="andre" author="burns" status="incomplete" type="poetry">
 <workhead>
   <title>Andre digte</title>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -2923,6 +2926,38 @@ Some Folk hae meat that canna eat,
 And some can eat that want it;
 But we hae meat, and we can eat,
 So let the Lord be Thanket!
+</poetry>
+</body>
+</text>
+
+<!-- Kildens titel ender med forkortelsen &amp;c.; forkortelsespunktummet bevares. -->
+<text id="burns2026120401" lang="en" ignore-tests="title-trailing-punctuation">
+<head>
+  <title>She&#x27;s fair and fause, &amp;c.</title>
+  <subtitle>Written for this Work by Robert Burns.</subtitle>
+  <firstline>She&#x27;s fair and fause that causes my smart</firstline>
+  <source pages="411" href="https://archive.org/details/scotishmusicalmu04john/page/411/mode/1up"><title>The Scotish Musical Museum</title><editor type="editor">James Johnson</editor><volume>4</volume><publisher>William Blackwood and Sons; Thomas Cadell</publisher><place>Edinburgh; London</place><year>1839</year></source>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
+</head>
+<body>
+<poetry>
+She's fair and fause that causes my smart,
+  I lo'ed her meikle and lang;
+She's broken her vow, She's broken my heart,
+  And I may e'en gae hang.
+A coof cam in wi' routh o' gear,
+And I hae tint my dearest dear,
+But women is but warld's gear,
+  Sae let the bonie lass gang.
+
+Whae'er ye be that woman love,
+  To this be never blind,
+Nae ferlie 'tis tho' fickle she prove,
+  A woman has't by kind:
+O woman, lovely woman fair!
+  An angel form's faun to thy share.
+'Twad been o'er meikle to gien thee mair,
+  I mean an angel mind.
 </poetry>
 </body>
 </text>

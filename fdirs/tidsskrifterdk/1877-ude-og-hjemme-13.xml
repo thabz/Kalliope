@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 13, 30. december 1877</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1877</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -26,7 +26,7 @@
   <subtitle>Af <b>Mads Hansen.</b> (Efter et ældre Æmne).</subtitle>
   <firstline>Ene saa er du min ypperligste Glæde</firstline>
   <dates><published>1877-12-30</published></dates>
-  <source pages="125" facsimile-pages="131"></source>
+  <source pages="125" facsimile-pages="131"/>
   <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -75,7 +75,7 @@ da er forsvunden min Længsel og Besvær.
   <subtitle>Af <b>Sophus Bauditz.</b></subtitle>
   <firstline>Toget var just ved at gaa, da tre</firstline>
   <dates><published>1877-12-30</published></dates>
-  <source pages="126" facsimile-pages="132"></source>
+  <source pages="126" facsimile-pages="132"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -134,19 +134,12 @@ der var dog saa meget endnu at se!
   <dates><published>1877-12-30</published></dates>
 
   <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Elise Polko: <i><span lang="de">Ein’ feste Burg ist unser Gott</span></i> in: <i>Musikalische Märchen, Phantasien und Skizzen, bind 1</i>, 1852.</note>
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk20261204525">nr. 14</a>.</note>
-    <note editorial="true">Oversættelsen er signeret „O. T.“.</note>
+
   </notes>
-  <source pages="126-128" facsimile-pages="132-134">
-    <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
-    <editor type="editor">F. Hendriksen</editor>
-    <translator id="anonym1800dk">O. T.</translator>
-    <volume>1. Aargang</volume>
-    <place>Kjøbenhavn</place>
-    <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
-    <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
-  </source>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2396.htm -->
+  <source pages="126-128" facsimile-pages="132-134"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="markman" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl</firstname>
+    <lastname>Markman</lastname>
+    <fullname>Carl Josef Markman</fullname>
+    <pseudonym>C. M. Havn</pseudonym>
+    <alternative>Carl Joseph Marckmann</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1840-01-01</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1894-12-25</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-05" reason="De biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Livsdata: https://runeberg.org/dbl/11/0137.html . Fødenavn: https://slaegtsbibliotek.dk/924180.pdf s. 8. Pseudonym: https://danskforfatterleksikon.dk/1850bib/MCarlMarkman.htm . -->
+</person>

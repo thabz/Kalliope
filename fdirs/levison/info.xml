@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="levison" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Olivia</firstname>
+    <lastname>Levison</lastname>
+    <pseudonym>Silvia Bennet</pseudonym>
+    <alternative>Olivia Sandstrøm</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1847-06-30</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1894-04-11</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <wikidata>Q62081329</wikidata>
+    <wikipedia-da>Olivia Levison</wikipedia-da>
+    <wikipedia-en>Olivia Levison</wikipedia-en>
+    <viaf>283104623</viaf>
+    <gnd>1088343627</gnd>
+    <lex-dk>Olivia_Levison</lex-dk>
+  </identifiers>
+  <!-- Navn, pseudonym, livsdata og litterær periode: https://lex.dk/Olivia_Levison ; føde- og dødssted: https://kvindebiografiskleksikon.lex.dk/Olivia_Levison . DBL1's 30. Juli er bevaret i biografien; metadata følger de nyere kilders 30. juni. -->
+  <!-- Identifikatorer kontrolleret mod https://www.wikidata.org/wiki/Q62081329 . -->
+</person>

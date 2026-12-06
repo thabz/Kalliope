@@ -7,11 +7,11 @@
   <source href="https://archive.org/details/ude-og-hjemme-aarg-1" facsimile="ude-og-hjemme-aarg-1" facsimile-pages-num="525">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
-    <volume>1. Aargang</volume>
+    <volume>1. Aargang, nr. 9, 2. december 1877</volume>
     <place>Kjøbenhavn</place>
     <publisher>Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage)</publisher>
     <printer>J. Jørgensen &amp; Co.</printer>
-    <year>1877-1878</year>
+    <year>1877</year>
   </source>
   <pagebreaks/>
   <proofreadings>
@@ -20,7 +20,7 @@
   <errata status="reviewed" pages="418" facsimile-pages="436"/>
 </workhead>
 <workbody>
-<text id="anonym1800dk20261204515" author="anonym1800dk" lang="da">
+<text id="christensen2026120503" author="christensen" aliases="anonym1800dk20261204515" lang="da">
 <head>
   <title>Opstanden i Wolowce</title>
   <subtitle>
@@ -30,11 +30,14 @@
   <dates><published>1877-12-02</published></dates>
 
   <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk20261204517">nr. 8</a>. Næste afsnit: <a poem="anonym1800dk20261204529">nr. 10</a>.</note>
-    <note editorial="true">Oversættelsen er signeret „F. Christensen.“.</note>
+    <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
+    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="christensen2026120502">nr. 8</a>. Næste afsnit: <a poem="christensen2026120504">nr. 10</a>.</note>
+    <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
-  <source pages="79-82" facsimile-pages="85-88"><title>Ude og Hjemme</title><translator id="anonym1800dk">F. Christensen.</translator></source>
+  <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
+  <source pages="79-82" facsimile-pages="85-88"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
+  <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
 <body>
 <prose>
@@ -66,7 +69,7 @@ Landsbyen Wolowce ved Barnow er et stort, smukt Gods. Dets Besidder kan føre et
   <toctitle>Eneboernes Sang</toctitle>
   <firstline>Lad Lykkens Ganger springe</firstline>
   <dates><published>1877-12-02</published></dates>
-  <source pages="84" facsimile-pages="90"></source>
+  <source pages="84" facsimile-pages="90"/>
   <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

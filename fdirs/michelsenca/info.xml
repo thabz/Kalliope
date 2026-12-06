@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="michelsenca" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl</firstname>
+    <lastname>Michelsen</lastname>
+    <fullname>Carl Adolph Michelsen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1842-01-31</date>
+      <place>Thisted</place>
+    </born>
+    <dead>
+      <date>1911-05-20</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede kilder dokumenterer oversætter- og sproglærervirksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <!-- Identitet og livsdata: Dansk Biografisk Leksikon, 2. udgave, XV (1938), s.582, https://dis-danmark.dk/bibliotek/911671.pdf#page=587; https://danskforfatterleksikon.dk/1850/MCarlMichelsenf1842.htm. -->
+  <!-- Arbejdsspecifik identifikation af C.M./C.Michelsen: https://danskforfatterleksikon.dk/1850bib/MCarlMichelsenf1842.htm angiver Goncourt En Radering1879, Zola Skitser1879 og Taboureux En urimelig Forelskelse1880 med disse trykte signaturer og samme tidsskrift. Andre uafklarede C.M.-signaturer er ikke automatisk tilskrevet ham. -->
+  <!-- Portrætsøgning 2026-12-04: DBL2 dokumenterer en tegning af K.Gamborg1885 på Frederiksborg, men ingen sikkert identificeret brugbar digital billedfil er fundet i de kontrollerede webopslag. Portrætter af guldsmeden Carl Michelsen1853–1921 er fravalgt. Ingen tom portraits.xml oprettes. -->
+</person>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880-ude-og-hjemme-119" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1882-ude-og-hjemme">
+<kalliopework id="1880-ude-og-hjemme-119" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1879-1880-ude-og-hjemme">
 <workhead>
   <title>Ude og Hjemme, nr. 119</title>
   <subtitle>Udvalgt bidrag. 11. januar 1880</subtitle>
@@ -16,6 +16,9 @@
     <printer>J. Jørgensen &amp; Co.</printer>
     <year>1880</year>
   </source>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="kaalund2026120303" author="kaalund" variant="kaalund2018060406">
@@ -23,8 +26,8 @@
   <title>Til den yngre Slægt</title>
   <firstline>Hvad er det, jeg hører? Der lyder jo Raab</firstline>
   <dates><published>1880-01-11</published></dates>
-  <source pages="157" facsimile-pages="167" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n166/mode/1up"></source>
-  <quality>korrektur1,kilde,side</quality>
+  <source pages="157" facsimile-pages="167" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n166/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
 </head>
 <body>
 <poetry>
@@ -64,7 +67,7 @@ Had koger op nu og afføder Had,
 — Der er Nok, som kan sprede og splitte ad,
     men saa Faa, — saa Faa, der vil samle!
 
-Disse Rejsegilder, før Huset er rejst,
+Disse Rejsegilder, før Huset er rejst.
     disse støjende, vilde
 Hurraraab, før Kransen er hejst,
     klæder Danske ilde.
@@ -82,7 +85,7 @@ I Unge, der rives af Farten hen —
 Jeg har levet min Tid, men er Ungdommens Ven —
     <i>Var Jer, — for Skridtet — det næste!</i>
 
-----
+---
 
 Jeg er født Klokken Tolv St. Hansaftensnat
     i Midsommernatskjæret;
@@ -93,8 +96,104 @@ Der er Lavtryk i Luften — farlige Tegn
 da Fler end vi Gamle skal fejes afvejen:
     Husk — Fremtiden! — Dommen!
 
-<nonum>Nytaarsaften 1879.</nonum>
+<nonum><b>Nytaarsaften 1879.</b></nonum>
 <nonum><right><b>H. V. Kaalund.</b></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="levison2026120501" author="levison" aliases="anonym1800dk20261204687">
+<head>
+  <title>En ung Piges Fødselsdag</title>
+  <dates><published>1880-01-11</published></dates>
+  <notes>
+    <note editorial="true">Trykt under Olivia Levisons pseudonym Silvia Bennet.</note>
+  </notes>
+  <!-- Trykt byline: Silvia Bennet. Tilskrivning af netop dette tryk: Dansk Forfatterleksikons netopslag, https://danskforfatterleksikon.dk/1850bib/lolivialevison.htm . Identitet: https://lex.dk/Olivia_Levison . -->
+  <source pages="162-163" facsimile-pages="172-173" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n171/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+En Dag i Begyndelsen af Juli. Haven breder sig med Roser i Flor; høje gulrøde staa slanke og stolte midt i Plænen, store mørke som vinfarvet Fløjl ved Husets Sydside, hvide Theroser med hældende Hoveder sende den fineste Duft fra deres gjennemsigtige Blade; men op ad Væggen løbe paa kraftige Grene blegrøde enkelte med gult, frodigt Frugtstøv, de smaa Blade staa i Skud paa Skud, unge og saftige, hvert med brunrøde Torne til Værn. — Inde i Huset er ogsaa Roser. Dør og Vinduer staa aabne, man sér ind paa Bordet, midt for, der er belæsset med Blomster i Skaale og Vaser, i Karmen ved Vinduet staa blomstrende Planter, og et Billede paa Væggen af en ung Pige har en Krans om. Ja selv den unge Pige, Originalen til Billedet, der staar og sér paa al denne Blomsterherlighed, har en Rose i Haaret og en i Brystet.
+    Der var Latter og Larm af unge Stemmer og Barnestemmer ved Siden af. Saa blev der et Øjeblik stille, og Døren gik op, og et Tog kom ind med højtidelige Miner. Allerforrest et lille Barn, en Dreng paa 3—4 Aar, den Højtideligste af dem Alle: han havde jo lært det Vers, der skulde siges til Søsteren i Dagens Anledning, og nu var Øjeblikket kommet . . . . Saa nogle unge Piger, Legekammerater og Veninder, og bagest Forældrene Arm i Arm. Men Højtideligheden varede kun kort; for Barnet stammede i Verset, rev sig løs og sprang op i den Blomstersmykkedes Arme, og de unge Piger slog Kreds om hende, og Latteren og Jubelen og Støjen begyndte paa Ny. Roser bleve kastede og Roser bleve grebne, og ud i Haven gik den lystige Leg; Græsset paa Plænen blev traadt af springende Fødder, Blade laa strøede over Jorden, Therosens Duft var som flygtet ved Larmen, men Tornene ved Muren, de hængte sig fast og prydede sig saa med en flagrende Fane af Kjolernes hvide Væv, saa med et glinsende Spind af Silkebaandenes bløde Trævler.
+    Og saa bleve de unge Fødder dog tilsidst trætte, de hvide Struber, der havde sunget og let saa meget, snappede dog tilsidst efter Vejret; men Lystigheden i de unge Sind kunde ikke faa Ende; den steg bestandig paa Ny, som Vinens Perler stiger op fra Glassets Bund, den fandt blot en anden Form.
+<pb n="163" facs="172.jpg"/>    Hele Skaren løb ind i Huset med Hvisken og Tegn og pludselige Udbrud af Latter og Overraskelse.
+    Den Blomstersmykkede, Dagens Barn, blev alene tilbage. Hun sad derude mat og hed, Solskinnet laa bredt og skærende lyst over Haven og Huset, Luften var atter bleven stille, Blomsterduften havde igjen samlet sig om i hængende fine Taager, Insekter summede deri med sagte, ensformig Snurrelyd, derinde fra lød fjærnt Stemmerne, og Latteren kom som dæmpet Musik.
+    Hun sad og lyttede. Der sneg sig noget over hende, hun vidste ikke hvad; hun syntes først, det var som af Bevægelse og Taknemmelighed, og foldede barnligt sine Hænder, men lidt efter kom en besynderlig Uro; hun saa’ sig om, hun syntes der var trangt, hun tænkte paa Barndomsaarene, hun havde leget herinde; da dækkede Hækken, skjønt den var lav, men hun brød sig ikke derom; men nu var den voxet med hende; og nu syntes hun den stod der saa høj og stængte det, der var bagved, ude; hun syntes hun maatte trække Vejret, skrige eller løbe — og saa var hun ogsaa allerede dér ved Laagen i Hækken, ude af den, bort, nu var hun ikke træt mere, helt bort, der ud paa den kjølige Eng, som skraanede ned til Søen. Og der paa en Plet, hvor Græsset stod højt og var blandet med Siv, som nikkede og raslede svagt i det Pust af Vind, den lille Sø kunde sende, der kastede hun sig ned og strakte Armene mod Himlen. Under de lukkede Øjenlaag brændte det af Taarer, hun græd dem uden at vide det først, senere, da de kom med stedse stærkere Fart, uden at vide hvorfor og dog ligesom tvungen.
+    En Stund efter hørtes en svag Lyd som af snublende Fodtrin. Hun vilde bort, men skjulte sig i næste Øjeblik kun saa meget dybere i Sivene og Græsset. Saa fik hun en pludselig Tanke og satte sig overende. Og der tætved stod den lille Broder og saa’ tavs og stille paa hende med store undrende og forfærdede Øjne, og da hun raabte: Paul! satte han i at græde og fortalte, hulkende stærkere og stærkere, at hun havde været borte, og de havde Alle søgt, og han var løbet langt for at finde hende.
+    Hurtigt var hun sprungen op og havde taget Barnet ved Haanden; nu gik det hjemad. Idet hendes Tanker nu fæstedes paa Drengen, følte hun, hvorledes hin Uro og gaadefulde Tyngde forsvandt, hun kunde spørge og gjækkes med ham for at gjøre ham Vejen let. Men der var langt hjem, Graaden havde mattet ham, han snublede over Ujevnhederne paa Marken. Saa tog hun ham i sine Arme.
+    Det var stærke, unge Arme, og hun trykkede ham tæt op til Favnen; men det var dog ingen Moderfavn, og Armene bleve matte og gav efter for denne Mathed. Saa stod hun et Øjeblik raadvild — og i det næste havde hun Drengen paa Ryggen, lo og bøjede sig forover, let som et ungt Træ, der bøjer sig for Vinden, han lo med, de klare Stemmer sang op i Luften som Fugletriller, han sprættede af Glæde og trampede paa hendes Ryg, hun rakte Armene bagom og fik fat paa disse runde, varme og faste smaa Ben og holdt dem stille, hans hede Kind, endnu vaad af Graaden, laa trykket op til den unge Piges blussende Ansigt, og jublende rev de smaa Hænder i hendes Haar og trak lange løse Tjavser ud, der blæste frem om hendes Ansigt. I dette Optog nærmede de sig Havelaagen.
+    Fra den modsatte Side kom en ung Mand rask over Vejen; han naaede Havelaagen før de, løb og lukkede den op og holdt den, ventende, aaben, at de kunde passere. Den unge Pige saa’ ham ikke paa Grund af den foroverbøjede Stilling og Haaret, der blændede; men lige ved Laagen blev hun ham vár, hun standsede forlegen med et Ryk, gjorde et Forsøg paa at rette sig i Vejret og paa at stryge Haaret fra Øjnene. Men derved havde hun nær tabt Drengen, den unge Mand greb efter ham, og de bar ham saaledes Begge en lille Stund. Og i den Tid laa hans Blik kjærligt over hendes og ligesom sugede det op i sig, til hun med en Anstrængelse rev det løs og smuttede ind i Haven, fulgt af ham. Der gik saa Gjæsten snart med Faderen, som kaldte: Paul! Men Drengen kom ikke. Han følger sin Søster som en lille Hund, forklarede han Gjæsten. Og den unge Mand svarede: Jeg saa’ dem sammen; smukkere Syn har jeg aldrig sét! det var som en Blomst, der skjærmer over en Fugleunge.
+    Sent paa Aftenen sad Moder og Datter paa Bænken udenfor Huset. En dejlig Sommeraften, lys med sitrende Gjenskin af Dagglansen, en af hine Nætter, hvor Jorden er ung og ikke kan sove, hvor Maanen og de kolde Stjærner ingen Magt har med deres hvide Straaler, hvor Alt endnu gløder og aander og dufter og voxende i Liv og Kraft venter paa den nye Dag, den nye Jubel. — — —
+    „Moder, vil du høre et besynderligt Svar?“
+    „Ja, min Datter.“
+    „Paul sagde til ham: har du en Søster? Han svarede: Nej. Saa spurgte Paul: Vilde du have hende til Søster? Ikke for Alt i Verden, svarede han. — Et underligt Svar, Moder —?“
+    „Et meget underligt Svar, min lille Datter.“
+
+<nonum><right><b>Silvia Bennet.</b></right></nonum>
+</prose>
+</body>
+</text>
+
+<text id="drachmann2026120478" author="drachmann">
+<head>
+  <title>Fra gamle Elever til deres gamle Lærer</title>
+  <firstline>Hvor Bølgen larmer højt fra Sø</firstline>
+  <dates><published>1880-01-11</published></dates>
+  <source pages="163" facsimile-pages="173" href="https://archive.org/details/ude-og-hjemme-aarg-3/page/n172/mode/1up"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<!-- Kildens trykte indledning før digtet. -->
+<prose>
+    Den 1. Januar havde <b>Lithograf Adolph Kittendorff</b> sit 25 Aars Jubilæum som Lærer for Kunstakademiets Forberedelsesskole, ved hvilken han er overgaaet som Lærer fra den under Akademiets gamle Ordning saakaldte 2. Frihaandsskole. Hr. Kittendorff, der ikke alene er anerkjendt som den ypperste Lithograf, der har virket i Norden, men som gjennem sin Lærervirksomhed har haft en meget betydelig Indflydelse paa hele den yngre Kunstnerslægts Opdragelse, modtog den nævnte Dag en Tak fra Kunstakademiet gjennem en Deputation, og Søndagen den 4. Januar samledes en Kreds af ældre og yngre Kunstnere ved et Festmaaltid til hans Ære. Efter at Hr. Docent Jul. Lange havde talt for Æresgjæsten, overraktes der ham en større Samling Haandtegninger fra Venner og Elever, og der blev blandt Andet ogsaa nedenstaaende Sang af Holger Drachmann afsunget. Vi aftrykke denne med Forfatterens Tilladelse som et smukt og varmt Udtryk for de Følelser, der uden Undtagelse næres af Danmarks yngre Kunstnere for „deres gamle Lærer“, som de skylde saa meget:
+</prose>
+<poetry>
+Hvor Bølgen larmer højt fra Sø,
+staar Kunstens Gude-Rige,
+men vilde Skygger under Ø
+fra Havets Dybder stige
+og melde om saa mangt et Tab
+for hvert et sejrrigt Mesterskab. —
+For hver en Fyrstegave
+vil Havet Ofre have.
+
+O lad os nævne Kunsten ej
+letfærdig som et Rige.
+hvortil der gaar en alfar Vej,
+som koster kun at hige.
+Den „Higen“ har vi hørt saa tidt,
+den hjalp os kun saa grumme lidt. —
+Nej, Baaden først skal bygges,
+om Farten did skal lykkes.
+
+En saadan Baadebygger var
+den hæderfulde Gamle,
+som smaa og store Kræfter har
+omkring sig kunnet samle.
+Hvergang vort Værk flød hen i Drøm,
+saa kom han med et lille Søm:
+Behag at lægge Planken,
+saa kommer siden „Tanken“!
+
+Selv har han brugt paa os sin Høvl
+— og mer’ end Høvlen Øjet —
+selv har han, uden Bram og Vrøvl,
+utrættet slidt i Tøjet;
+og var han tavs: omkring hans Mund
+der spilled fint fra Hjærtets Grund
+et Smil af Gudeglimtet; —
+det blev i Baaden skimtet.
+
+Nuvel, Du gamle Lærer, Tak
+fra dine gamle Drenge!
+Dit klare Blik, din gamle Frak
+vi mindes længe.
+Og hvis en Enkelt højt paa Sø
+har rakt til Kunstens stolte Ø;
+han nævner hist for Guden
+Den, som har kjølsat Skuden.
 </poetry>
 </body>
 </text>
