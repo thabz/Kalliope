@@ -2876,6 +2876,15 @@
     <alias>Nevastrømmen</alias>
     <parent ref="russia"/>
   </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q34221 -->
+  <place id="niagara-falls">
+    <name>Niagara</name>
+    <wikidata>Q34221</wikidata>
+    <type>waterfall</type>
+    <alias>Niagaravandfaldene</alias>
+    <alias>Niagara Falls</alias>
+    <parent ref="america"/>
+  </place>
   <place id="nidau">
     <name>Nidau</name>
     <wikidata>Q13209</wikidata>
