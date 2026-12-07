@@ -5,7 +5,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { promisify } from 'util';
 import plimit from 'p-limit';
-import { buildFacsimileThumbnails } from './libs/facsimile-thumbnails.js';
+import { buildThumbnails } from './libs/helpers.js';
+import { facsimileImageWidths } from '../common/commondata.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -27,6 +28,24 @@ const usage = () => {
     'Brug: npm run build-facsimiles -- <extract|reextract|thumbnails|all>'
   );
 };
+
+const facsimileThumbnailOutputPath = (fullFilename, width, ext) => {
+  return fullFilename
+    .replace(/\.jpg$/, `-w${width}.${ext}`)
+    .replace(/\/([^/]+)$/, '/t/$1');
+};
+
+const buildFacsimileThumbnails = root => buildThumbnails(root, null, {
+  widths: facsimileImageWidths,
+  resizeOptions: { quality: 86, mozjpeg: true, exactAspectRatio: true },
+  thumbnailOutputPath: facsimileThumbnailOutputPath,
+  sourceFilter: (filename, entry) => {
+    if (entry.name.startsWith('.')) return false;
+    const depth = path.relative(root, filename).split(path.sep).length;
+    return (entry.isDirectory() === true && depth <= 2) ||
+      (entry.isFile() === true && depth === 3 && /^\d{3,}\.jpg$/.test(entry.name));
+  },
+});
 
 const pageFilename = pageIndex => {
   return (
@@ -403,6 +422,8 @@ if (fileURLToPath(import.meta.url) === process.argv[1]) {
 }
 
 export {
+  buildFacsimileThumbnails,
+  facsimileThumbnailOutputPath,
   parsePdfInfoPageCount,
   parsePdfImagesList,
   safePdfImagePages,

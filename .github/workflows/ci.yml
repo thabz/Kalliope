@@ -25,7 +25,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
 
       - name: Install XML validation tools
-        run: sudo apt-get update && sudo apt-get install -y libxml2-utils libjpeg-turbo-progs
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
 
       - name: Install dependencies
         run: npm ci

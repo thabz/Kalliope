@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { facsimileImageWidths } from '../common/facsimile-images.js';
+import { facsimileImageWidths } from '../common/commondata.js';
 
 const thumbnailPattern = new RegExp(
   `^[^/.][^/]*\\/[^/.][^/]*\\/t\\/\\d{3,}-w(?:${facsimileImageWidths.join('|')})\\.jpg$`
