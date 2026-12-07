@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="nielsenaj" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Andreas Julius</firstname>
+    <lastname>Nielsen</lastname>
+    <pseudonym>Philippus</pseudonym>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <period>
+    <born>
+      <date>1848-09-28</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <biography-status status="not-found" checked-on="2026-12-04">
+    <checked-source id="dbl1">Nielsen-registeret og henvisningen Julius Nielsen er undersøgt. Henvisningen gælder Georg Julius Wilhelm Nielsen, død 1891, ikke Philippus.</checked-source>
+    <checked-source id="salmonsen2">Nielsen-registeret er undersøgt uden sikker identifikation af denne Andreas Julius Nielsen.</checked-source>
+    <checked-source id="salmonsen4">Navnebroren Julius Nielsen, 1848–1920, er politikeren i Vojens og ikke denne person, der levede på Frederiksberg i 1924.</checked-source>
+    <note>Identiteten Philippus og fødselsdatoen er dokumenteret i Studenterne fra 1884, tillæg 1924, s. 40. Ingen sikker historisk leksikonbiografi er fundet. DBL 2. udgave er ikke udtømmende gennemgået. Ingen dødsdato eller portræt er overført fra navnebroren.</note>
+  </biography-status>
+  <!-- Identitet: https://slaegtsbibliotek.dk/927182.pdf#page=40 ; https://danskforfatterleksikon.dk/1850/NJuliusNielsenf18480928.htm -->
+  <!-- Negative leksikonopslag: https://runeberg.org/dbl/12/ ; https://runeberg.org/dbl/12/0250.html ; https://runeberg.org/salmonsen/2/17/ ; https://runeberg.org/salmonsen/4/1206.html -->
+  <identifiers>
+    <danskforfatterleksikon-dk>NJuliusNielsenf18480928</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Fødested: https://www.kb.dk/e-mat/dod/130021305724-bw.pdf#page=74 (trykt s. 72–73); ingen sikker dødsdato eller portrætkilde fundet ved fornyet navne- og pseudonymsøgning 2026-12-04. -->
+</person>

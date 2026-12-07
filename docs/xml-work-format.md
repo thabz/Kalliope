@@ -225,6 +225,21 @@ Titelfelter kan bruge `<num>` som prefix:
 
 Det bliver splittet i `prefix` og egentlig titel i indholdsfortegnelsen.
 
+Teksters `<title>`, `<toctitle>`, `<linktitle>` og `<indextitle>` må ikke
+bestå af et løbenummer alene (arabertal eller romertal), heller ikke når et
+andet titelfelt er udfyldt. Et `<num>`-prefix skal efterfølges af en titel.
+Firecifrede arabertal tillades som årstalstitler, fx `1836`.
+Ved et unavngivet, nummereret digt bruges førstelinjen efter nummeret:
+
+```xml
+<title><num>I</num>Mig gribe lyse Tanker, og med dem jeg flyver væk</title>
+<firstline>Mig gribe lyse Tanker, og med dem jeg flyver væk</firstline>
+```
+
+`<firstline>` bevares uden `<num>`. Korpustjekket håndhæver reglen i hvert
+af de fire titelfelter, også på tekster med `skip-index="true"`.
+
+
 ### Workhead pagebreaks
 
 Nye værker, der er transskriberet fra et komplet facsimile, skal erklære den
@@ -307,6 +322,12 @@ CI, at hvert inkluderet teksthoved har kvalitetsflagene
 `korrektur1,korrektur2,kilde,side`, og at værket har mindst én gyldig attest.
 Senere note-, metadata- og tekstændringer udløser ikke automatisk krav om en ny
 attest.
+
+Et indholdsbind med `<subwork>`-henvisninger kan markeres komplet, når alle
+henviste underværker er komplette. Færdigkontrollen opløser henvisningerne i
+den validerede Git-version og kontrollerer tekstkvalitet, attester og
+rettelsesark rekursivt. Manglende, ufuldstændige eller cykliske henvisninger
+afvises; en tom oversigtsfil uden henvisninger er fortsat ugyldig.
 
 ### Workhead source
 
@@ -577,7 +598,7 @@ winther2018081002
 
 Det effektive digter-id findes i elementets eget `author`, derefter i den
 nærmeste omsluttende sektions `author` og ellers i værkets
-`kalliopework/@author`. Antologi-id’er som `antologierdk` må aldrig bruges
+`kalliopework/@author`. Antologi- og tidsskrift-id’er (præfikserne `^antologier` og `^tidsskrifter`) må aldrig bruges
 som præfiks for tekst- eller section-id’er. Ved ukendt forfatter angives en
 passende `anonym*`-post som `author`, fx `author="anonym1700dk"` og
 `id="anonym1700dk2026081501"`. Løbenumre må ikke genbruges, hvis en tekst slettes
@@ -596,8 +617,8 @@ historiske id-formater fortsat kan bevares uændret.
 Korpustesten sammenligner arbejdsfilerne med den fælles base for `origin/master`
 og `HEAD`, så nye id'er også kontrolleres lokalt inden commit.
 Korpustesten afviser desuden eksisterende tekst- og section-id'er med
-antologipræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
-Id-generatoren afviser ligeledes antologipræfikser.
+antologi- eller tidsskriftpræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
+Id-generatoren afviser ligeledes antologi- og tidsskriftpræfikser.
 
 ### Text head
 
@@ -994,6 +1015,24 @@ Indhold i tekstens `<source>` override'r kildeteksten:
 
 ### Text dates
 
+Korpustesten kræver datometadata for entydige, fulde datoer i tekstens `title`,
+`subtitle` og `suptitle` samt afsluttende dateringslinjer i `body`. Den genkender
+månedsnavne og almindelige forkortelser på dansk, svensk, norsk, engelsk, tysk
+og fransk, historiske dagendelser som `5te` og `1ste` samt ISO-datoer.
+Delvise datoer, usikre datoer og datoer i noter eller bibliografiske kilder
+udløser ikke kontrollen. Almindelige datoomtaler inde i brødteksten samt
+dateringer fulgt af en signatur kræver fortsat manuel kontrol.
+Testen kontrollerer datoens tilstedeværelse; dens type skal vurderes ud fra
+kildens sammenhæng. Den trykte ordlyd bevares.
+
+Registrér alle sikre datoer i én `dates`-beholder. En type kan gentages, fx
+`<event>1800-01-01</event><event>1880-02-02</event>` for fødsel og død.
+Alle gentagelser indgår i datorelationerne og korpusdatasættets `events`.
+Buildets interne metadata bevarer de hidtidige første-dato-felter; yderligere
+datoer gemmes i `additional` som objekter med `type` og `date`.
+Datoer placeret direkte i `head` uden en `dates`-beholder bruges ikke af buildet.
+
+
 ```xml
 <dates>
   <written>1871-03-12</written>
@@ -1025,6 +1064,9 @@ Datohjaelperne kender også negative år og enkelte `ca.`-udtryk i andre sammenh
 - `<epigraph>`: litterært motto eller epigraf.
 
 ### Prosaafsnit
+
+Indlagte afsnitsoverskrifter i prosa, fx `IV.`, skal altid have en blank linje
+før og efter overskriften, så den står tydeligt adskilt fra brødteksten.
 
 Facsimilet bestemmer prosaens afsnitsgrænser, førstelinjeindryk og afstand
 mellem afsnit. Skriv hvert sammenhængende afsnit på én XML-linje i `<prose>`;
@@ -1440,6 +1482,10 @@ til interne redaktionelle kommentarer.
 
 ## Links og inline-tags
 
+`<subtitle>` må aldrig indeholde `<a>` eller `<xref>`, heller ikke i indlejret
+markup. Bevar undertitlens ordlyd og placér henvisningen i en særskilt note i
+`<head>` eller `<workhead>`. Korpustesten håndhæver forbuddet.
+
 Inline XML bliver renderet client-side af `components/textcontent.js`.
 
 Layout- og typografitags skal have indhold. Tomme `<center>`, `<right>`,
@@ -1516,6 +1562,14 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
 ```
 
+En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
+`type="translation-source"`, så den vises under »Forlæg«. Markeringen bruges
+også, når originalteksten ikke er indsat på Kalliope:
+
+```xml
+<note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i>Mein Onkel Bernhard</i> in: <i>Vom Don zur Donau</i>, 1878.</note>
+```
+
 `type="translation"` paa digtlinks bruges til oversaettelsesrelationer.
 En forlægsnote skal nævne originalforfatteren, når denne er kendt, og forklare relationen, fx
 »Oversættelse af«, »Gendigtning af« eller »Fri gendigtning af«. Fri formulering,
@@ -1532,7 +1586,8 @@ Disse tags paavirker linjenummerering eller linjelayout:
 
 - `<nonum>...</nonum>`: linjen faar ikke automatisk nummer.
 - `<num>...</num>`: manuelt visningsnummer for linjen.
-- `<margin>...</margin>`: margintekst/visningsnummer.
+- `<margin>...</margin>`: margintekst/visningsnummer i venstre side.
+- `<margin side="right">...</margin>`: kildens højre margintekst i en poesiblok.
 - `<resetnum/>`: nulstiller automatisk linjenummerering til 1.
 - `<wrap>...</wrap>`: undgaar poesilinje-layout for lange linjer.
 
@@ -1549,7 +1604,19 @@ En linje må højst have én linjejustering og må derfor aldrig indeholde både
 `<right>` og `<center>`. Typografiske markører som `<i>`, `<small>`, `<w>`,
 `<b>` og `<sc>` kan indlejres i vilkårlig rækkefølge.
 
-Hvis en linje indeholder `<num>` eller `<margin>`, regnes teksten for at have egne
+Højre margintekst skrives på samme XML-linje som det vers, den hører til:
+
+```xml
+<margin side="right">Gen. VII.</margin>ſom byllien ey kwndhæ brydhæ,
+```
+
+Den udtrækkes til linjens `rightMargin` i `content_html` og vises i en særskilt
+kolonne til højre. Både vers og margintekst ombrydes på smalle skærme uden
+overlap. Marginteksten bevarer inline-typografi og slår ikke automatiske
+linjenumre fra. Udeladt `side` bevarer den eksisterende venstremargin;
+andre værdier end `right` understøttes ikke.
+
+Hvis en linje indeholder `<num>` eller `<margin>` uden `side`, regnes teksten for at have egne
 visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
@@ -1703,3 +1770,17 @@ sprogmarkeringer og fodnoter understøttes. De erstattede subtitle/suptitle-
 felter udelades, så den fulde gengivelse kun vedligeholdes ét sted.
 Buildets tekst- og værk-JSON har et valgfrit `title_block` med delene og deres
 indholdsblokke; det offentlige JSONL-format er uændret.
+
+### Parallelle sangstrofer over et nodeopslag
+
+Når flere strofer hver især begynder på samme fysiske side og fortsætter på
+opslagets næste side, kan hver strofe stå i sin egen `<poetry facs="397.jpg">`.
+Attributten angiver denne parallelle tekststrøms første facsimile; den er ikke
+et sideskift. Bevar sideskiftet inde i hver strofe som almindelig `<pb>` på det
+præcise sted, også midt i en verslinje. Sideskift skal gå fremad inden for hver
+strøm. Startfacsimilet skal ligge inden for tekstens `source/@facsimile-pages`
+(som er enbaseret, mens JPEG-filnavnet er nulbaseret). Uden `facs` arver et
+poetry-element fortsat den almindelige sidestrøm. Brug kun denne form, når
+kilden faktisk har parallelle sangtekster; den må ikke skjule fejlagtig
+læserækkefølge. Korrekturværktøjerne samler alle fragmenter på deres fysiske
+side og kontrollerer hver strofe mod det rigtige facsimile.

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bretondelosherreros" country="es" lang="es" type="poet">
+  <name>
+    <firstname>Manuel</firstname>
+    <lastname>Bretón de los Herreros</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1796-12-19</date>
+      <place>Quel</place>
+    </born>
+    <dead>
+      <date>1873-11-08</date>
+      <place>Madrid</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder fastlagt ved denne kildegennemgang."/>
+  <!-- Identitet/levetid: https://runeberg.org/salmonsen/2/3/1002.html ; https://bvpb.mcu.es/es/consulta_aut/registro.do?id=46996 . Kildebaseret hel biografi i bio.xml. -->
+</person>

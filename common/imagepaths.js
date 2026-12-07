@@ -1,3 +1,5 @@
+import { availableImageWidths, facsimileImageWidths } from './commondata.js';
+
 const thumbnailSrc = (src, width, ext) => {
   return src
     .replace(/^\//, '/generated/')
@@ -11,4 +13,8 @@ const fallbackThumbnailSrc = (src, postfix) => {
     .replace(/\/([^/]+)\.jpg$/, `/t/$1${postfix}`);
 };
 
-export { thumbnailSrc, fallbackThumbnailSrc };
+const imageWidthsForSrc = src =>
+  /^(?:https?:\/\/[^/]+)?\/(?:static\/)?facsimiles\//.test(src)
+    ? facsimileImageWidths : availableImageWidths;
+
+export { thumbnailSrc, fallbackThumbnailSrc, imageWidthsForSrc };

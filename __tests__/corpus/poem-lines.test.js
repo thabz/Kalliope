@@ -52,6 +52,26 @@ describe('subtitle slash warnings', () => {
 });
 
 describe('Check workfiles', () => {
+  it.each(['title', 'toctitle', 'linktitle', 'indextitle'])(
+    'rejects number-only %s even with another valid title field',
+    field => {
+      for (const number of ['I', 'II.', 'XIV', '1', '23)', '<num>II.</num>', '<num>I.</num>II', 'II<footnote>Note</footnote>']) {
+        const otherTitle = field === 'title' ? '' : '<title>En rigtig titel</title>';
+        const issues = titleMetadataIssues(`<text id="number"><head>${otherTitle}<${field}>${number}</${field}><firstline>En rigtig førstelinje</firstline></head></text>`);
+        expect(issues.filter(issue => issue.rule === 'number-only-title')).toEqual([
+          expect.objectContaining({ textId: 'number' }),
+        ]);
+      }
+    },
+  );
+
+  it.each(['I Haven', 'IV Sange', '1836', '1984 og andre digte', '<num>II.</num>En titel'])(
+    'allows a meaningful title: %s',
+    title => {
+      expect(titleMetadataIssues(`<text id="named"><head><title>${title}</title></head></text>`)
+        .filter(issue => issue.rule === 'number-only-title')).toEqual([]);
+    },
+  );
   it.each([',', '.', ';', ':', '!', '?'])(
     'rejects a line starting with %s, including formatted and entity text',
     punctuation => {

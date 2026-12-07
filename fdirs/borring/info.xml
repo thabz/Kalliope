@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="borring" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Mélanie</firstname>
+    <lastname>Borring</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1834</date>
+    </born>
+    <dead>
+      <date>1917</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Den kontrollerede forfatterbibliografi dokumenterer oversættervirksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BMelanieBorring</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-04">
+    <checked-source id="dbl1">Indholdsregister har kun Laurits Stephan Borring545–546; intet Mélanie-opslag. https://runeberg.org/dbl/2/</checked-source>
+    <checked-source id="dbl2">Intet Mélanie-opslag; kun L.S.Borring. DBL2-negativevidens er indeks, ikke hele volumen gennemlæst. https://www.litteraturpriser.dk/hbog/dblb.htm</checked-source>
+    <checked-source id="salmonsen2">Kun StephanBorring728; intet Mélanie-opslag. https://runeberg.org/salmonsen/2/3/</checked-source>
+    <checked-source id="salmonsen-supplement">Intet Borring-opslag. https://runeberg.org/salmonsen/2/26/</checked-source>
+    <checked-source id="salmonsen4">Intet Borring-opslag; native alfabetisk overgang Borri→Borris bekræftetsp522. https://rosekamp.dk/Salmonsen_1949_web/Ny_B_tekst.pdf#page=85</checked-source>
+    <note>Ingen brugbar biografi fundet i de fem faktisk undersøgte hovedkilder. DBL2 er kontrolleret gennem det komplette navneindeks; ikke gennemlæst bind for bind. Ingen reservebiografi benyttet; Erslew er ikke gennemgået, og Ehrencron-Müllers persondækning indtil1814 ligger før hendes levetid.</note>
+  </biography-status>
+  <!-- Identitet og årstal: https://danskforfatterleksikon.dk/1850bib/BMelanieBorring.htm dokumenterer De røde Parasollers Historie, UdeogHjemme147, s.439–440, ved MélanieBorring1834–1917. Modstridende fund15oktober/15november gør præcis fødselsdag uafklaret; kun sikkert år registreret. -->
+  <!-- Portrætsøgning2026-12-04: en2025bog gengiver et navngivet billede som figur5.3, men oprindelig billedkilde, ophav og identifikation er ikke sikkert afklaret, og billedtekstens1835 afviger fra personbibliografiens1834. Ingen brugbar isoleret og sikkert proveniensbelagt kandidat indsat; ingen tom portraits.xml. -->
+  <!-- Bibliografisøgning: det centrale skønlitterære oversættelsesværk1884Anstey er registreret efter DFL; ingen egne samlede eller videnskabelige digterudgaver dokumenteret. -->
+</person>

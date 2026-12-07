@@ -179,15 +179,16 @@ const splitBodyPages = (body, { noteNeutral = false } = {}) => {
   // Embedded texts render their bodies in context, but not their metadata.
   const serialized = (noteNeutral ? serializeWithoutNoteText(body) : serializeChildren(body))
     .replace(/<head\b[^>]*>[\s\S]*?<\/head>/gu, '');
-  const pattern = /<pb\b([^>]*)\/>/g;
+  const pattern = /<pb\b([^>]*)\/>|<poetry\b([^>]*\bfacs="[^"]*"[^>]*)>/g;
   const pages = [];
   let cursor = 0;
   let transition = null;
   for (const match of serialized.matchAll(pattern)) {
     pages.push({ content: serialized.slice(cursor, match.index), transition });
-    const n = /(?:^|\s)n="([^"]*)"/.exec(match[1])?.[1] ?? null;
-    const correctedN = /(?:^|\s)corrected-n="([^"]*)"/.exec(match[1])?.[1] ?? null;
-    const facs = /(?:^|\s)facs="([^"]*)"/.exec(match[1])?.[1] ?? null;
+    const attributes = match[1] ?? match[2];
+    const n = /(?:^|\s)n="([^"]*)"/.exec(attributes)?.[1] ?? null;
+    const correctedN = /(?:^|\s)corrected-n="([^"]*)"/.exec(attributes)?.[1] ?? null;
+    const facs = /(?:^|\s)facs="([^"]*)"/.exec(attributes)?.[1] ?? null;
     const before = serialized.slice(Math.max(0, match.index - 1), match.index);
     const afterIndex = match.index + match[0].length;
     const after = serialized.slice(afterIndex, afterIndex + 1);
@@ -196,7 +197,7 @@ const splitBodyPages = (body, { noteNeutral = false } = {}) => {
       printed_page: n,
       ...(correctedN == null ? {} : { corrected_page: correctedN }),
       facsimile: facs,
-      kind: /[\p{L}\p{N}]/u.test(before) && /[\p{L}\p{N}]/u.test(after)
+      kind: match[2] != null ? 'poetry-start' : /[\p{L}\p{N}]/u.test(before) && /[\p{L}\p{N}]/u.test(after)
         ? 'pb-within-word'
         : 'pb',
     };
@@ -230,7 +231,7 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
       pbs[0],
       nominalFirstPage,
     );
-    const actualSlots = bodyPages.map((page, index) => ({
+    let actualSlots = bodyPages.map((page, index) => ({
       page,
       printedPage: index === 0 ? firstPrintedPage : page.transition?.printed_page,
       correctedPage: index === 0
@@ -239,6 +240,23 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
       facsimile: index === 0 ? firstFacsimile : page.transition?.facsimile,
       expectedTransition: index === 0 ? 'text-start' : page.transition?.kind,
     }));
+    if (bodyPages.some(page => page.transition?.kind === 'poetry-start')) {
+      const merged = new Map();
+      actualSlots.forEach(slot => {
+        if (slot.expectedTransition === 'poetry-start' && interval != null && firstFacsimile != null) {
+          const offset = Number.parseInt(slot.facsimile, 10) - Number.parseInt(firstFacsimile, 10);
+          slot.printedPage = interval.label(interval.from + offset);
+        }
+        const existing = merged.get(slot.facsimile);
+        if (existing == null) {
+          merged.set(slot.facsimile, slot);
+        } else {
+          existing.page = { ...existing.page, content: existing.page.content + '\n' + slot.page.content };
+          if (existing.printedPage == null) existing.printedPage = slot.printedPage;
+        }
+      });
+      actualSlots = Array.from(merged.values()).sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));
+    }
     let slots = actualSlots;
     const physicalInterval = parseSimplePages(source?.getAttribute('facsimile-pages'));
     if (includeExpectedPages === true && countByFacsimile === true && physicalInterval != null) {

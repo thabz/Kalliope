@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'fs';
+import { applyFragmentManifest, compareReadingOrder, sameFragment } from './poetry-fragments.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import {
@@ -257,6 +258,9 @@ const extractPoetryBlocks = xml => {
         }
         return;
       }
+      if (node.nodeName === 'poetry' && node.hasAttribute('facs') === true) {
+        stream = { facsimile: node.getAttribute('facs') };
+      }
       if (collect === true && isPoetryBlock(node)) {
         blockIndex += 1;
         const parsed = parsePoetryElement({
@@ -363,7 +367,8 @@ const alignPage = ({ expectedLines, ocrLines }) => {
         );
         const similarity = textSimilarity(
           expectedLines[expectedIndex].text,
-          `${ocrLines[ocrIndex].text} ${ocrLines[ocrIndex + 1].text}`,
+          sameFragment(ocrLines[ocrIndex], ocrLines[ocrIndex + 1])
+            ? `${ocrLines[ocrIndex].text} ${ocrLines[ocrIndex + 1].text}` : '',
         );
         if (
           similarity >= minimumMatchSimilarity &&
@@ -480,7 +485,7 @@ const normalizeVariantLines = (lines, facsimile) => {
     ...line,
     page: page ?? Number(line.page ?? 1),
     facsimile,
-  })).sort((left, right) => left.top - right.top || left.left - right.left);
+  })).sort(compareReadingOrder);
 };
 
 const operationSignature = operations => operations
@@ -519,8 +524,11 @@ const nearestBlockKey = (operation, expectedLines) => {
 
 const joinedGeometryLine = ({ expected, facsimile, operation, ocrLines }) => {
   const physicalLines = operation.ocr.map(index => ocrLines[index]).sort(
-    (left, right) => left.top - right.top || left.left - right.left
+    compareReadingOrder
   );
+  if (physicalLines.some(line => !sameFragment(physicalLines[0], line))) {
+    throw new Error('Cannot join OCR lines across physical fragments.');
+  }
   const first = physicalLines[0];
   const firstCentre = first.top + first.height / 2;
   const samePrintedRow = physicalLines.every(line =>
@@ -595,7 +603,12 @@ const annotateDropCapClearance = lines => lines.map((line, index) => {
   } : line;
 });
 
-const preparePoetryGeometry = ({ xml, variantsByFacsimile }) => {
+const preparePoetryGeometry = ({ xml, variantsByFacsimile, fragmentManifest = null }) => {
+  if (fragmentManifest != null) variantsByFacsimile = Object.fromEntries(
+    Object.entries(variantsByFacsimile).map(([facs, variants]) => [facs, variants.map(variant => ({
+      ...variant, lines: applyFragmentManifest(variant.lines, facs, fragmentManifest),
+    }))])
+  );
   const extracted = extractPoetryBlocks(xml);
   const blockStates = new Map(extracted.map(block => {
     const key = `${block.textId}:${block.blockIndex}`;
@@ -800,6 +813,19 @@ const preparePoetryGeometry = ({ xml, variantsByFacsimile }) => {
     const sortedMatches = annotateDropCapClearance(state.safeMatches.sort(
       (left, right) => left.source_verse_line - right.source_verse_line
     ));
+    sortedMatches.forEach((line, index) => { line.reading_order = index + 1; });
+    for (let i = 0; i < sortedMatches.length; i++) {
+      const line = sortedMatches[i];
+      if (line.fragment_assignment != null && line.fragment_assignment !== 'assigned') {
+        state.ambiguous.push({ type: 'unresolved_fragment_assignment', source_verse_line: line.source_verse_line });
+      }
+      if (i && !sameFragment(sortedMatches[i - 1], line)) {
+        state.ambiguous.push({ type: 'unresolved_physical_seam',
+          after_source_verse_line: sortedMatches[i - 1].source_verse_line,
+          before_source_verse_line: line.source_verse_line,
+          reason: 'Physical seam requires an explicit visual disposition, not a vertical gap.' });
+      }
+    }
     const projectedIndex = new Map(sortedMatches.map((line, index) =>
       [line.source_verse_line, index + 1]
     ));
@@ -808,7 +834,7 @@ const preparePoetryGeometry = ({ xml, variantsByFacsimile }) => {
         projectedIndex.has(boundary) &&
         projectedIndex.get(boundary + 1) === projectedIndex.get(boundary) + 1
       )
-      .map(boundary => projectedIndex.get(boundary));
+      ;
     const indentationBySourceLine = new Map(state.block.lines.map(line =>
       [line.source_verse_line, line.indentation]
     ));
@@ -836,12 +862,14 @@ const preparePoetryGeometry = ({ xml, variantsByFacsimile }) => {
     }
     const completeSafeMatching = sortedMatches.length === expectedLineCount;
     const sharedBlockingIssues = state.ambiguous.filter(issue =>
-      issue.type !== 'dense_physical_wrapping'
+      issue.type !== 'dense_physical_wrapping' &&
+      issue.type !== 'unresolved_physical_seam'
     );
     const indentationGeometryReady = completeSafeMatching &&
       sharedBlockingIssues.length === 0;
     const stanzaGeometryReady = indentationGeometryReady &&
-      !hasDensePhysicalWrapping;
+      !hasDensePhysicalWrapping &&
+      state.ambiguous.every(issue => issue.type !== 'unresolved_physical_seam');
     const geometryReady = stanzaGeometryReady && indentationGeometryReady;
     return {
       text_id: state.block.textId,
@@ -912,10 +940,10 @@ const loadTsvVariants = directory => {
 };
 
 const runCli = () => {
-  const [xmlFile, tsvDirectory] = process.argv.slice(2);
+  const [xmlFile, tsvDirectory, fragmentManifestFile] = process.argv.slice(2);
   if (xmlFile == null || tsvDirectory == null) {
     console.error(
-      'Brug: node prepare-poetry-geometry.js WORK.xml TSV_DIRECTORY',
+      'Brug: node prepare-poetry-geometry.js WORK.xml TSV_DIRECTORY [FRAGMENT_MANIFEST.json]',
     );
     process.exitCode = 2;
     return;
@@ -923,6 +951,7 @@ const runCli = () => {
   const result = preparePoetryGeometry({
     xml: fs.readFileSync(xmlFile, 'utf8'),
     variantsByFacsimile: loadTsvVariants(tsvDirectory),
+    fragmentManifest: fragmentManifestFile == null ? null : JSON.parse(fs.readFileSync(fragmentManifestFile, 'utf8')),
   });
   process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
 };

@@ -136,7 +136,8 @@ Understøttede felter:
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.
 - `<sortname>`: eksplicit sorteringsnavn.
-- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data.
+- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data; alle navne vises
+  kommasepareret på biografisiden og i API-feltet `name.pseudonym`.
 - `<christened>`: døbenavn/fødenavn.
 - `<realname>`: egentligt navn bag pseudonym.
 
@@ -224,6 +225,12 @@ fx `dk-`, `gb-`, `de-`, `es-` eller `sv-fi-`, og må kun bruges for personer i
 periodens angivne landeområde. Det redaktionelle katalog ligger i
 `content/literary-periods.json` og valideres under `build-static`; XML-feltet
 refererer kun til id'erne.
+
+Hvis undersøgte kilder ikke dokumenterer en sikker tilknytning til katalogets
+perioder, bruges en eksplicit uafklaret status frem for en placering efter
+leveår: `<literary-periods status="unclassified" checked-on="2026-12-04"
+reason="Ingen sikker periodetilknytning i de undersøgte biografiske kilder."/>`.
+Dato og en konkret begrundelse kræves. Status giver intet periodemedlemskab.
 
 Feltet bruges til `/literary-periods` og til at gruppere digtere efter periode.
 

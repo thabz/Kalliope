@@ -13,6 +13,7 @@ import {
   collectPageBreakIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSubtitleLinkIssues,
   collectSourcePolicyIssues,
   collectSourceStructureIssues,
   collectFacsimilePageSourceIssues,
@@ -85,6 +86,7 @@ describe('tracked work corpus', () => {
   let textStructureIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
+  let subtitleLinkIssues;
   let errataIssues;
   let unindexedAnthologyTexts;
   let wrappedSeparatorIssues;
@@ -123,6 +125,7 @@ describe('tracked work corpus', () => {
     textStructureIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
+    subtitleLinkIssues = [];
     errataIssues = [];
     unindexedAnthologyTexts = [];
     wrappedSeparatorIssues = [];
@@ -240,6 +243,7 @@ describe('tracked work corpus', () => {
       singleLineSubtitleIssues.push(
         ...collectSingleLineSubtitleIssues(filename, workDocument),
       );
+      subtitleLinkIssues.push(...collectSubtitleLinkIssues(filename, workDocument));
       sourceAuthorIssues.push(...collectSourceAuthorIssues(filename, workDocument));
       anthologySourceIssues.push(...collectAnthologySourceIssues(filename, workDocument));
       if (/<hr\b/u.test(xml)) {
@@ -472,6 +476,10 @@ describe('tracked work corpus', () => {
 
   it('does not wrap a single subtitle line in a line element', () => {
     expect(singleLineSubtitleIssues).toEqual([]);
+  });
+
+  it('keeps links out of subtitles throughout the work corpus', () => {
+    expect(subtitleLinkIssues).toEqual([]);
   });
 
   it('keeps declared page-break markup consistent', () => {

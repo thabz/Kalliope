@@ -22,7 +22,10 @@
     <i>H.C. Andersen</i>, 1869, olie på lærred. Privateje, deponeret.
   </picture>
   <picture id="christian2-1871" subject="christian2" year="1871" museum="smk" invnr="KMS985">
-    <i>Christian II i fængslet på Sønderborg Slot</i>, 1872, olie på lærred, 294.5×1234.5.
+    <i>Christian II i fængslet på Sønderborg Slot</i>, 1871, olie på lærred, 294,5 × 234,5 cm.
+    <!-- SMK registrerer signaturen »Carl Bloch pinx 1871« og nettomålene højde 294,5 cm, bredde 234,5 cm: https://api.smk.dk/api/v1/art?object_number=KMS985 og https://open.smk.dk/artwork/image/KMS985. Samling, inventarnummer og teknik er kontrolleret samme sted; Carl Bloch matcher Kalliope-id bloch. -->
+    <!-- Eksisterende billedfil bevares. SMK angiver Public Domain Mark 1.0; en særskilt affotograf er ikke oplyst i objektdata. -->
+    <!-- metadata checked: 2026-12-07 -->
     <identifiers>
       <wikidata>Q20537509</wikidata>
     </identifiers>
@@ -46,5 +49,19 @@
   </picture>
   <picture id="bloch-1886" subject="bloch" year="1886" museum="fnm">
     <i>Selvportræt</i>, 1886.
+  </picture>
+  <picture id="to-koner-1874" year="1874" museum="nivaagaard" invnr="0072NMK" href="https://nivaagaard.dk/the-collection/bloch-carl/">
+    <description>
+      <i>To koner, der taler sammen</i>, 1874, olie på træ, 43 × 32 cm, afrundet foroven.
+    </description>
+    <!-- Nivaagaards egen registrering dokumenterer titel, ophav, år, teknik, mål, inventarnummer og erhvervelse før 1904: https://nivaagaard.dk/the-collection/bloch-carl/. Carl Bloch (1834–1890) er identificeret i JSONL-personkorpusset som bloch. Et sikkert Wikidata-id for maleriet er ikke dokumenteret. -->
+    <!-- Sammenholdt med Schandorphs Vaskerkonelogik og digtets trykte dedikation til et billede af Carl Bloch. En samtidig kilde, der forbinder den konkrete museumstitel med digtet, er ikke fundet; forbindelsen er ikke tilføjet som historisk påstand i billedteksten. -->
+    <!-- Digital gengivelse: museets https://nivaagaard.dk/downloads/0072NMK.jpg, stillet til fri rådighed som PUBLIC DOMAIN. Fotografens navn er ikke oplyst. Den downloadede JPEG er bevaret uden beskæring og visuelt kontrolleret. -->
+    <!-- metadata checked: 2026-12-03 -->
+  </picture>
+  <picture id="mantzius-portraet">
+    <i>Kristian Mantzius</i>. Sort-hvid gengivelse af et maleri, trykt i <i>Danske Stormænd fra de seneste aarhundreder</i>, 1912.
+    <!-- Kilde: https://commons.wikimedia.org/wiki/File:Mantzius_Kristian.jpg . CarlBloch sikkert identificeret som eksisterende bloch; det eksisterende bloch/mantzius-1853 er et andet billede, interiøret med rygvendt skikkelse. Dette hovedportræts maleriår, teknik ud over maleri, fysiske mål og nuværende samling er ikke sikkert identificeret;1912 er reproduktionens bogår. Publicdomain, kunstner død1890. Original902x1181,900x900+0+0 til600; original,kvadrat,cirkel direktevisueltkontrolleret. -->
+    <!-- metadata checked: 2026-12-04 -->
   </picture>
 </pictures>

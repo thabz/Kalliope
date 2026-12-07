@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="collettjc" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Camilla</firstname>
+    <lastname>Collett</lastname>
+    <fullname>Jacobine Camilla Collett</fullname>
+    <christened>Jacobine Camilla Wergeland</christened>
+  </name>
+  <period>
+    <born>
+      <date>1813-01-23</date>
+      <place>Kristiansand</place>
+    </born>
+    <dead>
+      <date>1895-03-06</date>
+      <place>Kristiania</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder fastlagt ved denne kildegennemgang."/>
+  <!-- Kilde til identitet og levetid: https://nbl.snl.no/Camilla_Collett. Fuld historisk biografi i separat bio.xml; se research-agent3.json for kontrol af det konkrete tidsskriftcitat. -->
+</person>

@@ -64,6 +64,8 @@ const buildThumbnails = async (topFolder, _isFileModifiedMethod, options = {}) =
   const checkedProgress = createProgressReporter(`Kontrollerede thumbnails i ${topFolder}`, 1000);
   const generatedProgress = createProgressReporter(`Genererede thumbnails i ${topFolder}`, 100);
   const thumbnailOutputPath = options.thumbnailOutputPath ?? defaultThumbnailOutputPath;
+  const widths = options.widths ?? CommonData.availableImageWidths;
+  const resizeOptions = options.resizeOptions ?? {};
   const sourceFiles = [];
   const skipRegExp = new RegExp(`-w\\d+\\.(${CommonData.availableImageFormats.join('|')})$`);
   const scan = dirname => {
@@ -75,6 +77,7 @@ const buildThumbnails = async (topFolder, _isFileModifiedMethod, options = {}) =
     for (const entry of fs.readdirSync(dirname, { withFileTypes: true })) {
       if (entry.name === 't') continue;
       const filename = path.join(dirname, entry.name);
+      if (options.sourceFilter != null && options.sourceFilter(filename, entry) === false) continue;
       const entryStats = entry.isSymbolicLink() === true ? fs.statSync(filename) : entry;
       if (entryStats.isDirectory() === true) {
         scan(filename);
@@ -146,7 +149,7 @@ const buildThumbnails = async (topFolder, _isFileModifiedMethod, options = {}) =
   function* jobs() {
     for (const source of sourceFiles) {
       for (const ext of CommonData.availableImageFormats) {
-        for (const width of CommonData.availableImageWidths) {
+        for (const width of widths) {
           yield { source, ext, width };
         }
       }
@@ -158,7 +161,8 @@ const buildThumbnails = async (topFolder, _isFileModifiedMethod, options = {}) =
     const outputfile = thumbnailOutputPath(source.filename, width, ext);
     const absoluteOutput = path.resolve(outputfile);
     const receiptPath = `caches/thumbnails/${digest(absoluteOutput)}.json`;
-    const key = digest(JSON.stringify({ source: source.hash, generator, width, ext }));
+    const key = digest(JSON.stringify({ source: source.hash, generator, width, ext,
+      ...(options.resizeOptions == null ? {} : { resizeOptions }) }));
     const previous = previousFiles[absoluteOutput];
     // A completed manifest replaces per-output receipt reads. Receipts remain the
     // fallback checkpoint if a build dies before publishing its new manifest.
@@ -184,7 +188,7 @@ const buildThumbnails = async (topFolder, _isFileModifiedMethod, options = {}) =
       const temporary = `${outputfile}.tmp-${process.pid}-${randomUUID()}.${ext}`;
       try {
         const encodeStart = performance.now();
-        await resizeImage(source.filename, temporary, width);
+        await resizeImage(source.filename, temporary, width, resizeOptions);
         stats.encodeMs += performance.now() - encodeStart;
         checkStart = performance.now();
         if (fileFingerprint(source.filename) !== source.fingerprint) {

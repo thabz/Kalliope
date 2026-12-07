@@ -20,6 +20,7 @@ export const flagMap = Object.freeze(Object.assign(Object.create(null), {
   pt: '🇵🇹',
   cz: '🇨🇿',
   tr: '🇹🇷',
+  ua: '🇺🇦',
 }));
 
 export const poetFlag = poet => {

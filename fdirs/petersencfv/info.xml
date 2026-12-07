@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="petersencfv" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Viggo</firstname>
+    <lastname>Petersen</lastname>
+    <fullname>Carl Frederik Viggo Petersen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1849-08-15</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1924-11-19</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De biografiske oplysninger dokumenterer oversættervirksomhed og tyskuddannelse, men ingen sikker periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>PViggoPetersenf1849</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Identitet, livsdata og oversætterrolle: https://danskforfatterleksikon.dk/1850/PViggoPetersenf1849.htm og https://danskforfatterleksikon.dk/1850u/u2870.htm. Samtidigt personopslag: Studenterne fra 1867 (1892), s. 29, https://www.ronlev.dk/bibliotek/2757.pdf#page=29. -->
+  <!-- DBL1, bind 13, og Salmonsen 2, bind 19, har intet identificeret opslag på Carl Frederik Viggo Petersen. Den af brugeren angivne mindeskriftbiografi er transskriberet i bio.xml. Intet sikkert portræt fundet ved søgning på navn og fødselsår; portrætter af fondsstifteren Viggo Gotfred Petersen og maleren Viggo Pedersen er ikke anvendt. Ingen selvstændig digtsamling dokumenteret i de anvendte kilder; tidsskriftoversættelsen registreres via teksternes forfatter- og oversætterroller. -->
+</person>

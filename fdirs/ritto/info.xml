@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ritto" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ole Peter Hans Christian</firstname>
+    <lastname>Ritto</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1847-11-16</date>
+      <place>Gammelby, Stovby sogn</place>
+    </born>
+    <dead>
+      <date>1922-06-09</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer forfatter- og oversættervirksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>O.P._Ritto</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>ROPRitto</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/O.P._Ritto. Arbejdsspecifik identifikation: https://danskforfatterleksikon.dk/1850bib/ROPRitto.htm dokumenterer Kystsejleren ved KapFréhel i UdeogHjemme80–82 med O.P.Ritto som oversætter. -->
+  <!-- Portrætsøgning2026-12-04: navnesøgning med portræt og KB-kilder gav ikke et sikkert isoleret brugbart billede. Ingen portrætfil eller tom portraits.xml oprettes; ikke en påstand om at hele KBsamlingen er gennemgået. -->
+  <!-- Hovedværkernes1897/1919Rolandskvadet er registreret;1919 betegnes udtrykkeligt2.gennemseteogforøgedeudgave i DFL, ikke blot antaget forfatterautoriseret fra levetiden. Ingen nyere videnskabelig standardudgave identificeret i den kontrollerede forfatterbibliografi. -->
+</person>

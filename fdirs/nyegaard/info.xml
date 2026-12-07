@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="nyegaard" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hans Haagen</firstname>
+    <lastname>Nyegaard</lastname>
+    <pseudonym>Johannes Novilla</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1824-02-08</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1893-05-13</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q8293984</wikidata>
+  </identifiers>
+  <!-- Identitet og livsdata: https://runeberg.org/dbl/12/0341.html; pseudonym: https://danskforfatterleksikon.dk/1850/NHansHaagenNyegaard.htm -->
+</person>

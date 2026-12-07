@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="paulsen" country="no" lang="no" type="poet">
+  <name>
+    <firstname>John Olaf</firstname>
+    <lastname>Paulsen</lastname>
+  </name>
+  <literary-periods>no-realisme-og-naturalisme</literary-periods>
+  <!-- Periodetilknytning: https://snl.no/John_Paulsen_-_forfattar -->
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/salmonsen/2/18/1045.html -->
+  <!-- Supplerende livsdata: https://snl.no/John_Paulsen_-_forfattar -->
+  <period>
+    <born>
+      <date>1851-02-15</date>
+      <place>Bergen</place>
+    </born>
+    <dead>
+      <date>1924-03-24</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <!-- Identitet og livsdata: https://snl.no/John_Paulsen_-_forfattar -->
+</person>

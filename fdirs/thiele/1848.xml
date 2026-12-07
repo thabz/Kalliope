@@ -3,13 +3,18 @@
 <workhead>
   <title>Vragstykker af et Digterskib</title>
   <year>1848</year>
+  <pagebreaks/>
+  <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-04T14:44:35+00:00"/>
+  </proofreadings>
   <notes>
     <note editorial="true">Stavemåde og tegnsætning følger samvittighedsfuldt originaludgaven, kun åbenbare fejl er rettet og i alle tilfælde med originalens ordlyd anmærket i digtnoten, så læseren selv kan vurdere rigtigheden af en rettelse.</note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1848-p1.jpg"><transcription>Vragstykker / af / Et Digterskib. // Manuscript / af / J. M. Thiele. // Kiöbenhavn. / Trykt i Thieles Bogtrykkeri. / 1848.</transcription></picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122024005005763" facsimile="115408010203_color" facsimile-pages-num="250" facsimile-pages-offset="6">J. M. Thiele: <i>Vragstykker af et Digterskib</i>, Kbh., 1848.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122024005005763" facsimile="115408010203_color" facsimile-pages-num="248" facsimile-pages-offset="6">J. M. Thiele: <i>Vragstykker af et Digterskib</i>, Kbh., 1848.</source>
 </workhead>
 <workbody>
 
@@ -24,23 +29,23 @@
 </head>
 <body>
 <poetry>
-Jeg havde mig i mine Ungdoms Dage
-    Et lille Digterskib, som I jo veed.
-    I Aftendæmringen saatidt jeg gled
-    Paa det henover Bölgerne saa fage.
+<i>Jeg havde mig i mine Ungdoms Dage</i>
+    <i>Et lille Digterskib, som I jo veed.</i>
+    <i>I Aftendæmringen saatidt jeg gled</i>
+    <i>Paa det henover Bölgerne saa fage.</i>
 
-Men mine Reb, desværre! var for svage,
-    Og Læk jeg havde et og andet Sted,
-    Saa at engang i Storm jeg Skibbrud led,
-    Men slap med Livet og mit Vrag tilbage.
+<i>Men mine Reb, desværre! var for svage,</i>
+    <i>Og Læk jeg havde et og andet Sted,</i>
+    <i>Saa at engang i Storm jeg Skibbrud led,</i>
+    <i>Men slap med Livet og mit Vrag tilbage.</i>
 
-Da vilde jeg et Digterbaal antænde,
-    For reent at glemme, hvor jeg havde touret; —
-    Men, ærlig talt, det kunde jeg ei nænne!
+<i>Da vilde jeg et Digterbaal antænde,</i>
+    <i>For reent at glemme, hvor jeg havde touret; —</i>
+    <i>Men, ærlig talt, det kunde jeg ei nænne!</i>
 
-<w>Vragstykkerne</w> blev lagte hen i Skuret,
-    Hvor, næsten glemte, jeg dem nu gienfinder —
-    Modtag dem venligt, Venner og Veninder!
+<i><w>Vragstykkerne</w> blev lagte hen i Skuret,</i>
+    <i>Hvor, næsten glemte, jeg dem nu gienfinder —</i>
+    <i>Modtag dem venligt, Venner og Veninder!</i>
 </poetry>
 </body>
 </text>
@@ -53,7 +58,7 @@ Da vilde jeg et Digterbaal antænde,
 
 <text id="thiele2017121402">
 <head>
-  <title>I</title>
+  <title><num>I</num>Modtag og skiul mig huldt i Eders Arme</title>
   <toctitle><num>I.</num>Modtag og skiul mig huldt i Eders Arme</toctitle>
   <indextitle>Modtag og skiul mig huldt i Eders Arme</indextitle>
   <firstline>Modtag og skiul mig huldt i Eders Arme</firstline>
@@ -86,7 +91,7 @@ Vil jeg i Livets Kiærlighed, den rene,
 
 <text id="thiele2017121403">
 <head>
-  <title>II</title>
+  <title><num>II</num>Lad ei, o Gud! mit Liv i Svaghed snige</title>
   <toctitle><num>II.</num>Lad ei, o Gud! mit Liv i Svaghed snige</toctitle>
   <indextitle>Lad ei, o Gud! mit Liv i Svaghed snige</indextitle>
   <firstline>Lad ei, o Gud! mit Liv i Svaghed snige</firstline>
@@ -119,7 +124,7 @@ Da skal jeg med de lyse Aander mödes
 
 <text id="thiele2017121404">
 <head>
-  <title>III</title>
+  <title><num>III</num>O Kiærlighed, du Himlens hvide Due!</title>
   <toctitle><num>III.</num>O Kiærlighed, du Himlens hvide Due!</toctitle>
   <indextitle>O Kiærlighed, du Himlens hvide Due!</indextitle>
   <firstline>O Kiærlighed, du Himlens hvide Due!</firstline>
@@ -152,7 +157,7 @@ Vil nu du over mig din Vinge brede
 
 <text id="thiele2017121405">
 <head>
-  <title>IV</title>
+  <title><num>IV</num>Du, hvis Hierte endnu er dit eget</title>
   <toctitle><num>IV.</num>Du, hvis Hierte endnu er dit eget</toctitle>
   <indextitle>Du, hvis Hierte endnu er dit eget</indextitle>
   <firstline>Du, hvis Hierte endnu er dit eget</firstline>
@@ -185,7 +190,7 @@ Ofte vil de komme til dig ned,
 
 <text id="thiele2017121406">
 <head>
-  <title>V</title>
+  <title><num>V</num>Som Du mig dagligt möder, Elskelige!</title>
   <toctitle><num>V.</num>Som Du mig dagligt möder, Elskelige!</toctitle>
   <indextitle>Som Du mig dagligt möder, Elskelige!</indextitle>
   <firstline>Som Du mig dagligt möder, Elskelige!</firstline>
@@ -218,7 +223,7 @@ Og skal jeg ogsaa först dig favne der,
 
 <text id="thiele2017121407">
 <head>
-  <title>VI</title>
+  <title><num>VI</num>Lad ei for min Skyld dine Taarer rinde!</title>
   <toctitle><num>VI.</num>Lad ei for min Skyld dine Taarer rinde!</toctitle>
   <indextitle>Lad ei for min Skyld dine Taarer rinde!</indextitle>
   <firstline>Lad ei for min Skyld dine Taarer rinde!</firstline>
@@ -251,7 +256,7 @@ Men — Gud forbyde! — skulde jeg nedtræde
 
 <text id="thiele2017121408">
 <head>
-  <title>VII</title>
+  <title><num>VII</num>Du stille Nat! Svæv i dit Stierneklæde</title>
   <toctitle><num>VII.</num>Du stille Nat! Svæv i dit Stierneklæde</toctitle>
   <indextitle>Du stille Nat! Svæv i dit Stierneklæde</indextitle>
   <firstline>Du stille Nat! Svæv i dit Stierneklæde</firstline>
@@ -284,7 +289,7 @@ Dog nei, fortie dog hellere min Kummer!
 
 <text id="thiele2017121409">
 <head>
-  <title>VIII</title>
+  <title><num>VIII</num>Engang som Barn saae jeg en Himmelstige</title>
   <toctitle><num>VIII.</num>Engang som Barn saae jeg en Himmelstige</toctitle>
   <indextitle>Engang som Barn saae jeg en Himmelstige</indextitle>
   <firstline>Engang som Barn saae jeg en Himmelstige</firstline>
@@ -317,7 +322,7 @@ Een Engel fulgte siden mig af Længsel!
 
 <text id="thiele2017121410">
 <head>
-  <title>IX</title>
+  <title><num>IX</num>O, du min evigt elskte, saligt döde</title>
   <toctitle><num>IX.</num>O, du min evigt elskte, saligt döde</toctitle>
   <indextitle>O, du min evigt elskte, saligt döde</indextitle>
   <firstline>O, du min evigt elskte, saligt döde</firstline>
@@ -361,7 +366,7 @@ Og tidt i Mindet vende fælleds Tanke,
 <head>
   <title>Januar</title>
   <firstline>To Engle staae hos mig, hver paa sin Side</firstline>
-  <source pages="45"/>
+  <source pages="15"/>
   <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -381,7 +386,7 @@ Derfor gav Kronos Mærket mig, det snilde,
     Hvoraf mit sande Væsen du kan drage,
     At <w>Janus</w> fremad seer, som og tilbage.
 
-Os derfor af den dobbeltklare Kilde
+Ös derfor af den dobbeltklare Kilde
     Det tause <w>Haab</w>, det honningsöde <w>Minde</w>
     Og lad det Bittre i det Söde svinde.
 </poetry>
@@ -392,7 +397,7 @@ Os derfor af den dobbeltklare Kilde
 <head>
   <title>Februar</title>
   <firstline>Hist over Engen gaaer, i hvide Klæder</firstline>
-  <source pages="46"/>
+  <source pages="16"/>
   <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -423,7 +428,7 @@ Luk Vindvet op! og drag i lövklædt Bue
 <head>
   <title>Marts</title>
   <firstline>Först vilde Vaarens blomstrende Gudinde</firstline>
-  <source pages="47"/>
+  <source pages="17"/>
   <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -468,14 +473,14 @@ Da <w>Tiden</w> gammel blev og saae sig lide,
 Da lod velsignende han disse vide,
     At han alt Maalet saae for sine Veie
     Og, da hans Trone var hans hele Eie,
-    Om den de i April nu maatte stride.
+    Om den de i <w>April</w> nu maatte stride.
 
 Derfor man i April kan neppe sandse,
     Om det er Somrens eller Vintrens Rige,
     Om der er Strid hvad eller Foraarsdandse.
 
 Men hidtil seired’ Vaarens Blomsterpige
-    Og triner frem i Mai med Seierskrandse.
+    Og triner frem i <w>Mai</w> med Seierskrandse.
     Naar Fad’ren döer, saa arver hun hans Rige.
 </poetry>
 </body>
@@ -522,23 +527,23 @@ Og med Naturens den sin Andagt hæver;
 </head>
 <body>
 <poetry>
-Den klare Himmel Eos<note>Morgenröde</note> monne föde
+Den klare Himmel Eos<footnote>Morgenröde.</footnote> monne föde
     I Kiærlighed med Nattens sorte Bue;
-    Men Fad’ren bader Pigens Elskovslue
+    Men Fad’ren hader Pigens Elskovslue
     Til Dagens Sön, den dunkle Aftenröde.
 
 Derfor han altid hindrer deres Möde,
     Og vil en evig Elskov underkue,
-    Mens Mod'ren hver Nat sörger i sin Stue,
+    Mens Mod’ren hver Nat sörger i sin Stue,
     At hendes Datter græmmer sig tildöde.
 
-I <w>Juni</w> er ei Faderen tilstede<note>21 Juni, den længste Dag</note>,
+I <w>Juni</w> er ei Faderen tilstede<footnote>21 Juni, den længste Dag.</footnote>,
     Da bringer Moderen de To tilsammen,
     Og Kys i Kys paa deres Læber glöde.
 
 Og Minderne af Kyssets hede Flammen
-    Hver Morgen man, ihvor man end vil træde
-    Kan linde blussende som Roser röde.
+    Hver Morgen man, ihvor man end vil træde,
+    Kan finde blussende som Roser röde.
 </poetry>
 </body>
 </text>
@@ -722,7 +727,7 @@ Naar de er gangne, da med Sorgens Miner
     Fra Tærsklen under Portens höie Buer
     Endnu engang hun Huset giennemskuer.
 
-Saa giennem Döiren sagtelig hun triner.
+Saa giennem Dören sagtelig hun triner.
     Naar den er lukt, med Taarer bort hun haster
     Og Nöglen dybt i Oceanet kaster.
 </poetry>
@@ -740,7 +745,7 @@ Saa giennem Döiren sagtelig hun triner.
 
 <text id="thiele2017121423">
 <head>
-  <title>I</title>
+  <title><num>I</num>Naar Vaaren vaagner i sin hvide Vugge</title>
   <toctitle><num>I.</num>Naar Vaaren vaagner i sin hvide Vugge</toctitle>
   <indextitle>Rosenblade, I</indextitle>
   <firstline>Naar Vaaren vaagner i sin hvide Vugge</firstline>
@@ -773,7 +778,7 @@ Thi dybt da under Hiertets snevre Bue
 
 <text id="thiele2017121424">
 <head>
-  <title>II</title>
+  <title><num>II</num>Men naar da siden hen i Somrens Dage</title>
   <toctitle><num>II.</num>Men naar da siden hen i Somrens Dage</toctitle>
   <indextitle>Rosenblade, II</indextitle>
   <firstline>Men naar da siden hen i Somrens Dage</firstline>
@@ -790,14 +795,14 @@ Men naar da siden hen i Somrens Dage
 
 Og mens de Kaade Psyches Ro forjage,
     Saatidt hun hviler sig paa Markens Blomme,
-    Da skeer det tidt, for Dagen selv er omme,
+    Da skeer det tidt, för Dagen selv er omme,
     At Hiertets Rose har ei Blad tilbage.
 
 Men Bladet, som er revet fra sin Stengel,
     Betroer sig da til Zephyrs blöde Vinge,
     Hengiven som en her vildfaren Engel!
 
-Det seiler i det Blaa paa Ætherbolge,
+Det seiler i det Blaa paa Ætherbölge,
     Et Digterskib, der vil til Himlen bringe
     Et stille Suk, som her sig maatte dölge!
 </poetry>
@@ -806,7 +811,7 @@ Det seiler i det Blaa paa Ætherbolge,
 
 <text id="thiele2017121425">
 <head>
-  <title>III</title>
+  <title><num>III</num>Og, naar i Rosenbaad da Sukket stiger</title>
   <toctitle><num>III.</num>Og, naar i Rosenbaad da Sukket stiger</toctitle>
   <indextitle>Rosenblade, III</indextitle>
   <firstline>Og, naar i Rosenbaad da Sukket stiger</firstline>
@@ -839,7 +844,7 @@ Dog maa det altid længes, altid stræbe,
 
 <text id="thiele2017121426">
 <head>
-  <title>IV</title>
+  <title><num>IV</num>O Du! til hvem sig Hierter nærme stille</title>
   <toctitle><num>IV.</num>O Du! til hvem sig Hierter nærme stille</toctitle>
   <indextitle>Rosenblade, IV</indextitle>
   <firstline>O Du! til hvem sig Hierter nærme stille</firstline>
@@ -859,7 +864,7 @@ O Du! til hvem sig Hierter nærme stille,
 
 Den flöi omkring i Aftenvinde milde,
     Og lod paa Vingen Sommersolen glöde,
-    Da Rosenbladet<note>Digt til Indvielsen af <w>Caroline Amalies</w> Kilde paa Sophienholm i Sommeren 1817.</note>, det unseeligt röde,
+    Da Rosenbladet<footnote>Et Digt til Indvielsen af <w>Caroline Amalies Kilde</w> paa Sophienholm i Sommeren 1847.</footnote>, det unseeligt röde,
     Fra Hiertet faldt i <w>Caroline’s Kilde</w>.
 
 Men her jeg bringer nu i Vinterkulde
@@ -965,7 +970,7 @@ Jeg selv er Fuglen! klækket af en Straale,
     Som Kunst og Kiærlighed i sig forener.
     Tag Slöret bort! og siig mig, hvad du mener!
 
-Her linder du det let, vil du kun maale,
+Her finder du det let, vil du kun maale,
     Thi jeg er Digtets Form! — Kan du ei giette? —
     Siig, hvad du seer, saa træffer du det Rette!
 </poetry>
@@ -1059,7 +1064,7 @@ Da mærkede jeg först, jeg var i Fængsel!
     Og kunde ikke mig i Fuglen kiende.
 
 Da sank min Vinge sygeligt af Længsel.
-    Jeg döde i mit Buur ved hendes Klage; -
+    Jeg döde i mit Buur ved hendes Klage; —
     Men vaagnede, — og er nu her tilbage!
 </poetry>
 </body>
@@ -1144,7 +1149,7 @@ Og vækket af sin Dröm, han strækker Armen,
 <body>
 <poetry>
 De blomstrede saa friske, sommerglade
-    Paa Ischels skidnne, skovomkrandste Höie;
+    Paa Ischels skiönne, skovomkrandste Höie;
     Titusindfoldigt mödte dem mit Öie,
     Da frem jeg treen, hvor de i Græsset sade.
 
@@ -1169,6 +1174,9 @@ Med tusind Hilsner saae jeg dem at bölge,
   <title>Til Schack Staffeldt</title>
   <subtitle>Den 1ste Januar 1817</subtitle>
   <firstline>Du tause Sanger! sikkerligt Du mindes</firstline>
+  <dates>
+    <event>1817-01-01</event>
+  </dates>
   <pictures>
     <picture artwork="lund/sophienholm"/>
   </pictures>
@@ -1191,12 +1199,12 @@ Erindrer Du da ei et Lys, Du tændte,
 Et Liv, Du skiænkte mig i Aandens Rige,
 Hvis Dybder da jeg ahnende kun kiendte,
 Men undredes, at Du dem kunde sige!
-Erindrer, Du min ''Psyche'' ei, som spændte
+Erindrer Du min ''Psyche'' ei, som spændte
 Sin Vinge ud og tænkte paa dit Rige,
 Og har Du længer ei i kiærligt Minde
 Sonnetten, der dit Hierte monne vinde?
 
-O hulde Digter! enten Du ham mindes
+<pb n="41" facs="046.jpg"/>O hulde Digter! enten Du ham mindes
 Hvad eller han er skiult bag Glemsels Höie,
 Seer Du dog her, at han igien vil findes,
 Og at han troer Dig derved at fornöie;
@@ -1237,7 +1245,7 @@ Hun tog mig ved Haanden, saa god, saa from:
 Og da hun blev ved med sit: ''Kom! o kom!''
     Saa blev jeg vred.
 
-Og engang min Kind var saa kold og vaad
+<pb n="43" facs="048.jpg"/>Og engang min Kind var saa kold og vaad
     Af Taaren nys,
 Da kom der en Pige, hun törred’ min Graad
     Og gav mig et Kys!
@@ -1267,7 +1275,7 @@ Og gierne jeg nu vilde lade som,
 Hörte jeg blot af en Pige, som kom:
     ''Fald ikke ned!''
 
-Men hvad kan det hiælpe, min Kind er vaad
+<pb n="44" facs="049.jpg"/>Men hvad kan det hiælpe, min Kind er vaad
     Af Taaren nys,
 Nu faaer jeg jo ikke for al min Graad
     Et eneste Kys!
@@ -1325,7 +1333,7 @@ Imod Östen sende vi vor Tanke,
 
 <text id="thiele2017121439">
 <head>
-  <title>I</title>
+  <title><num>I</num>Stiernelil i Bækken saae</title>
   <subtitle>Stiernens Fald</subtitle>
   <toctitle><num>I.</num>Stiernens Fald</toctitle>
   <indextitle>Stiernens Fald</indextitle>
@@ -1365,7 +1373,7 @@ Strækker ud de Arme smaa:
 
 <text id="thiele2017121440">
 <head>
-  <title>II</title>
+  <title><num>II</num>Luna kom en Aften der forbi</title>
   <subtitle>Luna’s Aftenvandring</subtitle>
   <toctitle><num>II.</num>Luna’s Aftenvandring</toctitle>
   <indextitle>Luna’s Aftenvandring</indextitle>
@@ -1380,7 +1388,7 @@ Luna kom en Aften der forbi,
     Den, hun sögte, ak! han var der ikke!
 Straalen faldt, og Længsel var deri!
 
-Da i Bækkens Bislen Stiernelil
+Da i Bækkens Rislen Stiernelil
     Raabte: ''Tag mig med, du hulde Maane!''
     Luna saae derned og saae det blaane
 Blegt som hendes eget Vemodssmil!
@@ -1405,12 +1413,12 @@ Jordens Börn om Himlens Kjærlighed!
 
 <text id="thiele2017121441">
 <head>
-  <title>III</title>
+  <title><num>III</num>Næste Morgen stod ved Bækkens Bred</title>
   <subtitle>Blomsten</subtitle>
   <toctitle><num>III.</num>Blomsten</toctitle>
   <indextitle>Blomsten</indextitle>
   <firstline>Næste Morgen stod ved Bækkens Bred</firstline>
-  <source pages="54"/>
+  <source pages="51"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1440,7 +1448,7 @@ Ak, da sukker den: ''Forglem mig ei!''
 
 <text id="thiele2017121442">
 <head>
-  <title>IV</title>
+  <title><num>IV</num>Stiernerne vandre forbi!</title>
   <subtitle>Længselssuk</subtitle>
   <toctitle><num>IV.</num>Længselssuk</toctitle>
   <indextitle>Længselssuk</indextitle>
@@ -1470,12 +1478,12 @@ Veien til Himlen saa lang!'' —
 
 <text id="thiele2017121443">
 <head>
-  <title>V</title>
+  <title><num>V</num>I Aftenskygger milde</title>
   <subtitle>Elskovsvandren</subtitle>
   <toctitle><num>V.</num>Elskovsvandren</toctitle>
   <indextitle>Elskovsvandren</indextitle>
   <firstline>I Aftenskygger milde</firstline>
-  <source pages="53"/>
+  <source pages="53-54"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1504,7 +1512,7 @@ Snart saae hun mod det Höie,
     Men kunde ei fordölge,
         Hvorfor hun skiælved saa.
 
-Men han, alt som de vanke,
+<pb n="54" facs="059.jpg"/>Men han, alt som de vanke,
     Mod Blomsterne sig bukker,
         Som stod paa deres Vei.
 Med Elskovs bange Tanke
@@ -1517,7 +1525,7 @@ Med Elskovs bange Tanke
 
 <text id="thiele2017121444">
 <head>
-  <title>VI</title>
+  <title><num>VI</num>Ingen efter fölger!</title>
   <subtitle>Pigens Suk</subtitle>
   <toctitle><num>VI.</num>Pigens Suk</toctitle>
   <indextitle>Pigens Suk</indextitle>
@@ -1547,7 +1555,7 @@ Jeg vil Intet sige!
 
 <text id="thiele2017121445">
 <head>
-  <title>VII</title>
+  <title><num>VII</num>Vandrer I nu kun forbi!</title>
   <subtitle>Blomsten til Stiernerne</subtitle>
   <toctitle><num>VII.</num>Blomsten til Stiernerne</toctitle>
   <indextitle>Blomsten til Stiernerne</indextitle>
@@ -1659,15 +1667,15 @@ Skal jeg? — kan jeg — da forsage
     Her, saa nær ved al min Lyst?
 Maa jo dog min Elskovs Klage
     Finde Veien til Dit Bryst!
-    Giv mig Död da eller Liv,
+        Giv mig Död da eller Liv,
         Siig mig: Gaa! hvad eller: Bliv!
             Kun eet Ord, Du Söde!
 
-Kun et Ord! eet Ord! Du Söde!
+<pb n="60" facs="065.jpg"/>Kun et Ord! eet Ord! Du Söde!
     Meer begierer jeg jo ei!
 Send et: Gaa! min Sang imöde —
     See! da vandrer jeg min Vei!
-    Vandrer mod og syg og mat
+        Vandrer mod og syg og mat
         Bort herfra i Kuld og Nat,
             Kommer aldrig mere!
 
@@ -1762,7 +1770,7 @@ Som jeg ahner mig i hendes Tanker!
 
 <text id="thiele2017121451">
 <head>
-  <title>I</title>
+  <title><num>I</num>Himmel! jeg saae et Par Öine</title>
   <toctitle><num>I.</num>Himmel! jeg saae et Par Öine</toctitle>
   <indextitle>Himmel! jeg saae et Par Öine</indextitle>
   <firstline>Himmel! jeg saae et Par Öine</firstline>
@@ -1785,16 +1793,16 @@ Gad jeg nu gierne paa luende Baal synge höit som en Martyr
 
 <text id="thiele2017121452">
 <head>
-  <title>II</title>
-  <toctitle><num>II.</num>Vidste jeg kan hendes Navn! O, giv mig det Cytherea!</toctitle>
-  <indextitle>Vidste jeg kan hendes Navn! O, giv mig det Cytherea!</indextitle>
-  <firstline>Vidste jeg kan hendes Navn! O, giv mig det Cytherea!</firstline>
+  <title><num>II</num>Vidste jeg kun hendes Navn! O, giv mig det Cytherea!</title>
+  <toctitle><num>II.</num>Vidste jeg kun hendes Navn! O, giv mig det Cytherea!</toctitle>
+  <indextitle>Vidste jeg kun hendes Navn! O, giv mig det Cytherea!</indextitle>
+  <firstline>Vidste jeg kun hendes Navn! O, giv mig det Cytherea!</firstline>
   <source pages="64"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Vidste jeg kan hendes Navn! O, giv mig det Cytherea!
+Vidste jeg kun hendes Navn! O, giv mig det Cytherea!
     Giv mig den Elskedes Navn! Mere begierer jeg ei!
 Sikkert Du gav det skiönneste Navn til Din förste Præstinde,
     Hvis ei Misundelsen selv har Dig forledet; thi Du
@@ -1914,9 +1922,9 @@ I Aandens store Rige alt vi mödes!
     Omfattes som i Eet og sammenblande
 Sig Aand i Aand, for heelt igien at födes!
 
-Men, ak! hvi synker jeg igien tilbage?
+<pb n="68" facs="073.jpg"/>Men, ak! hvi synker jeg igien tilbage? —
     Som jeg Du fierner Dig bedrövet, stille!
-    Kan Engle nænne, atter os at skille?
+    Kan Engle nænne, atter os at skille? —
 Saa, far da vel, og Himlen Dig ledsage!
 
 Farvel! farvel! Nedsvæv i Maaneglandsen,
@@ -1935,7 +1943,7 @@ Men engang, ak! maaske i Tidens Fierne,
 Og stirre længe i Dit Öies Stierne!
 
 Da vil fra Himlen lyse Engle möde,
-    At trykke, paa vor Pagt et evigt Stempel,
+    At trykke paa vor Pagt et evigt Stempel,
     Naar ved min Arm Du gaaer til Herrens Tempel
 Med Brudeblus paa Kinderne saa röde!
 </poetry>
@@ -1944,7 +1952,7 @@ Med Brudeblus paa Kinderne saa röde!
 
 <text id="thiele2017121456">
 <head>
-  <title>En Önske</title>
+  <title>Et Önske</title>
   <firstline>Ja! hvis jeg var mig en Fugl saa lille</firstline>
   <source pages="69-70"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1969,13 +1977,13 @@ Strax var jeg der, hvor de söde Blikke
         Og svöbte mig ind i det Mousselin,
             Som tidt hendes Fingre berörte.
 
-Og, naar jeg da saae, at hun gik dernede,
+<pb n="70" facs="075.jpg"/>Og, naar jeg da saae, at hun gik dernede,
     Og vidste at strax hun kom,
 Da vilde jeg begge mine Vinger brede,
     Og snilt svöbe Traaden derom.
         Naar hun da ind i Kammeret treen,
             Saa blev Fuglen naturligviis bange,
-        Men Traaden holdt baade Vinger og Been, -
+        Men Traaden holdt baade Vinger og Been, —
             Og hun tog sin Fange tilfange.
 </poetry>
 </body>
@@ -1985,7 +1993,7 @@ Da vilde jeg begge mine Vinger brede,
 <head>
   <title>Paa Ballet</title>
   <firstline>Mangen jordisk Engel saae jeg svinge</firstline>
-  <source pages="74"/>
+  <source pages="71"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2120,7 +2128,7 @@ Og de satte mig ind
     I saa gyldent et Buur!
 Men til Dig, o Natur!
     Stod dog ene mit Sind!
-        Derfor længtes jeg saa
+<pb n="76" facs="081.jpg"/>        Derfor længtes jeg saa
         Efter Himmelens Blaa! —
             Men underligt, hvor de kan være!
 
@@ -2148,7 +2156,7 @@ Det var virkelig slet! —
         O hvor grönt! O hvor blaat!
             Men hvor kan I alle dog være?
 
-Fra Qvist og til Qvist!
+<pb n="77" facs="082.jpg"/>Fra Qvist og til Qvist!
     Er I fiernt eller nær,
 Er I her eller der,
     Jeg finder jer vist!
@@ -2190,7 +2198,7 @@ Da lod den Kinden glöde
     Alt med sin kiælne Röst
 En Rosenknop saa lille
     Til Morgentimens Lyst.
-        Den rödmende sig aabner,
+<pb n="79" facs="084.jpg"/>        Den rödmende sig aabner,
             Fordi det er saa silde,
             Og Purpurstraaler spille
         Omkring paa hendes Bryst.
@@ -2222,7 +2230,7 @@ Den hist og her sig gynger
             Da ned den Bladet tynger, —
         Og de maa skilles ad.
 
-Da gled den mod og stille
+<pb n="80" facs="085.jpg"/>Da gled den mod og stille
     Ned i den travle Aa
 Og blev en Bölge lille
     Iblandt de andre smaa.
@@ -2236,7 +2244,7 @@ Men hvergang Aftenröde
 Blev Perlens Kinder röde
     Dybt i den klare Bæk;
         Og hvergang Maanens Blikke
-            Kom Bækkens Speil imöde
+            Kom Bækkens Speil imöde,
             Da blegnede det Röde
         I elskovsyge Træk.
 
@@ -2264,7 +2272,7 @@ Naar Nattergalens Trille
 O var jeg dog bleven ved Læst og Sko
     Foruden Begier!
 Hvor kunde jeg ogsaa paa Satan tro,
-     Som en Lögner er!
+    Som en Lögner er!
 
 I Smug jeg vandred en Löverdag Nat,
     Mens de Andre sov,
@@ -2281,7 +2289,7 @@ Da grov jeg og greb med Haanden fast
 Men svigefuldt Kobberhanken brast
     Og Diævlene loe!
 
-Saalænge jeg sögte og bæved af Frygt,
+<pb n="82" facs="087.jpg"/>Saalænge jeg sögte og bæved af Frygt,
     Var Skatten min!
 Men da jeg den havde og holdt saa trygt,
     Da sank mit Skriin!
@@ -2329,7 +2337,7 @@ Pigen fulgte ene,
 ''Mandelmælk, den söde
     ''Skal Du faae hos mig paa Rosenblad!''
 
-Fuglen flöi i Skoven
+<pb n="84" facs="089.jpg"/>Fuglen flöi i Skoven
 Hen mod Kildevoven
     Alt med snilde Hop!
 Pigen fulgte bange,
@@ -2357,7 +2365,7 @@ Men med listig Villie
 Treen paa Blomster-Tillie
     Frem en Sanger i den Lilles Sted.
 
-''Giv mig nu det röde
+<pb n="85" facs="090.jpg"/>''Giv mig nu det röde
 ''Purpurbær, Du Söde!''
     Smilende han bad.
 ''Giv mig nu, Du Blide
@@ -2398,13 +2406,13 @@ Loe han i Skægget: ''Mange Fisk jeg saae,
 ''Havde jeg en Pies for hvert guldfarvet Skæl,
 ''Da var jeg vel hiulpen, jeg fattige Siæl!''
 
-Fisken sig krummer og slaaer med sin Svands
+Fisken sig krummer og slaaer med sin Svands,
 Det tyktes Bonden en underlig Dands:
 
 ''Ikke saa lystig, Du rige Mand!
 ''En fattig Fisker kan nok holde Stand!''
 
-Den Guldfisk ligger og lyder derpaa,
+<pb n="87" facs="092.jpg"/>Den Guldfisk ligger og lyder derpaa,
 Begyndte nu at tale, og sagde som saa:
 
 ''''Fattige Fisker! Du seer jeg er riig;
@@ -2420,7 +2428,7 @@ Begyndte nu at tale, og sagde som saa:
 ''''Han skal giöre Dig baade stærk og sund.
 
 ''''Min Beiler han sörger i Bölgen blaa; —
-''''Min Gyldenstyks Kiortel skal Du ogsaa faae!''''
+''''Min Gyldenstyks Kiortel skal Du ogsaa faae!'''' —
 
 ''Stort jeg ikke agter en Fiskenes Drot!
 ''Det vilde være min Tro til Spot!
@@ -2429,7 +2437,7 @@ Begyndte nu at tale, og sagde som saa:
 ''Min egen Dronning giör vel bedre Liin.
 
 ''Men gav Du en Beiler Din Ære og Tro,
-''Fordærver jeg ikke to Elskendes Bo!''
+''Fordærver jeg ikke to Elskendes Ro!''
 
 Saa slap han i Bölgen den Fisk saa angst:
 ''Hielpe mig Gud for saa ussel en Fangst!
@@ -2437,7 +2445,7 @@ Saa slap han i Bölgen den Fisk saa angst:
 ''Bider imorgen en slig paa min Krog,
 ''Da faaer jeg vel sulte, jeg fattige Skrog!'' —
 
-Saa gik han til Hytten den Aften quær
+<pb n="88" facs="093.jpg"/>Saa gik han til Hytten den Aften quær
 Og meldte ei Ord, som var Talen værd.
 
 Næste Morgen i sin Baad han sad
@@ -2456,7 +2464,7 @@ Nu kan jeg det melde for Sandt og Vist,
 Han havde for Glæde ei Ro eller Rist.
 
 Thi saatidt han derefter i Snoren drog,
-Der kom vel aldrig en Fisk paa hans Krog
+Der kom vel aldrig en Fisk paa hans Krog,
 
 Men saa ofte han paa Krogen efter Fisken saae,
 Ret altid hang der en Guldskilling paa! —
@@ -2468,7 +2476,7 @@ Ret altid hang der en Guldskilling paa! —
 <head>
   <title>Helenes Kilde</title>
   <firstline>De Vover rulle</firstline>
-  <source pages="89-95"/>
+  <source pages="89-92"/>
   <places>
     <place ref="helene-spring" relation="subject" primary="true"/>
   </places>
@@ -2497,7 +2505,7 @@ Mod Himlen skuer
 Og beder ene
 Om en rolig Död.
 
-Taus glider Solen
+<pb n="90" facs="095.jpg"/>Taus glider Solen
 I Havets Guld,
 Hvor Bölger glöde.
 Men, ak! Helene
@@ -2525,7 +2533,7 @@ I Brudeklæder
 Den fromme Pige
 I Midten laa.
 
-De förte hende
+<pb n="91" facs="096.jpg"/>De förte hende
 Til hviden Strand.
 Da fra sin Bolig
 Til Arbeid vandrer
@@ -2537,7 +2545,7 @@ Det smykte Liig
 Og Pigen kiender,
 Med Graad han hæver
 De matte Hænder:
-''O  bed for mig!''
+''O bed for mig!''
 
 Saa tog han Spade
 Og grov i Sand,
@@ -2553,7 +2561,7 @@ Med Taareströmme
 En hellig Kilde
 Fra Graven flöd.
 
-Og hvor den ruller
+<pb n="92" facs="097.jpg"/>Og hvor den ruller
 I klaren Sö,
 Tidt Baaden gynger
 Paa Vandets Flade
@@ -2590,7 +2598,7 @@ Ja, hvad da? — Saa hörte Du jeg sang!
     Ene gaaer jeg her med mine Geder,
     Saa kan Tiden sagtens falde lang!
 
-<nonum><center><i>Han.</i></center></nonum>
+<pb n="94" facs="099.jpg"/><nonum><center><i>Han.</i></center></nonum>
 Ja, endskiöndt os Himlen er saa nær!
     Nys jeg saae den aabnet ved din Stemme!
     Saligt drömte jeg, at jeg var hiemme,
@@ -2614,7 +2622,7 @@ O! hvor har jeg önsket mangenstund,
 <text id="thiele2017121468">
 <head>
   <title>Sangvinitas og Melancholia</title>
-  <subtitle>(Bal-Scene.)</subtitle>
+  <subtitle>(<w>Bal-Scene.</w>)</subtitle>
   <firstline>Kom, lad dig sige!</firstline>
   <source pages="95-96"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2642,7 +2650,7 @@ Og i Suk oplöse sig min Quide!
         Rose med Lillie
         Flette paa Tillie
         Skjönt med hverandre!
-        Vil Du ei dandse,
+<pb n="96" facs="101.jpg"/>        Vil Du ei dandse,
         Smægtende Lillie!
         Föi dog min Villie!
         Kom! lad os vandre!
@@ -2711,7 +2719,7 @@ Jeg var jo et Barn kun
 Og maatte jo lyde, —
 Eller kaldte I ei? —
 
-Saa har jeg da trængt mig
+<pb n="99" facs="104.jpg"/>Saa har jeg da trængt mig
 I hellig Forsamling,
 Lig fordum Prometheus,
 Da han Ilden stial!
@@ -2726,7 +2734,7 @@ I hellige Döttre!
 Og lad Marven udvoxe
 Af de dybe Saar!
 
-Giv mig Kraft og Begeistring
+Giv mig Kraft og Begeistring,
 Giv mig Mod til at vove,
 Thi min Aande skiælver
 Og min Siæl er syg!
@@ -2736,7 +2744,7 @@ Jeg om altformeget, —
 Giv mig blot Opmuntring,
 Som föder mit Haab!
 
-Lad mig skue et Sted kun
+<pb n="100" facs="105.jpg"/>Lad mig skue et Sted kun
 Et Ax af min Udsæd,
 Een Taare for de mange,
 Jeg selv udgiöd!
@@ -2815,7 +2823,7 @@ Og hvergang Aften kommer,
     Da er vi der igien.
 Den liflige Skærsommer
     Besöger os som Ven.
-Snart boltre sig og springe
+<pb n="103" facs="108.jpg"/>Snart boltre sig og springe
     Og lege ved vor Fod
 Den muntre Börneklynge,
     Det sunde Rosenblod.
@@ -2901,9 +2909,9 @@ Kort Striden var! Nu har hun Seir,
 Nu drager hun ''<w>det store Veir</w>'',
     Imens vi Andre græde!
 
-Og salig seer hun til vor Graad;
+<pb n="106" facs="111.jpg"/>Og salig seer hun til vor Graad;
     Det hende ei bedröver,
-Nu, da hun kiender Herrens Raad
+Nu, da hun kiender Herrens Raad,
     At see, hvordan han pröver;
 
 I al vor Kamp seer hun kun Fred
@@ -2922,11 +2930,11 @@ Thi Dig, som nu i Himlen boer,
     — Dig skal jeg aldrig favne!
 
 Men han i ussel Krybbe laa
-    — Jeg laa dog i en Vugge -
+    — Jeg laa dog i en Vugge —
 Hvor tör jeg da vel anke paa
     I Julens Tid at sukke?
 
-Nei, söde Herre, Jesus Christ!
+<pb n="107" facs="112.jpg"/>Nei, söde Herre, Jesus Christ!
     Min Graad er ikke Klage!
 Har end jeg al min Glæde mist,
     Du maa den gierne tage.
@@ -2966,7 +2974,7 @@ Denne Mindets smertelige Fryd,
 At jeg tidt, endnu paa Jorden hiemme,
 Foer til Himlen med din Læbes Lyd!
 
-Ida! Ida! evigt skal jeg mindes,
+<pb n="109" facs="114.jpg"/>Ida! Ida! evigt skal jeg mindes,
 Det, som dog var meer end Blik og Sang,
 Det, som nu i Himlene kun findes —
 Jorden var det Evige for trang!
@@ -3003,7 +3011,7 @@ Blomsterne lukkede sig, hvor hun treen; da randt deres Taarer
     Afskeedssukkende ned, skiult i den duftende Kalk!
 Ak de sörgede alt; thi snarligen skulde de kaldes
     Bort fra Livet og ei dö paa den Elskedes Grav!
-Træerne böied’ foroven sig tæt og hindrede Lyset,
+<pb n="111" facs="116.jpg"/>Træerne böied’ foroven sig tæt og hindrede Lyset,
     Som fra det straalende Hiem söger den Vandrendes Fod.
 Frygtsom, med Hiertet saa fuldt, men taus i de hedeste Sukke,
     Fulgte jeg efter og gik kun i den Elskedes Spor.
@@ -3021,7 +3029,7 @@ Ak! hvad ahner man ei? hvor ta’er man ei salige Varsler? —
     Og da jeg saae til din Glands, smelted en Straale mit Bryst.
 Ak! da trykked jeg taus den ledende Haand, — og fra den Dag
     Talte hun tidt om din Glands, selv naar ei Himlen var klar. —
-Mangengang stod hun i Vindvet, trak sagte Gardinet tilside,
+<pb n="112" facs="117.jpg"/>Mangengang stod hun i Vindvet, trak sagte Gardinet tilside,
     Ak! da deltes mit Bryst mellem Erindring og Haab!
 
 — Klare, elskede Stierne! min Kiærligheds himmelske Vidne!
@@ -3064,9 +3072,9 @@ Ved Ida’s lille Blomstergaard,
 At, naar de see Dig sidde der,
 De vide maa, fra hvem Du er!
 
-O, siig dem da, hvi Du kom hid
+<pb n="114" facs="119.jpg"/>O, siig dem da, hvi Du kom hid
 Den lange Vei i ringe Tid,
-Os at Du tidt vil komme saa,
+Og at Du tidt vil komme saa,
 Naar mindst de tænke vel derpaa.
 
 Og naar Du seer de elskte To
@@ -3098,7 +3106,7 @@ Bag Seraphvingen ved sit Bryst!
 <body>
 <poetry>
 Der var en Tid, nu er det længe siden,
-Da paa den gamle Sphinx — skiöndt ganske liden -
+Da paa den gamle Sphinx — skiöndt ganske liden —
     Jeg kravlede forvoven imod Sky.
 Da vilde jeg som <w>Jens</w> og <w>Adam</w> siunge,
 Og stundom löd en Trille fra min Tunge,
@@ -3109,7 +3117,7 @@ Der ikke kan et Riim i Næbbet skiule,
     Men kagle for hvert nok saa lille Æg.
 Jeg var ei stille, nöisom ved den Gave,
 Som Musen bragte mig — jeg vilde have
-    Et Digternavn, för ret jeg havde Skæg.
+    Et Digternavn, för ret jeg havde Skæg.
 
 Det hevned sig! — som det med Ret sig hevner,
 Naar man mod Pindus drengeagtig stevner,
@@ -3118,7 +3126,7 @@ Jeg trimled ned fra Sphinxen dybt i Sandet,
 Og fandt mig ganske overskylt af Vandet,
     Som flöd fra min og Andres Digterelv.
 
-Man har mig sagt, at jeg, — nu paa det Törre -
+<pb n="116" facs="121.jpg"/>Man har mig sagt, at jeg, — nu paa det Törre —
 Er bleven feed af Verdens Fidt og större,
     Ja alt for stor til sligt Pedanteri!
 Men, tro mig, Lindegaardens fede Karpe
@@ -3174,7 +3182,7 @@ Lidt længere fremad hvad finde vi der?
 Var Veien derhen dog saa yndig at gaae,
 Hvi skulde da Haven selv ei være saa? —
 
-Om end ikke Tusendfryd staaer overalt,
+<pb n="118" facs="123.jpg"/>Om end ikke Tusendfryd staaer overalt,
 Om Roser endog mellem Torne er qvalt,
 Saa lad os dog vandre i Haab og i Tro,
 De skiönneste Blomster dem bringe vi jo!
@@ -3223,7 +3231,7 @@ At ligge saa lang, som jeg er, paa din Arm,
 Og varme min Næse imod din Barm,
     Og at höre din Sang!
 
-Tro mig! jeg bliver vel engang stor,
+<pb n="120" facs="125.jpg"/>Tro mig! jeg bliver vel engang stor,
     Da skal min Arm
 Dig vugge igien, Du söde Mo’er!
     Ved den ömmeste Barm!
@@ -3235,7 +3243,7 @@ Og frede dit Bryst mod al den Trang,
 
 Vel græd jeg strax, da jeg kom herned,
     Men jeg kiendte Dig ei!
-Nu bytter jeg ikke for Alt, hvad jeg veed
+Nu bytter jeg ikke for Alt, hvad jeg veed,
     O nei! o nei!
 
 Tag derfor, Du söde Moder! din Sax!
@@ -3254,7 +3262,7 @@ Det skal Du nok faae for din Kjærlighed,
 <text id="thiele2017121481">
 <head>
   <title>Til min lille Ida</title>
-  <subtitle>(Med en Vandkande, efter hendes Sygdom i 1834)</subtitle>
+  <subtitle>(Med en Vandkande, efter hendes Sygdom i 1834).</subtitle>
   <firstline>Min elskte Ida!</firstline>
   <source pages="121-122"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3277,7 +3285,7 @@ Og ubevidst, din Tak til Blomstens Gud,
 Da skal Du see, at Blomsten staaer imorgen
 Forfrisket som du selv med nye Skud. —
 
-Og naar engang — endnu forstaaer Du ikke,
+<pb n="122" facs="127.jpg"/>Og naar engang — endnu forstaaer Du ikke,
 Hvad Fa’er Dig skriver i sit lille Digt, —
 Men naar engang med Dug i dine Blikke
 Du finder det i Skuffen mellem Sligt,
@@ -3293,7 +3301,7 @@ Paa hver en Blomst, som smægter, hvor Du gaaer!
 <text id="thiele2017121482">
 <head>
   <title>Til Chr. Holten</title>
-  <subtitle>(Med en Tegning fra Ischia)</subtitle>
+  <subtitle>(Med en Tegning fra Ischia.)</subtitle>
   <firstline>Fra den skiönneste blandt Stæder</firstline>
   <source pages="123-125"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3320,7 +3328,7 @@ Til de danske Melodier,
 Medens Glædens Harmonier
 Fylde Seilets lette Vinger.
 
-Hvo kan længes efter Landet?
+<pb n="124" facs="129.jpg"/>Hvo kan længes efter Landet?
 Söen er saa blid som Himlen,
 Og i gyldne Bölgers Vrimlen
 Stiger Ischia op af Vandet!
@@ -3350,7 +3358,7 @@ Laae vi ved hinandens Side,
 Medens Öiet sögte over
 Mod Neapel i det Vide! —
 
-Elskte Ven! syv Somre svandt,
+<pb n="125" facs="130.jpg"/>Elskte Ven! syv Somre svandt,
 Siden der vi sammen vandred,
 Meget har sig alt forandret —
 Gud skee Tak! vi begge vandt!
@@ -3397,7 +3405,7 @@ At, andengang til Priis, det lönne skulde
 
 Nys saae jeg, Kunstner! at <w>din</w> Venus eier
     I trinde Haand, saa kosteligt begavet,
-    Hint Æble, som al Jordens Glands opveier! -
+    Hint Æble, som al Jordens Glands opveier! —
 
 Tro derfor ei, din <w>Venus</w> er begravet
     I hviden Skum paa Veien til sin Britte! —
@@ -3467,7 +3475,7 @@ Tungt böied Grenen sig ved Höstens Komme,
 Derfor vil han, naar Vinteren er omme,
     End have Forraad, som ei her blev brugt!
 
-Alt smelter Sneen! — Foraarssolen smiler! —
+<pb n="129" facs="134.jpg"/>Alt smelter Sneen! — Foraarssolen smiler! —
     End saae han aldrig dog saa skiön en Vaar!
 Som för med Glæde, — salig nu, han iler,
     At sysle i den store Urtegaard!
@@ -3483,7 +3491,7 @@ Den sender sine Elskte han som Gave:
 <text id="thiele2017121486">
 <head>
   <title>Ved Frederikke Freuchen’s Grav</title>
-  <subtitle>1828</subtitle>
+  <subtitle>1828.</subtitle>
   <firstline>Det er ei Blomstertiden længer! Den er svundet!</firstline>
   <source pages="130-131"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3491,7 +3499,7 @@ Den sender sine Elskte han som Gave:
 <body>
 <poetry>
 Det er ei Blomstertiden længer! Den er svundet!
-    Hvor Rosen stod, staaer nu den hvasse Torn?
+    Hvor Rosen stod, staaer nu den hvasse Torn,
 Og i et Sneeliin er Naturen bundet,
     Mens guult paa Stænge ligger Markens Korn!
 
@@ -3505,12 +3513,12 @@ O Savn og Smerte! Hvor sig Öiet vender —
 Gaaer Haabet taus omkring med tomme Hænder,
     Og Lykken slaaer de Lykkelige feil!
 
-Dog, - lovet være Gud! et Stierneklæde
+Dog, — lovet være Gud! et Stierneklæde
     Er udbredt over, o Natur! dit Liig!
 Saamange Taarer kan Du dog ei græde,
     O Menneske! som <w>der</w> er Glimt for Dig!
 
-Og glimted ingen Stierne end foroven,
+<pb n="131" facs="136.jpg"/>Og glimted ingen Stierne end foroven,
     Et saligt Tilsagn for hvert mödigt Bryst,
 Saa vil dog snart hver ussel Green i Skoven
     Ved Vaarens Komme svulme Dig til Tröst.
@@ -3526,7 +3534,7 @@ At smykke alle vore kiære Grave
 <text id="thiele2017121487">
 <head>
   <title>Paa Sophies Grav</title>
-  <subtitle>1835</subtitle>
+  <subtitle>1835.</subtitle>
   <firstline>Fred om Graven! Hun var Freden</firstline>
   <source pages="132"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3548,6 +3556,9 @@ Giöre Savnets bittre Taarer
   <title>Bön</title>
   <subtitle>den 18. Januar 1816.</subtitle>
   <firstline>O Gud! Du lod mig stige</firstline>
+  <dates>
+    <event>1816-01-18</event>
+  </dates>
   <source pages="133-134"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3565,7 +3576,7 @@ Lad dette Suk Dig sige
 Du lede mine Veie,
     Hvor Dig det maa behage!
     Du signe mine Dage
-        Som Dig det tykkes maa
+        Som Dig det tykkes maa!
 Men gi’er Du mig i Eie
     En hellig Harpetone,
     Lad ydmyg for din Trone
@@ -3575,7 +3586,7 @@ Du lod, o Gud! mig stræbe
     Imod de lyse Egne,
     At söge allevegne
         Og finde mangetsted!
-Saa lösne Du min Læbe!
+<pb n="134" facs="139.jpg"/>Saa lösne Du min Læbe!
     Saa aabne Du mit Öie
     For Dybet og det Höie,
         Og giv mig Hiertets Fred!
@@ -3645,7 +3656,7 @@ Har ei til sit Smykke en skiönnere Krands!
 
 Vi bandt den taknemlige, bandt den saa fro,
 Vi bandt den i Ly af din Alderdoms Ro;
-Den Grund, hvor den spired, det Red, hvor den staaer
+Den Grund, hvor den spired, det Bed, hvor den staaer,
 Har selv Du jo pleiet engang i din Vaar!
 
 Den Have skal, smykket med Blomster og Frugt,
@@ -3696,7 +3707,7 @@ Som Danske og Christne tillige,
 At feire vor Juul med Sang og med Drik,
 Som hist i vort Fædrenerige. —
 
-Der hiemme nu samles saamangen en Kreds —
+<pb n="138" facs="143.jpg"/>Der hiemme nu samles saamangen en Kreds —
 Gud lade dem samles til Glæde!
 Ja gid der paa Jorden ret intetsteds
 Et eneste Barn monne græde!
@@ -3726,7 +3737,7 @@ Vi finde ham glad hos sin Mage!
 En Julequel skeer det da vist, at vor Ven
 Vil erindre Udlændigheds Dage!
 
-Men nu, som vi har det, vi feire vor Fest
+<pb n="139" facs="144.jpg"/>Men nu, som vi har det, vi feire vor Fest
 Og give den rettelig Ære,
 Saa kommer det lille Barn Jesus tilgiest
 Hos hver, som ret barnlig kan være!
@@ -3757,7 +3768,7 @@ Til Fasten sig belave,
 Og stemme i et Höitidschor:
 Hurra! hver Dannemave,
 Som i den kiære Fastetid
-Sig efler Reglen holder,
+Sig efter Reglen holder,
 Og glæder sig af al sin Id
 Ved Skinke, Viin og Boller!
 
@@ -3770,7 +3781,7 @@ Med Fastens Blomster ziret,
 Hvor Zephyr, klædt som Haandværksvend,
 Omflagrer lidt forsviret.
 
-Det er en grumme fornem Fest,
+<pb n="141" facs="146.jpg"/>Det er en grumme fornem Fest,
 Det maa man sige om’en.
 Hver Gaardskarl i en höiröd Vest,
 Og Piben udaf Lommen,
@@ -3797,7 +3808,7 @@ Paa slige, unge Helte,
 Som gik i Kamp saa drabelig
 Med Kosteskat i Bælte!
 
-Men kiære Jyde-Potte, Du!
+<pb n="142" facs="147.jpg"/>Men kiære Jyde-Potte, Du!
 Vort Selskabs Skytsgudinde!
 Dig skal vi aarligt slaa itu,
 Som det sig bör, iblinde!
@@ -3815,7 +3826,7 @@ Skal standse og forundres!
   <subtitle>(Den 20 Octbr. 1826.)</subtitle>
   <firstline>Og nu en Skaal for den fagre Mö</firstline>
   <dates>
-    <performed>1825-10-20</performed>
+    <performed>1826-10-20</performed>
   </dates>
   <source pages="143-144"/>
   <keywords>moellerpm</keywords>
@@ -3841,10 +3852,10 @@ Og bliver da, Povel! din Aande lidt trang,
     Det elskede Danmark at holde i Ære!
         Thi leve hun!
 
-Og naar Povel Möller en Vinter-Quel
+<pb n="144" facs="149.jpg"/>Og naar Povel Möller en Vinter-Quel
     Fortæller sin Viv om de danske Venner,
 Som sang ham til Afsked et kiærligt Levvel
-    Og hilste hans Betty, som ikke de kiende,
+    Og hilste hans Betty, som ikke de kiender,
         Da vil hun lære,
         Sin Elsktes Kiære
     Ukiendte at kiende og holde i Ære!
@@ -3953,7 +3964,7 @@ Thi Kongen deler Folkets Nöd,
         Thi deel med Naade og Behag
         Dit Danmarks Glædesfest idag!
 
-Vær hilset, Skiolds og Frodes Sön!
+<pb n="148" facs="153.jpg"/>Vær hilset, Skiolds og Frodes Sön!
     Vær hilset ved din Thyra’s Side.
 Vor Kiærlighed er al din Lön,
     Den giöre dine Dage blide!
@@ -3966,8 +3977,11 @@ Vor Kiærlighed er al din Lön,
 <text id="thiele2017121497">
 <head>
   <title>Sang i den ny Forening</title>
-  <subtitle>Den 4 Februar 1832</subtitle>
+  <subtitle>Den 4 Februar 1832.</subtitle>
   <firstline>At Danmark er et lidet Land</firstline>
+  <dates>
+    <event>1832-02-04</event>
+  </dates>
   <source pages="149-150"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3995,7 +4009,7 @@ Dog, Brödre! lad os heller dem
     Den megen Storhed skiænke!
 Hver kan jo, naar han kommer hiem,
     Det hos sig selv betænke!
-Thi störst det er at være klog,
+<pb n="150" facs="155.jpg"/>Thi störst det er at være klog,
     Og klogest at gi’e efter,
 Saa blive vi de störste dog,
     Var vi end mindst i Kræfter.
@@ -4045,7 +4059,7 @@ Der raader en Kiærlighed over vort Land!
     Guds mægtige Arm det beskytter!
 Maatte vi kun alle, Mand for Mand,
     Være dets trofaste Stytter,
-        Kiækt gaae mod Lögn og det Onde i Strid
+        Kiækt gaae mod Lögn og det Onde i Strid,
             Var end Fienden selv i vort Hierte,
         Da vilde, Danmark! din feireste Tid
             Snart kunne tænde sin Kierte!
@@ -4054,7 +4068,7 @@ Hil være Kong Christian ved Daniens Ror!
     Dig jubler Forventning imöde!
 Faderlös blev ei den Fædrenejord,
     Da Kongen, vor Fader, döde;
-        Gienfödt i sin Frænde den Gamle gik hen
+<pb n="152" facs="157.jpg"/>        Gienfödt i sin Frænde den Gamle gik hen
             Til Hvile og Fred efter Striden,
         Men peged, höilovligt! ad Veien hen,
             Hvor Du skulde före os siden!
@@ -4083,9 +4097,9 @@ I dit Hierte har vi Kong Fredrik igien,
 <text id="thiele2017121499">
 <head>
   <title>Tiggeren i Palermo</title>
-  <subtitle>Dramatisk Studie</subtitle>
+  <subtitle>Dramatisk Studie.</subtitle>
   <firstline>Madonna tröste og bönhöre Dig!</firstline>
-  <source pages="153-167"/>
+  <source pages="155-167"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4109,7 +4123,7 @@ Jeg kunde ogsaa byde Jer tilgiest,
 I Tiggere! som logre for et Maaltid
 Lig Hunden for et Been! Jeg kunde ogsaa
 Beverte Smigrere paa Stormands Viis
-Og lægge Byrden af mit usle Liv
+<pb n="156" facs="161.jpg"/>Og lægge Byrden af mit usle Liv
 Paa slavisk Tieners Skuldre.
 <nonum><right><small>(sagte)</small></right></nonum>
                 Hör, Lorenzo,
@@ -4138,7 +4152,7 @@ Saae jeg ham dagligt at besöge Messen,
 Og aldrig gik han dette Sted forbi,
 At han jo kasted mig en Gran i Hatten!
 Nu vil han sikkert ogsaa ret strax komme;
-Paa to Gran nær har jeg da Summen fuld.
+<pb n="157" facs="162.jpg"/>Paa to Gran nær har jeg da Summen fuld.
 Dem faaer jeg maaskee ogsaa under Messen!
 Saa bærer jeg min Skat til Monsignore,
 Og faaer af ham min Synds Forladelse! —
@@ -4170,11 +4184,11 @@ Forfængelig var al min Ungdoms Tanke;
     Men som jeg ödslede med arvet Guld,
 Vil jeg det atter ydmyg sammensanke!
 
-Jeg lover Dig, Madonna! angerfuld,
+<pb n="158" facs="163.jpg"/>Jeg lover Dig, Madonna! angerfuld,
     At jeg som Betler vil paa Jorden vanke,
 Indtil jeg sammenbetler Summen fuld!
 
-De lire tusind Piastre, jeg beröved
+De fire tusind Piastre, jeg beröved
     Min egen Broder, vil jeg först Dig bringe,
 För Du tilgive mig, hvad jeg har övet.
 
@@ -4186,7 +4200,7 @@ Hvormed min Moders Sön jeg vilde stinge,
 Hvor Monsignore undres vil og studse,
 Naar jeg i disse Pialter bringer ham
 Mit Brev og Posen — jeg vil skue frit
-Ham ind i Giet og hans Tak modtage,
+Ham ind i Öiet og hans Tak modtage,
 Som var det Hele kun en Bagatel.
 Saa vil jeg hen at sove, thi tilvisse
 Den förste Blund vil vorde let og söd,
@@ -4199,8 +4213,8 @@ Af Slige er det saare tungt at betle,
 De kaste mere Haan og meer Foragt
 Med deres ringe Gave i min Hat,
 End dette Tiggerhierte kan fordrage.
-<nonum><right><small>(En Signor Stuzzicadenti gaaer forbi og slænger en Mynt hen ad Jorden.)</small></right></nonum>
-See! - henad Jorden! — ei engang i Hatten!
+<pb n="159" facs="164.jpg"/><nonum><right><small>(En Signor Stuzzicadenti gaaer forbi og slænger en Mynt hen ad Jorden.)</small></right></nonum>
+See! — henad Jorden! — ei engang i Hatten!
 Han giver kun, hvad selv han ringeagter! —
 Dog er det ei fra ham, men fra min Gud.
 Jeg vil da tage den —
@@ -4222,13 +4236,13 @@ Saa tag den kun, Lorenzo! —
 <nonum><right><small>(han nærmer sig)</small></right></nonum>
                 Nei! end ei!
 Maaskee min Kiöbmand er her om et Lidet,
-Redst var det dog, om han mig gav den sidste;
+Bedst var det dog, om han mig gav den sidste;
 Idag er Fest — maaskee han gi’er mig to! —
 Hvor tungt, hvis Sygdom förstegang ham holdt,
 Af otte Aar idag — nei, Himlen takket!
 Der kommer han! O! gid han gav mig to!
 <nonum><right><small>(En aldrende Mand nærmer sig.)</small></right></nonum>
-Hvor han er mörk! — han gaaer i dybe Tanker,
+<pb n="160" facs="165.jpg"/>Hvor han er mörk! — han gaaer i dybe Tanker,
 Dog glemmer han mig ei, det veed jeg vist!
 <nonum><right><small>(Don Pietro gaaer forbi, uden at give Agt paa Lorenzo.)</small></right></nonum>
 
@@ -4250,15 +4264,15 @@ Oplys mit Sind, Madonna! Hiertet slaaer mig
 Nu egenraadigt, og min Villie vakler!
 Er han en Betler nu, da jeg er riig! —
 <nonum><right><small>(henfalder i Tanker)</small></right></nonum>
-Det tör jeg ei! —Det er jo ikke mit! —
+Det tör jeg ei! — Det er jo ikke mit! —
 Hvad Trang har da Madonna til min Gave? —
 Hvor tör Du tænke sligt! — Hun sagtens ei!
 Men Kirken, som jo dog er hendes Huus,
 Og Geistligheden, hendes Tyende!
 O, grumme Löfte! var Du aldrig giort!
 — Men hvis en Mand nu havde lovet mig
-Een Kiortel til, foruden den jeg har,
-Og sidenefter sagde: ''Hör, Lorenzo!
+En Kiortel til, foruden den jeg har,
+<pb n="161" facs="166.jpg"/>Og sidenefter sagde: ''Hör, Lorenzo!
 ''Den Kiortel faaer Du ei, Du har jo een.
 ''Men see hin Stakkel hist, — han har slet ingen,
 ''Ham vil jeg give den! — Bliv ikke vred!''
@@ -4286,7 +4300,7 @@ Af Tiggeren, den altfor rige Tigger!
 Barmhiertige Madonna! o tilgiv mig!
 <w>Dit</w> Billed staaer paa Mynten, jeg foragted! —
 Som jeg foragted den, foragter Du
-Min Gave, og den Onde er strax rede
+<pb n="162" facs="167.jpg"/>Min Gave, og den Onde er strax rede
 At kaste Snaren for min svage Fod!
 Nei! hundred tændte Lys, et Altarklæde
 Med Guld og Perler syet, og Rögelser
@@ -4294,7 +4308,7 @@ Og Krandse hobeviis skal smykke
 Dit Altar, hellige Madonna! — Du skal frydes
 Ved Frugten af min lange Trængselstid!
 <nonum><right><small>(nedslaaet)</small></right></nonum>
-Saa maa min Kiöbmand lære selv at betle! -
+Saa maa min Kiöbmand lære selv at betle! —
 Kom! Du, den sidste! Fyld mit Regnskab ud!
 <nonum><right><small>(han tager Dobbeltgranen)</small></right></nonum>
 Saa staaer jeg da ved Maalet nu,
@@ -4315,7 +4329,7 @@ Kan efter egen Villie dreie Skillingen
 Og la’e den falde efter eget Tykke.
 Det vil jeg giöre!
 <nonum><right><small>(reiser sig og kaster Skillingen i Luften)</small></right></nonum>
-                I Madonnas Navn! —
+<pb n="163" facs="168.jpg"/>                I Madonnas Navn! —
 Der ligger den.
 <nonum><center><small>(nærmer sig langsomt)</small></center></nonum>
                 O, hellige Guds Moder!
@@ -4333,7 +4347,7 @@ Ifald hun havde agtet paa min Gave,
 Var hun jo mægtig til at styre den
 Til egen Fordeel! — Altsaa er det afgiort!
 O, hvilken Glæde dog! Jeg skal ham hiælpe
-Af Armods bittre, mig hekiendte, Nöd,
+Af Armods bittre, mig bekiendte, Nöd,
 Og adle mig, som Tigger! Den Foragt,
 Jeg taalte ofte, skal hos ham dog nu
 Omskiftes med Höiagtelse! jeg betled ei
@@ -4344,7 +4358,7 @@ At den var falden paa den anden Side,
 Mon da Du var saa glad, som nu Du er? —
 Der kommer han! — Madonna! i dit Navn!
 
-<nonum><center><small>(Kiöbmanden kommer fra Messen.)</small></center></nonum>
+<pb n="164" facs="169.jpg"/><nonum><center><small>(Kiöbmanden kommer fra Messen.)</small></center></nonum>
 
 <nonum><center><i>Lorenzo.</i></center></nonum>
 Tilgiv! — et Öieblik! o, vredes ei!
@@ -4359,7 +4373,7 @@ Jeg vil ei heller tigge, ædle Herre!
 Min Bön er bedre, end I vel det troer!
 
 <nonum><center><i>Don Pietro.</i></center></nonum>
-Saa siig da frem, men giör det kort,
+Saa siig da frem, men giör det kort.
 
 <nonum><center><i>Lorenzo.</i></center></nonum>
                 Ei sandt!
@@ -4368,13 +4382,13 @@ Saatidt I gik forbi mig ind i Messen,
 En kiærlig Skierv? Og har nu Intet selv?
 
 <nonum><center><i>Don Pietro.</i></center></nonum>
-Du vil' dog vel ei spotte mig?
+Du vil dog vel ei spotte mig?
 
 <nonum><center><i>Lorenzo.</i></center></nonum>
                 Nei Herre!
 Jeg kun vil sige Dig, at hvad Du gav,
 Det har jeg samlet her i denne Pose,
-Og der er desforuden noget mere —
+<pb n="165" facs="170.jpg"/>Og der er desforuden noget mere —
 Der er nöiagtig talt, (paa to Gran nær,
 Som ligge hist) i Guld og Sölv og Kobber
 En fire tusind Piastre, — samlet efterhaanden,
@@ -4403,7 +4417,7 @@ Og jeg, da hun var död, den störste Sorg;
 Thi jeg, som var vanartig og ulydig,
 Tiltvang mig trodsende min Arvedeel.
 Han döde snart. Min Formu var forödet,
-Og jeg bestial min Broder for den Sum,
+<pb n="166" facs="171.jpg"/>Og jeg bestial min Broder for den Sum,
 Som nu jeg her til Bod har sammensparet,
 Og som jeg fra Madonna bringer Dig!
 
@@ -4426,19 +4440,19 @@ Den spidse Dolk blev standset paa hans Bryst,
 Mens selv bevidstlös han tilbage segned!
 Jeg undersögte Grunden, og jeg fandt,
 <nonum><right><small>(han tager en Guldmynt, som hænger i et Baand om Halsen)</small></right></nonum>
-Eu Guldmynt, Herre! med Madonnas Billed,
+En Guldmynt, Herre! med Madonnas Billed,
 Og kiendte strax paa den, — det var — min Broder! —
 Ja vel maa I forbauses! hvilket Jertegn!
 Madonna selv tog Stödet i sit Bryst!
 
-<nonum><center><i>Don Pietro.</i></center></nonum>
+<pb n="167" facs="172.jpg"/><nonum><center><i>Don Pietro.</i></center></nonum>
 Lad see engang! — O, glæderige Gru!
 Det hende var, som frelste mig fra Döden!
 Og det var Dig, min Broder!
 
 <nonum><center><i>Lorenzo</i></center></nonum>
 <nonum><right><small>(forfærdet)</small></right></nonum>
-Pietro! Du?
+                Pietro! Du?
 
 <nonum><center><i>Don Pietro.</i></center></nonum>
 Lorenzo! ja! — Men Du har sonet Bröden!
@@ -4449,27 +4463,28 @@ Lorenzo! ja! — Men Du har sonet Bröden!
 <section>
 <head>
   <title>Kynast</title>
+  <subtitle>Romantisk Skuespil i tre Acter.</subtitle>
 </head>
 <content>
 
 <text id="thiele20171214100" skip-index="true">
 <head>
-  <title>Personerne</title>
+  <linktitle>Personerne</linktitle>
   <source pages="170"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
-<body>
-<prose>
-<w>Kunigunde</w>.
-<w>Adelbert</w>.
-<w>Adela</w>, hans Brud.
-<w>Marquard</w>, hans Svend.
-<w>Wolf</w>, Borgfoged paa Kynast.
-<w>Claus</w>, hans Karl.
-<w>En Taarnvægter</w>.
-<w>En Kromand</w> i Hermsdorf.
-</prose>
-</body>
+<front>
+<castList>
+<castItem><role><w>Kunigunde</w></role>.</castItem>
+<castItem><role><w>Adelbert</w></role>.</castItem>
+<castItem><role><w>Adela</w></role>, <roleDesc>hans Brud.</roleDesc></castItem>
+<castItem><role><w>Marquard</w></role>, <roleDesc>hans Svend.</roleDesc></castItem>
+<castItem><role><w>Wolf</w></role>, <roleDesc>Borgfoged paa Kynast.</roleDesc></castItem>
+<castItem><role><w>Claus</w></role>, <roleDesc>hans Karl.</roleDesc></castItem>
+<castItem><role><w>En Taarnvægter</w></role>,</castItem>
+<castItem><role><w>En Kromand</w></role> <roleDesc>i Hermsdorf.</roleDesc></castItem>
+</castList>
+</front>
 </text>
 
 <text id="thiele20171214101" skip-index="true">
@@ -4488,13 +4503,13 @@ Nu sidder dog jer Fröken smukt i det. Hvor vil hun nu faae sig en Mand fra? Ell
 
 
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
-    Nu! Halsbrud eller en Brud paa Halsen, det kom  mer ud paa Eet!
+    Nu! Halsbrud eller en Brud paa Halsen, det kommer ud paa Eet!
 
 <nonum><center><i>Verten.</i></center></nonum>
     De fik kun en haard Brudeseng!
 
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
-    De ligge blödt nede i Dynerne og vælte sig i de röde Lagener. Den ene begynder aldrig saasnart at stinke, forend der strax dratter en anden ned, for at lugte til ham!
+    De ligge blödt nede i Dynerne og vælte sig i de röde Lagener. Den ene begynder aldrig saasnart at <pb n="172" facs="177.jpg"/>stinke, forend der strax dratter en anden ned, for at lugte til ham!
 
 <nonum><center><i>Verten</i></center></nonum>
 <nonum><center><small>(seer ud igiennem Vinduet).</small></center></nonum>
@@ -4525,7 +4540,7 @@ Nu sidder dog jer Fröken smukt i det. Hvor vil hun nu faae sig en Mand fra? Ell
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
     I Schmiedeberg saae jeg Dig ifior!
 
-<nonum><center><i>Adela.</i></center></nonum>
+<pb n="173" facs="178.jpg"/><nonum><center><i>Adela.</i></center></nonum>
     Vel muligt!
 
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
@@ -4540,7 +4555,11 @@ Nu sidder dog jer Fröken smukt i det. Hvor vil hun nu faae sig en Mand fra? Ell
 <nonum><center><i>Adela.</i></center></nonum>
     Hr. Vert! giv ham et Krus!
 <nonum><center><small>(afsides)</small></center></nonum>
+</prose>
+<poetry>
 Hvor töver Du, min Adelbert! saalænge! —
+</poetry>
+<prose>
 
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
     Du drikker ikke selv? —
@@ -4557,7 +4576,7 @@ Hvor töver Du, min Adelbert! saalænge! —
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
     Jeg sagde: Paa din Regning!
 
-<nonum><center><i>Adela.</i></center></nonum>
+<pb n="174" facs="179.jpg"/><nonum><center><i>Adela.</i></center></nonum>
     Jeg sagde: Tak!
 
 <nonum><center><i>Verten</i></center></nonum>
@@ -4567,10 +4586,14 @@ Hvor töver Du, min Adelbert! saalænge! —
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
     Han er forelsket! Det Slags Folk er det en Glæde at have at bestille med.
 <nonum><center><small>(vender sig med Kruset i Haanden til Adela og synger:)</small></center></nonum>
+</prose>
+<poetry>
         Saa haver det været fra Arildstid,
         Saa bliver det allesinde,
         At Elskov tvinger saa mangen Mand,
         Baade Möer og höviske Qvinder!
+</poetry>
+<prose>
 
 Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt som den sultneste Porthund! — Skaal! —
 
@@ -4581,13 +4604,13 @@ Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt 
     Den har det bedre, end I selv har det.
 
 <nonum><center><i>Taarnvægteren.</i></center></nonum>
-    Hör, siig mig Du! Er Du Knös eller Tös?
+    Hör, siig mig Du! Er Du Knös eller Tös? —
 <nonum><center><small>(Jagtmusik fra den nærliggende Skov.)</small></center></nonum>
 
 <nonum><center><i>Verten.</i></center></nonum>
     Gregor! nu komme de fra Jagten!
 
-<nonum><center><i>Taarnvægteren</i></center></nonum>
+<pb n="175" facs="180.jpg"/><nonum><center><i>Taarnvægteren</i></center></nonum>
 <nonum><center><small>(springer op).</small></center></nonum>
     Skriv mig paa Bjælken! Det sidste Krus betaler Jægeren!
 <nonum><right><small>(Han skynder sig bort.)</small></right></nonum>
@@ -4619,7 +4642,7 @@ Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt 
 <nonum><center><i>Adela.</i></center></nonum>
     Kun i Skabning?
 
-<nonum><center><i>Verten.</i></center></nonum>
+<pb n="176" facs="181.jpg"/><nonum><center><i>Verten.</i></center></nonum>
     I veed jo dog, hvad ellers alle vide? —
 
 <nonum><center><i>Adela.</i></center></nonum>
@@ -4644,7 +4667,7 @@ Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt 
     Nei! Intet har jeg hört! Fortæl og drik, hvis Tungen bliver tör! Paa min Regning!
 
 <nonum><center><i>Verten.</i></center></nonum>
-    Tak, siger jeg! Tak! Hver Ting har sin Tid! Nu först fortælle, siden kan vi drikke. <small>(sætter sig ved Bordet)</small> I er ret en brav Karl! Spendabel! Kun lidt traurig, troer jeg! Ei sandt? Ikke ret lystig! Det gjör mig ondt for Jer! Men I er jo ogsaa selv Skyld deri! I nyder jo hverken Vaadt eller Tört!
+    Tak, siger jeg! Tak! Hver Ting har sin Tid! Nu först fortælle, siden kan vi drikke. <small>(sætter sig ved Bordet)</small> I er ret en brav Karl! Spendabel! Kun lidt traurig, troer jeg! Ei sandt? Ikke ret lystig! Det gjör mig ondt <pb n="177" facs="182.jpg"/>for Jer! Men I er jo ogsaa selv Skyld deri! I nyder jo hverken Vaadt eller Tört!
 
 <nonum><center><i>Adela.</i></center></nonum>
     Fortæl nu först!
@@ -4656,7 +4679,7 @@ Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt 
     Men Datteren? hun — Kunigunde? —
 
 <nonum><center><i>Verten.</i></center></nonum>
-    Hun voxede op, blev smuk, og der gik megen Ry af hendes Deilighed. Forresten slægtede hun sin Fader paa, slog Tyendet og giorde saa meget Ondt, som hun kunde afstedkomme. Nu meldte der sig dagligt Beilere, men hun drev Spot med dem, var kold og stolt; — saa red de hver med Kurven hiem paa Armen. Men, da det ei fik Ende med den Beden, svoer hun paa, at hun kun vilde tage saadan Mand tilægte, der turde forsöge det Vovestykke, som havde kostet hendes Fader Halsen. — Engang imellem melder sig en Beiler; men, naar de komme op paa Muren, trimle Stenene under Hestens Födder, og de gaae alle nedenom og hiem! —
+    Hun voxede op, blev smuk, og der gik megen Ry af hendes Deilighed. Forresten slægtede hun sin Fader <pb n="178" facs="183.jpg"/>paa, slog Tyendet og giorde saa meget Ondt, som hun kunde afstedkomme. Nu meldte der sig dagligt Beilere, men hun drev Spot med dem, var kold og stolt; — saa red de hver med Kurven hiem paa Armen. Men, da det ei fik Ende med den Beilen, svoer hun paa, at hun kun vilde tage saadan Mand tilægte, der turde forsöge det Vovestykke, som havde kostet hendes Fader Halsen. — Engang imellem melder sig en Beiler; men, naar de komme op paa Muren, trimle Stenene under Hestens Födder, og de gaae alle nedenom og hiem! —
 
 <nonum><center><i>Adela.</i></center></nonum>
     Forfærdeligt!
@@ -4673,10 +4696,14 @@ Ja, Kiærlighed, det er en leed Syge. Den kan pille Kiödet af Benene, saa godt 
 
 <nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(ved Vinduet).</small></center></nonum>
+</prose>
+<poetry>
 Hvad? Marquard! — Himmel! kommer han alene!
 O, Adelbert! hvi töver du endnu? —
+</poetry>
+<prose>
 
-<nonum><center><i>Marquard.</i></center></nonum>
+<pb n="179" facs="184.jpg"/><nonum><center><i>Marquard.</i></center></nonum>
 <nonum><center><small>(træder ind).</small></center></nonum>
     Hr. Vert! Lidt hurtig!
 
@@ -4690,7 +4717,7 @@ O, Adelbert! hvi töver du endnu? —
 Har I ei jer Herre med jer?
 
 <nonum><center><i>Marquard.</i></center></nonum>
-    Nei! - - Hör, Vert! I kiender dog vel Veien heromkring? — Naar man kommer ad den brede Fieldvei her til Byen, saa veed I jo den sorte Fyrreskov, som Veien gaaer igiennem? —
+    Nei! — — Hör, Vert! I kiender dog vel Veien heromkring? — Naar man kommer ad den brede Fieldvei her til Byen, saa veed I jo den sorte Fyrreskov, som Veien gaaer igiennem? —
 
 <nonum><center><i>Verten.</i></center></nonum>
     Ja vel! Den kiender jo alle!
@@ -4704,7 +4731,7 @@ Har I ei jer Herre med jer?
 <nonum><center><i>Marquard.</i></center></nonum>
     Strax naar man kommer over Broen, gaaer en smal Biergsti op til Höire og sniger sig i mange snevre Bugter.
 
-<nonum><center><i>Verten.</i></center></nonum>
+<pb n="180" facs="185.jpg"/><nonum><center><i>Verten.</i></center></nonum>
     Ja, den gaaer til Helvede!
 
 <nonum><center><i>Marquard.</i></center></nonum>
@@ -4714,7 +4741,7 @@ Har I ei jer Herre med jer?
     Ja, netop! Naar I fölger Stien, kommer I strax til et Klippepas, hvor Satan, som her fortælles, har lagt den ene Steen saa kunstigt ovenpaa den anden, at Veien kan gaae tversigiennem. Det Sted kalde vi <w>Helvede</w>. Forresten troer jeg, at den Onde boer lidt höiere oppe paa selve Borgen.
 
 <nonum><center><i>Marquard.</i></center></nonum>
-    Saa ligger der en Borg foroven da? -
+    Saa ligger der en Borg foroven da? —
 
 <nonum><center><i>Verten.</i></center></nonum>
     Ja! Kynast! Maaskee din Herre gik derop?
@@ -4729,12 +4756,13 @@ Har I ei jer Herre med jer?
 <nonum><center><i>Marquard.</i></center></nonum>
     Ja, rigtigt! Til Kynast!
 
-<nonum><center><i>Verten.</i></center></nonum>
+<pb n="181" facs="186.jpg"/><nonum><center><i>Verten.</i></center></nonum>
     Igien en Beiler altsaa!
 <nonum><center><small>(<w>Adelas</w> Forfærdelse er steget til det Höieste; ved disse Ord styrter hun fra Kaminen i smerteligt Udbrud:)</small></center></nonum>
+    Marquard!
 
 <nonum><center><i>Marquard.</i></center></nonum>
-    Hvad nu? — Hvad seer jeg? - Fröken Adela!
+    Hvad nu? — Hvad seer jeg? — Fröken Adela!
 
 <nonum><center><i>Adela.</i></center></nonum>
     O, Marquard! Marquard! har han glemt Adela?
@@ -4747,8 +4775,12 @@ Har I ei jer Herre med jer?
     Fat Eder, ædle Fröken! Hvorledes kommer I her i et Vertshuus? — Forklædt!
 
 <nonum><center><i>Adela.</i></center></nonum>
-    Adskillelsen giör Giensyns Kys saa söde!
-    Det förste Favntag ilte jeg imöde!
+</prose>
+<poetry>
+Adskillelsen giör Giensyns Kys saa söde!
+Det förste Favntag ilte jeg imöde!
+</poetry>
+<prose>
 
 <nonum><center><i>Verten.</i></center></nonum>
     Arme Barn! saa har I en trolös Elsker!
@@ -4758,17 +4790,19 @@ Har I ei jer Herre med jer?
     Hvo siger det? —
 
 <nonum><center><i>Verten.</i></center></nonum>
-    Nu, nu! Du veed det ikke selv! Men jeg kan fortælle dig, at din Herre rimeligviis red igiennem Helvede, for at beile til den skinbarlige Lucifer paa Borgen. Om han kommer tilbage, skal jeg ikke kunne sige dig thi vist er det lettere at slippe derind, end at slippe ud igien!
+    Nu, nu! Du veed det ikke selv! Men jeg kan fortælle dig, at din Herre rimeligviis red igiennem Helvede, <pb n="182" facs="187.jpg"/>for at beile til den skinbarlige Lucifer paa Borgen. Om han kommer tilbage, skal jeg ikke kunne sige dig thi vist er det lettere at slippe derind, end at slippe ud igien!
 
 <nonum><center><i>Marquard.</i></center></nonum>
     Og gid jeg fare levende til Helvede, om I ikke lyver!
 
 <nonum><center><i>Verten.</i></center></nonum>
-    Ja, saa maa I ride samme Vei tilbaee, indtil I kommer til Broen, saa gaaer Veien opad til Venstre! <small>(Man hörer Lyden af et Horn fra Borgen.)</small> Der har vi det! Nu kan enhver Dreng i Hermsdorf fortælle jer det samme! Jeg kiender min Gregorius paa Hornet! —
+    Ja, saa maa I ride samme Vei tilbage, indtil I kommer til Broen, saa gaaer Veien opad til Venstre! <small>(Man hörer Lyden af et Horn fra Borgen.)</small> Der har vi det! Nu kan enhver Dreng i Hermsdorf fortælle jer det samme! Jeg kiender min Gregorius paa Hornet! —
 
 <nonum><center><i>Marquard.</i></center></nonum>
 <nonum><center><small>(tier grundende).</small></center></nonum>
 
+</prose>
+<poetry>
 <nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(med Raskhed).</small></center></nonum>
 Lad Hesten trække frem; jeg vil derop!
@@ -4783,7 +4817,7 @@ Om Eder har han talt den hele Dag,
 Og ved hver Gang han nævnede: Adela!
 Fik Flinkebeen Guldsporen dybt i Siden.
 Hvad hist han vil, det sagde han mig ei!
-Dog var han ikke munter, som han pleier!
+<pb n="183" facs="188.jpg"/>Dog var han ikke munter, som han pleier!
 Alvorlig naar han talte, ellers taus,
 Og knyttet laae hans Haand paa Hingstens Bag.
 Engang imellem, naar igiennem Taagen
@@ -4815,19 +4849,23 @@ Han hedder Wolf fra Greiffenstein, min Fröken!
 <nonum><center><i>Marquard.</i></center></nonum>
 Fra vores egen Borg? —
 
-<nonum><center><i>Adela.</i></center></nonum>
+<pb n="184" facs="189.jpg"/><nonum><center><i>Adela.</i></center></nonum>
                     Jeg tog ei feil! —
 Saa ride vi derop! Men Taushed, Vert!
 Tag denne Pung! Ifald der mere er,
 End hvad jeg skylder Eder, er det Lön for,
 Hvad I har sagt, og hvad I tier med!
 <nonum><center><small>(De gaae.)</small></center></nonum>
+</poetry>
+<prose>
 
 <nonum><center><i>Verten.</i></center></nonum>
 <nonum><center><small>(alene).</small></center></nonum>
     Guld! — Deilige, blanke Dukater! Smukt betalt, ret ræsonabelt. Men det er ogsaa haardt at tie med saadan en Historie! Saaledes gaaer det altid her i Verden; aldrig kan man faae Noget ganske for Intet. Der havde jeg nu haft nok at fortælle mine Giester i mange Dage; havde hun kun ikke stoppet Munden paa mig med det lumpne Guld! —
 
-----
+</prose>
+<poetry>
+---
 
 <nonum><center>Sal paa Borgen Kynast.</center></nonum>
 <nonum><center><small>(Adskillige Svende löbe, en efter anden, over Scenen. Efter dem <w>Adelbert</w>.)</small></center></nonum>
@@ -4843,7 +4881,7 @@ Da giælder det, hvo der min Yndest har!
 Jert Navn! Hr. Ridder!
 
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="185" facs="190.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
                 Lancelot! Orlando!
 Kong Artus! Tristan! Tancred! — Hvad du vil!
 Karolus Magnus! Slet og ret, Hr. Ridder!
@@ -4863,7 +4901,7 @@ Saa spörg mig ei!
 Saa meld mig da!
 
 <nonum><center><i>Wolf.</i></center></nonum>
-            Det er alt skeet! — O, Herre
+            Det er alt skeet! — O, Herre,
 Jeg gad dog gierne spörge lidt endnu!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
@@ -4878,7 +4916,7 @@ Hvi stirrer du saa selsom mig i Öiet?
 <nonum><center><i>Wolf.</i></center></nonum>
 En Steen paa Stranden bleges vinterhvid,
 Naar Stormen pidsker den med vaade Svöber,
-Men Skikkelsen, den bliver dog den samme! —
+<pb n="186" facs="191.jpg"/>Men Skikkelsen, den bliver dog den samme! —
 Saa see dog rolig paa mig, unge Herre!
 Jeg sværger Jer, det er ei Hverdagssyn! —
 
@@ -4905,18 +4943,18 @@ Du bliver gammel! — Har du været syg? —
 <nonum><center><i>Wolf.</i></center></nonum>
 Nu! Det var vel, I kiendte mig igien!
 Jeg tænkte: ''Ud af Synet, ud af Sind!''
-Saaledes. gaaer det dog som oftest, Herre!
+Saaledes, gaaer det dog som oftest, Herre!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 Naa! Vær dog nu ei længer vred! Hvad er der?
 Hvad har jeg giort? — Jeg kiendte dig jo strax!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="187" facs="192.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 I er kun bleven mig vel mandig, Herre! —
 Jeg har hört Folk fortælle det for Sandhed,
 At uformærkt man voxer ud af Skindet,
 Og inden sex Aar bliver til en Anden!
-Det er dog sörgeligt, naar först man duer lidt
+Det er dog sörgeligt, naar först man duer lidt!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 Jeg var kun lille, da du sidst mig saae;
@@ -4942,7 +4980,7 @@ Hvad vil Du her paa denne fæle Borg? —
 Nei! Du skal först fortælle! Men imorgen
 Skal jeg fortælle dig mit Eventyr! —
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="188" facs="193.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 <nonum><center><small>(med Kulde).</small></center></nonum>
 Saa tillad mig et Spörgsmaal kun endnu!
 Dengang I hiemme var, og end jeg tiente
@@ -4972,9 +5010,9 @@ Saa kan der glemmes meget!
 
 <nonum><center><i>Wolf.</i></center></nonum>
 <nonum><center><small>(truende).</small></center></nonum>
-                Adelbert.
+                Adelbert!
 
-<nonum><center><small>(Kunigunde nærmer sig med Fölget. Jagtmusik.)</small></center></nonum>
+<pb n="189" facs="194.jpg"/><nonum><center><small>(Kunigunde nærmer sig med Fölget. Jagtmusik.)</small></center></nonum>
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 <nonum><center><small>(pathetisk).</small></center></nonum>
@@ -5007,7 +5045,7 @@ Hvor er han? — Stil ham for mig! — För ham hid!
 <nonum><center><small>(afsides).</small></center></nonum>
 Nu, Amor! kom med alle dine Kunster!
 <nonum><center><small>(træder rask frem)</small></center></nonum>
-Tilgiv mig, skiönne Dame! — Jeg er Ridder!
+<pb n="190" facs="195.jpg"/>Tilgiv mig, skiönne Dame! — Jeg er Ridder!
 En Ridder veed, at stille selv sig frem! —
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
@@ -5020,7 +5058,7 @@ Hvormed I skræmmer Eders Beilere! —
 Det har jeg Lyst at pröve — og jeg beiler! —
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
-Jert Navn? — Af hvilket Huus? -
+Jert Navn? — Af hvilket Huus? —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
                 Giör ei til Sagen!
@@ -5030,7 +5068,7 @@ Er kun en Gave fra mig selv til Navnet!
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
 Saa veed I da, hvad mandig Daad, Hr. Ridder!
-Jeg fordrer af Enhver, som beiler til mig? -
+Jeg fordrer af Enhver, som beiler til mig? —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 <nonum><center><small>(pathetisk).</small></center></nonum>
@@ -5039,7 +5077,7 @@ Afgrunden gaber graadig ved dens Side,
 Kun smal er Muren, smuldret hen af Ælde;
 Den ene Steen har Mistro til den anden,
 Og Usamdrægtighed regierer dem;
-Der ovenpaa skal jeg omride Borgen
+<pb n="191" facs="196.jpg"/>Der ovenpaa skal jeg omride Borgen
 Ved Morgengry? — Saa er jo Eders Villie? —
 
 <nonum><center><i>Wolf.</i></center></nonum>
@@ -5072,7 +5110,7 @@ Selv Trettende tilbords! Det er en Uskik!
 <nonum><center><small>(med Kulde).</small></center></nonum>
 Imorgen tidligt er det Eder tilladt,
 Da dog I spilde vil Jert unge Liv,
-At pröve paa, hvad Lykken giör for Eder!
+<pb n="192" facs="197.jpg"/>At pröve paa, hvad Lykken giör for Eder!
 Saafremt I deler Skiebne med de Andre,
 Der trodsede og fuld af Overmod,
 Betalte Legen dyrt, — da falde ei,
@@ -5094,9 +5132,9 @@ Nu er det Smaating, hvad Du end befaler,
 At gaae paa Havet, fölge Fuglen, eller
 At stige ned i Jorden og at grave,
 En Muldvarp liig, sig ud til Antipoden!
-For Æren giör jeg Alt! Ja! döer med Glæde
+For Æren giör jeg Alt! Ja! döer med Glæde!
 Hvis med mit Blod, jeg kan aftrodse Dig,
-Hvad ei Du næste vil det dierve Mod!
+Hvad ei Du nægte vil det dierve Mod!
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
 <nonum><center><small>(afsides).</small></center></nonum>
@@ -5104,7 +5142,7 @@ Han taler idetmindste som en Mand!
 <nonum><center><small>(til Adelbert)</small></center></nonum>
 I kommer hid fra Eders Fædres Borg?
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="193" facs="198.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Nei! Sidst fra Prag! Der hörte jeg
 Det vidt fortælles, först om Eders Skiönhed —
 Jeg veed ei selv, hvordan jeg hörte det! —
@@ -5116,7 +5154,7 @@ Og, da jeg over Pragerbroen red,
 Jeg giorde Löfte til Sanct Nepomuk.
 Min höire Haand jeg lagde paa hans Fod
 Og svoer, at för jeg gav den til en Mö,
-Den skulde först min Mandom <w>her</w> bevise! —
+Den skulde först min Mandom her bevise! —
 Forresten har jeg tumlet mig i Verden,
 Seet meget, lidet lært, og glemt det meste! — <!-- Godt citat -->
 I Florentz havde jeg et Eventyr —
@@ -5129,12 +5167,12 @@ Og Alvor vil vi giemme til imorgen! —
 
 ----
 
-<nonum><center>Borgfogdens Stue.</center></nonum>
+<pb n="194" facs="199.jpg"/><nonum><center>Borgfogdens Stue.</center></nonum>
 <nonum><center><small><w>Wolf</w> og <w>Claus</w> komme ind.</small></center></nonum>
 
 <nonum><center><i>Wolf.</i></center></nonum>
 Imorgen, Claus! maa du ta’e min Forretning!
-Jeg kan ei selv! jeg har ham kiendt som Dreng
+Jeg kan ei selv! jeg har ham kiendt som Dreng!
 <nonum><center><small>(gaaer til Væggen og tager Nöglerne)</small></center></nonum>
 Her har du Nöglerne! Pas vel paa dem!
 See efter, naar du gaaer, om Bryggerset
@@ -5144,7 +5182,7 @@ Jeg er saa kummerfuld, ret saa bedrövet!
 Iaften passer jeg kun slet min Dont! —
 Jeg tiente hos hans Fader otte Aar —
 Der kom os lidt imellem, jeg forlod ham
-Og lod mig fæste her! — Der var en Forskiel!
+Og lod mig fæste her! — Der var en Forskiel! —
 Dog har det sikkre Haab jeg hidtil næret,
 At naar först Adelbert kom atter hiem,
 Saa kunde jeg igien faae alting jevnet. —
@@ -5152,13 +5190,13 @@ Det slog mig feil! — Dog maa du ikke tro,
 At jeg bedröves for min egen Skyld! —
 Jeg sværger dig, det var en Dreng som faa,
 Saa vittig, fuld af Liv og from tillige,
-Og hvad er det dog Alt nu blevet til?
+Og hvad er det dog Alt nu blevet til? —
 Ak! var det dog kun Kaadhed, Overmod,
 Ubændighed! — Det kunde jeg fordrage!
 Men han er trolös mod et Englebarn,
 Den yndigste, den frommeste blandt Piger! —
 Dog! — Derved er nu Intet meer at giöre!
-Jeg er en Nar, som ta’er mig det saa nær! —
+<pb n="195" facs="200.jpg"/>Jeg er en Nar, som ta’er mig det saa nær! —
 God Nat, min Claus! Du fik jo Nöglerne?
 Imorgen sover jeg til höien Middag!
 <nonum><center><small>(Claus gaaer.)</small></center></nonum>
@@ -5185,21 +5223,21 @@ Igaar var jeg den lykkeligste Pige!
 <nonum><center><i>Wolf.</i></center></nonum>
 Hvad er dog dette? — Ædle Fröken! I?
 Adela! Barn! — Min Gud! hvad vil I her?
-Hvor kommer I herhid? Forklædt? Saa siig dog -
+Hvor kommer I herhid? Forklædt? Saa siig dog —
 
 <nonum><center><i>Adela.</i></center></nonum>
 Hvor er min Adelbert? —
 
 <nonum><center><i>Wolf.</i></center></nonum>
-            — Ak, Fröken! Eders? -
-Jeg maa beklage Jer! — I veed det alt! —
+            — Ak, Fröken! Eders? —
+<pb n="196" facs="201.jpg"/>Jeg maa beklage Jer! — I veed det alt! —
 I er for god til at bedröves for ham! —
 
 <nonum><center><i>Adela.</i></center></nonum>
 Altsaa fortabt for mig?
 
 <nonum><center><i>Wolf.</i></center></nonum>
-                Hvor kan jeg tröste?
+                Hvor kan jeg tröste? —
 Ja vel! fortabt for Eder, arme Pige!
 Ei blot for Eder, ak! men for sig selv!
 Brug jer Fornuft! I var jo ellers altid
@@ -5221,16 +5259,16 @@ Men siig mig dog: Hvor kommer I herhid
 Til denne rædselfulde Mordergrube,
 Til dette Sted, hvor, fremfor andre Steder,
 Jert ædle Kiön sig selv fornægtet har? —
-Ak! kommer I, som Englen kom til Sodom?
+Ak! kommer I, som Englen kom til Sodom? —
 
-<nonum><center><i>Adela.</i></center></nonum>
+<pb n="197" facs="202.jpg"/><nonum><center><i>Adela.</i></center></nonum>
 I to Aar var vi fierne fra hinanden,
 Dog var min Tanke altid hos min Elskte!
 Jeg daglig sad paa Borgen hos min Moder;
 Den ene Dag blev længer, end den anden,
 Men længst var den, som bragte Bud fra ham!
 Omsider kom den længe önskte Tid,
-Og vi fik Bud, at nu han turde ventes!
+Og vi fik Bud, at nu han turde ventes! —
 Det ahned’ mig, at det var i hans Hu,
 At overraske mig paa Weissenfels,
 Selv för han saae sin Fader eller Moder!
@@ -5253,7 +5291,7 @@ Hvad vil I her? —
 Nu er det ene Sted mig som det andet,
 Dog kiærest det, som nærmest er hos ham!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="198" facs="203.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 Jeg har alt talt med ham, har foreholdt ham
 Jert engang elskte Billed, og han spotted,
 Han lo mig op i Öinene! — Nei, Fröken!
@@ -5287,7 +5325,7 @@ Jeg havde nær ei fundet dig, min Gut!
 <nonum><center><small>(tör).</small></center></nonum>
 Den skal ha’e Tak, som förte Jer til mig!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="199" facs="204.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Du er lidt mut! — Nu! — Bort med Grillerne!
 Du skal jo ogsaa med til Bryllupsgildet! —
 
@@ -5317,7 +5355,7 @@ Er det den Stoltes Kiærlighed, I attraaer? —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 Ja! hendes Kiærlighed er mig en Krands,
-En Ærens Krone, fuld af Diamanter!
+<pb n="200" facs="205.jpg"/>En Ærens Krone, fuld af Diamanter!
 Ved Snedighed, ved List, ved Mod og Leflen
 Vil jeg forsöge alle Elskovs Kunster,
 Blot for at vinde hendes Kiærlighed!
@@ -5325,10 +5363,10 @@ Blot for at vinde hendes Kiærlighed!
 
 <nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(afsides).</small></center></nonum>
-O, Gud! o, Gud!
+O, Gud! o, Gud! —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
-            Hvem sukker? — Hvad er det? -
+            Hvem sukker? — Hvad er det? —
 Er vi alene? —
 
 <nonum><center><i>Wolf.</i></center></nonum>
@@ -5350,10 +5388,10 @@ Saa vær oprigtig! Kiend i mig en Ven!
 Jeg er en simpel Karl, kun slet og ret,
 Ei ædelfödt; dog har mig Tiden adlet,
 Snart giver Döden mig vel Ridderslaget!
-Foragt mig ei! — Jeg byder Dig som Fader:
+<pb n="201" facs="206.jpg"/>Foragt mig ei! — Jeg byder Dig som Fader:
 Drag hiem igien! Vend atter til din Pligt!
 Og skal Du snige dig i Nattens Mörke,
-Og vil man ogsaa spotte paa din Bag, -
+Og vil man ogsaa spotte paa din Bag, —
 Drag bort! drag bort! — her Kampen er ulige!
 Vil Du bestorme Himmelen og Helved? —
 Betænk dog, hvad Du giör! — Er det en Kamp?
@@ -5382,7 +5420,7 @@ Saa skiön en Udsigt har I ei derhiemme! —
 En herlig Dal! Hvor Borgen ligger höit!
 Heroppe mærker man det först.
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="202" facs="207.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
                 Det troer jeg!
 I saae Jer sagtens ikke om paa Veien? —
 
@@ -5405,17 +5443,17 @@ Den har det ei i Bredden som i Længden!
 <nonum><center><small>(tier).</small></center></nonum>
 
 <nonum><center><i>Wolf.</i></center></nonum>
-Seer I en Borg langtborte! — Bag ved Byen?
+Seer I en Borg langtborte! — Bag ved Byen? —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
-Ha! Greilfenstein! Min Faders Borg! O Gud!
+Ha! Greiffenstein! Min Faders Borg! O Gud!
 Der sidde de og tænke paa, hvor jeg er!
 
 <nonum><center><i>Wolf.</i></center></nonum>
 Men neppe giette de, at I er her!
 — Seer I den klare Stierne? — Venus er det!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="203" facs="208.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Ja!
 
 <nonum><center><i>Wolf.</i></center></nonum>
@@ -5450,7 +5488,7 @@ Man har ei Tænder for at plages af dem! —
 <nonum><center><small>(efter et langt Ophold).</small></center></nonum>
 Eet maa du dog ei nægte mig, min Wolf! —
 Ifald det skulde skee, hvorom jeg tvivler,
-At Flinkebeen imorgen skulde snuble,
+<pb n="204" facs="209.jpg"/>At Flinkebeen imorgen skulde snuble,
 Saa bring min Fader dette Pergament,
 Det er min sidste Hilsen til Jer alle!
 Og lov mig saa, at Du ei bort vil ride,
@@ -5477,7 +5515,7 @@ Thi her jeg mægter ei, at tröste Eder!
 <nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(idet hun gaaer ud).</small></center></nonum>
 O, alle gode Engle! staaer mig bi!
-</prose>
+</poetry>
 </body>
 </text>
 
@@ -5489,8 +5527,8 @@ O, alle gode Engle! staaer mig bi!
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<prose>
-<nonum><center><small>(Fuldmaanen skinner klart over Træer op; Buske.)</small></center></nonum>
+<poetry>
+<nonum><center><small>(Fuldmaanen skinner klart over Træer og Buske.)</small></center></nonum>
 
 <nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(kommer vankende).</small></center></nonum>
@@ -5508,8 +5546,8 @@ Hvor kunde Blomsten tryg sit Bæger lukke?
 Hvor kunde Fuglen sove ind paa Qvist? —
 Nei! denne trygge Rolighed omkring mig
 Bedrager ei! Han elsker mig endnu!
-<nonum><center><small>(med Blikket til Himlen)</small></center></nonum>
-Da lyse Aftenstierne! Længslers Tröst!
+<pb n="206" facs="211.jpg"/><nonum><center><small>(med Blikket til Himlen)</small></center></nonum>
+Du lyse Aftenstierne! Længslers Tröst!
 Mit tause Haab! Min Kiærligheds Kiærminde!
 Dig saae han kun, da nævnte han mit Navn! —
 ''Tænk flittigt paa mig, elskede Adela!
@@ -5539,10 +5577,10 @@ Husk hvad Du svoer og svigt dog ei din Mö!
 <nonum><center><i>Marquard.</i></center></nonum>
 Mig ændser han slet ikke meer, Hr. Foged!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="207" facs="212.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 Og jeg har præket nok for döve Ören!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<nonum><center><i>Marquard.</i></center></nonum>
 Jeg sagde til ham, at det tyktes mig
 Forunderligt, at her han vilde töve,
 Da dog han har en Brud paa Weissenfels.
@@ -5570,7 +5608,7 @@ Han sagde: ''Fastelavn var en Comet,
 Som plumper tvertigiennem Aarets Löb
 Og kiendes kun paa Riset,'' og saa vidre!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="208" facs="213.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 Ja, Marquard! Eet vil jeg endnu dog pröve paa,
 Det Allersidste, for at frelse ham.
 Jeg havde alt lagt mig til Ro paa Sengen;
@@ -5578,7 +5616,7 @@ Men jeg fandt hverken Hvile eller Sövn! —
 Jeg fik et Indfald, — maaskee ei forgieves!
 Det vil jeg pröve nu. — Paa Gaarden troer man,
 At hendes Faer, den gamle Rödskiæg spöger
-Os altid rider Muren om ved Midnat.
+Og altid rider Muren om ved Midnat.
 Den dumme Lögn, den burde være Sandhed.
 
 <nonum><center><i>Marquard.</i></center></nonum>
@@ -5597,11 +5635,11 @@ Man kommer hid med Fakler, troer jeg!
                     Stille!
 
 <nonum><center><i>Marquard.</i></center></nonum>
-Og med Musik! -
+Og med Musik! —
 
 <nonum><center><i>Wolf.</i></center></nonum>
         De komme ret beleiligt!
-Fölg du med mig! Der er ei langt til Midnat;
+<pb n="209" facs="214.jpg"/>Fölg du med mig! Der er ei langt til Midnat;
 Saa kommer jeg med min Historie! —
 <nonum><center><small>(De gaae.)</small></center></nonum>
 
@@ -5618,7 +5656,7 @@ Med Rosmarin og med Cypres i Somren,
 Og skiul med mig en Elskers Trolöshed!
 Lad ei den nidske Höst afpille Lövet,
 Som skiuler mig og freder om min Grav,
-For Vinteren, den blege, Dödens Moder,
+För Vinteren, den blege, Dödens Moder,
 Har vævet mig et Jordeliin af Lillier!
 <nonum><center><small>(Hun skiuler sig, idet Musikken nærmer sig).</small></center></nonum>
 
@@ -5632,11 +5670,11 @@ Skiöndt ei jeg frygter for den Dag imorgen,
 Saa er jo dog min Lykke endnu skiult.
 Og tungt det var, at vandre brat i Döden,
 Og selv endnu ei kiende ret tilfulde
-Den höie Pris, hvorfor man vover Livet!
+<pb n="210" facs="215.jpg"/>Den höie Pris, hvorfor man vover Livet!
 Thi Rygtet troer jeg ikke paa, min Fröken!
 Vel har man vidt og bredt fortalt mig meget
 Om Eders Skiönhed, Ædelsind med mere;
-Jeg sværger jer, det lokkede mig ei!—
+Jeg sværger jer, det lokkede mig ei! —
 — En herlig Aften, klar som selve Dagen!
 Hvor vil den næste Morgen blive skiön! —
 
@@ -5657,12 +5695,12 @@ Men Haabet var mit Önske altid voxen,
 Og Lykken er en Svoger af mit Haab!
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
-Saa troer I da, at Nogen, uden Haab
+Saa troer I da, at Nogen, uden Haab,
 Om Frelse först, og siden om min Haand,
 Har vovet det, som ogsaa I vil vove? —
 Og I er nu den Trettende, Hr. Ridder! —
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="211" facs="216.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Saa er jo Æren tretten Gange större
 At vinde nu, end om jeg var den Förste!
 Jo större Æren er, desstörre Modet,
@@ -5692,18 +5730,18 @@ Hvad er da dette Væsen, som de elske? —
 Mon noget bedre, större, mere kraftfuldt,
 End Manden selv? — Det er foragteligt!
 
-<nonum><center><i>Kunigunde.</i></center></nonum>
+<pb n="212" facs="217.jpg"/><nonum><center><i>Kunigunde.</i></center></nonum>
 Dog er jo ikke alle Qvinder svage!
 Jeg kiender den, saa dierv som nogen Mand!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
-Jeg lider södt i hine Fortids Fabler,
+Jeg lider godt i hine Fortids Fabler,
 Naar Beileren nedslaaer en giftig Drage
 Og, oversprudlet af dens Edderblod,
 Befrier Bruden af det mugne Taarnhul! —
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
-Jeg bar jer lagt en Lindorm om min Borg!
+Jeg har jer lagt en Lindorm om min Borg!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 <nonum><center><small>(med dyb Alvor).</small></center></nonum>
@@ -5728,7 +5766,7 @@ O, gruelige Rædselssyn!
             Hvad er det?
 Hvad vil I her? <small>(afsides)</small> Ha! at han skulde komme!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="213" facs="218.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Du skiælver, Wolf! — Naar saae jeg dig at skiælve?
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
@@ -5761,7 +5799,7 @@ Saa kom da frem med dette Hiernespind!
 En Daares Snak skal os forkorte Tiden!
 Saa tal! Den Sag er vel ei værd at giemmes!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="214" facs="219.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 Saa gammel er jeg, at jeg maaskee burde
 Nu spilde jer det kostelige Morskab
 Og tie quær; dog vover jeg det ei!
@@ -5781,7 +5819,7 @@ Hvad er der da? Troer I at skræmme mig?
 <nonum><center><i>Wolf.</i></center></nonum>
 Saa langt fra mig, at Sligt jeg skulde tro,
 At jeg er vis paa Eders Skoggerlatter,
-Naar hvert et Haar faaer reist sig paa mit Hoved! -
+Naar hvert et Haar faaer reist sig paa mit Hoved! —
 Jeg stod i Gaarden, — smögede min Pibe
 Og tal’de Dit og Dat med Svenden her.
 Det lakked hen ad Midnat just! — Fuldmaanen
@@ -5790,7 +5828,7 @@ Hvor, mellem Stalden og Capellets Taarne,
 Man seer et Stykke af den gamle Ringmuur.
 Jeg nægter ei, jeg saae derhen med Gysen;
 Det er just der, hvor Muren er som svagest,
-Og hvor saa mangen blev sit Daarskabs Offer.
+<pb n="215" facs="220.jpg"/>Og hvor saa mangen blev sit Daarskabs Offer.
 Da saae vi begge To — jeg lyver ei,
 Ei heller mig bedrog mit Syn; thi Claus,
 Som var bag Stalden just paa samme Tid,
@@ -5821,7 +5859,7 @@ Og lide tusindfold for deres Kaadhed!
 Det gaaer mig ikke an! Hvi kom de hid?
 Jeg lod dem ikke kalde! — — Ti og gaa!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="216" facs="221.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 End har jeg ei mit Budskab Eder rögtet!
 Jeg laa vist qualt i Sengen för imorgen,
 Hvis jeg fortaug det! — I maa höre mig!
@@ -5850,7 +5888,7 @@ Han vilde tale, men han kunde ikke,
 Og dobbel blev hans Qual med Tungens Lamhed.
 Da greb han som fortvivlet til Gebærden,
 Slog imod Muren med sit brede Sværd,
-Som om han vilde styrte den ved Slaget.
+<pb n="217" facs="222.jpg"/>Som om han vilde styrte den ved Slaget.
 Da goel en Hane just i Bryggerset.
 Vildt stirred Skimlen, fnös og sprudled Funker,
 Og Hingst og Mand nedstyrtede i Dybet.
@@ -5883,7 +5921,7 @@ I spörger mig, Hr. Ridder! i en Tone,
 Saa at jeg næsten, hvis jeg kunde tro det,
 Maa slutte, at I selv ei elsker den!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="218" facs="223.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 I giör mig Uret! Sagtens pröver jeg
 Langtheller Styrke med min Ligemand.
 Dog smigrer det jo vor Forfæng’lighed,
@@ -5893,7 +5931,7 @@ I overlegen Mandighed og Kraft! —
 Da föler man sig ret et Menneske,
 Naar man med blodig Daggert giver Dödssaar
 Og ændser ei, og röres endnu mindre
-Ved Dyrets raagtesfose Gisp og Stönnen! —
+Ved Dyrets magteslöse Gisp og Stönnen! —
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
 Og al den vilde Raaben, Hundeglammet,
@@ -5915,8 +5953,8 @@ Et Billed kun paa Mennesket, min Fröken!
 Hvi bliver I saa tankefuld, min Skiönne?
 Den Sag med Fogden kan I end ei glemme! —
 
-<nonum><center><i>Kunigunde.</i></center></nonum>
-Den Sag mig rörer ei! Dog maa jeg tilstaa -
+<pb n="219" facs="224.jpg"/><nonum><center><i>Kunigunde.</i></center></nonum>
+Den Sag mig rörer ei! Dog maa jeg tilstaa —
 — Hvi skal jeg dölge det, min elskte Ven? —
 En anden Kummer ruger paa mit Hierte,
 En anden Sorg, — at tabe ogsaa dig!
@@ -5941,12 +5979,12 @@ I skal ei vove Livet for min Haand!
 <nonum><center><i>Adelbert.</i></center></nonum>
 Jeg kan dog ikke tro, det er Jer Mening,
 At I den Eed, som kosted mange Livet,
-Vil bryde nu! — Jeg har Jer misforstaaet?
+Vil bryde nu! — Jeg har Jer misforstaaet? —
 
 <nonum><center><i>Kunigunde.</i></center></nonum>
-Dog troer jeg fast, det er min Faders Villie
+Dog troer jeg fast, det er min Faders Villie!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="220" facs="225.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Jer Fader kan ei löse Eder derfra!
 Og maatte ei hin Lögn til Sandhed blive,
 Og Eders Löftes Offre reise sig,
@@ -5977,18 +6015,18 @@ Jeg maa besöge Flinkebeen paa Stalden,
 Og byder Jer: God rolig Nat, min Skiönne! —
 <nonum><center><small>(Gaaer hurtigt bort.)</small></center></nonum>
 
-<nonum><center><i>Kunigunde.</i></center></nonum>
+<pb n="221" facs="226.jpg"/><nonum><center><i>Kunigunde.</i></center></nonum>
 <nonum><center><small>(stirrer længe efter ham).</small></center></nonum>
 — Forlade mig for at besöge Stalden! —
 Kom hid, I sultne Ravne! han er Eders!
-Hvi skulde jeg forholde Eder ham?
+Hvi skulde jeg forholde Eder ham? —
 Ja! pral du kun og triumpheer du nu!
 Imorgen er dit Overmod tilende,
 Da kanst Du spöge med de andre Tolv!
 Jeg Daarlige! som glemte saa mig selv! —
 Hvad agter jeg den Stoltes Kiærlighed? —
 — Jeg elsker ham dog ei! Han er mig
-Af intet Værd, — heel ubetydelig! - -
+Af intet Værd, — heel ubetydelig! — —
 Ja! glemme ham! det vil jeg — og det kan jeg!
 Hvi skulde jeg ei kunne glemme ham? —
 — Han er den förste, som jeg önskte frelst! —
@@ -6006,20 +6044,20 @@ Sin Herre, selv naar han ei agter paa det,
 Af Troskab ene, ei for Herrens Skyld! —
 Saatidt Du kaldte mig en modig Pige,
 Naar jeg min Ganger tumled uforfærdet —
-Nu skal jeg vise Dig din Piges Mod!
+<pb n="222" facs="227.jpg"/>Nu skal jeg vise Dig din Piges Mod!
 Jeg fölger Dig! Jeg dele vil din Fare!
 Din Frelse eller Döden, Adelbert!
 Hvad Du tör vove, vover jeg saa trygt,
 Thi lidet vover jeg, er Du mig utro! —
 — Dog er jo Frelsen mulig! Hvis han frelses —
-— Det er dog muligt, var han end den förste,
+— Det er dog muligt, var han end den förste, —
 At han bestaaer i denne Leeg med Döden, —
 Da, hör min Bön, barmhiertige Gudsmoder!
 Da lad en Engel ogsaa frelse mig,
 Og lad mig giennem Tvivl og Dödens Fare
 Hans Troskab og hans Kiærlighed bevare!
 <nonum><center><small>(Gaaer.)</small></center></nonum>
-</prose>
+</poetry>
 </body>
 </text>
 
@@ -6031,7 +6069,7 @@ Hans Troskab og hans Kiærlighed bevare!
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<prose>
+<poetry>
 <nonum><center><small>(Det er tidligt om Morgenen; Solen er endnu ikke opstaaet.)</small></center></nonum>
 <nonum><center><small><w>Adelbert</w> og <w>Marquard</w>.</small></center></nonum>
 
@@ -6053,7 +6091,7 @@ Gud og hans Engle vogter vel paa mig!
 <nonum><center><small>(nærmer sig ham og siger rört).</small></center></nonum>
 Saa vil jeg da Jer sige mit Farvel!
 
-<nonum><center><i>Adelbert</i></center></nonum>
+<pb n="224" facs="229.jpg"/><nonum><center><i>Adelbert</i></center></nonum>
 <nonum><center><small>(tager ham i Haanden).</small></center></nonum>
 Farvel, min brave Svend! Hvis det skal være,
 At du idag maa ride ene hiem,
@@ -6085,7 +6123,7 @@ I mandig Daad vil jeg min Tak frembære,
     Af Farens Gys i Elskovs milde Varme,
     Og skienke Livet mig i hendes Arme!
 
-<nonum><center><small>(Kunigunde træder ind, men standser i Baggrunden ved at see Adelbert)</small></center></nonum>
+<pb n="225" facs="230.jpg"/><nonum><center><small>(Kunigunde træder ind, men standser i Baggrunden ved at see Adelbert)</small></center></nonum>
 
 Da skal et Kloster himmelhöit sig hæve
     Med fromme Sange aarle under Sky,
@@ -6103,7 +6141,7 @@ O lev for mig! og lev for Kiærligheden!
 <nonum><center><i>Adelbert</i></center></nonum>
 <nonum><center><small>(springer op).</small></center></nonum>
 I overrasker mig, min ædle Fröken!
-Er Solen alt saa höit? —- Ja, sandeligt! —
+Er Solen alt saa höit? — Ja, sandeligt! —
 Alt glöder Flöiet hist paa Taarnets Spidse! —
 Saa staaer mig bi, I Himlens höie Hære!
 Jeg töver ei! Det briste eller bære! —
@@ -6114,7 +6152,7 @@ Saa flyer du fra mig? — styrter dig i Döden!
 Usalige! Jeg elsker dig! — Saa töv dog! —
 Luk ei dit Öre! — Vee! han er forsvundet! —
 — Den samme Stund, som saligst mig er vorden,
-Begraver alt mit Haab i Mulm og Mörke! —
+<pb n="226" facs="231.jpg"/>Begraver alt mit Haab i Mulm og Mörke! —
 — Er der en Gud, som mægter ham at frelse? —
 Giv Dig tilkiende! frels ham! Jeg paakalder,
 Anraaber Dig, tilbeder Dig! o, frels ham!
@@ -6143,7 +6181,7 @@ Af Dybet vil jeg mane Aander frem!
 De vil ei lukke Öre for min Raaben,
 Og större Magt de har, end alle Helgen! —
 Jeg lover Eder, Mörkets Vældige!
-Min förstefödte Sön skal være Eders! —
+<pb n="227" facs="232.jpg"/>Min förstefödte Sön skal være Eders! —
 Al Livsens Frugt af mig jeg skienker Eder!
 O! bringer mig ham uskadt her tilbage! —
 
@@ -6173,7 +6211,7 @@ Hr. Foged! hiælp!
 <nonum><center><small>(rolig).</small></center></nonum>
             Er det alt skeet?
 
-<nonum><center><i>Kunigunde.</i></center></nonum>
+<pb n="228" facs="233.jpg"/><nonum><center><i>Kunigunde.</i></center></nonum>
 <nonum><center><small>(afsides).</small></center></nonum>
                     O, vee mig!
 
@@ -6203,7 +6241,7 @@ Du vil, at de skal slumre hos hinanden!
 Gaa hen til Vindueskarmen, Claus! og see derud!
 Det Syn er ei saa hæsligt, som du troer!
 Og, naar du seer, at Faren kommer nærmest
-Og begge synke svimlende fra Muren,
+<pb n="229" facs="234.jpg"/>Og begge synke svimlende fra Muren,
 Giv mig saa Vink! Da vil en Bön jeg læse
 Og bede Gud for deres Salighed! —
 <nonum><center><small>(Wolf knæler. Claus gaaer til Vinduet.)</small></center></nonum>
@@ -6231,7 +6269,7 @@ Maa han vist fölge i Forfærdelsen!
 Nu dreier ogsaa han bag Bryggerset! —
 Der kommer Ridd'ren paa den anden Side.
 Nu seer jeg ikke længer Jægeren!
-Nu er han strax ved Stedet, hvor det giælder!
+<pb n="230" facs="235.jpg"/>Nu er han strax ved Stedet, hvor det giælder!
 <nonum><center><small>(spændt Taushed)</small></center></nonum>
 Ha! —
 
@@ -6248,21 +6286,21 @@ Hör Stenene, som trimle ned i Dybet! —
 Tilbage flux! — Nei! det gaaer aldrig godt! —
 — Hvergang den pröver paa at flytte Foden
 En Smule fremad, brister Steen fra Stenen! —
-— Nu vover han! - -
+— Nu vover han! — —
 
             — Ha! det gik an! O Held ham!
 Det var just der, hvor altid det gik galt!
 Nu har det ingen Nöd! Det var det Værste!
 Nu gaaer det atter fremad! Fod for Fod! —
 Nu dreier han strax om bag Borgens Have! —
-— Jeg seer ham ei! — See der er Jægeren!
+— Jeg seer ham ei! — See der er Jægeren! —
 O, Himlen unde Dig den samme Lykke! —
 Han er for dristig! Vogt Dig! vogt Dig! — Vee! —
-Nei! det gik an! Gud skee Tak! Hr. Foged!
+Nei! det gik an! O, Gud skee Tak! — Hr. Foged!
 Det var ret vel, I ikke saae det Syn!
 Nær var det ved, saa laa han nu dernede! —
 Nu har det ikke Nöd! — Nu gaaer det nok! —
-Den blev lidt sky, da Stenene faldt ned! —
+<pb n="231" facs="236.jpg"/>Den blev lidt sky, da Stenene faldt ned! —
 <nonum><center><small>(Et Öiebliks Taushed. Pludseligt raaber han i Glæde)</small></center></nonum>
 Der traver Ridd’ren over Borgegaarden! —
 
@@ -6294,14 +6332,14 @@ Og lad ham vente mig ved Alteret!
 <nonum><center><small>(til Claus, som endnu staaer ved Vinduet).</small></center></nonum>
 Min vakkre Claus! hvor gaaer det Jægeren?
 
-<nonum><center><i>Claus.</i></center></nonum>
+<pb n="232" facs="237.jpg"/><nonum><center><i>Claus.</i></center></nonum>
 Jeg seer ham ei! Han er endnu bag Haven!
 
 <nonum><center><i>Wolf.</i></center></nonum>
-Jeg veed det, Gud! Du frelser ogsaa hende! -
+Jeg veed det, Gud! Du frelser ogsaa hende! —
 Maaskee Du frelser ogsaa ham ved hende;
 Thi ei omsonst har Du det föiet saa! —
-Jeg, Daare! gik i Rette med din Viisdom!—
+Jeg, Daare! gik i Rette med din Viisdom! —
 — Ja! Kunigunde! jeg skal Folket kalde,
 Men Glæden skal forvandle sig til Qual,
 Og jeg skal slukke dine Brudefakler! —
@@ -6323,7 +6361,7 @@ Der kommer Jægeren! — O Himlens Under!
 <nonum><center><small>(folder sine Hænder).</small></center></nonum>
 Jeg takker Dig, min Herre og min Gud! —
 Min brave Claus! der giorde Du mig glad!
-Det Budskab kan jeg aldrig Dig belönne;
+<pb n="233" facs="238.jpg"/>Det Budskab kan jeg aldrig Dig belönne;
 Dog skal Du have godt deraf, min Claus!
 Jeg veed Du elsker Pynten; gider gierne
 Paa Höitidsdage stadse giennem Byen —
@@ -6354,7 +6392,7 @@ Ha! Wolf! Du her? Nu! saae Du det gik an?
 <nonum><center><i>Wolf.</i></center></nonum>
 I skal ha’e Tak, for Eders Eventyr!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="234" facs="239.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 Ja! töv kun lidt, end er det ikke ude! —
 Hvor er hun nu? — dog! siig mig, bedste Wolf!
 Hvem var den Anden, som mig fulgte efter? —
@@ -6384,7 +6422,7 @@ See Jægeren! Der kommer Jægeren!
                 Hr. Foged! töv!
 Saa er jeg altsaa Herre her paa Borgen!
 
-<nonum><center><i>Wolf.</i></center></nonum>
+<pb n="235" facs="240.jpg"/><nonum><center><i>Wolf.</i></center></nonum>
 Det er I! ja! Jeg önsker Jer til Lykke!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
@@ -6402,7 +6440,7 @@ At möde Blod og dyb Elendighed! —
 <nonum><center><i>Adelbert.</i></center></nonum>
 Jeg har et Löfte giort til Himlens Frue,
 Og offrer Himlen denne skiönne Borg! —
-<nonum><center><small>(han strækker sine Arme mod Mariabilledel)</small></center></nonum>
+<nonum><center><small>(han strækker sine Arme mod Mariabilledet)</small></center></nonum>
 Modtag min Gave, hellige Gudsmoder!
 Et Kloster for Dit eget, fromme Kiön!
 Har jeg en Lön forskyldt, foruden Livet,
@@ -6414,7 +6452,7 @@ Og större Lön, end Du kan give, fundet! —
 Adela er min Brud paa Weissenfels! —
 <nonum><center><small>(Almindelig Forbauselse.)</small></center></nonum>
 
-<nonum><center><i>Adela.</i></center></nonum>
+<pb n="236" facs="241.jpg"/><nonum><center><i>Adela.</i></center></nonum>
 <nonum><center><small>(kaster sig for Adelberts Födder og omfavner hans Knæ).</small></center></nonum>
 Min Adelbert! —
 
@@ -6430,7 +6468,7 @@ Og bryd igiennem Dagens Lys med Funklen!
 Han var mig tro!
 
 <nonum><center><i>Adelbert.</i></center></nonum>
-(trykker hende med Henrykkelse i sine Arme.)
+<nonum><center><small>(trykker hende med Henrykkelse i sine Arme.)</small></center></nonum>
             Du tvivlede, Adela?
 
 <nonum><center><i>Adela.</i></center></nonum>
@@ -6445,7 +6483,7 @@ Hvad var mig Livet uden Adelbert? —
 
 <nonum><center><i>Adelbert.</i></center></nonum>
 See, Kunigunde! denne er en Qvinde!
-Jeg er en Mand! Men hvad er Du, o Grumme!
+<pb n="237" facs="242.jpg"/>Jeg er en Mand! Men hvad er Du, o Grumme!
 Gud være naadig dig, og sig forbarme! —
 — Som jeg har sagt, saa staaer jeg ved mit Ord!
 I denne Borg, som stræber mod det Höie
@@ -6474,7 +6512,7 @@ Hvor kunde Du miskiende mig iaftes?
 <nonum><center><i>Wolf.</i></center></nonum>
 Jeg takker Gud, at Du est brav endnu!
 
-<nonum><center><i>Adelbert.</i></center></nonum>
+<pb n="238" facs="243.jpg"/><nonum><center><i>Adelbert.</i></center></nonum>
 <nonum><center><small>(omfavner Adela).</small></center></nonum>
 Og saa, min elskte Mö! til Greifenstein!
 Alt venter Marquard Os i Borgegaarden,
@@ -6483,7 +6521,7 @@ At bære Dig med Iil til Herreborg! —
 Kom, gamle Wolf! her maa Du ikke blive!
 Du hiælpe skalst at före Bruden hiem! —
 <nonum><center><small>(Han iler bort med Adela i höire, Wolf i venstre Arm. Kunigunde stirrer efter ham med Forbittrelse.)</small></center></nonum>
-</prose>
+</poetry>
 </body>
 </text>
 

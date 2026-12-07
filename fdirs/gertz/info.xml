@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gertz" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Martin Clarentius</firstname>
+    <lastname>Gertz</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1844-12-14</date>
+      <place>Svendborg</place>
+    </born>
+    <dead>
+      <date>1929-04-20</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede kilder dokumenterer filologisk og litterær oversættervirksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <wikidata>Q5757274</wikidata>
+    <biografisk-leksikon-lex-dk>M.Cl._Gertz</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>GMClGertz</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Livsdata: https://biografiskleksikon.lex.dk/M.Cl._Gertz; arbejdsspecifik oversætteridentifikation: https://danskforfatterleksikon.dk/1850bib/GMClGertz.htm dokumenterer Prometheus i Ude og Hjemme, nr.150, s.460–464, med den trykte signatur M.C.Gertz. -->
+</person>

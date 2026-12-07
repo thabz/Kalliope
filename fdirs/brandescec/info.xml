@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="brandescec" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Edvard</firstname>
+    <lastname>Brandes</lastname>
+    <fullname>Carl Edvard Cohen Brandes</fullname>
+    <pseudonym>Karl Borel</pseudonym>
+    <pseudonym>Marcolfus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1847-10-21</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1931-12-20</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Edvard_Brandes</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Edvard_Brandes -->
+  <!-- Pseudonymer: https://prize.litteraturpriser.dk/aut/BEdvardBrandes.htm; Karl Borel desuden i brevvekslingen, bind V, s. 108: https://www.ronlev.dk/bibliotek/3485.pdf#page=163 -->
+</person>
