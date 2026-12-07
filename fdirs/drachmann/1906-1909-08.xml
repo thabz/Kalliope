@@ -34,13 +34,14 @@
   <errata status="none"/>
   <proofreadings>
     <proofreading model="gpt-6.2-sol" datetime="2026-11-24T15:38:30.953Z"/>
-    <proofreading model="gpt-6.1-sol" datetime="2026-12-07T22:04:46.779Z"/>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-07T22:15:12.184Z"/>
   </proofreadings>
 </workhead>
 <workbody>
 
 <!-- Dedikationsbladet mellem romertitel og side 7 er transskriberet i workhead/notes; det indgår ikke som brødtekst eller som syntetisk sidenummer 6. -->
-<text id="drachmann2026120701" ignore-tests="pagebreak-count,comma-missing-space,smaa,space-before-comma-with-markup,space-before-exclamation,space-before-question">
+<!-- Kildeverificeret: underDansen, efterAquadukter og harFamilie samt de trykte dubletter ikke ikke, den den, kan kan og er er. Facs. 068, 118, 121, 122, 131, 162 og 199. -->
+<text id="drachmann2026120701" ignore-tests="pagebreak-count,comma-missing-space,smaa,space-before-comma-with-markup,space-before-exclamation,space-before-question,internal-uppercase,repeated-adjacent-word">
 <head>
   <title>Med den brede Pensel</title>
   <subtitle>Kunstner-Roman</subtitle>
@@ -1681,7 +1682,7 @@ og
 <pb n="183" facs="187.jpg"/>  Det var det!
   Jeg kan altsaa desværre ikke begynde min Skrivelse saaledes som der staar i Brev- og Formularbogen: „De spørger mig, højstærede Frk. N. N. om“ … osv. Thi De har ikke spurgt mig om noget. (De kan nok mærke, at jeg har gaaet og <i>ventet</i> paa et Brev). Til Gengæld vil jeg spørge Dem, hvorledes De befinder Dem? Højst overflødigt. Thi min ærede Hr. Søn — som synes at være bleven en meget om sig værende ung Mand — fik opspurgt Deres Adresse hos Portneren i Konsulens Hus. Det fremgik, at De nu befinder Dem med Husets Damer i Venedig — og er man dér i April Maaned, og har man ikke netop Snue, saa er man i det svømmende Paradis! (En fortærsket Vending, men jeg har dem ikke bedre paa Paletten for Øjeblikket).
   Hvorledes har Giardini publici det? Der maa være henrivende — en Duft af Violer, af Oleander, af Oranger, og ingen Støv! Her støver den tørre Østenvind, afvekslende med Haglbyger, som græder Istaarer saa store som Sveskestene. Naa, De kender det! Her er ogsaa Udstilling. Den kender De heldigvis ikke. Men tilbage til Venedig.
-  Jeg er naturligvis for dannet en Mand til at tale om Gondoler. Man lader sig vugge i dem, naar man er i Venedig, og man glemmer dem aldrig siden; — men nedskriver man dem, saa er det akkurat som om man læste i Bådeker eller hørte paa Lieder ohne Worte — og jeg hader Mendelsohn — undtagen i Sommernatsdrømmen.
+  Jeg er naturligvis for dannet en Mand til at tale om Gondoler. Man lader sig vugge i dem, naar man er i Venedig, og man glemmer dem aldrig siden; — men nedskriver man dem, saa er det akkurat som om man læste i Bädeker eller hørte paa Lieder ohne Worte — og jeg hader Mendelsohn — undtagen i Sommernatsdrømmen.
   Apropos! naar De tager en Gondol, saa skal De ikke lade Fyren trække Dem frem og tilbage igennem den store Kanal, imedens han aflirer Dem sin Ramse. De skal ind i Sidekanalerne. Dér er Venedig! De skal f. Eks. sige: Til Palazzo Sanudo Vanaxel! (Jeg tror, det hedder saadan). En herlig gammel Kasse! med en lille Sten-Fundamenta udenfor en skyggefuld Have, hvor Skyggerne spøger som et Æventyr! Der er en Portal …. Kys paa Fingren! … aldeles Indgangen til Tusind og en Nat — arabisk Gotik — ubeskriveligt!
   Dér laa jeg den meste Del af en Maaneskinsnat i min Plaid og drømte, at jeg var en Søvngænger og aldrig vaagnede mere. Mærkeligt, at man ikke bliver moden til Daarekisten en saadan Nat. Men Snue fik jeg da.
   Dog, jeg glemmer, at Deres Damer naturligvis ikke lader Dem tage ud alene — og allermindst om Natten. Det maa lige godt være strengt at skulle rejse med Damer, havde jeg nær sagt. Men se nu er jeg en Tølper, som altid. Hvad Ret har jeg til at minde Dem om Deres afhængige Stilling? Den bliver De vist mindet tidt nok om.
@@ -2279,7 +2280,8 @@ Aber wer fest auf dem Sinne beharrt, der bildet die Welt sich.
 </front>
 </text>
 
-<text id="drachmann2026112491" aliases="drachmann2026112492,drachmann2026112493,drachmann2026112494,drachmann2026112495,drachmann2026112497,drachmann2026112498,drachmann2026112499,drachmann20261124100,drachmann20261124101,drachmann20261124102,drachmann20261124103,drachmann20261124105">
+<!-- Kildeverificerede trykte dubletter: hvor hvor (facs. 247) og at at (facs. 266). -->
+<text id="drachmann2026112491" aliases="drachmann2026112492,drachmann2026112493,drachmann2026112494,drachmann2026112495,drachmann2026112497,drachmann2026112498,drachmann2026112499,drachmann20261124100,drachmann20261124101,drachmann20261124102,drachmann20261124103,drachmann20261124105" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Fest-Spil</title>
   <subtitle>I Hundredaaret efter de store Landbo-Reformer og Stavnsbaandets Løsning</subtitle>
@@ -6371,7 +6373,8 @@ Fortsætte Banen, det kan vi! men hvem kan en anden begynde?
 </body>
 </text>
 
-<text id="drachmann20261124122" ignore-tests="comma-period" aliases="drachmann20261124123,drachmann20261124124,drachmann20261124135,drachmann20261124136,drachmann20261124125,drachmann20261124126,drachmann20261124127,drachmann20261124128,drachmann20261124129,drachmann20261124130,drachmann20261124131,drachmann20261124132">
+<!-- Kildeverificeret gentagen interjektion: Fy fy! (facs. 347). -->
+<text id="drachmann20261124122" ignore-tests="comma-period,repeated-adjacent-word" aliases="drachmann20261124123,drachmann20261124124,drachmann20261124135,drachmann20261124136,drachmann20261124125,drachmann20261124126,drachmann20261124127,drachmann20261124128,drachmann20261124129,drachmann20261124130,drachmann20261124131,drachmann20261124132">
 <head>
   <title>Esther</title>
   <dates><performed>1889-08-31</performed></dates>
@@ -9610,7 +9613,8 @@ med evig Elskov tvende Hjerters Navne!
 </front>
 </text>
 
-<text id="drachmann20261124145" aliases="drachmann20261124154,drachmann20261124147,drachmann20261124148,drachmann20261124149,drachmann20261124150,drachmann20261124151,drachmann20261124152,drachmann20261124153">
+<!-- Kildeverificeret trykt kan kan i Masrurs lallende replik (facs. 416). -->
+<text id="drachmann20261124145" aliases="drachmann20261124154,drachmann20261124147,drachmann20261124148,drachmann20261124149,drachmann20261124150,drachmann20261124151,drachmann20261124152,drachmann20261124153" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Tusind og en Nat</title>
   <subtitle>Et dramatisk Digt i fem Akter</subtitle>
