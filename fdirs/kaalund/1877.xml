@@ -8,7 +8,13 @@
     <note type="credits" editorial="true">Bidrag fra Henrik Nielsen.</note>
   </notes>
   <pictures>
-    <picture src="1877-p1.jpg">Forsiden til <i>En Eftervaar</i> (1877).</picture>
+    <picture src="1877-p1.jpg">
+      C. F. Aagaard: Billedtitelblad til <i>En Eftervaar</i> (1877).
+      <!-- Gyldendalske Boghandels Forlags annonce i Nordisk Boghandlertidende, 12. årgang, 1877/78, s. 154: »Med et Titelbillede af C. Aagaard.« https://www.digitale-sammlungen.de/en/view/bsb11367054?page=164. Annoncen er kontrolleret visuelt. -->
+      <!-- Carl Frederik Aagaard (1833–1895) er dokumenteret som C.F. Aagaard hos https://kunstforeningen.ktdk.dk/personer/c-f-aagaard. Intet sikkert match i Kalliopes poets.jsonl.gz; Christen Aagaard er en anden person. Billedets fysiske mål, originalforlæggets teknik, samling og identifikatorer er ikke dokumenteret. -->
+      <!-- Eksisterende billedfil bevaret uændret. Historisk tryk fra 1877; kunstneren døde i 1895. Digitaliseringens fotograf og særskilte licens er ikke dokumenteret. -->
+      <!-- metadata checked: 2026-12-07 -->
+    </picture>
     <picture src="1877-p2.jpg">Titelbladet lyder ,,En Eftervaar. // Digte / af / H. V. Kaalund. // Kjøbenhavn. / Gyldendalske Boghandels Forlag (F. Hegel &amp; Søn). / Trykt hos Nielsen &amp; Lydiche. / 1877.''</picture>
   </pictures>
   <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122125532805763" facsimile="115308071178_color" facsimile-pages-num="160" facsimile-pages-offset="8">H.V. Kaalund: <i>En Eftervaar</i>, Gyldendalske Boghandels Forlag, Kbh., 1877.</source>
@@ -2432,7 +2438,7 @@ og meer end tyve Aar!
   <title>Et Vinterbillede</title>
   <subtitle>(Text til et Træsnit, tegnet af H. Friis.)</subtitle>
   <firstline>Jeg synes, som før jeg det Gjærde har sét</firstline>
-  <!-- TODO: Find træsnittet efter Hans Friis' tegning. Har forsøgt 18/6 2018, men uden held.-->
+  <!-- TODO: Find træsnittet efter Hans Friis' tegning. Har forsøgt 18/6 2018, men uden held. Kandidaten »Sjællandsk Vinterlandskab« i Ude og Hjemme, 1883, s. 243, viser et sneklædt hus og er ikke identificeret som digtets forlæg: https://archive.org/details/ude-og-hjemme-aarg-6/page/n254/mode/1up. Visuelt kontrolleret 2026-12-07. -->
   <source pages="126-130"/>
   <quality>korrektur1</quality>
 </head>
