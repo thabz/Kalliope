@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="david" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>C.N.</firstname>
+    <lastname>David</lastname>
+    <fullname>Christian Georg Nathan David</fullname>
+    <pseudonym>Y. Z.</pseudonym>
+    <pseudonym>Nathandavid</pseudonym>
+    <pseudonym>Nathan-David</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1793-01-16</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1874-06-18</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-08" reason="DBL1 og Dansk Forfatterleksikon dokumenterer digte og kritik, men ingen sikker placering i katalogets litteraturperioder."/>
+  <identifiers>
+    <wikidata>Q5617589</wikidata>
+    <gravsted-dk>cndavid</gravsted-dk>
+    <biografisk-leksikon-lex-dk>C.N._David</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>DCNDavid</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

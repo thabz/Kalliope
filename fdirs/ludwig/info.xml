@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ludwig" country="de" lang="de" type="poet">
+  <!-- Livsdata: Salmonsens konversationsleksikon, 2. udgave; se bio.xml. -->
+  <name>
+    <lastname>Ludwig I</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1786-08-25</date>
+      <place>Strasbourg</place>
+    </born>
+    <dead>
+      <date>1868-02-29</date>
+      <place>Nizza</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-08" reason="Salmonsens biografi dokumenterer ikke en sikker tilknytning til katalogets tyske litteraturperioder."/>
+  <identifiers>
+    <wikipedia-de>Ludwig I. (Bayern)</wikipedia-de>
+  </identifiers>
+</person>
