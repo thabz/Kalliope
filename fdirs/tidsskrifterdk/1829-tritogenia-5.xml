@@ -1,15 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Hele bindet er inventeret. Der er ingen selvstændige digte; prosa og dens indlagte vers er udeladt efter importens afgrænsning. -->
 <kalliopework id="1829-tritogenia-5" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1828-1830-tritogenia">
 <workhead>
   <title>Tritogenia</title>
+  <subtitle>Et Maanedsskrift, udgivet som Fortsættelse af Minerva</subtitle>
   <breadcrumbtitle>Bind 5 (1829)</breadcrumbtitle>
   <year>1829</year>
-  <source href="https://archive.org/details/tritogenia-bind-5">
+  <pictures>
+    <picture src="1829-tritogenia-5-p1.jpg" type="titlepage" primary="true">
+      <transcription>Tritogenia. // Et Maanedsskrift, / udgivet / som Fortsættelse af Minerva, / ved / Prof. K. L. Rahbek, / Etatsraad og Ridder af Dannebrog. // Parturiunt montes. / Hor. ep. ad Pis. // Femte Bind. // Kiøbenhavn. / Paa Hofboghandler Beekens Forlag, / trykt i Johan Peter Mandras Bogtrykkeri.</transcription>
+    </picture>
+  </pictures>
+  <source href="https://archive.org/details/tritogenia-bind-5" facsimile="1829-tritogenia-5" facsimile-pages-num="244" facsimile-pages-offset="8">
     <title>Tritogenia. Et Maanedsskrift, udgivet som Fortsættelse af Minerva</title>
-    <editor id="rahbek">K. L. Rahbek</editor>
+    <editor id="rahbek">Prof. K. L. Rahbek</editor>
     <volume>5</volume>
+    <place>Kiøbenhavn</place>
+    <publisher>Hofboghandler Beeken</publisher>
+    <printer>Johan Peter Mandra</printer>
     <year>1829</year>
   </source>
+  <errata status="none"/>
 </workhead>
 <workbody/>
 </kalliopework>

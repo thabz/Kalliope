@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rumohr" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Theodor</firstname>
+    <lastname>Rumohr</lastname>
+    <fullname>Theodor Vilhelm Kjerstrup Rumohr</fullname>
+    <pseudonym>P. P.</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1807-08-02</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1884-10-15</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-08" reason="DBL1 og Dansk Forfatterleksikon dokumenterer digte og historiske romaner, men ingen sikker placering i katalogets litteraturperioder."/>
+  <identifiers>
+    <wikidata>Q323725</wikidata>
+    <biografisk-leksikon-lex-dk>Th._Rumohr</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>RTheodorKjerstrupRumohr</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

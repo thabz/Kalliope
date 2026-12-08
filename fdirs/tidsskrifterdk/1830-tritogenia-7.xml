@@ -1,16 +1,1826 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1830-tritogenia-7" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1828-1830-tritogenia">
+<kalliopework id="1830-tritogenia-7" author="tidsskrifterdk" status="complete" type="periodical" parent="1828-1830-tritogenia">
 <workhead>
   <title>Tritogenia</title>
+  <subtitle>Et Maanedsskrift, udgivet som Fortsættelse af Minerva</subtitle>
   <breadcrumbtitle>Bind 7 (1830)</breadcrumbtitle>
   <year>1830</year>
-  <source href="https://archive.org/details/tritogenia-bind-7">
+  <pictures>
+    <picture src="1830-tritogenia-7-p1.jpg" type="titlepage" primary="true">
+      <transcription>Tritogenia. // Et Maanedsskrift, / udgivet / som Fortsættelse af Minerva, / ved / Prof. K. L. Rahbek, / Etatsraad og Ridder af Dannebrog; / sluttet af F. Thaarup, Etatsraad. // Han til sin Birkner gik, i Lysets Hiem, / Giv, Danmarks Genius! os slige Mænd tilbage, / Naar du oprinde seer de gyldne Dage, / Da vi paaskiønne og fortiene dem! / (Af K. L. Rahbek sagt over Joh. Boye.) // Syvende og sidste Bind. // Kjøbenhavn. / Paa Hofboghandler Beekens Forlag. / Trykt hos B. Schlesinger.</transcription>
+    </picture>
+  </pictures>
+  <source href="https://archive.org/details/tritogenia-bind-7" facsimile="1830-tritogenia-7" facsimile-pages-num="215" facsimile-pages-offset="6">
     <title>Tritogenia. Et Maanedsskrift, udgivet som Fortsættelse af Minerva</title>
-    <editor id="rahbek">K. L. Rahbek</editor>
+    <editor id="rahbek">Prof. K. L. Rahbek</editor>
     <editor>F. Thaarup</editor>
     <volume>7</volume>
+    <place>Kjøbenhavn</place>
+    <publisher>Hofboghandler Beeken</publisher>
+    <printer>B. Schlesinger</printer>
     <year>1830</year>
   </source>
+  <errata status="none"/>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-08T10:05:14.410396+00:00"/>
+  </proofreadings>
 </workhead>
-<workbody/>
+<workbody>
+<text id="oehlenschlaeger2026120804" author="oehlenschlaeger">
+<head>
+  <title>Prolog</title>
+  <subtitle>(Fremsagt af Hr. Cetti ved hans Aftenunderholdning.)</subtitle>
+  <firstline>Som Barn alt ædle Danske her mig saae</firstline>
+  <source pages="23-24" facsimile-pages="29-30"/>
+  <keywords>rosing,thaarup</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Som Barn alt ædle Danske her mig saae,
+Med Hielm og Spyd i korten Pandsertroie;
+Ved Baaren, hvor den gamle Kæmpe laa,
+Som <w>Hasting</w> lukked’ jeg Stærkodders Øie.
+
+To sieldne Mænd mit Hierte glemmer ei:
+Thi <w>Kuntzen</w> lærte mig Eratos Toner,
+Og <w>Rosing</w> viste mig til Templet Vei;
+Nu hvile Begge bag Cypressens Kroner.
+
+Af sydlig-nordiske Natur, min Aand
+I Phantasiens Land saa gierne leged’,
+Hvor Synerne sig, ved Apollos Haand,
+Imellem Syd og Nord saa let bevæged’.
+
+<pb n="24" facs="029.jpg"/>En Italiener kun jeg følte mig,
+Naar Figaro, Juan mig Faklen tændte.
+Men nordisk følte dette Hierte sig
+Hos Thaarup, naar min Siæl for Grethe brændte.
+
+I saae min Vaar — fandt mangt et Blomster smukt,
+Her fandt jeg mangen Ven og huld Veninde!
+O maatte dog min Manddoms sene Frugt
+Til Nydelser I ogsaa værdig finde.
+
+Som Blomst og Frugt, i Vaaren og i Høst,
+Til Solen trænger, til en kraftig Sommer,
+Saa trænger Kunstneren til Bifaldsrøst.
+Af Smagens og af Skiønheds ædle Dommer!
+
+<right>Oehlenschläger.</right>
+</poetry>
+</body>
+</text>
+
+<text id="rahbek2026120808" author="rahbek">
+<head>
+  <title>Claus Frees Hornemann</title>
+  <firstline>Herlovia! græd ved din Nestors Grav</firstline>
+  <source pages="24" facsimile-pages="30"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Herlovia! græd ved din Nestors Grav!
+Ham satte <w>Fader Berndth</w> os Yngre til Exempel<footnote>See Erindringernes første Deel S. 118.</footnote>,
+At vandre Værdets Vei til Ærens Tempel.
+Held, hvo sig troligst Mønster tog deraf!
+
+<right>K. R.</right>
+</poetry>
+</body>
+</text>
+
+<text id="jessen2026120801" author="jessen">
+<head>
+  <title>Ved den ærværdige Oldings, Prof. Johannes Boyes Grav, d. 8 Febr. 1830</title>
+  <firstline>Den Vise efter Kundskab higer</firstline>
+  <dates><event>1830-02-08</event></dates>
+  <source pages="25-26" facsimile-pages="31-32"/>
+  <keywords>boyej</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den Vise efter Kundskab higer,
+Og efter større Lys at see;
+Men Ak! — som Aandens Kræfter stiger,
+Opløses jordisk Legeme;
+Thi — Veien til Guds Viisdoms Hal
+Gaaer gjennem Dødens mørke Dal.
+
+O! medens vi med Veemod sænke
+Vor tabte Ven i Jorden ned,
+Hans Aand seer til sin brudte Lænke,
+Sin Jordeham, med salig Fred;
+Til Sines Taarer seer han ned
+Med Engles rene Kjærlighed.
+
+Saa knæler han for Viisdoms Altar,
+Og rækker mod de Elskte Arm,
+Da blandes med hans Jubelpsalter
+En Bøn for dem, saa from, saa varm.
+„Din Viisdoms, og Din Godheds Røst
+„I deres Hjerter gyde Trøst!“
+
+En Naades Straale, fra Guds Throne,
+Din nye Engels Aand har rørt,
+<pb n="26" facs="031.jpg"/>Og hans Lovsange frydfuldt tone;
+Thi han har Godheds Stemme hørt:
+„<w>Kom, Viisdoms fromme Dyrker, kom!</w>
+„<w>Tilbed mig i min Helligdom!</w>“
+
+<right>J. M. Jessen.</right>
+</poetry>
+</body>
+</text>
+
+<text id="sagen2026120803" author="sagen">
+<head>
+  <title>Afskedssang til Stadsphysikus Dr. L. Monrad i Bergen</title>
+  <subtitle>(ved hans Embedsfratrædelse).</subtitle>
+  <firstline>Hvor sødt i Skyggerne at hvile</firstline>
+  <source pages="26-28" facsimile-pages="32-34"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor sødt i Skyggerne at hvile
+  I Lunden, selv man plantet har;
+See Aftenrødens Purpur smile
+  Blandt gyldne Frugter, som den bar;
+Og høre Mindets Bølger rinde
+  Smaasnakkende om Livets Vaar,
+Mens i den dunkle Lund derinde
+  Erkiendtlighed sin Harpe slaaer.
+Til saadan Aften kun indleded’
+  En velanvendt og mødig Dag,
+En saadan Aften sig bereded’
+  En Hædersmand i dette Lag.
+Som Yngling til Hygæas Fane
+  Han svor, og teede sig som Mand,
+Thi staaer ved Maalet af sin Bane
+  Han hæderkront som Veteran.
+<pb n="27" facs="032.jpg"/>Hvor tunge dunkle er de Veie,
+  Hygæas Søn betræde maa
+Til Smertens taarevædte Leie,
+  Hvor blege Angst og Sorger staae?
+Men da, at byde Døden vige,
+  Fremtrylle Liv og Lyst igien,
+O skiønne Kald fast uden Lige,
+  Og det var Dit, vor gamle Ven!
+I denne Kreds slaaer mangt et Hierte,
+  Du drog til Dig fra nære Grav,
+Din Ømhed lindred’ mangen Smerte,
+  Fast som Din Æskulapistav;
+O før man denne Stav hensætter,
+  Tillad os paa vor Samlivsvei
+Før man Cypressen om den fletter;
+  At pryde den med Glemmigei.
+Ja Tak, o Ædling! du modtage
+  Fra Hytten, som fra Høiloftssal,
+I tvende Snese Aar og Dage
+  Du røgted’ tro Dit tunge Kald.
+Uegennyttig, ufortrøden,
+  Taus, klog, og sindig var Din Færd,
+Som Mand og Faer Du deelte Nøden,
+  O Hiertet giør dog Kunsten Værd!
+End længe her blandt os Du vandre
+  Med Dit det jævne Sind og Hu,
+<pb n="28" facs="033.jpg"/>Hygæas Skaal, Du rakte Andre,
+  Som hidtil selv undvære Du!
+Modtag den ægte Borgerkrone
+  Fra Frelstes Haand, hvor hæderlig!
+Og som en venlig Harpetone
+  Vort Hiertes Tak ledsage Dig.
+
+<right>Sagen.</right>
+</poetry>
+</body>
+</text>
+
+<text id="hoeghguldbergf2026120802" author="hoeghguldbergf">
+<head>
+  <title>I Krandsen paa Gielstrups Kiste</title>
+  <firstline>Kraftfuld, som en Eeg fra Fortids Dage</firstline>
+  <source pages="28-29" facsimile-pages="34-35"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Kraftfuld, som en Eeg fra Fortids Dage,
+  Livlig, som den unge Blomst i Vaar,
+  Nød, tilfreds med dig tildeelte Kaar,
+Du din Banes Aften uden Klage;
+  Stormen knækker Egen, Blomsten døer,
+Graven over Kiæmpen selv sig lukker,
+  Og snart Rosen sine Blade strøer,
+Hvor ved Kiæmpens Urne Vennen sukker.
+Men den Eviggode glemmer ikke
+  Vennen af sin herlige Natur!
+  Glad og fri, som Fuglen løst af Buur,
+Vandrer hisset <w>du</w> med Ynglings Blikke.
+  Nu! saa leve skal i Venners Barm
+Mindet om <w>dit</w> siældne Værd herneden,
+<pb n="29" facs="034.jpg"/>  Som <w>du</w> her var vor i Fryd og Harm,
+Er <w>du</w> vor igiennem Evigheden!
+
+<right>F. Høegh-Guldberg.</right>
+</poetry>
+</body>
+</text>
+
+<!-- Trykt fâr med circumflex på s. 129, facs136; direkte PDF-forstørrelse er genkontrolleret af to reviewere. -->
+<text id="hedegaardjc2026120801" author="hedegaardjc" ignore-tests="single-circumflex-a-in-text">
+<head>
+  <title>Euluf og den skjønne Dialara</title>
+  <subtitle>
+    <line>Et Eventyr, efter <span lang="de">Tausend und ein Tag.</span></line>
+    <line>Ved</line>
+    <line>Johan Christian Hedegaard,</line>
+    <line>Etatsraad.</line>
+  </subtitle>
+  <firstline>I Damas boesat var en Mand, hvis Navn</firstline>
+  <source pages="114-174" facsimile-pages="122-182"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Damas boesat var en Mand, hvis Navn
+<w>Abdallah</w> var; ved heldigt Handelskab
+Som han i alle Verdens Hjørner drev
+Han havde samlet sig saa store Summer,
+At han blandt Rige, var den Rigeste,
+Men Penge gjør ej altid lykkelig:
+Hvormeget Lykken endog til os smiler
+<w><span lang="de">Ein Haken</span></w>, siger Tydsken, <span lang="de">ist dabey.</span> —
+Saaledes han sig uden Afkom saae;
+Alt gjorde han, hvad Mennesker kan gjøre:
+Han rigelige Gaver deelte ud
+Til Byens Fattige, og deres Bønner
+At Himlen dog en Søn ham vilde skjænke
+Til Allah steeg; og mange Hospitaler
+Og Kirker, Klostere han stiftede.
+Dog Alt forgjæves! — Sidste Glimt af Haab
+Ham svandt, da paa sin Rejse der til Staden
+En Læge kom, der for sin dybe Lærdom
+<pb n="115" facs="122.jpg"/>Var vidt og bredt bekjendt. Abdallah ham
+Til prægtigt Gjæstebud indbyde lod.
+
+<nonum><center><w>Abdallah.</w></center></nonum>
+  Min Herre! O tillad, at jeg til Dem mig vender,
+Udi en Sag, som tungt paa Hjertet ligger mig.
+Hvad hjælper vel, at jeg er mægtig, fornem rig?
+Jeg, uden Arving, dog ej nogen Glæde kjender.
+Tal! tør jeg haabe?
+
+<nonum><center><w>Lægen.</w></center></nonum>
+  Børn er en Himlens Gave;
+Hvad Allah har bestemt, staaer fast og rokkes ej
+Dog gives stundom her for os paa Livets Vej
+De Lægemidler, som os ikke bør at vrage.
+
+<nonum><center><w>Abdallah.</w></center></nonum>
+  Jeg Eders Cuur mig underkaste vil.
+
+<nonum><center><w>Lægen.</w></center></nonum>
+  See til
+I kan faae kjøbt en smækker rask Slavinde,
+(I ved Jer Rigdom let en slig kan finde)
+Hvis skjønne Ansigt, klogtige Forstand,
+Hvis Blidhed, Fromhed, vække kan
+Hos Eder Appetit til Kjærlighed;
+<pb n="116" facs="123.jpg"/>Saa bør I ogsaa skye al Harm, Fortræd.
+Thi Eders Sjælero ej styrres maa;
+Med ægte gammel Viin, som Jer kan qvæge,
+Og kraftig Føde, Legemet I spæge
+Og da — maaskee — Jeg Held tør Eder spaae.
+
+<nonum><center>* * *</center></nonum>
+
+  <w>Abdallah</w> fulgte denne Recept;
+Slavinden kjøbtes, Sønnen avlet blev.
+Og for højtideligen ret at holde
+Hans Fødsel, lod han sine Venner møde.
+Hos en Restaurateur, hvor kongeligen
+De drak og aad’; Ved Pauker og Trompeter
+Forkyndtes Dagens Festlighed og Glæde
+Selv Byens Fattigskoler glemtes ikke,
+Hver Dreng en Trøje fik og hver en Pige
+Man klædt i fineste Tirstelle saae,
+Og over Bordet, hvor med Oxekjød
+Og Peberrod hver Gjæst opvartet blev,
+Man tømte Barnets Skaal i gammelt Øl.
+Saaledes alt i hine Dage var
+Det Skik at glæde sig til Ting, om hvilke
+Man vidste ej om de var Glæden værd. —
+Den unge <w>Euluf</w> vorde, frodigt op,
+Og end som Yngling var et Vidunder:
+<pb n="117" facs="124.jpg"/>Ej nok, at han forstod Ebræisk, Græsk,
+Latin, Arabisk, ja Caldæisk med,
+Og Alkoranen, Medicin, Physik,
+Astronomie, Moral og Plantelæren
+Musik, Tactik og Bueskytterie
+Etcetera; Nej! det, som Mere var
+Han var saa djævels stærk i Gymnastiken,
+At han, som Hjorten kunde springe, og
+Som Anden svømme over Gade Kjæret
+Med Æsler han forstod at voltigere
+Med Bajonetter saa han kunde fægte,
+At ingen Tyr med Hornet bedre puffer. —
+Hvor var <w>Abdallah</w> ikke stolt ved slig
+En Søn! Han fra hans Side aldrig veeg.
+Dog Døden meldte sig, og faderløs
+Vor <w>Euluf</w> stod. Som ene Arving til
+De store Midler, snart han glemte hver
+Formaning, ham den fromme Fader gav
+Hans hidtil havde Bolig blev for snever
+Et stort Pallais, rundt om besat med Søjler
+Han maatte have; og for hasteligen
+At see det knejse, Architecten loves,
+Vel ej Digter, men i Honorar
+Af Species de Tyvetusinde,
+Hvis Herren om et Aar kan flytte ind. —
+Hvad virke Penge ej? Det færdigt blev.
+<pb n="118" facs="125.jpg"/>Ej mægter ret min Pensel at beskrive
+Den Pragt, den Ødselhed, som fandtes her;
+Hver Trappe, Vindue var af Mahogni
+Paa Gulvene laae indianske Tepper
+Hver Dør, hver Vandspand var forgyldet Bronze,
+Hver Kjøkkenskee af ægte Perlemor
+Og tretten Schweizere holdt Vagt i Porten
+Enhver Plafond var malet af en Mester,
+Som fra Italien man havde hentet.
+Her saae man, hvor Diana Sløret kaster
+Ej ændsende Acteon; Jupiter
+Og Mars og Juno, ja hele Skare
+Af de velbaarne Guder og Gudinder
+Som Marmorbyster, saae man i hvert Hjørne;
+Saa kjøbte han sig og de skjønneste
+Slavinder, som han kunde overkomme.
+Han aabent Taffel holdt for sine Venner
+Og Taffel-Glæden krydrede Musik.
+Saaledes drev han det i nogle Aar;
+Omsider mærker han, hvad hidtil ham
+Utroeligt var: at Rigdom kan faae Ende,
+Pallais, Slavinder, Alt han sælge maa
+Og reent til Spot for sine Fjender staae.
+Til sine fordums Svirebrødre han
+Nu tyede: “Forlad mig ej! Betænk
+“Hvormeget jeg opofrede for Eder
+<pb n="119" facs="126.jpg"/>“Betænk hvor I hos mig har gjæstereret
+“O lad Medlidenhed hos Eder vækkes.”
+Men ach! han prækde for døve Øren
+En sagde: “Hvor det mig til Hjertet gaaer
+At see dig lide Nød! Men Himmelen
+Jeg haaber, over Dig sig nok forbarmer;”
+En Anden mælede ej mindste Ord
+Man vendte fløjtende Herr Euluf Ryggen. —
+Nu han beslutter, Damas at forlade;
+Thi alt for tungt det falder ham at see
+Paa disse Vidner til fortjente Uheld,
+Paa disse utaknemmelige Skurke. —
+Til <w>Keraiters</w> Land han vandrede,
+Og kom til <w>Garacorum</w>, da behersket
+Af <w>Cabul-Can</w>; Af hvad ham levnet var
+Han lod sig sye moderne Klæder og
+Spadserede om Dagen op og ned
+Paa Gaderne, og tog i Øjesyn
+De Kuriositeter, som der fandtes.
+Nu traf sig just, at Krig erklæret blev;
+Da tvende Konger, som var pligtige
+At yde aarlig Skat til <w>Cabul-Can</w>
+Faldt, som Oprørere, i Landet ind.
+Mod dem vor Euluf, som for Alt var blottet,
+Tog Tjeneste, og under Striden han
+Udmærkede sig højligen, saa at
+<pb n="120" facs="127.jpg"/>Armeens Officierer og Gemene
+Ja selv den Kongelige Prinds <w>Mirgchan</w>
+Beundrede hans Tapperhed og Mod
+Rebellerne til Lydighed blev tvungen.
+Og Euluf steg i højest Gunst hos Prindsen.
+
+  Ej længe efter hensov <w>Cabul-Can</w>
+<w>Mirgchan</w> Tronen nu besteeg, og <w>Euluf</w>
+Erklæret blev til første Favorit. —
+“Man seer dog tydeligt,” saa tænkte han,
+Da slig Forandring med ham foregik,
+“At alt hvad Godt og Ondt, der hændes os
+“Sit Udspring har fra Himmelens Beslutning.
+“Da jeg i Damas levede i Suus
+“Og Duus og kjendte ingen Sorg, blot Glæde
+“Jeg troede, Sligt aldrig Ende tog.
+“Da jeg i fattig, usel Tilstand kom
+“Til <w>Caracorum</w>, var der ej Formodning
+“Jeg skulde blive, hvad jeg blevet er.
+“Ja Alt hvad Godt og Ondt der hændes os
+“Sit Udspring har fra Himmelens Beslutning.”
+
+<nonum><center>* * *</center></nonum>
+
+  En Dag han slentrer om paa Byens Torve,
+Ham møder en Matrone, hyllet til
+<pb n="121" facs="128.jpg"/>Hun var med indianske Slør og Baand,
+I Haanden førte hun en Stav og som
+Tilslørede Slavinder hende fulgte.
+Ha! det er Mad for Mons, saa sagde han,
+Og spurgte om hun Slavehandel drev?
+Ved Svaret Ja, han hver afslørede
+Og een af dem saa skjøn ham synes, at
+Han strax paa hende vilde gjøre Bud.
+
+<nonum><center><w>Matronen.</w></center></nonum>
+  Nej! gode Herre, I for fornem er
+For dette Gods; I er det Bedre værd.
+Jeg hjemme har langt skjønnere Slavinder.
+      Fra Grækenland og Ethiopien
+      Fra China og Armenien,
+      Fra Tydskland og Arabien,
+      Fra Polen og Italien,
+      Fra Moskau, London og Jonien
+      Fra Frankerige og Slavonien;
+Jeg haaber, I det Samme og vil finde.
+Følg med mig did, hvor jeg skal Eder føre,
+Og da I selv, et ønsket Valg kan gjøre.
+
+<nonum><center>* * *</center></nonum>
+
+  Til en Moskee de kom, Matronen bad,
+Ham blive der, da strax til ham tilbage
+<pb n="122" facs="129.jpg"/>Hun vilde komme; Hele tvende Timer
+Han ventede og utaalmodig blev.
+Omsider kom hun med en Tjener, som
+Paa Armen bar en Byldt; Deri et Slør
+Som og en Fruentimmerdragt var lagt.
+“Jeg er” — saa talde hun — “en fornem Dame;
+“Ej sømmer sig, en fremmed Mandsperson
+“At bringe til mit Huus; Desaarsag maa
+“I Eder denne Qvindedragt iføre
+“Hvis ellers I har Lyst med mig at gaae.”
+Saa gjorde han, og see! de kom nu til
+Et Huus, — nej intet Huus! — et stort Palais!
+De vandrede igjennem et Gemak,
+Hvis Gulv var Jaspis; Dernæst fandt de sig
+At staae udi en Sal; Et Bækken af
+Det blankeste Porphyr i Midten stod,
+Og deri pladskede Kanarifugle,
+Rundt om saaes Bure af det pure Guld
+Og fra dem lød en liflig Fuglesang.
+Nu traadte frem en yndig Dame, som
+Med venligt Smiil for Euluf nejede,
+Ham trykkede i Haanden, bød ham Sæde,
+Og med et Silkeklæde, gneed hans Pande,
+Ja kurreserede ham saa, at han
+Besluttede, at kjøbe denne Pige;
+<pb n="123" facs="130.jpg"/>Men snart en Anden sig fremstillede
+Hvis blonde Haar paa blotte Skulder flagred,
+End skjønnere hun var; Hun kyssede
+Hans Haand, og vilde i en gylden Vase
+Hans Fødder vadske; Han det ikke tillod
+Men kasted’ sig forelsket, ned for hendes.
+“Hun bli’r mit Ønskes Maal,” han sagde, da
+Han Øje fik paa tvende andre Damer,
+Enhver en medicæisk Venus var.
+De fulgte alle med et Fruentimmer,
+Der var saa skjøn, saa kostbart klædt, at Ord
+Det ej udtrykke kan; Vor Euluf stod
+I den Formening, at han Maanen saae,
+Omringet af de blanke klare Stjerner.
+Ham Skinnet var for stærkt; Han faldt i Afmagt.
+Enhver Slavinde ilede til Hjelp;
+<span lang="fr">Eau de Cologne</span>, Pebermyntevand
+Og Kampherdraaber bragte ham igjen
+Paafode, og den Nymphe, som især
+Ham havde paaført denne Daanelse
+Sig venligen ved hans Side satte
+Og af et Bæger, rigt med Ædelstene
+Besat, hun bød, ham Drikke til sig tage,
+Men ej han mægtede et Ord at mæle,
+<pb n="124" facs="131.jpg"/>Og sukkende, han stirrede mod Jorden,
+Hun spurgte ham, hvi han var saa forvirret?
+Om deres Selskab ej var til Behag?
+Omsider han med afbrudt Stemme sagde:
+“Hvorledes kan man vel med Rolighed
+“Beskue Eders sjeldne, store Skjønhed?
+“Og ikke vorde lidet korumperet? —
+“Kom,” svarde hun “lad os til Taflet gaae.”
+Hun Eulufs Haand nu tog og førte ham
+Hen til et Gallabord og da de havde
+Sig gottet ved de lækkre Retter, vadsked
+Man Hænderne i ægte Drey-madeva
+Og gned dem ind med Rosenolie;
+Dernæst de gik hen til et Kabinet,
+Hvor midt paa Gulvet saaes et Marmorbækken,
+Hvis kolde Vand holdt Cyperviner frisk.
+Den de og nød, til hver blev exalteret. —
+I denne Tilstand de tilbagevendte
+Til Salen; Nogle Damer nu begyndte
+At dandse, andre lifligt Harpen slog;
+Men Intet kunde veje op imod
+Den himmelske og søde Harmonie
+Som fra den første Dames Strenge lød.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Du Kjerlighedens Dronning! O dit Skue
+Har hos mig tændt en saadan heftig Lue
+<pb n="125" facs="132.jpg"/>At næsten jeg har mistet min Forstand.
+Tillad at jeg for Dine Fødder knæler;
+Tilgiv at jeg nu ikke længer dvæler
+Før jeg Dig kysser baade Mund og Haand.
+
+<nonum><center>* * *</center></nonum>
+
+  Slig Dristighed hun tog heel ilde op
+Med Harmelse hun til ham puffede.
+
+<nonum><center><w>Damen.</w></center></nonum>
+  Forvovne! hvo Du est, Du burde vide,
+Jeg er af fornem Æt; at Du ej maa
+Beskedenhedens Grændser overstige,
+Og ikke i slig Stilling for mig staae.
+At haabe mindste Gunst, forgjeves er,
+Ja viid for sidste Gang Du her mig seer.
+
+<nonum><center>* * *</center></nonum>
+
+  Alt var hun fløjten; Ham det pirrede
+I Hovedet, at hun fornærmet var.
+End mere ærgerlig han blev, da han
+Matronen saae, som havde ført ham did.
+
+<nonum><center><w>Matronen.</w></center></nonum>
+  Hvad har Du gjort i Ubetænksomhed!
+Passjoner Dig beherske. — Vel jeg veed
+At jeg har sagt: jeg Slavehandel driver,
+<pb n="126" facs="133.jpg"/>Men Sligt var Opspind. — Tydeligt det bliver
+Naar Stedets Pragt Du i Betragtning ta’r
+Og den Beværtning, man Dig givet har.
+Viid: Damen, som Du har fornærmet
+Fra Tronens høje Trin ej langt er fjernet;
+Viid: Premier-Ministeren hun kalder
+Sin Fader. — —
+
+<nonum><center>* * *</center></nonum>
+
+  Slig Tidende forstærkede hans Elskov
+Men og han næsten var fortvivlet, ved
+At tænke paa, hvorledes han sig havde
+Gebærdet, da den Elskte atter kom
+I anden Dragt og med et andet Følge.
+“Jeg læse kan i Eders Ansigtstræk,”
+Saa talde hun, “I Eders Fejl fortryder.
+“Dog min Tilgivelse I har, hvis I
+“Herefter meer beskeden viser Eder
+“Og Eders Navn og Stand mig aabenbarer” —
+Hvor blev han glad ved Haabet om Forsoning!
+“Mit Navn er <w>Euluf</w> og hos Fyrsten er
+“Jeg Favorit.” Nu Damen gjentog, “hvor
+“Er jeg ej lykkelig, hos mig at see
+“Den højtberømte Mand, som længe alt
+“Jeg ønskede at kjende af Person, —
+<pb n="127" facs="134.jpg"/>Da man saae Aftenstjernen tindre, og
+Da Salen oplyst bleven var ved Fakler
+Og Taffelet stod dækket, spurgte Damen,
+“Om Kong Mirgchan havde ved sit Hof
+“Slavinder, som i Skjønhed Prisen bar?
+“Vist nok!” lød Svaret” og især Ghulendam
+“Han elsker højere end nogen Anden
+“O hvilken Taille! hvilke Diamant-Øjne!
+“O hvilken hvid aronderet Arm!
+“O hvilken Fod, der ikke gaaer, men svæver
+“Ad Jorden hen! O hvilket fyldigt Bryst!
+“Ja hvis jeg ikke, ædle, søde, Frue
+“Den Ære havde nu at kjende Eder,
+“Jeg turde sige, hun den Skjønneste
+“Blandt Jordens Skjønne er” Slig Smiger ej
+Mishagede <w>Dilara</w>, (Damens Navn
+Og <w>Boyruc’s</w> Datter,) Han til Samarcande
+Som er beliggende i Tartariet,
+Var rejst, for at lykønske <w>Usbec-Chan</w>
+Til sin erholdte Kongeværdighed. —
+Ved Spisebordet mangt et venligt Blik
+Hun sendte ham; Ved hendes bløde Haandtryk
+Ham en elektrisk Straale gjennemfarer
+Han føler, at af alle gode Ting
+Er Intet bedre end gjensidig Elskov.
+Da Taffelet var endt, han stod fortabt,
+<pb n="128" facs="135.jpg"/>Thi Pligt ham bød at skilles fra den Elskte.
+“O at jeg maatte i et Seculum
+“Hos Dig forblive! Aarene blev Timer;
+“Tillad mig, atter, et Besøg i Morgen.”
+Saa han, og Damen nikkede et Ja
+Og gav ham, som en Souvenir, en Pung
+Hun selv med Guld og Sølv baldyret havde
+Og med Juveler Pungen fandtes fyldt. —
+Til Slottet neppe <w>Euluf</w> kommet var
+Tilbage, før han træt af Dagens Vandring,
+Sig kastede paa bløde Leje ned:
+Men ej den mindste Søvn han kunde nyde,
+<w>Dilaras</w> Billed’ svævede ham alt
+For stærkt for Øjet; Neppe gryer det
+Ad Dag, før han forføjer sig til Kongen.
+
+<nonum><center><w>Kongen.</w></center></nonum>
+  Siig Euluf, hvad er skeet,
+At jeg i Gaar Dig ikke haver seet?
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Ej Majestæten vilde undre sig,
+Hvis I blot vidste, hvad der hændtes mig:
+Et Fruentimmer, skjøn som Solens Glands,
+Jeg saae; <w>Dilara</w> hun sig kalder,
+Jeg tabte baade Sind og Sands
+<pb n="129" facs="136.jpg"/>Sligt Syn kuns sjeldent forefalder,
+Ej <w>Many</w>, vor berømte Maler,
+Hvis Penselstrøg til Hjertet taler,
+Skizzere kunde hendes Kontrafej
+Nej! Nej! — —
+
+<nonum><center><w>Kongen.</w></center></nonum>
+  Jeg ej Din Tale nu begriber,
+Men naar Du hen til hende Dig begiver,
+Jeg følger med. — —
+
+<nonum><center>* * *</center></nonum>
+
+  Forbandet! tænkte <w>Euluf</w>, thi han saae,
+I Aanden, at sligt fornemt Compagnie
+Just ikke vilde blive ham til Baade,
+Og at det kunde have slemme Følger.
+“Hvorledes skal jeg gribe Sagen an?”
+Saa tal’de <w>Euluf</w> “under hvilket Navn,
+“Skal jeg da Eder hen til hende føre?”
+“Jeg vil,” lød Kongens Svar, “forklæde mig
+I Slavedragt: Din Tjener jeg agere
+“Og stiller mig hen i en lønlig Krog
+“Og der jeg hende fâr i Øjesyn.
+— Nu <w>Euluf</w> taug og turde ikke mukke,
+Thi Kongerne de lide ikke Spas. —
+Da Nattens Slør var udbredt over Jorden,
+<pb n="130" facs="137.jpg"/>De til Moskeen ginge hen, hvor de
+Matronen fandt, som <w>Euluf</w> skulde hente.
+Fortredelig hun blev, da hun saae Slaven,
+Og bød, han skulde hjem forføje sig.
+<w>Mirgchan</w> ærgrede sig højligen
+Ved denne Vægring.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Tillad mig, Slaven hos mig at beholde,
+Stor Moerskab han <w>Dilara</w> vil forvolde:
+Han er beleven, og at synge han forstaaer,
+Og i at rime ham vist ingen overgaaer.
+
+<nonum><center>* * *</center></nonum>
+
+  Slig Tale virkede; Nu alle trende
+De ginge, <w>Euluf</w> klædt i Qvinde-Dragt
+<w>Mirgchan</w> som en Slave; Da i Salen
+De traadte ind, <w>Dilara</w> spurgte, hvi
+Han Slaven bragte med? “En munter Fyr
+Han er,” lød Svaret. Og <w>Dilara</w> ham
+Nu bød at vise sig beskeden, ej
+At drive næsviis Spas med hendes Nympher,
+Thi ellers en Tøraf han kunde vente. —
+En Gøglers Rolle Kongen spillede,
+Dog uden just at overdrive den. —
+“<w>Caltapan</w>,” sagde Euluf, “Fra i Dag
+<pb n="131" facs="138.jpg"/>“Jeg længer’ ej Din Herre er, Du tjener
+“Hos denne Dame.” Kongen lod, som han
+Var vel tilfreds med Byttet, lovede,
+Med Glæde, at opfylde Slavpligt.
+“Jeg vil af Dig modtage denne Gave;”
+<w>Dilara</w> sagde, “men hos Dig han blive!
+“Han skal og blot med Dig belage mig
+“Thi Velanstændigheden man ej maa sætte
+“Tilside; vogte sig for Folkets Domme.
+“For alle, især for Damer, Pligt det er.” —
+Vor Qvassislave maatte varte op
+Ved Taffelet og bag ved Stolen staae;
+Her gjorde han saamange Løjer, at
+<w>Dilara</w> bød ham sætte sig ved Bordet.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Jeg aldrig før slig Frihed ham tillod;
+Men da den ædle Frue er saa god,
+Og vil forglemme Stand og Rang,
+Saa kan Du vel for denne Gang,
+Hvad hun befaler skydigst efterkomme.
+
+<nonum><center>* * *</center></nonum>
+
+  Nu Kongen mellem <w>Euluf</w> og <w>Dilara</w>
+Tog Sæde; og hun rakte hiin et Bæger,
+Og bød ham tømme det paa hendes Sundhed;
+<pb n="132" facs="139.jpg"/>Besked han gjorde; Og nu Touren kom
+Til Euluf: “Tøm en Skaal for hende, som
+Saa højligen paa Hjertet ligger Dig,
+“For hende, ved hvis Yndest Du Dig fryder
+<w>Ghulenda</w> mener jeg, vor Konges Frille.”
+<w>Dilara</w> saae; men <w>Euluf</w> rød og bleg
+Nu blev og skjælvede paa hvert et Lem.
+“Nej Himlen for slig Daarskab mig bevare!
+“Hvor torde jeg formaste mig, at tænke
+“Paa hende som af Kongen yndet er,
+“O min Ærbødighed er alt for stor!”
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Gjør Jer ej mere hellig end I er,
+Jeg hører jo, at hun er Eder kjer,
+Ja! troer I da, jeg ikke veed,
+At mellem Eder er gjensidig Kjerlighed?
+
+<nonum><center>* * *</center></nonum>
+
+  “Forstaae mig,” sagde Euluf, som let kunde
+Beregne, at dog Sagen vilde tage
+En skiden Ende, “for slig Spøg; Jeg sværger,
+“Imelem os Forbindelse ej er. —
+Ved hans Bestyrtelse, <w>Dilara</w> brast
+I Latter. <w>Euluf</w>! see dog ej saa suurt
+“Og heller Eders Hændelser fortæl!
+<pb n="133" facs="140.jpg"/>“<w>Caltapan</w>! siig Din Herre, at han dog
+“Sig meer fortroelig mod mig vise bør.”
+
+<nonum><center><w>Kongen.</w></center></nonum>
+  Jer Herskerinde bør I lydig være!
+De Kjerligheds Intriguer, hvormed I
+Forstod troskyldig Konge at besnære,
+At høre, vente vi.”
+
+<nonum><center><w>(Til Dilara.)</w></center></nonum>
+  Jeg selv, Madam — Jeg haaber I mig troer —
+Nysgjerrig er, Historien at vide;
+Da Herren, stedse har mig ved sin Side,
+Jeg troede, at vide hvad der boer
+Udi hans Hjerte, men her var han saa tavs
+Og hemmelig, — —
+
+<nonum><center>* * *</center></nonum>
+
+  Vor <w>Euluf</w> her nu plat forvirret blev,
+Han vidste hverken ud, ej heller ind.
+<w>Dilaras</w> Spøg han mærkede, at Kongen
+For Alvor tog, og Jalousie, han vidste,
+Heel farlig er naar først den vækket bli’r.
+Dog, Kongens Kinder blussede af Vine
+<w>Caltapan’s</w> Rolle glemte han at spille.
+“Prindsesse,” sagde han, “man Eders Stemme
+<pb n="134" facs="141.jpg"/>“Lovpriser højt, syng mig en Aria!” —
+<w>Dilara</w> vredes ej, men Luthen bringes,
+Og hendes Spil og Sang fortryller Kongen;
+Han glemmer Slaven, tilstaaer, hendes Skjønhed
+Langt overgaaer Beskrivelsen, og ej
+Han ændser meer de Vink, som <w>Euluf</w> giver.
+“Ja det er Sandhed, <w>Muscli</w>, min første
+“Og bedste Sanger hamler ikke op
+“Mod Dig, Guddommelige!” — Af slig Tale
+Hun gjorde den højstrimelige Slutning,
+At det var Kongen som hos hende sad.
+Og skyndsomst hun fra Taffelet sprang op,
+Og skjulede sit Ansigt med et Slør.
+“Vi ere om en Hals,” saa hvisked hun
+Til sine Tærner, “Han er ingen Slave.”
+“Madame”, lød Kongens Ord, “De tage Plads,
+“Jeg ved mig ikke havde sat, men selv
+“De Dem nedlod at give slig Befaling
+“Jeg er en Træl, min Pligt det er at lystre
+“Og mig det bør at varte Dernem op. —
+<w>Dilara</w> brast i Graad og knælende
+Hun Kongen bad om Naade, bad han vilde
+Tilgive, hun af Svaghed havde fejlet.
+Han hende Haanden gav til Pant paa Naade
+Og gik, da hun ham havde sagt sit Navn —
+<w>Dilara’s</w> Skjemt blev <w>Euluf’s</w> Banesaar,
+<pb n="135" facs="142.jpg"/>Thi Kongen var af de Gemytter, som
+Naar man først pirrer deres Jalousie
+Ej kjende Maadehold, ej undersøge
+Den rette Sammenhæng; Det var ham klart
+<w>Ghulenda</w> elsket var af <w>Euluf</w>, begge
+De spilled under Dække; Hvor der gaaer
+Af Branden Røg, — saa tænkte han — er Ild
+Og Følgen var, at <w>Euluf</w> næste Morgen
+Blev landsforviist. — —
+
+<nonum><center>* * *</center></nonum>
+
+  Han sin Uskyldighed ej søgte at
+Documentere, skjønt sligt havde været
+Ham saare let; Til <w>Samarcande</w> han
+Nu drog og ikke denne Sorg han lagde
+Paa Hjertet, thi han hyldede Principet:
+At hvad os hændes, forud er bestemt,
+At Intet, Intet deri Hindring gjør.
+Her levede han da i Fryd og Gammen,
+Til sidste Skilling for ham var fortæret,
+Nu han ved en Moskee sig stillede
+Og her af Præsterne han overhøres
+I sin Religion, og han bestaaer
+Sig nu, at man ham dagligen
+Gir tvende Brød og tvende Krukker Vand. —
+<pb n="136" facs="143.jpg"/>Engang sig hændte at en fornem Kjøbmand
+Kom til Moskeen for at holde Bøn,
+Og da han <w>Euluf</w> saae, forlangte han
+at vide hvo han var, hvorfra han kom. —
+“Min Herre! Damas er min Fødebye
+“Og fornem er den Slægt, jeg stammer fra;
+“Til Samarcande da jeg vilde rejse,
+“Af Røvere jeg overfaldet blev;
+“Som dræbte mine Folk og plyndrede mig.” —
+<w>Muzaffer</w> (som vor Kjøbmand kaldte sig)
+Ham forestilte: Sorg og Glæde plejer
+Gaae Haand i Haand, og bød ham til sit Huus
+At følge med; Der, muligen han kunde
+Sin Lykke gjøre; og han fulgte med.
+En prægtig Bolig her han forefandt,
+Og Hvælvingen, der bugnede af Varer
+Og mange Slaver, og god Levemaade.
+<w>Muzaffer</w>, fulgt af en Person ved Navn
+<w>Danischemend</w> kom atter næste Dag
+Hen til Moskeen og den Sidste saa
+Nu talde: “<w>Muzaffer</w> ønsker, I
+“Vil ved Udførelsen af lagte Plan
+“Ham række hjelpsom Haand, Det Eder Selv
+“O Fremmede! til Fordeel blive kan.
+“Alt har han Eder sagt, at Sønner <w>Taher</w>,
+“Hans Eneste, er af Naturen hidsig. —
+<pb n="137" facs="144.jpg"/>“Viid: denne Søn for nyligen har ægtet
+“En Datter af en meget fornem Mand,
+“Og dette Ægtepar for nyeligen
+“Uenigt blev, og under Kiv og Strid
+“Det ene Ord det andet tog, saa at
+“Han hende har forskudt. Nu angrer ham
+“Slig Udaad, thi han hende dog har kjer
+“I Hjertet og hans første Ønske er
+“Med hende atter at forene sig.
+“Men Lovens Bogstav er ham herimod.
+“Dens syttende Artikel lyder saa:
+“<w>Hvis nogen Mand sig skiller ved sin Huustroe</w>
+“<w>Da Gjenforening ej maa finde Sted</w>
+“<w>Før først en Anden hende ægtet har</w>
+“<w>Og atter sig fra hende ladet skille.</w>
+“Hvis I <w>Muzaffer</w> nu den Tjeneste
+“Vil vise, den Forskudte strax at ægte,
+“Og naar een Nat I sovet har hos hende
+“Den næste Morgen strax ved Solens Opgang
+“Forskyde hende, da I vente kan
+“Halvhundrede Zechiner til Belønning.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Jeg hertil villig er, desuden han
+Jo min Velgjører er.
+<pb n="138" facs="145.jpg"/><nonum><center><w>Danischemend.</w></center></nonum>
+O hver en Mand
+Her gjerne i Jer Sted vist vilde være,
+Thi jeg besværger ved min Troe og Ære,
+En større Skjønhed kan man ikke finde
+End <w>Tahers</w> blide, fromme Gemalinde;
+Lig Himlens Bue hendes Øjnebryn
+Sig hvælver, og som Skyens klare Lyn
+Er hendes Øjekast, og hendes Mund
+Er rød som Rosen, blød og rund
+Og hendes Farve hvid som Sneen er — —
+Nu kan I sagtens vide, at man her
+I <w>Samarcande</w> kunde støde paa
+De Tusinde, der gjerne saae
+Man dette Hverv dem vilde give;
+Men da det Hele dulgt skal blive,
+Og Du est Fremmed, træffer Valget Dig. —
+En <w>Nayb</w><footnote>Lieutenanten hos Kadi.</footnote> I seer i mig,
+Og altsaa veed I, at jeg Fuldmagt har
+At gjøre Eder til et Ægtepar.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Min Appetit forstaaer I godt at vække,
+Jeg øjeblikligen min Haand vil hende række.
+<pb n="139" facs="146.jpg"/><nonum><center><w>Danischemend.</w></center></nonum>
+Vel! det skal skee; men viid, ved Morgengry
+(Thi Sagen taaler ikke mindste Ry)
+Fra hende Du Dig skille lade maa;
+Og naar belovet Sum Du faaet haver,
+Fra Staden strax Du Afskeed tager,
+Til Rejsen Alt for Dig beredt skal staae.
+
+<nonum><center>* * *</center></nonum>
+
+  Sieur <w>Euluf</w> med et Haandtryk nu besvoer
+At være villig til, paa slige Vilkaar
+At spille Vice-Ægtemandens Rolle.
+<w>Muzaffer</w> samlede nu <w>Taher</w> med
+Det hele Slægtskab, og i deres Paasyn
+Fuldbyrdes Ægteskabet mellem <w>Euluf</w>
+Og den forskudte Gemalinde, som
+Var hyllet ind i lange, tætte Slør;
+Thi <w>Euluf</w> hende ikke maatte skue
+Og ingen Lampe Nattens Mulm oplyse. —
+Nu bragte man dem hen til et Gemak
+Hvor de i Mørket maatte rave, og
+Med Hænderne opdage Sengens Plads.
+Den Ene faldt nu i den Andens Favn.
+Men Damen — det hver Moersjæl let begriber —
+Var underlig tilmode: Ved sin Side
+<pb n="140" facs="147.jpg"/>En Karl at have, hun ej havde seet,
+Var dog en egen Sag; saa og hun vidste
+Man ikke plejede til sligt et Brug
+At vælge af de Allerbedste; <w>Euluf</w>
+Ej heller ganske <span lang="fr">à son aise</span> var;
+Hans Higen efter hende at beskue
+Var stegen højt ved hendes Skjønheds Roes.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Madam! hvor lykkelig jeg end mig bør skattere
+Ved denne Nat, som man nu her vil unde mig,
+Saa føler jeg mig dog ulykkelig,
+Thi maa mig ikke højligen krepere,
+At ej min Glæde tør fuldstændig blive!
+O hvilket mon vel største Smerte give,
+Hvad enten Dig at eje, uden dog
+At see Din Skjønhed, eller og
+At skue Dem, men uden Dig at eje? —
+Og saa den korte Tid os blev forundt. — —
+
+<nonum><center>* * *</center></nonum>
+
+  Hvor blev han ej forbavset ved at høre
+“Hvo Du end est, som hviler ved min Side,
+“Siig frem Dit Navn; Din Stemme kjender jeg.” —
+Ej heller hendes var ham ubekjendt.
+<pb n="141" facs="148.jpg"/><nonum><center><w>Euluf.</w></center></nonum>
+  Du er dog aldrig <w>Boyrucs</w> skjønne Datter
+<w>Dilara</w>! — —
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Ha, min <w>Euluf</w>! det er Dig!
+Ja! jeg <w>Dilara</w> er; jeg er det som
+Beværtede <w>Mirgchan</w> og som ved
+Utidigt Spøg fremskyndede Dit Fald;
+Da Du hos Kongen mistænkt blev. — Du mig
+Bør som Din største Fiende betragte.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  O Nej! Du Ædle, Du har ingen Brøde;
+Hvad os er hændet, var Himlens Villie,
+Var os beskikket; Himlen lad os takke,
+At atter her, jeg træffer Dig, men siig:
+Hvorledes er Du bleven <w>Tahers</w> Huustroe?
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Du veed, min Fader, som Ambassadeur,
+Til <w>Samarcande</w> draget var, hvor han
+Blev indlogeret hos <w>Muzaffer</w>, som
+Var en iblandt hans gamle Ungdoms Venner.
+De eenedes om dette Ægteskab,
+Og Følgen blev, at da min Fader kom
+Tilbage, maatte jeg strax rejse hid,
+<pb n="142" facs="149.jpg"/>Og ægte <w>Taher</w> mod min Villie,
+Thi ej ulydig jeg mig vilde vise
+Imod min Fader, skjøndt jeg Himlen kan
+Til Vidne kræve, at kuns ene Du
+Mit Hjerte ejede; — Hvor ofte har
+Jeg ej begrædt Dit Tab, Din haarde Skjebne!
+Hvormangen Længsels Taare har ej flydt!
+Og <w>Taher</w> har ved sin Brutalitet<footnote>Jeg benytter mig af dette fremmede Ord, da jeg ej i en Hast veed at anbringe noget bedre.</footnote>
+End mere vækket Kjerlighedens Lue
+Til Dig udi mit Bryst. Dog — selsomt nok! —
+At Haabet aldrig mig forlod, og nu
+Og nu min <w>Euluf</w>! har jeg Dig!
+
+<nonum><center><w>Euluf.</w></center></nonum>
+          Prindsesse,
+Gjentog han nu, af idel Glæde svimmel,
+Hvor Himlens Veje ere underlige!
+<w>Dilara</w> er da min Trolovede!
+Jeg Himlens, Jordens største Glæde nyder.
+O! hvis <w>Abdallahs</w> Søn Du har begrædt,
+Da deel og nu den Fryd, som til mig strømmer;
+Ved min Landflygtighed jeg blevet er
+Den lykkeligste Mand paa hele Kloden. —
+
+<nonum><center>* * *</center></nonum>
+
+<pb n="143" facs="150.jpg"/>  Vort Par nu svømmede i Salighed,
+Da der med haarde Slag paa Døren bankes:
+“Nu Hulla,” raaber man, “hvis I behager,
+“Da kan I gjerne Sengen strax forlade,
+“Thi Solens Straaler alt beskinner Bjerget.” —
+At see sig vækket op fra glade Drømme
+Er tungt; men mere tungt det falder, naar
+Man rives bort fra elsket Piges Favn.
+<w>Muzaffers</w> Slave var den Bankende,
+Men intet Svar han modtog af vor <w>Euluf</w>.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Man atter fra hinanden os vil skille;
+Med Utaalmodighed man tællet har
+Hvert Timeslag, og Faderen og Sønnen
+Nu sukke efter Eders Gjenforening;
+Og neppe jeg igjen Dig fundet har,
+Før Baandet atter skjæres over; thi
+Dig at forskyde tvang man mig at love.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Og er Du da tilsinds at holde Løftet?
+Viid: i min Magt det stod at gjøre det
+Ugyldigt; viid: Du ej forpligtet er
+At holde, hvad i Ubesindighed
+Du lovet har; Og skulde ej <w>Dilara</w>
+Vel være værd en Meeneed? O min <w>Euluf</w>!
+<pb n="144" facs="151.jpg"/>Ej mindste Gnist af Kjerlighed Du nærer
+Til mig, hvis Du af Æresfølelse,
+Der er saa ganske uden Grund, vil handle
+Imod Fornuftens, mod Elskovs Bud.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Men hvis jeg Løftet bryder, troer Du da
+At jeg, som blottet for Patroner, Penge,
+Den mægtige <w>Muzaffer</w> trodse tør?
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Du tør! foragt hans Trudsler, og forkast
+Hans Tilbud! thi Dig Loven Medhold giver.
+Enhver Bestræbelse, os at adskille,
+Du ved Standhaftighed gjør frugtesløs.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Velan Madam! — Min Eed var ubesindig!
+Og min Beslutning fattet er, jeg Eder
+Ej vil forskyde; jeg <w>Muzaffer</w> og
+Den hele Verden dristig byder Trods.
+
+<nonum><center>* * *</center></nonum>
+
+  Saaledes dennem Natten hastigt gled,
+Men da for <w>Taher</w> saare lang den syntes,
+Saa bankede han utaalmodig, og
+Med Harme sagde han: “Forbandet seen
+<pb n="145" facs="152.jpg"/>“Du est, o <w>Hulla</w>! kom dog frem, for at
+“Modtage Summen, som Dig er bestemt.” —
+Nu <w>Euluf</w> Døren aabnede, og <w>Taher</w>
+Ham ved en græskisk Slave føre lod
+Til Bordet, og derfra hen til en Sal,
+Hvor han forsamlet fandt <w>Muzaffer</w> og
+<w>Danischemend</w> og <w>Taher</w>; De hverandre
+Nu hilsede med dybe Reverens,
+Sig satte ved et velserveret Taffel,
+Hvor, iblandt Andet, saaes en Bedesuppe<footnote>Asche rischtey guipa.</footnote>, —
+Da Taffelet var endt, <w>Danischemend</w>
+Lod tælle Guld-Zechinerne til <w>Euluf</w>,
+Alt efter den indgaaede Contract,
+Og rakte ham en rig og herlig Turban:
+“Tag dette, unge Mand! see hvad <w>Muzaffer</w>
+“Dig skjenker for Din viste Villighed;
+“Men nu fra hende Du Dig og maa skille,
+“Og end i Dag Du Byen skal forlade,
+“Og hvis Dig nogen spørger, om Du har
+“Kamelen seet, da skal Du svare Nej.”<footnote>En Østerlandsk Talemaade, som betyder: hold Sagen hemmelig.</footnote> —
+Nu Najben<footnote>Lieutenant hos Kadi.</footnote> i den Tanke stod, vor Hulla
+<pb n="146" facs="153.jpg"/>For slig Velgjerning vilde takke, men
+Forfærdet blev han da han hørte Svaret,
+Og da han saae, han Gaven slængte bort.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+  Jeg troede, at Ret og Billighed
+Og Troe og Love herskede i Landet
+Fra den Tid <w>Usbec Can</w> paa Tronen sidder.
+Men jeg og Kongen ført bag Lyset er.
+Han ikke veed, hvorledes man behandler
+De Fremmede i Residentsen her;
+Da jeg til <w>Samarcande</w> kom, indbydes
+Jeg af en Handelsmand til et <span lang="fr">Dinée</span>,
+Han viser mig stor Gunst og Høflighed,
+Og aabner for mig Lejlighed, at ægte
+Alt efter Landets Skik og gamle Love,
+En værdig Dame, som jeg Troeskab sværger, —
+Og nu man fordrer, at jeg hende skal
+Forskyde. Nej, min Herre! ej I maa
+Anmode mig om slig uværdig Handling;
+Før skal jeg mulden Jord paa Issen strøe<footnote>Naar Østerlænderne ville udtrykke en heftig Smerte, da iføre de sig en Sæk og strøer Jord og Aske paa Hovedet.</footnote>
+Og kaste mig for Fyrstens Fødder, og
+Da vil vi see, hvad naadigst han befaler.
+<pb n="147" facs="154.jpg"/>“<w>Muzaffer</w>!” sagde Najben, “Aldrig kunde
+“I have truffet paa et værre Valg.
+“End ved at vælge slig en Karl til <w>Hulla</w>;
+“Han ej sin Kone vil forskyde, og
+“Man mærker tydeligt, han ikke veed
+“Hvad han skal gribe til; han Jer vil tvinge
+“At punge ud med Meer’, end lovet var.”
+
+<nonum><center><w>Muzaffer.</w></center></nonum>
+Byd ham Et Hundrede Zechiner, hvis
+Han bort fra Staden strax sig pakke vil.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Nej, Nej! min Herre! det forgjæves er
+At Summen I fordobler; hvis I end
+Titusinde Zechiner byde vilde
+Og alle Eders Hvælvings Kostbarheder,
+En hellig Pagt jeg dog vil aldrig bryde.
+
+<nonum><center><w>Danischemend.</w></center></nonum>
+Tag, unge Mand! imod det Guld, Dig bydes
+Og vil Du fare vel, forskyd Din Kone.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Ej Trudsler skrække, hvor os Lov beskytter.
+<pb n="148" facs="155.jpg"/><nonum><center><w>Taher.</w></center></nonum>
+Nu drives det for vidt! vi denne Nidding
+Til Kadi bringe vil, han skal behandles
+Som den, der helligt Løvte svigte vil.
+
+<nonum><center>* * *</center></nonum>
+
+  Nu førtes <w>Euluf</w> hen til Dommeren
+Og Sagens Sammenhæng forklares ham.
+
+<nonum><center><w>Kadi.</w></center></nonum>
+Du her i Staden ubekjendte Yngling,
+Som levede af milde Gaver, siig
+Om Du Forstanden mistet har, da Du
+Tør tænke paa, i tryg Besiddelse
+At blive af en <w>Tahers</w> Gemalinde?
+Vor første Kjøbmands Søn, han skulde taale
+At see en elsket Huustroe, som paa ny
+Han ægte vil, udi en Stympers Favn,
+Hvis ringe Herkomst er hans mindste Brøde?
+Gak i Dig selv; Betænk Du Uret har;
+Ja var Din Byrd end højere end <w>Tahers</w>,
+Saa mægter Du dog ej at underholde
+En slig Familie, og derfor jeg
+Forbyder dette Ægteskab; Lad fare
+Naragtigt Haab, som lod Dig glemme Eden,
+Modtag det gjorte Tilbud, vend tilbage
+<pb n="149" facs="156.jpg"/>Hvorfra Du kom, thi hvis halsstarrig Du
+Dig viser, da i dette Øjeblik
+Af Stokkeprygl Du hundrede modtager.
+
+<nonum><center>* * *</center></nonum>
+
+<w>Abdallah’s</w> Søn end blev urokkelig,
+Og uden Knur og Muk tog sine Prygl. —
+“Det for i Dag er nok,” saa talede Kadi,
+“I Morgen ham Portionen dobbelt gives,
+“Og hvis slig Tractement ham ikke bringer
+“Til Eftertanke, vi paa anden Maade
+“Ham nok skal tæmme; End han denne Nat
+“Tilbringe med sin Huustroe kan; I Morgen
+“Jeg haaber, han et andet Sprog vil tale.
+Sieur <w>Taher</w> bister var og fnøs af Harme,
+Han gjerne havde seet vor <w>Euluf</w> dræbt;
+Dog Ømmes, Smerte, Svie lindret blev
+Ved Tanken, snart igjen at favne hende.
+Nu bød man ham trehundrede Zechiner,
+Hvis <w>Boyrucs</w> Datter han forskyde vilde.
+<w>Dilara</w> imidlertid urolig var;
+Ej vidste hun hvad foregik hos <w>Kadi</w>;
+Og da hun nu saae <w>Taher</w> træde ind,
+Da var hun Afmagt nær og blegnede.
+Ved hendes Skræk opstod hos ham den Tanke,
+At hun bedrøvet var fordi hun vidste
+At Hulla ej fra hende vilde skilles. —
+<pb n="150" facs="157.jpg"/><nonum><center><w>Taher.</w></center></nonum>
+  Madam! hold Maade med Jer Sorg og Klage! —
+Vel sandt, fra Eder han vil ikke skilles, thi
+I er hans Hjerte kjer; men vi
+Skal lade ham saamange Pinsler smage
+At Appetiten snart ham vil forgaae;
+Med Stokkeprygl han alt tracteret er
+Saa Ryggen den er baade sort og blaa,
+Vor Kadi spøger ej, og derfor vær
+Ved frejdigt Mod. — I Morgen kan
+I atter favne mig som Ægtemand.
+Jeg sagtens veed, det Eder maa crepere,
+At denne Betler os saaledes tør genere.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Ja! han er al min Sorg og Prøvelse.
+
+<nonum><center>* * *</center></nonum>
+
+  Nu <w>Taher</w> gik og <w>Euluf</w> lod sig see.
+Og hendes Qval til Glæde blev forvandlet;
+Med udstrakte Arme modtager hun sin Ven.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+  Du Ædle, som af rene Kjerlighed,
+— Saa <w>Taher</w> siger — Stokkeprygl modtager,
+Hvor glæder mig ej Din Standhaftighed;
+<pb n="151" facs="158.jpg"/>Men ak! hvor ængste mig de Pinsler, Plager,
+Hvormed man atter truer Dig!
+
+<nonum><center><w>Euluf.</w></center></nonum>
+          Man mig
+Med ingen Pinsler, eller Plager skrækker;
+Om man mig end paa Pinebænken lægger
+Mit Forsæt, Dig at eje, rokkes ej.
+Og ej jeg viger fra bestemte Vej.
+Ej veed jeg om det Livet gjælder her,
+Men det jeg veed: i Himlen skrevet er:<footnote>Perserne troe, at Alt hvad der skal ske indtil Verdens Ende, findes i Himlen opskrevet paa en lys Tavle, kaldet <w>Louh</w>; Det er skrevet med en Ildpen, <w>Calam-Azes</w>. Skriften selv kaldes <w>Cadar</w>, som betyder Det Uundgaaelige.</footnote>
+Jeg aldrig Dig forlade maa i Nøden,
+At jeg skal følge Dig i selve Døden.
+
+<nonum><center>* * *</center></nonum>
+
+  Da <w>Boyrucks</w> Datterlil nu fik at vide,
+Han ikke sig for Kadi havde udladt
+I mindste Maade, at han havde været
+En Yndling hos de <w>Keraiters</w> Konge,
+Og at den samme Kadi havde sagt,
+At om end <w>Euluf</w> var af ædel Byrd
+<pb n="152" facs="159.jpg"/>Saa kunde han, som ubemidlet dog
+<w>Dilara</w> aldrig komme til at eje,
+Saa kom hun frem med disse Trøstens Ord:
+“Naar Du i Morgen skal for <w>Kadi</w> staae,
+“Da siig, Du est en Søn af <w>Maussand</w>; (han
+“Er Kjøbmand i <w>Cogende</w>, og saa rig,
+“At ingen Ende er paa al hans Rigdom)
+“Siig og, med Dristighed, at Du det Udsagn
+“Med lovbefalede Attester snart
+“Documentere skal. — — — — —
+Ej <w>Euluf</w> i Betænkning tog, at love
+Af denne Løgn sig at betjene, for
+At spaare Ryggen for de flere Prygl.
+Og roeligen for dennem Natten gled. —
+Men neppe Solens første Straaler smil’de,
+Før <w>Kadis</w> Tjenere, af <w>Taher</w> fulgt,
+Paa Døren bankede: “Herud Du <w>Hulla</w>”
+“For Dommeren Du strax skal stilles frem.
+<w>Abdallahs</w> Søn nu sukkede, hans Huustro
+Græd bitterligt “O arme <w>Euluf</w>, Hvad
+“Jeg dog ej koster Dig! “Stands Dine Taarer,”
+Lød Svaret, de igjennembore Hjertet,
+“Vi nære ej Fortvivlelse, men Haab.
+“Thi ingen Fare mig indjager Skræk.” —
+Nu med Betjenterne han fulgte, op
+Muzaffer med sin Søn og fulgte med.
+<pb n="153" facs="160.jpg"/><nonum><center><w>Kadi.</w></center></nonum>
+Hvorledes staaer det sig i Dag med Ryggen?
+Skal Du en Dygtig, o <w>Hulla</w> atter prøve?
+Og har Du ej forandret Dine Tanker?
+Og har Du ikke i Betragtning taget
+At slig en Pjaltekræmmer som Du est,
+Gjenstridig ikke være maa, kan
+Ej blive slig en værdig Kones Mand?
+
+<nonum><center><w>Euluf.</w></center></nonum>
+O høje Herre! <w>Allahs</w> Signelse
+Skal hvile over en saa værdig Dommer!
+Og Himlen lægge Sekler til Dit Liv!<footnote>Østerlandske Komplimenter.</footnote>
+Jeg ej af ringe Fødsel er; thi viid,
+Mit Navn er <w>Rucnedbih</w> og jeg en Søn
+Af <w>Massand</w>, den berømte, store Kjøbmand
+Udi <w>Cogende</w>; <w>Muzaffer</w> ikke kan
+Hvad Rigdom angaaer, mig ved Siden sættes.
+O hvis min gode Fader ikkun vidste
+I hvilken Tilstand jeg befinder mig!
+Han strax saamange Dromedarer sendte
+Belæssede med Guld og Ædelstene,
+At hver en Huustroe her i Samarcande
+Misunde vilde hende, som jeg gav
+<pb n="154" facs="161.jpg"/>Min Haand; Men da man her mig plyndrede
+Og jeg nødtvungen blev, om Brød at betle,
+Saa blev min Skjebne den, som ofte følger
+Med Armod, man mig strax foragtede,
+Og var jeg fattig, var jeg og en Skurk. —
+
+<nonum><center><w>Kadi.</w></center></nonum>
+I er en Søn af denne rige Kjøbmand?
+Og blot ved Uheld sat i denne Tilstand?
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Hvad jeg har talt, den rene Sandhed er.
+
+<nonum><center><w>Kadi.</w></center></nonum>
+Hvi Yngling, har I da ej alt i Gaar
+For Retten sagt, hvad I nu føre frem?
+I havde da jo sparet Eders Ryg?
+
+<nonum><center><w>(Til Muzaffer.)</w></center></nonum>
+Ved dette Udsagn, Sagen er forandret,
+En anden Skikkelse Den faaet har.
+Og man ej efter Loven ham kan tvinge
+Til ved sin Huustroe sig at lade skille.
+
+<nonum><center><w>Taher.</w></center></nonum>
+I vil da fæste Troe til den Bedrager?
+For Stokkeprygl at undgaae; Tid at vinde
+Han digter, at han er en Søn af <w>Massand</w>.
+<pb n="155" facs="162.jpg"/><nonum><center><w>Kadi.</w></center></nonum>
+Hans Udsagn være Opspind eller Sandhed,
+Mig er forbudet, videre at gaae.
+Alt hvad til Eders Fremme jeg kan give
+Er den Forpligtelse paa ham at lægge,
+At han beviser, hvad han her har sagt.
+
+<nonum><center><w>Muzaffer.</w></center></nonum>
+Hermed vi og fornøjet er; Jeg selv
+Vil til <w>Cogende</w> sende en Expresse.
+Jeg kjender <w>Massand</w>, han er meget rig
+Og hvis at Hulla er hans Søn, da kan
+Og tør vi ham Dilara ikke nægte.
+Men til Expressen her tilbagekommer,
+Mig synes passende, at Ægteparret
+Man uden Henstand skiller fra hinanden.
+
+<nonum><center><w>Kadi.</w></center></nonum>
+Nej! Saadant strider imod Loven; Konen
+Hos Manden blive skal; og derfor send
+Kuns til <w>Cogende</w>; Vi om fjorten Dage
+Fornøden Efterretning have kan;
+Hvis <w>Hulla</w> Du, som en Bedrager staaer,
+Du ved den sorte Steen i <w>Mechas</w> Tempel
+Og ved Medinas Lund, der hellig er,
+Jeg sværger, Ja, jeg sværger her hans Død
+
+<nonum><center>* * *</center></nonum>
+
+<pb n="156" facs="163.jpg"/>Et Sendebud nu med fornødent Hverv
+Drog til <w>Cogende</w>: <w>Euluf</w> til sin Huustroe
+Som han beretter Alt hvad foregik
+Hos Kadi.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+Nu Sagen, Elskte, efter Ønske gaaer!
+Coureren neppe til <w>Cogende</w> naaer,
+End mindre kommer her tilbage,
+Før vi, forenede, vil Flugten tage;
+Ved Nattens Mulm, naar Alt mon stille blive,
+Vi til Bacora os begive.
+Af mine Midler kan vi leve der,
+Hvor ingen Frygt og Fare for os er. —
+
+<nonum><center>* * *</center></nonum>
+
+Saaledes aftalt blev, men da man dem
+I Huset nøje observerede
+Og deres Anslag der let strande kunde,
+Saa enedes de, og at søge om
+Forandring af Logis, og hvis <w>Muzaffer</w>
+Det nægtede, at tye til selve Kadi.
+Den Første imod Ønsket satte sig,
+Den Sidste vilde kjende Ønskets Grund.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Min Fader plejede at sige, naar
+Man boer hos sine Fiender, da bør
+<pb n="157" facs="164.jpg"/>Man flytte fra dem snarest muligt, og
+Desaarsag ønsker jeg, som og min Huustroe
+Forandret Opholdssted, indtil Coureren
+Kan fra Cogende være her igjen. —
+
+<nonum><center><w>Taher.</w></center></nonum>
+  Din Løgn er grov; Dilara sukker, græder
+Fordi hun slig en Nidding fik til Mand.
+Den Uforskammede tør sige, hun
+Er kjed og led af mig. —
+
+<nonum><center><w>Euluf.</w></center></nonum>
+          Det har jeg sagt,
+Og end jeg siger det; Hun elsker mig
+Og Eder ønsker hun i Fandens Vold.
+Og hvis hvert Ord er ej den rene Sandhed,
+Da er jeg villig, hende at forskyde.
+
+<nonum><center><w>Taher.</w></center></nonum>
+I hører Dommer! hvad han siger, jeg
+Ved Ordet tager ham. Befal, <w>Dilara</w>
+At komme hid, og hun erklære sig!
+
+<nonum><center>* * *</center></nonum>
+
+Ved <w>Najben</w> nu hun hentet blev, og <w>Kadi</w>
+Nu spørger, om <w>Muzaffers</w> Huus hun vil
+Forlade? og om hendes Kjerlighed
+Til <w>Hulla</w> ogsaa Overvægten har?
+<pb n="158" facs="165.jpg"/><nonum><center><w>Taher.</w></center></nonum>
+Tal Hjertets Sprog, Madam, og end i Dag
+For den Forhadte I skal blive fri.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+Da slig Forsikring man mig giver, jeg
+Vil ikke lægge Skjul paa Hjertets Tanker;
+Men <w>Euluf</w>, <w>Massands</w> Søn jeg ene elsker,
+Og om et nyt Logis henfalder jeg.
+
+<nonum><center><w>Kadi (til Taher).</w></center></nonum>
+Du seer, at <w>Hulla</w> vidste, hvad han sagde!
+
+<nonum><center><w>Taher.</w></center></nonum>
+Forræderske!
+
+<nonum><center><w>Kadi.</w></center></nonum>
+          Jeg dem ej nægte kan
+At vælge Opholdssted, hvorhelst dem lyster.
+
+<nonum><center><w>Taher.</w></center></nonum>
+Skal denne Fremmede da triumphére?
+Og, uden at man veed, om <w>Massands</w> Søn
+Han er, <w>Dilara</w> roligen besidde?
+
+<nonum><center><w>Kadi.</w></center></nonum>
+Nej! — hvis han lyver, Straffen venter ham.
+<pb n="159" facs="166.jpg"/><nonum><center><w>Taher.</w></center></nonum>
+I troer ham saa dum, han ikke vil,
+Hvis Straf han ahner, bort fra Staden flygte
+Før fra <w>Cogende</w> Efterretning kommer?
+Nej! han fra <w>Samarcande</w> bort sig lister,
+Og ej <w>Dilara</w> her tilbagebliver.
+En hemmelig Forbindelse man mærker
+Imellem dem.
+
+<nonum><center><w>Kadi.</w></center></nonum>
+          Maaskee ej Eders Frygt
+Ugrundet er; men hvor de end vil boe
+Jeg med fordoblet Vagt besætter Huset.
+Og ved Spioner man kan stole paa
+Jeg Alt, hvad foregaaer, skal faae at vide.
+
+<nonum><center>* * *</center></nonum>
+
+De Elskende alt samme Dag forlod
+<w>Muzaffers</w> Huus og til et Herberg flytted
+Som var bestemt for Karavaner,
+Og da <w>Dilara</w> ej var uden Penge,
+Saa kjøbte de sig nogle Slaver, og
+Ved Kjerlighedens søde, glade Spil
+Forglemte de, at Vagt for Døren stod;
+At <w>Euluf</w> ikke var en Søn af <w>Massand</w>,
+At Legen snart sig tragisk ende vilde. —
+<pb n="160" facs="167.jpg"/>Snart gik i hele <w>Samarcande</w> Ry
+Om den synderlige Elskovs Handel,
+Selv mangen ærbar Mand og ærbar Qvinde
+Fik Lyst at see det sjeldne Ægtepar,
+Som Kjerligheden havde saa forenet. —
+Blandt andre, sig fremstillede en Mand,
+Anseelig, fornem syntes han at være,
+Og gav sig ud for Kongelig Drabant.
+Han vidste, hvad hos <w>Kadi</w> var passeret
+Og tilbød dem sin Tjeneste med Alt,
+Hvad han formaaede. Han med dem spiste,
+Og for at vise ham Højagtelse,
+<w>Dilara</w> løftede sit Slør, og han
+Som henrykt blev ved hendes store Skjønhed,
+Erklærede for <w>Hulla</w>, at det var
+Ej noget Under, han standhaftig blev
+Ja at Enhver, der ikke var forrykt
+Og gjerne her sig havde ladet prygle. —
+Paa Bordet saae man <w>Bogra</w>, <w>Rischley</w>, <w>Poulab</w>
+<w>Fouschberre</w>, <w>Dombe</w>, <w>Kimisch</w> ja <w>Rosasolis</w>.
+Og da man dyre Retter havde nydt,
+Kom Slaverne med Røgelse og med
+En Luth; <w>Dilara</w> spillede og sang
+Og hver en Tone lød saa himmelsk, at
+<pb n="161" facs="168.jpg"/>Drabanten Forsmag fik paa Hurris’s Glæder.
+Til Slutning sang hun nu en Aria,
+Den hun i <w>Curamcorum</w> havde skrevet,
+Da <w>Euluf</w> i Unaade faldt, og Æmnet
+Var Klage over trofast Elskers Savn.
+Og aldrig hørte <w>Euluf</w> denne Vise,
+Før han og brast i Graad. Drabanten sig
+Forundrede og vilde Grunden vide.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Jeg mig erindrede hine Sorgens Dage,
+Og seer med Bævelse imøde dem,
+Som vente mig.
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+          Fortæl mig Yngling Eders
+Tildragelse! Ej af Nysgjerrighed
+Jeg det forlanger; Eder jeg maaskee,
+Kan hjælpe, og maaskee I ej fortryder
+At I Fortrolighed mig skjænkede.
+Siig hvo I er, og Intet mig fordølg!
+
+<nonum><center><w>Euluf.</w></center></nonum>
+O min Historie er alt for lang,
+Den vilde blive kjedelig at høre.
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+O Nej! fra Først til Sidst I bør fortælle!
+
+<nonum><center>* * *</center></nonum>
+
+<pb n="162" facs="169.jpg"/>Det gjorde <w>Euluf</w>, og bekjendte, at
+“Han ej var <w>Massand’s</w> Søn, at han ved sligt
+Bedragerie, blot vilde sikre sig
+<w>Dilara</w>; men at han dog ikke ganske
+Sin Hensigt havde naaet; at man til
+<w>Cogende</w> havde afsendt en Courer
+Der nu om tvende Dage kunde ventes;
+At Kadi, som ham strængt bevogte lod,
+Bedrageriet da opdage vilde
+Og med en skjændig Død ham straffe, og
+At ikke Den, men blot den Tanke, at
+Han skulde fra <w>Dilara</w> skilles, ham
+Paa Hjertet laae”. — Da nu <w>Drabanten</w> saae
+At ogsaa hun i Taarer svømmede
+Blev han bevæget, og hans Tale lød.
+“I Elskede! troe Eders Kummer mig
+“Til Hjertet gaar! O at jeg Faren dog
+“Fra Eder kunde vende, men desværre
+“Hertil er ej den allermindste Udsigt
+“Vor <w>Kadi</w> er en streng, aarvaagen Dommer,
+“Og uforsonlig vil han blive, naar
+“Bedrageriet han opdager; Alt
+“Hvad jeg kan raade Eder, er at sætte
+“Jer Lid til Gud. Han aabner lukte Døre
+“Og ej Han kjender til Umuligheder.
+“Paakalder ham, og beder Ham om Hjælp
+<pb n="163" facs="170.jpg"/>“Og lader saa ej ganske Modet falde!”
+Saa talde han og tog en kjerlig Afskeed
+
+<nonum><center><w>Dilara.</w></center></nonum>
+Man kan dog ikke nægte, her i Verden
+Der gives mange synderlige Folk. —
+De komme og tilbyde Tjeneste
+Og naar de see man er bedrøvet, da
+De nøde os, vor Sorg at aabenbare.
+Og love Lindring! Naar de længe da
+Har kjedet os ved deres Komplimenter,
+Og hørt vort Skriftemaal og faaet stillet
+Nysgjerrigheden, som dem pirrede,
+Da er den hele Trøst, som de os skjænker:
+<w>O fatter Eder! vær taalmodige!</w>
+Hvo havde ikke svoret: denne Mand
+Opbyder Alt, for os til Gavn at være?
+Med Hvad han kan, han sikkert tjener os?
+Og dog han os til Himlens gode Forsorg
+Blot overlader. — —
+
+<nonum><center><w>Euluf.</w></center></nonum>
+          Siig, hvad skal han gjøre?
+Og lad os bedre Tanker om ham fatte!
+Han synes dog at være redelig.
+Ja hans Medlidenhed jo viste grant
+<pb n="164" facs="171.jpg"/>At han var villig til at tjene os.
+Men da han ingen Redning seer, kan han
+Vel give anden Trøst, end Himlens Bistand?
+
+<nonum><center>* * *</center></nonum>
+
+Saaledes ængstedes de Elskende;
+Forgjeves Vagten vilde de bestikke,
+Og alt den sidste Dag forhaanden var,
+Da man Courerens Ankomst kunde vente.
+See Solens første Straaler skinne alt
+I Værelset; Fortvivlet <w>Euluf</w> springer
+Fra Lejet op og taler disse Ord:
+“For sidste Gang, O Sol! jeg dig nu skuer.”
+Fortvivlelse var i hans Øjekast.
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Lev vel! Lev evig vel! — Mig haarde Skjebne tvinger;
+Til Kadi jeg nu gaaer og ham mit Hoved bringer.
+Tænk stundom paa den Ven, der højligt elskde Dig.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+Saa lave Tanker har min Hosbond da om mig?
+Troe ej, jeg uden Dig mit Liv hendrage kunde,
+Nej! det min Kjerlighed tillader ingenlunde!
+<pb n="165" facs="172.jpg"/>Nej! <w>Taher</w> nyde skal den Hævn og Sjæleslyst?
+At see mig ligge død ved trofast Elskers Bryst.
+Jeg ene lide bør, jeg har saavidt det drevet,
+At Du maa døe, fordi Meeneder Du er blevet.
+Jeg følger Dig. — —
+
+<nonum><center>* * *</center></nonum>
+
+Nu hørtes der en stor Allarm ved Porten:
+<w>Muzaffer</w> og hans Søn og <w>Kadi</w> med
+Sin store Skare ind i Gaarden kom.
+<w>Dilara</w> faldt i Afmagt; <w>Euluf</w> gik
+Mod <w>Kadi</w> hen som saalunde nu taler:
+“Coureren, som blev til <w>Cogende</w> sendt
+“Tilbagekommen er; og han ledsages
+“Af en af Din Herr Faders Tjenere,
+“Kameler følge med, de fyrgetyve
+“I Tallet, og med mange Kostbarheder
+“Man sender disse Dyr belæssede.
+“Nu ikke mere drage vi i Tvivl,
+“At Du est <w>Massands</w> Søn, og vi Dig bede,
+“Du det modtagne Traktement vil glemme.”
+Ved denne Tale uden Sands og Mæle
+Vor <w>Euluf</w> stod; <w>Muzaffer</w>, <w>Taher</w> nu
+Erklærede, der’ Paastand kraftesløs,
+<pb n="166" facs="173.jpg"/>Kuns bad den Sidste, at hvis <w>Euluf</w> blev
+Tilsinds <w>Dilara</w> at forskyde, og
+Igjen at ægte, han da maatte
+Til <w>Hulla</w> vælges. — <w>Euluf</w> troede
+At farligt Spøg man med ham drive vilde.
+Men nu en Ukjendt kom, der ydmygen
+Paa Slaveviis, et Brev ham bringer, med
+En kjerlig Hilsen fra Papa, Mama;
+“De ønskede, ham snart igjen at see,
+“Alt deres Øren, Øjne er paa Vejen.
+Han rødmede, og vidste ikke hvad
+Han turde svare; Brevet han modtager,
+Og læser disse kuriøse Ord:
+</poetry>
+<prose>
+<blockquote>  “Den eneste og sande barmhjertige Gud være Lov og Tak! og Hans Velsignelse udbrede sig over Hans store Prophet og dennes Familie og Venner! Min Søn, min Søn! Ingen Ro har hersket i min Sjæl, fra den Dag af mit Øje ikke har seet Dig. Ja! jeg vandrer paa Uroelighedens Torne; Din Fraværelses Gift har betaget mit Hjerte og fortærer lumskeligen, og hemmeligen mine Livsgeister. Ved Coureren, som Here <w>Muzaffer</w> sendte mig, har jeg erfaret de Dig tilstødte Hændelser; Strax besluttede jeg, at sende 40 sorte Kameler med runde Øjne, og belæssede med alle Sorter Varer; De føres til <w>Samarcande</w> under Opsyn af min Vogn<pb n="167" facs="174.jpg"/>mester <w>Gicher</w>. — Lad mig snart modtage Efterretning om Din Tilstand for at mit Hjerte kan vorde trøstet, og Glæde og Sundhed vende tilbage for Din Fader,
+<right><w>Massand.</w></right></blockquote>
+</prose>
+<poetry>
+<w>Abdallahs</w> Søn har neppe Brevet læst,
+Før alt Kamelerne i Gaarden staae.
+
+<nonum><center><w>Gicher.</w></center></nonum>
+Min Herre og Beskytter, hvis Jer saa
+Behager, vil vi læsse af, og bringe
+Hver Balle til en stor og sikker Hvælving.
+
+<nonum><center><w>Euluf (sagte)</w></center></nonum>
+Siig, er det Koglerie, her foregaaer?
+Jeg mangen underlig Tildragelse
+Oplevet har, men aldrig saae jeg Magen!
+<w>Gicher</w> lader, som han kjendte mig!
+<w>Muzaffer</w>, <w>Kadi</w>, tage alt for gyldigt!
+Velan! skjøndt her Forstanden stille staaer,
+Skal dette dog til Fremme tjene mig
+Min Skjebne atter her mig gunstig er,
+Og Himlen et Mirakel lader skee. —
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Har I ej ellers nogen Tidende
+At bringe mig fra mine Slægtninger?
+<pb n="168" facs="175.jpg"/>Er mine Fettere, og Fettersker
+Ved Helbred?
+
+<nonum><center><w>Gicher.</w></center></nonum>
+          Ja! vor Allah være lovet!
+Kuns skrænter Eders Fader af og til
+Og utaalmodig hvert et Øjeblik
+Han tæller, til han Eder favne kan.
+Og derfor han og mig befalede,
+At bede Jer og Eders Huustroe snarest
+At drage hjem til Eders Fødebye.
+
+<nonum><center>* * *</center></nonum>
+
+Nu <w>Kadi</w>, <w>Taher</w>, som og dennes Fader
+Med <w>Euluf</w> Afskeed tog’ og Vagten strax
+Blev takket af og hver gik hjem til Sit. —
+Men <w>Euluf</w> ilede hen til <w>Dilara</w>,
+Som ved Slavinders gode Pleje atter
+Var blevet sig bevidst; Her han fortæller
+Tildragelsen og viser <w>Massands</w> Brev.
+
+<nonum><center><w>Dilara.</w></center></nonum>
+O! lovet været Himlen! den forbarmer
+Sig over os!
+
+<nonum><center><w>Euluf.</w></center></nonum>
+          Madam! endnu det ikke
+Er Tid at glæde sig; vor Lidelse
+<pb n="169" facs="176.jpg"/>Endnu ej Ende har; Faren er
+Maaskee større end den forhen var. —
+I har mig ladet føre Navn af Een,
+Som jeg formoder findes her i Staden.
+Thi <w>Massands</w> Søn, saaledes Rygtet gaaer
+I <w>Samarcande</w> være skal for Tiden,
+Hans Fader skriver til ham, sender ham
+Kameler, rigt belæssede; <w>Gicher</w>
+(For rimeligt man det antage kan)
+Har aldrig forhen seet sin Herres Søn,
+Og han i Hælen paa Coureren fulgte.
+Det Øvrige sig let forklare lader! —
+Jeg tilstaaer, slig Vildfarelse vel kunde,
+Hvis længe den vedligeholdes, os
+Til Baade tjene; Men det Klogeste
+Hvad vi kan gjøre, er at tage Flugten
+Thi nu ej mere man med os har Øje. — —
+Saaledes svæver mellem Haab og Frygt
+Vor <w>Euluf</w>, og ham synes, alt at see
+Hvorledes de Bedragne, <w>Kadi</w>, <w>Taher</w>,
+Som Rasende imod ham styre løs. —
+Imedens han i Angst saaledes svæver,
+Drabanten træder ind, og taler saa:
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+Man mig har sagt, at Eders Nød har Ende,
+<pb n="170" facs="177.jpg"/>Og derfor kommer jeg, for at bevidne
+Deeltagelse i Eders store Glæde,
+Men og, o Hulla! for Dig at bebrejde,
+At Du oprigtig ikke mod mig var.
+Hvi dulgte Du at være <w>Massands</w> Søn?
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Min Herre! Sandhed har jeg talt; jeg fødtes
+Ej i <w>Cogende</w>, men udi <w>Damaskus</w>. —
+Min Fader han er død, og al min Arv
+Jeg som en Ødeland fortæret har.
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+Og dog man siger, at Kameler, rigt
+Belæssede med Vare Eder sendes
+At <w>Massand</w> Jer erkjender for sin Søn?
+
+<nonum><center><w>Euluf.</w></center></nonum>
+Sligt ikke nægtes kan, men dog jeg ikke
+Er <w>Massands</w> Søn; og jeg formoder her
+Maa herske en Vildfarelse: at Sønnen
+Er virkeligen her i <w>Samarcande</w>
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+Jeg næsten helde maa til Eders Mening
+Og raader Eder, end i denne Nat
+At flygte, hvis I Eder redde vil.
+<pb n="171" facs="178.jpg"/><nonum><center><w>Euluf.</w></center></nonum>
+Det vi os ogsaa have foresat,
+Hvis Kadi blot os ikke styrre vil.
+
+<nonum><center><w>Drabanten.</w></center></nonum>
+End Alt tør blive godt; Et heldigt Udfald
+Jeg Eder spaaer; Kuns lad ej Modet falde.
+Og sørger ej; thi Himmelen man sporer,
+Jo tager Eder i dens Varetægt.
+
+<nonum><center>* * *</center></nonum>
+
+Med Længsel Nattens Komme de forvente;
+Men end før den brød frem, en stor Tumult
+Sig høre lod, og i et Øjeblik,
+Saaes hele Huset vrimle med Soldater.
+Vort Ægtepar af Skræk betaget blev,
+Det troede, at <w>Eulufs</w> Liv det gjaldt. —
+Dog Frygten snart sig satte; Kongens Garde
+Det var, og Commandeuren strax steg af
+Og med en Pakke kom til Værelset.
+Hvor <w>Euluf</w> med sin Gemalinde var.
+Hiin hilser nu ærbødigen “Min Herre!
+Jeg sendes fra den store <w>Usbeck-Can</w>
+Højstsamme ønsker <w>Massands</w> Søn at see.
+“Han Eders Eventyr erfaret har,
+<pb n="172" facs="179.jpg"/>“Men vil det høre af Jer egen Mund.
+“Og for at I anstændigt klædt, for Tronen
+“Kan stille Eder, sendes denne Kaftar
+“Og denne Æressabel til Foræring.”
+
+<nonum><center>* * *</center></nonum>
+
+Vor <w>Euluf</w> maatte <span lang="la">nolens, volens</span> lystre
+(Heel gjerne Æren havde han undværet.)
+I Gaarden stod for ham en Mule; Sadlen
+Var rigt besat med Diamanter, og
+En Page Tømmen holdt og kyssed’ Bøjlen
+Og bad ham stige op. — —
+Da han til Slottets Porte kommet var
+En Officier ham førte til Gemakket,
+Hvor Fyrsten plejer Audiens at give.
+Her Denne paa Sin Trone sad; og Øjet
+Blev blændet ved Smaragder og Rubiner.
+Og Storviziren ham ved Siden stod,
+Og rundt omkring tartariske Magnater.
+Og <w>Euluf</w> knælede for Tronen ned.
+
+<nonum><center><w>Kongen.</w></center></nonum>
+Man har mig sagt, at Du est <w>Massands</w> Søn,
+At Dine Hændelser er synderlige,
+Du dem oprigtigen fortælle mig!
+
+<nonum><center>* * *</center></nonum>
+
+<pb n="173" facs="180.jpg"/>Vor <w>Euluf</w> syntes at gjenkjende Stemmen,
+Og løfter Øjet op, og bliver vaer,
+At Kongen og Drabanten var den Samme;
+Forskrækket kaster han sig ned paa Jorden,
+Men Storviziren i ham sætter Mod,
+Saa <w>Euluf</w> Kongens Fødder nærmer sig;
+Og kysser Fligen af hans Kjole, og
+Tilbagetræder med Ærbødighed. —
+Nu Kongen steg fra Tronen ned og førte
+Ham til et Kabinet, og tal’de saa:
+
+<nonum><center><w>Kongen.</w></center></nonum>
+Du for Din Fremtids Skjebne være rolig!
+Ej flere Uheld Dig nu ramme skal. —
+Og aldrig Din <w>Dilara</w> fra Dig skilles.
+Med hende Du ved Hoffet her skal blive.
+Og til min Favorit jeg vælger Dig.
+Da mig berettet blev Din sjeldne Troskab
+Imod din Huustroe, Eder da at see
+Mig lystede, og begge I mig var
+Til stort Behag; og den Fortroelighed,
+I viste, bragte mig til den Beslutning
+At frelse Eder Livet og at knytte
+Foreningen, som I saa højligt ønske. —
+Kamelerne, som ere i Din Vold,
+Jeg fra min Stald lod hente; Varerne
+<pb n="174" facs="181.jpg"/>Jeg kjøbe lod, og den, der Toget førte,
+<w>Gicher</w>, var en Gilding fra Seraillet,
+Min <w>Debirkhasse</w><footnote>Kabinets Sekretair.</footnote> havde Brevet skrevet,
+Og for at ej <w>Muzaffers</w> Sendebud,
+Bedrageriet her opdage skulde,
+Saa sendte jeg igaar, ad Vejen til
+<w>Cogende</w>, en af mine Officerer;
+Og ham befalede Coureren, nøje
+At rapportere hvad ham blev beordret,
+Og at levere det opspundne Brev. —
+Og da nu Enden paa Historien
+Er god, saa er det Hele ogsaa godt.
+</poetry>
+</body>
+</text>
+
+</workbody>
 </kalliopework>
