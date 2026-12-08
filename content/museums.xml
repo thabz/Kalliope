@@ -675,4 +675,10 @@
     <country>dk</country>
     <link>https://romu.dk/</link>
   </museum>
+  <museum id="vam">
+    <name>Victoria and Albert Museum, London</name>
+    <country>gb</country>
+    <link>https://www.vam.ac.uk/</link>
+    <deep-link>https://collections.vam.ac.uk/item/${objId}/</deep-link>
+  </museum>
 </museums>
