@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="liebenberg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>F.L.</firstname>
+    <lastname>Liebenberg</lastname>
+    <fullname>Frederik Ludvig Liebenberg</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1810-08-16</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1894-01-23</date>
+      <place inon="on">Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-08" reason="De kontrollerede biografiske kilder dokumenterer litteraturudgivervirksomhed, men ingen sikker periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q4994170</wikidata>
+    <viaf>18309250</viaf>
+    <gnd>129659231</gnd>
+    <wikipedia-da>F.L. Liebenberg</wikipedia-da>
+    <wikipedia-en>Frederik Ludvig Liebenberg</wikipedia-en>
+    <biografisk-leksikon-lex-dk>F.L._Liebenberg</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>LFLLiebenberg</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
