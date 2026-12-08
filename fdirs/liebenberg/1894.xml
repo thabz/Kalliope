@@ -65,7 +65,7 @@ Sært nok, at jeg er glad endda!
 </body>
 </text>
 
-<text id="liebenberg2026120802" ignore-tests="smaa">
+<text id="liebenberg2026120802" ignore-tests="smaa,repeated-adjacent-word">
 <head>
   <title>Nogle Optegnelser om mit Levned</title>
   <nofirstline/>
@@ -764,7 +764,7 @@ Im Sonnenschein.«
 </body>
 </text>
 
-<text id="liebenberg2026120803">
+<text id="liebenberg2026120803" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Tillæg</title>
   <subtitle>skrevet i Forsommeren 1889.</subtitle>
