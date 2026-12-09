@@ -17,6 +17,8 @@ const translations = {
   'de*{number}. optrin': '{number}. Auftritt',
   'fr*{number}. optrin': 'scène {number}',
   'en*Læs i sammenhæng': 'Read in context',
+  'en*{Adjective} digtere': '{Adjective} poets',
+  'en*Andre digtere': 'Other poets',
   'en*Digtere': 'Poets',
   'en*Personer': 'Persons',
   'en*Kunstnere': 'Artists',
@@ -166,6 +168,8 @@ const translations = {
   'en*knytter sig til samme dato.': 'are associated with the same date.',
 
   'de*og': 'und',
+  'de*{Adjective} digtere': '{Adjective} Dichter',
+  'de*Andre digtere': 'Andere Dichter',
   'de*Digtere': 'Dichter',
   'de*Personer': 'Personen',
   'de*Kunstnere': 'Künstler',
@@ -325,6 +329,8 @@ const translations = {
   'de*En dag frem': 'Nächster Tag',
 
   'fr*og': 'et',
+  'fr*{Adjective} digtere': 'Poètes {adjective}',
+  'fr*Andre digtere': 'Autres poètes',
   'fr*Digtere': 'Poètes',
   'fr*Personer': 'Personnes',
   'fr*Kunstnere': 'Artistes',
