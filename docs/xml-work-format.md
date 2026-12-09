@@ -1504,6 +1504,9 @@ Almindelige inline-tags:
   førstelinjer og brødtekst; egentlige makroner bevares som makroner.
 - `<span lang="sv">`: markerer et inline-tekststykke på et andet sprog uden
   at ændre typografien. Brug ISO 639-1-sprogkoder som `sv`, `de` og `fr`.
+- `<span id="don-quixote">I den samme Uge</span>`: giver en passage et stabilt
+  anker til links som `/da/text/tekst-id#don-quixote`. Brug et unikt id på
+  tekstens side og bevar passageordlyden.
 - `<s>` og `<small>`: lille skrift. Gennemstregning angives med `<strike>`.
 - `<w>`: spatieret tekst; renderes aktuelt som kursiv.
 - `<sc>`: small caps.

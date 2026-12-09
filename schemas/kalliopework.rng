@@ -711,6 +711,7 @@
   </define>
   <define name="span">
     <element name="span">
+      <optional><attribute name="id"><data type="NCName"/></attribute></optional>
       <optional><attribute name="lang"><text/></attribute></optional>
       <ref name="inlineWithoutLineMarkers"/>
     </element>

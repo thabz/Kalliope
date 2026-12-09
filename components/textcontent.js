@@ -211,7 +211,7 @@ const renderXmlString = (inputString) => {
         );
       case 'span':
         return (
-          <span key={keySeq++} lang={node.getAttribute('lang') || undefined}>
+          <span key={keySeq++} id={node.hasAttribute('id') ? node.getAttribute('id') : undefined} lang={node.getAttribute('lang') || undefined}>
             {handle_nodes(node.childNodes)}
           </span>
         );
