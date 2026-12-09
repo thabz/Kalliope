@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="voltelen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Jacob Emil</firstname>
+    <lastname>Voltelen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1827-10-17</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1856-07-19</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-08" reason="Den undersøgte DBL-biografi dokumenterer studenterviser og dramatiske parodier, men ingen sikker periodetilknytning."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Jacob_Voltelen</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>VJacobVoltelen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
