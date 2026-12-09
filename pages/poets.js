@@ -2,6 +2,7 @@ import { useContext } from 'react';
 import * as Client from '../common/client.js';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
+import { poetListTitle } from '../common/poet-list-title.js';
 import * as Sorting from '../common/sorting.js';
 import * as Strings from '../common/strings.js';
 import _ from '../common/translations.js';
@@ -192,17 +193,7 @@ const Poets = (props) => {
     <SectionedList sections={sections} keyboardNavigation={groupBy === 'name'} />
   );
 
-  let pageTitle = null;
-
-  if (country !== 'dk') {
-    const cn = CommonData.countries.filter((c) => {
-      return c.code === country;
-    })[0];
-    pageTitle =
-      Strings.toTitleCase(cn.adjective[lang]) + ' ' + _('digtere', lang);
-  } else {
-    pageTitle = _('Digtere', lang);
-  }
+  const pageTitle = poetListTitle(country, lang);
 
   const countryCodeToURL = (code) => {
     return Links.poetsURL(lang, groupBy, code);

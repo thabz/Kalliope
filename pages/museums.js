@@ -43,7 +43,8 @@ const countryNames = {
   },
 };
 
-const museumSort = (a, b) => a.sortName.localeCompare(b.sortName);
+const museumSort = (lang) => (a, b) =>
+  a.sortName.localeCompare(b.sortName, lang);
 
 export const museumsByCountry = (museums, lang) => {
   const groups = new Map();
@@ -58,7 +59,7 @@ export const museumsByCountry = (museums, lang) => {
   });
   return Array.from(groups, ([title, items]) => ({
     title,
-    items: items.sort(museumSort),
+    items: items.sort(museumSort(lang)),
   })).sort((a, b) => a.title.localeCompare(b.title, lang));
 };
 
@@ -71,7 +72,7 @@ const MuseumsPage = (props) => {
 
   const sortedMuseums = museums
     .filter((a) => a.sortName != null)
-    .sort(museumSort);
+    .sort(museumSort(lang));
   const museumItem = (museum) => ({
     id: museum.id,
     url: Links.museumURL(lang, museum.id),
