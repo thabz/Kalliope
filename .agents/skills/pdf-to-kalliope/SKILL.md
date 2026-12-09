@@ -35,6 +35,26 @@ The normal deliverables are:
 - a clean, validated repository change
 - a complete GitHub pull request
 
+### Afgrænsede udgaver med lyrik og noveller
+
+Når opgaven afgrænser udgaven til lyrik eller til lyrik og noveller, skal
+hele publikationen stadig registreres i sideoversigten. Markér, hvilke bidrag
+der ligger uden for udvalget. Kravene om at medtage og korrekturlæse relevante
+tekster gælder inden for det aftalte udvalg.
+
+Tilføj en redaktionel værknote i `<workhead><notes>`. Brug
+standardformuleringen fra de eksisterende tidsskriftsimporter og tilpas
+betegnelsen for publikationen efter behov:
+
+```xml
+<note editorial="true">Kun digtene er medtaget fra bindet. Prosaartikler, anmeldelser og andet ikke-poetisk indhold er udeladt.</note>
+```
+
+Når udgaven også indeholder noveller, angiv det i samme note. Brug fx
+»Kun digtene og novellerne er medtaget fra bindet. Øvrige bidrag er udeladt.«
+Hvis udgaven kun medtager nogle af novellerne, skriv »digtene og et udvalg
+af novellerne«.
+
 ## Eksterne kildehenvisninger
 
 Vis eksterne kildehenvisninger med Kalliopes krøllede kildeikon `↬`, aldrig
@@ -1890,6 +1910,9 @@ For a complete import, all applicable items below must be true:
       crosses a page boundary and the work consequently has no `<pb>`.
 - [ ] Every relevant poem was included.
 - [ ] Every relevant prose text was included as its own text entry.
+- [ ] Ved et udvalg af lyrik eller lyrik og noveller beskriver den redaktionelle
+      værknote, hvilke bidrag der er medtaget, og sideoversigten dækker hele
+      publikationen.
 - [ ] Tidsskriftsafsnit står under deres trykte numre med kontrolleret afsnitsantal og gensidige føljetonlinks; oversættelser er knyttet til oversætteren.
 - [ ] Every prose paragraph's boundaries, first-line indentation and
       inter-paragraph spacing were visually checked in both proofreading
