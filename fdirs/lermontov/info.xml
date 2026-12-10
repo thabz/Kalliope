@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lermontov" country="un" nationality="ru" lang="ru" type="poet">
+  <name>
+    <firstname>Mikhail</firstname>
+    <lastname>Lermontov</lastname>
+    <fullname>Mikhail Jurjevitj Lermontov</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1814-10-15</date>
+      <place>Moskva, Rusland</place>
+    </born>
+    <dead>
+      <date>1841-07-27</date>
+      <place>Pjatigorsk, Rusland</place>
+    </dead>
+  </period>
+  <literary-periods>ru-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q46599</wikidata>
+    <wikipedia-da>Mikhail J. Lermontov</wikipedia-da>
+    <viaf>14772733</viaf>
+    <gnd>11857194X</gnd>
+    <lex-dk>Mikhail_Lermontov</lex-dk>
+    <danskforfatterleksikon-dk>u1848</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

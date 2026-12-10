@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="fallstrom" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Daniel</firstname>
+    <lastname>Fallström</lastname>
+    <fullname>Carl Daniel Fallström</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1858-10-26</date>
+      <place>Gävle, Sverige</place>
+    </born>
+    <dead>
+      <date>1937-01-19</date>
+      <place>Stockholm, Sverige</place>
+    </dead>
+  </period>
+  <literary-periods>se-nittitalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q5724843</wikidata>
+    <viaf>276610654</viaf>
+    <gnd>1245900129</gnd>
+    <danskforfatterleksikon-dk>u5620</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
