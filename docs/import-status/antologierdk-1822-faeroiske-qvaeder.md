@@ -70,3 +70,19 @@ Denne del er endnu ikke implementeret eller valideret. Den eksisterende
 `poetry/@facs`-specialform for sangstrofer over nodeopslag genbruges ikke som
 omgåelse. Hverken `ignore-tests` eller falske sideskift kan dokumentere en
 korrekt import.
+
+En minimal reproduktion er kørt mod `collectPageBreakIssues`: originalen på
+tryksider 44, 46 og 48, efterfulgt af oversættelsen på 45, 47 og 49.
+Kontrollen afviser `076.jpg` før `075.jpg` og kræver fejlagtigt fire interne
+markører i hvert femsiders interval, selv om hver tekst kun har tre
+hovedtekstsider. Det dokumenterer både rækkefølge- og dækningsproblemet.
+Den planlagte udvidelse skal have regressionskontrol for begge forhold og for
+fodnoter, som fortsætter på en modstående side.
+
+## Faktisk validering
+
+`make test` afsluttede med exitkode 0: 163 testsuiter og 2.967 tests bestod;
+1 suite og 9 tests blev sprunget over. Dette validerer modelændringen til
+færøsk og CCF, ikke en tekstimport. `git diff --check` bestod. Titelblads-QA
+havde status `manual-review`. Der er ikke udstedt korrekturattest eller et
+frosset slutcheckpoint.
