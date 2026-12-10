@@ -612,11 +612,14 @@ const collectPageBreakIssues = (
     }
   });
 
+  const orderByText = declarations.some(declaration => declaration.getAttribute('order') === 'text');
   const previousFacsimilePages = new Map();
   pageBreaks.forEach(pageBreak => {
     const facs = pageBreak.getAttribute('facs');
     const facsimilePage = facs == null ? null : parseFacsimilePageNumber(facs);
-    const sourceId = noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak) ?? facsimileSourceId(pageBreak);
+    let owner = pageBreak.parentNode;
+    while (owner != null && textEntries(document).includes(owner) === false) owner = owner.parentNode;
+    const sourceId = (orderByText === true ? poetryStreamAncestor(pageBreak) ?? noteAncestor(pageBreak) : noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak)) ?? (orderByText === true ? owner : facsimileSourceId(pageBreak));
     const previousFacsimilePage = previousFacsimilePages.get(sourceId) ?? null;
     if (
       facsimilePage != null &&
@@ -657,6 +660,7 @@ const collectPageBreakIssues = (
       });
     }
     Array.from(text.getElementsByTagName('poetry')).forEach(poetry => {
+      if (orderByText === true && textEntryAncestor(poetry) !== text) return;
       if (poetry.hasAttribute('facs') !== true) return;
       const start = parseFacsimilePageNumber(poetry.getAttribute('facs'));
       const physical = parsePhysicalPageInterval(source?.getAttribute('facsimile-pages'));
@@ -674,7 +678,8 @@ const collectPageBreakIssues = (
     });
     const visitedPagesByStream = new Map();
     Array.from(text.getElementsByTagName('pb')).forEach(pageBreak => {
-      const stream = noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak) ?? text;
+      if (orderByText === true && textEntryAncestor(pageBreak) !== text) return;
+      const stream = (orderByText === true ? poetryStreamAncestor(pageBreak) ?? noteAncestor(pageBreak) : noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak)) ?? text;
       const visited = visitedPagesByStream.get(stream) ?? new Set();
       const facs = pageBreak.getAttribute('facs');
       if (facs != null && facs !== '') {
@@ -732,6 +737,34 @@ const collectPageBreakIssues = (
       const facs = pageBreak.getAttribute('facs');
       return facs != null && facs !== '' ? facs : pageBreak;
     })).size;
+    const sequenceValue = source?.getAttribute('facsimile-sequence') ?? null;
+    if (orderByText === true || sequenceValue != null) {
+      const sequence = (sequenceValue ?? '').trim().split(/\s+/).map(Number);
+      const interval = parsePhysicalPageInterval(facsimilePages);
+      const valid = orderByText === true && sequenceValue != null &&
+        /^[1-9]\d*(?:\s+[1-9]\d*)*$/.test(sequenceValue.trim()) === true &&
+        interval != null && sequence.every((page, index) =>
+          Number.isSafeInteger(page) === true && page >= interval.from && page <= interval.to &&
+          (index === 0 || page > sequence[index - 1]));
+      if (valid === false) {
+        issues.push(`${filename}: text ${textId} requires order="text" and a strictly increasing positive facsimile-sequence within facsimile-pages.`);
+        return;
+      }
+      const owns = pb => textEntryAncestor(pb) === text;
+      const mainTransitions = physicalTransitions.filter(pb => owns(pb) === true && noteAncestor(pb) == null);
+      const actual = mainTransitions.map(pb => parseFacsimilePageNumber(pb.getAttribute('facs') ?? ''));
+      const expected = sequence.slice(1).map(page => page - 1);
+      if (actual.length !== expected.length || actual.some((page, index) => page !== expected[index])) {
+        issues.push(`${filename}: text ${textId} must mark exactly the main-text transitions declared in facsimile-sequence.`);
+      }
+      Array.from(text.getElementsByTagName('pb')).filter(pb => owns(pb) === true && noteAncestor(pb) != null).forEach(pb => {
+        const page = parseFacsimilePageNumber(pb.getAttribute('facs') ?? '');
+        if (page == null || page < interval.from - 1 || page > interval.to - 1) {
+          issues.push(`${filename}: text ${textId} note transition must lie within facsimile-pages.`);
+        }
+      });
+      return;
+    }
     if (countByFacsimile === true) {
       const interval = parsePhysicalPageInterval(facsimilePages);
       if (interval == null) {

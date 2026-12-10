@@ -1236,6 +1236,17 @@ Når en tekst står på unummererede sider uden `source/@pages`, kontrolleres
 antallet af interne sideskift i stedet mod `source/@facsimile-pages`, hvis det
 angiver et almindeligt numerisk interval.
 
+
+Ved hele paralleltekster på skiftende sider kan `<pagebreaks order="text"/>`
+erklære rækkefølge pr. tekstpost. Hver tekst skal da angive
+`source/@facsimile-sequence`, fx `44 46 48`: en strengt stigende,
+mellemrumsepareret liste af positive enbaserede fysiske facsimilesider.
+Listen angiver hovedtekstens sider, inklusive startsiden; `<pb>` skal svare
+præcis til listens øvrige sider. `facsimile-pages="44-48"` angiver fortsat
+hele det dækkende interval, inklusive noter. Noternes sideskift valideres
+særskilt og ændrer ikke hovedtekstens aktive side. Modsprogets sider kræver
+ingen kunstige markører. Uden `order="text"` gælder den eksisterende model.
+
 Særlige linjeformer:
 
 - En blank linje bevares.
@@ -1384,6 +1395,29 @@ almindelig note.
 
 Kildeproveniens skal angives med `<source>`. Brug ikke en `<note>` med
 formuleringen »Teksten følger ...« som erstatning for en struktureret kilde.
+
+Kildens egentlige tabeller i `<note>` og `<footnote>` skrives som semantiske
+HTML-tabeller: `<table>`, valgfrit `<thead>`, obligatorisk `<tbody>`, og en
+eller flere `<tr>` med `<th>` eller `<td>`. Celler kan have positivt
+`colspan` og `rowspan`; `<th>` kan have `scope="row"` eller `scope="col"`.
+Brug kun overskriftsceller, når kilden har en tilsvarende funktion. Bevar
+række- og kolonneindholdet, også når en fælles celle spænder over flere
+kolonner. Tilføj ikke separatorord eller tegnsætning. Bøjningsskemaer er
+ikke vers og må ikke gengives med `<poetry>` eller `<two-columns>`.
+En tabel fortsat på en ny fysisk side kan have `<pb>` i den relevante celle;
+hele tabellens rækker og celler bevares.
+
+Eksempel på et bøjningsskema i en kildenote:
+
+```xml
+<footnote>Tajr deklineres saaledes i Plurali:
+<table><tbody>
+<tr><th scope="row">Nom.</th><td>Tajr</td><td>teâr</td><td>tej.</td></tr>
+<tr><th scope="row">Gen.</th><td>Tajrra</td><td>tajrra</td><td>tajrra</td></tr>
+<tr><th scope="row">Dat.</th><td colspan="3">Tajm eller Tajmun.</td></tr>
+<tr><th scope="row">Acc.</th><td>Tajr</td><td>teâr</td><td>tej.</td></tr>
+</tbody></table></footnote>
+```
 
 Noter i selve teksten kan skrives som `<note>` eller `<footnote>` i tekstblokkene:
 
@@ -1791,6 +1825,15 @@ præcise sted, også midt i en verslinje. Sideskift skal gå fremad inden for hv
 strøm. Startfacsimilet skal ligge inden for tekstens `source/@facsimile-pages`
 (som er enbaseret, mens JPEG-filnavnet er nulbaseret). Uden `facs` arver et
 poetry-element fortsat den almindelige sidestrøm. Brug kun denne form, når
-kilden faktisk har parallelle sangtekster; den må ikke skjule fejlagtig
+kilden faktisk har parallelle sangtekster eller de nedenfor beskrevne
+parallelle verscitater i noter; den må ikke skjule fejlagtig
 læserækkefølge. Korrekturværktøjerne samler alle fragmenter på deres fysiske
 side og kontrollerer hver strofe mod det rigtige facsimile.
+
+I `order="text"` kan dokumenterede parallelle verscitater i samme note
+registreres som selvstændige `<poetry facs="156.jpg">`-strømme. Hver blok
+bevarer hele sit citat, selv når original og oversættelse begge fortsætter
+på `157.jpg`; dens egne `<pb>` skal gå fremad fra blokkens startfacsimile.
+Start og overgange skal ligge inden for tekstens `facsimile-pages`. En ny
+parallelblok kan genoptage samme fysiske startside uden at flytte notens
+eller hovedtekstens øvrige tekst. Brug ikke kolonnemarkup i noter.

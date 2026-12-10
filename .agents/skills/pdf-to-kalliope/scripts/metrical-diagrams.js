@@ -3,6 +3,6 @@
 export const metricalDiagramsAsNonVerse = body => body.replace(
   /<metrik\b[^>]*>([\s\S]*?)<\/metrik>/gu,
   (_match, diagram) => diagram.split(/\r\n?|\n/u)
-    .map(line => `<nonum>${line}</nonum>`)
+    .map(line => `<nonum data-metrical-diagram="true">${line}</nonum>`)
     .join('\n'),
 );

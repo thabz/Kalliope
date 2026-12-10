@@ -33,6 +33,19 @@ describe('stanza candidate analysis', () => {
     expect(result.observed_stanza_lengths).toEqual([2, 1]);
   });
 
+  it('keeps four verses annotated by metrical diagrams in one stanza', () => {
+    const body = [
+      '<metrik>_ u _</metrik>', 'Første vers',
+      '<metrik>_ u\n_ _</metrik>', 'Andet vers',
+      '<metrik><pb n="4" facs="003.jpg"/>_ u _</metrik>', 'Tredje vers',
+      '<metrik>_ u _</metrik>', 'Fjerde vers',
+    ].join('\n');
+    expect(analyzeStanzas({ body })).toMatchObject({
+      verse_line_count: 4,
+      observed_stanza_lengths: [4],
+    });
+  });
+
   it('finds an extra boundary in the first sonnet quatrain', () => {
     const result = analyzeStanzas({ body: bodyWithStanzas([2, 2, 4, 3, 3]) });
 
