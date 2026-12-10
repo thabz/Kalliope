@@ -12,6 +12,14 @@
     <dead>
       <date>?</date>
     </dead>
+    <floruit id="wikidata-p1317" preferred="true" certainty="probable">
+      <when precision="century" era="bce">8</when>
+      <wording>8. century BCE</wording>
+      <source href="https://www.wikidata.org/wiki/Q6691#P1317" statement-id="Q6691$770E13F5-1B0D-4357-8AA7-0B8780A5D530" property="P1317">
+        <label>Wikidata Q6691, floruit (P1317), kildeudsagn med referencer.</label>
+        <data>{"mainsnak":{"snaktype":"value","property":"P1317","hash":"dc97b25754648fcd70399c95d92a075908b669a6","datavalue":{"value":{"time":"-0800-00-00T00:00:00Z","timezone":0,"before":0,"after":0,"precision":7,"calendarmodel":"http://www.wikidata.org/entity/Q1985727"},"type":"time"},"datatype":"time"},"type":"statement","id":"Q6691$770E13F5-1B0D-4357-8AA7-0B8780A5D530","rank":"normal","references":[{"hash":"3f335c9aebf35b8e2765925378d5f8b856f7e3e7","snaks":{"P248":[{"snaktype":"value","property":"P248","hash":"80047f9d5b0d2daf06989e71bd5f4ba15b215fd6","datavalue":{"value":{"entity-type":"item","numeric-id":13550863,"id":"Q13550863"},"type":"wikibase-entityid"},"datatype":"wikibase-item"}],"P691":[{"snaktype":"value","property":"P691","hash":"25b66dc1565eb8a5d85ad33fd31c46620afdddff","datavalue":{"value":"jn19981001474","type":"string"},"datatype":"external-id"}],"P813":[{"snaktype":"value","property":"P813","hash":"4028e0e52e5897c425ca4d233306fe7ee0093fc9","datavalue":{"value":{"time":"+2022-06-08T00:00:00Z","timezone":0,"before":0,"after":0,"precision":11,"calendarmodel":"http://www.wikidata.org/entity/Q1985727"},"type":"time"},"datatype":"time"}]},"snaks-order":["P248","P691","P813"]}]}</data>
+      </source>
+    </floruit>
   </period>
   <literary-periods>grc-arkaisk-og-klassisk-tid</literary-periods>
   <identifiers>

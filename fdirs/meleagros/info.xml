@@ -10,6 +10,14 @@
     <dead>
       <date>?</date>
     </dead>
+    <floruit id="wikidata-p1317" preferred="true" certainty="certain">
+      <when precision="century" era="bce">1</when>
+      <wording>1. century BCE</wording>
+      <source href="https://www.wikidata.org/wiki/Q441460#P1317" statement-id="Q441460$98689bea-486f-daae-54e5-0a132d2d43f4" property="P1317">
+        <label>Wikidata Q441460, floruit (P1317), kildeudsagn med referencer.</label>
+        <data>{"mainsnak":{"snaktype":"value","property":"P1317","hash":"fb996a1dffa9d9217cfb41110456685c7d72e544","datavalue":{"value":{"time":"-0050-00-00T00:00:00Z","timezone":0,"before":0,"after":0,"precision":7,"calendarmodel":"http://www.wikidata.org/entity/Q1985786"},"type":"time"},"datatype":"time"},"type":"statement","qualifiers":{"P4241":[{"snaktype":"value","property":"P4241","hash":"fa6ea36740390527303b816bc0fd77157e03d413","datavalue":{"value":{"entity-type":"item","numeric-id":40719727,"id":"Q40719727"},"type":"wikibase-entityid"},"datatype":"wikibase-item"},{"snaktype":"value","property":"P4241","hash":"f98beac84760d9e62e995e99e5e59e9ddb2163fd","datavalue":{"value":{"entity-type":"item","numeric-id":36424,"id":"Q36424"},"type":"wikibase-entityid"},"datatype":"wikibase-item"}]},"qualifiers-order":["P4241"],"id":"Q441460$98689bea-486f-daae-54e5-0a132d2d43f4","rank":"normal","references":[{"hash":"cae3d7c866835b3c778dcb4273589ec73bf53720","snaks":{"P248":[{"snaktype":"value","property":"P248","hash":"4706edc1769bf829cb25d25e5fe311c75e3853a2","datavalue":{"value":{"entity-type":"item","numeric-id":65921422,"id":"Q65921422"},"type":"wikibase-entityid"},"datatype":"wikibase-item"}],"P3365":[{"snaktype":"value","property":"P3365","hash":"dd9afbbed3351c352d7e42ab7921e40db7d9afdd","datavalue":{"value":"meleagro-di-gadara","type":"string"},"datatype":"external-id"}],"P1810":[{"snaktype":"value","property":"P1810","hash":"6109eb35a7e25db02a34b791e29da4c1506607d6","datavalue":{"value":"Meleagro di Gadara","type":"string"},"datatype":"string"}],"P813":[{"snaktype":"value","property":"P813","hash":"5ee9e00b4342fc71753cfa6a7789d95e045aa27b","datavalue":{"value":{"time":"+2021-02-03T00:00:00Z","timezone":0,"before":0,"after":0,"precision":11,"calendarmodel":"http://www.wikidata.org/entity/Q1985727"},"type":"time"},"datatype":"time"}]},"snaks-order":["P248","P3365","P1810","P813"]}]}</data>
+      </source>
+    </floruit>
   </period>
   <biography-status status="not-found" checked-on="2026-12-02">
     <checked-source id="salmonsen2">Navneregisteret i bind XVI er undersøgt efter Meleagros; opslaget Meleagros på s. 877 handler om sagnhelten, ikke epigramdigteren. Intet selvstændigt opslag om Meleagros som digter fundet.</checked-source>

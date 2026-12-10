@@ -10,6 +10,21 @@
     <dead>
       <date>?</date>
     </dead>
+    <floruit id="mulig-datering" preferred="true" certainty="uncertain" approximate="true">
+      <not-before precision="century" era="ce">3</not-before>
+      <not-after precision="century" era="ce">4</not-after>
+      <wording>fl. c. 3rd or 4th century AD</wording>
+      <source href="https://en.wikipedia.org/wiki/Rufinus_(poet)">
+        <label>Rufinus (poet), English Wikipedia, indledning og Life.</label>
+      </source>
+    </floruit>
+    <floruit id="cameron-1982" preferred="false" certainty="uncertain">
+      <not-after precision="year" era="ce">250</not-after>
+      <wording>active before 250</wording>
+      <source href="https://en.wikipedia.org/wiki/Rufinus_(poet)#Life">
+        <label>Rufinus (poet), English Wikipedia, gengivelse af Alan Cameron: Strato and Rufinus (1982), s. 168.</label>
+      </source>
+    </floruit>
   </period>
   <literary-periods>grc-hellenistisk-og-senantik-litteratur</literary-periods>
   <identifiers>

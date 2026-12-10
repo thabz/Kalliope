@@ -13,6 +13,13 @@
       <!-- Samme kilde: død efter 1208; intet sikkert dødsår. Formatets årstal gengiver ikke relationen »efter«, så 1208 registreres ikke som dødsår. -->
       <date>?</date>
     </dead>
+    <floruit id="kildebelagt-virke" preferred="true" certainty="certain">
+      <when precision="year" era="ce">1200</when>
+      <wording>Saxo (Grammaticus), —1200—, Historiker.</wording>
+      <source href="https://runeberg.org/dbl/14/0621.html">
+        <label>Johannes C. H. R. Steenstrup: Dansk biografisk Lexikon, 1. udgave, bind XIV, 1900, s. 619–624.</label>
+      </source>
+    </floruit>
   </period>
   <literary-periods>dk-middelalderlitteratur</literary-periods>
   <identifiers>
