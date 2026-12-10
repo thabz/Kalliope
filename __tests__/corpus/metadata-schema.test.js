@@ -1,3 +1,4 @@
+import { parseFloruit } from '../../tools/build-static/floruit.js';
 import fs from 'fs';
 import { execFileSync } from 'child_process';
 import { DOMParser } from '@xmldom/xmldom';
@@ -132,6 +133,7 @@ describe('info.xml RELAX NG schema', () => {
         return;
       }
       const period = person.getElementsByTagName('period')[0];
+      expect(() => parseFloruit(period)).not.toThrow();
       const born = period?.getElementsByTagName('born')[0];
       const baptized = period?.getElementsByTagName('baptized')[0];
       const dead = period?.getElementsByTagName('dead')[0];

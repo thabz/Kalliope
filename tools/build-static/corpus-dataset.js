@@ -163,6 +163,45 @@ const schema = {
   title: 'Kalliope corpus dataset v1',
   type: 'object',
   '$defs': {
+    floruitPoint: {
+      type: 'object', required: ['value', 'precision', 'era'],
+      properties: {
+        value: { type: 'integer', minimum: 1 },
+        precision: { enum: ['year', 'decade', 'century'] },
+        era: { enum: ['bce', 'ce'] },
+      }, additionalProperties: false,
+    },
+    floruit: {
+      type: 'object', required: ['id', 'preferred', 'certainty', 'approximate', 'wording', 'sources'],
+      properties: {
+        id: { type: 'string', minLength: 1 },
+        preferred: { type: 'boolean' },
+        certainty: { enum: ['certain', 'probable', 'uncertain'] },
+        approximate: { type: 'boolean' },
+        when: { $ref: '#/$defs/floruitPoint' },
+        from: { $ref: '#/$defs/floruitPoint' },
+        to: { $ref: '#/$defs/floruitPoint' },
+        not_before: { $ref: '#/$defs/floruitPoint' },
+        not_after: { $ref: '#/$defs/floruitPoint' },
+        wording: { type: 'string', minLength: 1 },
+        sources: {
+          type: 'array', minItems: 1,
+          items: {
+            type: 'object', required: ['href', 'label'],
+            properties: {
+              href: { type: 'string', format: 'uri', pattern: '^https?://' },
+              label: { type: 'string', minLength: 1 },
+              statement_id: { type: 'string' }, property: { type: 'string' }, data: { type: 'string' },
+            }, additionalProperties: false,
+          },
+        },
+      }, additionalProperties: false,
+      oneOf: [
+        { required: ['when'], not: { anyOf: ['from', 'to', 'not_before', 'not_after'].map(key => ({ required: [key] })) } },
+        { anyOf: [{ required: ['from'] }, { required: ['to'] }], not: { anyOf: ['when', 'not_before', 'not_after'].map(key => ({ required: [key] })) } },
+        { anyOf: [{ required: ['not_before'] }, { required: ['not_after'] }], not: { anyOf: ['when', 'from', 'to'].map(key => ({ required: [key] })) } },
+      ],
+    },
     catalogueIdentifiers: {
       type: 'array',
       minItems: 1,
@@ -191,6 +230,7 @@ const schema = {
         born: { type: ['object', 'null'] },
         baptized: { type: ['object', 'null'] },
         dead: { type: ['object', 'null'] },
+        floruit: { type: 'array', minItems: 1, items: { $ref: '#/$defs/floruit' } },
         canonical_url: { type: 'string', format: 'uri' },
         identifiers: { type: 'object' },
       },
@@ -348,6 +388,7 @@ const buildPoetRecords = (collected) => sortById(
     born: poet.period?.born ?? null,
     baptized: poet.period?.baptized ?? null,
     dead: poet.period?.dead ?? null,
+    ...(poet.period?.floruit == null ? {} : { floruit: poet.period.floruit }),
     canonical_url: `${SITE_URL}/da/works/${poet.id}`,
     identifiers: loadExternalIdentifiers(poet.id),
   }))

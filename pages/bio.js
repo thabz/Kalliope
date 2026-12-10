@@ -1,3 +1,4 @@
+import { formattedFloruit } from '../common/floruit.js';
 import * as Client from '../common/client.js';
 import * as OpenGraph from '../common/opengraph.js';
 import { translatePlace } from '../common/place-names.js';
@@ -105,6 +106,17 @@ export const PersonMeta = ({ poet, lang }) => {
       />
       <PersonMetaLine value={born} label={_('Født', lang)} />
       <PersonMetaLine value={baptized} label={_('Døbt', lang)} />
+      {(poet.period?.floruit ?? []).map(statement => (
+        <PersonMetaLine key={statement.id} label={_('Datering af liv eller virke', lang)} value={
+          <div>
+            <div>{formattedFloruit(statement, lang)}{statement.preferred === true ? ` (${_('Foretrukket', lang)})` : ''}</div>
+            <div style={{ marginTop: '0.5em' }}>»{statement.wording}«</div>
+            {statement.sources.map((source, index) => (
+              <div key={index}><a href={source.href}>{source.label} ↗</a></div>
+            ))}
+          </div>
+        } />
+      ))}
       {coronationMetaLine}
       <PersonMetaLine value={dead} label={_('Død', lang)} />
     </div>

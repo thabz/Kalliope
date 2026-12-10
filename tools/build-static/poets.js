@@ -1,3 +1,4 @@
+import { parseFloruit } from './floruit.js';
 import fs from 'fs';
 import { countries } from '../../common/commondata.js';
 import { flagMap } from '../../common/flags.js';
@@ -149,6 +150,8 @@ const build_poets_first_pass = async collected => {
     }
     const relevantFiles = [
       'tools/build-static/poets.js',
+      'tools/build-static/floruit.js',
+      'common/floruit.js',
       infoFilename,
       catalogFilename,
       `fdirs/${id}/bibliography-primary.xml`,
@@ -214,6 +217,8 @@ const build_poets_first_pass = async collected => {
 
     let period = {};
     if (periodE) {
+      const floruit = parseFloruit(periodE);
+      if (floruit.length > 0) period.floruit = floruit;
       const bornE = getChildByTagName(periodE, 'born');
       const baptizedE = getChildByTagName(periodE, 'baptized');
       const deadE = getChildByTagName(periodE, 'dead');
@@ -287,6 +292,7 @@ const build_poets_first_pass = async collected => {
       has_texts: has.has_texts,
       has_artwork: fs.existsSync(`fdirs/${id}/artwork.xml`),
       has_biography:
+        (period?.floruit?.length ?? 0) > 0 ||
         fs.existsSync(`fdirs/${id}/bio.xml`) ||
         fs.existsSync(`fdirs/${id}/events.xml`) ||
         (period != null &&
@@ -305,7 +311,7 @@ const build_poets_first_pass = async collected => {
 
 const build_poets_json = collected => {
   const poetMetadataDirty = new Set(collected.changedWorkPoetIds ?? []);
-  const parserModified = isFileModified('tools/build-static/poets.js');
+  const parserModified = isFileModified('tools/build-static/poets.js', 'tools/build-static/floruit.js', 'common/floruit.js');
   collected.poets.forEach((poet, id) => {
     if (parserModified === true) {
       poetMetadataDirty.add(id);

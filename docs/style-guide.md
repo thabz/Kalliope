@@ -13,6 +13,7 @@ Læs den relevante specialdokumentation før ændringer på området:
 
 - `docs/kalliope-icons-design.md` ved ændringer i dagsikoner eller
   portrætprioriteringer for **I dag**
+- `docs/floruit.md` ved persondateringer, floruit og mapping af eksterne virkeperioder
 - `docs/xml-info-format.md` ved ændringer i `fdirs/<id>/info.xml`
 - `docs/xml-portraits-format.md` ved ændringer i `portraits.xml`,
   portrætreferencer eller kvadratiske portrætter

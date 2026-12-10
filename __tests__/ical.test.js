@@ -47,6 +47,19 @@ describe('anniversary calendar flags', () => {
     expect(calendar).not.toContain('UID:runeberg-dead');
   });
 
+  it('never creates birth or death anniversaries from floruit', () => {
+    build_anniversaries_ical({ poets: new Map([['musaios', {
+      id: 'musaios', country: 'ancgr', nationality: 'gr', name: { lastname: 'Musaios' },
+      period: { born: { date: '?' }, dead: { date: '?' }, floruit: [{
+        id: 'test', when: { value: 1826, precision: 'year', era: 'ce' },
+        preferred: true, approximate: false, certainty: 'certain',
+        wording: 'test', sources: [{ href: 'https://example.org', label: 'Kilde' }],
+      }] },
+    }]]) });
+    const calendar = writeText.mock.calls[0][1];
+    expect(calendar).toBeNull();
+  });
+
   it('requires the selected nationality to have a flag instead of falling back silently', () => {
     expect(poetFlag({ id: 'kinck', country: 'no' })).toBe('🇳🇴');
     expect(poetFlag({ id: 'test', country: 'se', nationality: 'fi' })).toBe('🇫🇮');
