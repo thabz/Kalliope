@@ -360,6 +360,10 @@
         <optional><ref name="wikidataIdentifier"/></optional>
         <zeroOrMore><element name="dgf-id"><ref name="catalogueIdentifier"/></element></zeroOrMore>
         <zeroOrMore><element name="dv-id"><ref name="catalogueIdentifier"/></element></zeroOrMore>
+        <zeroOrMore><element name="ccf-id">
+          <optional><attribute name="part"><data type="string"><param name="pattern">\S+</param></data></attribute></optional>
+          <ref name="catalogueIdentifier"/>
+        </element></zeroOrMore>
       </interleave>
     </element>
   </define>

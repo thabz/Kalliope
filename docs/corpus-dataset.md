@@ -31,6 +31,11 @@ bogstaver. Numrene identificerer fælles katalogtilknytninger og er hverken
 unikke tekst-id'er eller URL-aliaser. Manglende registrering giver ingen
 katalognøgle; tekst-API'et bruger et tomt objekt uden identifikatorer.
 
+`ccf-id` registrerer CCF særskilt fra DgF og DV i samme arrayformat og tillader
+desuden `part`, fx `{"value":"1","part":"II","variant":"Ab"}`. Del og
+recension har forskellige felter; et fælles nummer opretter ingen
+variantrelation og sammenlægger ingen tekstforekomster.
+
 Nye valgfrie felter kan tilføjes kompatibelt. Inkompatible ændringer kræver en
 ny major-version i URL'en.
 

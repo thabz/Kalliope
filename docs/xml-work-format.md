@@ -555,8 +555,8 @@ Attributter paa `<text>`:
 
 #### Tekstens alternative identifikatorer
 
-I tekstens `<head>` kan `<identifiers>` indeholde `<wikidata>`, `<dgf-id>`
-og `<dv-id>`. DgF og DV er forskellige registre; numrene må ikke blandes.
+I tekstens `<head>` kan `<identifiers>` indeholde `<wikidata>`, `<dgf-id>`,
+`<dv-id>` og `<ccf-id>`. DgF, DV og CCF er forskellige registre; numrene må ikke blandes.
 Beholderen står efter datoer og før noter i den kanoniske formatering.
 
 ```xml
@@ -580,6 +580,13 @@ ikke variant C. Attributterne ændrer ikke selve katalognummeret.
 
 Identifikatorerne er valgfrie og opretter hverken aliases, sammenlægninger
 eller `text/@variant`-relationer. Registrér kun kildebelagte oplysninger.
+
+CCF (*Corpus Carminum Færoensium*) følger samme nummerformat og kvalifikatorer.
+Kun CCF tillader desuden `part` til en navngiven del af et kvad:
+`<ccf-id part="II" variant="Ab">1</ccf-id>`. Del og recension registreres
+hver for sig; en fælles CCF-tilknytning dokumenterer ikke tekstidentitet.
+Feltet bevares som arrayet `ccf-id` i tekst-API og bulkdata, med `value` og
+de faktisk registrerede kvalifikatorer.
 
 I tekst-API'ets `text.identifiers` og bulkpostens `identifiers` bevares
 `wikidata` som en streng. De to katalogtyper er altid arrays med objekter:

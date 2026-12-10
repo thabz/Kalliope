@@ -27,7 +27,19 @@ describe('text identifiers', () => {
     expect(parse('<identifiers><wikidata> Q123 </wikidata></identifiers>')).toEqual({ wikidata: 'Q123' });
   });
 
-  it.each(['dgf-id', 'dv-id'])('rejects invalid or repeated %s numbers', tag => {
+  it('keeps CCF parts separate from recensions and other catalogues', () => {
+    expect(parse('<identifiers><ccf-id part="II" variant="Ab">1</ccf-id>' +
+      '<ccf-id variant="Aa">5</ccf-id><dgf-id>1</dgf-id></identifiers>')).toEqual({
+      'ccf-id': [{ value: '1', part: 'II', variant: 'Ab' }, { value: '5', variant: 'Aa' }],
+      'dgf-id': [{ value: '1' }],
+    });
+    expect(() => parse('<identifiers><ccf-id part=" ">1</ccf-id></identifiers>'))
+      .toThrow(/ugyldig attribut/);
+    expect(() => parse('<identifiers><dgf-id part="II">1</dgf-id></identifiers>'))
+      .toThrow(/ugyldig attribut/);
+  });
+
+  it.each(['dgf-id', 'dv-id', 'ccf-id'])('rejects invalid or repeated %s numbers', tag => {
     for (const number of ['', '0', '-1', '01', '1.5', 'DgF 5', '5 B', ' 5', '5 ', '5\n', '1 og 2', '<b>5</b>']) {
       expect(() => parse(`<identifiers><${tag}>${number}</${tag}></identifiers>`)).toThrow(/positivt heltal/);
     }
