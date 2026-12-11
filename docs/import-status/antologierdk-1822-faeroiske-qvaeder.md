@@ -1,7 +1,8 @@
 # Færøiske Qvæder (1822): kilde og importkontrol
 
-Arbejdsstatus 10. december 2026: kildeinventaret er gennemgået. Transskription
-og korrektur er ikke afsluttet; værket må ikke betegnes som komplet.
+Arbejdsstatus 11. december 2026: tekstimporten er komplet og har registreret
+anden korrektur. Titelbladsbilledet og visuel browserkontrol med skærmskud
+mangler fortsat før endelig PR-levering.
 
 ## Kilde
 
@@ -24,10 +25,10 @@ ikke konstateret sidehuller eller dubletter. Denne kontrol er ikke
 tekstkorrektur. Googles oplyste 630 sider dokumenterer ikke i sig selv en
 mangel i KB-eksemplaret.
 
-## Nødvendig modeludvidelse
+## Implementeret modelunderstøttelse
 
-Færøsk tilføjes som ISO 639-1-sproget `fo`, og færøsk nationalitet som `fo`.
-Traditionelle anonyme kvad skal have en samlepost, mens Lyngbye registreres
+Færøsk understøttes som ISO 639-1-sproget `fo` og nationaliteten `fo`.
+Traditionelle anonyme kvad er samlet under `anonymfo`, mens Lyngbye registreres
 som udgiver og oversætter. Müllers indledning har selvstændigt ophav.
 
 CCF registreres som en særskilt tekstidentifikator `<ccf-id>`, ikke som DgF,
@@ -40,8 +41,8 @@ CCF-identiteten alene dokumenterer ikke, at to konkrete tekster er identiske.
 [Náms registrering af Ísmal fræga kempa](https://snar.fo/index.php?id=48504)
 identificerer CCF 5 Aa og henviser udtrykkeligt til Lyngbye 1822, side 100.
 [Náms registrering af Skrímslið](https://snar.fo/kvaedi/kappakvaedi/ccf-90-skrimslid/ccf-90-ca)
-identificerer CCF 90 Ca og henviser til Lyngbye 1822, side 480. De øvrige
-match skal verificeres særskilt før registrering.
+identificerer CCF 90 Ca og henviser til Lyngbye 1822, side 480.
+CCF-numrene er registreret særskilt på de relevante originaltekster.
 
 ## Titelblad
 
@@ -57,32 +58,47 @@ Kildens originaler står på lige tryksider og oversættelserne på ulige.
 Fodnoter til originalen kan fortsætte på oversættelsens side. Dermed kan
 udgavens fysiske rækkefølge ikke være XML'ens globale tekstorden.
 
-Den planlagte udvidelse er en eksplicit `<pagebreaks order="text"/>` og en
-`source/@facsimile-sequence` på de enkelte paralleltekster. Sekvensen er den
+Værket bruger `<pagebreaks order="text"/>` og
+`source/@facsimile-sequence` på de enkelte tekstposter. Sekvensen er den
 komplette, stigende liste af hovedtekstens enbaserede PDF-sider, fx `73 75 77`.
 `source/@facsimile-pages` bevarer det dækkende interval, inklusive noter.
-Kontrollen skal kræve præcis de deklarerede hovedtekstovergange. Noter skal
-have selvstændige sidestrømme og må ikke ændre hovedtekstens aktive side.
-Inventaret skal samle hovedtekst og noter på deres faktiske fysiske sider;
-det må ikke opfinde tekst på de mellemliggende modsprogssider.
+Kontrollen kræver præcis de deklarerede hovedtekstovergange. Noter har
+selvstændige sidestrømme og ændrer ikke hovedtekstens aktive side.
+Parallelle verscitater i noter bruger egne `<poetry facs="…">`-strømme.
+Inventaret samler fragmenterne på deres fysiske sider.
 
-Denne del er endnu ikke implementeret eller valideret. Den eksisterende
-`poetry/@facs`-specialform for sangstrofer over nodeopslag genbruges ikke som
-omgåelse. Hverken `ignore-tests` eller falske sideskift kan dokumentere en
-korrekt import.
+Regressionstests dækker skiftende parallelsider, fejl i sidesekvenser,
+noter i overskrifter, indlejrede tekster og parallelle verscitater i noter.
+Reviewrettelsen sikrer også, at sideskift i en indlejret note ikke flytter
+teksten i den ydre note. Sidekontrollen finder nu tekstens ejer direkte
+med den eksisterende `textEntryAncestor()` uden gentagne dokumentopslag.
 
-En minimal reproduktion er kørt mod `collectPageBreakIssues`: originalen på
-tryksider 44, 46 og 48, efterfulgt af oversættelsen på 45, 47 og 49.
-Kontrollen afviser `076.jpg` før `075.jpg` og kræver fejlagtigt fire interne
-markører i hvert femsiders interval, selv om hver tekst kun har tre
-hovedtekstsider. Det dokumenterer både rækkefølge- og dækningsproblemet.
-Den planlagte udvidelse skal have regressionskontrol for begge forhold og for
-fodnoter, som fortsætter på en modstående side.
+## Tekstimport og struktur
 
-## Faktisk validering
+XML'en indeholder 41 tekstposter, 59 poesiblokke, 769 fodnoter og otte
+tabeller i noter. De 17 færøske kvad har hver en dansk oversættelse.
+Hovedsektionerne »A. Sigurds Qvad« og »B. Anhang« er registreret uden id.
+De 39 rettelser fra rettelsesarket er indført; arket er registreret som
+`<errata status="applied"/>` med kildeangivelser.
 
-`make test` afsluttede med exitkode 0: 163 testsuiter og 2.967 tests bestod;
-1 suite og 9 tests blev sprunget over. Dette validerer modelændringen til
-færøsk og CCF, ikke en tekstimport. `git diff --check` bestod. Titelblads-QA
-havde status `manual-review`. Der er ikke udstedt korrekturattest eller et
-frosset slutcheckpoint.
+Værket har `status="complete"`, alle tekstposter har
+`korrektur1,korrektur2,kilde,side`, og `<workhead>` indeholder en
+korrekturattest dateret 10. december 2026 med modellen `gpt-6.1-sol`.
+[PR #2565](https://github.com/thabz/Kalliope/pull/2565) dokumenterer den
+udførte visuelle korrektur og det tidligere frosne READY-checkpoint.
+Dette beskriver importens afleverede korrekturgrundlag; senere XML-rettelser
+kræver et opdateret checkpoint før endelig levering.
+
+## Validering og udeståender
+
+`make test` bestod efter reviewrettelserne med exitkode 0: 165 testsuiter
+og 2.981 tests bestod; 1 suite og 9 tests blev sprunget over. Den målrettede
+parallelteksttest består med otte tests, inklusive den nye regression for
+indlejrede noter. Det regenererede sideinventar har 766 tekst-/sideposter
+uden strukturelle auditfejl; dette er ikke en ny visuel korrektur.
+`git diff --check` bestod.
+
+Titelbladets QA har status `manual-review`; billedet er ikke indsat.
+Den ændrede tabelvisning mangler fortsat visuel browserkontrol og et
+skærmskud i PR-beskrivelsen. Disse leverancepunkter er adskilt fra
+tekstimportens registrerede korrekturstatus.

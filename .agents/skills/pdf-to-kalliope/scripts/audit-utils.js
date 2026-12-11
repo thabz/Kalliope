@@ -273,31 +273,48 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
       actualSlots = Array.from(merged.values()).sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));
     }
     if (orderByText === true) {
-      // Each note inherits the page at its anchor, then advances independently.
+      // Nested notes and parallel quotations inherit their anchor page, but
+      // their transitions never advance the containing stream.
+      const isIndependentStream = node =>
+        ['note', 'footnote'].includes(node.nodeName) === true ||
+        (node.nodeName === 'poetry' && node.hasAttribute('facs') === true);
+      const collectStream = (stream, initialFacsimile) => {
+        const ownStream = stream.cloneNode(true);
+        const removeIndependentChildren = node => {
+          Array.from(node.childNodes ?? []).forEach(child => {
+            if (isIndependentStream(child) === true) node.removeChild(child);
+            else removeIndependentChildren(child);
+          });
+        };
+        removeIndependentChildren(ownStream);
+        splitBodyPages(ownStream).forEach((page, index) => {
+          const facsimile = index === 0 ? initialFacsimile : page.transition?.facsimile;
+          const existing = actualSlots.find(slot => slot.facsimile === facsimile);
+          if (existing != null) existing.page.content += '\n' + page.content;
+          else actualSlots.push({ page, facsimile, printedPage: page.transition?.printed_page ?? null,
+            expectedTransition: 'note-page' });
+        });
+        let activeFacsimile = initialFacsimile;
+        const visit = node => {
+          if (node.nodeName === 'pb') activeFacsimile = node.getAttribute('facs');
+          if (isIndependentStream(node) === true) {
+            collectStream(node, node.nodeName === 'poetry' ? node.getAttribute('facs') : activeFacsimile);
+            return;
+          }
+          Array.from(node.childNodes ?? []).forEach(visit);
+        };
+        Array.from(stream.childNodes ?? []).forEach(visit);
+      };
       let activeFacsimile = firstFacsimile;
       const visit = node => {
         if (node.nodeName === 'pb') activeFacsimile = node.getAttribute('facs');
         if (['note', 'footnote'].includes(node.nodeName) === true) {
-          const addFragments = (stream, initialFacsimile) => {
-            splitBodyPages(stream).forEach((page, index) => {
-              const facsimile = index === 0 ? initialFacsimile : page.transition?.facsimile;
-              const existing = actualSlots.find(slot => slot.facsimile === facsimile);
-              if (existing != null) existing.page.content += '\n' + page.content;
-              else actualSlots.push({ page, facsimile, printedPage: page.transition?.printed_page ?? null,
-                expectedTransition: 'note-page' });
-            });
-          };
-          const noteBody = node.cloneNode(true);
-          Array.from(noteBody.getElementsByTagName('poetry')).filter(poetry => poetry.hasAttribute('facs') === true)
-            .forEach(poetry => poetry.parentNode?.removeChild(poetry));
-          addFragments(noteBody, activeFacsimile);
-          Array.from(node.getElementsByTagName('poetry')).filter(poetry => poetry.hasAttribute('facs') === true)
-            .forEach(poetry => addFragments(poetry, poetry.getAttribute('facs')));
+          collectStream(node, activeFacsimile);
           return;
         }
         Array.from(node.childNodes ?? []).forEach(visit);
       };
-      Array.from(head?.getElementsByTagName('footnote') ?? []).forEach(visit);
+      if (head != null) visit(head);
       activeFacsimile = firstFacsimile;
       visit(ownBody);
       actualSlots.sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));

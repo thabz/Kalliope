@@ -617,8 +617,7 @@ const collectPageBreakIssues = (
   pageBreaks.forEach(pageBreak => {
     const facs = pageBreak.getAttribute('facs');
     const facsimilePage = facs == null ? null : parseFacsimilePageNumber(facs);
-    let owner = pageBreak.parentNode;
-    while (owner != null && textEntries(document).includes(owner) === false) owner = owner.parentNode;
+    const owner = orderByText === true ? textEntryAncestor(pageBreak) : null;
     const sourceId = (orderByText === true ? poetryStreamAncestor(pageBreak) ?? noteAncestor(pageBreak) : noteAncestor(pageBreak) ?? poetryStreamAncestor(pageBreak)) ?? (orderByText === true ? owner : facsimileSourceId(pageBreak));
     const previousFacsimilePage = previousFacsimilePages.get(sourceId) ?? null;
     if (

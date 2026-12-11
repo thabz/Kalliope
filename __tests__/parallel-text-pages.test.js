@@ -44,6 +44,26 @@ it('takes the first declared main page even when note coverage starts earlier', 
   expect(buildPageInventory({ xml })[0].facsimile).toBe('043.jpg');
 });
 
+it('keeps nested note transitions independent of the outer note and body', () => {
+  const xml = parallel().replace(
+    '<footnote>Note46<pb n="47" facs="046.jpg"/>Note47</footnote>',
+    '<footnote>Outer46<note>Inner46<pb n="47" facs="046.jpg"/>Inner47</note>OuterStill46<pb n="48" facs="047.jpg"/>Outer48</footnote>',
+  );
+  expect(collectPageBreakIssues('parallel.xml', xml)).toEqual([]);
+  const rows = buildPageInventory({ xml });
+  const page46 = rows.find(row => row.text_id === 'fo' && row.facsimile === '045.jpg');
+  const page47 = rows.find(row => row.text_id === 'fo' && row.facsimile === '046.jpg');
+  const page48 = rows.find(row => row.text_id === 'fo' && row.facsimile === '047.jpg');
+  expect(page46.first_line).toContain('AfterNote46');
+  expect(page46.last_line).toBe('Inner46');
+  expect(page47.first_line).toBe('Inner47');
+  expect(page47.last_line).toBe('Inner47');
+  expect(page48.last_line).toBe('Outer48');
+  const emptyInnerStart = xml.replace('Inner46', '');
+  expect(buildPageInventory({ xml: emptyInnerStart }).find(row =>
+    row.text_id === 'fo' && row.facsimile === '045.jpg').last_line).toBe('Outer46OuterStill46');
+});
+
 it('keeps embedded child transitions out of the parent sequence and inventory', () => {
   const child = '<text id="child"><head><source pages="50-51" facsimile-pages="50-51" facsimile-sequence="50 51"/></head><body><poetry>Child50\n<pb n="51" facs="050.jpg"/>Child51</poetry></body></text>';
   const xml = parallel().replace('Original48</poetry>', `Original48${child}</poetry>`);
