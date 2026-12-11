@@ -28,40 +28,6 @@
 </head>
 <content>
 
-<text id="heibergjl2026121104" skip-index="true">
-<head>
-  <firstline>Første Udgave: Nei, Vaudeville i een Act</firstline>
-  <source facsimile-pages="253"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-1. Første Udgave: Nei, Vaudeville i een Act. Kbhvn. 1836.
-2. Anden Udgave: Skuespil, VII Bind, 1841.
-3. Tredie Udgave: Poetiske Skrifter, VI Bind, 1849.
-</prose>
-</body>
-</text>
-
-<text id="heibergjl2026121102" skip-index="true">
-<head>
-  <title>Personerne</title>
-  <source facsimile-pages="254"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<front>
-<castList>
-<castItem><role>Justitsraad Gamstrup.</role></castItem>
-<castItem><role>Sophie,</role> <roleDesc>hans Broderdatter.</roleDesc></castItem>
-<castItem><role>Candidat Hammer.</role></castItem>
-<castItem><role>Klokker Link.</role></castItem>
-</castList>
-<set rend="center">
-<p>Handlingen foregaaer i Kjøbenhavn, i Justitsraadens Huus.</p>
-</set>
-</front>
-</text>
-
 <text id="heibergjl2026121101" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Nei</title>
@@ -73,12 +39,29 @@
   <dates>
     <performed>1836-06-01</performed>
   </dates>
-  <source pages="251-328"/>
+  <notes>
+    <note>1. Første Udgave: Nei, Vaudeville i een Act. Kbhvn. 1836.<br/>2. Anden Udgave: Skuespil, VII Bind, 1841.<br/>3. Tredie Udgave: Poetiske Skrifter, VI Bind, 1849.</note>
+  </notes>
+  <source pages="250-328" facsimile-pages="254-332"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
+<front>
+<castList>
+<head>
+  Personerne
+</head>
+<castItem><role>Justitsraad Gamstrup.</role></castItem>
+<castItem><role>Sophie,</role> <roleDesc>hans Broderdatter.</roleDesc></castItem>
+<castItem><role>Candidat Hammer.</role></castItem>
+<castItem><role>Klokker Link.</role></castItem>
+</castList>
+<set rend="center">
+<p>Handlingen foregaaer i Kjøbenhavn, i Justitsraadens Huus.</p>
+</set>
+</front>
 <body>
 <prose>
-<center><wrap><small>Skuepladsen forestiller en lille Sal, med en Dør i Baggrunden, som er den almindelige Indgang, og een paa hver Side i Forgrunden, af hvilke den høire (for Tilskuerne) fører til Hammers Værelse, den venstre til Husets øvrige Værelser. I Mellemgrunden tilhøire er et Vindue. Over en Stol i Baggrunden hænger en Slaabrok.</small></wrap></center>
+<pb n="251" facs="254.jpg"/><center><wrap><small>Skuepladsen forestiller en lille Sal, med en Dør i Baggrunden, som er den almindelige Indgang, og een paa hver Side i Forgrunden, af hvilke den høire (for Tilskuerne) fører til Hammers Værelse, den venstre til Husets øvrige Værelser. I Mellemgrunden tilhøire er et Vindue. Over en Stol i Baggrunden hænger en Slaabrok.</small></wrap></center>
 <center><w>Første Scene.</w></center>
 <center><wrap><small><b>Hammer</b>, elegant klædt, i en smuk og modern ny Kjole, træder ud fra sit Værelse.</small></wrap></center>
 <center><w>Hammer</w></center>
