@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="mullerpe" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peter Erasmus</firstname>
+    <lastname>Müller</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1776-05-29</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1834-09-04</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-10" reason="De kontrollerede biografier dokumenterer udgiver-, oversætter- og forskningsarbejde, men ingen sikker placering i katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q1400377</wikidata>
+    <viaf>76413689</viaf>
+    <gnd>117608238</gnd>
+    <biografisk-leksikon-lex-dk>Peter_Erasmus_Müller</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>MPeterErasmusMuller</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

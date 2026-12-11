@@ -178,6 +178,21 @@ const schema = {
         additionalProperties: false,
       },
     },
+    ccfIdentifiers: {
+      type: 'array',
+      items: {
+        type: 'object',
+        required: ['value'],
+        properties: {
+          value: { type: 'string', pattern: '^[1-9][0-9]*$' },
+          variant: { type: 'string', pattern: '^\\S+$' },
+          witness: { type: 'string', pattern: '^\\S+$' },
+          appendix: { type: 'string', pattern: '^\\S+$' },
+          part: { type: 'string', pattern: '^\\S+$' },
+        },
+        additionalProperties: false,
+      },
+    },
     poet: {
       type: 'object',
       required: ['id', 'name', 'country', 'lang', 'type', 'canonical_url'],
@@ -225,6 +240,7 @@ const schema = {
             wikidata: { type: 'string' },
             'dgf-id': { '$ref': '#/$defs/catalogueIdentifiers' },
             'dv-id': { '$ref': '#/$defs/catalogueIdentifiers' },
+            'ccf-id': { '$ref': '#/$defs/ccfIdentifiers' },
           },
           additionalProperties: false,
         },
@@ -274,6 +290,8 @@ public contract. Other fields may be added compatibly.
 Text records may contain \`identifiers\`: \`wikidata\` remains a string;
 \`dgf-id\` and \`dv-id\` are arrays of objects with a positive integer string
 in \`value\` and optional \`variant\`, \`witness\`, and \`appendix\` strings.
+\`ccf-id\` uses the same array format and additionally permits \`part\`, kept
+separate from \`variant\`.
 These catalogue numbers are shared classifications, not unique text IDs or
 URL aliases. Qualifiers preserve case and do not form part of the number.
 

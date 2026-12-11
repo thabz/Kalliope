@@ -62,7 +62,13 @@ const explicitPageBreaks = node => {
 
 // Older texts can record a physical transition only inside an attached note.
 // Keep it in the parent stream unless that stream has its own marker for the page.
+const hasIndependentNoteStreams = node => {
+  const root = node.ownerDocument?.documentElement;
+  return directChild(directChild(root, 'workhead'), 'pagebreaks')?.getAttribute('order') === 'text';
+};
+
 const inheritedNotePageBreaks = note => {
+  if (hasIndependentNoteStreams(note) === true) return [];
   const explicit = explicitPageBreaks(note.parentNode);
   const serializer = new XMLSerializer();
   return Array.from(note.getElementsByTagName('pb')).filter(pageBreak =>
@@ -71,6 +77,7 @@ const inheritedNotePageBreaks = note => {
 
 const serializeWithoutNoteText = node => {
   const raw = serializeChildren(node);
+  if (hasIndependentNoteStreams(node) === true) return stripNotes(raw);
   if (/<(?:note|footnote)\b/u.test(raw) === false) return raw;
   const explicit = explicitPageBreaks(node);
   return raw.replace(/<(note|footnote)\b[^>]*>[\s\S]*?<\/\1>/gu,
@@ -161,7 +168,8 @@ const sourceForText = (workhead, source) => {
 };
 
 const facsimileBeforeFirstPb = (source, workSource, firstPb, printedPage) => {
-  const explicit = source?.getAttribute('facsimile-pages') ?? '';
+  const sequenceFirst = source?.getAttribute('facsimile-sequence')?.trim().split(/\s+/)[0];
+  const explicit = sequenceFirst ?? source?.getAttribute('facsimile-pages') ?? '';
   const explicitFirst = /^(\d+)/.exec(explicit)?.[1];
   if (explicitFirst != null) return `${String(Number(explicitFirst) - 1).padStart(3, '0')}.jpg`;
   const offset = workSource?.getAttribute('facsimile-pages-offset');
@@ -175,9 +183,9 @@ const facsimileBeforeFirstPb = (source, workSource, firstPb, printedPage) => {
   return `${String(Number(match[1]) - 1).padStart(match[1].length, '0')}.jpg`;
 };
 
-const splitBodyPages = (body, { noteNeutral = false } = {}) => {
+const splitBodyPages = (body, { noteNeutral = false, independentNotes = false } = {}) => {
   // Embedded texts render their bodies in context, but not their metadata.
-  const serialized = (noteNeutral ? serializeWithoutNoteText(body) : serializeChildren(body))
+  const serialized = (independentNotes === true ? stripNotes(serializeChildren(body)) : noteNeutral ? serializeWithoutNoteText(body) : serializeChildren(body))
     .replace(/<head\b[^>]*>[\s\S]*?<\/head>/gu, '');
   const pattern = /<pb\b([^>]*)\/>|<poetry\b([^>]*\bfacs="[^"]*"[^>]*)>/g;
   const pages = [];
@@ -213,6 +221,7 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
   const workhead = directChild(document.documentElement, 'workhead');
   const countByFacsimile = directChild(workhead, 'pagebreaks')
     ?.getAttribute('count-by') === 'facsimile';
+  const orderByText = directChild(workhead, 'pagebreaks')?.getAttribute('order') === 'text';
   for (const entry of textEntries(document)) {
     const textId = entry.getAttribute('id') ?? '';
     const head = directChild(entry, 'head');
@@ -221,7 +230,13 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
     const interval = parseSimplePages(pages);
     const body = directChild(entry, 'body') ?? directChild(entry, 'front');
     if (body == null) continue;
-    const bodyPages = splitBodyPages(body, { noteNeutral: true });
+    const ownBody = body.cloneNode(true);
+    if (orderByText === true) {
+      [...Array.from(ownBody.getElementsByTagName('text')), ...Array.from(ownBody.getElementsByTagName('prose'))].forEach(child => {
+        if (directChild(child, 'head') != null && directChild(child, 'body') != null) child.parentNode?.removeChild(child);
+      });
+    }
+    const bodyPages = splitBodyPages(orderByText === true ? ownBody : body, { noteNeutral: true, independentNotes: orderByText });
     const pbs = Array.from(body.getElementsByTagName('pb'));
     const nominalFirstPage = interval?.label(interval.from) ?? (pages || null);
     const firstPrintedPage = source?.getAttribute('first-n') ?? nominalFirstPage;
@@ -257,9 +272,65 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
       });
       actualSlots = Array.from(merged.values()).sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));
     }
+    if (orderByText === true) {
+      // Nested notes and parallel quotations inherit their anchor page, but
+      // their transitions never advance the containing stream.
+      const isIndependentStream = node =>
+        ['note', 'footnote'].includes(node.nodeName) === true ||
+        (node.nodeName === 'poetry' && node.hasAttribute('facs') === true);
+      const collectStream = (stream, initialFacsimile) => {
+        const ownStream = stream.cloneNode(true);
+        const removeIndependentChildren = node => {
+          Array.from(node.childNodes ?? []).forEach(child => {
+            if (isIndependentStream(child) === true) node.removeChild(child);
+            else removeIndependentChildren(child);
+          });
+        };
+        removeIndependentChildren(ownStream);
+        splitBodyPages(ownStream).forEach((page, index) => {
+          const facsimile = index === 0 ? initialFacsimile : page.transition?.facsimile;
+          const existing = actualSlots.find(slot => slot.facsimile === facsimile);
+          if (existing != null) existing.page.content += '\n' + page.content;
+          else actualSlots.push({ page, facsimile, printedPage: page.transition?.printed_page ?? null,
+            expectedTransition: 'note-page' });
+        });
+        let activeFacsimile = initialFacsimile;
+        const visit = node => {
+          if (node.nodeName === 'pb') activeFacsimile = node.getAttribute('facs');
+          if (isIndependentStream(node) === true) {
+            collectStream(node, node.nodeName === 'poetry' ? node.getAttribute('facs') : activeFacsimile);
+            return;
+          }
+          Array.from(node.childNodes ?? []).forEach(visit);
+        };
+        Array.from(stream.childNodes ?? []).forEach(visit);
+      };
+      let activeFacsimile = firstFacsimile;
+      const visit = node => {
+        if (node.nodeName === 'pb') activeFacsimile = node.getAttribute('facs');
+        if (['note', 'footnote'].includes(node.nodeName) === true) {
+          collectStream(node, activeFacsimile);
+          return;
+        }
+        Array.from(node.childNodes ?? []).forEach(visit);
+      };
+      if (head != null) visit(head);
+      activeFacsimile = firstFacsimile;
+      visit(ownBody);
+      actualSlots.sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));
+    }
     let slots = actualSlots;
     const physicalInterval = parseSimplePages(source?.getAttribute('facsimile-pages'));
-    if (includeExpectedPages === true && countByFacsimile === true && physicalInterval != null) {
+    if (includeExpectedPages === true && orderByText === true) {
+      const sequence = (source?.getAttribute('facsimile-sequence') ?? '').trim().split(/\s+/).filter(value => /^[1-9]\d*$/.test(value));
+      const existing = new Set(actualSlots.map(slot => slot.facsimile));
+      slots = [...actualSlots];
+      sequence.forEach(value => {
+        const facsimile = `${String(Number(value) - 1).padStart(3, '0')}.jpg`;
+        if (existing.has(facsimile) === false) slots.push({ page: { content: '' }, facsimile, printedPage: null, expectedTransition: 'pb' });
+      });
+      slots.sort((a, b) => Number.parseInt(a.facsimile, 10) - Number.parseInt(b.facsimile, 10));
+    } else if (includeExpectedPages === true && countByFacsimile === true && physicalInterval != null) {
       const actualByFacsimile = new Map(actualSlots.map(slot => [slot.facsimile, slot]));
       const expectedFacsimiles = Array.from(
         { length: physicalInterval.to - physicalInterval.from + 1 },
@@ -328,8 +399,12 @@ const auditPageInventory = ({ xml, inventory }) => {
   );
   const actualKeys = new Set();
   let previousFacsimile = null;
+  const orderByText = directChild(directChild(parseXml(xml).documentElement, 'workhead'), 'pagebreaks')?.getAttribute('order') === 'text';
+  let previousTextId = null;
   const previousPrintedByText = new Map();
   actual.forEach(row => {
+    if (orderByText === true && previousTextId !== row.text_id) previousFacsimile = null;
+    previousTextId = row.text_id;
     const key = inventoryKey(row);
     if (actualKeys.has(key)) issues.push({ rule: 'duplicate-xml-page', key });
     actualKeys.add(key);

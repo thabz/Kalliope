@@ -1,7 +1,7 @@
 import { CastList, CastGroup } from './cast-list.js';
 import Link from 'next/link';
 import SourceIcon from './source-icon.js';
-import { useContext } from 'react';
+import { createElement, useContext } from 'react';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
 import { Footnote } from './footnotes.js';
@@ -402,6 +402,24 @@ const renderXmlString = (inputString) => {
             }}
           />
         );
+      case 'table':
+      case 'thead':
+      case 'tbody':
+      case 'tr':
+      case 'th':
+      case 'td': {
+        const properties = { key: keySeq++ };
+        if (['th', 'td'].includes(node.nodeName)) {
+          for (const [attribute, property] of [['colspan', 'colSpan'], ['rowspan', 'rowSpan']]) {
+            const value = node.getAttribute(attribute);
+            if (/^[1-9]\d*$/.test(value ?? '')) properties[property] = Number(value);
+          }
+          if (node.nodeName === 'th' && ['row', 'col'].includes(node.getAttribute('scope'))) {
+            properties.scope = node.getAttribute('scope');
+          }
+        }
+        return createElement(node.nodeName, properties, handle_nodes(node.childNodes));
+      }
       case 'column':
         return (
           <div style={{ textAlign: 'left' }} key={keySeq++}>

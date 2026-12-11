@@ -289,6 +289,7 @@
       <optional><attribute name="facsimile"><text/></attribute></optional>
       <optional><attribute name="href"><text/></attribute></optional>
       <optional><attribute name="facsimile-pages"><text/></attribute></optional>
+      <optional><attribute name="facsimile-sequence"><text/></attribute></optional>
       <optional><attribute name="facsimile-pages-num"><text/></attribute></optional>
       <optional><attribute name="facsimile-pages-offset"><text/></attribute></optional>
       <optional><attribute name="first-n"><data type="nonNegativeInteger"/></attribute></optional>
@@ -332,7 +333,7 @@
       <optional><attribute name="type"><text/></attribute></optional>
       <optional><attribute name="lang"><text/></attribute></optional>
       <optional><attribute name="unknown-original-by"><text/></attribute></optional>
-      <ref name="mixed"/>
+      <ref name="noteContent"/>
     </element>
   </define>
 
@@ -360,6 +361,10 @@
         <optional><ref name="wikidataIdentifier"/></optional>
         <zeroOrMore><element name="dgf-id"><ref name="catalogueIdentifier"/></element></zeroOrMore>
         <zeroOrMore><element name="dv-id"><ref name="catalogueIdentifier"/></element></zeroOrMore>
+        <zeroOrMore><element name="ccf-id">
+          <optional><attribute name="part"><data type="string"><param name="pattern">\S+</param></data></attribute></optional>
+          <ref name="catalogueIdentifier"/>
+        </element></zeroOrMore>
       </interleave>
     </element>
   </define>
@@ -661,7 +666,7 @@
       </element>
     </element>
   </define>
-  <define name="pagebreaks"><element name="pagebreaks"><optional><attribute name="count-by"><value>facsimile</value></attribute></optional><empty/></element></define>
+  <define name="pagebreaks"><element name="pagebreaks"><optional><attribute name="order"><value>text</value></attribute></optional><optional><attribute name="count-by"><value>facsimile</value></attribute></optional><empty/></element></define>
   <define name="pictures"><element name="pictures"><ref name="simpleElement"/></element></define>
   <define name="inlineWithoutLineMarkers">
     <zeroOrMore>
@@ -760,7 +765,24 @@
     </element>
   </define>
   <define name="br"><element name="br"><ref name="simpleElement"/></element></define>
-  <define name="footnote"><element name="footnote"><optional><attribute name="editorial"><value>true</value></attribute></optional><optional><attribute name="type"><value>errata</value></attribute></optional><ref name="simpleElement"/></element></define>
+  <define name="noteContent"><zeroOrMore><choice><ref name="mixedWithoutNote"/><ref name="note"/><ref name="table"/></choice></zeroOrMore></define>
+  <define name="table">
+    <element name="table">
+      <optional><element name="thead"><oneOrMore><ref name="tableRow"/></oneOrMore></element></optional>
+      <element name="tbody"><oneOrMore><ref name="tableRow"/></oneOrMore></element>
+    </element>
+  </define>
+  <define name="tableRow"><element name="tr"><oneOrMore><choice>
+    <element name="th"><optional><attribute name="scope"><choice><value>row</value><value>col</value></choice></attribute></optional><ref name="tableCell"/></element>
+    <element name="td"><ref name="tableCell"/></element>
+  </choice></oneOrMore></element></define>
+  <define name="tableCell">
+    <optional><attribute name="colspan"><data type="positiveInteger"/></attribute></optional>
+    <optional><attribute name="rowspan"><data type="positiveInteger"/></attribute></optional>
+    <ref name="inlineWithoutLineMarkers"/>
+  </define>
+
+  <define name="footnote"><element name="footnote"><optional><attribute name="editorial"><value>true</value></attribute></optional><optional><attribute name="type"><value>errata</value></attribute></optional><ref name="noteContent"/></element></define>
   <define name="biblio"><element name="biblio"><ref name="simpleElement"/></element></define>
   <define name="asterism"><element name="asterism"><ref name="simpleElement"/></element></define>
   <define name="blockquote">
