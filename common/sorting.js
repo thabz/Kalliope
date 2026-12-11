@@ -1,3 +1,4 @@
+import { personChronologyYear, knownLifeStart } from './floruit.js';
 const daDK = 'da-DK';
 
 const localesByLang = {
@@ -76,44 +77,21 @@ export const poetsByLastnameForCountry = (country) => {
   };
 };
 
-export const poetsByBirthDateForCountry = (country) => {
-  const byLastname = poetsByLastnameForCountry(country);
-  return (a, b) => {
-    const aStart = a.period?.born ?? a.period?.baptized;
-    const bStart = b.period?.born ?? b.period?.baptized;
-    if (a.period == null || b.period == null) {
-      return byLastname(a, b);
-    } else if (aStart == null || bStart == null) {
-      return byLastname(a, b);
-    } else {
-      const a1 = aStart.date;
-      const b1 = bStart.date;
-      if (a1 === b1) {
-        return byLastname(a, b);
-      } else {
-        return a1 < b1 ? -1 : 1;
-      }
-    }
-  };
+const byPersonChronology = byLastname => (a, b) => {
+  const aYear = personChronologyYear(a.period);
+  const bYear = personChronologyYear(b.period);
+  if (aYear == null && bYear == null) return byLastname(a, b);
+  if (aYear == null) return 1;
+  if (bYear == null) return -1;
+  if (aYear !== bYear) return aYear - bYear;
+  // Preserve the established within-year ordering for known life dates.
+  const aDate = knownLifeStart(a.period)?.date ?? '';
+  const bDate = knownLifeStart(b.period)?.date ?? '';
+  return aDate.localeCompare(bDate) === 0 ? byLastname(a, b) : aDate.localeCompare(bDate);
 };
 
-export const poetsByBirthDate = (a, b) => {
-  const aStart = a.period?.born ?? a.period?.baptized;
-  const bStart = b.period?.born ?? b.period?.baptized;
-  if (a.period == null || b.period == null) {
-    return poetsByLastname(a, b);
-  } else if (aStart == null || bStart == null) {
-    return poetsByLastname(a, b);
-  } else {
-    const a1 = aStart.date;
-    const b1 = bStart.date;
-    if (a1 === b1) {
-      return poetsByLastname(a, b);
-    } else {
-      return a1 < b1 ? -1 : 1;
-    }
-  }
-};
+export const poetsByBirthDateForCountry = country => byPersonChronology(poetsByLastnameForCountry(country));
+export const poetsByBirthDate = byPersonChronology(poetsByLastname);
 
 export const linesPairsByLine = (a, b) => {
   const a1 = a.sortBy;

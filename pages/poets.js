@@ -1,3 +1,4 @@
+import { personChronologyYear } from '../common/floruit.js';
 import { useContext } from 'react';
 import * as Client from '../common/client.js';
 import CommonData from '../common/commondata.js';
@@ -8,7 +9,7 @@ import * as Strings from '../common/strings.js';
 import _ from '../common/translations.js';
 import { kalliopeCrumbs } from '../components/breadcrumbs.js';
 import CountryPicker from '../components/countrypicker.js';
-import { formatYearInterval, parseDate } from '../components/formatteddate.js';
+import { formatYearInterval } from '../components/formatteddate.js';
 import * as Links from '../components/links.js';
 import Page from '../components/page.js';
 import PageLead from '../components/pagelead.js';
@@ -37,6 +38,7 @@ const poetListItem = (poet) => {
               period.baptized == null
                 ? null
                 : { date: period.baptized.date },
+            ...(period.floruit == null ? {} : { floruit: period.floruit }),
             dead: period.dead == null ? null : { date: period.dead.date },
           },
   };
@@ -102,17 +104,9 @@ const groupsByYear = (poets, lang, country) => {
   poets
     .filter((p) => p.type === 'poet')
     .forEach((p) => {
-      let key = _('Ukendt fødeår', lang);
-      if (
-        p.period != null &&
-        (p.period.born != null || p.period.baptized != null) &&
-        (p.period.born ?? p.period.baptized).date !== '?'
-      ) {
-        const start = parseDate((p.period.born ?? p.period.baptized).date);
-        if (start.year != null) {
-          key = poetYearIntervalTitle(start.year);
-        }
-      }
+      let key = _('Ukendt datering', lang);
+      const year = personChronologyYear(p.period);
+      if (year != null) key = poetYearIntervalTitle(year);
       let group = groups.get(key) || [];
       group.push(p);
       groups.set(key, group);
@@ -220,7 +214,7 @@ const Poets = (props) => {
     ) : groupBy === 'year' ? (
       <PageLead>
         {_(
-          'De {adjective} digtere på Kalliope ordnet efter fødselsår. Oversigten giver et kronologisk indblik i samlingens forfattere.',
+          'De {adjective} digtere på Kalliope ordnet kronologisk efter fødsel, dåb eller dokumenteret datering af liv eller virke.',
           lang,
           { adjective }
         )}{' '}
@@ -285,6 +279,6 @@ Poets.getInitialProps = async ({ query: { lang, country, groupBy } }) => {
   return { lang, country, groupBy, groups };
 };
 
-export { groupsByLiteraryPeriod };
+export { groupsByLiteraryPeriod, groupsByYear, poetListItem };
 
 export default Poets;

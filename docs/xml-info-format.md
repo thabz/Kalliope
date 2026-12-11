@@ -211,6 +211,12 @@ bruges som dokumenteret startår i navnenes årsspænd og årssortering, men den
 behandles ikke som fødselsdag i »I dag«, jubilæumskalenderen eller
 aldersberegningen.
 
+## Floruit
+
+`<period>` kan efter `<dead>` indeholde kildebelagte `<floruit>`-udsagn.
+Se [floruit-formatet](floruit.md) for XML/JSON, præcision, usikkerhed,
+kildemapping, visning og sortering. Floruit erstatter aldrig livsdatoer.
+
 ## Literary Periods
 
 ```xml

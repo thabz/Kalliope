@@ -10,6 +10,20 @@
     <dead>
       <date>?</date>
     </dead>
+    <floruit id="dvpp-2025" preferred="true" certainty="certain" approximate="true">
+      <when precision="year" era="bce">150</when>
+      <wording>Pastoral poet. Flourished c. 150 BCE.</wording>
+      <source href="https://dvpp.uvic.ca/mosc1.html">
+        <label>Alison Chapman m.fl.: Moschus, Digital Victorian Periodical Poetry, University of Victoria (2025), efter Oxford Reference.</label>
+      </source>
+    </floruit>
+    <floruit id="kildebelagt-virke" preferred="false" certainty="uncertain">
+      <when precision="century" era="bce">3</when>
+      <wording>gr. Bukoliker fra Syrakus i 3. Aarh. f. Kr. (maaske betydelig senere)</wording>
+      <source href="https://runeberg.org/salmonsen/2/17/0337.html">
+        <label>K. H.: »Moschos«, Salmonsens Konversationsleksikon, 2. udgave, bind XVII, 1924, s. 321.</label>
+      </source>
+    </floruit>
   </period>
   <literary-periods>grc-hellenistisk-og-senantik-litteratur</literary-periods>
   <!-- Salmonsen2,XVII,1924,s321 daterer digteren til3.årh.f.Kr.med eksplicit forbehold for senere datering. Ingen fødsels-/dødsdato udledes af floruit. AtheneIX,s557 angiver originalforfatteren somMoschus. -->

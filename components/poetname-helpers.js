@@ -1,3 +1,4 @@
+import { floruitNamePeriod, knownLifeStart } from '../common/floruit.js';
 import { formattedYearRange } from './formatteddate.js';
 
 const nvl = (x, v) => {
@@ -32,8 +33,8 @@ export function poetNameParts(
 
   if (includePeriod && poet.period != null) {
     const { born, baptized, dead } = poet.period;
-    const start = born ?? baptized;
-    periodPart = formattedYearRange(
+    const start = knownLifeStart(poet.period) ?? born ?? baptized;
+    periodPart = floruitNamePeriod(poet.period, lang) ?? formattedYearRange(
       nvl(start, {}).date,
       nvl(dead, {}).date,
       lang

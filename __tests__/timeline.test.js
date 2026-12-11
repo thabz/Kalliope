@@ -72,7 +72,7 @@ describe('timeline helpers', () => {
     ]);
   });
 
-  it.each([null, {}])('keeps publication events when life dates are unknown (%p)', async period => {
+  it.each([null, {}, { born: { date: '?' }, dead: { date: '?' }, floruit: [{ when: { value: 19, precision: 'century', era: 'ce' } }] }])('keeps publication events when life dates are unknown (%p)', async period => {
     const poet = {
       id: 'test-unknown-dates', type: 'poet', name: { lastname: 'Digter' }, period,
     };

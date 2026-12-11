@@ -74,6 +74,44 @@
       </choice>
       <optional><ref name="coronation"/></optional>
       <optional><ref name="dead"/></optional>
+      <zeroOrMore><ref name="floruit"/></zeroOrMore>
+    </element>
+  </define>
+
+  <define name="floruit-point">
+    <attribute name="precision"><choice><value>year</value><value>decade</value><value>century</value></choice></attribute>
+    <attribute name="era"><choice><value>bce</value><value>ce</value></choice></attribute>
+    <data type="positiveInteger" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"/>
+  </define>
+  <define name="floruit">
+    <element name="floruit">
+      <attribute name="id"><text/></attribute>
+      <optional><attribute name="preferred"><choice><value>true</value><value>false</value></choice></attribute></optional>
+      <optional><attribute name="approximate"><choice><value>true</value><value>false</value></choice></attribute></optional>
+      <optional><attribute name="certainty"><choice><value>certain</value><value>probable</value><value>uncertain</value></choice></attribute></optional>
+      <choice>
+        <element name="when"><ref name="floruit-point"/></element>
+        <group>
+          <element name="from"><ref name="floruit-point"/></element>
+          <optional><element name="to"><ref name="floruit-point"/></element></optional>
+        </group>
+        <element name="to"><ref name="floruit-point"/></element>
+        <group>
+          <element name="not-before"><ref name="floruit-point"/></element>
+          <optional><element name="not-after"><ref name="floruit-point"/></element></optional>
+        </group>
+        <element name="not-after"><ref name="floruit-point"/></element>
+      </choice>
+      <element name="wording"><text/></element>
+      <oneOrMore>
+        <element name="source">
+          <attribute name="href"><text/></attribute>
+          <optional><attribute name="statement-id"><text/></attribute></optional>
+          <optional><attribute name="property"><text/></attribute></optional>
+          <element name="label"><text/></element>
+          <optional><element name="data"><text/></element></optional>
+        </element>
+      </oneOrMore>
     </element>
   </define>
 

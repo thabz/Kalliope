@@ -36,3 +36,16 @@ it('skips gallery-only images and selects another eligible birthday portrait', a
     expect.objectContaining({ src: 'adult.jpg' }),
   ]);
 });
+
+it('does not turn floruit into a birthday or death day', async () => {
+  writeJSON.mockClear();
+  await build_todays_events_json({ poets: new Map([['musaios', {
+    id: 'musaios', name: { lastname: 'Musaios' }, country: 'ancgr',
+    has_portraits: false,
+    period: { born: { date: '?' }, dead: { date: '?' }, floruit: [{
+      id: 'source', when: { value: 5, precision: 'century', era: 'ce' },
+    }] },
+  }]]) });
+  const events = writeJSON.mock.calls.flatMap(([, value]) => value);
+  expect(events).toEqual([]);
+});

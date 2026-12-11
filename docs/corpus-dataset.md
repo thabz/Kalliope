@@ -149,3 +149,9 @@ og sektionernes titler, den omgivende tekst og den seneste genkendelige
 sceneoverskrift før digtet. Et navngivet underværk som *Freyas Altar*
 foretrækkes frem for samlingens titel. Placering og linktekst gengives på
 sidens sprog; manglende scener udledes ikke af dialogen.
+
+Digterposter kan have `floruit`, et array med kildebelagte persondateringer.
+Strukturen svarer til `period.floruit` i person-API'et og bevarer præcision,
+usikkerhed, foretrukken datering, original ordlyd og strukturerede kilder.
+Se [floruit-formatet](floruit.md). Feltet er valgfrit; eksisterende `born`,
+`baptized` og `dead` ændres ikke. Floruit er ikke levetid.
