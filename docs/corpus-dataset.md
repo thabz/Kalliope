@@ -21,6 +21,11 @@ filstørrelser, SHA-256-checksummer, antal poster, relationer og genbrugsnoter.
 
 `id`, `poet_id`, `work_id`, `canonical_text_id`, `canonical_url` og `api_url`
 udgør sammen med de dokumenterede posttyper den offentlige v1-kontrakt.
+Tekstposter kan have `debut: true` (litterær debut) og `first_print: true`
+(førstetryk). Begge felter er valgfrie og gælder kun den konkrete forekomst.
+Samme felter findes på `text` og de enkelte poster i `text.variants` i
+tekst-API'et. Fravær af en markering betyder, at den ikke er registreret.
+
 Tekstposter kan have det valgfrie felt `identifiers`, som også findes som
 `text.identifiers` i tekst-API'et. `wikidata` er en streng. `dgf-id` og `dv-id`
 er arrays med objekter, fx

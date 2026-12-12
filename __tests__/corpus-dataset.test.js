@@ -50,6 +50,7 @@ describe('versioned corpus dataset', () => {
     ).documentElement;
     const textData = {
       text: {
+        debut: true, first_print: true,
         identifiers: getIdentifiers(head, identifierAllowlist.text),
         content_lang: 'da',
         source: { pages: '12–13' },
@@ -76,6 +77,7 @@ describe('versioned corpus dataset', () => {
       expect(readFile).toHaveBeenCalledWith(textPath('two'), 'utf8');
       expect(diskRecords.map(record => record.id)).toEqual(['one', 'two']);
       expect(diskRecords[0]).toEqual(expect.objectContaining({
+        debut: true, first_print: true,
         identifiers: {
           'dgf-id': [{ value: '5', variant: 'B', witness: 'b' }, { value: '149', appendix: 'c' }],
           'dv-id': [{ value: '59' }],

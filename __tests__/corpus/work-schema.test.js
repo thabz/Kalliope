@@ -22,6 +22,15 @@ describe('kalliopework RELAX NG schema', () => {
 
   const sourceWork = source => `<kalliopework id="1900" author="digter"><workhead><title>Digte</title><year>1900</year>${source}</workhead></kalliopework>`;
 
+  it('accepts only explicit true publication flags on text occurrences', () => {
+    const work = poetryWork('Første linje');
+    const flagged = attributes => work.replace('<text ', `<text ${attributes} `);
+    expect(() => validate(flagged('debut="true" first-print="true"'))).not.toThrow();
+    expect(() => validate(flagged('debut="false"'))).toThrow();
+    expect(() => validate(flagged('first-print="1"'))).toThrow();
+    expect(() => validate(work.replace('<workhead>', '<workhead debut="true">'))).toThrow();
+  });
+
   it('validates all tracked works', () => {
     const files = trackedWorkFilenames();
     expect(files.length).toBeGreaterThan(0);

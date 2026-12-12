@@ -82,6 +82,12 @@ digtere.
 
 ## XML-data
 
+- Brug kun `debut="true"` og `first-print="true"` på den konkrete oprindelige
+  `<text>`. Angiv en verificerbar kilde i en XML-kommentar umiddelbart før
+  teksten, helst med URL. Én kommentar kan dokumentere begge markeringer.
+  Overfør aldrig markeringerne til genoptryk, og udled dem aldrig af den
+  ældste forekomst i Kalliope.
+
 - Agenttilføjede noter må kun indeholde korte, konkrete fakta, som er direkte
   dokumenteret i en verificeret, offentligt tilgængelig internetkilde. Angiv
   kilden. Agenter må aldrig tilføje referater, analyser, fortolkninger eller

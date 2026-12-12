@@ -545,6 +545,8 @@ Attributter paa `<text>`:
 
 - `id`: globalt tekst-id. Bruges i URL'er og links.
 - `author`: valgfrit forfatter-id, hvis teksten har en anden forfatter end værket.
+- `debut="true"`: forfatterens litterære debut.
+- `first-print="true"`: tekstens førstetryk.
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
 - `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
@@ -552,6 +554,33 @@ Attributter paa `<text>`:
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
   `pagebreak-count` springer kun sammenligningen mellem `source/@pages` og antal
   `<pb>` over for teksten.
+
+#### Litterær debut og førstetryk
+
+Markér kun den konkrete oprindelige offentliggørelse. De to attributter er
+uafhængige. Udelad attributten, når forholdet ikke er dokumenteret. Kun
+værdien `true` er tilladt. Hverken datoen eller rækkefølgen af Kalliopes
+udgaver er i sig selv belæg.
+
+Angiv en verificerbar kilde, helst med URL, i en XML-kommentar umiddelbart
+før `<text>`. Én kommentar kan dække begge oplysninger. Eksempel på starten
+af en registrering af det oprindelige avistryk af *Raab til Polen* med et
+illustrativt tekst-id.
+
+```xml
+<!-- Debut og førstetryk: https://tekstnet.dk/books/paludan-mueller-fr_dandserinden/introduction/ -->
+<text id="eksempel" debut="true" first-print="true">
+```
+
+Kommentaren er redaktionel og vises ikke. Bevar den almindelige kildeangivelse.
+Et genoptryk kan henvise til originaltrykket med `variant`. Under »Andre
+udgaver« vises markeringerne ved den udgave, de tilhører.
+
+Debuten vises på forfatterens biografiside, også for tekster med særskilt
+`author`. Datoen hentes fra tekstens `dates/published`, ellers fra udgavens
+udgivelsesdato eller år. Kun daterede debuter vises på tidslinjen.
+En eksisterende tekstbegivenhed i digterens `events.xml` med samme dato og
+link til samme tekst vises i stedet for den automatiske begivenhed.
 
 #### Tekstens alternative identifikatorer
 

@@ -15,6 +15,20 @@ const poet = {
   },
 };
 
+it('links the debut in both biography and timeline', () => {
+  const debut = { id: 'sang', title: 'Sang', date: '1831-03-08' };
+  const html = renderToStaticMarkup(
+    <LangContext.Provider value="da">
+      <BioPage lang="da" poet={{ ...poet, id: 'test', country: 'dk', debuts: [debut] }}
+        portraits={[]} biographies={[]} identifiers={{}}
+        timeline={[{ type: 'debut', date: debut.date, debut }]} />
+    </LangContext.Provider>
+  );
+  expect(html).toContain('8/3 1831');
+  expect(html.match(/href="\/da\/text\/sang"/g)).toHaveLength(2);
+  expect(html.match(/Litterær debut/g)).toHaveLength(2);
+});
+
 describe('biography timeline artwork', () => {
   it('renders the artist and museum links from the timeline image metadata', () => {
     const html = renderToStaticMarkup(
