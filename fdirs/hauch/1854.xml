@@ -125,6 +125,11 @@ Da de syngende Væld gled ham med Gjøglen forbi.
   <subtitle>(Af Athene, 1816.)</subtitle>
   <firstline>Heiser nu Seil, mine Vers! nu Poseidon er gunstig, og Phoibos</firstline>
   <source pages="4-10"/>
+  <places>
+    <place ref="rhodes" relation="mentioned"/>
+    <place ref="pindus" relation="mentioned"/>
+    <place ref="lethe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -668,6 +673,9 @@ Der fletter jeg en Krands omkring min Mage.
   <subtitle>Et Ungdoms-Forsøg</subtitle>
   <firstline>Ja jeg vil søge mig op et Eden</firstline>
   <source pages="21-25"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1313,6 +1321,9 @@ Forvandled hendes Blik.
   <linktitle>Borgjomfruen</linktitle>
   <firstline>Der stander en Borg over Høie</firstline>
   <source pages="43-44"/>
+  <places>
+    <place ref="rhine" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1747,6 +1758,9 @@ De var nu visnet hen.
   <subtitle>(Af Robert Fulton)</subtitle>
   <firstline>For mange Gaver takker jeg ham</firstline>
   <source pages="57-61"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2616,6 +2630,9 @@ Han trives kun slet i Buur.
   <subtitle>ved Studenternes Besøg i Norge, i Sommeren 1851.</subtitle>
   <firstline>Vi seiled herhid med Jubelsang</firstline>
   <source pages="90-91"/>
+  <places>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2668,6 +2685,9 @@ Bag Lindens beskyttende Grene.
   <title>Ved min Tilbagekomst til Norge i Aaret 1851</title>
   <firstline>Her saae jeg Lyset først bag Fjeldets Tinde</firstline>
   <source pages="92-93"/>
+  <places>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2774,6 +2794,9 @@ Og Sangen skal staae som hans evige Minde
   </dates>
   <source pages="96-97"/>
   <keywords>oehlenschlaeger</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2876,6 +2899,9 @@ Om Astolph den herlige Sang.
   <firstline>Heel modig paa min Vandring kom jeg til dig engang</firstline>
   <source pages="100-101"/>
   <keywords>tieck</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2968,6 +2994,9 @@ Før atter der vil fødes slig en Mand.
   <subtitle>(Skrevet i Aaret 1848).</subtitle>
   <firstline>Du høie Nordens Dronning</firstline>
   <source pages="104-105"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3357,6 +3386,10 @@ Til vi Din Lige skue skal igjen;
   </subtitle>
   <firstline>Saa est Du da nu skriinlagt Hakon Jarl</firstline>
   <source pages="118-122"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="hekla" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3609,6 +3642,9 @@ Det er den Skat, der er os ene kjær.
   <title>Ved det skandinaviske Naturforskermøde 1840</title>
   <firstline>Hvor dunkle Fjorde gjennem Landet trænger</firstline>
   <source pages="128-130"/>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3728,6 +3764,10 @@ Med Lyst.
   <title>Nordisk Sang, 1845</title>
   <firstline>Skjøndt Seclerne flygte som Drømme</firstline>
   <source pages="133-135"/>
+  <places>
+    <place ref="nordic-countries" relation="subject" primary="true"/>
+    <place ref="scania" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3795,6 +3835,9 @@ Da vorder vort Land til et Heelt.
   <subtitle>(skreven i Aaret 1848)</subtitle>
   <firstline>Nu svæver dristig frem det danske Flag</firstline>
   <source pages="136-137"/>
+  <places>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5368,6 +5411,10 @@ Men Blodet viger bort fra Winfreds Læber.
   <title>Den gamle Ganger</title>
   <firstline>Prinds Carlo har sig vendt fra Verdens Tant</firstline>
   <source pages="193-197"/>
+  <places>
+    <place ref="kingdom-of-naples" relation="setting"/>
+    <place ref="vesuvius" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6022,6 +6069,9 @@ Og brister af inderlig Smerte.
   </subtitle>
   <firstline>Alt funkler Stjernen over Kirkens Tag</firstline>
   <source pages="216-227"/>
+  <places>
+    <place ref="medieval-st-albani-church" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6354,6 +6404,13 @@ Saa synker livløs han til Kongens Fødder.
   <title>Kong Olaf og hans Skaller</title>
   <firstline>Konning Olaf sidder i Garderik med sine gode Hofmænd</firstline>
   <source pages="228-236"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+    <place ref="gardariki" relation="setting"/>
+    <place ref="novgorod" relation="setting"/>
+    <place ref="trondheim" relation="setting"/>
+    <place ref="stiklestad" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6512,6 +6569,10 @@ Der voxe favre Blomster paa Fjeldet.
     <note editorial="true">Inspireret af Anders Sørensen Vedels <xref poem="vedel2000050406"/></note>
   </notes>
   <source pages="237-238"/>
+  <places>
+    <place ref="haraldsted" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6688,6 +6749,9 @@ Mens Bølgen sig vælter om Danrigets Ø.
   <title>Schveitseren</title>
   <firstline>Farvel du gamle Qvinde, nu gaaer jeg, mens jeg kan</firstline>
   <source pages="244-246"/>
+  <places>
+    <place ref="france" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7313,6 +7377,12 @@ Der reddet har sin Søn.
   <title>Dionysos</title>
   <firstline>Hesperus vifted sin Fakkel i Luft, da bragtes en ukjendt</firstline>
   <source pages="266-271"/>
+  <places>
+    <place ref="mount-tmolus" relation="setting"/>
+    <place ref="cayster" relation="mentioned"/>
+    <place ref="styx" relation="mentioned"/>
+    <place ref="greek-underworld" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7462,6 +7532,11 @@ Synerne svandt som en Drøm i Morgendæmringens Tvelys.
   <firstline>Festlig bredte sig Faklernes Glands fra kneisende Høisal</firstline>
   <source pages="272-278"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="sparta" relation="setting"/>
+    <place ref="eurotas" relation="setting"/>
+    <place ref="greek-underworld" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

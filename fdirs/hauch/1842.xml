@@ -116,6 +116,11 @@ Og de syngende Væld gled ham med Giøglen forbi.
   <subtitle>(Af Athene, 1816.)</subtitle>
   <firstline>Heiser nu Seil, mine Vers! nu Poseidon er gunstig, og Phoibos</firstline>
   <source pages="4-11"/>
+  <places>
+    <place ref="rhodes" relation="mentioned"/>
+    <place ref="pindus" relation="mentioned"/>
+    <place ref="lethe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -545,6 +550,9 @@ Og beseirer Nattens Gys.
   <subtitle>Et Ungdoms-Forsøg</subtitle>
   <firstline>Ja jeg vil søge mig op et Eden</firstline>
   <source pages="19-23"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1729,6 +1737,9 @@ Og nøgen Sandhed være skal dens Smykke.
   <firstline>Heel modig paa min Vandring kom jeg til dig engang</firstline>
   <source pages="65-66"/>
   <keywords>tieck</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1776,6 +1787,9 @@ Selv naar de skiule Sangeren i udenlandsk Dragt.<note editorial="true">Dragt.]Dr
   <firstline>Hvi funkler nu saa stærkt hver Ynglings Øie?</firstline>
   <source pages="67-68"/>
   <keywords>thorvaldsen</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3977,6 +3991,13 @@ Saa synker livløs han til Kongens Fod.
   <title>Kong Olaf og hans Skaller</title>
   <firstline>Konning Olaf sidder i Garderik med sine gode Hofmænd</firstline>
   <source pages="149-158"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+    <place ref="gardariki" relation="setting"/>
+    <place ref="novgorod" relation="setting"/>
+    <place ref="trondheim" relation="setting"/>
+    <place ref="stiklestad" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4134,6 +4155,10 @@ Der voxe favre Blomster paa Fieldet.
     <note editorial="true">Inspireret af Anders Sørensen Vedels <xref poem="vedel2000050406"/></note>
   </notes>
   <source pages="159-160"/>
+  <places>
+    <place ref="haraldsted" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -4176,6 +4201,9 @@ Det har du tit betalt med dit reneste Blod.
   <title>Sveitseren</title>
   <firstline>Farvel du gamle Qvinde, nu gaaer jeg, mens jeg kan</firstline>
   <source pages="161-163"/>
+  <places>
+    <place ref="france" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4425,6 +4453,11 @@ Mens Klokkerne klang over Dale.
   <firstline>Festlig bredte sig Faklernes Glands fra kneisende Høisal</firstline>
   <source pages="171-182"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="sparta" relation="setting"/>
+    <place ref="eurotas" relation="setting"/>
+    <place ref="greek-underworld" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

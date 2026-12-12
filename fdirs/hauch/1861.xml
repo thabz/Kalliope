@@ -29,6 +29,9 @@
     <picture src="frederiksborg-slotsbrand.jpg" museum="fnm">Joachim Ferdinand Richardt: <i>Frederiksborg Slots Brand</i>, 1859.</picture>
   </pictures>
   <source pages="1-3"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -159,6 +162,9 @@ Dem vi aldrig svige.
   <toctitle>Sang for de Danske Studenter (paa Upsalatoget)</toctitle>
   <firstline>Naar Linden grønnes, og naar Gjøgen kommer</firstline>
   <source pages="6-8"/>
+  <places>
+    <place ref="nordic-countries" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -311,6 +317,9 @@ Du Dronning ved de blomstrende Linde!
   <title>Til Samme</title>
   <firstline>Mangen Leg af Lykkens Luner maatte Danmark see</firstline>
   <source pages="12"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -449,6 +458,9 @@ Og sænkes i Glemselens Vande.
     <!--  Carsten Hauch: <i>Udvalgte Skrifter</i>, I-III, Poul Schjærf (red.), Holbergselskabet, Kbh., 1926-29, bd. III, pp. 251-252. -->
   </notes>
   <source pages="17-18"/>
+  <places>
+    <place ref="vossavangen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -687,6 +699,14 @@ Skues nøgen i sin Afmagt gjennem Sandheds Glar.
   <firstline>Sangrige Danmark, Du Moder til Helte</firstline>
   <!-- Carsten Hauch: <i>Udvalgte Skrifter</i>, I-III, Poul Schjærf (red.), Holbergselskabet, Kbh., 1926-29, bd. III, pp.255-256. -->
   <source pages="31-32"/>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+    <place ref="scania" relation="mentioned"/>
+    <place ref="kullaberg" relation="mentioned"/>
+    <place ref="kronborg-castle" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -746,6 +766,9 @@ Visselig troer jeg, jeg valgte den her.
   <firstline>Høit imod Norden i en stille Dal</firstline>
   <!--  Carsten Hauch: <i>Udvalgte Skrifter</i>, I-III, Poul Schjærf (red.), Holbergselskabet, Kbh., 1926-29, bd. III, pp. 257-259. -->
   <source pages="33-36"/>
+  <places>
+    <place ref="nordic-countries" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -932,6 +955,9 @@ Ved Vandbølgens Sang.
   <title>De tvende Veie</title>
   <firstline>Du til Poesi vil offre dit Liv, ak, har Du nøie betænkt det</firstline>
   <source pages="40-43"/>
+  <places>
+    <place ref="castalian-spring" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1558,6 +1584,9 @@ Naar Dødningskibet fører Dig til Hjemmets fjerne Kyst.
   <subtitle>Et Phantasibillede fra Folkevandringernes Tid</subtitle>
   <firstline>Norden i stærke Strømme frem mod Syden brød</firstline>
   <source pages="64-68"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3071,6 +3100,12 @@ Før Kræfterne spredes og Tiden sig ender.
   <title>Olaf den Helliges Syn</title>
   <firstline>Da Kong Olafs kjække Helte</firstline>
   <source pages="119-125"/>
+  <places>
+    <place ref="trondheim" relation="setting"/>
+    <place ref="norway" relation="setting"/>
+    <place ref="sogn" relation="mentioned"/>
+    <place ref="finnmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3261,6 +3296,10 @@ Gjennem Tidens Nat.
   <subtitle>Efter et svensk Folkesagn</subtitle>
   <firstline>Grev Birger hersked i Gotland</firstline>
   <source pages="126-138"/>
+  <places>
+    <place ref="gotland" relation="setting"/>
+    <place ref="finsta" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3660,6 +3699,9 @@ Dig til min egen Brud.''
   <title>Falken</title>
   <firstline>Det var en deilig Morgen og Solen skinned klar</firstline>
   <source pages="141-147"/>
+  <places>
+    <place ref="gurre-lake" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3822,6 +3864,11 @@ Ugjerne jeg den mister, hvor trodsig end den er.''
   <title>Den fremmede Jomfru</title>
   <firstline>Saa red den ædle Konning ad Markerne hen</firstline>
   <source pages="148-151"/>
+  <places>
+    <place ref="oresund" relation="mentioned"/>
+    <place ref="wendland-baltic" relation="mentioned"/>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4017,6 +4064,9 @@ Da var det ved Midnatstide.
   <title>Valdemars Fest</title>
   <firstline>Kong Volmer havde bygget et Slot ved Vordingborg</firstline>
   <source pages="156-158"/>
+  <places>
+    <place ref="holstein" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4294,6 +4344,9 @@ Og elsker kun den Munkesang, der snart er forbi.''
   <title>Ridderspillet</title>
   <firstline>Saasnart de atter stode bag Borgens høie Tind</firstline>
   <source pages="169-174"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4446,6 +4499,15 @@ Men hvad hun dengang tænkte, det blev kun seent bekjendt.
   <title>Herr Eckhard og hans Planer</title>
   <firstline>Den næste Morgen jaged Kong Volmer under Ø</firstline>
   <source pages="175-178"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+    <place ref="riberhus" relation="mentioned"/>
+    <place ref="odense" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="lubeck" relation="mentioned"/>
+    <place ref="gotland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4655,6 +4717,10 @@ Og hvad de siden talte, det er mig ei bekjendt.
   <title>Fru Helvig</title>
   <firstline>Hr. Eckhard og Fru Helvig heel tidt hinanden saae</firstline>
   <source pages="184-188"/>
+  <places>
+    <place ref="schlei" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4772,6 +4838,10 @@ Og lære Skovens Ulve at trække Bondens Plov.''
   <title>Hexen spaaer Kong Valdemar</title>
   <firstline>Kong Volmer rider ved Maaneglands</firstline>
   <source pages="189-191"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4839,6 +4909,13 @@ Fru Helvig har sendt Dig hid.''
   <title>Valdemar beiler til Tovelille</title>
   <firstline>Eng og Ager grønnedes, der blomstred Bøg og Riis</firstline>
   <source pages="192-195"/>
+  <places>
+    <place ref="zealand" relation="setting"/>
+    <place ref="lubeck" relation="mentioned"/>
+    <place ref="wendland-baltic" relation="mentioned"/>
+    <place ref="visby" relation="mentioned"/>
+    <place ref="saxony" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5369,6 +5446,10 @@ Om Hevnen hun hemmelig drømmer.
   <title>Kongens Kjærlighed vinder Seier</title>
   <firstline>Om nu det var den Trolddom, der var i Ringen lagt</firstline>
   <source pages="214-218"/>
+  <places>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5543,6 +5624,12 @@ I vogte den Jomfru vel!
   <title>Herr Eckhard gjester igjen Danmark</title>
   <firstline>Ved Midsommertide, da Dagen var lang</firstline>
   <source pages="222-226"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+    <place ref="holstein" relation="mentioned"/>
+    <place ref="mecklenburg" relation="mentioned"/>
+    <place ref="vestervig" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5665,6 +5752,9 @@ Af alle de danske Konger den Herre bedst jeg lider.''
   <title>Kampen i Skoven</title>
   <firstline>Kong Volmer havde dvælet, til Mørket faldt paa</firstline>
   <source pages="227-234"/>
+  <places>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5989,6 +6079,11 @@ I Dronningens Andagt fandt Mængden megen Trøst.
   <title>Fru Helvigs Hevn</title>
   <firstline>Fru Tove sad i Gaarden, da stod ved Borgeled</firstline>
   <source pages="241-246"/>
+  <places>
+    <place ref="rugen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="st-clare-roskilde" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6121,6 +6216,10 @@ Og glemmer Din Skam, at Du var en Slegfredqvinde.''
   <title>Valdemar vender tilbage</title>
   <firstline>Kong Volmers høie Snekke sig gynged under Ø</firstline>
   <source pages="247-250"/>
+  <places>
+    <place ref="gurre-lake" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6285,6 +6384,10 @@ Vil der Du hvile, maa Du først forgaae.''
   <title>Hvorledes det siden gik</title>
   <firstline>Atter dog sig reiste Kong Volmer i sin Kraft</firstline>
   <source pages="254-256"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+    <place ref="gurre-lake" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6342,6 +6445,9 @@ Hendes Læbe var blegnet, og Øiets Ild var slukt.
   <title>Kong Valdemars sidste Stund</title>
   <firstline>Kong Volmer styred Landet i fem og tredive Aar</firstline>
   <source pages="257-259"/>
+  <places>
+    <place ref="gurre-lake" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6522,6 +6628,11 @@ Til Verdens og Tidernes Ende.
   <title>Slutning</title>
   <firstline>Valdemars og Helvigs Datter</firstline>
   <source pages="264-267"/>
+  <places>
+    <place ref="soro-abbey-church" relation="setting"/>
+    <place ref="isefjord" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -152,6 +152,9 @@ Mens Oldtidens Aander omsvæved Dit Øie.
   <firstline>Reen uskyldig kun Du leved for Dit ædle Digterkald</firstline>
   <source pages="8-9"/>
   <keywords>ingemann</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -191,6 +194,9 @@ At Du Dannmarks Hjerte smelted ved Din Harpes milde Klang.
     <!-- http://www.kb.dk/images/billed/2010/okt/billeder/object6056/da/-->
   </pictures>
   <source pages="10-11"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -473,6 +479,9 @@ Er længst i Graven lagt.
   <firstline>Nys førtes Kongen bort paa sorten Baare</firstline>
   <source pages="21-23"/>
   <keywords>frederik7</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -544,6 +553,9 @@ Og aldrig skal Fjenden den troede med Fod;
   <title>Fædrelandssang</title>
   <firstline>Saa er forstummet nu den stolte Tale</firstline>
   <source pages="24-26"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -622,6 +634,9 @@ Vi vandt kun det bittre Minde.
     <event>1866-07-14</event>
   </dates>
   <source pages="27-32"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -780,6 +795,9 @@ Saa viis det nu med Handling, ei med Ord.
   <subtitle>(Da Slesvigerne gjæstede Kjøbenhavn)</subtitle>
   <firstline>Vort Danmark var et herligt Land</firstline>
   <source pages="33-35"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -898,6 +916,9 @@ Vi hilse den med Gammen og Glæde.
   <firstline>Vort Land, vort elskte Fædreland!</firstline>
   <source pages="38-40"/>
   <keywords>frederik7</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -961,6 +982,11 @@ Omsnoer den danske Strand.
   <firstline>Hellige Forbund, der nys blev begrundet</firstline>
   <source pages="41-43"/>
   <keywords>frederik7</keywords>
+  <places>
+    <place ref="denmark" relation="subject"/>
+    <place ref="oresund" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1029,6 +1055,9 @@ Det er Jert fagreste Smykke.
   <title>Ved Carl den Femtendes Besøg i Kjøbenhavn 1862</title>
   <firstline>Der boer en Kongeslægt med Glands</firstline>
   <source pages="44-45"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1075,6 +1104,9 @@ Vi frygter ei den hele Jord
     <performed>1887-05-26</performed>
   </dates>
   <source pages="46-50"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1300,6 +1332,9 @@ Lær at vente til Høstens Dag!
   <title>En stor Samtidig</title>
   <firstline>Jeg har en mægtig Ven</firstline>
   <source pages="58-59"/>
+  <places>
+    <place ref="parnassus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2296,6 +2331,10 @@ At dog vi ginge fremad, skjøndt ei det syntes saa.
   <title>Ledas Sønner</title>
   <firstline>Orion glimter i sin Midnatsglands</firstline>
   <source pages="102-109"/>
+  <places>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="pindus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2437,6 +2476,10 @@ Kastor og den høie Pollux glimted med det vante Skjær.
   <title>Den Lykkeligste</title>
   <firstline>Hvo var den Lykkeligste her paa Jord?</firstline>
   <source pages="110-115"/>
+  <places>
+    <place ref="golgotha" relation="setting"/>
+    <place ref="galilee" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

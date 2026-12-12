@@ -4004,6 +4004,9 @@ Naar vi til Murene hist trille hans mødige Been.
   <title>Isefiorden</title>
   <firstline>Du gamle, sølvblaa, stille, klare</firstline>
   <source pages="111-112"/>
+  <places>
+    <place ref="isefjord" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4968,6 +4971,10 @@ Til næste christne Land, og dette Land var Fyen.
   <title>Reisen fra Nyborg til Svendborg</title>
   <firstline>Som nu i smukke Rime-Vers</firstline>
   <source pages="137-140"/>
+  <places>
+    <place ref="nyborg" relation="setting" primary="true"/>
+    <place ref="svendborg" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
