@@ -889,6 +889,9 @@ véd alle, hvad de nu ikke véd!
   <title>Vandringer</title>
   <firstline>Jeg har vandret ad vide, vide Veje</firstline>
   <source pages="38-47" facsimile-pages="46-55"/>
+  <places>
+    <place ref="canaan" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1241,6 +1244,9 @@ jeg er et bortblæst Blad!
   <title>To Digte fra Dover</title>
   <firstline>Det regner i Dag i Dover</firstline>
   <source pages="51-53" facsimile-pages="59-61"/>
+  <places>
+    <place ref="dover" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2182,6 +2188,9 @@ rejser dem det Mindesmærke:
   <dates><performed>1909-12-04</performed></dates>
   <source pages="88-96" facsimile-pages="96-104"/>
   <keywords>kroyer</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2397,6 +2406,11 @@ din Sol vil straale skønt og ungt
   <firstline>I Dagens graa Decemberdis et Syn</firstline>
   <source pages="97-100" facsimile-pages="105-108"/>
   <keywords>bjoernson,grundtvig,heibergjl</keywords>
+  <places>
+    <place ref="norway" relation="setting"/>
+    <place ref="denmark" relation="setting"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2509,6 +2523,9 @@ til Livets Kamp, hvor de i Verden stævner:
   <firstline>Fik vi Agt som vi fik Evner</firstline>
   <source pages="101-105" facsimile-pages="109-113"/>
   <keywords>frederik8</keywords>
+  <places>
+    <place ref="denmark" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2979,6 +2996,9 @@ saa der stod Kornmod over Danmarks Kyst.
   <firstline>Ja, Arvik, det var Smil til sidste Time</firstline>
   <source pages="121-133" facsimile-pages="129-141"/>
   <keywords>bjoernson</keywords>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3599,6 +3619,9 @@ og tror mig angst og trøster mig:
   <title>Solen sover derude</title>
   <firstline>Solen sover derude nu</firstline>
   <source pages="146-147" facsimile-pages="154-155"/>
+  <places>
+    <place ref="italy" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3741,6 +3764,14 @@ den samme Vej vi kom!
   <title>Firenze</title>
   <firstline>Far! Hvem er den Mand paa din Væg</firstline>
   <source pages="151-156" facsimile-pages="159-164"/>
+  <places>
+    <place ref="florence" relation="subject" primary="true"/>
+    <place ref="arno" relation="setting"/>
+    <place ref="fiesole" relation="setting"/>
+    <place ref="tower-of-arnolfo" relation="mentioned"/>
+    <place ref="san-marco-florence" relation="mentioned"/>
+    <place ref="san-lorenzo-florence" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3901,6 +3932,13 @@ mens St. Lorenzo’s Klokker lød:
   <title>Rom</title>
   <firstline>Nu rider Solen til Vesterland</firstline>
   <source pages="157-162" facsimile-pages="165-170"/>
+  <places>
+    <place ref="rome" relation="subject" primary="true"/>
+    <place ref="palatine-hill" relation="setting"/>
+    <place ref="arch-of-titus" relation="setting"/>
+    <place ref="roman-forum" relation="setting"/>
+    <place ref="via-sacra" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4074,6 +4112,9 @@ Forstaa, min Dreng, lær at forstaa!
   <title>Venedig</title>
   <firstline>Jeg ved det; jeg har lovet dig, min Dreng, vi skulde drage</firstline>
   <source pages="163-168" facsimile-pages="171-176"/>
+  <places>
+    <place ref="venice" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4427,6 +4468,9 @@ det ypperste at yde.
   <firstline>Hvor Livet ikke løfter</firstline>
   <dates><written>1909-02-11</written></dates>
   <source pages="179" facsimile-pages="187-187"/>
+  <places>
+    <place ref="denmark" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4462,6 +4506,9 @@ men dog af Dødens Snare
   <title>Danmark, du kornblonde Datter</title>
   <firstline>Danmark, du kornblonde Datter</firstline>
   <source pages="180" facsimile-pages="188-188"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

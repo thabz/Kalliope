@@ -18,6 +18,9 @@
   <title>I Danmark</title>
   <firstline>Vi elsker vort blomstrende Fædreland</firstline>
   <source pages="7-8"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -184,6 +187,9 @@ mægtig paa Tinge og mægtig i Lejer,
   <title>I Leding</title>
   <firstline>Kampen for Korset har kaldet til Leding</firstline>
   <source pages="14-15"/>
+  <places>
+    <place ref="scania" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

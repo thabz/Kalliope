@@ -662,6 +662,9 @@ Vil du med -
 <head>
   <title>Ankomst til Siena</title>
   <firstline>Jeg tænkte mig Siena</firstline>
+  <places>
+    <place ref="siena" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -718,6 +721,9 @@ fordrive Tiggeren med Stokke og Stenkast.
 <head>
   <title>Maaltider i Siena</title>
   <firstline>Fem Porte som fem svære Jærnlaase</firstline>
+  <places>
+    <place ref="siena" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -1361,6 +1367,9 @@ Men jeg blev ubøjelig ved mit:
 <head>
   <title>Endnu Siena</title>
   <firstline>Bjærgene bringer mig ingen Fylde</firstline>
+  <places>
+    <place ref="siena" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -1468,6 +1477,9 @@ havde han kendt en dansk Kløvermark!
     <picture artwork="michelangelo/pieta-1498-1499"/>
   </pictures>
   <keywords>rom</keywords>
+  <places>
+    <place ref="rome" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

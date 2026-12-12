@@ -281,6 +281,9 @@ Til Ledet er i Lave.
     <note>(Mel. Vort Fødeland var altid rigt.)</note>
   </notes>
   <source pages="12-13"/>
+  <places>
+    <place ref="dannevirke" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1749,6 +1752,9 @@ Han er den levende Folkeaand,
     <note>(Mel. Hvi sjunges evigt om Spartaner?)</note>
   </notes>
   <source pages="70-71"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1792,6 +1798,9 @@ Og synger om den danske Maj.
     <note>(Mel. Skuden er klar og Kulingen frisk.)</note>
   </notes>
   <source pages="72-73"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

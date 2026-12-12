@@ -310,6 +310,9 @@ For Tiden, omtrent hvad man vil!
   <title><num>2.</num>Det første, jeg mindes</title>
   <firstline>Det første, jeg mindes</firstline>
   <source pages="11-18"/>
+  <places>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2149,6 +2152,9 @@ Kjærminder om Livet i Løn!
   <title><num>7.</num>Nu lød over Vange</title>
   <firstline>Nu lød over Vange</firstline>
   <source pages="85-111"/>
+  <places>
+    <place ref="roskilde" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3256,6 +3262,10 @@ Jeg seer i de Levendes Land!
   <title><num>9.</num>O, Frænder og Brødre</title>
   <firstline>O, Frænder og Brødre</firstline>
   <source pages="130-148"/>
+  <places>
+    <place ref="wendland-baltic" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
