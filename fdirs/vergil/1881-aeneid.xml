@@ -23,6 +23,11 @@
   <title>Aeneid I</title>
   <firstline>Arma virumque cano, Troiae qui primus ab oris</firstline>
   <source href="https://beta.perseus.tufts.edu/urn:cts:latinLit:phi0690.phi003.perseus-lat2:1/"/>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="carthage" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
 </head>
 <body>
 <poetry>
@@ -791,6 +796,9 @@ omnibus errantem terris et fluctibus aestas.
   <title>Aeneid XII</title>
   <firstline>Turnus ut infractos adverso Marte Latinos</firstline>
   <source href="https://beta.perseus.tufts.edu/urn:cts:latinLit:phi0690.phi003.perseus-lat2:12/"/>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>kilde</quality>
 </head>
 <body>

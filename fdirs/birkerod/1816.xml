@@ -159,6 +159,10 @@ Mærk, det var tusind - Fluer.
   <title>Drikkevise</title>
   <firstline>Blandt fulde Pokaler mit Eden jeg finder</firstline>
   <source pages="9-10"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="malaga" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -192,6 +196,9 @@ Og har Du ei Penge, tag Vinen paa Borg.
   <title>Skolemesteren</title>
   <firstline>En Skolemester her i Landet</firstline>
   <source pages="10-16"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

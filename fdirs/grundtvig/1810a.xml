@@ -22,6 +22,10 @@
   <pictures>
     <picture src="grundtvig2002010101-p1.jpg">Peter Willemoes (1783-1808)</picture>
   </pictures>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -115,6 +119,11 @@ Voven sagte triller.
   <firstline>O, Du gamle, kække Skjald!</firstline>
   <source href="http://www.grundtvigsværker.dk">Grundtvigsværker.dk.</source>
   <keywords>sorterup</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="koge-bay" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
 </head>
 <body>
 <poetry>

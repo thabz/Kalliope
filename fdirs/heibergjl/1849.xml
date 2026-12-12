@@ -241,8 +241,11 @@ Lad Hemmeligheden saa briste!
   <notes>
     <note type="credits" editorial="true">Bidrag fra Margit Ammentorp - revideret efter <i>Poetiske Skrifter</i> (1862), bind 9, af Sven Sørensen.</note>
   </notes>
-  <quality>korrektur1,korrektur2,kilde</quality>
   <!--  Indtastet af Margit Ammentorp efter J. L. Heiberg: <i>Gadeviser og andre Sange</i>, Vilhelm Priors kgl. Hofboghandel, 1921 -->
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde</quality>
 </head>
 <body>
 <poetry>
