@@ -3524,6 +3524,9 @@ men klog af Skade, han betaler.
   <title>Telegrafen over St. Gotthard</title>
   <firstline>Over Alperne</firstline>
   <source pages="99-103"/>
+  <places>
+    <place ref="gotthard-pass" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -11105,6 +11108,9 @@ men skulde vi dem nævne, saa blev den altfor lang.
     <event>1870-01-13</event>
   </dates>
   <source pages="314-317"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -451,6 +451,9 @@ Musernes hellige Kor.
   <title>Ved Rhinen</title>
   <firstline>Sommersolen daler</firstline>
   <source pages="20-21"/>
+  <places>
+    <place ref="rhine" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,side,side</quality>
 </head>
 <body>
@@ -1686,6 +1689,9 @@ det bruser fra Voven:
   <title>I det gamle Rom</title>
   <firstline>Du, som delte tro min Vandring</firstline>
   <source pages="72-76"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,side,side</quality>
 </head>
 <body>
