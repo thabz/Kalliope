@@ -10,8 +10,11 @@
 <head>
   <title>Fuglevise</title>
   <firstline>Vi ville gaa at spadsere</firstline>
-  <quality>korrektur1</quality>
   <!-- # Dappet efter Billens DdL, I, p. 65ff.-->
+  <places>
+    <place ref="viborg" relation="mentioned"/>
+  </places>
+  <quality>korrektur1</quality>
 </head>
 <body>
 <poetry>

@@ -36,6 +36,9 @@
 <head>
   <title>Book I</title>
   <firstline>A thing of beauty is a joy for ever</firstline>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -1067,6 +1070,9 @@ They stept into the boat, and launch’d from land.
 <head>
   <title>Book II</title>
   <firstline>O sovereign power of love! O grief! O balm!</firstline>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
