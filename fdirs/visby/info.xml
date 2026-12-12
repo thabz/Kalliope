@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="visby" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl Holger</firstname>
+    <lastname>Visby</lastname>
+    <pseudonym>Tinopolitan</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1801-03-30</date>
+      <place>Helsingør</place>
+    </born>
+    <dead>
+      <date>1871-03-10</date>
+      <place>Store Heddinge</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-12" reason="De gennemgåede biografiske kilder dokumenterer ikke en sikker litteraturhistorisk periodetilknytning."/>
+</person>

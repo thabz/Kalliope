@@ -285,6 +285,7 @@
     <element name="source">
       <optional><attribute name="id"><text/></attribute></optional>
       <optional><attribute name="in"><text/></attribute></optional>
+      <optional><attribute name="issue"><data type="string"><param name="pattern">[1-9][0-9]*( [1-9][0-9]*)*</param></data></attribute></optional>
       <optional><attribute name="pages"><text/></attribute></optional>
       <optional><attribute name="facsimile"><text/></attribute></optional>
       <optional><attribute name="href"><text/></attribute></optional>

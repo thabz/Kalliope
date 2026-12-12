@@ -1209,10 +1209,10 @@ For every poem, record in scratch working data at least:
 - the disposition of every candidate against the page image;
 - the reviewer who performed the visual comparison.
 
-Except for the editorial spacing before signatures and source credits in
-section 12, treat each blank line in `<poetry>` as an editorial claim that the
-print has a visible stanza boundary. Verify every stanza-separating XML blank
-line against the page image, and verify conversely that every visible stanza
+Except for spacing around centered non-verse lines and before signatures and
+source credits (section 12), treat each blank line in `<poetry>` as an editorial
+claim that the print has a visible stanza boundary. Verify every stanza-separating
+XML blank line against the page image, and verify conversely that every visible stanza
 boundary is represented in XML. Count the verse lines between boundaries and
 compare those counts with the visual record. Do not infer a boundary from OCR
 whitespace, OCR text blocks, line coordinates, rhyme, metre or a preferred
@@ -1339,6 +1339,24 @@ Represent mottoes and quotations semantically according to the current XML
 format.
 
 A motto is normally a quotation, not a subtitle.
+
+For centered non-verse lines in poems, use `<nonum><center>…</center></nonum>`.
+Compare each line with the facsimile. Inside `<center>`, use `<b>` for bold
+type, `<small>` for smaller type, `<w>` for letterspacing and `<i>` for italics.
+Combine these tags where the print combines styles. Use blank XML lines to
+reproduce visible gaps before, between or after headings, speaker names,
+stage directions and tune indications. Keep closely set lines together.
+This spacing does not mark a stanza boundary.
+
+For example, a bold chapter heading with a smaller subtitle and a gap before
+the first verse looks like this:
+
+```xml
+<nonum><center><b>Første Capitel.</b></center></nonum>
+<nonum><center><small>Min Fødsel.</small></center></nonum>
+
+Hvorfra jeg kom, da jeg blev til,
+```
 
 Always separate a closing author or translator signature (Danish:
 forfattersignatur) or source credit (kildeangivelse) from the poem or prose

@@ -978,6 +978,11 @@ Eller en navngivet kilde:
 Attributter:
 
 - `in`: kilde-id fra `<workhead><source id="...">`. Uden `in` bruges `default`.
+- `issue`: trykt nummer i et tidsskrift eller en avis. Angiv nummeret på
+  tekstens strukturerede eller nedarvede kilde og den fulde udgivelsesdato
+  i `<dates><published>`. Ved flere numre, fx `issue="71 72 73"`, skal der
+  stå én `<published>` pr. nummer i samme rækkefølge. Kildevisningen parrer
+  hvert nummer med dag og måned og viser årstallet én gang for samme årgang.
 - `pages`: trykte sidetal.
 - `href`: valgfri URL til teksten eller den digitale udgave. Tilsidesætter evt. `href` på den arvede værkkilde.
 - `facsimile`: override af faksimile.

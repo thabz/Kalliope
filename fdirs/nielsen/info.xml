@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="nielsen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan Moses Georg Hollard</firstname>
+    <lastname>Nielsen</lastname>
+    <pseudonym>Nicolai Frank</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1804-07-19</date>
+      <place>Odense</place>
+    </born>
+    <dead>
+      <date>1870-02-17</date>
+      <place>Kjøbenhavn</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-12" reason="De gennemgåede biografiske kilder dokumenterer ikke en sikker litteraturhistorisk periodetilknytning."/>
+</person>
