@@ -283,6 +283,10 @@ som Kniplinger fra Valenciennes.
   <firstline>I det vildeste Bjærgpas i Spanien</firstline>
   <!-- Ikke en variant af claussen2001031964: Selvstændige dele af samme digtkreds. -->
   <source pages="17-18"/>
+  <places>
+    <place ref="spain" relation="setting" primary="true"/>
+    <place ref="seville" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

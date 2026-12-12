@@ -1686,6 +1686,11 @@ det bruser fra Voven:
   <title>I det gamle Rom</title>
   <firstline>Du, som delte tro min Vandring</firstline>
   <source pages="72-76"/>
+  <places>
+    <place ref="arch-of-titus" relation="mentioned"/>
+    <place ref="palatine-hill" relation="mentioned"/>
+    <place ref="roman-forum" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,side,side</quality>
 </head>
 <body>

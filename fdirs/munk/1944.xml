@@ -376,6 +376,9 @@ vi er af Vikingæt!
   <firstline>Danmark, Land af Hav og Himmel</firstline>
   <!-- Ikke en variant af munk2020011928: Forskellige lejlighedsdigte med fælles indledning. -->
   <source pages="17-18"/>
+  <places>
+    <place ref="nordic-countries" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
