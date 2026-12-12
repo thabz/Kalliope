@@ -1473,6 +1473,9 @@ Faldt Farisæeren og brast i Graad:
   <title>Rafaels Engle</title>
   <firstline>Foran Altret i St. Markuskirken</firstline>
   <source pages="56-61"/>
+  <places>
+    <place ref="st-marks-basilica" relation="mentioned"/>
+  </places>
   <!-- TODO: Find billedet. -->
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -1782,6 +1785,9 @@ Og Læben fremstammer et sagte ,,Tilgiv!''
   <title>Kong Karl den Femtende</title>
   <firstline>Henover Nordens Lande nys Sørgebudet lød</firstline>
   <source pages="69-70"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

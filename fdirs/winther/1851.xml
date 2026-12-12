@@ -147,6 +147,9 @@ Indtræde i den sidste Bo.
     <note type="credits" editorial="true">Bidrag fra Svend Andersen</note>
   </notes>
   <source pages="11"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -973,6 +976,9 @@ Velsignende med os Din Høitidsstund.
   <firstline>Doctor Morten hist i Sachsen</firstline>
   <source pages="42-44"/>
   <keywords>luther</keywords>
+  <places>
+    <place ref="saxony" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
