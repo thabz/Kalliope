@@ -249,6 +249,9 @@ gaa frem, gaa frem, gaa frem, gaa frem!
   <title>Danmark, vort Liv</title>
   <firstline>Danmark, besudlet og bundet!</firstline>
   <source pages="13"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
