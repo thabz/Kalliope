@@ -2960,6 +2960,9 @@ og spiste til Aften med Sorte Blomst.
   <title>Længsel efter Neapel</title>
   <firstline>I Dag brænder jeg efter Neapel</firstline>
   <source pages="146-148"/>
+  <places>
+    <place ref="naples" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -3364,6 +3367,9 @@ Forraader de os - vel, vi vælger Pesten.
   <title>Venedig</title>
   <firstline>Man kommer til Venedig ad en Jærnbanebro</firstline>
   <source pages="162-167"/>
+  <places>
+    <place ref="venice" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

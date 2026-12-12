@@ -3069,6 +3069,9 @@ med stirrende Blik.
   <title>Paa Middelhavet</title>
   <firstline>Jeg gynger paa Middelhavet</firstline>
   <source pages="106-107"/>
+  <places>
+    <place ref="mediterranean-sea" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3429,6 +3432,9 @@ og udenfor larmer Rom!
   <subtitle>(1862)</subtitle>
   <firstline>St. Peter kasted Runer over Spange</firstline>
   <source pages="119-120"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6988,6 +6994,9 @@ paa en fattig Baare.
   <title>Ved Kattegat</title>
   <firstline>Af Luft har jeg drukket forsvarlige Drag</firstline>
   <source pages="250"/>
+  <places>
+    <place ref="kattegat" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -7433,6 +7442,9 @@ den tro Birgitte Gøie.
   <firstline>I Riddersalen paa Koldinghus</firstline>
   <source pages="265-266"/>
   <keywords>frederik4</keywords>
+  <places>
+    <place ref="koldinghus" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -780,6 +780,9 @@ Saa viis det nu med Handling, ei med Ord.
   <subtitle>(Da Slesvigerne gjæstede Kjøbenhavn)</subtitle>
   <firstline>Vort Danmark var et herligt Land</firstline>
   <source pages="33-35"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1029,6 +1032,9 @@ Det er Jert fagreste Smykke.
   <title>Ved Carl den Femtendes Besøg i Kjøbenhavn 1862</title>
   <firstline>Der boer en Kongeslægt med Glands</firstline>
   <source pages="44-45"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

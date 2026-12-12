@@ -365,6 +365,9 @@ et: <w>Qvid est veritas?</w>
   <title>Rigi</title>
   <firstline>Den drueblaa Septembernat</firstline>
   <source pages="18-25"/>
+  <places>
+    <place ref="rigi" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
