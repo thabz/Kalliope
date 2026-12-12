@@ -675,6 +675,9 @@ Med Ære til sit Maal!
   <toctitle><num>4.</num>Danmark, Du Perle, der svømmer paa Vove</toctitle>
   <firstline>Danmark, Du Perle, der svømmer paa Vove</firstline>
   <source pages="24"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3806,6 +3809,9 @@ Skælver for sit Sebastopols Fald.
   <title>Dannevirke</title>
   <firstline>Der sad en Dronning paa Jellinggaard</firstline>
   <source pages="128-135"/>
+  <places>
+    <place ref="dannevirke" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

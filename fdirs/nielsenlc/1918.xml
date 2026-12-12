@@ -1157,6 +1157,9 @@ der i mine Sanser synger.
   <title>Vers fra Bozen</title>
   <firstline>Hver Aften fløjter en enlig Stær</firstline>
   <source pages="48-50" facsimile-pages="56-58"/>
+  <places>
+    <place ref="bolzano" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1238,6 +1241,9 @@ jeg er et bortblæst Blad!
   <title>To Digte fra Dover</title>
   <firstline>Det regner i Dag i Dover</firstline>
   <source pages="51-53" facsimile-pages="59-61"/>
+  <places>
+    <place ref="dover" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3898,6 +3904,9 @@ mens St. Lorenzo’s Klokker lød:
   <title>Rom</title>
   <firstline>Nu rider Solen til Vesterland</firstline>
   <source pages="157-162" facsimile-pages="165-170"/>
+  <places>
+    <place ref="rome" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4071,6 +4080,9 @@ Forstaa, min Dreng, lær at forstaa!
   <title>Venedig</title>
   <firstline>Jeg ved det; jeg har lovet dig, min Dreng, vi skulde drage</firstline>
   <source pages="163-168" facsimile-pages="171-176"/>
+  <places>
+    <place ref="venice" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4459,6 +4471,9 @@ men dog af Dødens Snare
   <title>Danmark, du kornblonde Datter</title>
   <firstline>Danmark, du kornblonde Datter</firstline>
   <source pages="180" facsimile-pages="188-188"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -206,6 +206,9 @@ Min Stamfader - <i>Jupiter</i> - vil jeg prise!
   <title>Danmark-Hellas</title>
   <firstline>Landet med de mange Have</firstline>
   <source pages="22-23"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1195,6 +1198,9 @@ og vi følges ad fra Vaar til Høst.
   <title>De danske Troppers Indtog i Sønderjylland</title>
   <firstline>De drog ind. Det var dem</firstline>
   <source pages="73-75"/>
+  <places>
+    <place ref="southern-jutland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

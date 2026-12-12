@@ -1898,6 +1898,9 @@ og ser mig selv — her på min Ungdoms Plads.
   <title>København</title>
   <firstline>Er det dig, København? Du min Ungdoms By</firstline>
   <source pages="85-86"/>
+  <places>
+    <place ref="copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1945,6 +1948,9 @@ står du dær, København. Og nu piber min Båd,
   <title>Østersø</title>
   <firstline>Højt bærer de brede Bølger os</firstline>
   <source pages="87-88"/>
+  <places>
+    <place ref="baltic-sea" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2162,6 +2168,9 @@ Min Mund er som lukket af Sår.
   <title>Berlin</title>
   <firstline>Storstaden Berlin!</firstline>
   <source pages="96-97"/>
+  <places>
+    <place ref="berlin" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

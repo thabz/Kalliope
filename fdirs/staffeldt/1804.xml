@@ -675,6 +675,9 @@ Moderen som freidigt smilte,
   <title>Et Aar i Padua</title>
   <firstline>Det var den hellige Antons Fest</firstline>
   <source pages="36-42"/>
+  <places>
+    <place ref="padua" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
 </head>
 <body>
@@ -6292,6 +6295,9 @@ Gid da ved hver en lindret Plage
   <title>Ganimed</title>
   <firstline>Bortviger du, o söde Sövn</firstline>
   <source pages="325-343"/>
+  <places>
+    <place ref="lethe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

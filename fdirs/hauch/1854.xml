@@ -1747,6 +1747,9 @@ De var nu visnet hen.
   <subtitle>(Af Robert Fulton)</subtitle>
   <firstline>For mange Gaver takker jeg ham</firstline>
   <source pages="57-61"/>
+  <places>
+    <place ref="america" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2668,6 +2671,9 @@ Bag Lindens beskyttende Grene.
   <title>Ved min Tilbagekomst til Norge i Aaret 1851</title>
   <firstline>Her saae jeg Lyset først bag Fjeldets Tinde</firstline>
   <source pages="92-93"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3543,6 +3549,9 @@ Skal aldrig finde Plads ved dette Bord.
   <subtitle></subtitle>
   <firstline>Jeg veed et Sted, som jeg har elsket længe</firstline>
   <source pages="125-127"/>
+  <places>
+    <place ref="soro" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5881,6 +5890,9 @@ Hun saae ham under Hjulets Tænder.
   <subtitle>(digtet i Aaret 1816)</subtitle>
   <firstline>Alviva var Konningens Søster huld</firstline>
   <source pages="211-215"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

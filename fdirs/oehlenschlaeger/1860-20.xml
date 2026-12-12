@@ -218,6 +218,9 @@ Fromme Baldur Eiegod!
   <title>Længsel i Paris</title>
   <firstline>Ak, hvor det stundom dog ret vederqvæger</firstline>
   <source pages="6-8"/>
+  <places>
+    <place ref="paris" relation="setting"/>
+  </places>
   <!-- Programdigt -->
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -791,6 +794,9 @@ Omfavner jeg kun mine Landsmandinder.
   <firstline>Der staae igien de taarnehøie Trolde</firstline>
   <source pages="21-24"/>
   <keywords>balladestrofe</keywords>
+  <places>
+    <place ref="simplon-pass" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5937,6 +5943,9 @@ Vi hilse dig i Glædens Favn.
   <title>Sølvbryllupsfesten i Leire</title>
   <firstline>Hvor kan vel i det skiønne Danmark bedst</firstline>
   <source pages="159-161"/>
+  <places>
+    <place ref="lejre" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

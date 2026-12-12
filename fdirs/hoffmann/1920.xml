@@ -202,6 +202,9 @@ som hine Helte fra Bjarkemaal.
   <title>Sønderjylland</title>
   <firstline>Paa den skønne danske Slette</firstline>
   <source pages="21-23"/>
+  <places>
+    <place ref="southern-jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -283,6 +286,9 @@ vær velkommen i Sorg og i Lyst . . .
   <title>Foraar i Danmark</title>
   <firstline>Skaanet for Sorgers Uvejr</firstline>
   <source pages="25-27"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -377,6 +383,9 @@ Velsignet Enkens Skærv!
   <title>Tyskland kan tage -</title>
   <firstline>Tyskland kan tage en nordisk By</firstline>
   <source pages="30"/>
+  <places>
+    <place ref="germany" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -403,6 +412,10 @@ Flensborg til Danmark? - Ja eller Nej!
   <title>København til Sønderjylland</title>
   <firstline>Jeg er en stor og letsindig By</firstline>
   <source pages="31-32"/>
+  <places>
+    <place ref="southern-jutland" relation="setting"/>
+    <place ref="copenhagen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -627,6 +640,9 @@ Du Danmarks Ungdom i Tysklands By!
   <title>Danmark flytter sin Grænse</title>
   <firstline>Danmark flytter sin Grænse</firstline>
   <source pages="42-43"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -862,6 +878,9 @@ Triumfen, Triumfen, Triumfen!
   <title>Hyldest til Frankrig</title>
   <firstline>Sælsomt er Frankrigs Rige paa éngang Syd og Nord</firstline>
   <source pages="57-61"/>
+  <places>
+    <place ref="france" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -954,6 +973,9 @@ Til Dig har Frankrig svoret. Derfor er Frankrig <i>stort</i>!
   <title>Velkommen, England -</title>
   <firstline>Velkommen, England, til Danmark</firstline>
   <source pages="62-63"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

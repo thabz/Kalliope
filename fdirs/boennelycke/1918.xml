@@ -449,6 +449,9 @@ Roma græder for Isonzodagen.
   <firstline>Drachmann, Drachmann, hør hvor Havets Vugge</firstline>
   <source pages="25-26"/>
   <keywords>drachmann</keywords>
+  <places>
+    <place ref="skagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -768,6 +771,9 @@ fra frysende Dages Forstemthed og Frygter og Farer.
   <title>Pigen i Koblenz</title>
   <firstline>Koblenzer Hofs Terrasse</firstline>
   <source pages="38-44"/>
+  <places>
+    <place ref="koblenz" relation="setting"/>
+  </places>
   <!-- TODO: Indsæt måske billedet https://de.wikipedia.org/wiki/Koblenzer_Hof_(Koblenz) -->
   <quality>korrektur1,kilde,side</quality>
 </head>

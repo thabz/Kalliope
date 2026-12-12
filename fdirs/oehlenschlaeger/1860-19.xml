@@ -3985,6 +3985,9 @@ Kiærligt i blid Harmonie giennem det reisende Digt.
   <title>Roeskilde Landevej</title>
   <firstline>Langsomt, strengt og lige den brede Kongevei fremgaaer</firstline>
   <source pages="110"/>
+  <places>
+    <place ref="roskilde" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4004,6 +4007,9 @@ Naar vi til Murene hist trille hans mødige Been.
   <title>Isefiorden</title>
   <firstline>Du gamle, sølvblaa, stille, klare</firstline>
   <source pages="111-112"/>
+  <places>
+    <place ref="isefjord" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4323,6 +4329,9 @@ Drak nu, i Stedet for Miød, Dansken ei China til Straf.
   <title>Ringsted</title>
   <firstline>Sildig kom vi med Slud til Ringsted; i dæmrende Kammer</firstline>
   <source pages="120"/>
+  <places>
+    <place ref="ringsted" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4346,6 +4355,9 @@ Knækker han Ruden itu, indsætter blanke paa ny!
   <title>Sigersted</title>
   <firstline>Uafladelig føg for Vinden den taagede Støvregn</firstline>
   <source pages="120-121"/>
+  <places>
+    <place ref="sigersted" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4440,6 +4452,9 @@ Siunger og dufter i Sky! Eos vor Dronning har meldt.
   <firstline>Venligt, Sorø! dit Aasyn leer, blyfærdig du titter</firstline>
   <source pages="122-123"/>
   <keywords>holberg</keywords>
+  <places>
+    <place ref="soro" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4598,6 +4613,9 @@ Nattergalen der, og slaaer.
   <title>Slagelse</title>
   <firstline>Hungrige kom vi til Slagelse By. Hvor nu er et Herberg</firstline>
   <source pages="127"/>
+  <places>
+    <place ref="slagelse" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4968,6 +4986,10 @@ Til næste christne Land, og dette Land var Fyen.
   <title>Reisen fra Nyborg til Svendborg</title>
   <firstline>Som nu i smukke Rime-Vers</firstline>
   <source pages="137-140"/>
+  <places>
+    <place ref="nyborg" relation="setting"/>
+    <place ref="svendborg" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5091,6 +5113,9 @@ Meer vilde være overflødigt.
   <title>Svendborg Sund</title>
   <firstline>Saa venlig er Luften, mildt Skyerne staae</firstline>
   <source pages="140-141"/>
+  <places>
+    <place ref="svendborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5214,6 +5239,9 @@ Blev den Galge, hvori herlig Forbryderen hang.
   <title>Overfarten fra Bemmenæs til Rudkiøbing</title>
   <firstline>Aldrig krysted mig Søen saa fast i sin svulmende Favn, som</firstline>
   <source pages="144"/>
+  <places>
+    <place ref="rudkobing" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5383,6 +5411,9 @@ Ogsaa Luften giennembryde.
   <firstline>Hvor Bøgeskoven slipper</firstline>
   <source pages="149-154"/>
   <keywords>novalis</keywords>
+  <places>
+    <place ref="faarevejle-langeland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5585,6 +5616,9 @@ Jeg rører Harpens Stræng.
   <firstline>Tykke, veldædige Bøge! mosdækkede Stene!</firstline>
   <source pages="155-156"/>
   <keywords>lessing</keywords>
+  <places>
+    <place ref="faarevejle-langeland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9483,6 +9517,9 @@ Ei sin Gang, før den seer Hytten i velkiendte Hiem.
   <firstline>Du kiære Høi, saa nær ved den</firstline>
   <source pages="266-267"/>
   <keywords>rahbekk,rabbek,balladestrofe</keywords>
+  <places>
+    <place ref="bakkehuset" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

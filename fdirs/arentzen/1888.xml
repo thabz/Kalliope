@@ -2846,6 +2846,9 @@ alt, hvad jeg hørte og saae!
   <title>Ved Rhinen</title>
   <firstline>Sommersolen daler</firstline>
   <source pages="98-99"/>
+  <places>
+    <place ref="rhine" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3017,6 +3020,9 @@ den store Forsoningsfest.
   <title>Den Blinde ved Arno</title>
   <firstline>Hver Morgen hisset ved Arnos Flod</firstline>
   <source pages="104-105"/>
+  <places>
+    <place ref="arno" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
