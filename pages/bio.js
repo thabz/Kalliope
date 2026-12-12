@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import { textURL } from '../components/links.js';
 import * as Client from '../common/client.js';
 import * as OpenGraph from '../common/opengraph.js';
 import { translatePlace } from '../common/place-names.js';
@@ -62,6 +64,10 @@ const PersonMetaLine = ({ label, value }) => {
   );
 };
 
+const DebutLink = ({ debut, lang }) => (
+  <Link href={textURL(lang, debut.id)}>{debut.title}</Link>
+);
+
 export const PersonMeta = ({ poet, lang }) => {
   if (poet.type === 'collection') {
     return null;
@@ -105,6 +111,16 @@ export const PersonMeta = ({ poet, lang }) => {
       />
       <PersonMetaLine value={born} label={_('Født', lang)} />
       <PersonMetaLine value={baptized} label={_('Døbt', lang)} />
+      {(poet.debuts ?? []).map(debut => (
+        <PersonMetaLine
+          key={debut.id}
+          label={_('Litterær debut', lang)}
+          value={<>
+            <DebutLink debut={debut} lang={lang} />
+            {debut.date != null ? <> · {formattedDate(debut.date, lang)}</> : null}
+          </>}
+        />
+      ))}
       {coronationMetaLine}
       <PersonMetaLine value={dead} label={_('Død', lang)} />
     </div>
@@ -141,7 +157,9 @@ const Timeline = ({ timeline, lang }) => {
     prevYearNumeric = curYearNumeric;
 
     let html = null;
-    if (item.type === 'image' && item.src != null) {
+    if (item.type === 'debut') {
+      html = <>{_('Litterær debut', lang)} · <DebutLink debut={item.debut} lang={lang} /></>;
+    } else if (item.type === 'image' && item.src != null) {
       const picture = {
         ...item,
         lang: lang,

@@ -358,6 +358,23 @@ const get_pictures = (head, srcPrefix, xmlFilename, collected) => {
   );
 };
 
+export const extractPublicationFlags = element => {
+  for (const name of ['debut', 'first-print']) {
+    if (element.hasAttribute(name) && element.getAttribute(name) !== 'true') {
+      throw new Error(`Tekst ${element.getAttribute('id')}: ${name} skal være "true" eller udelades.`);
+    }
+  }
+  return {
+    ...(element.hasAttribute('debut') ? { debut: true } : {}),
+    ...(element.hasAttribute('first-print') ? { firstPrint: true } : {}),
+  };
+};
+
+export const publicationFlagsForApi = meta => ({
+  ...(meta.debut === true ? { debut: true } : {}),
+  ...(meta.firstPrint === true ? { first_print: true } : {}),
+});
+
 const extractDates = head => {
   const dates = getChildByTagName(head, 'dates');
   const result = {};

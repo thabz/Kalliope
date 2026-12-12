@@ -71,6 +71,8 @@ import {
   effectiveTextTitles,
   countHeadingFootnotes,
   extractDates,
+  extractPublicationFlags,
+  publicationFlagsForApi,
   extractTitle,
   extractSubtitles,
   get_notes,
@@ -415,7 +417,13 @@ const handle_text = async (
       // Skip self
       return id !== sourceTextId;
     })
-    .map(id => buildEditionReference(collected.texts.get(id), collected));
+    .map(id => {
+      const variant = collected.texts.get(id);
+      return {
+        ...buildEditionReference(variant, collected),
+        ...publicationFlagsForApi(variant),
+      };
+    });
   const relatedDateTexts = relatedTextsForDates(
     sourceTextId,
     textDates,
@@ -562,6 +570,7 @@ const handle_text = async (
     section_titles,
     text: {
       id: textId,
+      ...publicationFlagsForApi(textMeta),
       identifiers: textMeta.identifiers ?? {},
       title: replaceDashes(titleText(title)),
       ...(title.title.indexOf('<') > -1 ?
@@ -1135,6 +1144,7 @@ const works_first_pass = (collected) => {
           id: textId,
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
+          ...(tagName(part) === 'text' ? extractPublicationFlags(part) : {}),
           identifiers: getIdentifiers(head, identifierAllowlist.text),
           editionSource: resolveEditionSource({
             sourceNode: getChildByTagName(head, 'source'),

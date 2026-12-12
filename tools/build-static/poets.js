@@ -1,3 +1,4 @@
+import { sourceWorkKey } from './work-cache.js';
 import fs from 'fs';
 import { countries } from '../../common/commondata.js';
 import { flagMap } from '../../common/flags.js';
@@ -304,11 +305,28 @@ const build_poets_first_pass = async collected => {
   return collected_poets;
 };
 
+export const poetDebuts = (texts, works) => texts
+  .filter(text => text.debut === true)
+  .map(text => {
+    const work = works.get(sourceWorkKey(text));
+    return {
+      id: text.id,
+      title: text.title,
+      date: text.dates?.published ?? work?.published ?? work?.year ?? null,
+    };
+  });
+
 const build_poets_json = collected => {
   const poetMetadataDirty = new Set(collected.changedWorkPoetIds ?? []);
   const parserModified = isFileModified('tools/build-static/poets.js');
   collected.poets.forEach((poet, id) => {
     if (parserModified === true) {
+      poetMetadataDirty.add(id);
+    }
+    const debuts = poetDebuts(collected.textsByPoet?.get(id) ?? [], collected.works);
+    if (JSON.stringify(debuts) !== JSON.stringify(poet.debuts ?? [])) {
+      if (debuts.length > 0) poet.debuts = debuts;
+      else delete poet.debuts;
       poetMetadataDirty.add(id);
     }
     const mentions = collected.person_or_keyword_refs.get(id);

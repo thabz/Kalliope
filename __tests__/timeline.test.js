@@ -30,6 +30,13 @@ describe('timeline helpers', () => {
     get_picture.mockReset();
   });
 
+  it('includes even a single dated debut and omits undated entries', async () => {
+    const debut = { id: 'a', title: 'Sang', date: '1831-03-08' };
+    const poet = { id: 'writer', debuts: [debut, { id: 'b', date: null }] };
+    const items = await buildPoetTimelineJson(poet, { workids: new Map([[poet.id, []]]) });
+    expect(items).toEqual([expect.objectContaining({ type: 'debut', date: debut.date, debut })]);
+  });
+
   it('retains artist and museum metadata for artwork in historical events', async () => {
     loadXMLDoc.mockReturnValue(parseXMLFragment(
       '<events><entry date="1801-04-02" type="image">' +

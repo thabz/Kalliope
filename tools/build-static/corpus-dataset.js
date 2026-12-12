@@ -234,6 +234,8 @@ const schema = {
         api_url: { type: 'string', format: 'uri' },
         full_text: { type: 'string' },
         firstline: { type: 'string' },
+        debut: { const: true },
+        first_print: { const: true },
         identifiers: {
           type: 'object',
           properties: {
@@ -287,6 +289,7 @@ keyed by \`id\`. A text's \`poet_id\` and \`work_id\` reference those files.
 These IDs, relation fields, canonical URLs, and direct API URLs are the v1
 public contract. Other fields may be added compatibly.
 
+Text records may flag a literary debut (\`debut\`) or first printing (\`first_print\`) with \`true\`.
 Text records may contain \`identifiers\`: \`wikidata\` remains a string;
 \`dgf-id\` and \`dv-id\` are arrays of objects with a positive integer string
 in \`value\` and optional \`variant\`, \`witness\`, and \`appendix\` strings.
@@ -419,6 +422,8 @@ const buildTextRecord = (collected, textMeta, textData) => {
     api_url: `${SITE_URL}/${textPath.replace(/^public\//, '')}`,
     full_text: normalizedFullText(textData.text ?? {}),
     keywords: textData.text?.keywords ?? [],
+    debut: textData.text?.debut,
+    first_print: textData.text?.first_print,
     identifiers: textData.text?.identifiers ?? textMeta.identifiers,
     source,
     ...buildTextAuditFields(textMeta, textData, source),

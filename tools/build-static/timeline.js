@@ -223,6 +223,18 @@ const buildPoetTimelineJson = async (poet, collected) => {
         ],
       });
     }
+    for (const debut of poet.debuts ?? []) {
+      const normalizedDate = normalizeTimelineDate(debut.date);
+      if (normalizedDate != null) {
+        items.push({
+          date: debut.date,
+          normalized_date: normalizedDate,
+          type: 'debut',
+          is_history_item: false,
+          debut,
+        });
+      }
+    }
     let poetEvents = (
       await loadTimeline(`fdirs/${poet.id}/events.xml`, collected)
     ).map((e) => {
@@ -272,7 +284,7 @@ const buildPoetTimelineJson = async (poet, collected) => {
     items = [...globalItems, ...items];
     items = sortedTimeline(items);
   }
-  if (items.length == 1) {
+  if (items.length === 1 && items[0].type !== 'debut') {
     // We only have a single born or dead event. Not an interesting timeline,
     // so ignore it.
     items = [];
