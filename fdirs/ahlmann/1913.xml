@@ -346,6 +346,9 @@ Barmhjærtige Nat i Verona,
   <title>Aften i Paris</title>
   <firstline>Mærk — det har regnet. Se Tagenes Skifer er vaade</firstline>
   <source pages="19-20"/>
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -819,6 +822,9 @@ det falder, det slettes, — vi slukner omsider i Sjælen,
   <subtitle>Aften i Marts</subtitle>
   <firstline>En sortblaa Røg, en Bølge har hyllet Torvet tungt</firstline>
   <source pages="39"/>
+  <places>
+    <place ref="kongens-nytorv" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

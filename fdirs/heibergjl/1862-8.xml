@@ -2736,6 +2736,9 @@ Et Andet, at tilegne sig Moralen.
 <head><title>Danmark</title>
   <firstline>Hvor Bøgeskoven svæver</firstline>
   <source pages="151-154" />
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4565,6 +4568,9 @@ Naar <w>Amalia</w> hos jer fornemmer
 <head><title>Kronborg</title>
   <firstline>Kjøbenhavner! reis dig op</firstline>
   <source pages="223-227" />
+  <places>
+    <place ref="kronborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5251,6 +5257,9 @@ Før her jeg kommer atter.
 <head><title>Roeskilde Domkirke</title>
   <firstline>Du, Danmarks ældste Kirke</firstline>
   <source pages="249-251" />
+  <places>
+    <place ref="roskilde" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
