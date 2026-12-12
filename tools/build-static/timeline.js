@@ -223,9 +223,23 @@ const buildPoetTimelineJson = async (poet, collected) => {
         ],
       });
     }
+    const poetEvents = (
+      await loadTimeline(`fdirs/${poet.id}/events.xml`, collected)
+    ).map((e) => {
+      e.is_history_item = false;
+      e.normalized_date = normalizeTimelineDate(e.date);
+      return e;
+    });
     for (const debut of poet.debuts ?? []) {
       const normalizedDate = normalizeTimelineDate(debut.date);
-      if (normalizedDate != null) {
+      // Preserve a more detailed editorial event linking this publication on the same day.
+      const alreadyListed = poetEvents.some(event =>
+        event.date === debut.date && event.type === 'text' &&
+        event.content_html.some(([line]) =>
+          line.includes(`poem="${debut.id}"`) || line.includes(`text="${debut.id}"`)
+        )
+      );
+      if (normalizedDate != null && !alreadyListed) {
         items.push({
           date: debut.date,
           normalized_date: normalizedDate,
@@ -235,13 +249,6 @@ const buildPoetTimelineJson = async (poet, collected) => {
         });
       }
     }
-    let poetEvents = (
-      await loadTimeline(`fdirs/${poet.id}/events.xml`, collected)
-    ).map((e) => {
-      e.is_history_item = false;
-      e.normalized_date = normalizeTimelineDate(e.date);
-      return e;
-    });
     items = [...items, ...poetEvents];
     items = sortedTimeline(items);
   }
@@ -284,7 +291,7 @@ const buildPoetTimelineJson = async (poet, collected) => {
     items = [...globalItems, ...items];
     items = sortedTimeline(items);
   }
-  if (items.length === 1 && items[0].type !== 'debut') {
+  if (items.length === 1 && (poet.debuts?.length ?? 0) === 0) {
     // We only have a single born or dead event. Not an interesting timeline,
     // so ignore it.
     items = [];

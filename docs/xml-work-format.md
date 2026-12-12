@@ -579,6 +579,8 @@ udgaver« vises markeringerne ved den udgave, de tilhører.
 Debuten vises på forfatterens biografiside, også for tekster med særskilt
 `author`. Datoen hentes fra tekstens `dates/published`, ellers fra udgavens
 udgivelsesdato eller år. Kun daterede debuter vises på tidslinjen.
+En eksisterende tekstbegivenhed i digterens `events.xml` med samme dato og
+link til samme tekst vises i stedet for den automatiske begivenhed.
 
 #### Tekstens alternative identifikatorer
 
