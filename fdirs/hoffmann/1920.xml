@@ -198,6 +198,10 @@ som hine Helte fra Bjarkemaal.
   <title>Sønderjylland</title>
   <firstline>Paa den skønne danske Slette</firstline>
   <source pages="21-23"/>
+
+  <places>
+    <place ref="southern-jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -858,6 +862,10 @@ Triumfen, Triumfen, Triumfen!
   <title>Hyldest til Frankrig</title>
   <firstline>Sælsomt er Frankrigs Rige paa éngang Syd og Nord</firstline>
   <source pages="57-61"/>
+
+  <places>
+    <place ref="france" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -950,6 +958,10 @@ Til Dig har Frankrig svoret. Derfor er Frankrig <i>stort</i>!
   <title>Velkommen, England -</title>
   <firstline>Velkommen, England, til Danmark</firstline>
   <source pages="62-63"/>
+
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -2237,6 +2237,10 @@ af den gamle Potpourri.
   <title>Amalienborg</title>
   <firstline>Paa tværs af den søvnige Gade</firstline>
   <source pages="104-105"/>
+
+  <places>
+    <place ref="amalienborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2294,6 +2298,10 @@ graa Rokoko mod en Susen af Træer.
     <performed>1916-06-24</performed>
   </dates>
   <source pages="106-107"/>
+
+  <places>
+    <place ref="kronborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

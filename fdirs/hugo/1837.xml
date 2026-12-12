@@ -796,6 +796,10 @@ C'est par là qu'ont passé des hommes disparus !"
 <head>
   <title>Oh ! Paris est la cité mère !</title>
   <firstline>Oh ! Paris est la cité mère !</firstline>
+
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

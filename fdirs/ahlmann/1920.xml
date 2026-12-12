@@ -77,6 +77,10 @@ i Foraarets Fuglefløjt.
   <title>Danmark hilser Norge</title>
   <firstline>Du kom ned til os med Bulder</firstline>
   <source pages="13-14"/>
+
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

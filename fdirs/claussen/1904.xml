@@ -3364,6 +3364,10 @@ Forraader de os - vel, vi vælger Pesten.
   <title>Venedig</title>
   <firstline>Man kommer til Venedig ad en Jærnbanebro</firstline>
   <source pages="162-167"/>
+
+  <places>
+    <place ref="venice" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

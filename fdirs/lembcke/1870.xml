@@ -2259,6 +2259,10 @@ føre det i Havn!
   <subtitle>i Vinteren 1864</subtitle>
   <firstline>Vinteren ruger saa mark og lang</firstline>
   <source pages="100-103"/>
+
+  <places>
+    <place ref="southern-jutland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2807,6 +2811,10 @@ og de skal atter samles, der nødig skiltes ad!
     <note editorial="true">Cf. Peter Fabers <xref poem="faber1999071101"/>.</note>
   </notes>
   <source pages="122-124"/>
+
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3035,6 +3043,10 @@ os hilse Danmarks Flag!
   <subtitle>(Ved Besøget i Aarhus 1868.)</subtitle>
   <firstline>Kom I hid for at se til det fædrene Hus, for at kvæges ved Brødrenes Røst?</firstline>
   <source pages="132-133"/>
+
+  <places>
+    <place ref="southern-jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

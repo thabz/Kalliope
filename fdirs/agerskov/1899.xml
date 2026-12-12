@@ -485,6 +485,10 @@ ak den tør jeg ikke bryde - - -
   <title>Tre golgatha-kors -</title>
   <firstline>Tre golgatha-kors i mit syge sind</firstline>
   <source pages="26"/>
+
+  <places>
+    <place ref="golgotha" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
