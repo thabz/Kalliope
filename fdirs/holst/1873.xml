@@ -1542,6 +1542,9 @@ Han svare synderlig Andet!
   <title>Honoraret</title>
   <firstline>Min Kuffert var pakket. Jeg gjennemgik</firstline>
   <source pages="86-90"/>
+  <places>
+    <place ref="kongens-nytorv" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1801,6 +1804,9 @@ At jeg selv blev varm med det samme.
   </pictures>
   <source pages="99-102"/>
   <keywords>andersen,kuchler</keywords>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1869,6 +1875,10 @@ De Penge, de vilde gi'e Renter.
   <firstline>Hvor tænker jeg tidt paa mit Livs Idyl</firstline>
   <source pages="103-108"/>
   <keywords>christian8</keywords>
+  <places>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1987,6 +1997,9 @@ Og udfylde al vor Tanke!
   <firstline>Som Digter har sagt et Par Ord af dem</firstline>
   <source pages="109-113"/>
   <keywords>oehlenschlaeger</keywords>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
