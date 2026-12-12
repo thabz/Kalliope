@@ -2033,6 +2033,9 @@ hvor Solsorten smutter i Halvmørket ind.
   <title>København</title>
   <firstline>Storstad, som voksed af en ringe Ramme</firstline>
   <source pages="95-97"/>
+  <places>
+    <place ref="copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2337,6 +2340,9 @@ Se! Højt paa Skansen staar han selv — Prins Hamlet!
   </dates>
   <source pages="108-116"/>
   <keywords>aarestrup,bagger</keywords>
+  <places>
+    <place ref="odense" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -65,6 +65,10 @@ mens Træet blomstrer hvidt og Sneen fyger!
   <title>Danmark og Island</title>
   <firstline>Landnamsmænd, hvis Ry skal runge</firstline>
   <source pages="13-14"/>
+  <places>
+    <place ref="denmark" relation="subject"/>
+    <place ref="iceland" relation="subject"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

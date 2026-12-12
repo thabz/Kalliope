@@ -4062,6 +4062,9 @@ Saa rul da, Vogn! fra disse Vande,
   <title>Roeskilde Domkirke</title>
   <firstline>Alt rasler Nøglen i de tunge Døre</firstline>
   <source pages="112-118"/>
+  <places>
+    <place ref="roskilde-cathedral" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5145,6 +5148,9 @@ Kiærminder om Farten, som nu er forbi.
   <title>Thorsing</title>
   <firstline>Venligen vinkte paa grønnen Strand de knudrede Bøge</firstline>
   <source pages="142-143"/>
+  <places>
+    <place ref="taasinge" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6361,6 +6367,9 @@ Styrk Hiertet med dit Purpurblod.
   <title>Toget til Thorsing</title>
   <firstline>Syng om det hellige Tog, Gudinde! den festlige Lystfart</firstline>
   <source pages="177-187"/>
+  <places>
+    <place ref="taasinge" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

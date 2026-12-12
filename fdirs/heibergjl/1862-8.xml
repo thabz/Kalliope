@@ -2893,6 +2893,9 @@ Medens Tusinder af Hjerter
 <head><title>Fredriksberg</title>
   <firstline>Den er forbi, den Tid, hvorpaa</firstline>
   <source pages="157-158" />
+  <places>
+    <place ref="frederiksberg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2949,6 +2952,9 @@ Ved Mindet om Kong Frederik
 <head><title>Amalienborg</title>
   <firstline>Her du skuer det Centrum, hvorom det Hele sig dreier</firstline>
   <source pages="159" />
+  <places>
+    <place ref="amalienborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
