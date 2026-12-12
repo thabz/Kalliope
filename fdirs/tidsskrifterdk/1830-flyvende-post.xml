@@ -13,7 +13,7 @@
     <printer>Jens Hostrup Schultz</printer>
     <year>1830</year>
   </source>
-  <pagebreaks/>
+  <pagebreaks order="text"/>
   <errata in="1830" status="reviewed" pages="[28]" facsimile-pages="28"/>
   <errata in="1830" status="applied" pages="[44]" facsimile-pages="44"/>
   <errata in="1830" status="reviewed" pages="[60]" facsimile-pages="60"/>
@@ -44,14 +44,14 @@
   </notes>
 </workhead>
 <workbody>
-<text id="heibergjl20261212401" author="heibergjl" variant="heibergjl20261018238">
+<text id="heibergjl20261212401" author="heibergjl" variant="heibergjl20261018238" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Den flyvende Posts Lanterna magica</title>
   <firstline>Komme hvo som komme kan</firstline>
   <dates>
     <published>1830-01-01</published>
   </dates>
-  <source in="1830" facsimile-pages="1-4"/>
+  <source in="1830" facsimile-pages="1-4" facsimile-sequence="1 2 3 4"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -421,7 +421,7 @@ Sees der som smaa Fadaiser.
     <published>1830-01-04</published>
     <performed>1830-01-01</performed>
   </dates>
-  <source in="1830" facsimile-pages="5-6"/>
+  <source in="1830" facsimile-pages="5-6" facsimile-sequence="5 6"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -530,7 +530,7 @@ Sig Kunstens Himmel hvælve klar og skjøn!
   <dates>
     <published>1830-01-08</published>
   </dates>
-  <source in="1830" facsimile-pages="16"/>
+  <source in="1830" facsimile-pages="16" facsimile-sequence="16"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -574,7 +574,7 @@ Gode Gange:
   <dates>
     <published>1830-01-08</published>
   </dates>
-  <source in="1830" facsimile-pages="16"/>
+  <source in="1830" facsimile-pages="16" facsimile-sequence="16"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -613,7 +613,7 @@ Den Andens Lægedom.
     <published>1830-01-15</published>
     <performed>1829-12-06</performed>
   </dates>
-  <source in="1830" facsimile-pages="25-26"/>
+  <source in="1830" facsimile-pages="25-26" facsimile-sequence="25 26"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -744,7 +744,7 @@ Til Vogteren, som stod ham nær:
   <dates>
     <published>1830-01-18</published>
   </dates>
-  <source in="1830" facsimile-pages="29-32"/>
+  <source in="1830" facsimile-pages="29-32" facsimile-sequence="29 30 31 32"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1111,13 +1111,13 @@ Vor Tornering er en Fest!
 <head>
   <title>Doublet-Billeder til den nye Lanterna magica</title>
   <firstline>Komme hvo som komme kan</firstline>
-  <notes>
-    <note editorial="true">Trykt som bilag i fodnoten til »Den flyvende Posts Epistel til Lanterna-magica-Doublanten i Sorø«. <a href="https://runeberg.org/kfp/1830/0029.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-01-18</published>
   </dates>
-  <source in="1830" facsimile-pages="29-31"/>
+  <notes>
+    <note editorial="true">Trykt som bilag i fodnoten til »Den flyvende Posts Epistel til Lanterna-magica-Doublanten i Sorø«. <a href="https://runeberg.org/kfp/1830/0029.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="29-31" facsimile-sequence="29 30 31"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1268,13 +1268,13 @@ Naar begge mult’pliceres.
 <head>
   <title>An den Herrn U. Adlercrone<footnote>Dieser <i>Unbekannte</i>, vermuthlich irgend ein <i>schwedischer</i> Hyperboräer, findet sich als Verf. verschiedener der diesjährigen ”Kjöbenhavnspost”, in — geliebt’s Gott! — deutsch <i>seyn-sollender</i> Sprache, inserirter Reimereien (naiv genug: ”<i>Kleinigkeits-Proben</i>” betitelt) genannt, welche nun der mit dem Geiste der deutschen Sprache und wahren Witzes wohl gleichsehr unbekannte Herausgeber jenes Tagsblattes, seinen gutmüthigen Abonnenten wie es scheint als gewaltig geistreiche Productionen — o, sancta simplicitas! — tout de bon auftischen will. *] Schwer möchte es zwar zu bestimmen seyn, welche Jämmerlichkeit die <i>schreiendste</i> ist; so viel aber scheint ausgemacht: dass die in den bisher erschienenen Adlercroneschen ”<i>Proben</i>” sich kundgebende Abgeschmaktheit und <i>Sprachhudelei</i> doch <i>gar zu arg</i> ist, als dass man es dabei bewenden lassen dürfte den Reimschmidt sammt seinen Mäcen bloss <i>schweigend</i> zu bemitleiden. v. <i>C.</i> *] <span lang="da">Derfor sagde ogsaa Udgiveren ved sin Introduction af disse Vers: at de ingen Undskyldning behøvede hos Kjøbenhavns-Postens Læsere. Red. Anm.</span></footnote></title>
   <firstline>Tuiskon’s Sprache gut zu schreiben</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »G. v. Coch, Dr.«. <a href="https://runeberg.org/kfp/1830/0036.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-01-20</published>
   </dates>
-  <source in="1830" facsimile-pages="36"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »G. v. Coch, Dr.«. <a href="https://runeberg.org/kfp/1830/0036.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="36" facsimile-sequence="36"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1303,7 +1303,7 @@ Das heisst: <i>Unmögliches</i> vollbringen! —
   <dates>
     <published>1830-01-22</published>
   </dates>
-  <source in="1830" facsimile-pages="37"/>
+  <source in="1830" facsimile-pages="37" facsimile-sequence="37"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1342,7 +1342,7 @@ De tør passere uden Hindring.
     <published>1830-01-22</published>
     <performed>1829-12-06</performed>
   </dates>
-  <source in="1830" facsimile-pages="37-39"/>
+  <source in="1830" facsimile-pages="37-39" facsimile-sequence="37 38 39"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1528,7 +1528,7 @@ Og Kjærligheds Mirakel.
     <published>1830-01-22</published>
     <performed>1829-03-11</performed>
   </dates>
-  <source in="1830" facsimile-pages="39-40"/>
+  <source in="1830" facsimile-pages="39-40" facsimile-sequence="39 40"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1654,7 +1654,7 @@ Saa hævner han sig sikkert snart.
     <published>1830-01-25</published>
     <performed>1829-12-06</performed>
   </dates>
-  <source in="1830" facsimile-pages="41-42"/>
+  <source in="1830" facsimile-pages="41-42" facsimile-sequence="41 42"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1802,13 +1802,13 @@ Et lille Brev ved Siden laae:
   <title>Dramaturgiske Xenier</title>
   <subtitle>af X. Z.</subtitle>
   <firstline>Acteuren fødes — det er Tingen</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »X. Z.«. <a href="https://runeberg.org/kfp/1830/0043.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-01-25</published>
   </dates>
-  <source in="1830" facsimile-pages="43-44"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »X. Z.«. <a href="https://runeberg.org/kfp/1830/0043.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="43-44" facsimile-sequence="43 44"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1885,7 +1885,7 @@ Erter, Erter, Erter, Erter.
   <dates>
     <published>1830-01-27</published>
   </dates>
-  <source in="1830" facsimile-pages="45"/>
+  <source in="1830" facsimile-pages="45" facsimile-sequence="45"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1916,7 +1916,7 @@ Ved deres Fædres Flid, og signe den.”
   <dates>
     <published>1830-01-27</published>
   </dates>
-  <source in="1830" facsimile-pages="45"/>
+  <source in="1830" facsimile-pages="45" facsimile-sequence="45"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1959,13 +1959,13 @@ Hvad I ei forstaae, det dadler ei!”
   <title>Kurze Abfertigung des gesammten Trosses feig-verkappter Anhänger der Impotenz</title>
   <subtitle>(vergl. verschiedene Inserate im Dagen, und in der, <i>salva venia</i>, Kjöbenhavnspost).</subtitle>
   <firstline>Dass jener A..., den Niemand kennt</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »G. v. Coch.«. <a href="https://runeberg.org/kfp/1830/0048.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-01-27</published>
   </dates>
-  <source in="1830" facsimile-pages="48"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »G. v. Coch.«. <a href="https://runeberg.org/kfp/1830/0048.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="48" facsimile-sequence="48"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2016,7 +2016,7 @@ Ich nenn’ mich wieder unverhohlen:
   <dates>
     <published>1830-01-29</published>
   </dates>
-  <source in="1830" facsimile-pages="49"/>
+  <source in="1830" facsimile-pages="49" facsimile-sequence="49"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2063,7 +2063,7 @@ Hjertet dig være vor Kjærligheds Tolk!
     <published>1830-02-01</published>
     <performed>1829-03-11</performed>
   </dates>
-  <source in="1830" facsimile-pages="53"/>
+  <source in="1830" facsimile-pages="53" facsimile-sequence="53"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2137,7 +2137,7 @@ Og sige tør: Jeg føler at jeg disse
   <dates>
     <published>1830-02-03</published>
   </dates>
-  <source in="1830" facsimile-pages="60"/>
+  <source in="1830" facsimile-pages="60" facsimile-sequence="60"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2174,7 +2174,7 @@ Musikken af sine Sandser.”
   <dates>
     <published>1830-02-03</published>
   </dates>
-  <source in="1830" facsimile-pages="60"/>
+  <source in="1830" facsimile-pages="60" facsimile-sequence="60"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2211,7 +2211,7 @@ Men Stjernen smiilte paa Himlens Blaae.
   <dates>
     <published>1830-02-03</published>
   </dates>
-  <source in="1830" facsimile-pages="60"/>
+  <source in="1830" facsimile-pages="60" facsimile-sequence="60"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2242,7 +2242,7 @@ Hvor blandt saa mange een kun lykkes slet.”
   <dates>
     <published>1830-02-08</published>
   </dates>
-  <source in="1830" facsimile-pages="65-66"/>
+  <source in="1830" facsimile-pages="65-66" facsimile-sequence="65 66"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2347,14 +2347,14 @@ Da den brænder dobbelt stærk!
   <title>God Nat!</title>
   <subtitle>Oversættelse af et Digt af denne Titel i Lord Byron’s ”Childe Harold.”</subtitle>
   <firstline>Farvel, farvel, min Fødeø</firstline>
+  <dates>
+    <published>1830-02-26</published>
+  </dates>
   <notes>
     <note editorial="true">Trykt med signaturen »* * * *«. <a href="https://runeberg.org/kfp/1830/0097.html">↬</a></note>
     <note editorial="true">Oversættelse af Lord Byrons <xref type="translation" poem="byron2019090806"/>.</note>
   </notes>
-  <dates>
-    <published>1830-02-26</published>
-  </dates>
-  <source in="1830" facsimile-pages="97-98"/>
+  <source in="1830" facsimile-pages="97-98" facsimile-sequence="97 98"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2481,7 +2481,7 @@ Mit Fødeland — God Nat!
   <dates>
     <published>1830-03-08</published>
   </dates>
-  <source in="1830" facsimile-pages="113-114"/>
+  <source in="1830" facsimile-pages="113-114" facsimile-sequence="113 114"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2607,7 +2607,7 @@ O lader os alle Cometen prise!
     <published>1830-03-10</published>
     <performed>1830-03-07</performed>
   </dates>
-  <source in="1830" facsimile-pages="117"/>
+  <source in="1830" facsimile-pages="117" facsimile-sequence="117"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2676,7 +2676,7 @@ Til Melpomenes og Thalias Tempel.
     <published>1830-03-15</published>
     <performed>1830-03-07</performed>
   </dates>
-  <source in="1830" facsimile-pages="125"/>
+  <source in="1830" facsimile-pages="125" facsimile-sequence="125"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2713,7 +2713,7 @@ Naar Sangen mægtigt med sin Vinge slaaer.
     <published>1830-03-22</published>
     <performed>1830-03-17</performed>
   </dates>
-  <source in="1830" facsimile-pages="137"/>
+  <source in="1830" facsimile-pages="137" facsimile-sequence="137"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2752,7 +2752,7 @@ Og Ingen er taknemmelig, som vi.
   <dates>
     <published>1830-03-24</published>
   </dates>
-  <source in="1830" facsimile-pages="144"/>
+  <source in="1830" facsimile-pages="144" facsimile-sequence="144"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2779,7 +2779,7 @@ Thi hvorfor lod Du ei mig pode?”
   <dates>
     <published>1830-03-29</published>
   </dates>
-  <source in="1830" facsimile-pages="152"/>
+  <source in="1830" facsimile-pages="152" facsimile-sequence="152"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2828,7 +2828,7 @@ Thi jeg slaaer op, saasnart Du glemmer det!
     <published>1830-03-31</published>
     <performed>1830-03-28</performed>
   </dates>
-  <source in="1830" facsimile-pages="153-154"/>
+  <source in="1830" facsimile-pages="153-154" facsimile-sequence="153 154"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3017,7 +3017,7 @@ Men de kan bedre tie stille!
   <dates>
     <published>1830-04-09</published>
   </dates>
-  <source in="1830" facsimile-pages="172"/>
+  <source in="1830" facsimile-pages="172" facsimile-sequence="172"/>
   <keywords>fabel</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3061,7 +3061,7 @@ Det ogsaa at læge veed.
   <dates>
     <published>1830-04-09</published>
   </dates>
-  <source in="1830" facsimile-pages="172"/>
+  <source in="1830" facsimile-pages="172" facsimile-sequence="172"/>
   <keywords>fabel</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3105,14 +3105,14 @@ Langt mere formaaer, end utæmmet Vildhed.
     <line>(Fremsagt af Hr. Instructeur Nielsen paa Capellets Enkekasses Aften-Underholdning paa det Kongel. Theater, den 28de Marts 1830).</line>
   </subtitle>
   <firstline>Kun femten Aar gammel mig Stuen blev trang</firstline>
-  <notes>
-    <note editorial="true">Gendigtning af Erik Gustaf Geijers <xref type="translation" poem="geijer2018081001"/>.</note>
-  </notes>
   <dates>
     <published>1830-04-16</published>
     <performed>1830-03-28</performed>
   </dates>
-  <source in="1830" facsimile-pages="181-182"/>
+  <notes>
+    <note editorial="true">Gendigtning af Erik Gustaf Geijers <xref type="translation" poem="geijer2018081001"/>.</note>
+  </notes>
+  <source in="1830" facsimile-pages="181-182" facsimile-sequence="181 182"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3262,7 +3262,7 @@ Men den Tappres Minde — skal stande.
   <dates>
     <published>1830-04-28</published>
   </dates>
-  <source in="1830" facsimile-pages="204"/>
+  <source in="1830" facsimile-pages="204" facsimile-sequence="204"/>
   <keywords>rahbek,rahbekk,lejlighedsdigtning,elegi</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3329,13 +3329,13 @@ Staaer <w>Rahbeks</w> Navn — og slettes aldrig ud.
 <head>
   <title>K. L. Rahbek</title>
   <firstline>Thalia raaber høit: ”min var han længe”</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »— l —«. <a href="https://runeberg.org/kfp/1830/0212.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-05-03</published>
   </dates>
-  <source in="1830" facsimile-pages="212"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »— l —«. <a href="https://runeberg.org/kfp/1830/0212.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="212" facsimile-sequence="212"/>
   <keywords>rahbek,lejlighedsdigtning,epigram</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3358,7 +3358,7 @@ Men Danmark svarer: ”min dog allenstund.”
   <dates>
     <published>1830-05-12</published>
   </dates>
-  <source in="1830" facsimile-pages="225-226"/>
+  <source in="1830" facsimile-pages="225-226" facsimile-sequence="225 226"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3488,13 +3488,13 @@ Husk, gamle Graaskjæg, Du skal presentere!”
   <suptitle>Prøve paa en plattydsk Oversættelse af Wessels Kjærlighed uden Strømper, som med det første vil udkomme.</suptitle>
   <title>Sävente Uptrit</title>
   <firstline>Dank, Dank! (to Maz) Vertäl den nu</firstline>
-  <notes>
-    <note editorial="true">Oversættelse af Johan Herman Wessels <xref type="translation" poem="wessel20261212301"/>.</note>
-  </notes>
   <dates>
     <published>1830-05-14</published>
   </dates>
-  <source in="1830" facsimile-pages="229-232"/>
+  <notes>
+    <note editorial="true">Oversættelse af Johan Herman Wessels <xref type="translation" poem="wessel20261212301"/>.</note>
+  </notes>
+  <source in="1830" facsimile-pages="229-232" facsimile-sequence="229 230 231 232"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3667,7 +3667,7 @@ Ik hev verunért di, un dat mut wraken warren.
   <dates>
     <published>1830-05-14</published>
   </dates>
-  <source in="1830" facsimile-pages="229-232"/>
+  <source in="1830" facsimile-pages="229-232" facsimile-sequence="229 230 231 232"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3841,7 +3841,7 @@ Jeg har vanæret dig, du hævnes bør.
   <dates>
     <published>1830-05-19</published>
   </dates>
-  <source in="1830" facsimile-pages="237"/>
+  <source in="1830" facsimile-pages="237" facsimile-sequence="237"/>
   <keywords>rahbek,frederik6,lejlighedsdigtning,elegi</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3919,7 +3919,7 @@ Og yndet at gaae hjem herfra som han.
   <dates>
     <published>1830-07-02</published>
   </dates>
-  <source in="1830" facsimile-pages="313"/>
+  <source in="1830" facsimile-pages="313" facsimile-sequence="313"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3976,7 +3976,7 @@ Men tys! den lille Fugl betroer mit Øre:
   <dates>
     <published>1830-07-07</published>
   </dates>
-  <source in="1830" facsimile-pages="323-324"/>
+  <source in="1830" facsimile-pages="323-324" facsimile-sequence="323 324"/>
   <keywords>christian4</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4065,14 +4065,14 @@ Men Skum der sees paa Bølgen og paa det brune Tang.
   <title>Ved Fugleskydningen i det bestandige borgerlige Selskab den 25de Juli 1830</title>
   <subtitle>Mel. Det hedder en Acquisition.</subtitle>
   <firstline>Da Geistligheden Krudt opfandt</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »Anonymus cognitus.«. <a href="https://runeberg.org/kfp/1830/0356.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-07-26</published>
     <event>1830-07-25</event>
   </dates>
-  <source in="1830" facsimile-pages="356"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »Anonymus cognitus.«. <a href="https://runeberg.org/kfp/1830/0356.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="356" facsimile-sequence="356"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4118,7 +4118,7 @@ Med Hurra Glaset tømme!
   <dates>
     <published>1830-07-30</published>
   </dates>
-  <source in="1830" facsimile-pages="361-362"/>
+  <source in="1830" facsimile-pages="361-362" facsimile-sequence="361 362"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4239,13 +4239,13 @@ Og Overhyrden, mild og blid,
 <head>
   <title>Marche opad Rundetaarn til Universitets-Bibliotheket</title>
   <firstline>Fremad uden Ro og Rist</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0368.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-08-02</published>
   </dates>
-  <source in="1830" facsimile-pages="368"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0368.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="368" facsimile-sequence="368"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4306,7 +4306,7 @@ Ind du gaae ad disse Porte;
   <dates>
     <published>1830-08-04</published>
   </dates>
-  <source in="1830" facsimile-pages="369"/>
+  <source in="1830" facsimile-pages="369" facsimile-sequence="369"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4363,7 +4363,7 @@ Saa gaae vi hjem til Fader.
   <dates>
     <published>1830-08-04</published>
   </dates>
-  <source in="1830" facsimile-pages="369-370"/>
+  <source in="1830" facsimile-pages="369-370" facsimile-sequence="369 370"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4423,7 +4423,7 @@ Og bringe de to Respondenter en Skaal.
     <published>1830-08-04</published>
     <event>1830-06-27</event>
   </dates>
-  <source in="1830" facsimile-pages="370"/>
+  <source in="1830" facsimile-pages="370" facsimile-sequence="370"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4485,13 +4485,13 @@ Tag mod vor Hilsen og Sang over Bord.
 <head>
   <title>Valaens Spaadom</title>
   <firstline>Nat ruger; lavt paa Himlen en sparsom Maane staaer</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0372.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-08-04</published>
   </dates>
-  <source in="1830" facsimile-pages="372"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0372.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="372" facsimile-sequence="372"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4549,7 +4549,7 @@ Og ingen Jætteskare vog Nordens stærke Thor.
   <dates>
     <published>1830-08-06</published>
   </dates>
-  <source in="1830" facsimile-pages="376"/>
+  <source in="1830" facsimile-pages="376" facsimile-sequence="376"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4607,7 +4607,7 @@ Uforandret, og lidt snart.
 </body>
 </text>
 
-<text id="oersted20261212401" author="oersted">
+<text id="oersted20261212401" author="oersted" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Nyt Vaftrudnersmaal</title>
   <subtitle>II. <w>Digtet selv.</w></subtitle>
@@ -4615,7 +4615,7 @@ Uforandret, og lidt snart.
   <dates>
     <published>1830-08-11</published>
   </dates>
-  <source in="1830" facsimile-pages="381-384"/>
+  <source in="1830" facsimile-pages="381-384" facsimile-sequence="381 382 383 384"/>
   <keywords>brahe</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -5084,7 +5084,7 @@ Vil vi hæve os paa Aandens Vinge.
     <published>1830-09-08</published>
     <event>1830-09-02</event>
   </dates>
-  <source in="1830" facsimile-pages="431"/>
+  <source in="1830" facsimile-pages="431" facsimile-sequence="431"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5137,7 +5137,7 @@ Derfor vi drikke: <w>Oplysningens Skaal!</w>
   <dates>
     <published>1830-09-13</published>
   </dates>
-  <source in="1830" facsimile-pages="437"/>
+  <source in="1830" facsimile-pages="437" facsimile-sequence="437"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5181,7 +5181,7 @@ Hør kun! — forstod vi bare Sproget!
   <dates>
     <published>1830-09-13</published>
   </dates>
-  <source in="1830" facsimile-pages="437"/>
+  <source in="1830" facsimile-pages="437" facsimile-sequence="437"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5215,7 +5215,7 @@ At han <w>en Verden</w> glemme vil?
   <dates>
     <published>1830-09-13</published>
   </dates>
-  <source in="1830" facsimile-pages="437-438"/>
+  <source in="1830" facsimile-pages="437-438" facsimile-sequence="437 438"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5276,7 +5276,7 @@ Men Møllen dog paa Bakken staaer.
   <dates>
     <published>1830-09-13</published>
   </dates>
-  <source in="1830" facsimile-pages="439-440"/>
+  <source in="1830" facsimile-pages="439-440" facsimile-sequence="439 440"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5368,7 +5368,7 @@ Qvindelig er du, for blød, henrives og føler for meget;
   <dates>
     <published>1830-09-15</published>
   </dates>
-  <source in="1830" facsimile-pages="442-444"/>
+  <source in="1830" facsimile-pages="442-444" facsimile-sequence="442 443 444"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5530,7 +5530,7 @@ Tag mig saa som jeg er, jeg kan ei gjøre mig bedre;
   <dates>
     <published>1830-09-17</published>
   </dates>
-  <source in="1830" facsimile-pages="448"/>
+  <source in="1830" facsimile-pages="448" facsimile-sequence="448"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5597,7 +5597,7 @@ Men jeg glemmer dig ei: tidt skal jeg venligt en Hilsen
   <dates>
     <published>1830-10-08</published>
   </dates>
-  <source in="1830" facsimile-pages="484"/>
+  <source in="1830" facsimile-pages="484" facsimile-sequence="484"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5647,7 +5647,7 @@ Ingen, ingen kan for Sang og Sukke
     <published>1830-10-29</published>
     <performed>1830-10-29</performed>
   </dates>
-  <source in="1830" facsimile-pages="517"/>
+  <source in="1830" facsimile-pages="517" facsimile-sequence="517"/>
   <keywords>lejlighedsdigtning,frederik6</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -5706,13 +5706,13 @@ Fornyet Sang, paa Hjertets Bud:
 <head>
   <title>Nicolai Christian Möhl</title>
   <firstline>En Hæder, som paa Kjolen hang</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »— l —«. <a href="https://runeberg.org/kfp/1830/0533.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-11-08</published>
   </dates>
-  <source in="1830" facsimile-pages="533"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »— l —«. <a href="https://runeberg.org/kfp/1830/0533.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="533" facsimile-sequence="533"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5757,7 +5757,7 @@ Ak! — langt før Kampen var tilende.
   <dates>
     <published>1830-11-19</published>
   </dates>
-  <source in="1830" facsimile-pages="553"/>
+  <source in="1830" facsimile-pages="553" facsimile-sequence="553"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5809,13 +5809,13 @@ Der skal jeg nok være Tolk.
   <suptitle>Tvende Smaadigte</suptitle>
   <title>Perlen</title>
   <firstline>Man har et Sagn — et Eventyr</firstline>
-  <notes>
-    <note editorial="true">Senere trykt som nr. VIII i <xref poem="andersen2001052601"/>.</note>
-  </notes>
   <dates>
     <published>1830-11-19</published>
   </dates>
-  <source in="1830" facsimile-pages="553"/>
+  <notes>
+    <note editorial="true">Senere trykt som nr. VIII i <xref poem="andersen2001052601"/>.</note>
+  </notes>
+  <source in="1830" facsimile-pages="553" facsimile-sequence="553"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5836,13 +5836,13 @@ Og Perlen koste vil sin Skabning Livet.
 <head>
   <title>Minderne</title>
   <firstline>Her, i Mindet kaldt en Stund tilbage</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0561.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-11-24</published>
   </dates>
-  <source in="1830" facsimile-pages="561-562"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0561.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="561-562" facsimile-sequence="561 562"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5941,13 +5941,13 @@ Fra saa hyrdelig og skjøn en Egn.
   <title>Pyramus og Thisbe</title>
   <subtitle>I.</subtitle>
   <firstline>Velkommen, Sol! som fra Havets Skjød vederqvæget løfter dit Hoved</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »— ισ —«. Signaturen står efter anden del i nr. 150. <a href="https://runeberg.org/kfp/1830/0600.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-12-15</published>
   </dates>
-  <source in="1830" facsimile-pages="593-596"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »— ισ —«. Signaturen står efter anden del i nr. 150. <a href="https://runeberg.org/kfp/1830/0600.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="593-596" facsimile-sequence="593 594 595 596"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6198,13 +6198,13 @@ Barmen bølgede stærkt af den lange, hurtige Løben;
   <title>Pyramus og Thisbe</title>
   <subtitle>II.</subtitle>
   <firstline>Jeg seer ham ei. Min Pyramus! — Jeg kan</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »— ισ —«. <a href="https://runeberg.org/kfp/1830/0597.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-12-15</published>
   </dates>
-  <source in="1830" facsimile-pages="597-600"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »— ισ —«. <a href="https://runeberg.org/kfp/1830/0597.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="597-600" facsimile-sequence="597 598 599 600"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6500,13 +6500,13 @@ Nu sees vi om en stakket Tid, min Elsker! —
 <head>
   <title>Yndens Hjem</title>
   <firstline>Jeg veed et Land — hvor Møens Øie tænder</firstline>
-  <notes>
-    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0624.html">↬</a></note>
-  </notes>
   <dates>
     <published>1830-12-29</published>
   </dates>
-  <source in="1830" facsimile-pages="624"/>
+  <notes>
+    <note editorial="true">Trykt med signaturen »Emil.«. <a href="https://runeberg.org/kfp/1830/0624.html">↬</a></note>
+  </notes>
+  <source in="1830" facsimile-pages="624" facsimile-sequence="624"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6558,7 +6558,7 @@ For denne himmelske, den rene Ynde.
   <dates>
     <published>1830-12-31</published>
   </dates>
-  <source in="1830" facsimile-pages="625-628"/>
+  <source in="1830" facsimile-pages="625-628" facsimile-sequence="625 626 627 628"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
