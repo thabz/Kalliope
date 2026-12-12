@@ -29,6 +29,9 @@
     <picture src="frederiksborg-slotsbrand.jpg" museum="fnm">Joachim Ferdinand Richardt: <i>Frederiksborg Slots Brand</i>, 1859.</picture>
   </pictures>
   <source pages="1-3"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
