@@ -2736,6 +2736,9 @@ Et Andet, at tilegne sig Moralen.
 <head><title>Danmark</title>
   <firstline>Hvor Bøgeskoven svæver</firstline>
   <source pages="151-154" />
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2980,6 +2983,9 @@ Men ved Stjernernes Lys i Kongernes søvnløse Nætter
   <subtitle>En Monolog.</subtitle>
   <firstline>Her staaer jeg gamle Kæmpe fra Fjerde Christians Tid</firstline>
   <source pages="160-163" />
+  <places>
+    <place ref="rosenborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3194,6 +3200,9 @@ Nu, saa prøv den at forstaae!
 <head><title>Børsen</title>
   <firstline>O! hvem der dog var en Handelsmand</firstline>
   <source pages="170-174" />
+  <places>
+    <place ref="borsen-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3318,6 +3327,9 @@ Paa den sorte Tavle ridsed han ind:
   <subtitle>En Dialog.</subtitle>
   <firstline>Her driver jeg paa Torvet om</firstline>
   <source pages="175-188" />
+  <places>
+    <place ref="royal-danish-theatre" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4015,6 +4027,9 @@ Som drømmer i Menneskets Bryst.
 <head><title>Toldboden</title>
   <firstline>Kald, o Musa, herned, kald Choriamberne</firstline>
   <source pages="202-203" />
+  <places>
+    <place ref="toldboden-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4464,6 +4479,9 @@ O Menneskebørn, som foragte min Skat!
 <head><title>Sorgenfri</title>
   <firstline>Ogsaa her et Selskab promenerer</firstline>
   <source pages="219-222" />
+  <places>
+    <place ref="sorgenfri-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4565,6 +4583,9 @@ Naar <w>Amalia</w> hos jer fornemmer
 <head><title>Kronborg</title>
   <firstline>Kjøbenhavner! reis dig op</firstline>
   <source pages="223-227" />
+  <places>
+    <place ref="kronborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5465,6 +5486,9 @@ Mig og min Mand.
   <subtitle>i Vordingborg.</subtitle>
   <firstline>Paa Himlen et Uveir truer</firstline>
   <source pages="257-260" />
+  <places>
+    <place ref="goose-tower" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7514,6 +7538,9 @@ Ved Kysset, som Du trykte mig paa Læben!
   <firstline>Ved Kongens Slot en Hytte staaer</firstline>
   <dates><performed>1825-07-16</performed></dates>
   <source pages="344-346" />
+  <places>
+    <place ref="bakkehuset" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

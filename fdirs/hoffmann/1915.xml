@@ -701,6 +701,9 @@ fra Dødens Land . . .
   <title>Helgoland</title>
   <firstline>Danmark, Havets Datter</firstline>
   <source pages="42-43"/>
+  <places>
+    <place ref="heligoland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -809,6 +812,9 @@ skal Tronen staa som fra Kong Gorm!
   <title>Paa Skamlingsbanken</title>
   <firstline>Hvor Venner Venner møder</firstline>
   <source pages="47-49"/>
+  <places>
+    <place ref="skamlingsbanken" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

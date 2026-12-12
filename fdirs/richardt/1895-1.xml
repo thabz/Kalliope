@@ -153,6 +153,10 @@ men den kan rumme Mange!
   <subtitle>(1860.)</subtitle>
   <firstline>En Skaal for det blinkende Søernes Baand</firstline>
   <source pages="5-6"/>
+  <places>
+    <place ref="sweden" relation="subject" primary="true"/>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -468,6 +472,9 @@ nej, vort Løsen er: Meer Smør i Grøden!
   <subtitle>(Foraaret 1857.)</subtitle>
   <firstline>O Danmark, i din Kappe blaa</firstline>
   <source pages="13-14"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3304,6 +3311,9 @@ Saa heller Røver paa Fjeldet!
   <subtitle>(Ved Skandinavernes Julefest 1861.)</subtitle>
   <firstline>Den glade Tid kan Ingen af os glemme</firstline>
   <source pages="93-94"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5392,6 +5402,9 @@ Taarer af Fryd eller Kummer.
     <event>1861-06-05</event>
   </dates>
   <source pages="151"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5584,6 +5597,9 @@ om Lykke paa din Fremtids Slot
     <picture artwork="kunst/richardt-frederiksborg-slots-brand-1859"/>
   </pictures>
   <source pages="156"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6199,6 +6215,9 @@ og tænke paa Ro?
   <subtitle>(Maj 1864.)</subtitle>
   <firstline>Stærke Drøn fra Nordhavsbølge</firstline>
   <source pages="172-173"/>
+  <places>
+    <place ref="heligoland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -10524,6 +10543,9 @@ Slægt efter Slægt har sunget ham til Lov!
   <subtitle>Ved Studenter-Jubilæet 1848-74</subtitle>
   <firstline>Det var et Aar, da Danmark skjalv</firstline>
   <source pages="298-300"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

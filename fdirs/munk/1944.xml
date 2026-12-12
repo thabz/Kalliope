@@ -499,6 +499,9 @@ naas den Dag, det atter vajer over Folket højt og frit.
   <title>Jylland</title>
   <firstline>Fjorde og Skoves</firstline>
   <source pages="21"/>
+  <places>
+    <place ref="jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1455,6 +1458,9 @@ med Gengældelsernes hvasse Lyn.
   <title>Hyldest til Norge</title>
   <firstline>Ja, vi elsker dette Landet</firstline>
   <source pages="48"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

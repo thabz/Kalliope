@@ -178,6 +178,9 @@ fjernt i Thüringerwald.
   <title>Rhinfaldet ved Lauffen</title>
   <firstline>Med en Torden som af tusend</firstline>
   <source pages="10-12"/>
+  <places>
+    <place ref="rhine-falls" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -915,6 +918,9 @@ som kjendetegner Kunstens største Old.
   <title>Fra Golfen ved Genova</title>
   <firstline>Bag Pinieskovens lyse Tag</firstline>
   <source pages="38-44"/>
+  <places>
+    <place ref="genoa" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
