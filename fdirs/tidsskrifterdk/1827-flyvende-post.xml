@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1827-flyvende-post" author="tidsskrifterdk" status="incomplete" type="periodical">
+<kalliopework id="1827-flyvende-post" author="tidsskrifterdk" status="complete" type="periodical">
 <workhead>
   <title>Kjøbenhavns flyvende Post</title>
   <year>1827</year>
   <pictures>
     <picture src="1827-flyvende-post-p1.jpg" type="titlepage" primary="true"><transcription>Kjøbenhavns / flyvende Post. // 1827. // Kjøbenhavn. / Trykt hos Directeur Jens Hostrup Schultz, / Kongelig og Universitets-Bogtrykker.</transcription></picture>
   </pictures>
-  <notes>
-    <note editorial="true">Versbidrag fra nr. 1–105 (1. januar–31. december 1827). Prosa og korte verscitater i prosa er ikke medtaget. <a href="https://runeberg.org/kfp/1827/">↬</a></note>
-  </notes>
+  <!-- Udvalg af versbidrag fra nr.1–105. Omfang og redaktionelle fravalg dokumenteres i PR2572. -->
   <!-- Runebergs billeder af originaltrykket har Google/Michigan-proveniens (mdp.39015036663329). Den senere DSL-genudgave er ikke tekstgrundlag. -->
   <source id="1827" href="https://runeberg.org/kfp/1827/" facsimile="1827-flyvende-post" facsimile-pages-num="426" facsimile-pages-offset="0">
     <title>Kjøbenhavns flyvende Post</title>
@@ -31,6 +29,9 @@
   <errata in="1827" status="reviewed" pages="[364]" facsimile-pages="364"/>
   <errata in="1827" status="reviewed" pages="[404]" facsimile-pages="404"/>
   <errata in="1827" status="reviewed" pages="[408]" facsimile-pages="408"/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-12T09:40:22+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="heibergjl2026121201" author="heibergjl" variant="heibergjl20261018232">
@@ -39,7 +40,7 @@
   <firstline>Et Aar er endt; med Aaret meget svinder</firstline>
   <dates><published>1827-01-01</published></dates>
   <source in="1827" pages="1-4" facsimile-pages="1-4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -150,7 +151,7 @@ Naar Embed og Forstand kan træffe sammen.
 
 <nonum><center>Til Studenterne.</center></nonum>
 Gid Musen, høi og reen og tydsk,
-Maa præge Dem til sit Exempel,
+Maa vælge Dem til sit Exempel,
 Som viser, at man sjællandsk, svensk og jydsk
 Etcetera, kan aabne Viisdoms Tempel,
 Endskjøndt man mangler det teutonske Stempel,
@@ -363,16 +364,16 @@ Jeg ønsker jer den gamle, gode Smag,
 Som holdt sig strængt til Melodiens Toner,
 Og ei ved affecteret Foredrag
 Af alt for kunstige Variationer
-Tilføiede den usle Knald-Effect,
-Som prædikes nu i alle Byens Gader,
-Hvor den rene Stiil man blander frækt
+Tilsigtede den usle Knald-Effect,
+Som opnaaes nu i alle Byens Gader,
+Hvor i den rene Stiil man blander frækt
 Ad libitum Fermater og Rullader.
 Fremdeles ønsker jeg, at eders Røst
 Vil trøste den, som maa sig søvnløs strække,
 Men at den aldrig prøve vil at vække
 Den, som i Søvnen søger helst sin Trøst.
 Lad gaae, hvis Himlen monne ham forlene
-At slumre ved en Elsketarm,
+At slumre ved en Liliebarm,
 Omslynget af en kjærlig Arm;
 Men skaaner ham, ifald han sover ene!
 
@@ -411,7 +412,7 @@ Hvis kun mit Liv til næste Nytaar varer,
 (Hvis nemlig paa min Flugt jeg brækker ei min Hals),
 Og hvis iøvrigt da jeg har det lidt beqvemt,
 Skal jeg bestemt
-Med de forspilte Nytaarsvers tractere.
+Med de forslidte Nytaarsvers tractere.
 Dog kan jeg not, hvor det end gaaer,
 (Thi sandelig, det koster ikke mere),
 Jer alt iaar
@@ -426,7 +427,7 @@ Til Nytaar i det mindste gratulere.
   <firstline>Sanger med den dybe Stemme</firstline>
   <dates><published>1827-01-15</published></dates>
   <source in="1827" pages="17-18" facsimile-pages="17-18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -437,14 +438,14 @@ Da Du drog til fremmed Kyst —
 Nu Din Længsel sprængte Tvangen,
 Og Du fandt omsider Vangen,
 Hvorom tit med Savn Du Sangen
-Tone lod med lønlig Lyst.
+Tone lod med sælsom Lyst.
 
 Kunde Du saa grusomt glemme,
 Hvad Dig gjorde her tilfreds?
-Aandens dybe Røst og Stemme
+Aandens høie Røst og Stemme
 Fra Naturens Liv og Kreds?
 Fandt da ei i Vaarens Morgen
-Brat Dit Øie Himmelsborgen,
+Brat Dit Øie Himmelborgen,
 Der hvor ei er Savn og Sorgen,
 Men kun Glæden lever steds? —
 
@@ -482,7 +483,7 @@ Gittret af sit Fangebuur.
 Du i Andagt sank saa ofte
 Ved hver Blomst i Mark og Tofte,
 Og naar Du paa Høienlofte
-Aanded Nynnesang saa puur.
+Qvad en Minnesang saa puur.
 
 Derfor kunde Kulden ene
 Brat forstumme Fuglens Røst;
@@ -512,12 +513,12 @@ Din Erindring og Din Sang!
   <title>Ny Drikkevise</title>
   <subtitle>
     <line>til Kong Salomon og Jørgen Hattemager.</line>
-    <line>Siungen ved Stykkets Opførelse igaar paa det Kongl. Theater.</line>
+    <line>Sungen ved Stykkets Opførelse igaar paa det Kongl. Theater.</line>
   </subtitle>
   <firstline>Ja, ved en Bolle Punsch man kan</firstline>
   <dates><published>1827-01-15</published></dates>
   <source in="1827" pages="19-20" facsimile-pages="19-20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -543,7 +544,7 @@ Spidser Eders Øre!
 Nyt faae vi at vide
 Itide.
 <nonum><center>Salomon.</center></nonum>
-Jag skal Dem sige: han med Klem
+Ich skal Dem sige: han med Klem
 Disciplinirer Staten:
 Han tager Hovedet fra dem,
 So macht man bort Soldaten.
@@ -607,7 +608,7 @@ Nu lad os høre &amp;c.
 
 <nonum><center>Salomon.</center></nonum>
 Ey, det vil ikke sige stort!
-En Psycholog har funden,
+En Phrenolog har funden,
 Hvordan man til hver Hat faaer gjort
 En Kopf in wenig Stunden.
 
@@ -618,7 +619,7 @@ At levere billig
 Er villig!
 
 <nonum><center>Løve.</center></nonum>
-I Kjøbenhavn, vist haade vi,
+I Kjøbenhavn, vist haabe vi,
 De vil entreprenere
 Et Gasbelysnings-Compagnie
 Saavel som andet mere.
@@ -667,7 +668,7 @@ Gav Tonen!
     <note editorial="true" unknown-original-by="brunf"/>
   </notes>
   <source in="1827" pages="21-22" facsimile-pages="21-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -730,7 +731,7 @@ Gjenlyde sødt, saavidt som Bøgen groer!
 
 Saalænge Danersproget lifligt toner
 I Minneqvad og zephyrvinget Skjemt,
-Og ”Hellig, Hellig”<footnote>Hans Hellig! Hellig! Hellig! af hans udødelige Oratorium Christi Død; disse vare de sidste danske Ord, som hans bævende Læber udtalte.</footnote> hæver mod Herrens Throner,
+Og ”Hellig, Hellig”<footnote>Hans Hellig! Hellig! Hellig! af hans udødelige Oratorium Christi Død; disse vare de sidste danske Ord, som hans bævende Læber udtalte.</footnote> naaer mod Herrens Throner,
 Han aldrig bliver i Danmarks Hjerter glemt!
 
 Saa vandrer da til Staden, hvor han døde!
@@ -758,7 +759,7 @@ Ei Digtergudens evigunge Løv!
   <firstline>Jeg selv et Philosoph — jeg har bestaaet</firstline>
   <dates><published>1827-01-22</published></dates>
   <source in="1827" pages="25-26" facsimile-pages="25-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -809,14 +810,14 @@ Der kommer nok en Prologus jo frem;
 Gud veed, hvad han kan ha’e at sige Dem.
 <nonum><center>(gaaer til Siden).</center></nonum>
 
-<nonum><center>Præses facultatis medicorum (kommer ind, og vinker for Spectatores).</center></nonum>
+<nonum><center>Præses facultatis medicorum (kommer ind, og bukker for Spectatores).</center></nonum>
 
 <nonum><center>Præses.</center></nonum>
 Før Doctorpromotionen præsenteres,
 Og Molières Spøg insinuéres,
 Det synes passende, ja Pligt maaskee,
 At sige Dem, at hvad De her skal see,
-Kan ei vor Udhad mod vor Tid paaføre.
+Kan ei for Udfald mod vor Tid paaføre.
 Thi det Uvæsen, som vi her raillere,
 Uværdigt var at kaldes Videnskab.
 <pb n="26" facs="025.jpg"/>Til Jordens Held og Apothekers Tab,
@@ -831,9 +832,9 @@ Som gjennem Glas han gjennem Huden seer.
 Med Fingrene han følelig opdager
 Ei sedem mali blot, men iagttager
 Det Ondes sande Kilde indeni;
-Talt være Kunstens Kunst: Phrenologie!
+Tak være Kunstens Kunst: Phrenologie!
 Ja, ved dens klare Lys han sig kan lede
-Igjennem al Tidernes store Kjæde,
+Igjennem al Tilværens store Kjæde,
 Mens herligt af dens Svøb sig folder ud
 Det sandeste System om Liv og Gud.
 Med dennes Sværd og Skjold staaer uantastet
@@ -855,7 +856,7 @@ For hvad vi skulle føle, troe, fornemme!
 Lad see — har Du Causalitets-Organ?
 Foruden det Du ikke tænke kan.
 <nonum><center>Den subtile Doctor.</center></nonum>
-Lad høre hvad Du lever ... Foruden Troen
+Lad høre hvad Du troer ... Foruden Troen
 Dit Liv er en urolig, evig Røen
 Paa Syndens Galeier mod Helveds Havn,
 Og al Din Viden er til intet Gavn.
@@ -863,7 +864,7 @@ Og al Din Viden er til intet Gavn.
 Men hvad er det? jeg skal Prologen sige,
 Og finder her alt to, der staae og krige,
 Som leved man i den forsvundne Tid,
-Da Videnskabens hensigt kun var Strid.
+Da Videnskabens Hensigt kun var Strid.
 <nonum><center>Præses.</center></nonum>
 Jeg vilde blot Mistanken os fralægge,
 At ei til Haan mod Lægens Kunst vi ægge.
@@ -871,7 +872,7 @@ At ei til Haan mod Lægens Kunst vi ægge.
 Jeg vilde vise: vi ei drive Spot
 Med dem, som lære, hvad er sandt og godt.
 <nonum><center>Prologus.</center></nonum>
-Unødig eders Iver er, thi ingen
+Utidig eders Iver er, thi ingen
 Er blandt os her, som jo begriber Tingen.
 Ei denne Kreds kan troe, at ved hvert Spil
 Man heller Folk end Lyder revse vil.
@@ -912,7 +913,7 @@ Paa Autor critisk fat; men gjør det ei for slemt!
     <note editorial="true" unknown-original-by="byron"/>
   </notes>
   <source in="1827" pages="29" facsimile-pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="la">
@@ -949,9 +950,9 @@ Han bortkysser den zittrende Taare.
 
 Snækkens Søn, som er nær
 De dødtruende Skjær,
-Spænder kjæk hver en Mussel, hver Aare.
+Spænder kjæk hver en Muskel, hver Aare.
 Naar Atlantiske Hav
-Sparer ham sikkert en Grav,
+Spaaer ham sikkert en Grav,
 Da han mindes sit Hjem med en Taare.
 
 Naar mit Øie er lukt,
@@ -975,7 +976,7 @@ O, da væder mit Støv med en Taare!
     <note editorial="true" unknown-original-by="scott"/>
   </notes>
   <source in="1827" pages="29" facsimile-pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1003,7 +1004,7 @@ Ved Gjensyn kun ei mere rinder.
     <note editorial="true" unknown-original-by="moore"/>
   </notes>
   <source in="1827" pages="29-30" facsimile-pages="29-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1036,7 +1037,7 @@ Til Pryd i hendes Stjerne-Krands.
   <firstline>Jeg er Epilogus, og gid jeg var det ikke</firstline>
   <dates><published>1827-01-26</published></dates>
   <source in="1827" pages="30" facsimile-pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1047,7 +1048,7 @@ Man Gjenstand er for smukke Damers Blikke.
 Man bliver let undselig, rødner, stammer,
 Ja ønsker, at man skjultes i en Krog,
 Ja glemmer mangen Gang sin Epilog,
-Og putter midt deri, og gaaer, hvis man er klog,
+Og bukker midt deri, og gaaer, hvis man er klog,
 Man gaaer — som Gjenstand for Medlidenhed og Jammer.
     Maaskee De tænker, jeg er ei saa bange,
 At jeg har noget mere Mod
@@ -1100,7 +1101,7 @@ Studenternes Kaserne.
   <firstline>O, Fredrik! paa Din Høitidsdag</firstline>
   <dates><published>1827-01-29</published></dates>
   <source in="1827" pages="33" facsimile-pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1115,7 +1116,7 @@ Sit Pant paa Hjertets Kjærlighed.
 Men Mangen, som ei stædes til
 Den milde Sol, som Trøst ham bringer,
 Her i det mindste kappes vil
-At hylle Dig paa Sangens Vinger,
+At hilse Dig paa Sangens Vinger,
 Og skue Dig i elsket Glands
 Af Skjoldungstammens Stjernekrands.
 
@@ -1148,11 +1149,11 @@ Hil Kongens Huus evindelig!
     <note editorial="true">Usigneret. Trykt i »En Jydes Mening om den nye Ortographie«. <a href="https://runeberg.org/kfp/1827/0044.html">↬</a></note>
   </notes>
   <source in="1827" pages="44" facsimile-pages="44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>(Milloddi. Ui alle di æsse højsaalige Fræi, aa saa viidre).</center></nonum>
+<nonum><center>(Milloddi. ui alle di æfse højsaalige Fræi; aa saa uidre).</center></nonum>
 Aa de ær it naat di Minnister slaar,
 Di notidaas riir o Abesien;
 Di knøvve Baagstauer Afsteien gaar,
@@ -1169,7 +1170,7 @@ Nei, Skam ta Mæ,
 Om A mjenner dæ;
 Uor Krestendom æ goe nok, uil A sæ.
 
-    Dæfor te æ mi Mjenning enno:
+    Dæffor te æ mi Mjenning enno:
 Huer skjøt sæ sæl mæ si Tooel,
 Der æ saa grandgyvlig den Skrovt imoo,
 Som Ui haar lært i æ Skoel!
@@ -1190,7 +1191,7 @@ Aa mjenner di suenske Faien taer.
   <firstline>Det er bekjendt, at Sangens Gud</firstline>
   <dates><published>1827-03-09</published></dates>
   <source in="1827" pages="77-78" facsimile-pages="77-78"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1213,7 +1214,7 @@ Han vilde prøve Menneskenes Øre.
 Saa tænkte han; men paa sin hele Gang
 Han Bonden saae med Sved sin Plov at kjøre,
 Despoten som en blodig Svøbe svang,
-Og Slaver som miskundte deres Rang.
+Og Slaver som misundte deres Rang.
 Kort: overalt, for Øieblikkets Trang,
 (Hvis Ledebaand endda maa hele Slægten føre),
 Fik ingen mindste Tid at lytte til hans Sang.
@@ -1221,7 +1222,7 @@ Fik ingen mindste Tid at lytte til hans Sang.
 Og kaldte dem i Skoven sammen:
 ”I have Tid dertil endnu;
 ”I synge nemlig selv med Lyst og Gammen.
-”I ere lystelige, frie,
+”I ere lykkelige, frie,
 ”Thi eders Arbeid er jo kun at bygge Rede,
 ”Og under lystig Melodie
 ”Om et Par Korn paa Marken lede.
@@ -1229,13 +1230,13 @@ Og kaldte dem i Skoven sammen:
 ”Conservatorium for Sang og Poesie;
 ”I ere Medlemmer deri,
 ”Jeg selv er eders Præsident hernede.
-”Og for at Ingen komme maa i Gang,
+”Og for at Tingen komme maa i Gang,
 ”Jeg vil en Priis-Opgave strax bestemme:
 ”Jeg krone skal den bedste Sang
 ”Til Vaaren, som idag sig lader just fornemme.
 ”Jeg kunde sætte jer en lang Termin,
 ”Et Aar, halvandet, eller mere;
-”Sligt er vel gammel Ski, men jeg har min;
+”Sligt er vel gammel Skikkk, men jeg har min;
 ”Og jeg forlanger ei at I skal reflectere;
 ”Lad Sangen sprudle frem som ædel Viin;
 ”Lad hver frit og naturligt synge sin;
@@ -1248,7 +1249,7 @@ Og hele Skoven gjenlød af et Chor
 Som Vaarens Priis mod Solens Bane hæved.
     Men da Concerten var forbi,
 Stod Guden frem og sagde: ”Saare deiligt!
-”Hver enkelt har sin høiste Melodie;
+”Hver sunget har sin bedste Melodie;
 ”At dømme her, mig kommer ubeleiligt.
 ”Først lyttede jeg helst til Nattergalens Klage;
 ”Den lignede min egen Fløites Klang,
@@ -1279,12 +1280,12 @@ Og Gjøgens, Finkens, Turtelduens Røst
 Sig aldrig nærmed til det skumle Gjemme.
 Den gamle Fangevogter gik just nu,
 Med Nøgleknippet ved sin Side,
-I dybe Tanker, mød i Hu,
+I dybe Tanker, mod i Hu,
 Ind under grønne Lide,
 Og hørte Fuglene for Prisen stride.
 Men da han havde hørt Apollos Bud,
 Fremtreen han for den høie Dommer,
-Og sagde: ”Viid, o Sangenes Gud,
+Og sagde: ”Viid, o Sangens Gud,
 ”At til Din Væddekamp ei Svalen kommer!
 ”Den har sin Rede bygget paa mit Fængsel;
 ”O kald den ikke til Dig hen!
@@ -1321,7 +1322,7 @@ Da skal det glæde mig og Fabelens Forfatter.
     <note editorial="true">Trykt med signaturen »**«. <a href="https://runeberg.org/kfp/1827/0085.html">↬</a></note>
   </notes>
   <source in="1827" pages="85" facsimile-pages="85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1340,7 +1341,7 @@ Den Yngling, som Du seer paa Baaren død,
 Kan Ingen, som har kjendt ham rigtig, glemme.
 Den Hedengangne havde her ei Frænder,
 Men mange Venner trindt om Graven staae,
-En bedste Ven vi aldrig mere faae,
+En bedre Ven vi aldrig mere faae,
 See! derfor Graaden os paa Kinden brænder!
 
 Han var en kraftfuld Ven af sine Venner,
@@ -1372,7 +1373,7 @@ Den spirer ei — saa maae vi den begrave!
   <firstline>Den gamle Dannebarde higer</firstline>
   <dates><published>1827-03-19</published></dates>
   <source in="1827" pages="89" facsimile-pages="89"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1447,7 +1448,7 @@ Og Uveirsstormen raser barsk.
     <note editorial="true" unknown-original-by="ariosto"/>
   </notes>
   <source in="1827" pages="91-92" facsimile-pages="91-92"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1482,7 +1483,7 @@ Som Sneen hvid den runde Hals mon være,
 Den trinde Barm saa fuld og melkehvid.
 Af Elfenbeen der to Smaaæbler ere —
 De gaae og komme, som ved Stranden hid
-De Vover smaa den lette Zephyr bære.
+De Vover smaa der lette Zephyr bære.
 Selv Argus meer ei skued’ nogentid;
 Dog vist med det, som Øiet seer og priser,
 Kan lignes hvad blufærdigt ei sig viser.
@@ -1510,7 +1511,7 @@ Den rene Himmelskjønhed at fordølge.
     <note editorial="true" unknown-original-by="ariosto"/>
   </notes>
   <source in="1827" pages="92" facsimile-pages="92"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1526,8 +1527,8 @@ Hvi vil med hende Du mit Hjerte plage?
 Med Rosen lignes kan den unge Qvinde,
 Saalænge den i skjønne Have groer,
 Og rolig blomstrer paa sin Torn derinde,
-Den skaares vaart af Hyrden og hans Hjord;
-Den elskes ømt af Morgenens milde Vinde,
+Den staaer urørt af Hyrden og hans Hjord;
+Den elskes ømt af Vaarens milde Vinde,
 Af Morgenrødens Dug, af Vand og Jord.
 Forelskte Piger, Ynglinger den ære,
 Og Blomsten de paa Barm og Tinding bære.
@@ -1560,7 +1561,7 @@ Før jeg vil leve og ei elske hende!
   <firstline>Den glade Barndoms Alder</firstline>
   <dates><published>1827-03-26</published></dates>
   <source in="1827" pages="97-99" facsimile-pages="97-99"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1576,18 +1577,18 @@ Den glade Barndoms Alder er saa kort!
 For Stella var den hurtig ilet bort.
     Men da for hendes Blik og Hjerte
 Den bedste Jord — Herr Pope kalder saa
-Den næste, han kjende lærte —
+Den eneste, han kjende lærte —
 Med al sin drømte Fryd og ikke seete Smerte
-I Foraarsland udfoldet laae;
+I Foraarsglands udfoldet laae;
 Lod Stella sig ei røre
 Af hvad der blænder Mængdens Sands;
 Ei nogen jordisk Lyst hun laante Øre,
 Hun ringeagted’ Glædens Hverdagskrands,
-Ei i Dalen med sit Urtebed,
+Ei Dalen med sit Urtebed,
 Hvor Livets Maanedsroser hurtig falme,
 Ei Hytten, hvor Uvirksomhedens Fred
 Forsone skal med Røg og Qvalme,
-I Vanens Garn fasthviled’ hendes Fod.
+I Vanens Garn fasthilded’ hendes Fod.
 Nei, kjækt hun satte for sit unge Mod
 Et bedre Maal paa Klippens Tinde,
 Hvor Kunstens Tempel hæver sig i Sky,
@@ -1604,12 +1605,12 @@ Med skuffet Haab og Mismods Klage;
 Og medens Mængden tæt omhylled Bjergets Fod,
 Kun saare Faa paa Høiden dristigt stod, —
 Tidt naar med Hjertets hede Længsel,
-Og uvist, fast tvivlraadigt, Blik
+Og uvist, fast tvivlraadigt, Sind
 Hun havde seet paa Mængdens Trængsel,
 For snart i Kunstens Hegn at lukkes ind;
 Hun troede glad to Venner vaer at blive,
 Som heel geskjæftig rakte redebon
-Til dem en hjælpsom Haand,
+Til dem en hjelpsom Haand,
 Som vilde sig paa Reisens Fart begive.
 ”Maaskee mig hjælper ogsaa een af dem,”
 Saa tænkte hun — ”naar jeg dem bare finder.
@@ -1635,13 +1636,13 @@ Han sagde med et Buk: ”De Kunstens Tempel naaer,
 ”Thi jeg — jeg er den gode Smag.”
     En Dag hun fulgte denne Leders Spor,
 Men det var frem kun og tilbage,
-Og Stillestaaen, for at varetagee
+Og Stillestaaen, for at varetage
 Paa Hobens Bifaldsraab fra lave Jord.
 Og efter fuldendt Dagværk ei
-Eet Skridt hun havde gjort fremad paa Kunstens Vei,
+Eet Skridt hun havde gjort fremad paa Kunstens Vei.
     Den næste Dag alt tydelig hun saae,
 Med dennes Hjelp var Maalet ei at naae.
-Hun passed derfor snildt sit Snit,
+Hun paased derfor snildt sit Snit,
 Og smutted’ bort fra Mode-Manden,
 Og søgte lidt —
 Og fandt den anden. —
@@ -1657,7 +1658,7 @@ At ikke mindste Steen sig øine lod,
 Hvorpaa man Saalen kunde rive.
     ”Vil Du til Kunstens Tempel, vene Mø?”
 Saa mælte han: ”Derhen vil jeg Dig føre;
-”Paa Veien skal jeg for Dig blomsterstrøe,
+”Og Veien skal jeg for Dig blomsterstrøe,
 ”Naar Du min Tale kun vil laane villigt Øre.
 ”Men ved hvert Skridt Du gjør,
 ”Ja hvergang Foden Du kun løfter,
@@ -1677,7 +1678,7 @@ Og saa udvikled’ bredt og vidt
 Han, hvad om Skridt og hendes Skridt han drømte.
 (Hans Tale var saa lang,
 At den maa overspringes denne Gang.)
-Nok, Solenes Heste var alt færdig med et Ridt,
+Nok, Solens Heste var alt færdig med et Ridt,
 Og endnu talte han om dette ene Skridt.
 Selv Natten, som sin Søvn paa hendes Øine gjød,
 Hans Tale ei afbrød.
@@ -1704,7 +1705,7 @@ Hun seer en Qvinde mod sig trine,
 I skjøn men simpel Dragt, med faste sikre Fjed,
 Med majestætisk Mine,
 Med Alvors Blik, som fordrede Lydighed,
-Men hvori dog et særligt Noget laae,
+Men hvori dog et saligt Noget laae,
 Der Mod og Tillid vakte.
 Mod Stella Haanden hun udstrakte,
 Og talte saa:
@@ -1716,7 +1717,7 @@ Og talte saa:
 ”Som aabner Kunstens Helligdom.
 ”Der skal Du Toner lære som kan binde
 ”Hver Svartalf, som Dig byde vil: vend om.
-”Bliv mig, Din Skydsaand, tro,
+”Bliv mig, Din Skytsaand, tro,
 ”Saa skal Du heller ei forgjæves længe søge
 ”Paa Veien mine ægte Sønner to,
 ”Hvis halvafsindige Copier spøge
@@ -1729,14 +1730,14 @@ Og hvilte længe der med salig Lyst,
 Som vilde hun Naturens Varme
 Indsuge i sit unge Bryst.
 Saa rev hun sig af hendes Favn.
-Med usvækt Haab, ukjendt med Savn,
+Med nyfødt Haab, ukjendt med Savn,
 Med freidigt Mod hun gik
 Mod Kunstens Tempel nu; — hun gik
 Og gik —
         Men kan hun Templet naae?
 Den Gaades Løsning først paa hendes Grav skal staae.
 <pb n="99" facs="098.jpg"/>Dog har hun fundet paa sin Vei
-Sin Skydsaands ægte Sønner;
+Sin Skytsaands ægte Sønner;
 Og hvis med Bifald huldt de hendes Stræben lønner,
 Saa tør hun ogsaa troe: ”hun sviged Mod’ren ei.”
 
@@ -1755,7 +1756,7 @@ Saa tør hun ogsaa troe: ”hun sviged Mod’ren ei.”
     <note editorial="true">Trykt med signaturen »X.«. <a href="https://runeberg.org/kfp/1827/0105.html">↬</a></note>
   </notes>
   <source in="1827" pages="105-106" facsimile-pages="105-106"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1779,7 +1780,7 @@ I Sneen Bladets Grav.
 
 Der er saa dødt paa Engen,
 Ei toner Qvægets Brøl;
-Ei meer paa Blomsterengen
+Ei meer paa Blomstersengen
 Sig strækker spæde Føl.
 Hen over hvide Vange
 Til Bondens Urtegaard
@@ -1843,14 +1844,14 @@ Som kjør’ mod Kirkemuur.
   <firstline>Fædreneland</firstline>
   <dates><published>1827-04-06</published></dates>
   <source in="1827" pages="109" facsimile-pages="109"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Fædreneland,
 Fjern fra din Strand,
 Hilser jeg dig!
-Fjern fra de Livlige Lunde,
+Fjern fra de kjølige Lunde,
 Hvor mine Glæder forsvunde,
 Mindes jeg dig!
 
@@ -1866,7 +1867,7 @@ Brusende Væld
 Styrtede sig
 Ned i de blomstrende Dale;
 Grotter som hvælvede Sale,
-Dvæged mig.
+Qvæged mig.
 
 Hyrdernes Dragt,
 Slottenes Pragt,
@@ -1907,7 +1908,7 @@ Fjern fra din Strand!
   <firstline>Tractaten synes Du ei rigtig om</firstline>
   <dates><published>1827-04-09</published></dates>
   <source in="1827" pages="116" facsimile-pages="116"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1934,7 +1935,7 @@ At til krystallisk Form man seer ei mindste Stræben.
     <note editorial="true">Trykt med signaturen »Jeg.«. <a href="https://runeberg.org/kfp/1827/0128.html">↬</a></note>
   </notes>
   <source in="1827" pages="128" facsimile-pages="128"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1957,7 +1958,7 @@ Maa hver som dette seer, pardi,
 Troe, han er selv for Blindhed fri,
 At følgelig eet Øie staaer ham bi,
 Hvorved som Konge han med Lov og Politi
-Den Stat behersker som hver Blinde er Borger i.
+Den Stat behersker som hver Blind er Borger i.
     Maaskee det er af Had til al Philosophie,
 Der, naar den faaer et Stof, strax seer et Jeg deri,
 At disse gode Critici
@@ -1987,7 +1988,7 @@ Det kommer af at I jer titulere ”Vi.”
     <note editorial="true">Trykt med signaturen »Baptistus C.«. <a href="https://runeberg.org/kfp/1827/0137.html">↬</a></note>
   </notes>
   <source in="1827" pages="137" facsimile-pages="137"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2020,6 +2021,7 @@ Hjertets faste Borg i Tvivlen,
 Evighedens gyldne Tanke,
 Evighedens Blomst! Du straaler
 Fra de Knopper smaa og blanke!
+
 Dog ei her min Sang Dig hylder,
 Men naar brudt er Vandringsstaven,
 Skyd da frodig op af Muldet:
@@ -2064,19 +2066,19 @@ Synger blandt Violers Dufte:
     <note editorial="true">Trykt med signaturen »— — d.«. <a href="https://runeberg.org/kfp/1827/0148.html">↬</a></note>
   </notes>
   <source in="1827" pages="148" facsimile-pages="148"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>1.</center></nonum>
 Skjøn Første til Andet sig ønsker det Hele.
 Velan, til Fryd for begge Dele
-Forsvinde Furer fra Hu, fra Hat,
+Forsvinde Floret fra Hue, fra Hat,
 Indtil een atter blier schachmat.
 
 <nonum><center>2.</center></nonum>
 Skjøn Første! til Andet en Stol er vel nok?
-Men bliver den det Hele, saa glem ei Din Rok!
+Men blier den det Hele, saa glem ei Din Rok!
 
 <nonum><center>3.</center></nonum>
 Skjøn Første! med Andet lad fare det Hele!
@@ -2097,7 +2099,7 @@ Dit Guld og mit Hjerte lad Amor fordele!
     <note editorial="true" unknown-original-by="heine"/>
   </notes>
   <source in="1827" pages="153" facsimile-pages="153"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2117,7 +2119,7 @@ Kyssed’ stille hendes Pande,
 Stille hendes Munds Rubiner;
 
 Hvisked hende tyst i Øret,
-Naar jeg vid mig havde listet:
+Naar jeg did mig havde listet:
 ”Drøm at vi hinanden elskte,
 Og hinanden aldrig misted!”
 
@@ -2135,44 +2137,44 @@ Og hinanden aldrig misted!”
     <note editorial="true">Trykt med signaturen »Dr. B—o.«. <a href="https://runeberg.org/kfp/1827/0185.html">↬</a></note>
   </notes>
   <source in="1827" pages="185" facsimile-pages="185"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Dannebrog! see, fra din gamle Stamme
-Brast en herlig Green paa fjerne Hav!
+    Brast en herlig Green paa fjerne Hav!
 Hyld i Sørgeflor din røde Flamme!
-Lad dit hvide Kors staae paa hans Grav!
+    Lad dit hvide Kors staae paa hans Grav!
 
 Præg med Skrift, som Tiden ei udsletter,
-Hvad han var for dine og for dig;
+    Hvad han var for dine og for dig;
 Og den Krands, ham Fædrelandet fletter,
-Deromkring uvisnet slynger sig.
+    Deromkring uvisnet slynger sig.
 
 Og til senest Old skal Mindet bære,
-Hvad ham Alles — Alles Hjerter vandt;
+    Hvad ham Alles — Alles Hjerter vandt;
 Men i første Linie det lære:
-Bedre Søn ei nogen Moder fandt.
+    Bedre Søn ei nogen Moder fandt.
 
 Og en sanddru Haand skal herpaa tegne:
-Hvor han færdedes, i Kamp, i Fred,
+    Hvor han færdedes, i Kamp, i Fred,
 Elsket, agtet, æret allevegne,
-Tro ham fulgte hans Beskedenhed.
+    Tro ham fulgte hans Beskedenhed.
 
 Dybt den skal i Bautastenen riste,
-At han var en øm, en virksom Ven,
+    At han var en øm, en virksom Ven,
 Og langt heller lod sit Hjerte briste,
-End han svigted dem, han gav sig hen.
+    End han svigted dem, han gav sig hen.
 
 Det er brustet — men hans stille Kummer,
-Sænket ned med ham i Havets Skjød,
+    Sænket ned med ham i Havets Skjød,
 Ei forstyrre kan hans blide Slummer;
-Hvor han lever nu, der er den død.
+    Hvor han lever nu, der er den død.
 
 Denne Trøst for Eder, som hernede
-Aldrig meer hans Aasyn glædes ved,
+    Aldrig meer hans Aasyn glædes ved,
 Og — for mig, hvis lille Venskabs-Kjæde
-Savner nu sit allerældste Led.
+    Savner nu sit allerældste Led.
 
 <right>Dr. B—o.</right>
 </poetry>
@@ -2188,7 +2190,7 @@ Savner nu sit allerældste Led.
     <note editorial="true">Trykt med signaturen »X.«. <a href="https://runeberg.org/kfp/1827/0193.html">↬</a></note>
   </notes>
   <source in="1827" pages="193" facsimile-pages="193"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2209,7 +2211,7 @@ Livskraftens Svanesang.
 
 Paa Hjemvei Lammet bræger,
 Fjernt høres Hunden gjøe,
-I Dybdet sig bevæger
+I Dyndet sig bevæger
 Med Qvækken hæse Frø.
 
 See! Aftenstjernens Krone
@@ -2227,7 +2229,7 @@ Saa deilig og saa lys.
 </body>
 </text>
 
-<text id="anonym1800dk2026121212" author="anonym1800dk" ignore-tests="repeated-adjacent-word">
+<text id="anonym1800dk2026121212" author="anonym1800dk">
 <head>
   <title>Baggesens Minde</title>
   <firstline>Hvi stander Urnen, gravblomst-smykket her</firstline>
@@ -2236,7 +2238,7 @@ Saa deilig og saa lys.
     <note editorial="true">Trykt med signaturen »P. L. Bigum«. Trykt i artiklen »Baggesens Mindefest paa Theatret i Slagelse«. <a href="https://runeberg.org/kfp/1827/0197.html">↬</a></note>
   </notes>
   <source in="1827" pages="197-198" facsimile-pages="197-198"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2252,9 +2254,9 @@ For ham det er at Gravens Blomst sig slynger
 Om Urnen, her i Scenens simple Hal.
 For ham det er, at Muser stille græde,
 Apollos Søn var alle Muser kjær;
-Ja med med Veemod, vi om Graven træde,
+Ja mens med Veemod, vi om Graven træde,
 Vi offre Taarer — Skjalden var dem værd!
-    Nær ved Elbora, skilt fra Hjemmets Egne,
+    Nær ved Eidora, skilt fra Hjemmets Egne,
 Nu hæver sig den blide Sangers Grav.
 O, Gud! hvi skulde Danmarks Bøg ei hegne
 Den Plet, som til hans Aske Jorden gav?
@@ -2266,7 +2268,7 @@ At tørre Taaren, naar den bitter flød. —
 Glemt Dine Minder, glemt Din Kjærlighed?
 Var Intet som til Hjertet kunde tale,
 Naar skilt fra Dig, han gik ved Arnos Bred?
-Har Helviets Lund ham saa fortryllet,
+Har Heloises Lund ham saa fortryllet,
 At Herthas Skov han ei fandt mere grøn?
 Har fremmed Gunst ham saa i Glemsel hyllet,
 At ei han følte meer sig Danmarks Søn? —
@@ -2291,7 +2293,7 @@ Ei skilt ved Elben fra sit Fædreland;
 I Samfund Begges Aand med Ømhed smiler
 Fra Himlens lyse Hjem til Dig, o Dan!
     Saa Holsten! tag hans Støv, hans Grav Du skygge,
-Til Mindet om ham boer i Dannets Bryst!
+Til Mindet om ham boer i Danskes Bryst!
 Tit lyse Alfer, paa hans Grav skal bygge,
 Og vidne høit, at han var Danmarks Lyst.
 Men vi som tause her i Hallen stande,
@@ -2319,7 +2321,7 @@ Dit Minde, Baggesen, er ikke død!!!
     <note editorial="true">Trykt med signaturen »X.«. <a href="https://runeberg.org/kfp/1827/0201.html">↬</a></note>
   </notes>
   <source in="1827" pages="201" facsimile-pages="201"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2327,7 +2329,7 @@ I Hjertets stille, dunkle Lund
 Groer Fredens Blomst i Skygge,
 Men Smertens Orm fra dybe Grund
 Med Rod vil Blomsten rykke:
-Da bliver i Labyrinthen Nat
+Da blier i Labyrinthen Nat
 Og sorte Mulm og Taage,
 Og ingen Traad man kan faae fat,
 Som før’ til Led og Laage.
@@ -2365,7 +2367,7 @@ Og sødt det gaaer til Hvile.
   <firstline>Som Tolk for de taknemmeligste Hjerter</firstline>
   <dates><published>1827-06-29</published></dates>
   <source in="1827" pages="205" facsimile-pages="205"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2401,7 +2403,7 @@ Dog vover begges Liv med Dristighed.
 
 Af den hans Efterladte troe vil slynge
 En simpel Krands omkring den Faldnes Grav,
-Da mindes hjertelig, at denne Klynge
+Og mindes hjertelig, at denne Klynge
 Dem og et venligt Blad til Krandsen gav.
 
 <right>J. L. Heiberg.</right>
@@ -2418,7 +2420,7 @@ Dem og et venligt Blad til Krandsen gav.
     <note editorial="true">Trykt med signaturen »Dr. B—o.«. <a href="https://runeberg.org/kfp/1827/0213.html">↬</a></note>
   </notes>
   <source in="1827" pages="213" facsimile-pages="213"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2437,7 +2439,7 @@ Og i Øiets Stirren lure
 Sorgerne, som Hjertet bær,
 Foden fængslet, Læben lukket,
 Dunkle Blik bag Taarens Strøm,
-Slumrer Varmen kun af Sukket,
+Svulmer Varmen kun af Sukket,
 Hjertet knap i Nattens Drøm.
 
 Glæden har ei Savn, ei Længsel
@@ -2469,7 +2471,7 @@ End kan blomstre rigt og skjønt.
   <firstline>Paa Gurre boer Konning Valdemar</firstline>
   <dates><published>1827-07-16</published></dates>
   <source in="1827" pages="225-226" facsimile-pages="225-226"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2498,7 +2500,7 @@ Min Krone har Du ihænde!« —
 Heel dristige Raad har Ternen lagt,
 Hun snører en Qvindelænke:
 »Ha, føler han først Din Skjønheds Magt,
-Fuldvel han sit Mod skal knække!
+Fuldvel han sit Mod skal sænke!
 Og hører han først Dit Sandheds Ord,
 Dit Dronningeskjold han rustfrit troer,
 Han kysser Din klare Pande.
@@ -2556,9 +2558,9 @@ I Løndom var Foltvar Bole Din,
 Og nu Du Din Huusbond kaarer.
 Mit favreste Skib paa Bølgen gled,
 Men troløst det stak i Dybet ned,
-Da sank i de sorte Strømme!
+Du sank i de sorte Strømme!
 Siig, skulde jeg, Helvig, elske den,
-Som kaared Træl til fuldgod Ven,
+Som kaarede Træl til fuldgod Ven,
 Mens Herren i Fred mon drømme?« —
 
 Da talte af Sjælevee hun brat,
@@ -2617,7 +2619,7 @@ Fra Nødernes rustfrie Skjolde!
   <firstline>Kjære Børn, jeg som saa tidt</firstline>
   <dates><published>1827-07-23</published></dates>
   <source in="1827" pages="233-234" facsimile-pages="233-234"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2700,7 +2702,7 @@ Jeg fortjener vel jer’ Tak:
 Jeg var Hest for eder;
 Eders Børnevogn jeg trak, —
 Og ved Tanken sveder!
-Og mon og I mindes vil
+O mon og I mindes vil
 Blomsten i vor Klynge:
 Det aimable Tjærespil
 Med sin Vippegynge!
@@ -2709,13 +2711,13 @@ Der jeg og har frelstet Een,
 Ned fra Spillet falden:
 Lotte som var alt for seen,
 Fik et Slag paa Skallen;
-Men med varlig Haand jeg greb
+Men med vældig Haand jeg greb
 Først den faldne Pige,
 Dernæst Spillet, saa det peb
 Gjennem Tjærens Rige.
 
 Mindes Reberbanens Hjul
-Med dens tusind Poder,
+Med dens tusind Ynder,
 Hvor vi tidt har leget Skjul
 Mellem Reeb og Tønder;
 Og den gamle Have der
@@ -2773,13 +2775,13 @@ Lig den fangne Greve.
 
 <text id="heibergjl2026121209" author="heibergjl">
 <head>
-  <title>Dyrehavsreisen<footnote>Endskjøndt den flyvende Post ikke har den Vane at copiere hvad som allerede er trykt, beder den dog om Tilladelse til at maatte frembære denne Vise, der for henved et Aar siden har været optagen i et andet Blad. Deels tør den vel antage, at dens Læsere ikke ere de samme som hiint Blads; deels hører nærværende Digt med til den lille Række af Børneviser, hvoraf forrige Nummer gav en Begyndelse, og det følgende vil give en Fortsættelse.</footnote></title>
+  <title>Dyrehavsreisen<footnote>Endskjøndt den flyvende Post ikke har den Vane at copiere hvad som allerede er trykt, beder den dog om Tilladelse til at maatte fremføre denne Vise, der for henved et Aar siden har været optagen i et andet Blad. Deels tør den vel antage, at dens Læsere ikke ere de samme som hiint Blads; deels hører nærværende Digt med til den lille Række af Børneviser, hvoraf forrige Nummer gav en Begyndelse, og det følgende vil give en Fortsættelse.</footnote></title>
   <subtitle>(Skrevet 1825).</subtitle>
   <firstline>Hvor kjølig vifter</firstline>
   <dates><published>1827-07-27</published></dates>
   <source in="1827" pages="237-240" facsimile-pages="237-240"/>
   <keywords>brahe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2796,7 +2798,7 @@ Nu titter den igjennem Skyers Krands,
 De røde Tage dirre ved dens Glands.
 Hist, fjernt fra Strand,
 Flye bort fra Land
-Uveirs Propheted, sølvgraae Maager.
+Uveirs Prophetød, sølvgraae Maager.
 
 Om ret jeg mindes,
 Saa fløi igaar
@@ -2830,7 +2832,7 @@ Hvor god og from
 Hun Livbaand om sin Søster spændte!
 Marie hvor blev hun dog af? Hvad nu?
 Hun trak en Kjole paa; den sprang itu.
-Ja, hun blir stor,
+Ja, hun blier stor,
 Sprængte som Flor
 Det gamle Tøi, og Mutter skjændte.
 
@@ -2839,7 +2841,7 @@ Fiirkløverblad,
 <pb n="238" facs="237.jpg"/>Og hver og een i Høitidsklæde.
 Nu vi fordele
 Tre i een Rad,
-Og een hos mig paa Kudsksæde.
+Og een hos mig paa Kudskesæde.
 Men hvad er det? Et dækket Bord ved Væg?
 Skal I nu spise Kalvesteg og Æg?
 Kom, lad os gaae!
@@ -2849,7 +2851,7 @@ I Dyrehaven Mad og Glæde?
 Alt Vognen ruller;
 Den muntre Hest
 Gjør Spring og Kapriol som Fanden.
-O søde Puller!
+O søde Bulder!
 O hvilken Fest!
 Jeg gaaer af Glæde fra Forstanden!
 Men see mig der! der kommer Abrahams,
@@ -3103,7 +3105,7 @@ Men først enhver
 Det sidste Glas til Afsked tømme!
 Imorgen Baden
 Og Meidinger
-I læse skal, og see og sømme.
+I læse skal, og sye og sømme.
 Moralen er: Alt vexler paa vor Jord,
 Og Sorgen stedse gaaer i Glædens Spor. —
 God rolig Nat!
@@ -3121,7 +3123,7 @@ Og see, hvad kjært dig er, i Drømme!
     <note editorial="true">Sang af Fjeldpigen, citeret i anmeldelsen af H. A. Bjerregaards Fjeld-Eventyret; efterfølges af forfatterens danske oversættelse. <a href="https://runeberg.org/kfp/1827/0240.html">↬</a></note>
   </notes>
   <source in="1827" pages="240" facsimile-pages="240"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3136,7 +3138,7 @@ Mørkt de æ ti qvar ei Bygd,
 Ti de djupe Dale;
 Her paa Fjell ha Sole drygd
 Mæ aa gaa fraa Gale
-Test eg gjæte onde Tak,
+Test eg golle onde Tak,
 Maargaa æ ho lite vak.
 
 Snart eg æ naa klar i Qvel,
@@ -3158,7 +3160,7 @@ Drømer eg om Guten min.
     <note editorial="true">Forfatterens danske oversættelse af Fjeldpigens sang, citeret i anmeldelsen af H. A. Bjerregaards Fjeld-Eventyret. <a href="https://runeberg.org/kfp/1827/0240.html">↬</a></note>
   </notes>
   <source in="1827" pages="240" facsimile-pages="240"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3193,7 +3195,7 @@ Billed af min Ven saa tro.
   <firstline>God Aften</firstline>
   <dates><published>1827-07-30</published></dates>
   <source in="1827" pages="241-242" facsimile-pages="241-242"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -3282,7 +3284,7 @@ Det regner smaat og tæt;
 Det fugter alt paa Ruden;
 Ja, Høsten bliver slet.
 Hør Vægteraab og Tuden
-Paa Laboratoriet!
+Paa Labratoriet!
 Nu maa jeg gaae min Vei.
 God Nat, I To!
 Slaaer jer til Ro!
@@ -3298,7 +3300,7 @@ God Bedring ønsker jeg.
   <firstline>Før Tæppet ruller ned for sidste Gang</firstline>
   <dates><published>1827-08-10</published><performed>1827-08-09</performed></dates>
   <source in="1827" pages="253" facsimile-pages="253"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3355,7 +3357,7 @@ Før Tæppet ruller ned for sidste Gang!
     <note editorial="true">Trykt med signaturen »h — —«. <a href="https://runeberg.org/kfp/1827/0261.html">↬</a></note>
   </notes>
   <source in="1827" pages="261" facsimile-pages="261"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3421,7 +3423,7 @@ En Gal, en Elsker, eller en Poet.
   </notes>
   <source in="1827" pages="261-262" facsimile-pages="261-262"/>
   <keywords>baggesen,sappho</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3469,7 +3471,7 @@ Og en Landse traadte frem, fulgt af tvende Sværde:
 Unde I ei Helten Ro i sin sidste Bolig?
 Hvad er vel en lurvet Bog mod en Pandser-Plade!
 I er’ kun Peermadsensgang, vi er’ Østregade!«
-Og nu hugged Sværdet om, saa det Funker lyste,
+Og nu hugged Sværdet om, saa der Funker lyste,
 Det var fælt, det kan I troe, alt mit Hjerte gyste.
 Bøgerne fik ogsaa Skræk, hvert et Blad jo bæved,
 Som en broget Fuglehær de til Hjemmet svæved,
@@ -3508,7 +3510,7 @@ Læser, gid Du vaagne maa, dersom Du har sovet!
   <firstline>Hvorfra jeg kom, da jeg blev til</firstline>
   <dates><published>1827-09-03</published><published>1827-09-07</published><published>1827-09-10</published></dates>
   <source in="1827" pages="281-291" facsimile-pages="281-291"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3618,7 +3620,7 @@ Jeg følger, og glemmer mig selv og Dig.« —
 
 »Ha, falske, nedrige, sorte Sjæl!«
 Saa raabte Pigen i Vrede:
-»Ja kun Dig vender en flygtig Hæl,
+»Jeg flux Dig vender en flygtig Hæl,
 Jeg skal ei længer Dig bede.« —
 Som piilsnar Vind
 Da flygted hun bort, med Graad paa Kind.
@@ -3674,7 +3676,7 @@ Mig til andre, som jeg bad.
 Saadan fristede jeg Livet,
 Betlede mig mangt et Brød,
 Mens den salte Taare flød.
-Hvad varmhjertig var mig givet,
+Hvad barmhjertig var mig givet,
 Derpaa jeg fornøiet nød.
 
 Huusly havde jeg vel ikke,
@@ -3781,7 +3783,7 @@ Sødt mig hvile ved Dit Hjerte!« —
 
 Saa han qvad, men hun tilsidst
 Aabned Vindvet tyst og stille,
-Mens en blomstersmykket Kvist
+Mens en blomstersmykket Qvist
 Smutted ind, som om med List
 Hendes Kind den kysse vilde.
 
@@ -3834,7 +3836,7 @@ Slaae Dig ikke hist til Ro;
 Let Du kunde Dig forkjøle.
 
 Lumsk er Nattens kolde Vind,
-Bedragerigt Maanens Skin;
+Feberagtigt Maanens Skin;
 Lad Dig ei forgjæves bede!
 Følg mig i mit Kammer ind,
 Jeg en Seng til Dig vil rede.
@@ -3846,7 +3848,7 @@ Du er fordringsløs og lille,
 Dig jeg gjerne huse maa.« —
 
 Døren aabned hun. Fornøiet
-Ind i Kamret jeg gik,
+Ind i Kammeret jeg gik,
 Da mig Lykken havde føiet.
 Men den hele Nat jeg fik
 Ikke mindste Søvn i Øiet.
@@ -3877,7 +3879,7 @@ Da Morgenskjæret lysned i vort Kammer,
 Og Svalen paa sin Rede qviddred alt,
 I Søvn mit Øie faldt,
 Men aabned sig igjen ved Solens lyse Flammer.
-Dens Straaler os forskrækte,
+Dens Straaler os forskrække,
 Vi vaagne, see os om, og rødme begge.
 
 Tyst ved min Læbe hendes Læbe smilte,
@@ -3981,7 +3983,7 @@ Det passed sig ei længer at
 Jeg sov ved hendes Side.
 »Da Du var lille, gik det an,
 Da fik det vel saa være.
-Nu bliver Du saa stor en Mand;
+Nu blier Du saa stor en Mand;
 Det taaler ei min Ære.
 
 Desuden er den Ting af Vægt,
@@ -4007,7 +4009,7 @@ At jeg Dig Sorg maa volde,
 Jeg finder dog, jeg ikke bør
 Om Natten Dig beholde.
 Naar først jeg har erfart Dit Navn,
-Jeg selv paa Skrænten springer,
+Jeg selv da Skranken sprænger,
 Og aabner Dig igjen min Favn,
 Og slipper Dig ei længer!« —
 
@@ -4150,13 +4152,13 @@ En Gud, hvem ei Du kjendte,
 Som, da han dybt fornedret var,
 Dit Hjerte til ham vendte,
 Min Guddom vil taknemmelig
-Nu paa Din Yndest skjønne:
+Nu paa Din Ømhed skjønne:
 Jeg føler, at Du elsker mig;
 Jeg vil Dig tifold lønne.« —
 
 Saa talt, mit Sæde jeg forlod;
 Med Anstand jeg mig reiste,
-<pb n="288" facs="287.jpg"/>Og frem paa gravitetisk Fod,
+<pb n="288" facs="287.jpg"/>Og treen paa gravitetisk Fod,
 Mens høiere jeg kneiste,
 Paa Gulvet for den Skjønne hen,
 Som ved min stolte Tale,
@@ -4344,7 +4346,7 @@ Thi hans Hud er meget kold og klam.« —
 Men hvad mig heftigt rørte,
 Det var at see min Skjønne, som ved mit Leie stod.
 Hun Læben til mig førte,
-Hun døbede mit Ansigt i sine Taarers Flod.
+Hun badede mit Ansigt i sine Taarers Flod.
 Og hun knuged mig med Smerte
 Til sit Hjerte.
 Ved dets Varme tøede hun mit Blod.
@@ -4404,7 +4406,7 @@ Maa jeg mig først en Stund recueillere.
     <note editorial="true">Trykt med signaturen »C. W—w.«. <a href="https://runeberg.org/kfp/1827/0297.html">↬</a></note>
   </notes>
   <source in="1827" pages="297" facsimile-pages="297"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4426,8 +4428,8 @@ Træder til reenlige Huus, og hvisker paa Veien: »Vor Fader!
   Bondens og Dannemarks Ven! Fred med Dit Støv i Din Grav!« —
 Her er jo Lunden! hvor grøn! hvor yndige Bøgenes Kroner!
   Hisset Fortunen jeg seer smile bag Træernes Grønt.
-Lystens Gudinde i Stads, med Haabets grønflagrende Kjole,
-  Skyfrit Blaat er din Hat, Vellyst fylder Din Pung.
+Lykkens Gudinde i Stads, med Haabets grønflagrende Kjole,
+  Skyfrit Blaat er din Hat, Ødselhed fylder Din Pung.
 Ha, der er Slottet! hvor skjønt! — »Hei! Hei! her maa Ingen spadsere!« —
   Hvorfor maa ikke en Dansk vandre i Dannemarks Lund? —
 »Danmark mig hist og mig her! Fortræk! Har en Engelsmand kjøbt det,
@@ -4459,7 +4461,7 @@ Ingen mig svarer; men Held! ja Held Dig, Du Ædle! Dit Minde
     <note editorial="true">Trykt med signaturen »C. W—w.«. <a href="https://runeberg.org/kfp/1827/0309.html">↬</a></note>
   </notes>
   <source in="1827" pages="309" facsimile-pages="309"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4508,8 +4510,8 @@ Venligt skuer han vor Sorg:
 »Paa Gud Faders Himmelborg
 »Er der godt at være.
 
-»Ak! dernede haart jeg leed,
-»Siger ier forsande:
+»Ak! dernede svart jeg leed,
+»Siger jer forsande:
 »Tidt flød Smertens klamme Sved
 »Paa min lille Pande.« —
 
@@ -4536,7 +4538,7 @@ Evig priset være!
     <note editorial="true">Tysk epigram citeret som Baggesens eget i Et Brev fra Baggesen, III. <a href="https://runeberg.org/kfp/1827/0310.html">↬</a></note>
   </notes>
   <source in="1827" pages="310" facsimile-pages="310"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4555,7 +4557,7 @@ Die Alten schrieben nicht des Gelds wegen,
   <dates><published>1827-10-05</published></dates>
   <source in="1827" pages="317-319" facsimile-pages="317-319"/>
   <keywords>sappho</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4580,7 +4582,7 @@ Af Havets dybe Grund
 En bleg og deilig Pige
 I tause Midnatstund.
 
-Ømt floder hendes Taare;
+Ømt flyder hendes Taare;
 Hvad ængster hende vel?
 Hvi sukker hun saa saare?
 Hvad nager hendes Sjæl?
@@ -4627,7 +4629,7 @@ Der virker hendes Aand!«
 
 Hun taug, og monne høre,
 At det fra Skyen klang.
-Snart qvæged hendes Øre
+Snart qvæges hendes Øre
 Af liflig, himmelsk Sang.
 Hun Blikket hastig vender
 Bort fra den lave Jord,
@@ -4711,7 +4713,7 @@ Om Kjærlighedens Lyst.
 En grusom Qval nedtynger
 Den Armes rene Bryst.
 Uskyldig Elskovs Glæde
-Veeg bort fra Støvets Løb,
+Veeg bort fra Skovens Løv,
 Hvor vilde Lyster træde
 Al Kjærlighed i Støv.
 
@@ -4721,7 +4723,7 @@ Naar ingen Helt betræder
 Meer Kæmpers fagre Dal?
 Kalliope ei vinker
 Til Kamp og Heltefærd;
-Hvor Atamanen blinker,
+Hvor Ataghanen blinker,
 Ei findes Heltesværd.
 
 Det elskte Hellas bløder
@@ -4813,7 +4815,7 @@ Hvad Livets Herlighed!«
   </notes>
   <source in="1827" pages="325" facsimile-pages="325"/>
   <keywords>baggesen,horats</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="la">
@@ -4892,7 +4894,7 @@ Snart hvile ogsaa vore trætte Bene.
     <note editorial="true">Trykt med signaturen »h — —«. <a href="https://runeberg.org/kfp/1827/0341.html">↬</a></note>
   </notes>
   <source in="1827" pages="341" facsimile-pages="341"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="de">
@@ -4915,7 +4917,7 @@ Vil jeg græde mig til Ægtemand.
 Hav mig naadig dog i Deres Sind,
 Husk den Tid, da jeg var meget lille,
 Da jeg spilled Skorsteen, Klink og Pind,
-Og fik Riis, skjøndt ei jeg have vilde.
+Og fik Riis, skjøndt ei jeg hade vilde.
 De har Kundskab om mit Barndoms Liv,
 Jeg var god — en lille Sukkerunge,
 Nu jeg er det i Superlativ,
@@ -4946,7 +4948,7 @@ Vist jeg spiller Werther Nummer to.
   <firstline>Hil Dig, o Dronning! Din Festdag lovsynger</firstline>
   <dates><published>1827-10-29</published></dates>
   <source in="1827" pages="345" facsimile-pages="345"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4997,7 +4999,7 @@ Holde hver flygtende Glæde tilbage!
     <note editorial="true">Usigneret. <a href="https://runeberg.org/kfp/1827/0360.html">↬</a></note>
   </notes>
   <source in="1827" pages="360" facsimile-pages="360"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5032,7 +5034,7 @@ Mit manglende Første forgjæves erstatter.
   </notes>
   <source in="1827" pages="389-391" facsimile-pages="389-391"/>
   <keywords>sappho,kotzebue</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5061,7 +5063,7 @@ Nu gleed da Snoren, Tridsen peeb, jeg blev saa sær i Sinde, —
 For Øiet var det sort, som Nat, og Luften præsed’ saare,
 Den trykkede som Hjertets Sorg, der lettes ei ved Taare. —
 Det var, som Stormens Orgel slog — jeg kan det aldrig glemme!
-Som naar i Ørken en Orkan med Rovdyr blander Stemme.
+Som naar i Ørkenen en Orkan med Rovdyr blander Stemme.
 — Men snart jeg blev til Tingen vant, og dette saae jeg gjerne;
 Høit over mig var ravnesort, det bruste i det Fjerne.
 Der Solen stod saa rød og stor, men ei med mindste Straale,
@@ -5106,13 +5108,13 @@ Thi naar vi see paa Tingen ret, vi ere Fisk i Grunden,
 Den hele Luft er som et Hav, og Jorden er jo Bunden.
 Med eet min Klokke ned ad foer, den blev for tung for Vandet,
 Og som Münchhausens Hest den hang paa Klokke-Spiret strandet.
-Dernede holdte Vandet op, det hvilde paa Buer,
+Dernede holdte Vandet op, det hvilede paa Buer,
 Vand-Piller bar det hele Hav — (det Syn endnu jeg skuer).
 Den Vægter trak mig ved mit Been, saa jeg gled ud af Klokken,
 I Taarnet løb nu Alle op, og jeg stod midt for Flokken.
 Man følte paa mig, undred sig, men snartlig man opdager,
 Jeg var et ægte Menneske; slemt stod nu mine Sager. —
-De saaklog’, ak! tilsidst paa Fransk udbrød et mandligt Væsen,
+De raadslog’, ak! tilsidst paa Fransk udbrød et mandligt Væsen,
 (Tilgiv at han for Rimets Skyld lidt snøvlede med Næsen):
 »Du er den første, som til os vi levende saae vandre,
 Nu kan Du see at Torsk og Sild er meer end Du og andre.
@@ -5122,7 +5124,7 @@ Os smitter eders glubske Sind, vi æde da vor Næste,
 Som fordum eders Adelsmænd og de catholske Præste.
 Døe maa og skal Du, det er vist, selv om Du Guld kan græde,
 Thi ret paa cannibalsk Maneer hist oppe I os æde.
-Ha! Hævnen sød. — Vi har en Flod som bruser frem med Torden,
+Ha! Hævn er sød. — Vi har en Flod som bruser frem med Torden,
 Den kaldes Lethe her til Lands og kommer ned fra Jorden;
 Der skal nu ned hver Draabe der har Himmelen forbandet,
 Tidt har den næsten druknet os, som dog er vant til Vandet!« —
@@ -5170,7 +5172,7 @@ Men nu vi see det tydeligt, hver Mand vil om det rime,
 At i det ægte Vand Du var lys levende en Time!
 Bliv her hos os, ifald du vil, hvis ei, vi paa vor Snekke,
 <pb n="391" facs="390.jpg"/>Naar du det ønsker, bringe Dig til dine Brødres Række!«
-Glad blev jeg, som en Candidat der venter Non, den Stokkel!
+Glad blev jeg, som en Candidat der venter Non, den Stakkel!
 Men faaer et Præ, o søde Fryd! — Alt var som et Mirakel.
 Jeg loved ham at blive der som Gjæst i nogle Dage,
 Men siden vilde rigtignok jeg allerhelst tilbage. —
@@ -5184,14 +5186,14 @@ Theatret vel var uden Tag, dog sad man luunt derinde,
 Træk, Regn og Slud allene kom ved visse Norden-Vinde.
 Torvridderne man spillede (det overalt behager).
 Til Efterspil: Kong Salomon og Jørgen Hattemager.
-Jeg i Parkettet Damer saae fra alle Krabs-Byer,
+Jeg i Parkettet Damer saae fra alle Nabo-Byer,
 Som bar paa Hovedet, for Regn, uhyre Paraplyer.
 Smaa-Herrer recenserede, rask løb de bitte Tunger,
 Men gjennem Klæderne jeg saae, de vare Torske-Unger.
 Til Aften-Thee et cetera, jeg indbudt blev med Ære,
 Her saae jeg Byens Skjønne ret og kunde meget lære;
 Een talte kun om Pynt og Stads, selv var hun meget broget,
-To Andre førte lærd Disput, det klang, som Sanscrite Sproget.
+To Andre førte lærd Disput, det klang, som Sanscrit Sproget.
 Een brugte mange franske Ord, og trak dertil paa Næsen,
 Undskyldes kan det, thi hun var nys sluppet fra Françaisen. —
 Een med sin Tunges Ragekniv barberte Folk i Nakken,
@@ -5229,7 +5231,7 @@ Igiennem een af Pillerne man steeg til Havets Himmel.
 Aborren var min Adjutant, den er lidt krum i Ryggen,
 I Nyt han var fra Top til Taa, kun slidt var Hatte-Skyggen.
 Syv Favne var tilbagelagt, thi hurtigt frem vi fore,
-(Tillad, jeg brugte her en Stump af Bürgers Leonore):
+(Tillad, jeg bruger her en Stump af Bürgers Leonore):
 »<span lang="de">Ha sieh! ha sieh! im Augenblick, hu hu! ein gräßlich Wunder!</span>«
 Al Fiske-Pynten, »<span lang="de">Stück für Stück, fiel ab wie mürber Zunder.</span>«
 Rødspætter, Flynder, Sild og Torsk, samt Hornfisk og Makreler
@@ -5252,7 +5254,7 @@ Jeg haaber, ingen spiser Fisk, som dette Carmen læser. —
     <note editorial="true">Usigneret fransk digt til Louis Aumont, citeret i Om Hr. Aumonts Arbeider i Paris som tilsendt af en dame, hvis portræt han malede. <a href="https://runeberg.org/kfp/1827/0392.html">↬</a></note>
   </notes>
   <source in="1827" pages="392" facsimile-pages="392"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5285,7 +5287,7 @@ Vous garderont les prix dûs à votre art charmant.
   <firstline>Ei ene Hekla brænder dybt under hviden Snee</firstline>
   <dates><published>1827-12-10</published></dates>
   <source in="1827" pages="393" facsimile-pages="393"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5311,7 +5313,7 @@ Og villig han sit Hoved Dig hengav i Din Nød.
 
 Men skulde vel i Tiden det hænde sig engang,
 At Voldsmænd sig mon vove til Danmarks Kildevang,
-Da vil de Sønnesønner, rørt som i svundne Old,
+Da vil de Sønnesønner, ret som i svundne Old,
 Til Sværdetræk sig samle, og dække Friheds Skjold.
 
 Og Barnet selv vil true vredt med den spæde Haand,
@@ -5330,7 +5332,7 @@ Før flytter ikke Frihed fra Folk og Land og Hav.
   <firstline>En lang, en sygelig Drømmevei</firstline>
   <dates><published>1827-12-10</published></dates>
   <source in="1827" pages="393" facsimile-pages="393"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5380,7 +5382,7 @@ Og sjunge mit Navn for en yngre Old.
     <note editorial="true" type="translation-source">Oversættelse efter Torquato Tasso. <a href="https://runeberg.org/kfp/1827/0397.html">↬</a></note>
   </notes>
   <source in="1827" pages="397" facsimile-pages="397"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5416,7 +5418,7 @@ Naar ved Din Gift hver Sands er vorden mat!
     <note editorial="true" type="translation-source">Oversættelse efter Torquato Tasso. <a href="https://runeberg.org/kfp/1827/0397.html">↬</a></note>
   </notes>
   <source in="1827" pages="397" facsimile-pages="397"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5452,7 +5454,7 @@ O, haarde Bolstre! — Nat! Din Dval er stor.
     <note editorial="true" type="translation-source">Oversættelse efter Vincenzo Monti. <a href="https://runeberg.org/kfp/1827/0397.html">↬</a></note>
   </notes>
   <source in="1827" pages="397-398" facsimile-pages="397-398"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5470,7 +5472,7 @@ I blodig Kamp, naar Mars af Vrede luer,
 Dig Helten trodser kjæk i Farens Ild;
 Den Vise venter Dig, men ei han gruer.
 
-<pb n="398" facs="397.jpg"/>Hvad er Du da, o Død? — Et Spøgespil!
+<pb n="398" facs="397.jpg"/>Hvad er Du da, o Død? — Et Skyggespil!
 Et Held, et Uheld Støvet i Dig skuer,
 Alt som vor Lidenskab og Skjæbne vil.
 
@@ -5486,7 +5488,7 @@ Alt som vor Lidenskab og Skjæbne vil.
   <firstline>Den Aand, som hist udsprang i Guddomssale</firstline>
   <dates><published>1827-12-17</published><performed>1827-12-09</performed></dates>
   <source in="1827" pages="401" facsimile-pages="401"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5556,7 +5558,7 @@ Til hist han ender, hvad han her begynder.
   <firstline>Hvor længe vil Du Dig betænke</firstline>
   <dates><published>1827-12-21</published></dates>
   <source in="1827" pages="405-406" facsimile-pages="405-406"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5578,7 +5580,7 @@ Jeg troer, det tilstaaes af enhver,
 At hvis det godt er, sig at gifte,
 Er bedre det, at la’e det vær’.
 
-Jeg seer jo, Mandfolk Eet betyder
+Jeg seer jo, Mandfolks Eed betyder
 I Elskovs Sprog fast ingen Ting;
 I Dag os evig Tro man byder,
 I Morgen — Tiden gjør et Spring:
@@ -5588,7 +5590,7 @@ En Evighed, som saa snart endes,
 Er dog lidt kort at bygge paa.
 
 Alt Mandskab lod jeg nys passere;
-(I Tanterne dem mønstre vi).
+(I Tankerne dem mønstre vi).
 Lidt Skjønhed saae jeg vel brillere;
 Men dermed var det og forbi.
 Og skulde jeg min Stand forandre,
@@ -5626,7 +5628,7 @@ Jo! med slig Mand jeg vist var tjent!
 Vor Nabo Jens — jeg ikke dølger,
 Meer ærlig Sjæl er ei paa Jord,
 Mit Vink han tro som Guds-Ord følger;
-Men han er mægtig dum — jeg troer.
+Men han er mægtig dum — jeg troede.
 Du siger vel, det maa mig glæde,
 Til Ægteskab just passer han,
 Men maa en ærlig Viv ei græde,
@@ -5661,7 +5663,7 @@ Langt færre vist til Ægtemand.
   <firstline>Juletid, du Glædens Bringer</firstline>
   <dates><published>1827-12-24</published></dates>
   <source in="1827" pages="409" facsimile-pages="409"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
