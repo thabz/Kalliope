@@ -759,6 +759,9 @@ fra Vejene, den gik.
   <title>Memfis</title>
   <firstline>Palmerne erobred Faraonernes Stad</firstline>
   <source pages="45-47"/>
+  <places>
+    <place ref="memphis" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1763,6 +1766,9 @@ over Mestrens Tue.
   <title>Borgen</title>
   <firstline>Langvejs kom jeg, meget saa jeg</firstline>
   <source pages="90-95"/>
+  <places>
+    <place ref="riberhus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

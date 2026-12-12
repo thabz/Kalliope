@@ -3756,6 +3756,9 @@ Til Hjemmet ved Eders Side.
   <title>Smaadigte fra Rom</title>
   <firstline>Om Aftenen, o Rom, er' dine Gader</firstline>
   <source pages="156-161"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4032,6 +4035,9 @@ Madonna, som I haabe, beskjærme huldt Jer Lykke!
     <note editorial="true">Cf. Bellmans <xref poem="bellman2001061347"/>.</note>
   </notes>
   <source pages="167-171"/>
+  <places>
+    <place ref="apennines" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4782,6 +4788,9 @@ I mindes af En paa den fjerneste Kyst
     <note>Skreven til Banketten i Ridehuset i Anledning af de svensknorske Studenters Besøg, Juni 1845.</note>
   </notes>
   <source pages="203-205"/>
+  <places>
+    <place ref="uppsala" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

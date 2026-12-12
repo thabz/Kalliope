@@ -2781,6 +2781,9 @@ Nu vil han hævne sig med sine Pile.
   <title>Jylland</title>
   <firstline>Da Oldtid kun var nyfødt Skum paa Tidens stolte Vove</firstline>
   <source pages="114-116"/>
+  <places>
+    <place ref="jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3941,6 +3944,9 @@ Hiint store Faderbillede, vor Gud!
     <event>1832-01-28</event>
   </dates>
   <source pages="167-168"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4667,6 +4673,9 @@ Tør jeg vel bringe den — som Svar?
   <subtitle>poetisk betragtet.</subtitle>
   <firstline>Det hele Liv, ret som det staaer</firstline>
   <source pages="197-200"/>
+  <places>
+    <place ref="ostergade-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

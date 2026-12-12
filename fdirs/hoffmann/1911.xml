@@ -352,6 +352,9 @@ Mit Liv fra Fødslen - alting lever her!
   <title>Øresund</title>
   <firstline>Derinde ligger i Glans og Røg</firstline>
   <source pages="22-25"/>
+  <places>
+    <place ref="oresund" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -564,6 +567,9 @@ og Styrke hos en Død!
     <event>1659-02-11</event>
   </dates>
   <source pages="31-40"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -796,6 +802,9 @@ for Livets stolte Ild!
   <title>Sjælland—Skaane</title>
   <firstline>Op over det gamle Skaane</firstline>
   <source pages="41"/>
+  <places>
+    <place ref="zealand" relation="subject"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

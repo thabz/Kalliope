@@ -1300,6 +1300,9 @@ Hvil nu i Fred - du Aand fra Renaissancen!
   <title>Og da jeg vaagned -</title>
   <firstline>Og da jeg vaagned og saa mig omkring</firstline>
   <source pages="59-60"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2924,6 +2927,9 @@ er Mester for det hele, naar Festen er forbi -?
   <title>Danmark</title>
   <firstline>I Danmark ligger der Hus ved Hus</firstline>
   <source pages="131-132"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
