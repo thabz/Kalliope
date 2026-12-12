@@ -4,13 +4,17 @@
   <title>Kjøbenhavns flyvende Post</title>
   <breadcrumbtitle>Aargang 1830</breadcrumbtitle>
   <year>1830</year>
+  <pictures>
+    <!-- Titelblad fra Universiteitsbibliotheek Gent, https://books.google.com/books?id=yv5hAAAAcAAJ&amp;pg=PP5 -->
+    <picture src="1830-flyvende-post-p1.jpg" type="titlepage" primary="true"><transcription>Kjøbenhavns / flyvende Post. // 1830. // Kjøbenhavn. / Trykt hos Directeur Jens Hostrup Schulz, / Kongelig og Universitets-Bogtrykker.</transcription></picture>
+  </pictures>
   <!-- Runebergs billeder 0001–0628 følger nr. 1–157. De fire sider i hvert nummer er upaginerede. -->
   <source id="1830" href="https://runeberg.org/kfp/1830/" facsimile="1830-flyvende-post" facsimile-pages-num="628" facsimile-pages-offset="0">
     <title>Kjøbenhavns flyvende Post</title>
     <editor id="heibergjl" type="editor">J. L. Heiberg</editor>
     <place>Kjøbenhavn</place>
     <publisher>Ferdinand Printzlau</publisher>
-    <printer>Jens Hostrup Schultz</printer>
+    <printer>Jens Hostrup Schulz</printer>
     <year>1830</year>
   </source>
   <pagebreaks order="text"/>
