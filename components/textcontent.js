@@ -635,7 +635,10 @@ const TextContent = (props) => {
     }
 
     if ((type === 'poetry' || type === 'epigraph') && !lineOptions.wrap && !lineOptions.hr) {
-      lineInnerClass += ' inner-poem-line';
+      // The verse hanging indent would also indent every line after a motto's <br/>.
+      if (type === 'poetry') {
+        lineInnerClass += ' inner-poem-line';
+      }
       className += ' poem-line';
       return (
         <div

@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<person id="gyllembourg" country="dk" lang="da" type="person">
+<person id="gyllembourg" country="dk" lang="da" type="poet">
   <name>
     <firstname>Thomasine</firstname>
     <lastname>Gyllembourg</lastname>
     <fullname>Baronesse Thomasine Christine Gyllembourg-Ehrensvärd</fullname>
     <christened>Thomasine Christine Buntzen</christened>
     <pseudonym>Forf. til en Hverdagshistorie</pseudonym>
+    <pseudonym>Forf. til »En Hverdags-Historie«</pseudonym>
+    <pseudonym>Forfatteren til »En Hverdagshistorie«</pseudonym>
+    <pseudonym>Forfatteren til »En Hverdags-Historie«</pseudonym>
+    <pseudonym>Jota</pseudonym>
+    <pseudonym>p</pseudonym>
+    <pseudonym>A***</pseudonym>
   </name>
   <period>
     <born>
@@ -17,6 +23,7 @@
       <place>Kbh.</place>
     </dead>
   </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
   <identifiers>
     <wikidata>Q447836</wikidata>
     <wikipedia-da>Thomasine Gyllembourg</wikipedia-da>
