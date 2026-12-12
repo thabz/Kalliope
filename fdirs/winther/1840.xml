@@ -266,6 +266,9 @@ I Kamp Dit Skjold, i Fred Din Lyst.
   <toctitle>Til Dronningen 1832</toctitle>
   <firstline>I Danmark, veed vi, staaer en herlig Flor</firstline>
   <source pages="5-7"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2685,6 +2688,9 @@ Ja og Nei!
     <note editorial="true" type="credits">Bidrag fra Svend Andersen.<!-- Indtastet efter Chr. Winther: <i>Fortællinger paa Vers</i>, udgivet Gyldendalske Boghandels Forlag, Kjøbenhavn, 1901. --></note>
   </notes>
   <source pages="101-136"/>
+  <places>
+    <place ref="arno" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
