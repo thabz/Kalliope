@@ -1582,6 +1582,12 @@ Gid enigt og længe vort Samfund bestaae!
   </dates>
   <source pages="39-41"/>
   <keywords>steffens,thorvaldsen,balladestrofe</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="gimle" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1701,6 +1707,10 @@ Aarhundreder den smykke med Vaarens friske Green!
   </dates>
   <source pages="42-43"/>
   <keywords>frederik6,balladestrofe</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
