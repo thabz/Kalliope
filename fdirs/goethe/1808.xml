@@ -474,6 +474,9 @@ So menschlich mit dem Teufel selbst zu sprechen.
 <head>
   <title>Nacht</title>
   <firstline>Habe nun, ach! Philosophie</firstline>
+  <places>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -2732,6 +2735,9 @@ Ich gratuliere dir zum neuen Lebenslauf!
 <head>
   <title>Auerbachs Keller in Leipzig</title>
   <firstline>Will keiner trinken? keiner lachen</firstline>
+  <places>
+    <place ref="leipzig" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

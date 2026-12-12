@@ -29,6 +29,9 @@
     <picture src="frederiksborg-slotsbrand.jpg" museum="fnm">Joachim Ferdinand Richardt: <i>Frederiksborg Slots Brand</i>, 1859.</picture>
   </pictures>
   <source pages="1-3"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -449,6 +452,9 @@ Og sænkes i Glemselens Vande.
     <!--  Carsten Hauch: <i>Udvalgte Skrifter</i>, I-III, Poul Schjærf (red.), Holbergselskabet, Kbh., 1926-29, bd. III, pp. 251-252. -->
   </notes>
   <source pages="17-18"/>
+  <places>
+    <place ref="vossavangen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -687,6 +693,9 @@ Skues nøgen i sin Afmagt gjennem Sandheds Glar.
   <firstline>Sangrige Danmark, Du Moder til Helte</firstline>
   <!-- Carsten Hauch: <i>Udvalgte Skrifter</i>, I-III, Poul Schjærf (red.), Holbergselskabet, Kbh., 1926-29, bd. III, pp.255-256. -->
   <source pages="31-32"/>
+  <places>
+    <place ref="hellebaek" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4772,6 +4781,9 @@ Og lære Skovens Ulve at trække Bondens Plov.''
   <title>Hexen spaaer Kong Valdemar</title>
   <firstline>Kong Volmer rider ved Maaneglands</firstline>
   <source pages="189-191"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5543,6 +5555,9 @@ I vogte den Jomfru vel!
   <title>Herr Eckhard gjester igjen Danmark</title>
   <firstline>Ved Midsommertide, da Dagen var lang</firstline>
   <source pages="222-226"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

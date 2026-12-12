@@ -699,6 +699,9 @@ Natgrubleri.
   <title>Sortner Europa</title>
   <firstline>Fra Europa strakte sig palmeklædt</firstline>
   <source pages="48"/>
+  <places>
+    <place ref="europe" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -984,6 +984,9 @@ for død var Hr. Irisk hans Frue - - -!
   <title>En Aften paa Skamlingsbanken</title>
   <firstline>En Aften paa Skamlingsbanken</firstline>
   <source pages="50-51"/>
+  <places>
+    <place ref="skamlingsbanken" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4014,6 +4017,9 @@ Han saa, hvor hun stred for det bristende Blik
   <title>Gademaleren i London</title>
   <firstline>En Juleaftens Dag i den travle By</firstline>
   <source pages="168-174"/>
+  <places>
+    <place ref="london" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

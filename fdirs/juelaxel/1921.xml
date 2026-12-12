@@ -1723,6 +1723,9 @@ denne stolte Sorg.
   <title>Sønderjylland</title>
   <firstline>Skønt værnet og befæstet</firstline>
   <source pages="94-95" facsimile-pages="99-100"/>
+  <places>
+    <place ref="southern-jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1770,6 +1773,9 @@ Jer Kærlighed har sejret!
   <title>Sønderjylland og Danmark</title>
   <firstline>Hvor godt, naar de mødes</firstline>
   <source pages="96-98" facsimile-pages="101-103"/>
+  <places>
+    <place ref="southern-jutland" relation="subject"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

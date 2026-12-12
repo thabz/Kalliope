@@ -29,6 +29,9 @@
   <title>Danmark byder nordiske Digtere Velkommen i Foraaret 1919</title>
   <firstline>Nu stryger salt en Søndenvind</firstline>
   <source pages="11-12"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -77,6 +80,9 @@ i Foraarets Fuglefløjt.
   <title>Danmark hilser Norge</title>
   <firstline>Du kom ned til os med Bulder</firstline>
   <source pages="13-14"/>
+  <places>
+    <place ref="denmark" relation="subject"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
