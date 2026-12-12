@@ -3777,6 +3777,9 @@ thi Danmarks Lykke og Ære
   <title>Danmark</title>
   <firstline>Sorgløst kan vi ej synge dit Navn</firstline>
   <source pages="146-148"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

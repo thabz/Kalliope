@@ -248,6 +248,9 @@ Danmark - det er Hellas, Hellas!
   <title>En Aften i Barcelona</title>
   <firstline>En Aften i Barcelona</firstline>
   <source pages="24-26"/>
+  <places>
+    <place ref="barcelona" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
