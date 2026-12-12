@@ -322,6 +322,10 @@ Og alle Danskes Glæde.
     <event>1834-03-15</event>
   </dates>
   <source pages="8-9"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8649,6 +8653,9 @@ Skal sig med Fremtid blande.
   <toctitle>Til Jagtherren paa Frederiksborg Slot. Jan. 1839</toctitle>
   <firstline>Bag mægtige Skove der stander en Borg</firstline>
   <source pages="226-227"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -10018,6 +10025,10 @@ Saalidt, som din Daad, kan vor Kiærlighed døe.
   <firstline>Du, som bevæged dig kiæk og stærk i homeriske Velklang</firstline>
   <source pages="262-263"/>
   <keywords>wilster,heksameter</keywords>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

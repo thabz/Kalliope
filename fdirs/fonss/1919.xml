@@ -628,6 +628,10 @@ med <w>hans</w> Navn i Runer klare
     <event>1913-07-06</event>
   </dates>
   <source pages="33-35"/>
+  <places>
+    <place ref="little-belt" relation="setting" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

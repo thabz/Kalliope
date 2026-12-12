@@ -3543,6 +3543,9 @@ Skal aldrig finde Plads ved dette Bord.
   <subtitle></subtitle>
   <firstline>Jeg veed et Sted, som jeg har elsket længe</firstline>
   <source pages="125-127"/>
+  <places>
+    <place ref="soro" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5881,6 +5884,9 @@ Hun saae ham under Hjulets Tænder.
   <subtitle>(digtet i Aaret 1816)</subtitle>
   <firstline>Alviva var Konningens Søster huld</firstline>
   <source pages="211-215"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -258,6 +258,9 @@ vi længes dog lidt efter denne.
   </subtitle>
   <firstline>Kjære Venner! i Nordens Slud</firstline>
   <source pages="128-129"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2607,6 +2610,10 @@ byg din Højsal bag dens Mure!
   <subtitle>Efteraaret 1864</subtitle>
   <firstline>Hører du det, lille Danmark?</firstline>
   <source pages="188-191"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="isted" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

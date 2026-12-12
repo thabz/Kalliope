@@ -28,7 +28,6 @@
     <line>(Sluttet).</line>
   </subtitle>
   <dates><published>1877-12-16</published></dates>
-
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
     <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="christensen2026120504">nr. 10</a>.</note>
@@ -88,6 +87,9 @@
   <firstline>Jeg mente min Lyre brusten</firstline>
   <dates><published>1877-12-16</published></dates>
   <source pages="103" facsimile-pages="109"/>
+  <places>
+    <place ref="lake-albano" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

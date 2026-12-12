@@ -704,6 +704,9 @@ til atter det er uden Fejl.
   <title>Sommer-Sontate</title>
   <firstline>Blomster, der rækkes af usynlige Hænder</firstline>
   <source pages="41-45"/>
+  <places>
+    <place ref="furesoe" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2033,6 +2036,9 @@ hvor Solsorten smutter i Halvmørket ind.
   <title>København</title>
   <firstline>Storstad, som voksed af en ringe Ramme</firstline>
   <source pages="95-97"/>
+  <places>
+    <place ref="copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2237,6 +2243,9 @@ af den gamle Potpourri.
   <title>Amalienborg</title>
   <firstline>Paa tværs af den søvnige Gade</firstline>
   <source pages="104-105"/>
+  <places>
+    <place ref="amalienborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2294,6 +2303,9 @@ graa Rokoko mod en Susen af Træer.
     <performed>1916-06-24</performed>
   </dates>
   <source pages="106-107"/>
+  <places>
+    <place ref="kronborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2337,6 +2349,9 @@ Se! Højt paa Skansen staar han selv — Prins Hamlet!
   </dates>
   <source pages="108-116"/>
   <keywords>aarestrup,bagger</keywords>
+  <places>
+    <place ref="odense" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

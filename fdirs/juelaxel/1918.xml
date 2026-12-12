@@ -3047,6 +3047,9 @@ her er min Haand — hvis Du er Mand af Ære.
   <title>Øresund</title>
   <firstline>Hvor Strandens Linje buer</firstline>
   <source pages="121"/>
+  <places>
+    <place ref="oresund" relation="subject" primary="true"/>
+  </places>
 </head>
 <body>
 <poetry>
@@ -3164,6 +3167,9 @@ at de kan høre Hjerterne, der banker.
   <subtitle>(Af en Helgolands-Kantate).</subtitle>
   <firstline>I Tidens Gry en Verden steg</firstline>
   <source pages="125-126"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
 </head>
 <body>
 <poetry>
