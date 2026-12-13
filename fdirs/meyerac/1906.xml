@@ -230,7 +230,8 @@ imellem Menneskehjærter.
 </body>
 </text>
 
-<text id="meyerac2026121357">
+<!-- ignore-tests repeated-adjacent-word: gentagelsen „Julia Julia“ i den trykte sidesang står i trykket (s. 15). -->
+<text id="meyerac2026121357" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Hov, Vægter —</title>
   <firstline>Jeg er Vægter, som De véd</firstline>
@@ -1838,7 +1839,8 @@ vejrbidt Pranger Triller slaar:
 </body>
 </text>
 
-<text id="meyerac2026121380">
+<!-- ignore-tests repeated-adjacent-word: „Her vi vi holde Tempelfest“ med dobbelt „vi“ står i trykket (s. 70). -->
+<text id="meyerac2026121380" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Majsang</title>
   <firstline>Drag ud, Du stolte Kor</firstline>
@@ -2055,7 +2057,8 @@ til dit skønne Himmerige!“
 </body>
 </text>
 
-<text id="meyerac2026121385">
+<!-- ignore-tests repeated-adjacent-word: gentagelsen „da da da“ i slutlinjen står i trykket (s. 78). -->
+<text id="meyerac2026121385" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Sporvognskonduktøren</title>
   <firstline>Nu maa De skam skynde Dem, hvis De vil med</firstline>
@@ -2140,7 +2143,7 @@ Du digtede din Ungdomssang,
 den blev vort dyre Eje.
 
 Du danske Skjald — hvor slog vi løs
-paa Guldkalvs-TyrePanden!
+paa Guldkalvs-Tyrepanden!
 et Folk var vaagnet af sin Døs,
 og Du var Kulskibsmanden;
 din Sang som en Fanfare lød
@@ -2624,7 +2627,8 @@ til vi begge har Landet i Sigte.
 </body>
 </text>
 
-<text id="meyerac2026121395">
+<!-- ignore-tests repeated-adjacent-word: „Og og ned, til Dagen glider“ med dobbelt „Og“ står i trykket (s. 96). -->
+<text id="meyerac2026121395" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Murerarbejdsmænd</title>
   <firstline>Ser I, alle Mand parat er</firstline>
