@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="majkov" country="un" nationality="ru" lang="ru" type="poet">
+  <name>
+    <firstname>Apollon Nikolajevitj</firstname>
+    <lastname>Majkov</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q2419891 angiver 23. maj 1821 og 8. marts 1897 efter den julianske kalender. -->
+  <period>
+    <born>
+      <date>1821-06-04</date>
+      <place>Moskva</place>
+    </born>
+    <dead>
+      <date>1897-03-20</date>
+      <place>Sankt Petersborg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Salmonsen placerer digteren i den rene kunsts skole uden en entydig periodebetegnelse."/>
+  <identifiers>
+    <wikidata>Q2419891</wikidata>
+    <wikipedia-en>Apollon Maykov</wikipedia-en>
+    <viaf>42633931</viaf>
+    <gnd>118781308</gnd>
+  </identifiers>
+</person>
