@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1841-folkekalender" author="antologierdk" status="complete" type="anthology">
+<kalliopework id="1841-folkekalender" author="antologierdk" status="complete" type="anthology" parent="1841-1844-folkekalender">
 <workhead>
   <title>Dansk Folkekalender for 1841</title>
+  <breadcrumbtitle>1841</breadcrumbtitle>
   <year>1840</year>
   <source href="https://septentrio.uit.no/index.php/aurora/article/download/5706/5420/20507" facsimile="dansk-folkekalender-1841" facsimile-pages-num="276">
     <title>Dansk Folkekalender for 1841</title>
     <editor>Selskabet for Trykkefrihedens rette Brug</editor>
+    <editor type="editor">F. C. Olsen</editor>
     <place>Kjøbenhavn</place>
     <printer>Jens Hostrup Schultz</printer>
     <year>1840</year>
@@ -63,14 +65,12 @@ Da fattes ei Narre, som troe derpaa.
 <head>
   <title>Aarstiderne</title>
   <source pages="41-52" facsimile-pages="129-140"/>
-  <notes>
-    <note>En poetisk Forklaring til de fire Medaillons (Aarstiderne) efter <a person="thorvaldsen">Thorvaldsen</a>, som ledsage denne Kalender, var oprindelig paatænkt. Digteren har foretrukket at behandle det samme Emne paa en selvstændigere Maade. <right>Udg.</right></note>
-  </notes>
 </head>
 <content>
 
 <text id="hertzh20261207103" author="hertzh" variant="hertzh2018030367">
 <head>
+  <suptitle>Aarstiderne<footnote>En poetisk Forklaring til de fire Medaillons (Aarstiderne) efter <a person="thorvaldsen">Thorvaldsen</a>, som ledsage denne Kalender, var oprindelig paatænkt. Digteren har foretrukket at behandle det samme Emne paa en selvstændigere Maade. <right>Udg.</right></footnote></suptitle>
   <title><num>I.</num>Foraaret</title>
   <firstline>Det dagmilder over Jorden haard</firstline>
   <source pages="41-42" facsimile-pages="129-130"/>
@@ -122,6 +122,7 @@ Endnu — indtil Menneskets Vaar er omme.
 
 <text id="hertzh20261207113" author="hertzh" variant="hertzh2018030368">
 <head>
+  <suptitle>Aarstiderne</suptitle>
   <title><num>II.</num>Sommeren</title>
   <firstline>Den friske, den kjølige Foraarsvind</firstline>
   <source pages="42-46" facsimile-pages="130-134"/>
@@ -241,6 +242,7 @@ Indtil en stillere Fredstid kommer.
 
 <text id="hertzh20261207114" author="hertzh" variant="hertzh2018030369">
 <head>
+  <suptitle>Aarstiderne</suptitle>
   <title><num>III.</num>Høsten</title>
   <firstline>Naar endt omsider er Sommerens Tid</firstline>
   <source pages="46-48" facsimile-pages="134-136"/>
@@ -314,6 +316,7 @@ For Hjem og Arne, for Stat og Kirke.
 
 <text id="hertzh20261207115" author="hertzh" variant="hertzh2018030370">
 <head>
+  <suptitle>Aarstiderne</suptitle>
   <title><num>IV.</num>Vinteren</title>
   <firstline>Høsten er nu forbi. Med denne</firstline>
   <source pages="48-52" facsimile-pages="136-140"/>
@@ -657,7 +660,7 @@ Udsendes slige Arme.
 Gud lade brave Dannemænd
 Sig over dem forbarme!
 
-<right>U. Krossing.</right>
+<right>N. Krossing.</right>
 </poetry>
 </body>
 </text>
@@ -812,23 +815,7 @@ Sin rige Helligdom,
 Da eier hun i Norden,
 Hvad Verden leder om.
 
-<right>U. Krossing.</right>
-</poetry>
-</body>
-</text>
-
-<text id="wilster20261207108" author="wilster">
-<head>
-  <firstline>hvor Guldet rigt paa Marken groer</firstline>
-  <notes>
-    <note editorial="true">Verscitat i slutningen af F. Liebmanns »Skadelig Indflydelse af Sølv- og Guldproductionen«. Fra Wilsters <xref poem="wilster2020011101"/>.</note>
-  </notes>
-  <source pages="158" facsimile-pages="250"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„hvor Guldet rigt paa Marken groer”
+<right>N. Krossing.</right>
 </poetry>
 </body>
 </text>
