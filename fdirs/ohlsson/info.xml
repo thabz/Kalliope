@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ohlsson" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Vilhelm</firstname>
+    <lastname>Ohlsson</lastname>
+    <fullname>Frederik Vilhelm Ohlsson</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1870-05-03</date>
+      <place>Frederiksberg</place>
+    </born>
+    <dead>
+      <date>1934-01-25</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Den undersøgte biografiske kilde dokumenterer virket som jernbanemand og redaktør samt forfatterskabet til Stationshistorier og Fyraften, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Vilhelm_Ohlsson</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>
