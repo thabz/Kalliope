@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1848-folkekalender" author="antologierdk" status="incomplete" type="anthology" parent="1841-1848-folkekalender">
+<kalliopework id="1848-folkekalender" author="antologierdk" status="complete" type="anthology" parent="1841-1848-folkekalender">
 <workhead>
   <title>Dansk Folkekalender for 1848</title>
   <breadcrumbtitle>1848</breadcrumbtitle>
   <year>1847</year>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125137133705763">
+  <pagebreaks/>
+  <errata status="reviewed" pages="58" facsimile-pages="117"/>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125137133705763" facsimile="dansk-folkekalender-1848" facsimile-pages-num="265">
     <title>Dansk Folkekalender for 1848</title>
     <editor>M. L. Nathanson</editor>
     <place>Kjøbenhavn</place>
@@ -12,6 +14,1011 @@
     <printer>Berlingske og Schultziske Bogtrykkeri</printer>
     <year>1847</year>
   </source>
+  <pictures>
+    <picture type="titlepage" src="1848-folkekalender-p1.jpg" primary="true">
+      <transcription>Dansk Folkekalender / for / 1848. // Udgiven af / Grosserer M. L. Nathanson. // Kjøbenhavn. / Paa H. J. Bing &amp; Søns Forlag. / Berlingske og Schultziske Bogtrykkeri.</transcription>
+    </picture>
+  </pictures>
+  <proofreadings>
+    <proofreading model="gpt-6" datetime="2026-12-13T10:29:11Z"/>
+  </proofreadings>
 </workhead>
-<workbody/>
+<workbody>
+<text id="oehlenschlaeger202612134801" author="oehlenschlaeger" variant="oehlenschlaeger20190206126">
+<head>
+  <firstline>Med Viisdoms Kraft</firstline>
+  <source pages="56" facsimile-pages="115"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Med Viisdoms Kraft
+Forener Huldsalighed Du!”<footnote>Samlede Digte II, 1823.</footnote>
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134802" author="oehlenschlaeger" variant="oehlenschlaeger2019021869">
+<head>
+  <firstline>Vi see den vise Tænker</firstline>
+  <source pages="56" facsimile-pages="115"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+— „Vi see den vise Tænker
+Med et Barns Uskyldighed.”<footnote>Digterværker V, 1836.</footnote>
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134803" author="oehlenschlaeger" variant="oehlenschlaeger2019022176">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>1.</num>Til Kong Oscar den Første</title>
+  <subtitle>(Da han hædrede mig med St. Olafsordenens Storkors.)</subtitle>
+  <firstline>Er den skiønne Fryd alt reent forsvunden</firstline>
+  <source pages="59-60" facsimile-pages="118-119"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Er den skiønne Fryd alt reent forsvunden,
+Digter! som du nys nød med din Ven?
+Blev en kostbar Ædelsteen kun funden,
+For at mistes strax igjen?
+
+Visned Æren, som de Rosenblommer
+Sveas hulde Møer dig yndigt gav?
+Svandt den hurtigt, som den lyse Sommer,
+Da du stod paa Freiers Grav?
+
+Den Huldsalighed, dig <w>Oscar</w> viste,
+Og som smeltede dit Bryst,
+Var den kun et Laurbær paa den Kiste,
+Der begravet har din Lyst?
+
+Nei! den voxer end; thi fra det Fjerne
+Oldtidsskyen skilles ad;
+Viser Glimt mig af den skiønne Stierne,
+Olaf saae paa Stiklestad.
+
+Til Belønning for jeg sang det Stærke,
+Heltes Kiærlighed og Harm,
+<w>Oscar</w> med et Hædersmærke
+Smykket har min Digterbarm.
+
+<pb n="60" facs="118.jpg"/>Og det lyser klart som Himlens Kierter
+Ved Sanct Olafs Heltedød;
+Thi jeg veed, at norske Hierter
+Unde mig den Hæder som jeg nød.
+
+Længst alt har <w>din Faders</w> Heltehænder,
+<w>Oscar</w>! Digteren paa Barmen sat
+Stiernen, som ei Nedgang kiender,
+Og som pryder Nordens Nat.
+
+Ei Forfængelighed jeg hylder, —
+Æren fryder stærkest Kæmpebryst, —
+<w>Oscar</w>! men den Tak jeg skylder,
+Tolker altfor svagt min Røst!
+
+Kiærligt dig skal ofte Skialdens Tanker
+Mindes, til ham træffer Dødens Piil;
+Medens Hiertet under Løven banker
+Med Sanct Olafs Heltebiil!
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134804" author="oehlenschlaeger" variant="oehlenschlaeger2019022173">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>2.</num>Fieldstuen i Diurgården ved Stockholm</title>
+  <subtitle>(Til Hs. Excellence Hr. Statsminister <w>Due</w>.)</subtitle>
+  <firstline>I Norges Land, det vi alle veed, —</firstline>
+  <source pages="60-62" facsimile-pages="119-121"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Norges Land, det vi alle veed, —
+Og Himlen længe den beskytte! —
+Er muntre, venlige Giæstfrihed
+Huusguden i hver Bondes Hytte.
+<pb n="61" facs="119.jpg"/>Der møde glade de hver en Giæst
+Med hvad de har, som til en lille Fest:
+Melk, Ost og Brød
+De Giæsten bød;
+Og ofte Hierterne de bytte.
+
+Slig Giæstfrihed i de Stores Flok
+Er ikke just saa let at bringe;
+Af Overdaad er der sagtens nok,
+Men bort flyer Glæden paa sin Vinge.
+Med stive Fagter, med stive Ord
+Man sidder rundt om det gyldne Bord,
+Og skiænker i
+Vel Vine ti;
+Men Glæden lader sig ei tvinge.
+
+Min ædle Due med Duelil,
+Dig ei Forfængeligheden frister;
+Dit Folk som Borger du hører til,
+Endskiøndt du est en Statsminister;
+Og derfor blander du med din Stand
+Fieldbondens Simpelhed ved Klippens Rand:
+Fieldstuen staaer
+Som Bondegaard,
+Og ei Naturligheden mister.
+
+Men som Lorettos den hellige Bo
+Af Englen ført blev over Vandet,
+Saa har en Engel her atter jo
+Mirakelet giort med et Andet.
+Du vel forstaaer mig, jeg mener her:
+Din ædle Hustru, din Hiertenskiær,
+<pb n="62" facs="120.jpg"/>Hun lod sig see:
+Fieldstuens Fee!
+Og blev beundret over Landet.
+
+Med yndigt Væsen sendt fra sit Hiem,
+At bringe Glæden i din Stue;
+Som norske Qvinde saa ligefrem,
+Og dog en fin Ministerfrue.
+Og Hver, som kommer i Stuen op,
+Af hendes Haand faaer sin egen Kop,
+Sin Lædskedrik,
+Og venligt Blik
+Af den velsignede Fru Due!
+
+Slig Skaal hun ogsaa har Skialden rakt;
+<w>Dit</w> Haandtryk, Ædle! mig opflammer;
+Det Venskabs Ild har i Hiertet bragt;
+Thor signe Pagten med sin Hammer!
+Held Eder begge, med kiære Børn!
+Med Livets Roser, men uden Tiørn.
+Mig glemmer ei!
+Mit Contrafei —
+Jeg veed, det hænger i Jert Kammer!
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134805" author="oehlenschlaeger" variant="oehlenschlaeger2019022178">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>3.</num>Moltkes Fødselsdag paa Bregentved</title>
+  <firstline>Saa seer jeg dig i dit Jarlesæde</firstline>
+  <source pages="62-64" facsimile-pages="121-123"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa seer jeg dig i dit Jarlesæde,
+Du ædle Mand! paa din Fødselsfest,
+Og deler Ættens og Venners Glæde,
+Selv en til Festen indbuden Giæst.
+<pb n="63" facs="121.jpg"/>Det danske Flag ved dit Stamhuus vaier,
+Med blomstrende Rødt, uskyldigt Hvidt;
+Det vifted stedse til Lykkens Seier,
+Og Danmarks Held var altid dit.
+
+En kraftig Levetid lagt tilbage, —
+En kraftig Levetid forestaaer!
+End est du stærk, som i Ungdoms Dage,
+Din Høst er værdig din Ungdomsvaar.
+Og ei Taknemmelighed skal glemme
+Den Mand, som pryded sin Konges Raad,
+I Tvivlens Stund med en kraftig Stemme,
+Og hvor det gialdt med en kraftig Daad.
+
+Men her i Favnen af dine Kiære,
+Hvor Ro du fandt efter virket Gavn,
+Her deler Kiærlighed du med Ære,
+Her alle prise vi Moltkes Navn.
+Her er du Fader, her er du Broder
+Og trofast Ven, uden ydre Glands.
+O Danmark! du vor fælleds Moder,
+Ræk ham paa Dagen din bedste Krands!
+
+Det skiønne Bregentved vil dig love,
+Hvor Rugen, Hveden og Bøgen groer;
+Det savner dig med de grønne Skove;
+Til Tolk behøver det Skialdens Ord.
+Men Bonden, som du saa tidt har trøstet,
+Naar Armodshytten forbi du gik, —
+Han lægger Hænderne taus paa Brystet;
+Men kraftigst taler hans tause Blik.
+
+<pb n="64" facs="122.jpg"/>Velsignet være du Jarl paa Borgen,
+I skiønne Danmark, hvor Sorger flye!
+Din Lykkes Sol — o gid aldrig Sorgen
+Fordunkle den med sin mindste Sky!
+Gid Børn og Hustru og Venner trykke
+Mangt Aar til Hiertet dig som idag;
+Og Bregentved stolt af sin sieldne Lykke
+Mod Himlen heise det danske Flag!
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134806" author="oehlenschlaeger" variant="oehlenschlaeger2019022177">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>4.</num>Ved den Hegermann-Lindencronske Families Hiemkomst fra Italien</title>
+  <firstline>Lang Tid en Slægt i stille Bolig</firstline>
+  <source pages="64-65" facsimile-pages="123-124"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Lang Tid en Slægt i stille Bolig,
+Fra Staden skilt, ved Havets Kant,
+Den uafbrudte Glæde fandt,
+Hvormed kun Uskyld giør fortrolig.
+For trofast Ven og tro Veninde
+Stod aaben muntre Giæstesal;
+Og Værten var en General,
+Værtinden var en Digterinde.
+
+Den store Verden kun de kiendte
+Deraf, at Verden kom til dem;
+Og aldrig kieded dem et Hiem,
+Hvor Troskabs Ild paa Arnen brændte.
+Dog — pludselig i Høstens Dage,
+I Livets Høst, saa smuk som god,
+Det vante Hiem de kort forlod,
+For lidt i Verden om at drage.
+
+<pb n="65" facs="123.jpg"/>Alt Skiønt og Stort af sieldent Fremmedt
+Henrykte, næred deres Aand;
+Dog ikke løsnedes det Baand,
+Der bandt saa kierligt dem til Hiemmet.
+Og glade vendte de tilbage,
+Vi hilse dem paa gamle Sted.
+Erindringerne tog de med:
+En Julefrugt i Vinterdage.
+
+Ja skiønne, Jord! er dine Glæder,
+Og sødt at tage dem i Favn.
+Men Skibet iler til sin Havn
+Med Fragten fra de fierne Stæder.
+Med Længsel hist er Glæden blandet,
+Skiøndt Aanden den at skatte veed;
+Og, Hierte! først <w>din Rolighed</w>
+Gienfinder du i Fædrelandet.
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134807" author="oehlenschlaeger" variant="oehlenschlaeger2019022179">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>5.</num>Til min Datter i Norge</title>
+  <firstline>Elskte Barn! saa smiler atter i September Fødselsdagen!</firstline>
+  <source pages="65-67" facsimile-pages="124-126"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Elskte Barn! saa smiler atter i September Fødselsdagen!
+Snart mit lille Brev paa Bølgen bringer til dig Dampdragen.
+Bøn til Himlen om Marias Lykke staaer i dette Brev;
+Og den gode Gud opfylder, hvad en kierlig Fader skrev.
+
+Dennegang jeg ikke Bøger sender, men en Silkekiole;
+Og hvad Smagen angaaer, tør jeg paa Raadgiverinden stole:
+„Hvis han ikke bli’er fornøiet,“ lod hun sige gamle Ven,
+„Kan han gierne Silketøiet strax faae byttet om igien.“
+
+<pb n="66" facs="124.jpg"/>Skiønt jeg nu tilstaaer, jeg ynder meer de klare, lyse Farver,
+Vil jeg gierne troe, jeg blændes af den gamle Modes Larver;
+Og saa sender jeg da Kiolen, med Lykønskningen dertil,
+At du slide den med Helsen, som de andre Klæder, vil!
+
+Hvor din Munterhed mig glæder! Du har skuet Norges Vælde,
+Og til Baads, til Hest, du Toget giorde til Hardangers Fielde;
+Skued vældigt Fossen bruse. Fader maa beskiæmmet staae,
+Som, for Hedens Skyld i Sommer, ei engang Troldhætten saae.
+
+Gierne jeg mig Fieldet tænker, jeg mig det kan forestille;
+Men mit Faderøie dvæler her dog heller ved det Lille:
+Grant jeg Harald seer og Adam giøre Toget med som bedst,
+Surrede som Bylter begge til en damesadlet Hest.
+
+Endelig den store Skiønhed ei Maria kunde taale,
+Og, da det blev altfor deiligt, gav hun høit sig til at skraale.
+Alting kan man overdrive; Fanden er en Kunstner stor,
+Og den grandiøse Skiønhed stundom i et Helved boer.
+
+I en saadan Gryde dypte Dante just sin Pensel ofte;
+Engelen som stred med Jakob vred ham reent af Led hans Hofte.
+Men — hvad spotter jeg det Store? Mod Hardangers Kæmpestat
+Siælland er, med samt sin Grønhed, en Tallerken med Spinat.
+
+<pb n="67" facs="125.jpg"/>Herregud, hvad skal man sige? jeg spadserer fra min Stue
+Lidt omkring paa min Tallerken med Spinaten, som en Flue.
+Nylig jeg vor Koch besøgte; Frederiksborg sin gamle Blok
+Aabned, og jeg fandt mig huldt omringt af kiære Venneflok.
+
+Der jeg var i tvende Dage; jeg besaae de gamle Sale,
+Hvor, med Guldknap paa sit Spanskrør Christian førte fyndig Tale.
+I et eensomt Kammer viste man mig Struensees Portræt,
+Smukt og blond, — som Een der tog sig denne Verden saare let!
+
+Ogsaa var jeg længer ude, skiøndt det kiøligt var i Veiret;
+Bregentved sin Jarl lykønsked, Moltkes Fødselsdag blev feiret.
+Mig Grevinden havde budet; Skarer kom fra mangt et Sogn;
+Og fra Kiøge did jeg aged ud i Grevens egen Vogn.
+
+Her nu hiemme, midt i Haugen, hvor min Digter-Stegevender
+Sagtens dreier ei Fasaner, men dog stundum Høns og Ænder,
+Her Marias Dag jeg feired; kiære Barn! den Dag var din,
+Mellem mine Fredagsgiæster, ved et Glas Champagneviin.
+
+Adler kom til Thee; i Theen kan man ogsaa Sundhed drikke.
+Kiærlige, velmeente Hilsner loved jeg dem dig at skikke.
+Nu skal Brevet bort med Posten, og saa bliver det nok bedst,
+At jeg standser midt i Præknen, som den fulde tydske Præst.
+</poetry>
+</body>
+</text>
+
+<text id="oehlenschlaeger202612134808" author="oehlenschlaeger" variant="oehlenschlaeger2019022183">
+<head>
+  <suptitle>Digte af Oehlenschläger</suptitle>
+  <title><num>6.</num>Skandinavernes Juleaften i Rom</title>
+  <firstline>I Kunstens sydligskiønne Land</firstline>
+  <source pages="68-69" facsimile-pages="127-128"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Kunstens sydligskiønne Land,
+Hvor modnes Druesaften,
+Saa langt fra kiære Fædrestrand
+Vi samles Juleaften.
+For Manddomsdaad er Harpen stemt,
+Men Barndoms Indtryk er ei glemt;
+Fromt, som i elskte Fødeland,
+Vi feire Juleaften.
+
+Den første Anelse vi fik
+Om Kunst, hvad den kan virke,
+Da Jesusbilledet vort Blik
+Blev kiært i Barndoms Kirke;
+I lille dæmrende Kapel
+Af Angelo, af Rafael,
+Et venligt Vink alt Drengen fik,
+At søge Kunstens Kirke.
+
+Nu staae vi der! — og den er stor,
+Med Hvælving og med Kanter;
+Dog — glemt er ei vor Krog i Nord;
+Thi vi er Protestanter.
+Vel Skiønhed boer ved Tibrens Elv,
+Men Hiertet maa du bringe selv;
+Og den kun vorder kunstnerstor,
+Som egen Aand forplanter.
+
+Det følte Thorvald, da han kom,
+(Han gik ei bort med Døden)
+Og satte skiælmsk i gamle Rom
+Paa Bordet Julegrøden.
+<pb n="69" facs="127.jpg"/>Han meente: Stræb ad Kunstens Vei,
+Men glem derfor dit Eget ei!
+Thi er din Aand og Siælen tom,
+Din Fødsel var alt Døden.
+
+Og derfor hos et fremmed Folk,
+Rigt paa Naturens Gaver,
+Høit Sangen være Hiertets Tolk
+For varme Skandinaver!
+Ei tydsk, italiensk og fransk,
+Men ægte Svensk og Norsk og Dansk,
+Vi bringe hiem til eget Folk
+Vor Blomst af egne Haver.
+
+Vi hilse dig, vort Fædreland!
+Langt fiernet fra de Kiære;
+Men Hiertets Due Bladet kan
+Let over Bølgen bære.
+Ved Vatikan og Kapitol,
+Begeistret af en sydlig Sol,
+Ei glemte vi vort Fædreland,
+Ei gamle Nordens Ære!
+</poetry>
+</body>
+</text>
+
+<text id="sthen202612134809" author="sthen">
+<head>
+  <firstline>Ephter dagen kommer then mørcke natt</firstline>
+  <source pages="74" facsimile-pages="133"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Ephter dagen kommer then mørcke natt;
+Ephter natthen kommer oc dagen bratt.“
+</poetry>
+</body>
+</text>
+
+<text id="sthen202612134810" author="sthen">
+<head>
+  <firstline>Thy wille wy alle gladelig quede</firstline>
+  <source pages="74" facsimile-pages="133"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Thy wille wy alle gladelig quede
+Oc Bede gud alle ssammen,
+Att handtt will giffue oss hymmerigs glede;
+Ther tiill siger alle Amen!“
+</poetry>
+</body>
+</text>
+
+<text id="hegelund202612134811" author="hegelund">
+<head>
+  <firstline>Wi haffue huldet stille udi lang tid</firstline>
+  <source pages="77" facsimile-pages="136"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Wi haffue huldet stille udi lang tid
+    Met Leeg oc Lyst,
+Oc haffd der imod noget andet til ijd
+    Oc værit tyst.“
+</poetry>
+</body>
+</text>
+
+<text id="hegelund202612134812" author="hegelund">
+<head>
+  <firstline>Nu vil jeg have paa alles vores vegne</firstline>
+  <source pages="79-80" facsimile-pages="138-139"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Nu vil jeg have paa alles vores vegne,
+saavel de Fremmede som vore Egne,
+høiligen alle og enhver betakket,
+at I ville høre hvad vi snakked’.
+Det vi i Legen udenad læste
+I tager’et for godt og holder’t til beste.
+Ingen gjøre sig og derfor vred,
+hvad her er handlet, talt eller skeet.
+<pb n="80" facs="138.jpg"/>Have I noget godt hørt eller lært,
+gjemmer det vel og holder’et værdt.
+Er noget Uqvem talt eller seet,
+slaaer det i Vind, det er os ledt.
+Vi have i try Dage nu været Herrer,
+ja (Sandingen at sige) vel Eders Narrer:
+naar vi nu vort Regimente nedligge,
+have Somme lidet, Somme maa tigge.
+Dog ligvel alle dem, som disse Dage
+med vore Personer havde Umage
+dennem at udklæde og staffere,
+vide vi synderlig Tak og Ære.“
+</poetry>
+</body>
+</text>
+
+<text id="ranch202612134813" author="ranch">
+<head>
+  <firstline>liffactige speyl</firstline>
+  <source pages="82" facsimile-pages="141"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+        „— liffactige speyl,
+Huor i wduises dyd oc feyl“,
+</poetry>
+</body>
+</text>
+
+<text id="ranch202612134814" author="ranch">
+<head>
+  <firstline>Det haffuer oc verit Propheters vijss</firstline>
+  <source pages="82" facsimile-pages="141"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Det haffuer oc verit Propheters vijss,
+Guds ord at driffue, ved saadane prijss,
+Ved long’ omslag, oc skøne Parabel,
+Betacte sprock, oc selsyne Fabel,“
+</poetry>
+</body>
+</text>
+
+<text id="anonym1600dk202612134815" author="anonym1600dk">
+<head>
+  <firstline>Vi holde end vor Skolestik</firstline>
+  <source pages="94" facsimile-pages="153"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Vi holde end vor Skolestik,
+Den vi af vore Forfædre fik,
+Her at agere paa vort Palads,
+Maae vi ikkun nyde Rum og Plads.“
+</poetry>
+</body>
+</text>
+
+<text id="lauremberg202612134816" author="lauremberg" lang="de">
+<head>
+  <firstline>O würdig’ Compagni, O Volck berühmt ohn massen!</firstline>
+  <source pages="104" facsimile-pages="163"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry lang="de">
+O würdig’ Compagni, O Volck berühmt ohn massen!
+</poetry>
+</body>
+</text>
+
+<text id="lauremberg202612134817" author="lauremberg" lang="de">
+<head>
+  <firstline>O Königliche Sproß der Dennemärkschen Krone</firstline>
+  <source pages="104" facsimile-pages="163"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry lang="de">
+O Königliche Sproß der Dennemärkschen Krone,
+    Von Tapffren Helden Bluet gebohrn ein Tapffer Heldt;
+    O werther Sachsen Schatz, berühmt in aller Weldt,
+Der kein’ an Tugendt gleicht, der keine gleicht an Schone.
+</poetry>
+</body>
+</text>
+
+<text id="lauremberg202612134818" author="lauremberg" lang="de">
+<head>
+  <firstline>Charites, In ewrem Orden</firstline>
+  <source pages="111" facsimile-pages="170"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry lang="de">
+„Charites, In ewrem Orden
+  Seind zuvohr gewesen Drey:
+  Jetzo sollt jhr wissen frey,
+Ewre Zunfft ist größer worden:
+  Orithyia diesesmahl
+  Ist die Vierde in der Zahl.“
+</poetry>
+</body>
+</text>
+
+<text id="bording202612134819" author="bording">
+<head>
+  <firstline>Jeg heller paa Comedie-Leg</firstline>
+  <source pages="123-124" facsimile-pages="182-183"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Jeg heller paa Comedie-Leg
+Vil høre Pickelhering,
+<pb n="124" facs="182.jpg"/>End selv mig gjøre træt og bleg
+Af Læsning og Studering.“
+</poetry>
+</body>
+</text>
+
+<text id="bording202612134820" author="bording">
+<head>
+  <firstline>Jean Potag’ ei selv saa brat</firstline>
+  <source pages="124" facsimile-pages="183"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+„Jean Potag’ ei selv saa brat
+Omvende kan og mage,
+Saa mangefold sin Gjøglerhat
+Som jeg mig selv maa plage.“
+</poetry>
+</body>
+</text>
+
+<text id="hertzh202612134821" author="hertzh" variant="hertz2018021916">
+<head>
+  <title>Natten og Dagen</title>
+  <subtitle>(To Basrelieffer af Thorvaldsen.)</subtitle>
+  <firstline>Den svæver gjennem Rummet</firstline>
+  <source pages="133-136" facsimile-pages="192-195"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><b>I.</b></center></nonum>
+Den svæver gjennem Rummet
+Saa sagtelig, saa tyst,
+Med tvende Smaabørn trykte
+Til sit gavmilde Bryst.
+Ei lukket er dens Øie,
+Til Børnene det glider,
+Mens lydløst i Rummet
+Med ædel Ro den skrider.
+
+Af hine tvende Smaabørn,
+Den bærer ved sin Barm,
+Den Ene, <w>Søvnens Genius</w>,
+Har sænket slap sin Arm.
+Den Anden, har man sagt mig,
+Er <w>Døden</w>, Søvnens Broder;
+Thi Nattens tause Guddom
+Skal til begge være Moder.
+
+Til Døden? Natten Moder
+Til Livets Ophør, Død?
+Er ikke livfrembringende
+Og frugtbart dens Skjød?
+Er det ei Nattens Favntag,
+Hvori os Sundhed gives?
+Og lader Natteduggen
+Ei alle Væxter trives?
+
+<pb n="134" facs="192.jpg"/>Er det ei Nattens Stilhed,
+Dens høitidelige Ro,
+Hvortil vor Aand sin Tænkning
+Vil allerhelst betroe?
+Og samler Natten ikke
+Det Stridige, det Spredte?
+Og vier til <w>Erindring</w>
+Eller <w>Glemsel</w> os dens Lethe?
+
+Ak nei, den anden Genius
+Ved Nattens dunkle Barm,
+Hvis Kind, selv i Marmor,
+Synes brænde rød og varm,
+Hiin Dreng, der lyksalig
+I Slummer selv sig luller,
+Med den henrykte Trækning
+I sin Nakke, i sin Skulder —
+
+Det er <w>Drømmen</w>, I kan troe mig!
+Det er Phantasus, hiin Gud,
+Der helst ved Nattens Bryster
+Paa sin Flugt sværmer ud;
+Det er Søvnens yngste Broder,
+Hvis flammelette Hjerne
+Gestaltes til en Verden
+Af det Nære, af det Fjerne.
+
+Thi Natten, naar den svæver
+I letbevæget Flugt
+Henover dem, der vaage
+Eller Øiet alt har lukk’t,
+Betroer til tvende Genier
+Sit milde Herredømme:
+En styrker os i Hvilen,
+En trøster os med — Drømme.
+
+<pb n="135" facs="193.jpg"/><nonum><center><b>II.</b></center></nonum>
+Allerede vandrer Natten
+Med blegere Gestalt.
+En Lysning, en Klarhed
+I Øst sig viser alt.
+Det er Morgenrødens Guddom,
+Der op af Havet dukker,
+Og med et Slag af Vingen
+Alle Stjernerne slukker.
+
+Det er <w>Eos</w>, med det glade,
+Med det feirende Smiil,
+Der ung og varm og straalende
+Sig nærmer med Iil.
+Paa en Morgensky hun træder,
+Der er med Purpur kantet;
+Og, medens frem hun haster,
+Leger Vinden med Gevandtet.
+
+Paa hendes Skulder hviler
+En yndig Dreng sig let.
+Hvo er det? Er det Hesperus,
+Der er sinket eller træt?
+En Fakkel høit han hæver,
+I Luer han den svinger.
+Er det Phosphoros, der Lyset
+Fra Ætherstrømmen bringer?
+
+Han løser sig fra Skuldren;
+Nu iler han forud —
+Og overalt hans Fakkel
+Bebuder Dagens Gud.
+Fra Horizontens Strimer
+Er Purpursømmen dragen,
+Og Morgenrødens Billed
+Har forvandlet sig til <w>Dagen</w>.
+
+<pb n="136" facs="194.jpg"/>Den kommer, den stiger,
+Den blænder ved sin Glands,
+Under Ætherens Svingninger
+I zittrende Dands.
+Alt medens Lysets Genius
+Saa høit sin Fakkel løfter,
+Forsvinder Nattens Mørke
+Fra de dybeste Kløfter.
+
+Og medens Dagen styrer
+Paa Himmelen sit Løb,
+Utalte Spirer mylre
+Af det hemmeligste Svøb.
+— Min Musa sænker Plektret,
+Paa Munden lagt en Finger;
+Thi Ingen veed hvad Dagen
+Paa sin Vandring Jorden bringer.
+
+Med sagte Greb i Strængen,
+Og med en dæmpet Klang,
+Hun fulgte Morgenrødens,
+Hun fulgte Nattens Gang.
+Ak han, der disse Billeder
+Har skabt, er Dødens Bytte,
+Og vi maae selv fortolke
+Hans underfulde Mythe.
+
+<right>Henrik Hertz.</right>
+</poetry>
+</body>
+</text>
+
+<text id="holst202612134822" author="holst">
+<head>
+  <title>I Kjøgebugt</title>
+  <subtitle>Chor af Danske og Svenske.</subtitle>
+  <firstline>Det kuler friskt fra det stolte Hav</firstline>
+  <source pages="137" facsimile-pages="196"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det kuler friskt fra det stolte Hav,
+En Liigsang klinger fra Grunden;
+Nu seile vi hen over Fædres Grav —
+Med Alvor fylder os Stunden.
+    Tys!
+Skibene duve! Høre I Braget?
+Masterne splintres! Hurra for Slaget!
+Ond Tid og Dødstid! Broder mod Broder
+Svinger nu Staalet, glemmer sin Moder,
+Synker og blegner ved Nornernes Kys.
+
+Over de Faldne, over de Døde
+Sin mægtige Liigdug Havet nu dækker.
+Hadet sig lægger —
+Sønner skal sone, hvad Fædre forbrøde!
+
+    Hør!
+Det klinger igjen over Bugt og Hav!
+God Tid og Fredstid! Fjendskabet døer.
+Og ved Sangens Magt
+Mødes igjen vi paa Fædrenes Grav!
+Og i jublende Sang,
+Under Bølgernes Gang,
+Der fordum drak vore Fædres Blod,
+Besværge vi her med Ungdomsmod
+For det elskede Nord en ubrødelig Pagt!
+
+<right>H. P. Holst.</right>
+</poetry>
+</body>
+</text>
+
+<text id="holst202612134823" author="holst" variant="holst2018041857">
+<head>
+  <title>Helligtrekonger</title>
+  <subtitle>Et kjøbenhavnsk Genrebillede.</subtitle>
+  <firstline>Fjernt fra Østerlandet herhen droge vi</firstline>
+  <source pages="138-140" facsimile-pages="197-199"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>(Stue-Decoration. Tre Smaadrenge, udstafferede som de hellige tre Konger, Caspar, Balthazar og Melchior, komme ind i Stuen. De see sig forsigtigt om til alle Sider, hilse paa Familien, svinge sig rundt og begynde derpaa at synge:)</nonum>
+
+<nonum><center><w>Alle Tre.</w></center></nonum>
+„Fjernt fra Østerlandet herhen droge vi,
+Over dybe Have Veien toge vi,
+    O thi Fødselsstjernen
+Drog os magnetisk til Bethlehems Stad.
+    Der har vi dvælet,
+    Tilbedt og knælet,
+Myrrha og Røgelse offred vi glad.“
+
+<nonum><center><w>Den største af Drengene</w> (taler:)</center></nonum>
+Egentlig er det ei ganske sandt,
+At fra Østerlandet vi herhen fandt;
+Naar vi skal sige det ærligt, saa boe vi derude,
+Hvor de tjærede Ulke bande og tude.
+Tre Konger er vi just ikke heller —
+Vor Kongetitel til Wandsbeck gjælder!
+Ei engang med Konger i Kaart vi rangere,
+Thi vi er kun tre, og dertil skal Flere;
+Desuden siger vor Fa’er (og saa vender han sin Skraa
+Og hiver op i Selerne, saa at det kan forslaae):
+„Hver er god for sig,“ siger han, „Konge og Foes,
+Men Fanden skulde være Konge, naar man kan være Matros!“
+Og hvad Helligheden angaaer, er det reentud Løgn —
+Vi spille vor Mand baade Hellig og Søgn!
+Nei, vi er kun tre fattige Nybodersdrenge,
+Som gjerne vil fortjene et Par Skillings Penge;
+<pb n="139" facs="197.jpg"/>Kanskeesens De derfor, naar Tallerkningen kommer,
+Kunde see at faae Albuen i Deres Lommer?
+
+<nonum><center><w>Alle Tre.</w></center></nonum>
+„Frelseren i Krybben kjærligt skued os,
+Og skjøndt tusind Farer rundtom trued os,
+    Ei vi Faren ændsed, —
+Jublende trindt Evangeliet lød:
+    „I, som maae lide
+    Sorrig og Qvide,
+Glæder Jer, Eder en Frelser er fød.“
+
+<nonum><center><w>Den største af Drengene</w> (taler:)</center></nonum>
+Ja hvad Farerne angaaer, saa er det rigtigt —
+Vi maae rigtignok drive det meget forsigtigt,
+Thi hvis Politiet faaer Nys om Sagen,
+Saa negle de os — det er klart som Dagen!
+Saa faae vi Losi og frit Traktemente,
+Lidt Nips og Strips kan vi ogsaa vente.
+Der er Noget, skal jeg sige os, som hedder Politiets Stok —
+Den kjendes nok neppe i Eders Flok!
+Men saa er der ogsaa Noget, som hedder „Nyboders Stok“ —
+Det er noget Andet, den kjender I nok!
+Den første er <w>løs</w> og kan let sig forbaste,
+Den anden derimod hedder den <w>faste</w>!
+Imellem de to er der altid Strid,
+Og Striden vil vare til evig Tid,
+Thi den første vil altid den sidste børste,
+Og saa banker igjen den sidste den første!
+Men vi smaa Fyre vil helst være frie,
+Og derfor bede vi gunstigst, at I
+Vil huske, at skjøndt vi er smaa Matroser,
+Saa kom vi dog herhen som Virtuoser:
+<pb n="140" facs="198.jpg"/>Thi vil I — det haabe vi stakkels Knøse —
+Beskytte den faste Stok mod den løse!
+
+<nonum><center><w>Alle Tre.</w></center></nonum>
+„Mange paa os hørte, Faa forstode os,
+De, som med os fulgte, snart forlode os,
+    Men naar Nytaarsnyet
+Tændes paa Himlen, forjætter det smukt,
+    At hver, som haaber,
+    At hver, som haaber,
+Frelsen skal skue og smage dens Frugt!“
+
+<nonum>(Drengene dandse rundt i Stuen, En af dem kommer frem med Tallerkenen; de Andre, der see ud af Døren, skrige i det Samme: „Der er Politiet, hurra!“ — De pibe i Fingrene og løbe hvinende bort.)</nonum>
+
+<right>H. P. Holst.</right>
+</poetry>
+</body>
+</text>
+
+<text id="andersen202612134824" author="andersen">
+<head>
+  <suptitle>Fortællinger og Digte af H. C. Andersen</suptitle>
+  <title>Pigen fra Albano</title>
+  <subtitle>(Fremsagt, som Prolog ved Kunstner-Carnevalet i <w>Casino</w> 1847.<footnote>En ung Kunstner, klædt som Bondepige fra <w>Albano</w>, traadte frem paa Scenen.</footnote>)</subtitle>
+  <firstline>Madonna! jeg neppe af Glæde kan tale</firstline>
+  <source pages="143-145" facsimile-pages="202-204"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Madonna! jeg neppe af Glæde kan tale,
+Jeg er i festino, ved Carnevale,
+Jeg faaer hvad jeg bad saa inderligt om! — —
+Iaar saae jeg første Gang i Rom
+Et Carnevale. Det er noget andet
+End i <w>Albano</w>, som ligger paa Landet.
+Jeg kom just til <w>Rom</w>, som Klokkerne klang,
+Og Carnevalet blev sat i Gang.
+I Corso, — nei hvor den Gade er lang! —
+De deiligste Tepper fra Vinduerne hang,
+Og udklædt’ var’ Folk, ja Vogne og Heste,
+Paa Stylter man gik og gjorde sig stor.
+I bare Salat kom Fa’er og Mo’er;
+Uh, der var en Trængsel og det var det bedste!
+Een Vogn var et Dampskib med Skorsteen som røg,
+Der var den deiligste Tummel og Støi,
+Der regned’ Confetti paa Ansigt og Kjole,
+Paa hele Fortouget sad man paa Stole,
+<pb n="144" facs="202.jpg"/>Kanonerne dundred’ — du hellige Ole!
+Nu Væddeløbs-Hestene kom, hvilken Fart,
+„Cavalli! Cavalli!“ det gik altfor snart,
+De suuste forbi, det var som et Gys.
+Nu havde vi Moccoli: Lys tæt ved Lys,
+Paa Vogne og Heste, paa hele Hoben,
+Uh, der var en Myl’ren, en Surren, en Raaben,
+Fra Taget kom Lys paa Stænger og Rør,
+Man slukked’ man tændte, „hu Lyset døer!“
+Man skreg: „sensa moccoli!“ O, jeg var ør,
+Det lyste, det flammed’, man mærkede Heden
+Af Lys, tusindviis, for oven og neden.
+For mig var det ganske, som Hexeri,
+Lyksalig jeg tabte mig reent deri, — —
+Og saa var Carnevalet forbi!
+Da blev jeg saa trist i mit gode Humeur,
+Det var, som Verden var uden Couleur,
+Jeg ønsked’ saa stille, det maa jeg bekjende;
+„Gid Carnevalet fik aldrig Ende!
+Gid til dets Forlængelse kun blev sat
+En Uge bare, ja kun een Nat!“
+Og lige med eet saa stod ved min Side
+En Carnevals Troldmand med Vinger saa hvide,
+Saa skinnende klare; hans Øine var blide,
+Hans Mund var saa smuk, hans Pande saa høi,
+Han løfted’ mig op paa sin Arm og vi fløi
+Saa langt over Skyer og Bjerge og Dale.
+„Du kommer til Danmark,“ det var hans Tale,
+„Du kommer til Kunstnernes Carnevale;
+„Lidt silde de holde just deres Festino,
+„Det er i den store Sal i Casino.
+„Saa snart Du siger Du kommer fra Rom,
+„Saa faaer Du i Dandsen den første Svingom,
+<pb n="145" facs="203.jpg"/>„Hils kun fra Campagnen fra monte cavo,
+„Fra <w>Küchler</w> og <w>Marstrand</w>, fra <w>Koop</w> og <w>Bravo</w>,
+„De fleste der kjende Italia,
+„Fortæl Du dem løst og fast derfra,
+„Og Kys og Klap vil du faae for din Tale
+„Og Du, — Du kommer til Carnevale!“
+— Det gik gjennem Luftens skjærende Strøm,
+Saa hurtigt, som Sollyset gaaer over Engen;
+Her er jeg! — ak er det nu ikke en Drøm.
+Hu! det var jo grueligt, laae jeg i Sengen!
+Nei, det er umuligt! til Danmark jeg kom,
+Her er Carnevale, saa friskt, som i Rom,
+Med Optog og Masker, det bruser afsted.
+Eviva la gjoja og jeg, jeg er med.
+Gid først om en Maaned vi sige maatte:
+Addio, addio! felicissima notte!“
+</poetry>
+</body>
+</text>
+
+<text id="andersen202612134825" author="andersen">
+<head>
+  <suptitle>Fortællinger og Digte af H. C. Andersen</suptitle>
+  <title>Romanze</title>
+  <firstline>Langt, langt fra Hjemmets Kyst</firstline>
+  <source pages="145" facsimile-pages="204"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Langt, langt fra Hjemmets Kyst,
+Paa eensomme Gang,
+Blev solbelyst mit Bryst
+Ved en Barndoms Sang.
+
+Strax Erindringens Knop
+Som Rose brød frem,
+Hvert Blad rulled’ op
+Med mit Barndoms Hjem.
+
+Der var friskt paa min Ø,
+Hvor Skovene laae
+Om den rolige Sø
+Med Svanerne paa.
+</poetry>
+</body>
+</text>
+
+</workbody>
 </kalliopework>

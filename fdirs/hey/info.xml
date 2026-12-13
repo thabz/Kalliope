@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hey" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Wilhelm</firstname>
+    <lastname>Hey</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1789-03-26</date>
+      <place>Leina</place>
+    </born>
+    <dead>
+      <date>1854-05-19</date>
+      <place>Ichtershausen</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="De bibliografiske kilder til fablerne angiver ingen litteraturperiode."/>
+  <identifiers>
+    <wikidata>Q106910</wikidata>
+    <wikipedia-de>Wilhelm Hey (Dichter)</wikipedia-de>
+    <viaf>74647669</viaf>
+    <gnd>118704400</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-13">
+    <checked-source id="salmonsen2">Bind XI har opslag om Frederik Larsen Hey og Julius Hey.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har kun F. L. Hey under efternavnet.</checked-source>
+    <note>Ingen biografi fundet om den tyske digter Wilhelm Hey. De danske personalhistoriske opslagsværker er afgrænset til personer med dansk tilknytning.</note>
+  </biography-status>
+</person>
