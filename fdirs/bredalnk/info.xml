@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bredalnk" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Niels Krog</firstname>
+    <lastname>Bredal</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1733-09-12</date>
+      <place>Trondheim</place>
+    </born>
+    <dead>
+      <date>1778-01-26</date>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q3435963</wikidata>
+    <wikipedia-da>Niels Krog Bredal</wikipedia-da>
+    <viaf>44309281</viaf>
+    <gnd>1053053746</gnd>
+  </identifiers>
+</person>
