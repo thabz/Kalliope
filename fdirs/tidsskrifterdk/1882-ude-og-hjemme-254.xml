@@ -8,6 +8,9 @@
   <dates><published>1882-08-13</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -30,7 +33,7 @@
     <note editorial="true" type="translation-source">Oversættelse af K. P. Rosegger.</note>
   </notes>
   <source pages="557-558" facsimile-pages="577-578"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -92,7 +95,7 @@ Tætved Ramsauerdalen staar den gamle, mosgroede Gran, der betegner Skuepladsen 
     <note editorial="true" type="translation-source">Oversættelse af K. P. Rosegger.</note>
   </notes>
   <source pages="558-560" facsimile-pages="578-580"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

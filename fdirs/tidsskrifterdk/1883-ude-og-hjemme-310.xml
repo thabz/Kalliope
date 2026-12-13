@@ -8,6 +8,9 @@
   <dates><published>1883-09-09</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,6 +30,7 @@
   <!-- Holger Drachmann. -->
   <dates><published>1883-09-09</published></dates>
   <source pages="597-599" facsimile-pages="617-619"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -289,6 +293,7 @@ til en Fuldrigger!
   <!-- Chr. Richardt. -->
   <dates><published>1883-09-09</published></dates>
   <source pages="599-600" facsimile-pages="619-620"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

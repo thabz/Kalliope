@@ -8,6 +8,9 @@
   <dates><published>1881-10-09</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -30,7 +33,7 @@
     <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsætter fra <a poem="anonym1800dk2026121101">nr. 209</a> og fortsættes i <a poem="anonym1800dk2026121103">nr. 211</a>.</note>
   </notes>
   <source pages="17-21" facsimile-pages="25-29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -127,6 +130,7 @@
   <subtitle>Af Tilegnelsen til »Norges Dæmring«.</subtitle>
   <dates><published>1881-10-09</published></dates>
   <source pages="14" facsimile-pages="22"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -142,6 +146,7 @@ Gud give, jeg var hos Dem«,
   <subtitle>Citeret i Henrik Jægers »Asbjørnsen og Huldreeventyret«.</subtitle>
   <dates><published>1881-10-09</published></dates>
   <source pages="16" facsimile-pages="24"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

@@ -7,6 +7,9 @@
   <year>1883</year>
   <dates><published>1883-04-08</published></dates>
   <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n352/mode/1up" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,6 +30,7 @@
     <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121337">nr. 287</a>. Næste afsnit: <a poem="anonym1800dk2026121339">nr. 289</a>.</note>
   </notes>
   <source pages="335-341" facsimile-pages="351-357"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -102,7 +106,7 @@ VII.
   <firstline>Nu stopper de Pølser paa Springforbi</firstline>
   <dates><published>1883-04-08</published></dates>
   <source pages="341-342" facsimile-pages="357-358" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n356/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -160,7 +164,7 @@ ved som <w>Mads</w> for hende at staa paa Pinde.
   <title><num>II.</num>Højstærede kjære Frue</title>
   <dates><published>1883-04-08</published></dates>
   <source pages="342" facsimile-pages="358" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n357/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

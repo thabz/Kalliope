@@ -8,6 +8,9 @@
   <dates><published>1882-03-12</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,7 +30,7 @@
   <dates><published>1882-03-12</published></dates>
   <!-- Trykt forfatter/signatur: Holger Drachmann.  -->
   <source pages="285-286" facsimile-pages="297-298"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -215,7 +218,7 @@ slaa Slaget for Frihedens store Bedrift
     <note editorial="true" type="translation-source">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121101"/>.</note>
   </notes>
   <source pages="287-288" facsimile-pages="299-300"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -418,7 +421,7 @@ med Galskab at prise.
     <note editorial="true" type="translation-source">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121102"/>.</note>
   </notes>
   <source pages="288-289" facsimile-pages="300-301"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -492,6 +495,7 @@ skjød en Anden op paa Tronen:
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121320">nr. 231</a>.</note>
   </notes>
   <source pages="292-294" facsimile-pages="304-306"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

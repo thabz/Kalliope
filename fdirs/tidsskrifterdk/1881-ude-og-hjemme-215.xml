@@ -8,6 +8,9 @@
   <dates><published>1881-11-13</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:10:03+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -20,6 +23,37 @@
   </source>
 </workhead>
 <workbody>
+<text id="anonym1800dk2026121391" author="anonym1800dk" lang="la">
+<head>
+  <firstline>Ne cadant in obscurum</firstline>
+  <!-- Af Offertoriet i Cherubinis Requiem for blandet Kor. Citeret i Thor Langes »Fra en Rejse til Kiew« (Sluttet). -->
+  <dates><published>1881-11-13</published></dates>
+  <source pages="77" facsimile-pages="85"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ne cadant in obscurum
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800dk2026121392" author="anonym1800dk" lang="da">
+<head>
+  <firstline>Hver Helgens Aasyn sprede Lys</firstline>
+  <!-- Af Pannychiden. Citeret i Thor Langes »Fra en Rejse til Kiew« (Sluttet). -->
+  <dates><published>1881-11-13</published></dates>
+  <source pages="77" facsimile-pages="85"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hver Helgens Aasyn sprede Lys,
+og retfærdige Kvinder straale som Stjærner
+</poetry>
+</body>
+</text>
+
 <text id="ipsen2026121101" author="ipsen" lang="da" variant="ipsen2017112407">
 <head>
   <title>Omskiftelse</title>
@@ -27,7 +61,7 @@
   <dates><published>1881-11-13</published></dates>
   <!-- Trykt forfatter/signatur: Alfred Ipsen. Af Alfred Ipsen. -->
   <source pages="82" facsimile-pages="90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

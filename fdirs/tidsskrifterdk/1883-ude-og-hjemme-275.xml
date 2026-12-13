@@ -8,6 +8,9 @@
   <dates><published>1883-01-07</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T13:59:31+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Af M. Goldschmidt. Med Vignet af Aug. Jerndorff.</subtitle>
   <dates><published>1883-01-07</published></dates>
   <source pages="177-180" facsimile-pages="189-192"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -138,6 +142,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121302"/>.</note>
   </notes>
   <source pages="180" facsimile-pages="192"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -168,6 +173,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121304"/>.</note>
   </notes>
   <source pages="180-181" facsimile-pages="192-193"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -198,6 +204,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121336">nr. 272</a>. Næste afsnit: <a poem="magnussen2026121338">nr. 276</a>.</note>
   </notes>
   <source pages="181-184" facsimile-pages="193-196"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -243,6 +250,7 @@ i hele det romerske Rige — —.«
   <!-- Ludvig Holberg. Menuetto. C. A. Thielo. Kjbhvn. 1753. -->
   <dates><published>1883-01-07</published></dates>
   <source pages="187" facsimile-pages="199"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

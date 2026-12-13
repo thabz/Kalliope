@@ -8,6 +8,9 @@
   <dates><published>1882-03-19</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:10:03+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -30,6 +33,7 @@
     <note editorial="true">Der er 5 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121306">nr. 234</a>.</note>
   </notes>
   <source pages="297-300" facsimile-pages="309-312"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -80,6 +84,54 @@ indtil Hjærtet forbløder herinde?
     Jo, utvivlsomt; Sgraffitoornamenterne fandtes der saavel som Loggiaen og Vinranken; men hvor var det rislende Springvand med sin vellystige Nymfe blevet af, hvor var Agaverne og den hele yppige Blomsterhave henne, i hvis Midte hun den foregaaende Dag havde aabenbaret sig, hun, den herlige sorte Rose.
     Loggiaen var øde, og de røde Mursten grinte hist og her frem under det affaldne Kalkpuds. Døren, der førte ind til Huset, syntes forsvarlig lukket, og det saa’ ud, som om Pladsen ikke i Aarevis havde været betraadt af Menneskefod.
     Denne Skuffelse, denne underlige Forsvinden havde en styrkende og vækkende Indvirkning paa Drømmeren. Han blev forarget, uden just at vide hvem Forargelsen gjaldt, thi at harmes paa den forfaldne Loggia og dens gamle Vinranke, eller paa de bortblæste smukke Blomster og den uskyldige Bronzenymfe, lønnede jo ikke Umagen. Endnu umuligere var det at nære en Tanke af Uvilje mod de stjærnetindrende Øjne og deres Herskerinde, der havde sukket et saa smeltende: Addio, addio! til ham. Ja, hvorfor havde hun sendt ham dette Farvel; var det ikke et Varsel om, hvad der skulde hænde?
+</prose>
+</body>
+</text>
+
+<text id="chavette2026121395" author="chavette" lang="fr">
+<head>
+  <firstline>Pour la fille de son notaire</firstline>
+  <!-- Eugène Chavette. I »Scener af det ægteskabelige Liv«, I. »Ved Middagsbordet«. Ved N. J. B. -->
+  <dates><published>1882-03-19</published></dates>
+  <source pages="305" facsimile-pages="317"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Pour la fille de son notaire
+Un éléphant mourait d’amour.
+Il demanda sa main au père,
+Qui lui répondit sans détour:
+Avoir un éléphant pour gendre
+Serait le comble de mes voeux,
+Mais les sots feraient un esclandre,
+Et les sots hélas sont nombreux.
+Voilà pourquoi je vous refuse.
+
+<center><w>Moralité.</w></center>
+
+Que de bêtises commet on!
+Qui bien souvent n’ont d’autre excuse.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800dk2026121395" author="anonym1800dk" lang="da">
+<head>
+  <title>En Elefant vansmægtede af Elskov til sin Notars Datter</title>
+  <subtitle>Ved N. J. B.</subtitle>
+  <dates><published>1882-03-19</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Prosagengivelse af Eugène Chavettes <xref type="translation" poem="chavette2026121395"/>.</note>
+  </notes>
+  <source pages="305" facsimile-pages="317"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+    (En Elefant vansmægtede af Elskov til sin Notars Datter og bad Faderen om hendes Haand. »At have en Elefant til Svigersøn vilde være mig uendelig kjært,« svarede Faderen, »men Tossehovederne vilde gjøre Skandale, og Tossehoveder er der desværre saa mange af. Derfor maa jeg afslaa Deres Anmodning.
+<center><w>Moral.</w></center>
+    Hvormange Dumheder begaar man ikke uden anden Undskyldning end Frygten for Folks Omdømme.)
 </prose>
 </body>
 </text>

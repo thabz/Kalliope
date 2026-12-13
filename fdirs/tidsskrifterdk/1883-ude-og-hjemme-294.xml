@@ -7,6 +7,9 @@
   <year>1883</year>
   <dates><published>1883-05-20</published></dates>
   <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n420/mode/1up" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -25,7 +28,7 @@
   <firstline>Stille staar den brune, dunkle Lund</firstline>
   <dates><published>1883-05-20</published></dates>
   <source pages="408" facsimile-pages="424" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n423/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -61,7 +64,7 @@ Stjærnesmykkers hundred, tusind Led:
   <firstline>Nu vaagner paa Grene til Hvisken hver Sisken</firstline>
   <dates><published>1883-05-20</published></dates>
   <source pages="409" facsimile-pages="425" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n424/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -106,7 +109,7 @@ han skriver et morgenfriskt Vers til den Nymfe,
   <firstline>Ind gjennem Gavl-Gluggen stjæler sig Humlen</firstline>
   <dates><published>1883-05-20</published></dates>
   <source pages="410" facsimile-pages="426" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n425/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -150,7 +153,7 @@ sniger en Hankat fra Hæk sig til Hæk,
   <firstline>Dit Fodtrins Lyd dør hen, dør ned i Uld</firstline>
   <dates><published>1883-05-20</published></dates>
   <source pages="411" facsimile-pages="427" href="https://archive.org/details/ude-og-hjemme-aarg-6/page/n426/mode/1up"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -188,6 +191,7 @@ fik lært at holde Pulsens Slag i Tømme —
     <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121351">nr. 295</a>.</note>
   </notes>
   <source pages="411-413" facsimile-pages="427-429"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -220,6 +224,7 @@ II.
     <note editorial="true" type="translation-source">Oversættelse af et uddrag af William Shakespeares <xref type="translation" poem="shakespeare2026121301"/>.</note>
   </notes>
   <source pages="413" facsimile-pages="429"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -241,6 +246,7 @@ hvis ej den Frygt for Noget efter Døden —
     <note editorial="true" type="translation-source">Oversættelse af et uddrag af William Shakespeares <xref type="translation" poem="shakespeare2026121302"/>.</note>
   </notes>
   <source pages="414" facsimile-pages="430"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

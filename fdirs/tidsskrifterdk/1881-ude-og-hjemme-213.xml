@@ -8,6 +8,9 @@
   <dates><published>1881-10-30</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -30,6 +33,7 @@
     <note editorial="true">Der er 3 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121323">nr. 212</a>. Næste afsnit: <a poem="anonym1800dk2026121325">nr. 214</a>.</note>
   </notes>
   <source pages="56-57" facsimile-pages="64-65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -96,6 +100,7 @@ og Ulykken sket.
   <subtitle>Citeret i Otto Borchsenius’ »S. Schandorph og „Thomas Fris’ Historie“«.</subtitle>
   <dates><published>1881-10-30</published></dates>
   <source pages="57" facsimile-pages="65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -111,6 +116,7 @@ som Sofokles staar over Jean Racine,
   <subtitle>Citeret i Otto Borchsenius’ »S. Schandorph og „Thomas Fris’ Historie“«.</subtitle>
   <dates><published>1881-10-30</published></dates>
   <source pages="57" facsimile-pages="65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

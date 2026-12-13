@@ -8,6 +8,9 @@
   <dates><published>1883-07-15</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <!-- K. L. Rahbek. Fra et Brev til Thomas Overskou, Bakkehuset d. 12. Oct. 1828, i »Bidrag til det kgl. Theaters Historie«, III. Overskous »Østergade og Vestergade«. -->
   <dates><published>1883-07-15</published></dates>
   <source pages="503" facsimile-pages="523"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -35,12 +39,13 @@
 </body>
 </text>
 
-<text id="anonym1800dk2026121335" author="anonym1800dk" lang="da">
+<text ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text" id="anonym1800dk2026121335" author="anonym1800dk" lang="da">
 <head>
   <title>Sulten!</title>
   <subtitle>Studie af Francis Enne. Ved N. J. B.</subtitle>
   <dates><published>1883-07-15</published></dates>
   <source pages="505-508" facsimile-pages="525-528"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -54,7 +59,7 @@
     Jeg vuggede mig pludselig i Drømme om Rigdom og Luxus, og lidt efter lidt førtes jeg langsomt til at anstille det ene slyngelagtige Ræsonnement efter det andet.
     »Ja, du maa da ikke tro, at du kommer frem ved at være saadan en forknyt, skikkelig Pjalt. Frækhed maa der til, Industriridder om saa skal være. Asfalten tilhører dig. Væk med alle mulige Betænkeligheder! Fanden i Vold med alle dumme Fordomme!«
     Jeg tilbragte hele Dagen i Børskvarteret, saa’ paa Finansmændenes Ekvipager, der holdt paa Pladsen, maalte de glimrende Liberier, de elegante Damer. Af og til blev jeg staaende fortabt i Beskuelsen af de fristende Bonbons, de lækre Kager, der stod udstillede i Butiksvinduerne, en Gang imellem sugede jeg Duften fra Potels og Chabots Lækkerbidskener i mig, og Kl. Syv stod jeg hensunken foran Menuen med Dagens Herligheder paa et stort Table d’hôte i Viviennegade (min Mave havde stadig ikke faaet Noget siden den udmærkede Skaal Suppe om Morgenen).
-    »Jeg maa kaste mig ud i Kampen,« sagde jeg til mig selv næsten højt, idet jeg vendte og drejede i min Haand de to Sous, jeg endnu havde tilbage. Naa, jeg kunde ikke holde det ud, jeg maatte have et godt Maaltid, det koste, hvad det koste vildé. Skulde jeg atter lade mig nøje med et Horn til Aften! . . . nej . . . aldrig, jeg gjorde Oprør, og saa bestemte jeg mig til at foretage en lang Rejse i Retning af et bestemt Cremeri i Mazaringade, hvor jeg ofte havde spist. Jeg vil bede om Kredit, ja, der er ikke Andet for . . . hen til gamle Savoureux! Da jeg gaar over Pont-neuf og spaserer gjennem Guenegaugade, bliver jeg overfaldet af Mavesmerter, endelig naar jeg dog derhen, gaar ind med bøjet Hoved; jeg tager Plads ved Siden af Disken, og Savoureux rækker mig Haanden.
+    »Jeg maa kaste mig ud i Kampen,« sagde jeg til mig selv næsten højt, idet jeg vendte og drejede i min Haand de to Sous, jeg endnu havde tilbage. Naa, jeg kunde ikke holde det ud, jeg maatte have et godt Maaltid, det koste, hvad det koste vildé. Skulde jeg atter lade mig nøje med et Horn til Aften! . . . nej . . . aldrig, jeg gjorde Oprør, og saa bestemte jeg mig til at foretage en lang Rejse i Retning af et bestemt Cremeri i Mazaringade, hvor jeg ofte havde spist. Jeg vil bede om Kredit, ja, der er ikke Andet for . . . hen til gamle Savoureux! Da jeg gaar over Pont-neuf og spaserer gjennem Guenegaugade, bliver jeg overfaldet af Mavesmerter, endelig naâr<!-- Trykt »naâr«. --> jeg dog derhen, gaar ind med bøjet Hoved; jeg tager Plads ved Siden af Disken, og Savoureux rækker mig Haanden.
     »Det er da en Evighed siden, man har sét noget til Dem.«
     »Ja, jeg har været nede i Provinserne . . . Hvorledes staar det sig ellers med Helbredet?«
     »Som De sér. Hvad maa jeg servere Dem?«
@@ -109,6 +114,7 @@
     <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121333">nr. 301</a>. Næste afsnit: <a poem="magnussen2026121335">nr. 303</a>.</note>
   </notes>
   <source pages="508-509" facsimile-pages="528-529"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -177,6 +183,7 @@ V.
   <!-- August Strindberg. Fra Ahnfelts »Ur dagens krönika«, citeret af O. B. i »Alexander L. Kielland: Gift«. -->
   <dates><published>1883-07-15</published></dates>
   <source pages="510" facsimile-pages="530"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

@@ -8,6 +8,9 @@
   <dates><published>1883-07-29</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <!-- N. F. S. Grundtvig. Fra »Gaver i Sang« (»Palle«, 1869), citeret af O. B. i »Svend Grundtvig«. -->
   <dates><published>1883-07-29</published></dates>
   <source pages="526" facsimile-pages="546"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -86,6 +90,7 @@ Da vi sés i Fredens Havn!
     <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121361">nr. 305</a>.</note>
   </notes>
   <source pages="529-534" facsimile-pages="549-554"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

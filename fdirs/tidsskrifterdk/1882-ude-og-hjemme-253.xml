@@ -8,6 +8,9 @@
   <dates><published>1882-08-06</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -31,6 +34,7 @@
   <!-- Trykt byline: Skitse fra Livet i det fjærne Vesten af John Habberton. Oversat af E. P. -->
   <!-- Trykt subtitle_printed: Skitse fra Livet i det fjærne Vesten -->
   <source pages="541-545" facsimile-pages="561-565"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -80,6 +84,7 @@ Ved Synet af dette paakaldte Smith alle Sjæles Arvefjende, medens Baker ved et 
   <subtitle>Citeret i Georg Brandes’ »Bjørnson og Ibsen«.</subtitle>
   <dates><published>1882-08-06</published></dates>
   <source pages="541" facsimile-pages="561"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -95,6 +100,7 @@ til det Dulgtes Hjærtekammer.
   <subtitle>Citeret i Georg Brandes’ »Bjørnson og Ibsen«.</subtitle>
   <dates><published>1882-08-06</published></dates>
   <source pages="541" facsimile-pages="561"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -114,6 +120,7 @@ men Taget glipper, og Vandet strømmer.
     <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121136">nr. 252</a>.</note>
   </notes>
   <source pages="545-548" facsimile-pages="565-568"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

@@ -8,6 +8,9 @@
   <dates><published>1882-06-25</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,7 +32,7 @@
     <note editorial="true" type="translation-source">Oversættelse af René Maizeroy, signeret „N. J. B.“.</note>
   </notes>
   <source pages="470-473" facsimile-pages="486-489"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -84,6 +87,7 @@
   <subtitle>Uddrag af »Aander og Tider«.</subtitle>
   <dates><published>1882-06-25</published></dates>
   <source pages="473" facsimile-pages="489"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -123,6 +127,7 @@ skumfrisk fra Urlivs-Kildens evige Skjød.
   <subtitle>Uddrag af »Aander og Tider«.</subtitle>
   <dates><published>1882-06-25</published></dates>
   <source pages="474" facsimile-pages="490"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

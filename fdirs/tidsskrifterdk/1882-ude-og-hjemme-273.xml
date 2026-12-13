@@ -8,6 +8,9 @@
   <dates><published>1882-12-24</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T13:59:31+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,6 +30,7 @@
   <!-- C. Hostrup. -->
   <dates><published>1882-12-24</published></dates>
   <source pages="149-150" facsimile-pages="157-158"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -74,6 +78,7 @@ alle Juleklokkerne kime.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026121341">nr. 274</a>.</note>
   </notes>
   <source pages="150-158" facsimile-pages="158-166"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -225,6 +230,7 @@ alle Juleklokkerne kime.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="paulsen2026121331">nr. 272</a>.</note>
   </notes>
   <source pages="158-159" facsimile-pages="166-167"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

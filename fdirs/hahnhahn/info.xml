@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hahnhahn" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Ida von</firstname>
+    <lastname>Hahn-Hahn</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q92101 -->
+  <period>
+    <born>
+      <date>1805-06-22</date>
+      <place>Tressow</place>
+    </born>
+    <dead>
+      <date>1880-01-12</date>
+      <place>Mainz</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q92101</wikidata>
+    <wikipedia-en>Ida, Countess von Hahn-Hahn</wikipedia-en>
+    <wikipedia-fr>Ida von Hahn-Hahn</wikipedia-fr>
+    <wikipedia-de>Ida Hahn-Hahn</wikipedia-de>
+    <viaf>67257021</viaf>
+    <gnd>118544918</gnd>
+  </identifiers>
+</person>

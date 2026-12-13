@@ -8,6 +8,9 @@
   <dates><published>1882-12-17</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T13:59:31+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -30,6 +33,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen2026121337">nr. 275</a>.</note>
   </notes>
   <source pages="133-136" facsimile-pages="141-144"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -136,6 +140,7 @@ jert Selskab og min Arm jer byde?«<footnote>Goethes Faust i P. Hansens Oversæt
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="paulsen2026121332">nr. 273</a>.</note>
   </notes>
   <source pages="137-139" facsimile-pages="145-147"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -221,6 +226,7 @@ jert Selskab og min Arm jer byde?«<footnote>Goethes Faust i P. Hansens Oversæt
   <!-- Citeret i M. Goldschmidts brev i »En Brevvexling«. -->
   <dates><published>1882-12-17</published></dates>
   <source pages="139" facsimile-pages="147"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -236,6 +242,7 @@ Hun kommer dog igjen den Hex.«
   <!-- S. Schandorph. Citeret i O. B., »Nye Bøger af Schandorph og Gjellerup«. -->
   <dates><published>1882-12-17</published></dates>
   <source pages="139" facsimile-pages="147"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -254,6 +261,7 @@ med Hovedrysten gaa Fod for Fod.
   <!-- S. Schandorph. Citeret i O. B., »Nye Bøger af Schandorph og Gjellerup«. -->
   <dates><published>1882-12-17</published></dates>
   <source pages="142" facsimile-pages="150"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

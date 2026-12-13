@@ -8,6 +8,9 @@
   <dates><published>1882-04-16</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026121310">nr. 236</a>.</note>
   </notes>
   <source pages="346-348" facsimile-pages="362-364"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -134,6 +138,7 @@
     <note editorial="true">Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121308">nr. 236</a>.</note>
   </notes>
   <source pages="348-354" facsimile-pages="364-370"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -196,7 +201,7 @@ og kan kysses nu igjen!
   <dates><published>1882-04-16</published></dates>
   <!-- Trykt forfatter/signatur: H. J. Greensteen.. (Tegning af Aug. Jerndorff). -->
   <source pages="355" facsimile-pages="371"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

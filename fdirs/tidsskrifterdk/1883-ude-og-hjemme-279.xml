@@ -8,6 +8,9 @@
   <dates><published>1883-02-04</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T13:59:31+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Af Edward Eggleston. Oversat af H. L. Hansen.</subtitle>
   <dates><published>1883-02-04</published></dates>
   <source pages="226-229" facsimile-pages="238-241"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -89,6 +93,7 @@
   <!-- H. J. Greensteen. -->
   <dates><published>1883-02-04</published></dates>
   <source pages="232" facsimile-pages="244"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

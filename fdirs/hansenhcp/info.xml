@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hansenhcp" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hans Christian Peter</firstname>
+    <lastname>Hansen</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q5788371 -->
+  <period>
+    <born>
+      <date>1840-04-27</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1905-04-05</date>
+      <place>Hellerup</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q5788371</wikidata>
+    <wikipedia-da>Peter Hansen (journalist)</wikipedia-da>
+    <viaf>290969456</viaf>
+    <gnd>105518810X</gnd>
+  </identifiers>
+</person>

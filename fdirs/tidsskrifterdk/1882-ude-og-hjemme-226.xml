@@ -8,6 +8,9 @@
   <dates><published>1882-01-29</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:10:03+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121326">nr. 225</a>.</note>
   </notes>
   <source pages="214-220" facsimile-pages="226-232"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -144,6 +148,264 @@
     »Naa han havde ikke behøvet at gjøre det saa alvorligt,« mumlede han, idet han drog Petronellas Arm fastere ind i sin. Og saaledes vandrede de ledsagede af Naboerne i et Slags Triumftog tilbage til Landsbyen, hvorhen Rygtet om det besynderlige Optrin, som var forefaldet i Retssalen, allerede var naaet. Intet Under, at hele Byen var kommet paa Benene og nysgjerrig og fornøjet kom de Forlovede i Møde i et Optog, hvori end ikke Byens Høns og Svin manglede, da de altid holdt sig til, hvor de saa’ de fleste Folk.
     To Maaneder efter var Petronella og Antonio et lykkeligt Par, og den hellige Antonius’ Statue var bleven klinket og stod over Petronellas Seng.
 </prose>
+</body>
+</text>
+
+<text id="hansenhcp2026121386" author="hansenhcp" lang="da">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af P. Hansen. Faust. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061606"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til Angrens søde Kval, til Smertens Lyst,
+til Elskovs Had jeg vier dette Bryst.
+Min Barm, der for sin Videnstrang er lægt,
+skal aaben staa for <w>hele Verdens</w> Smerte,
+den Lod, der fælles blev for Jordens Slægt,
+den vil jeg nyde i mit eget Hjærte.
+Hvad der af højest Fryd, af dybest Kummer
+i Verden er — jeg i mit Bryst det rummer,
+saa Slægtens Jeg i mit er sluttet inde,
+til jeg som den skal synke og forsvinde.
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121380" author="goethe" variant="goethe20010616" lang="de">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Wagner. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ach, wenn man so in sein Museum gebannt ist,
+und sieht die Welt kaum einen Feiertag,
+kaum durch ein Fernglas, nur von weiten,
+wie soll man sie durch Ueberredung leiten?
+</poetry>
+</body>
+</text>
+
+<text id="rydberg2026121388" author="rydberg" lang="sv">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af Viktor Rydberg. Wagner. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121380"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ack, är man, såsom jag, vid sitt museum bunden
+och knappt på någon helgdag ser
+som genom tub, på afstånd, verldens yra,
+hur henne då med talarkonsten styra?
+</poetry>
+</body>
+</text>
+
+<text id="hansenhcp2026121387" author="hansenhcp" lang="da">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af P. Hansen. Wagner. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121380"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ak, naar man sidder hele Ugen inde
+og næppe nok gaar ud en Helligdag,
+for lidt man kjender Verden, til at finde
+de Ord, der ta’er den i et Foredrag.
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121381" author="goethe" variant="goethe2001061618" lang="de">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Mefistofeles. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ich hab’s ausführlich wohl vernommen,
+Herr Doctor wurden da katechisirt;
+hoff’, es soll Ihnen wohl bekommen.
+Die Mädels sind doch sehr interessirt,
+ob einer fromm und schlicht nach altem Brauch.
+Sie denken, duckt er da, folgt er uns eben auch.
+</poetry>
+</body>
+</text>
+
+<text id="hansenhcp2026121388" author="hansenhcp" lang="da">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af P. Hansen. Mefistofeles, S. 214. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121381"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det Hele har jeg grundigt observeret.
+Hr. Doktoren blev nok katekiseret?
+Jeg haaber, det maa bære Frugt.
+Ja, Kvindfolk har det altid interesseret,
+om En er from og lystrer Kirkens Tugt.
+De mener, naar han først er dér traineret,
+faar de des lettere med Skroget Bugt.
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121382" author="goethe" variant="goethe2001061623" lang="de">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Faust. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ei! der ist eben überall.
+Was andre tanzen, muss er schätzen.
+Kann er nicht jeden Schritt beschwätzen,
+so ist der Schritt so gut als nicht geschehn.
+</poetry>
+</body>
+</text>
+
+<text id="hansenhcp2026121389" author="hansenhcp" lang="da">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af P. Hansen. Faust, S. 253. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121382"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Aa, han er allesteds paafærde.
+De Andres Dans han kritiserer
+og hvert et Skridt vidtløftigt kommenterer,
+thi ellers ej for ham det existerer.
+</poetry>
+</body>
+</text>
+
+<text id="hansenhcp2026121390" author="hansenhcp" lang="da">
+<head>
+  <title>Faust</title>
+  <subtitle>Goethe. Oversat af P. Hansen. »Digteren« i »Forspillet«. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061602b"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa giv mig da de svundne Dage,
+da selv jeg i min Vorden stod,
+da svulmende min Fryd, min Klage
+brød frem i Sange lig en Flod,
+da Knoppens Løfter var saa mange,
+da Verden laa i Morgenglød,
+da jeg de tusind Blomster brød,
+der myldred frem paa alle Vange.
+Vel var jeg fattig, men mit Liv var rigt!
+Jeg søgte Sandhed og var glad ved Digt.
+Lad atter som i hine Dage
+mig Lykkens Vemod vorde rakt
+med Hadets Kraft og Elskovs Magt!
+Giv mig min Ungdoms Tid tilbage!<footnote>I sin Digtsamling »Gamle Guder og nye« har Svend Trøst paa en sjælden skjøn Maade mindet om dette Sted hos Goethe. Se Digtet »Høstblomster«, S. 50—51, hvor et af Versene lyder saaledes:
+Men lyster dig, Gudinde, dog min Sang,
+saa giv mig først tilbage, hvad jeg tabte:
+Uselviskhedens dybe Skabertrang,
+hvoraf en Gud sin første Tjener skabte;
+tænd atter op hin Længsels hede Tørst
+i korte Nætter og i lange Dage,
+tænd Alterflammen op, men Gløden først, —
+giv mig min varme Ungdomssjæl tilbage!</footnote>
+</poetry>
+</body>
+</text>
+
+<text id="petersencfv2026121380" author="petersencfv" lang="da">
+<head>
+  <title>Ahasverus i Rom</title>
+  <subtitle>Robert Hamerling. Oversat af Viggo Petersen. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
+  <dates><published>1882-01-29</published></dates>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Robert Hamerlings <xref type="translation" poem="hamerling2026121301"/>.</note>
+  </notes>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I ønsker det Pikante? I skal faa det,
+saa stærkt, som det leveres jer fra Seinen!
+— — Titaniske Forbrydelser og Laster?
+Jeg giver dem. Skal eders sløve Sans
+jeg kildre? Skal Kalliope, den høje,
+i en Kankan, en episk, nu sig svinge
+paa Jambens lette Vingefod? Velan!
+Jeg véd ej, om jeg gjør jer det tilpas:
+men synge vil jeg her en Sanserusens,
+en Nydelsens, en Lastens Epopé.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121384" author="drachmann" variant="drachmann2026081105" lang="da">
+<head>
+  <title>Høstblomster</title>
+  <!-- Svend Trøst. »Gamle Guder og nye«, S. 50—51. Citeret i en fodnote i O. B., »Faust og Ahasverus«. -->
+  <dates><published>1882-01-29</published></dates>
+  <source pages="223" facsimile-pages="235"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Men lyster dig, Gudinde, dog min Sang,
+saa giv mig først tilbage, hvad jeg tabte:
+Uselviskhedens dybe Skabertrang,
+hvoraf en Gud sin første Tjener skabte;
+tænd atter op hin Længsels hede Tørst
+i korte Nætter og i lange Dage,
+tænd Alterflammen op, men Gløden først, —
+giv mig min varme Ungdomssjæl tilbage!
+</poetry>
 </body>
 </text>
 

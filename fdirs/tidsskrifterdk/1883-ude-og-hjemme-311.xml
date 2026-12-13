@@ -8,6 +8,9 @@
   <dates><published>1883-09-16</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -31,6 +34,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121340">nr. 308</a>. Næste afsnit: <a poem="magnussen2026121342">nr. 312</a>.</note>
   </notes>
   <source pages="613-616" facsimile-pages="633-636"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -119,6 +123,7 @@ hvor jeg end gaar og staar;«
   <!-- Grundtvig. Af digt til Vennen Sibbern, citeret af O. B. i »Grundtvigs Hundredaarsfest«. -->
   <dates><published>1883-09-16</published></dates>
   <source pages="616" facsimile-pages="636"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -137,6 +142,7 @@ oplærtes til mod Himlene at skue —
   <!-- Chr. Richardt. Sidste vers af sangen ved Mindestenens Afsløring, citeret af O. B. i »Grundtvigs Hundredaarsfest«. -->
   <dates><published>1883-09-16</published></dates>
   <source pages="616" facsimile-pages="636"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -158,6 +164,7 @@ i Danmarks Kirkeklokke!
   <!-- Grundtvig. Citeret af O. B. i »Grundtvigs Hundredaarsfest«. -->
   <dates><published>1883-09-16</published></dates>
   <source pages="617" facsimile-pages="637"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

@@ -8,6 +8,9 @@
   <dates><published>1883-07-01</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
   <!-- Af Holger Drachmann. -->
   <dates><published>1883-07-01</published></dates>
   <source pages="477-479" facsimile-pages="497-499"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -267,6 +271,7 @@ Ormen skal vise dig, Vandrer, din Vej
   <subtitle>Fortælling af S. Schandorph.</subtitle>
   <dates><published>1883-07-01</published></dates>
   <source pages="479-485" facsimile-pages="499-505"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -402,6 +407,7 @@ III.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="pontoppidan2026121333">nr. 301</a>.</note>
   </notes>
   <source pages="485-487" facsimile-pages="505-507"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

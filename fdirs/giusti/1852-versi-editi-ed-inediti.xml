@@ -9,6 +9,9 @@
   <pictures>
     <picture type="titlepage" src="1852-versi-editi-ed-inediti-p1.jpg" primary="true"><transcription>VERSI EDITI ED INEDITI / DI / GIUSEPPE GIUSTI. // EDIZIONE POSTUMA, / ORDINATA E CORRETTA SUI MANOSCRITTI ORIGINALI. // FIRENZE. / FELICE LE MONNIER. / 1852.</transcription></picture>
   </pictures>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/versieditiedined00giusuoft" facsimile="1852-versi-editi-ed-inediti" facsimile-pages-num="456">
     <title>Versi editi ed inediti di Giuseppe Giusti</title>
     <edition>Edizione postuma, ordinata e corretta sui manoscritti originali</edition>
@@ -24,6 +27,7 @@
   <title>Il Dies iræ</title>
   <dates><published>1852</published></dates>
   <source pages="6-7" facsimile-pages="36-37"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -111,6 +115,7 @@ Ma silenzio! odo il cannone:
   <title>Le Memorie di Pisa</title>
   <dates><published>1852</published></dates>
   <source pages="115-120" facsimile-pages="145-150"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

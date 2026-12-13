@@ -8,6 +8,9 @@
   <dates><published>1882-07-23</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,7 +30,7 @@
   <firstline>Man holdt Siesta. — Døsede drømmende</firstline>
   <dates><published>1882-07-23</published></dates>
   <source pages="516" facsimile-pages="536"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -73,7 +76,7 @@ dem Alle til talende Tavshed tvingende.
   <firstline>Der var Roser i myldrende Mængde</firstline>
   <dates><published>1882-07-23</published></dates>
   <source pages="516" facsimile-pages="536"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -120,7 +123,7 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
     <note editorial="true" type="translation-source">Oversættelse af François Coppée, signeret „H. W.“.</note>
   </notes>
   <source pages="517-520" facsimile-pages="537-540"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -175,6 +178,7 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121134">nr. 250</a>. Næste afsnit: <a poem="anonym1800dk2026121136">nr. 252</a>.</note>
   </notes>
   <source pages="520-523" facsimile-pages="540-543"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

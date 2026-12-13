@@ -8,6 +8,9 @@
   <dates><published>1882-10-01</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 10 afsnit i alt. Føljetonen fortsættes i <a poem="schandorph2026121333">nr. 262</a>.</note>
   </notes>
   <source pages="1-4" facsimile-pages="9-12"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -128,6 +132,7 @@ Sposarme voi con vù.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121359">nr. 262</a>.</note>
   </notes>
   <source pages="4-8" facsimile-pages="12-16"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -171,6 +176,7 @@ Sposarme voi con vù.
   <!-- Bjørnstjerne Bjørnson. -->
   <dates><written>1882-08-10</written><published>1882-10-01</published></dates>
   <source pages="9" facsimile-pages="17"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

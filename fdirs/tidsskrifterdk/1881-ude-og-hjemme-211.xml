@@ -8,6 +8,9 @@
   <dates><published>1881-10-16</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -31,7 +34,7 @@
     <note editorial="true">Der er 3 afsnit i alt. Føljetonen begynder i <a poem="anonym1800dk2026121101">nr. 209</a> og fortsætter fra <a poem="anonym1800dk2026121102">nr. 210</a>.</note>
   </notes>
   <source pages="32-35" facsimile-pages="40-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

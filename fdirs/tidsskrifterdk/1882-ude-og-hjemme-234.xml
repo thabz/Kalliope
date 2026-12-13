@@ -8,6 +8,9 @@
   <dates><published>1882-03-26</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:06:22+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -20,12 +23,77 @@
   </source>
 </workhead>
 <workbody>
+<text id="drachmann2026121383" author="drachmann" lang="da">
+<head>
+  <firstline>Det lunes i vor Urtegaard</firstline>
+  <!-- Af Holger Drachmann. Fra »En Dag i Byen Lier«. -->
+  <dates><published>1882-03-26</published></dates>
+  <source pages="312-313" facsimile-pages="324-325"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det lunes i vor Urtegaard,
+og saffrangul den Krokus staar
+saa prydeligt i Græsset;
+    hver Spire fro
+    faar Lov at gro,
+hver Blomst tør hæge sig i Ro,
+hvor ingen Le bli’r hvæsset;
+    hvert Kreatur,
+    paa Mark, bag Mur,
+    af Længslens Arm,
+    saa stærk, saa varm,
+    uvægerligt bli’r favnet; —
+o Düffke, Düffke, Due hvid,
+    det var den Tid
+    saa foraarsblid,
+saa sød — saa tabt — saa savnet.
+
+De Store træller for den Lov,
+som mejer Mark, som plyndrer Skov,
+som krøger dem til Stakler;
+    Smaafugl i Vang
+    med Spil og Sang
+tør tro og leve samme Gang
+paa Kjærligheds Mirakler;
+    men Ørnen fandt
+    paa Klippens Kant
+    en Udsigt gold,
+    en Vind saa kold,
+    og Tjørnens Tornekrone; —
+o Düffke, Düffke, Due god,
+    om alt dit Blod
+    blev Sonebod —
+du kan ej Løven sone.
+
+<pb n="313" facs="324.jpg"/>Jeg lægger Fløjten for min Mund;
+med Taarer i mit Øjes Grund
+jeg tolker Kongens Længsel;
+    hans fuldtro Ven
+    tog Døden hen,
+jeg er hans ringe Kammersvend,
+Smaafugl i Ørnens Fængsel;
+    jeg hvisker kun
+    det Suk, hans Mund
+    saa mandigstolt
+    tilbageholdt,
+    saa tidt det drog paa Veje; —
+o Düffke, Düffke! Tiden randt,
+    dit Minde svandt,
+    en Dronning vandt,
+hvad Duer ej kan eje!
+</poetry>
+</body>
+</text>
+
 <text id="anonym1800dk2026121122" author="anonym1800dk" lang="da">
 <head>
   <title>En Selskabsmand paa Retur</title>
   <subtitle>Skitse af —n. Med Tegning af Erik Henningsen.</subtitle>
   <dates><published>1882-03-26</published></dates>
   <source pages="313-314" facsimile-pages="325-326"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -76,6 +144,7 @@ i den glade Tro, at der overhovedet var en eneste af disse fire Linjer, der rime
     <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121305">nr. 233</a>. Næste afsnit: <a poem="anonym1800dk2026121307">nr. 235</a>.</note>
   </notes>
   <source pages="314-317" facsimile-pages="326-329"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

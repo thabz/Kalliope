@@ -8,6 +8,9 @@
   <dates><published>1883-09-23</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -31,6 +34,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121341">nr. 311</a>. Næste afsnit: <a poem="magnussen2026121343">nr. 313</a>.</note>
   </notes>
   <source pages="623-628" facsimile-pages="643-648"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

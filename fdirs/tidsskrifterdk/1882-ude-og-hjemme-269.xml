@@ -8,6 +8,9 @@
   <dates><published>1882-11-26</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Et sydlandsk Sagn, fortalt af Thor Lange.</subtitle>
   <dates><published>1882-11-26</published></dates>
   <source pages="97-101" facsimile-pages="105-109"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -57,6 +61,7 @@
     <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121339">nr. 268</a>. Næste afsnit: <a poem="schandorph2026121341">nr. 270</a>.</note>
   </notes>
   <source pages="101-105" facsimile-pages="109-113"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -144,6 +149,7 @@
   <!-- C. Hostrup. Citeret i O. B.s anmeldelse af »Folkelige Foredrag«. -->
   <dates><published>1882-11-26</published></dates>
   <source pages="106" facsimile-pages="114"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -161,6 +167,7 @@ jeg kalder nødig Solen mat,
   <!-- C. Hostrup. Citeret i O. B.s anmeldelse af »Folkelige Foredrag«. -->
   <dates><published>1882-11-26</published></dates>
   <source pages="106" facsimile-pages="114"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

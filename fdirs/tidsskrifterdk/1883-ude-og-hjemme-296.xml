@@ -8,6 +8,9 @@
   <dates><published>1883-06-03</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121351">nr. 295</a>. Næste afsnit: <a poem="anonym1800dk2026121353">nr. 297</a>.</note>
   </notes>
   <source pages="429-436" facsimile-pages="445-452"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -45,7 +49,7 @@
     »Men hun er jo altid i Køkkenet og kan næppe nok høre et Kanonskud.«
     »Det er godt, saa kommer jeg over og vil efter saa lang Tids Forløb en Gang igjen give dig Undervisning i at klippe Blomster ud.« =
     Disse sidste Ord sagde hun saa højt, som om hun ønskede, at Nogen skulde høre hende.
-    »God Dag, Gegia,« sagde Lotte, idet hun uden Omstændigheder traadte ind, og saa vendte hun sig rigtig koket om og tog Slæbet af sin lange Sirtses Kjole, der var bleven siddende fast i Døren, i Vejret. »Imorges var jeg vred, men hvad i Alverden skal det ogsaa betyde? Dersom Nogen havde hørt . . . . Naa ligemeget . . . et Uheld kan jo altid være godt for Noget.«
+    »God Dag, Gegia,« sagde Lotte, idet hun uden Omstændigheder traadte ind, og saa vendte hun sig rigtig koket om og tog Slæbet af sin lange Sirtses Kjole, der var bleven siddende fast i Døren, i Vejret. »Imorges var jeg vred, men hvad i Alverden skal det ogsaa betyde? Dersom Nogen havde hørt . . . Naa ligemeget . . . et Uheld kan jo altid være godt for Noget.«
     »Jeg beder Dem endnu engang om Forladelse . . .«
     »Troede du da virkelig paa den Historie om Tjeneren?«
     »Ja . . . a . . . a!«
@@ -142,7 +146,7 @@ VIII.
     »Det er Lidt, meget Lidt, men en god Hustru sparer jo Mere, end hun koster . . . Sér De, en Hustru vilde for Exempel vænne Dem af med den stygge Vane . . .«
     »Hvilken Vane?«
     »Den, at tørre Deres Pen i Deres Frakke . . . Véd De hvad, paa den Maade skaaner De ikke Deres Tøj . . .«
-<pb n="434" facs="449.jpg"/><pb n="435" facs="450.jpg"/><pb n="436" facs="451.jpg"/>    »De har Ret, det siger Moder ogsaa, den stakkels Gamle . . . Men jeg kan gjøre, hvad jeg vil, saa glemmer jeg det altid . . . Men hvor var det, jeg slap?« tilføjede han saa paany, ligesom ved sig selv. »Rigtigt, rigtigt. Her er det.« Og for at kunne orientere sig rigtigt, læste han: »Det er ikke korrekt og bestrides, at Medgiftsdokumentet var affattet paa den Maade, at det kunde være udsat for at mistydes. Den ovennævnte adelige Frøkens Medgiftsdokument, dateret 5. Juni 1850, affattet af Paolucci, siger klart og tydelig: der er tilstaaet Hustruen i Medgift tresindstyve tusind østerrigske Gylden . . .« Du gode Gud! tresindstyve tusind Gylden! Har De hørt det, Frøken Gegia?«
+<pb n="434" facs="449.jpg"/><pb n="435" facs="450.jpg"/><pb n="436" facs="451.jpg"/>    »De har Ret, det siger Moder ogsaa, den stakkels Gamle . . . Men jeg kan gjøre, hvad jeg vil, saa glemmer jeg det altid . . . Men hvor var det, jeg slap?« tilføjede han saa paany, ligesom ved sig selv. »Rigtigt, rigtigt . . . Her er det.« Og for at kunne orientere sig rigtigt, læste han: »Det er ikke korrekt og bestrides, at Medgiftsdokumentet var affattet paa den Maade, at det kunde være udsat for at mistydes. Den ovennævnte adelige Frøkens Medgiftsdokument, dateret 5. Juni 1850, affattet af Paolucci, siger klart og tydelig: der er tilstaaet Hustruen i Medgift tresindstyve tusind østerrigske Gylden . . .« Du gode Gud! tresindstyve tusind Gylden! Har De hørt det, Frøken Gegia?«
     »Om jeg har hørt det! Men saadan gaar det i Verden! Den Ene har for Meget, den Anden for Lidt!«
     »Den Ene har en Million i Formue, den Anden et Honorar paa en Lire daglig.«
     »Men De vil jo kunne avancere . . .«
@@ -161,7 +165,7 @@ VIII.
     »Aldrig, undtagen et Kvarter hver Dag i to Uger i Juni Maaned.«
     »Ja, det store Palads kaster saa megen Skygge.«
     »Carletto!« raabte en bydende Stemme indefra.
-    »Jeg kommer, jeg kommer . . . . Min Principal kalder paa mig,« sagde den unge Mand og ilede ud.
+    »Jeg kommer, jeg kommer . . . Min Principal kalder paa mig,« sagde den unge Mand og ilede ud.
     Ikke længe efter vendte han tilbage til sin Plads med en Bunke Aktstykker under Armen og mumlede: »Idag har jeg fuldt op at gjøre lige til Klokken sex.«
     Han skrev en Tidlang uden at røre sig. Saa hævede han sine Øjne og sagde: »Igaar sang De, Frøken Gegia. IIvorfor er De saa tavs idag?«
     »Jeg er bange for at forstyrre Dem.«
@@ -184,6 +188,7 @@ VIII.
     <note editorial="true" type="translation-source">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2019091102"/>.</note>
   </notes>
   <source pages="436-437" facsimile-pages="452-453"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

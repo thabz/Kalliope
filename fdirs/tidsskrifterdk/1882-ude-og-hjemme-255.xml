@@ -8,6 +8,9 @@
   <dates><published>1882-08-20</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Philibert Audebrand, signeret „N. J. B.“.</note>
   </notes>
   <source pages="565-570" facsimile-pages="585-590"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -163,7 +167,7 @@
   <dates><published>1882-08-20</published></dates>
   <!-- Trykt byline/signatur: –n. -->
   <source pages="570-571" facsimile-pages="590-591"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -204,7 +208,7 @@
   </notes>
   <!-- Trykt byline/signatur: Af John Habberton. Ved E. P. -->
   <source pages="571-572" facsimile-pages="591-592"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

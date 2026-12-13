@@ -8,6 +8,9 @@
   <dates><published>1882-02-12</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Uddrag i Karl Warburgs »Gluntarnes Digter«.</subtitle>
   <dates><published>1882-02-12</published></dates>
   <source pages="237-241" facsimile-pages="249-253"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -162,7 +166,7 @@ Nämn en sällhet, som varar beständigt!«
   <dates><published>1882-02-12</published></dates>
   <!-- Trykt forfatter/signatur: Alexis Tolstòy. af Alexis Tolstòy ved Thor Lange. -->
   <source pages="241" facsimile-pages="253"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -193,6 +197,7 @@ sov i Skjæret af den fromme Lampe.
     <note editorial="true" type="translation-source">Oversættelse af René Maizeroy, signeret „N. J. B.“.</note>
   </notes>
   <source pages="241-244" facsimile-pages="253-256"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

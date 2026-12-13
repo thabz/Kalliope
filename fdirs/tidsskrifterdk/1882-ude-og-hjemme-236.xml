@@ -8,6 +8,9 @@
   <dates><published>1882-04-09</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026121311">nr. 237</a>.</note>
   </notes>
   <source pages="333-335" facsimile-pages="349-351"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -90,7 +94,7 @@ Der var den Tid, da vi mente, at ved Julen forvandledes som med ét Slag alle Me
   <dates><published>1882-04-09</published></dates>
   <!-- Trykt forfatter/signatur: Diodoros..  -->
   <source pages="336-337" facsimile-pages="352-353"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -434,6 +438,7 @@ til mig des fastere binde.
     <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121307">nr. 235</a>. Næste afsnit: <a poem="anonym1800dk2026121309">nr. 237</a>.</note>
   </notes>
   <source pages="337-341" facsimile-pages="353-357"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

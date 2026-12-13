@@ -8,6 +8,9 @@
   <dates><published>1882-05-07</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Af Signe Rink.</subtitle>
   <dates><published>1882-05-07</published></dates>
   <source pages="385-389" facsimile-pages="401-405"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -83,7 +87,7 @@
     <note editorial="true" unknown-original-by="shevchenko">Originalen er ikke fundet.</note>
   </notes>
   <source pages="389" facsimile-pages="405"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

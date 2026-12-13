@@ -8,6 +8,9 @@
   <dates><published>1882-10-08</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -28,6 +31,7 @@
   <!-- Af Holger Drachmann. -->
   <dates><event>1782-10-11</event><event>1848-03-26</event><published>1882-10-08</published></dates>
   <source pages="14" facsimile-pages="22"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -88,6 +92,7 @@ Lynghedens Sanger, med dig og dit Kvad
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121358">nr. 261</a>.</note>
   </notes>
   <source pages="17-20" facsimile-pages="25-28"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -130,6 +135,7 @@ Lynghedens Sanger, med dig og dit Kvad
     <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121332">nr. 261</a>. Næste afsnit: <a poem="schandorph2026121334">nr. 263</a>.</note>
   </notes>
   <source pages="20-22" facsimile-pages="28-30"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

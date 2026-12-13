@@ -8,6 +8,9 @@
   <dates><published>1882-06-11</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,7 +30,7 @@
   <firstline>Giv, Gud, der satte Folk paa Frihedsvagt</firstline>
   <dates><published>1882-06-11</published></dates>
   <source pages="441-443" facsimile-pages="457-459"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -242,6 +245,7 @@ det er Garibaldi, som rykker i Marken paa Frihedens Dag.
   <subtitle>Af Henrik Pontoppidan.</subtitle>
   <dates><published>1882-06-11</published></dates>
   <source pages="443-445" facsimile-pages="459-461"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -303,6 +307,7 @@ det er Garibaldi, som rykker i Marken paa Frihedens Dag.
     <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121132">nr. 244</a>.</note>
   </notes>
   <source pages="445-449" facsimile-pages="461-465"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -327,7 +332,7 @@ det er Garibaldi, som rykker i Marken paa Frihedens Dag.
   <dates><published>1882-06-11</published></dates>
   <!-- Trykt signatur: O. B. -->
   <source pages="449" facsimile-pages="465"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

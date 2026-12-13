@@ -8,6 +8,9 @@
   <dates><published>1882-12-31</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T13:59:31+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -29,6 +32,7 @@
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026121340">nr. 273</a>.</note>
   </notes>
   <source pages="170-174" facsimile-pages="178-182"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -63,7 +67,7 @@
     Charles Wood laa i Sofaen, balancerende Cerutten mellem sine tynde Læber, med Brunelsstøvlernes lakerede Spidser paa et rødt Plyches Stolesæde.
     Francis havde hængt sig ud over Ryggen paa en Lænestol. Han var en Smule échaufferet af Claretten, og mindede lidt om en Gymnasiast, der første Gang er paa offentligt Sted med en ældre Kammerat.
     Charles Wood fortalte godt; med Vilje — og paa den sidste Mode — lidt slæbende, en Smule igjennem Næsen, den skarpe Stemme dæmpet, og med pointeret Foredrag.
-    Der var de sidste Skandaler fra det londonske High-Life. De Koner, der var løbet væk med deres Kuske; de Frøkner, der var kjørt afsted med gifte Mænd; de gifte Mænd, der ikke var løbet væk, men havde spillet Fruernes Penge væk osv. Og saa var der — diskret, uden Navnes Nævnelse — den sidste store, en lille Smule skandaløse, Arveproces, hvortil Fortælleren netop idag havde fisket et fortræffeligt Vidne her i den sydlige Del af Grevskabet.
+    Der var de sidste Skandaler fra det londonske High-Life. De Koner, der var løbet væk med deres Kuske; de Frøkner, der var kjørt afsted med gifte Mænd; de gifte Mænd, der ikke var løbet væk, men havde spillet<!-- Trykt »spilllet«. --> Fruernes Penge væk osv. Og saa var der — diskret, uden Navnes Nævnelse — den sidste store, en lille Smule skandaløse, Arveproces, hvortil Fortælleren netop idag havde fisket et fortræffeligt Vidne her i den sydlige Del af Grevskabet.
     »Du, Francis« — fortsatte Charles Wood efter en Pavse, der dannede Overgangen til Familiens egen Historie, baade den i London og den i det Nordlige — »aa, ræk mig Askekoppen . . . din Broder, Garderofficeren, er en lystig Fætter. Man spiller højt i Windsor . . . Korresponderer du nogensinde med ham?« —
     »Nej,« sagde Francis, og saa’ i Smug paa sit Uhr.
     »Naa ja; din Gamle derhjemme og salig Mama har forkælet ham. Ellers en rask Gut. Han skulde bare gjøre som du — leve lidt mere ude i det brede Lag — og selv fortjene sig Lommepenge. Han trækker vist dygtigt paa Fatter — og maaske paa din Broder Forpagteren med?
@@ -129,6 +133,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121301"/>.</note>
   </notes>
   <source pages="174-175" facsimile-pages="182-183"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -159,6 +164,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121305"/>.</note>
   </notes>
   <source pages="175" facsimile-pages="183"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -186,6 +192,7 @@
     <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121303"/>.</note>
   </notes>
   <source pages="175" facsimile-pages="183"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

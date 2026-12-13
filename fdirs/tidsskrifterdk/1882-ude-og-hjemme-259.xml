@@ -8,6 +8,9 @@
   <dates><published>1882-09-17</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,7 +30,7 @@
   <dates><published>1882-09-17</published></dates>
   <!-- Trykt signatur: Iver Iversen. -->
   <source pages="612" facsimile-pages="632"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -115,6 +118,7 @@ og forsvandt i Lindeskyggen.
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121139">nr. 258</a>. Næste afsnit: <a poem="anonym1800dk2026121302">nr. 260</a>.</note>
   </notes>
   <source pages="613-619" facsimile-pages="633-639"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -228,6 +232,7 @@ og forsvandt i Lindeskyggen.
   <title>Karl Gebhardt: Hero og Leander</title>
   <dates><published>1882-09-17</published></dates>
   <source pages="619" facsimile-pages="639"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

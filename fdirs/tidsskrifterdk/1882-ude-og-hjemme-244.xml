@@ -8,6 +8,9 @@
   <dates><published>1882-06-04</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,6 +30,7 @@
   <dates><published>1882-06-04</published></dates>
   <!-- Arne Vendt er Erna Juel-Hansens pseudonym: https://www.litteraturpriser.dk/henv/v.htm og den videnskabelige kommentar til Elskede Amalie, k215: https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/elskedeamalie.pdf -->
   <source pages="429-433" facsimile-pages="445-449"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -111,6 +115,7 @@ Vindene udenfor tænkte paa Foraar. Solen brændte de søndagsklædte Folk i Gad
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121315">nr. 243</a>. Næste afsnit: <a poem="anonym1800dk2026121133">nr. 245</a>.</note>
   </notes>
   <source pages="433-438" facsimile-pages="449-454"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

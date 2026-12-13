@@ -8,6 +8,9 @@
   <dates><published>1883-04-29</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:03:48+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -26,6 +29,7 @@
   <subtitle>Oversat og meddelt af E. P.</subtitle>
   <dates><published>1883-04-29</published></dates>
   <source pages="370-372" facsimile-pages="386-388"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -64,6 +68,7 @@
     <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121346">nr. 290</a>. Næste afsnit: <a poem="anonym1800dk2026121348">nr. 292</a>.</note>
   </notes>
   <source pages="372-376" facsimile-pages="388-392"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

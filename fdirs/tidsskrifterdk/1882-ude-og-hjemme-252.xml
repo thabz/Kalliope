@@ -8,6 +8,9 @@
   <dates><published>1882-07-30</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -31,6 +34,7 @@
     <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121135">nr. 251</a>. Næste afsnit: <a poem="anonym1800dk2026121137">nr. 253</a>.</note>
   </notes>
   <source pages="527-529" facsimile-pages="547-549"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -131,7 +135,7 @@ venligt og blidt!«
   <dates><published>1882-07-30</published></dates>
   <!-- Trykt signatur: S. Schandorph. -->
   <source pages="531-532" facsimile-pages="551-552"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -174,6 +178,7 @@ og Ørefignet rammer kun Luften.
     <note editorial="true" type="translation-source">Oversættelse af Victor Joly, signeret „H. W“.</note>
   </notes>
   <source pages="532-534" facsimile-pages="552-554"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>

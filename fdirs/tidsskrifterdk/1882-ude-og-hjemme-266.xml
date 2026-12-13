@@ -8,6 +8,9 @@
   <dates><published>1882-11-05</published></dates>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-13T14:01:50+00:00"/>
+  </proofreadings>
   <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
@@ -27,6 +30,7 @@
   <!-- Holger Drachmann. -->
   <dates><published>1882-11-05</published></dates>
   <source pages="61-62" facsimile-pages="69-70"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -89,6 +93,7 @@ Se <w>stort</w> paa Livet! og af Livet skal
     <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121336">nr. 265</a>. Næste afsnit: <a poem="schandorph2026121338">nr. 267</a>.</note>
   </notes>
   <source pages="62-65" facsimile-pages="70-73"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -187,6 +192,7 @@ Se <w>stort</w> paa Livet! og af Livet skal
   <!-- Af Holger Drachmann. (Musiken af Victor E. Bendix.) Med Tegninger af Otto Haslund og Carl Thomsen. -->
   <dates><performed>1882-10-31</performed><published>1882-11-05</published></dates>
   <source pages="67-68" facsimile-pages="75-76"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -269,6 +275,7 @@ der flettes en Krans om det Sørgeflor,
   <subtitle>Af Emile Zola. Ved N. J. B. (Oktober 1882.)</subtitle>
   <dates><published>1882-11-05</published></dates>
   <source pages="68-70" facsimile-pages="76-78"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
