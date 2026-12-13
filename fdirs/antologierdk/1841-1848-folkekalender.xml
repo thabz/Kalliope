@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kalliopework id="1841-1848-folkekalender" author="antologierdk" status="incomplete" type="anthology">
+<workhead>
+  <title>Dansk Folkekalender</title>
+  <year>1840-47</year>
+  <notes>
+    <note editorial="true">Selskabet for Trykkefrihedens rette Brug udgav <i>Dansk Folkekalender</i> for 1841–1844 med F. C. Olsen som redaktør. Under samme titel udgav Frederik Frølund årgangen for 1846 og M. L. Nathanson årgangen for 1848. <i>Dansk Forfatterleksikon</i> <a href="https://danskforfatterleksikon.dk/1850p/skperiodicum.htm">↬</a></note>
+    <note editorial="true">Almanakken for 1848 fulgte i hovedtræk samme indretning som Trykkefrihedsselskabets tidligere almanak. <i>Dansk Folkekalender for 1848</i>, s. VII <a href="https://www.kb.dk/e-mat/dod/115208004420-color.pdf#page=12">↬</a></note>
+  </notes>
+  <source id="aar1841-1844">
+    <title>Dansk Folkekalender</title>
+    <editor>Selskabet for Trykkefrihedens rette Brug</editor>
+    <editor type="editor">F. C. Olsen</editor>
+    <place>Kjøbenhavn</place>
+    <year>1840-43</year>
+  </source>
+  <source id="aar1846" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125137235005763">
+    <title>Dansk Folkekalender for 1846</title>
+    <editor>Frederik Frølund</editor>
+    <place>Kjøbenhavn</place>
+    <publisher>Fred. Frølund &amp; Flinch</publisher>
+    <printer>det schultziske Bogtrykkeri (s. 1–36) og det berlingske Bogtrykkeri (resten)</printer>
+    <year>1845</year>
+  </source>
+  <source id="aar1848" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125137133705763">
+    <title>Dansk Folkekalender for 1848</title>
+    <editor>M. L. Nathanson</editor>
+    <place>Kjøbenhavn</place>
+    <publisher>H. J. Bing &amp; Søns Forlag</publisher>
+    <printer>Berlingske og Schultziske Bogtrykkeri</printer>
+    <year>1847</year>
+  </source>
+</workhead>
+<workbody>
+<subwork ref="1841-folkekalender"/>
+<subwork ref="1842-folkekalender"/>
+<subwork ref="1843-folkekalender"/>
+<subwork ref="1844-folkekalender"/>
+<subwork ref="1846-folkekalender"/>
+<subwork ref="1848-folkekalender"/>
+
+</workbody>
+</kalliopework>
