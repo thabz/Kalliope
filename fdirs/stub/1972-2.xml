@@ -493,6 +493,9 @@ Sit Kiøn, sin Stand til Ziir, sit Fædre-Land til Nytte;
     <event>1757-03-31</event>
   </dates>
   <source pages="31-35"/>
+  <places>
+    <place ref="odense" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2297,6 +2300,9 @@ Saa kand du her paa Jord forsikret stædse være
   <title>Bort Jordisk Sorg! jeg hører Sion siunge</title>
   <firstline>Bort Jordisk Sorg! jeg hører Sion siunge</firstline>
   <source pages="108"/>
+  <places>
+    <place ref="zion" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

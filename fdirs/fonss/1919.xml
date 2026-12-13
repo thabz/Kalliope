@@ -892,6 +892,9 @@ Riddervagt om Danmarks Kyst!
   <toctitle>Helgoland (9de Maj)</toctitle>
   <firstline>Saa dybe vare de Skygger</firstline>
   <source pages="44-49"/>
+  <places>
+    <place ref="heligoland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1262,6 +1265,9 @@ hvis Skove Bæltets Blaa omslynger.
   <title>Møen</title>
   <firstline>Imellem Østersøen</firstline>
   <source pages="62-66"/>
+  <places>
+    <place ref="moen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

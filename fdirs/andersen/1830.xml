@@ -1325,6 +1325,9 @@ Og her - - ja, fik I <w>Noget</w>?
   <title>Klinkekorset paa Møen</title>
   <firstline>Det er en lys, en deilig Sommernat</firstline>
   <source pages="47-51"/>
+  <places>
+    <place ref="moen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2568,6 +2571,9 @@ Med Øredask, og andet meer, hun holder dem i Tømme.
     <note editorial="true">Mottoet stammer fra Tiecks <xref poem="tieck2018042801,1-3"/>.</note>
   </notes>
   <source pages="91-94"/>
+  <places>
+    <place ref="ostergade-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

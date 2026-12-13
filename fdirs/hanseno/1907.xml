@@ -1663,6 +1663,9 @@ hvis Saga ej er ude
   <title>Idyl</title>
   <firstline>Er det rigtigt? Du er Dommer!</firstline>
   <source pages="61-64"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1756,6 +1759,10 @@ Varigt dine Kinder brunes.
   <title>De Somre</title>
   <firstline>Husker du de hvide Veje</firstline>
   <source pages="64-72"/>
+  <places>
+    <place ref="lejre" relation="mentioned"/>
+    <place ref="canaan" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

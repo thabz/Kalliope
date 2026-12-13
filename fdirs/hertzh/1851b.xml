@@ -2349,6 +2349,10 @@ Jeg er jo blandt Studenter!
   <toctitle><num>II.</num>Reisen til Viinlandene</toctitle>
   <firstline>Vort Dagværk er til Ende</firstline>
   <source pages="93-97"/>
+  <places>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4731,6 +4735,9 @@ Jeg veed ei rigtigt selv hvorledes.
   <title>Til en svensk Dame</title>
   <firstline>Imellem Kattegat og Østresalt</firstline>
   <source pages="197-198"/>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

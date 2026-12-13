@@ -295,6 +295,9 @@ da er Danmark øde!
   <subtitle>Mel. af Weyse.</subtitle>
   <firstline>Der er et Land, dets Sted er højt mod Norden</firstline>
   <source pages="11"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -820,6 +823,9 @@ jeg bliver her i Danmark.
   <subtitle>Mel. af C. Mortensen.</subtitle>
   <firstline>Rosen blusser alt i Danas Have</firstline>
   <source pages="24-25"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1454,6 +1460,9 @@ Hurra, Hurra, Hurra!
   <subtitle>Mel. af P. E. Rasmussen.</subtitle>
   <firstline>Danmark, dejligst Vang og Vænge</firstline>
   <source pages="40-41"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
