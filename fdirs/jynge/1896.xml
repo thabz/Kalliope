@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1896" author="jynge" status="incomplete" type="poetry">
+<kalliopework id="1896" author="jynge" status="complete" type="poetry">
 <workhead>
   <title>Viser og Vers</title>
   <year>1896</year>
@@ -8,7 +8,7 @@
   </notes>
   <pictures>
     <picture type="titlepage" src="1896-p1.jpg" primary="true">
-      <transcription>Viser og Vers / af / Andreas Jynge. // Kristiania / H. Aschehoug &amp; Co.s Forlag / 1896</transcription>
+      <transcription>Viser og Vers / af / Andreas Jynge // Kristiania / H. Aschehoug &amp; Co.s Forlag / 1896</transcription>
     </picture>
     <picture type="frontpage" src="1896-p2.jpg">Omslag med blomsterdekor og titel.
       <!-- Kilde: Det Kgl. Biblioteks digitalisering 130024835945_color, facsimileside 005.jpg (H. Aschehoug &amp; Co.s omslag til Viser og Vers, Kristiania 1896) med trykt tekst »A. Jynge: Viser og Vers.« og blå blomsterdekor; kunstner/signatur oplyses ikke på omslaget, og omslagets fysiske mål er ikke dokumenteret i KB-posten. -->
@@ -25,6 +25,9 @@
   </source>
   <errata status="none"/>
   <pagebreaks/>
+  <proofreadings>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-14T00:14:00+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -39,7 +42,7 @@
   <title>Vaarmorgen i skogen</title>
   <firstline>Aa, skynn dig, kom! for nu maa vi ut</firstline>
   <source pages="3-4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -76,7 +79,7 @@ staar Mor ved siden og ler.
   <title>Blaaveis</title>
   <firstline>Blaaveis!</firstline>
   <source pages="5-6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -111,7 +114,7 @@ her paa vort gamle, deilige sted.
   <title>Ride, ride, ranke</title>
   <firstline>Ride, ride, ranke!</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -138,7 +141,7 @@ Ride, ride, ranke!
   <title>Blomstersanking</title>
   <firstline>Blaaveis</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -162,7 +165,7 @@ kurven er fuld!
   <title>Hvitsymrer</title>
   <firstline>Det er en vaarblaa solværsdag</firstline>
   <source pages="9-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -198,7 +201,7 @@ budskap I bringer.
   <title>Marja! Marja — fly — fly</title>
   <firstline>Marja! Marja — fly — fly!</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -224,7 +227,7 @@ skinner paa dit blomstertak,
   <title>I engen</title>
   <firstline>Og Tullemor! og Tullemor! jeg syntes, jeg saa</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -245,7 +248,7 @@ feie for fote det høje straa, —
   <title>Solstek</title>
   <firstline>Engen er saa høj og skjær</firstline>
   <source pages="13-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -281,7 +284,7 @@ og jeg liten, — Tullemor!
   <title>Spaa mig, vesle prestekrave</title>
   <firstline>Spaa mig, vesle prestekrave, —</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -302,7 +305,7 @@ før jeg tok det aller sisste. —
   <title>Efter en sommerfugl</title>
   <firstline>Sommerfuglen min, med vingerne fine</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -326,7 +329,7 @@ Der hadde jeg dig næsten, og saa fløj du din vei.
   <title>Spinne, spinne, spinne</title>
   <firstline>Spinne, spinne, spinne</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -348,7 +351,7 @@ blomster skal vi binne.
   <title>I skogen</title>
   <firstline>Sommersol og sommerluft!</firstline>
   <source pages="18-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -381,7 +384,7 @@ sommerluft og sommersol,
   <title>Vesle Aase</title>
   <firstline>Og vesle, vesle Aase</firstline>
   <source pages="20-21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -413,7 +416,7 @@ sine duggvaate sko.
   <title>Duggdraaper</title>
   <firstline>Dugg</firstline>
   <source pages="22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -438,7 +441,7 @@ i de grønne marikaaper.
   <title>Den vesle mosedronning</title>
   <firstline>Den vesle mosedronning</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -465,7 +468,7 @@ at solen, den skal gaa.
   <title>Mot kveld</title>
   <firstline>Alle de duggvaate blomster har sennt</firstline>
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -486,7 +489,7 @@ lagt sig tilhvile i klokken, den blaa,
   <title>Skumring</title>
   <firstline>Sæt dig her hos mig, du lille</firstline>
   <source pages="25-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -519,7 +522,7 @@ varmt om hver en drøm, vi drømmer,
   <title>Brudefærden</title>
   <firstline>Der stiger et spil gjennem lunden</firstline>
   <source pages="27-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -606,7 +609,7 @@ de lysgrønne blade, som skjælver,
   <title>Naar sol gaar ned</title>
   <firstline>Naar solen gaar ned</firstline>
   <source pages="31-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -692,7 +695,7 @@ de bøjer sig for kongen
 mot det tavlede gulv.
 
 <pb n="35" facs="049.jpg"/>Han sitter med sit scepter
-i pulpuret fin.
+i purpuret fin.
 Ved siden hans dronning
 i blomsterhermelin.
 Og begge har de trone
@@ -722,7 +725,7 @@ til prinserne, de smaa.
 mellem prinsernes flok
 den første, som du ønsker,
 for jeg kjenner dig nok, —
-her actes slet ikke,
+her aktes slet ikke,
 om drakten er av uld,
 naar øjnene, de straaler,
 og hjertet er av guld.»
@@ -789,7 +792,7 @@ han kysser dig iblund.
   <title>Mor synger</title>
   <firstline>Og gi det smil, som du har faat</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -816,7 +819,7 @@ kan bli en blomsts April.
   <title>Sov saa stille</title>
   <firstline>Sov saa stille</firstline>
   <source pages="40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -848,7 +851,7 @@ Sov saa stille, sov min lille
   <title>Søndagsmorgen</title>
   <firstline>Til kirke!</firstline>
   <source pages="41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -888,7 +891,7 @@ og solen vet ikke, hvor lys den skal skinne.
   <title>Solstraalen</title>
   <firstline>Solstraalen spillet i granens top</firstline>
   <source pages="45-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -927,7 +930,7 @@ men saa — var hun borte! — da han skulde se,
   <title>Bamsen</title>
   <firstline>Og bamsen, han laa der i hiet og gnog</firstline>
   <source pages="47-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -993,7 +996,7 @@ og at slikt et puss skulde hænne.
   <title>Rævens bryllup</title>
   <firstline>Og saa skulde ræven til brylluppet be</firstline>
   <source pages="50-51"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1041,12 +1044,12 @@ men ulvemor sat paa stubben og gren:
   <title>Bare en hare</title>
   <firstline>Saa tittet der en ifra buskene frem</firstline>
   <source pages="52-55"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa tittet der en ifra buskene frem,
-han traatte saa fint og forsigtig, —
+han traatte saa fint og forsiktig, —
 og saa var det haren med øjet paa klem,
 han torde ei aapne det riktig.
 
@@ -1118,7 +1121,7 @@ som ikke saa let forlot ham.
   <title>Ekorn</title>
   <firstline>Ekornet var baade lystig og glad</firstline>
   <source pages="56"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1145,7 +1148,7 @@ han hadde saa fint et væsen.
   <title>Homlefar</title>
   <firstline>Og homlefar, han surrer</firstline>
   <source pages="57-58"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1175,7 +1178,7 @@ de narrer ham April!
   <title>Flyttende myrer</title>
   <firstline>Det tripper og tripper av tusen smaa føtter</firstline>
   <source pages="59-62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1247,7 +1250,7 @@ igjennem de straalende saler ind.
   <title>Guldbillen</title>
   <firstline>Guldbillen hadde en kjærest faat</firstline>
   <source pages="63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1271,7 +1274,7 @@ og smilte saa titt, han i engen saa
   <title>Kjævl</title>
   <firstline>Spurven hadde funnet et straa</firstline>
   <source pages="64-65"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1303,7 +1306,7 @@ og saa — var det ingen tingen. —
   <title>I sol og regn</title>
   <firstline>Naar solen staar højt i sky</firstline>
   <source pages="66-67"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1335,11 +1338,11 @@ gaa ute i regnet og gale.
   <title>Skjærer</title>
   <firstline>En skjære</firstline>
   <source pages="68-70"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-En skjære
+    En skjære
     paa gjære
 i hvitt og i sort,
     som svanset
@@ -1404,7 +1407,7 @@ saa fjærene føk
   <title>En kviddrende lerke</title>
   <firstline>Inat er der kommen saa deilig en gjest</firstline>
   <source pages="73-74"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1437,7 +1440,7 @@ jeg bærer min sang som en tak til vor Gud,
   <title>Fløjtende stær</title>
   <firstline>Men nede paa bakkernes brune rand</firstline>
   <source pages="75-76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1469,11 +1472,11 @@ Han nikker og nikker med hodet skjelmsk
   <title>Svaler</title>
   <firstline>Vaar</firstline>
   <source pages="77-78"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Vaar
+    Vaar
     gaar,
     sommer
     kommer,
@@ -1515,7 +1518,7 @@ træet er fuldt av blomstrende sne!
   <title>Gjøk</title>
   <firstline>Og gjøken, han hilser med friske slag</firstline>
   <source pages="79-80"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1565,7 +1568,7 @@ for nu staar skogen i sommerskrud,
   <title>Skogens sanger</title>
   <firstline>Farvel</firstline>
   <source pages="81-82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1625,7 +1628,7 @@ fra blomst til blomst jeg flaggrer hen
   <title>Rimblomster</title>
   <firstline>Nu straaler rimets blomster i dagens fulde skin</firstline>
   <source pages="85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
