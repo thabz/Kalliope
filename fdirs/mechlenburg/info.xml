@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="mechlenburg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Alfhilda</firstname>
+    <lastname>Mechlenburg</lastname>
+    <fullname>Alfhilda Theodora Adelheid Mechlenburg</fullname>
+    <christened>Alfhilda Theodora Adelheid Suenssen</christened>
+    <pseudonym>Ivar Ring</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1830-02-10</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1907-08-15</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="DBL 1. udgave dokumenterer forfattervirksomhed under pseudonymet Ivar Ring og senere under eget navn, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <wikidata>Q4966788</wikidata>
+    <wikipedia-da>Alfhilda Mechlenburg</wikipedia-da>
+    <wikipedia-en>Alfhilda Mechlenburg</wikipedia-en>
+    <viaf>76294263</viaf>
+    <biografisk-leksikon-lex-dk>Alfhilda_Mechlenburg</biografisk-leksikon-lex-dk>
+    <kvindebiografisk-leksikon-lex-dk>Alfhilda_Mechlenburg</kvindebiografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>MAlfhildaMechlenburg</danskforfatterleksikon-dk>
+    <runeberg-org>mechlalf</runeberg-org>
+  </identifiers>
+  <!-- Navne og livsdata: Dansk biografisk Lexikon 1. udgave, bind XI, s. 203 (fødsel og ægteskab); dødsdato 15. august 1907 efter litteraturpriser.dk og Illustreret Tidende nr. 48, 1907. Pseudonymet Ivar Ring er dokumenteret i samme DBL-opslag og i Ej blot til Lyst (1880). -->
+</person>
