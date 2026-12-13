@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1892" author="krag" status="incomplete" type="poetry">
+<kalliopework id="1892" author="krag" status="complete" type="poetry">
 <workhead>
   <title>Nat</title>
   <subtitle>Digte i Prosa</subtitle>
   <year>1892</year>
   <pictures>
-    <picture type="titlepage" src="1892-p1.jpg" primary="true"><transcription>VILHELM KRAG. / NAT / DIGTE I PROSA. // BERGEN / JOHN GRIEGS FORLAG / 1892.</transcription></picture>
+    <picture type="titlepage" src="1892-p1.jpg" primary="true"><transcription>VILHELM KRAG. / NAT / DIGTE I PROSA // BERGEN / JOHN GRIEGS FORLAG / 1892</transcription></picture>
     <picture type="frontpage" src="1892-p2.jpg">
       Illustreret titelblad til <i>Nat</i>.
       <!-- Kilde og ophav: Det illustrerede titelblad er trykt i <i>Nat</i>, Bergen 1892, og er kontrolleret mod Det Kgl. Biblioteks farveskanning https://www.kb.dk/e-mat/dod/130021575047-color.pdf (lokal PDF-side 6, facsimile 005.jpg). Illustrationen er signeret »… Olsen -92-« nederst til venstre; fornavnet kan ikke læses sikkert af signaturen, og kunstneren er ikke sikkert identificeret ved søgning i tilgængelige kilder. Den nærmere trykteknik, originaltegningens fysiske mål, samling og inventarnummer er ikke dokumenteret; billedets fysiske mål i bogen er heller ikke dokumenteret. Ingen sikre individuelle eksterne identifikatorer er fundet. -->
@@ -22,6 +22,9 @@
     <publisher>John Griegs Forlag</publisher>
     <year>1892</year>
   </source>
+  <proofreadings>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-14T00:34:46+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -35,7 +38,7 @@
   <title>Første nat</title>
   <nofirstline/>
   <source pages="7-15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -89,7 +92,7 @@ Lun er løvets luft, lys er maiens nat, varm er dens ånde, som stryger mit hår
   <title>Anden nat</title>
   <firstline>Der ligger lumre skyer over hele himmelen</firstline>
   <source pages="16-27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -121,7 +124,7 @@ Der ligger lumre skyer over hele himmelen, og det fine mairegn drysser lunkent o
     Da høres pludselig en vild latter, og en forvildet skingrende stemme synger af fuld hals:
 </prose>
 <poetry>
-Jeg går, jeg går mig til bryllupsans,
+Jeg går, jeg går mig til bryllupsdans,
     hei hop, hei hop, hei hille!
 
 <pb n="22" facs="026.jpg"/>Jeg er Rhadamantys med silkesvans,
@@ -172,7 +175,7 @@ Jeg går, jeg går mig til bryllupsans,
   <title>Tredje nat</title>
   <firstline>Jeg går på dækket rastløst frem og tilbage</firstline>
   <source pages="28-45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -251,7 +254,7 @@ la’ den rolle, la’ den rolle si’er jeg.“
   <title>Fjerde nat</title>
   <firstline>Faret vild over flyen . . .</firstline>
   <source pages="46-56"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph>
@@ -330,7 +333,7 @@ Faret vild over flyen . . .
   <title><num>I.</num>Hvor her er uendelig trist</title>
   <firstline>Hvor her er uendelig trist!</firstline>
   <source pages="59-63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -379,7 +382,7 @@ Kalder mig til evig Fryd.
   <title><num>II.</num>Viwie er 11 år og kan synge „Da barnet</title>
   <nofirstline/>
   <source pages="64-66"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -400,7 +403,7 @@ Viwie er 11 år og kan synge „Da barnet sov ind,“ og hun har mørke øine og
   <title><num>III.</num>Jeg brænder to lamper og mange lys på</title>
   <firstline>Jeg brænder to lamper og mange lys på</firstline>
   <source pages="67-69"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -429,7 +432,7 @@ und die Augen schlafen ein.
   <title><num>IV.</num>Der ligger måneskin udover hele fjorden</title>
   <firstline>Der ligger måneskin udover hele fjorden</firstline>
   <source pages="70-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -483,7 +486,7 @@ det skal jeg aldrig, aldrig få.“
   <title><num>V.</num>Lille Viwie! Lille kjære Viwie! Du vil</title>
   <nofirstline/>
   <source pages="76-79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -514,7 +517,7 @@ Lille Viwie! Lille kjære Viwie! Du vil nok sidde hos mig, til jeg skal bort —
   <title>Sidste nat</title>
   <nofirstline/>
   <source pages="80-96"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -560,8 +563,8 @@ Så kommer atter den forfærdelige nat!
     Og i vild jubel sønderriver jeg mine klæder, og strækker mine nøgne arme op i den solvarme luft; jeg kjender blomsterbladenes kildren nedover brystets hud, og jeg græder og ler af glæde.
     Så kommer der en stor svane flyvende gjennem blomsterdrysset, og bladene står i skumhvid sprøit om dens barm, der den skjærer den stille luft.
     Og jeg slår mine arme om dens hals, og høit går det i den blå, skinnende solluft, til alting forgår — himmel, jord . . . og det bare blir sol altsammen . . .
-. . . .
-<pb n="88" facs="092.jpg"/>    Hvad er det, dere vil mig?
+<pb n="88" facs="092.jpg"/>. . . .
+    Hvad er det, dere vil mig?
     Er det vågekonen? . . . Hvorfor skulde De vække mig just nu, — kunde De ikke ha ladet mig sove i fred . . .
     Ja, om så var, at jeg ynkede mig i søvne, så skulde De alligevel ha ladet mig i fred.
     For jeg er så forfærdelig træt og så tung i alle lemmer . . .
