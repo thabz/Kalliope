@@ -1761,7 +1761,8 @@ Ungdom, vi hos dig genfinder.
 </body>
 </text>
 
-<text id="meyerac2026121337">
+<!-- ignore-tests repeated-adjacent-word: omkvædene »vi vi vi« og »oh oh oh« er trykt i kilden (s. 77-78) -->
+<text id="meyerac2026121337" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Skønjonfru</title>
   <firstline>Marie staar og spejder ved Kammervindvet sit</firstline>
