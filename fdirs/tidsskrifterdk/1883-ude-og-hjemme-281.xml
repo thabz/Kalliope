@@ -20,8 +20,10 @@
   </source>
 </workhead>
 <workbody>
-<text id="goldschmidt2026121332" author="goldschmidt" lang="da">
+<text ignore-tests="repeated-adjacent-word,single-circumflex-a-in-text" id="goldschmidt2026121332" author="goldschmidt" lang="da">
 <head>
+  <!-- Trykt »ikke ikke«, kontrolleret mod facsimilet. -->
+  <!-- Trykt »Château«, kontrolleret mod facsimilet. -->
   <title>Fra Arcachon</title>
   <subtitle>Af M. Goldschmidt.</subtitle>
   <dates><published>1883-02-18</published></dates>

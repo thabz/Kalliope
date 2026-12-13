@@ -72,8 +72,9 @@ det gaar tilsidst dog, som det bør.
 </body>
 </text>
 
-<text id="borchsenius2026121334" author="borchsenius" lang="da">
+<text ignore-tests="mixed-aa-circumflex" id="borchsenius2026121334" author="borchsenius" lang="da">
 <head>
+  <!-- Trykt »saâr«, kontrolleret mod facsimilet. -->
   <title>Vintersæden</title>
   <firstline>Landmanden saâr i Mulden den mørke</firstline>
   <dates><published>1883-01-14</published></dates>
@@ -94,8 +95,9 @@ han tror som jeg paa Sol og Vaar.
 </body>
 </text>
 
-<text id="borchsenius2026121332" author="borchsenius" lang="da">
+<text ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text" id="borchsenius2026121332" author="borchsenius" lang="da">
 <head>
+  <!-- Trykt »saâr«, kontrolleret mod facsimilet. -->
   <title>Odelbonden</title>
   <firstline>Paa Bjærgets Aas mit Hus det staar</firstline>
   <!-- Af Erik Gustaf Geijer. -->

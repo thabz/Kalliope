@@ -20,8 +20,9 @@
   </source>
 </workhead>
 <workbody>
-<text id="drachmann2026121331" author="drachmann" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="drachmann2026121331" author="drachmann" lang="da">
 <head>
+  <!-- Trykt »la la«, kontrolleret mod facsimilet. -->
   <title>Nyt Sankt Hansaften Spil</title>
   <subtitle><i>(Brudstykke.)</i></subtitle>
   <firstline>Som jeg har strakt mine Armes Tag</firstline>
@@ -259,8 +260,9 @@ Ormen skal vise dig, Vandrer, din Vej
 </body>
 </text>
 
-<text id="schandorph2026121331" author="schandorph" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="schandorph2026121331" author="schandorph" lang="da">
 <head>
+  <!-- Trykt »det det«, kontrolleret mod facsimilet. -->
   <title>En Oldenborregrosserer</title>
   <subtitle>Fortælling af S. Schandorph.</subtitle>
   <dates><published>1883-07-01</published></dates>
@@ -334,7 +336,7 @@ Føler dit Hjerte hans tryllende Bud?
 II.
     Hvilket Liv i den lyse, disede Nat paa Sognefoged Ole Andersens store Eng med de vidt spredte Æbletræer! Haven løb umærkelig over i Engen. Det var et tyst, vrimlende Liv, klart og dog mystisk belyst af den store, perlemorsagtige Maane, som lo stille overlegen ned til de barbenede Drenge og Tøse, der løb om i det høje, dugvaade Græs. Nogle rystede Træerne af al Kraft og pillede de søvndrukne Oldenborrer op for strax at putte dem i store Sække. Andre tømte en Masse halvdruknede Oldenborrer ned i deres Sække, efter først at have hældt Vandet ud af Kar, Bøtter og Tønder. Rundt mellem Skaren før den lange Lømmel Olaf i den rødstribede Skjorte og Benklæderne stoppede ned i Fedtlædersstøvlerne, bestandig tyssende, naar Drengene eller Tøsene talte for højt eller løb for tungt, og i Nødsfald svippende dem over de tynde, nøgne Lægge med sin vege Pilevaand. Midtpunktet i Billedet var den store Lars Blom siddende paa en fugtig Sten, der tindrede sølvagtig i den duggede Maaneskinsnat. Han havde bag Stenen et Batteri af Halvflasker bajersk Øl, som han selv flittig tog til, og naar Olaf kom ham nær, rakte han ham fedtet smilende en Bajer. Olaf holdt Flasken for Munden og tømte den i et Drag med glimrende Virtuositet. Naar han havde tømt en Flaske, holdt han dens Bund i Vejret og Halsen ned ad, kastede den saa op i Luften og fangede den samtidig med, at han slog en Slags Pirouette. Efter hver Gjentagelse af dette Kunststykke mumlede Lars Blom:
     »Det er dog Satan til Dreng, den Dreng! Aldrig har jeg kjendt saadan en Dreng, som den Dreng.«
-    Hørtes der en Lyd i Nærheden, der kunde give Mistanke om, at en Vogn nærmede sig, svang Olaf sin Pilevåand, og paa Kommando kastede alle de lasede Unger sig plat paa Maven ned i Græsset, indtil Vognen, hvis der virkelig var en saadan i Anmarsch, var kjørt forbi, eller indtil Larmens Bortdøen havde fjærnet al Frygt.
+    Hørtes der en Lyd i Nærheden, der kunde give Mistanke om, at en Vogn nærmede sig, svang Olaf sin Pilevaand, og paa Kommando kastede alle de lasede Unger sig plat paa Maven ned i Græsset, indtil Vognen, hvis der virkelig var en saadan i Anmarsch, var kjørt forbi, eller indtil Larmens Bortdøen havde fjærnet al Frygt.
     Det knipsede og krattede rundt omkring af nedfaldende Oldenborrer og af deres endnu ulykkeligere Kolleger, der efter at have været i Bad bleve puttede i Sækken i en Tilstand mellem Liv og Død.
     Lange, hvide, vandrette Striber tændtes i Horizonten. Olaf skubbede Lars Blom blidt bort fra Stenen. Den Gamle gjorde nogen Modstand, han grinede og satte en Halvflaske for Halsen. Olaf svang sin Tryllestav og vinkede Skaren hen til sig. Alle Ungerne kom trippende, Pigerne med pjaltede Skjørter sluskende om Benene, Drengene med Buxer smøgede op over Knæene. Hver Arbejder fik to Øre kontant udbetalt af Olafs fedtede Skindpung, hvis Læderløbebaand flagrede ud i Luften.
     Saa bares Sækkene ud af Enghaven, og det var en vældig Masse Sække. De læssedes paa Lars Bloms Vogn, der holdt et Stykke op ad Markvejen med halmombundne Hjul. Olaf svang sig op paa Sædebrættet; en Dreng og en Pige krøb op ad Baghjulene. Lars Blom begyndte at bande dem, men Ole tyssede og sagde:
@@ -446,7 +448,7 @@ III.
     Morten, der havde staaet midt paa Gulvet og drejet Hatten, hængte den forsigtig op paa et Søm ved Døren og tog derpaa i Stilhed Plads paa Langbænken med Ryggen mod Vinduerne, men saadan at han kunde grine over til Grethe ved den anden Væg. Den gamle Fader for op af sine Tanker og puslede sig ligesom helt ør hen til Bordenden, hvor han satte sig; og Moderen gik fra og til Ovnen, hvor Kjedlen var kommen i Kog, og lavede Kaffe.
 <pb n="487" facs="506.jpg"/>    Men det var, som om Ingen ret kunde faa Munden op, og der gik lang Tid hen i Stilhed.
     Endelig strøg Moderen Bagen af Haanden over Panden og fik sagt, at det var varmt; Morten svarede, at det var det, og Faderen gjentog mekanisk det Samme, idet hans Øjne bestandig søgte urolig hen til Krogen.
-    Derpaa sagde hun, at der var vel intet Nyt i Byen, og efter en lille Stund fik Morten Øjnene hjem igjen fra Grethe og svarede, at det var der ikke. Men saa vendte hun sig bråt om ved Ovnen, hvor hun stod, og spurgte om Høsten, og der mente Morten strax, at om dette Vejr holdt sig blot i fjorten Dage, vilde man have indhøstet i alle Fald paa de lettere Jorde. Til dette blev svaret, at kom der Regn, kunde det kanske dog blive galt nok med Rugen; den kunde jo næppe bære sig, saa svær som den var; — men nu fortalte Morten, hvad han havde læst i en Avis, at saadan en lille Bløde før Høst netop var god til at fæstne Kjærnen, og derom talte man nu i nogen Tid frem og tilbage. Tilsidst sagde Konen, at havde Vorherre givet god Høst, sørgede han vel ogsaa for at faa den godt hjem, — og fra dette blev Samtalen efterhaanden saa livlig fra begge Sider, at selv den gamle Fader krøb frem med sin lille, skrøbelige Stemme.
+    Derpaa sagde hun, at der var vel intet Nyt i Byen, og efter en lille Stund fik Morten Øjnene hjem igjen fra Grethe og svarede, at det var der ikke. Men saa vendte hun sig brat om ved Ovnen, hvor hun stod, og spurgte om Høsten, og der mente Morten strax, at om dette Vejr holdt sig blot i fjorten Dage, vilde man have indhøstet i alle Fald paa de lettere Jorde. Til dette blev svaret, at kom der Regn, kunde det kanske dog blive galt nok med Rugen; den kunde jo næppe bære sig, saa svær som den var; — men nu fortalte Morten, hvad han havde læst i en Avis, at saadan en lille Bløde før Høst netop var god til at fæstne Kjærnen, og derom talte man nu i nogen Tid frem og tilbage. Tilsidst sagde Konen, at havde Vorherre givet god Høst, sørgede han vel ogsaa for at faa den godt hjem, — og fra dette blev Samtalen efterhaanden saa livlig fra begge Sider, at selv den gamle Fader krøb frem med sin lille, skrøbelige Stemme.
     Han kunde nemlig huske et Aar fra sin Barndom, da Rugen ikke blev højere end som godt op over Træskoene, og med mange Ord fortalte han om sin Mo’r, der stod ude i Døren og græd, da hun saa’ Pigerne rive den sammen paa Marken som Slo, uden at nege den. Morten har hørt noget om det Samme før, og dermed var man snart inde paa Merglingen. Men paa dette Tidspunkt trak Konen sig ud af det for at tragte Kaffe ved Ovnen, mens Mændene flyttede sammen og blev helt ivrige.
     Men under dette var Grethe ubemærket smuttet ud i Køkkenet; og da Moderen lidt efter kom derud for at hente Kopper, sprang hun op fra Tørvekassen, hvor hun havde siddet og grædt.
     »Mor!«

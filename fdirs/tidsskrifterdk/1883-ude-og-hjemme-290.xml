@@ -123,8 +123,9 @@ Alles Velfærd tro jeg tjener
 </body>
 </text>
 
-<text id="anonym1800dk2026121346" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121346" author="anonym1800dk" lang="da">
 <head>
+  <!-- Trykt »og og«, kontrolleret mod facsimilet. -->
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <dates><published>1883-04-22</published></dates>

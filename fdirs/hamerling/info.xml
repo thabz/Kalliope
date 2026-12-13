@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hamerling" country="un" nationality="at" lang="de" type="poet">
+  <name>
+    <firstname>Robert</firstname>
+    <lastname>Hamerling</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q79088 -->
+  <period>
+    <born>
+      <date>1830-03-24</date>
+      <place>Kirchberg am Walde</place>
+    </born>
+    <dead>
+      <date>1889-07-13</date>
+      <place>Graz</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q79088</wikidata>
+    <wikipedia-da>Robert Hamerling</wikipedia-da>
+    <wikipedia-en>Robert Hamerling</wikipedia-en>
+    <wikipedia-fr>Robert Hamerling</wikipedia-fr>
+    <wikipedia-de>Robert Hamerling</wikipedia-de>
+    <viaf>64801949</viaf>
+    <gnd>118701223</gnd>
+  </identifiers>
+</person>

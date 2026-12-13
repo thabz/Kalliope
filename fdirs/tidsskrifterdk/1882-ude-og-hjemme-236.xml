@@ -424,8 +424,9 @@ til mig des fastere binde.
 </text>
 
 <!-- Trykkets tre a’er er kontrolleret mod facsimilet: paaagtet -->
-<text ignore-tests="smaa" id="anonym1800dk2026121308" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word,smaa" id="anonym1800dk2026121308" author="anonym1800dk" lang="da">
 <head>
+  <!-- Trykt »til til«, kontrolleret mod facsimilet. -->
   <title>Casa Polidoro</title>
   <subtitle>Novelle af F. W. Scholander. (Fortsat.)</subtitle>
   <dates><published>1882-04-09</published></dates>

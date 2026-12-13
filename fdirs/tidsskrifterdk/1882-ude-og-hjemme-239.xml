@@ -48,8 +48,9 @@ og som jeg vidste nok, jeg maatte møde.
 </body>
 </text>
 
-<text id="anonym1800dk2026121162" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121162" author="anonym1800dk" lang="da">
 <head>
+  <!-- Trykt »jeg jeg«, kontrolleret mod facsimilet. -->
   <title>Fader Braison</title>
   <subtitle>Af Ernest d’Hervilly. Ved H. W.</subtitle>
   <dates><published>1882-04-30</published></dates>
