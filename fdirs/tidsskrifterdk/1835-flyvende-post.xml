@@ -17,12 +17,12 @@
   <pagebreaks order="text"/>
   <errata in="1835" status="reviewed" pages="[100]" facsimile-pages="100"/>
   <notes>
-    <note editorial="true">Årgangen omfatter Interimsblad nr. 35–66, 3. januar–15. december 1835. Her er medtaget versbidrag og verscitater fra prosaen. <a href="https://runeberg.org/kfp/1834-37/0141.html">↬</a></note>
+    <note editorial="true">Årgangen omfatter Interimsblad nr. 35–66, 3. januar–15. december 1835. Her er medtaget versbidrag. <a href="https://runeberg.org/kfp/1834-37/0141.html">↬</a></note>
   </notes>
 </workhead>
 <workbody>
-<!-- A. J. Gløerfelt, jf. indholdsfortegnelsen og signaturen på 0148. Identiteten er uafklaret. -->
-<text id="anonym1800dk20261213147" author="anonym1800dk">
+<!-- Signaturen A. J. Gløerfelt på 0148 er identificeret ved Erslews henvisning til nr. 36 under Anton Isaac Gløerfeldt, https://runeberg.org/almiforf/1/0505.html -->
+<text id="gloerfeldt2026121301" author="gloerfeldt" aliases="anonym1800dk20261213147">
 <head>
   <title>Sangerens Afmagt</title>
   <firstline>O! mægted jeg med Vellyd dog at synge</firstline>
@@ -366,28 +366,6 @@ Om end paa Straalen ei Guldæbler svæve!
 </body>
 </text>
 
-<!-- Citeret i Johan Gordon, 6te Capitel. Göthes Digte nævnes på 0174. -->
-<text id="goethe20261213175" author="goethe" lang="de">
-<head>
-  <firstline>Schon ist mir das Thal gefunden</firstline>
-  <dates><published>1835-03-19</published></dates>
-  <source in="1835" issue="43" facsimile-pages="35" facsimile-sequence="35"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Schon ist mir das Thal gefunden,
-Wo wir einst zusammen gehn,
-Und den Strom in Abendstunden
-Sanft hinunter gleiten sehn.
-Diese Buchen auf den Wiesen,
-Diese Pappeln auf den Hain;
-Ach! und hinter allen diesen
-Wird doch auch ein Hüttchen seyn.“
-</poetry>
-</body>
-</text>
-
 <text id="hansenfj20261213175" author="hansenfj">
 <head>
   <title>Tonerne</title>
@@ -635,47 +613,6 @@ Drik for vor Stat!
 Vort Selskabs Ligevægt florere!
 
 <nonum><right><b>Henrik Hertz.</b></right></nonum>
-</poetry>
-</body>
-</text>
-
-<!-- Første fodnote. Jf. https://www.kb.dk/e-mat/dod/130017403134-color.pdf#page=12 -->
-<text id="bredalnk20261213227" author="bredalnk">
-<head>
-  <title>[Af Thronfølgen i Sidon]</title>
-  <indextitle>Af Thronfølgen i Sidon</indextitle>
-  <firstline>Dagens Forbud er nu oppe</firstline>
-  <dates><published>1835-06-13</published></dates>
-  <source in="1835" issue="56" facsimile-pages="87" facsimile-sequence="87"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Dagens Forbud er nu oppe,
-Morgenrøden spiller alt
-I hiin frugtbar Dug, som faldt
-Paa forgyldte Bjergetoppe.
-</poetry>
-</body>
-</text>
-
-<!-- Anden fodnote, citeret efter Senecas Breve. -->
-<text id="maecenas20261213227" author="maecenas" lang="la">
-<head>
-  <firstline>Debilem facito manu</firstline>
-  <dates><published>1835-06-13</published></dates>
-  <source in="1835" issue="56" facsimile-pages="87" facsimile-sequence="87"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Debilem facito manu,
-Debilem pede, coxa,
-Tuber adstrue gibberum,
-Lubricos quate dentes.
-Vita dum superest, bene est.
-Hanc mihi, vel acuta
-Si sedeam cruce, sustine.
 </poetry>
 </body>
 </text>
@@ -1054,8 +991,11 @@ Skal dæmpe al vor Harm.
   <subtitle>(Ovids Forvandl., I, 452-567.)</subtitle>
   <firstline>Apollos Hjerte, forhen aldrig saaret</firstline>
   <dates><published>1835-11-19</published></dates>
+  <notes>
+    <!-- Vers 452–567 svarer til visningens linjer 452–566, da Magnus-teksten udelader et vers mellem 545 og 550. -->
+    <note editorial="true">Oversættelse af vers 452–567 i Ovids <i>Metamorphoses</i>, <xref type="translation" poem="ovid2026083001,452-566"/>.</note>
+  </notes>
   <source in="1835" issue="63" facsimile-pages="113-115" facsimile-sequence="113 114 115"/>
-  <keywords>ovid</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

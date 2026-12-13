@@ -20,7 +20,7 @@
   <errata in="1836" status="reviewed" pages="[80]" facsimile-pages="80"/>
   <errata in="1836" status="reviewed" pages="[136]" facsimile-pages="136"/>
   <notes>
-    <note editorial="true">Årgangen omfatter Interimsblad nr. 67–102, 14. januar–28. december 1836. Her er medtaget versbidrag og verscitater fra prosaen. <a href="https://runeberg.org/kfp/1834-37/0269.html">↬</a></note>
+    <note editorial="true">Årgangen omfatter Interimsblad nr. 67–102, 14. januar–28. december 1836. Her er medtaget versbidrag. <a href="https://runeberg.org/kfp/1834-37/0269.html">↬</a></note>
   </notes>
 </workhead>
 <workbody>
@@ -127,23 +127,6 @@ Gyldne Skjold han henter fra sit Telt.
 </body>
 </text>
 
-<!-- Motto til Kjøbenhavnspostens Morgenbetragtninger. Audlams Hule, jf. https://www.kb.dk/e-mat/dod/115208057483-bw.pdf#page=19 -->
-<text id="oehlenschlaeger20261213305" author="oehlenschlaeger">
-<head>
-  <firstline>Hjem gik den tappre Peter</firstline>
-  <dates><published>1836-02-18</published></dates>
-  <source in="1836" issue="76" facsimile-pages="37" facsimile-sequence="37"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Hjem gik den tappre Peter
-Med Bollen paa sin Bag;
-Der stødtes i Trompeter o. s. v.
-</poetry>
-</body>
-</text>
-
 <text id="heibergjl20261213327" author="heibergjl" variant="heibergjl20261018161">
 <head>
   <title>Prolog</title>
@@ -238,25 +221,6 @@ Er glad ved, at, som her jeg staaer,
 Er ikke mindste Spor af Skygge.
 
 <nonum><right><b>J. L. Heiberg.</b></right></nonum>
-</poetry>
-</body>
-</text>
-
-<!-- Frit efter Figaros Givtermaal, jf. https://tekster.kb.dk/text/sks-fp-kom-root SKS K14 19,2. Motto til Om Fædrelandets Polemik. -->
-<text id="bruunnt20261213329" author="bruunnt">
-<head>
-  <firstline>Bliv, min Hr. Greve, jeg Dem skal lære</firstline>
-  <dates><published>1836-03-12</published></dates>
-  <source in="1836" issue="82" facsimile-pages="61" facsimile-sequence="61"/>
-  <keywords>daponte</keywords>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Bliv, min Hr. Greve, jeg Dem skal lære,
-At jeg, skjøndt fattig, agter min Ære;
-Ei Deres Pibe lystre jeg vil,
-Nei De skal dandse efter mit Spil.
 </poetry>
 </body>
 </text>
@@ -464,153 +428,6 @@ Alt seiler han paa Lethes Bølger
 I Charons Baad, saa bleg og stum;
 Men Krandsen ham paa Veien følger,
 Den grønnes i Elysium.
-</poetry>
-</body>
-</text>
-
-<!-- Motto til redaktørens I Anledning af „Dagen“ Nr. 71. Omskrivning af Æneiden I, 11. -->
-<text id="heibergjl20261213341" author="heibergjl" lang="la">
-<head>
-  <firstline>Tantaene animis terrestribus irae?</firstline>
-  <dates><published>1836-03-30</published></dates>
-  <source in="1836" issue="85" facsimile-pages="73" facsimile-sequence="73"/>
-  <keywords>vergil</keywords>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Tantaene animis <i>terrestribus</i> irae?
-</poetry>
-</body>
-</text>
-
-<!-- Kjøge Huuskors, jf. https://tekster.kb.dk/text/sks-ol-kom-root SKS K14 29,2. Motto til S. Kierkegaards Til Hr. Orla Lehmann. -->
-<text id="heibergjl20261213349" author="heibergjl">
-<head>
-  <firstline>Ganske ret! vil De see, jeg har tænkt paa Dem</firstline>
-  <dates><published>1836-04-10</published></dates>
-  <source in="1836" issue="87" facsimile-pages="81" facsimile-sequence="81"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Ganske ret! vil De see, jeg har tænkt paa Dem,
-Jeg har her Medicin, som er excellent.
-</poetry>
-</body>
-</text>
-
-<!-- Citat i Af et nyt Brev fra Provindserne IV, jf. ingemann2026111578. -->
-<text id="ingemann20261213361" author="ingemann">
-<head>
-  <firstline>glædes ved Poesien</firstline>
-  <dates><published>1836-04-18</published></dates>
-  <source in="1836" issue="90" facsimile-pages="93" facsimile-sequence="93"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-— — — — — glædes ved Poesien,
-men maae nøies med hvad Feil der er i’en!
-</poetry>
-</body>
-</text>
-
-<!-- Citat i Sandfærdig Beretning, jf. baggesen2001102102. -->
-<text id="baggesen20261213365" author="baggesen">
-<head>
-  <firstline>Naturam furca pellas ex</firstline>
-  <dates><published>1836-04-20</published></dates>
-  <source in="1836" issue="91" facsimile-pages="97" facsimile-sequence="97"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„<span lang="la">Naturam furca pellas ex</span>,
-„Hun kommer dog igjen den Hex.“
-</poetry>
-</body>
-</text>
-
-<!-- Citat i Af et nyt Brev fra Provindserne, jf. staffeldt2001050102. -->
-<text id="staffeldt20261213378" author="staffeldt">
-<head>
-  <firstline>Vil du kun af Tidens Frugter nyde?</firstline>
-  <dates><published>1836-04-27</published></dates>
-  <source in="1836" issue="94" facsimile-pages="110" facsimile-sequence="110"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Vil du kun af Tidens Frugter nyde?
-Fred med dig, dog sluk din Fakkel ud!
-Een skal trælle og en anden skabe,
-Alle skal vi til Naturen tabe.“
-</poetry>
-</body>
-</text>
-
-<!-- Citat fra Anders-Skov, jf. oehlen1999062706. -->
-<text id="oehlenschlaeger20261213383" author="oehlenschlaeger">
-<head>
-  <firstline>Kjøbstedsfolket, plat og sløvet</firstline>
-  <dates><published>1836-04-30</published></dates>
-  <source in="1836" issue="95" facsimile-pages="115" facsimile-sequence="115"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Kjøbstedsfolket, plat og sløvet,
-Fromhed, Kraft og Troe berøvet,
-Sølvets Slaver, slængt i Støvet“,
-</poetry>
-</body>
-</text>
-
-<!-- Sandib i Fiskeren, jf. https://www.kb.dk/e-mat/dod/115208057365-bw.pdf#page=228 -->
-<text id="oehlenschlaeger20261213391" author="oehlenschlaeger">
-<head>
-  <firstline>sov endnu en Middagssøvn trehundred Aar</firstline>
-  <dates><published>1836-05-17</published></dates>
-  <source in="1836" issue="97" facsimile-pages="123" facsimile-sequence="123"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-  — „sov endnu en Middagssøvn trehundred Aar,
-„Til atter du en Taabe finder, Fnysende!
-„Som lader dig af Fælden smutte.“
-</poetry>
-</body>
-</text>
-
-<!-- Adskilte citater i Af et nyt Brev fra Provindserne XI. -->
-<text id="schiller20261213395" author="schiller" lang="de">
-<head>
-  <title>[Af Wilhelm Tell]</title>
-  <indextitle>Af Wilhelm Tell</indextitle>
-  <firstline>Sprecht nicht von Rache. Nicht Gescheh’nes rächen</firstline>
-  <dates><published>1836-05-21</published></dates>
-  <source in="1836" issue="98" facsimile-pages="127" facsimile-sequence="127"/>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-„Sprecht nicht von Rache. Nicht Gescheh’nes rächen,
-„Gedrohtem Uebel wollen wir begegnen.“
-
-„Wir stiften keinen neuen Bund; es ist
-„Ein uralt Bündniß nur von Väter Zeit,
-„Das wir erneuern! Wisset, Eidgenossen!
-„Ob uns der See, ob uns die Berge scheiden,
-„Und jedes Volk sich für sich selbst regiert,
-„So sind wir Eines Stammes doch und Bluts,
-„Wir sind Ein Volk, und einig woll’n wir handeln.“
-
-„Auf Tod und Leben!“
-
-„So wollen wir drey Länder auch, zu Schutz
-„Und Trutz, zusammen stehn auf Tod und Leben!“
 </poetry>
 </body>
 </text>
