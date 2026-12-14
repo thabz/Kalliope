@@ -63,9 +63,10 @@
 <head>
   <title>Themistokles</title>
   <subtitle>Frit efter Metastas</subtitle>
+  <linktitle>Themistokles, Første Act</linktitle>
   <firstline>Hvad er din Agt</firstline>
   <notes>
-    <note editorial="true">Se også <xref poem="hedegaardjc2026121302"/>.</note>
+    <note editorial="true">Se også Hedegaards <xref poem="hedegaardjc2026121302"/>.</note>
   </notes>
   <source in="bd87" pages="73-101" facsimile-pages="81-109"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1033,10 +1034,10 @@ Forvovenhed og Lykke Haand i Haand.
 <head>
   <title>Det menneskelige Liv</title>
   <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Anden Sang</linktitle>
   <firstline>Alt Timeligt forandrer sig</firstline>
   <notes>
-    <note editorial="true">Se også <xref poem="martini2026121303"/>.</note>
-    <note editorial="true">Se også <xref poem="martini2026121301"/>.</note>
+    <note editorial="true">Se også <xref poem="martini2026121301"/> og <xref poem="martini2026121303"/>.</note>
   </notes>
   <source in="bd87" pages="141-156" facsimile-pages="149-164"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1783,6 +1784,9 @@ Kommer, o kommer, Veninder! og skuer!
     <line>Tilskrift til den Ædle fra det Fierne.</line>
   </subtitle>
   <firstline>Almindelig hver roser gierne det</firstline>
+  <notes>
+    <note editorial="true">Fodnote 1 citerer Laurence Sternes <i>A Sentimental Journey through France and Italy</i>, »In the Street. Calais« <a href="https://www.gutenberg.org/cache/epub/804/pg804-images.html#:~:text=I%20pity%20the%20man">↬</a>.<br/>Fodnote 2 citerer første bog af Wielands <a poem="wieland2001102407">Musarion</a> i Claus Fastings oversættelse <a href="https://urn.nb.no/URN:NBN:no-nb_digibok_2018031928003">↬</a>.<br/>De engelske vers i fodnote 3 står uden forfatternavn i <i>Ny Minerva</i>, 1807, bd. 88, s. 91 <a href="https://books.google.com/books?id=Goc3AAAAMAAJ&amp;pg=PA91">↬</a>.<br/>Fodnote 4 citerer Oehlenschlægers <xref poem="oehlen1999062834"/>, en oversættelse af Petrarcas <xref poem="petrarca2018051201"/>.<br/>Fodnote 5 citerer Vergils <xref poem="vergil2026121401"/>, vers 225–226, 262 og 214–218.<br/>Fodnote 6 citerer Ælians <i>Varia historia</i> I, 17 <a href="https://penelope.uchicago.edu/aelian/varhist1.html#chap17">↬</a>, Plinius den Ældres <i>Naturalis historia</i> XXXIV, 83 <a href="https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/34*.html#83">↬</a> og Martials <xref poem="martial2026121401"/>, vers 9–10.</note>
+  </notes>
   <source in="bd88" pages="77-97" facsimile-pages="85-105"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1978,7 +1982,7 @@ Han raabte i sit Øde: var det Alt?
 
   Har Fader Wieland Ret, da levede
 Helt Alexander meer for Pøblen i Athen, <footnote><poetry>
-Var Philips Søn er Helt, som har unddraget sig
+Var Philips Søn en Helt, som har unddraget sig
     Den Vellyst, hvori Ninyer
 Saa uberømte smelted’ hen?
 Fra Seiervindinger til Seiervindinger,
@@ -1987,8 +1991,7 @@ Hans dræbende Triumph ei hviler, før den faaer
 Nedtraad den halve Jord i Blod — spørg ham, hvorfor?
     At Pøblen i Athen,
 Skal under fulde Glas fortælle det igien.
-<nonum><right>Musarion, Fastings Oversættelse.</right></nonum>
-</poetry></footnote>
+</poetry><right>Musarion, Fastings Oversættelse.</right></footnote>
 End for sig selv. Og Ingen saae det bedre,
 End Tøndeboeren fra Sinope.
 Dog vi, der hverken Verden eller Tønde
@@ -2196,8 +2199,7 @@ Det Blik, det søde Smil, den hulde Stemme,
     Jeg var i Himlen, ei paa Jorderige.
     Fra den Tid disse Steder
     Mit elskovsfulde Hierte ene glæder.
-<nonum><right>Petrarcas XIV Canzone, efter Oehlenschlæger.</right></nonum>
-</poetry></footnote> skiønne Lokker faldt, og som
+</poetry><right>Petrarcas XIV Canzone, efter Oehlenschlæger.</right></footnote> skiønne Lokker faldt, og som
 <pb n="93" facs="100.jpg"/>Petrarc end skiønnere besang, bestrøer
 Den blide Venlighed os Livets Stier
 Med de Fortryllelser, som Tasso i
@@ -2223,8 +2225,7 @@ Ei er et fælre Uhyre til, og ei har en værre
 Plage og Gudernes Vrede sig hævet af stygiske Bølger.
 <pb n="94" facs="101.jpg"/>Pigeansigter have de Fugle, og græsseligt Bugløb,
 Krogede Hænder, og stedse af Hunger blegnende Ansigt.
-<nonum><right><i>Virg. Æneid. Libr. 3.</i></right></nonum>
-</poetry></footnote>, som Virgil har malet
+</poetry><right><i>Virg. Æneid. Libr. 3.</i></right></footnote>, som Virgil har malet
 <pb n="94" facs="101.jpg"/>Saa træffende, saa ere og dens Luner.
 Meer vederstyggeligt er intet Udyr,
 Ei nogen Guders Vrede, nogen Pest
@@ -2268,16 +2269,15 @@ Det Ubetydelige at vurdere
 Til sande Værd, som at vurdere Smaating.
 Man legende kan giøre meget Godt,
 Dog blive ingentid det Gode Leg,
-Og stilles Tant ei nogentid til Alvor! <footnote>See her, hvilke den milesiske Myrmecides’s og den lacedæmonske Callicrates Arbeider vare, Arbeider, der beundredes saameget, og der ikke ere at beundre uden for deres Lidenhed. De have giort
-<pb n="96" facs="103.jpg"/>Vogne til fire Heste, som en Flue kunde skiule; de have med Guldbogstaver skrevet et elegisk Distichon paa et Sesamkorn. I mine Tanker vil fornuftige Folk hverken rose den Ene eller den Anden, thi hvad har de giort Andet, end spildt møisommelig deres Tid paa unyttige Ting. <footnote>Martial udtrykker saaledes samme Tanke:
+Og stilles Tant ei nogentid til Alvor!<footnote>See her, hvilke den milesiske Myrmecides’s og den lacedæmonske Callicrates Arbeider vare, Arbeider, der beundredes saameget, og der ikke ere at beundre uden for deres Lidenhed. De have giort <pb n="96" facs="103.jpg"/>Vogne til fire Heste, som en Flue kunde skiule; de have med Guldbogstaver skrevet et elegisk Distichon paa et Sesamkorn. I mine Tanker vil fornuftige Folk hverken rose den Ene eller den Anden, thi hvad har de giort Andet, end spildt møisommelig deres Tid paa unyttige Ting. *)
+<right><i>Ælian. var. hist.</i></right>
+
+Plinius fortæller noget ligesaa forunderligt om Theodor fra Samos. Theodor havde giort sin egen fuldkommen lignende Billedstøtte af Malm med en Fiil i høire Haand, og i venstre en Vogn med fire Heste, saa liden, at en Flue af Malm, som var af samme Billedhugger, dækkede baade Kudsken og Vognen. <i>Plin.</i> XXXIV Bog. 8 Cap.<br/>
+*) Martial udtrykker saaledes samme Tanke:
 <poetry>
 Det er en Skam, at have møisomt Fjas
 Og daarligt Arbeid spildt paa Narrestreger.
-<nonum><right>Forf. Anm.</right></nonum>
-</poetry></footnote>
-<right><i>Ælian. var. hist.</i></right>
-
-Plinius fortæller noget ligesaa forunderligt om Theodor fra Samos. Theodor havde giort sin egen fuldkommen lignende Billedstøtte af Malm med en Fiil i høire Haand, og i venstre en Vogn med fire Heste, saa liden, at en Flue af Malm, som var af samme Billedhugger, dækkede baade Kudsken og Vognen. <i>Plin.</i> XXXIV Bog. 8 Cap.</footnote>
+</poetry><right>Forf. Anm.</right></footnote>
 <pb n="96" facs="103.jpg"/>Smaahedens Legeværk er mangengang
 Maal for Bestræbelsen at synes stor.
 
@@ -2326,9 +2326,10 @@ K. R.<right>A. Hennings.</right>
 <head>
   <title>Themistokles</title>
   <subtitle>Anden Act.</subtitle>
+  <linktitle>Themistokles, Anden Act</linktitle>
   <firstline>Du seer dig nu da i en anden Tilstand</firstline>
   <notes>
-    <note editorial="true">Se også <xref poem="hedegaardjc2026121301"/>.</note>
+    <note editorial="true">Se også Hedegaards <xref poem="hedegaardjc2026121301"/>.</note>
   </notes>
   <source in="bd88" pages="188-217" facsimile-pages="196-225"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3297,7 +3298,7 @@ Og Hiertet skiælver! —
   <title>Bruden fra Messina</title>
   <firstline>Ærbødig jeg hilser</firstline>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af uddrag af tredje og fjerde scene i første akt af Friedrich Schillers <i>Die Braut von Messina</i>. <a href="https://www.gutenberg.org/cache/epub/6496/pg6496-images.html">↬</a></note>
+    <note editorial="true">Oversættelse af uddrag af tredje og fjerde scene i første akt af Schillers <xref type="translation" poem="schiller2026121402"/>.</note>
   </notes>
   <source in="bd88" pages="234-248" facsimile-pages="242-256"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3710,6 +3711,7 @@ Jeg vil ikke dennesinde bebyrde Publikum med mere, og blot med Hensyn paa Overs�
 <head>
   <title>Det menneskelige Liv</title>
   <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Tredie Sang</linktitle>
   <firstline>Paa lette Vinger Tiden iler</firstline>
   <notes>
     <note editorial="true">Se også <xref poem="martini2026121302"/>.</note>

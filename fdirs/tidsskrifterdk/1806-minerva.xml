@@ -80,8 +80,7 @@
   <subtitle>Gallus.</subtitle>
   <firstline>Denne min sidste Hyrdesang styrke du, Arethusa</firstline>
   <notes>
-    <note editorial="true">Oversættelsen er signeret »J. Johan Ranzau. Studiosus Theologiæ.« <a href="https://books.google.com/books?id=_YQ3AAAAMAAJ&amp;pg=PA56">↬</a></note>
-    <note editorial="true" type="translation-source">Oversættelse af Vergils tiende ekloge. <a href="https://runeberg.org/almiforf/2/0635.html">↬</a></note>
+    <note editorial="true">Oversættelse af Vergils <xref type="translation" poem="vergil2026121403"/>.</note>
   </notes>
   <source in="bd83" pages="51-56" facsimile-pages="59-64"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -916,7 +915,7 @@ Da den Maade, hvorpaa jeg har behandlet denne navnkundige Fortælling, og de For
   <subtitle>i August 1806.</subtitle>
   <firstline>Guddom, Publicitas! dig, det nye Olds Adrastea</firstline>
   <notes>
-    <note editorial="true" type="translation-source">Efter Gerhard Anton von Halem. Christoph Meyer, note 26. <a href="https://journals.ub.uni-heidelberg.de/index.php/vuf/article/download/18048/11855">↬</a></note>
+    <note editorial="true">Gendigtning af Gerhard Anton von Halems <xref type="translation" poem="halem2026121401"/>.</note>
   </notes>
   <source in="bd85" pages="196-199" facsimile-pages="204-207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1468,6 +1467,7 @@ R. R.
 <head>
   <title>Det menneskelige Liv</title>
   <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Første Sang</linktitle>
   <firstline>Hvorfra, hvorfor, hvortil er jeg</firstline>
   <notes>
     <note editorial="true">Se også <xref poem="martini2026121302"/>.</note>
@@ -2132,7 +2132,7 @@ See! du er lille, som den, og dog du dybere saarer.
   <subtitle>Frit efter Meleager.<footnote>Brunks Analecter. 112 Epigr.</footnote></subtitle>
   <firstline>Sødeste Grylle! som ofte bortsang mine nagende Sorger</firstline>
   <notes>
-    <note editorial="true" unknown-original-by="meleagros"/>
+    <note editorial="true">Fri gendigtning af Meleagros’ <xref type="translation" poem="meleagros2026121401"/>.</note>
   </notes>
   <source in="bd86" pages="209-210" facsimile-pages="217-218"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2154,13 +2154,16 @@ Frugt af det blomstrende Træ; Vaaren skal herske om dig.
 </body>
 </text>
 
-</content></section>
+</content>
+</section>
 
 </content>
 </section>
 
 <section level="1">
-<head><title>December 1806</title></head>
+<head>
+  <title>December 1806</title>
+</head>
 <content>
 <text id="meisling2026121306" author="meisling">
 <head>
