@@ -532,6 +532,18 @@ repository explicitly requires a particular generated asset.
 
 ### Fraktur-OCR profile
 
+Classify the typeface from the facsimile before choosing this profile. The
+Fraktur profile applies only when the source is actually printed in Fraktur
+(blackletter). Many later books — for example early-20th-century Gyldendal
+editions — are set in Antiqua (roman serif); for Antiqua sources do not run
+the Fraktur profile. On Antiqua its rules produce systematic false positives
+(for example suspicious-internal-space hits on ordinary word boundaries after
+accented letters, and long-s readings for ordinary `f`/`s` letterforms),
+burying the meaningful general candidates in noise. For Antiqua, use only the
+ordinary checks (symbols, digits inside words, duplicated lines, punctuation
+without spacing, implausible singletons) plus the geometry and visual passes,
+and record in the handoff that the Fraktur profile was not applicable.
+
 For historical Danish Fraktur, run the side-aware OCR candidate audit in
 addition to the ordinary checks:
 
@@ -639,7 +651,9 @@ fails to preserve a word. The inventory is the facsimile-backed semantic
 contract; generating it from the same bad XML and accepting it without visual
 review is not an audit.
 
-Run the side-aware historical OCR profile as a separate candidate pass:
+Run the side-aware historical OCR profile as a separate candidate pass
+(Fraktur sources only; see the typeface classification under
+"Fraktur-OCR profile" above):
 
 ```shell
 node .agents/skills/pdf-to-kalliope/scripts/audit-ocr-candidates.js \
@@ -1987,8 +2001,9 @@ For a complete import, all applicable items below must be true:
 - [ ] OCR candidate checks were reviewed.
 - [ ] OCR, page, stanza, indentation and typography candidate totals equal
       their reviewed totals, and the reviewer differs from the producer.
-- [ ] The semantic page audit and side-aware historical OCR profile were run on
-      the final XML.
+- [ ] The semantic page audit and, for Fraktur sources, the side-aware
+      historical OCR profile were run on the final XML. For Antiqua sources
+      the Fraktur profile was not applicable and is recorded as such.
 - [ ] The whole-work wrapper analyzed every poetry block and all candidates
       were dispositioned.
 - [ ] A frozen review checkpoint was created and still verifies unchanged.
