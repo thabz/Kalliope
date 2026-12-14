@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880-ej-blot-til-lyst" author="antologierdk" status="incomplete" type="anthology">
+<kalliopework id="1880-ej-blot-til-lyst" author="antologierdk" status="complete" type="anthology">
 <workhead>
   <title>Ej blot til Lyst</title>
   <subtitle>Fortællinger og Vers for Børn</subtitle>
@@ -9,6 +9,9 @@
   </notes>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-14T01:05:30+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1880-ej-blot-til-lyst-p1.jpg"><transcription>Ej blot til Lyst. // Fortællinger og Vers for Børn. // Kjøbenhavn. / Gyldendalske Boghandels Forlag (F. Hegel &amp; Søn). / Thieles Bogtrykkeri. / 1880.</transcription></picture>
   </pictures>
@@ -30,13 +33,14 @@
 <head>
   <title>Til Forældrene</title>
   <source facsimile-pages="6-7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-    I denne Tid, da Realisme contra Idealisme spiller saa stor en Rolle, turde det maaske være paa Tiden at tale om en lille Reaktion i Barneliteraturen, hvor Fantasien — som er saa elastisk hos Barnet — har et alt for udstrakt Rige at bevæge sig i; en Smule mere Realisme der turde maaske være paa sin Plads, da det spændende, som følger med det overnaturlige, ikke altid er sund Føde for de unge Sjæle, men virker hæmmende paa Tankens naturlige Udvikling, gjør nervøse Børn mørkerædde og ophidser deres Fantasi i en utilbørlig Grad.
+I denne Tid, da Realisme contra Idealisme spiller saa stor en Rolle, turde det maaske være paa Tiden at tale om en lille Reaktion i Barneliteraturen, hvor Fantasien — som er saa elastisk hos Barnet — har et alt for udstrakt Rige at bevæge sig i; en Smule mere Realisme der turde maaske være paa sin Plads, da det spændende, som følger med det overnaturlige, ikke altid er sund Føde for de unge Sjæle, men virker hæmmende paa Tankens naturlige Udvikling, gjør nervøse Børn mørkerædde og ophidser deres Fantasi i en utilbørlig Grad.
     De Bøger, vi give den unge Pige, ere i Almindelighed valgte med stor Omhu. For Barnet derimod er Æventyr et Eldorado, hvori de svælge uden synderlig Kontrol, og<pb facs="006.jpg"/> dog have vi læst mange anerkjendte Æventyrbøger, der aldrig burde komme i smaa Hænder, hvor Stoffet — om end poetisk — ikke var rent nok til at gaa over i modtagelige unge Sjæle og var langt farligere for Barnet, end en fransk Roman for den unge Kvinde.
     Det er derfor, at vi have forsøgt at lade efterfølgende smaa Digte og Fortællinger, som oprindelig ere skrevne for Børn i vor Familie, gaa over i en større Kreds, i det Haab, at de — skjønt uden Feer, Hexe eller Trolde — maatte afvinde vore smaa Venner lidt Interesse.
+
     Forfatterne.
 </prose>
 </body>
@@ -47,7 +51,7 @@
   <title>Den lille Forræder</title>
   <subtitle>Af Ivar Ring.</subtitle>
   <source pages="1-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -60,8 +64,7 @@ I kjende jo alle Frankrig; have I ikke læst om det i Historien, saa har Fader o
     Frantses Fader gik om der i Egnen og samlede ind til de saarede, og ikke alene de voxne, men smaa Børn gave deres Sparepenge, for de vare alle saa bedrøvede over deres Landsmænds Nød.
 <pb n="3" facs="011.jpg"/>    Marie, Frantses Søster, gav alle de Penge, hun ejede, og de vare vaade af Taarer; hun vilde gjærne have givet sit Hjærteblod, havde hun derved kunnet frelse sit Fædreland. Først løste hun Kjæden af sin Hals og lagde i Kurven, saa tog hun Ringen af sin Finger, og til sidst fulgte Spænderne af hendes Sko med, og hele Tiden græd hun, som skulde hendes Hjærte briste af Sorg over alt, hvad de stakkels Soldater maatte lide.
     Frants stod i et Hjørne af Stuen, han var ogsaa bedrøvet, hvert Øjeblik kom Huen over Øjnene, for at skjule Taarerne, og Haanden stak han i Lommen, for at tage den lille Pung op, som laa skjult deri; men hver Gang, han rørte ved den, trak han hurtig Haanden op igjen, som havde han brændt den. Hans Hjærte vilde give Pengene, men Gjerrigheden holdt igjen.
-    Marie, som kjendte hans Svaghed og var bedrøvet over den, saa’ den Kamp, han stred, og da hun ikke kunde tænke sig den Mulighed, at hendes Broder skulde være den eneste der paa Egnen, som ikke gav en Skjærv til de saarede, trak hun et lille Guldkors frem, som hvilede ved hendes Hjærte, lagde det til det andet indsamlede og tænkte ved sig selv, at Korset vilde slette
-    Broderens Synd ud.
+    Marie, som kjendte hans Svaghed og var bedrøvet over den, saa’ den Kamp, han stred, og da hun ikke kunde tænke sig den Mulighed, at hendes Broder skulde være den eneste der paa Egnen, som ikke gav en Skjærv til de saarede, trak hun et lille Guldkors frem, som hvilede ved hendes Hjærte, lagde det til det andet indsamlede og tænkte ved sig selv, at Korset vilde slette Broderens Synd ud.
 <pb n="4" facs="012.jpg"/>    »Korset er lagt for dig, Frants,« sagde hun bedrøvet.
     Han saa’ et Øjeblik paa hende, blev blussende rød, trak sin Pung op af Lommen og rakte Søsteren den; hun slyngede jublende Armen om hans Hals og trykkede ham til sit Hjærte, det var hans første Sejer; der fulgte nok flere efter, tænkte hun.
     Saa kom Natten, da andre artige Børn ligge roligt i deres smaa Senge og sove; men Frants kunde ikke finde Fred, han laa og vendte og kastede sig, han havde formelig Feber; snart rejste han sig op, for at liste sig ud af Sengen, saa tvang han sig atter til at lægge sig ned, .... — han kæmpede imod Synden; han vilde have sin Pung tilbage, og han skammede sig for sig selv over den Gjerning.
@@ -111,9 +114,9 @@ I kjende jo alle Frankrig; have I ikke læst om det i Historien, saa har Fader o
 <text id="jueltv2026121301" author="jueltv">
 <head>
   <title>Led os ikke i Fristelse</title>
-  <subtitle>Af Carl Krone (Forf. til »Hans Lindberg«, »Fluen« etc.).</subtitle>
+  <subtitle>Af Carl Krone (Forf. til „Hans Lindberg“, „Fluen“ etc.).</subtitle>
   <source pages="13-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -156,10 +159,10 @@ Du spørger, lille Marie, hvorfor jeg gjemmer den store Dukke, der ligger i min 
 <text id="jueltv2026121302" author="jueltv">
 <head>
   <title>Søren Klink</title>
-  <subtitle>Af Carl Krone (Forf. til »Hans Lindberg«, »Fluen« etc.).</subtitle>
+  <subtitle>Af Carl Krone (Forf. til „Hans Lindberg“, „Fluen“ etc.).</subtitle>
   <firstline>Ja, Drengen var prægtig, var lystig, var flink</firstline>
   <source pages="23-24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -202,7 +205,7 @@ I Kampen man prøver først ret sine Kræfter.
   <title>Olaf den Dagdriver</title>
   <subtitle>Af Fanny Suenssen (Forf. til »Amalie Vardum« etc. etc.)</subtitle>
   <source pages="25-40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -222,7 +225,8 @@ Der boede en Gang højt oppe i Norge en Dreng, som hed Olaf; han var hverken en 
     Alles Øjne vare rettede paa Skibet, som udsendte Skud paa Skud, for at anraabe om Frelse, og i hele Bygden fandtes kun én Mand, der kunde yde Hjælp, og det var den unge Matros, som Dagen i Forvejen var kommet hjem fra en lang Rejse; han saa’ sig trøstesløs om imellem disse Oldinge og Børn, thi alle Byens Mænd vare tagne til Lofoten, for at fiske.
     »Skibet er redningsløst fortabt«, sagde han bedrøvet, — »der er Kvindfolk om Bord, og her findes ikke to Arme til at hjælpe mig at frelse dem!«
     I det samme stormede Olaf frem med blussende Kinder og funklende Øine: »skal Baaden ud, Kammerat?« raabte han glad, og før han havde faaet Svar, ilede han efter Aarer.
-    De gamle rystede betænkelig paa Hovedet: »den Dreng duer ikke til meget, I sætte begge Livet til!«<pb n="31" facs="039.jpg"/> »For Livet raader Vorherre« — sagde Matrosen og bøjede sit Hoved, »naar man bare gjør sin Pligt, styrer han nok Roret«, — og saa sprang han i Baaden, for at øse Vand ud af den, imedens Olaf kom slæbende med Aarerne.
+    De gamle rystede betænkelig paa Hovedet: »den Dreng duer ikke til meget, I sætte begge Livet til!«
+<pb n="31" facs="039.jpg"/>    »For Livet raader Vorherre« — sagde Matrosen og bøjede sit Hoved, »naar man bare gjør sin Pligt, styrer han nok Roret«, — og saa sprang han i Baaden, for at øse Vand ud af den, imedens Olaf kom slæbende med Aarerne.
     Det var ikke mere den Olaf, Folk kjendte saa godt, han kom med knejsende Hoved og kjække Øjne, som Modet lyste ud af; hvor var nu Dorskheden bleven af? Den havde Stormen taget med sig. Han kastede sin Trøje og sad i Baaden i samme Øieblik, som Matrosen gav Ankertovet los.
     Alle vare stille paa Strandbredden, kun Stormen hylede, som vilde den holde Baaden tilbage, og den ene Bølge højere end den anden før hindrende imod den, men de kjække Gutter rode, som var deres Arm af Staal; snart var Baaden paa Toppen af en Bølge, snart nede i en Grav, dog, nærmere og nærmere kom de Skibet; da hørtes der en knagende og bragende Lyd, Fartøjet var tørnet imod et Skjær, og Øjeblikket efter skiltes det ad, men Baaden var lige ved det Ulykke bringende Sted; et Tov blev hivet over en fremstaaende Pynt af Klippen, der lig en Kæmpeskikkelse bøjede sig ud over Vandet, hvor Baaden kunde ligge i Læ af<pb n="32" facs="040.jpg"/> Stormen og kun havde de skvulpende Bølger til Modstandere.
     I næste Nu var begge de kjække Svømmere i Vandet blandt Stumper og Vrag, for at frelse en Kvinde og en lille Pige, som vare bundne til en Korkmadrag, der bar dem oppe. Olaf overskar med sin Kniv Baandene og tog den lille Pige i sine stærke Arme, og naade Baaden i samme Øjeblik, som Matrosen lagde Barnets Moder ned i den; det var alt, hvad de evnede at frelse — de andre vare Mænd, de maatte kæmpe for Livet, eller tage Døden af Guds Haand — Baaden kunde ikke rumme flere.
@@ -243,7 +247,7 @@ Der boede en Gang højt oppe i Norge en Dreng, som hed Olaf; han var hverken en 
     Olaf gjentog sagte Ord for Ord, hvad Præsten sagde, og lovede dyrt og helligt at kæmpe for at naa dette Maal.
     Aaret efter stod han øverst paa Kirkegulvet, han var den flinkeste af alle Konfirmanterne. For ham var Verden blevet saa stor, men ikke større end hans Længsel og Higen.
     Lille Olga havde flettet ham en Urkjæde af sit Haar, og det var den kjæreste Gave, han fik; da han hængte den om Halsen, følte han, at hans Ærgjerrighed var voxet, at en Matrostrøje og en blank Hat ikke længere kunde tilfredsstille ham, han maatte højere op paa Livets Stige.
-    Da han om Aftenen skulde gaa i Seng, fortalte hans Forældre ham en anden Historie; de sagde, at de andre Børn ogsaa skulde i Vej, nu maatte han staa paa sine egne Ben, enten gaa i Lære hos en Haandværker, eller tage ud at tjene sit Brød. Han slugte Graaden<pb n="36" facs="044.jpg"/> og nikkede blot, men formaaede ikke at faa et Ord frem; hele Natten laa han vaagen og tænkte paa Fremtiden, og, skjønt Mørket laa over ham, øjnede han dog hele Tiden en lys Stribe, som førte til det Maal, han tragtede efter,
+    Da han om Aftenen skulde gaa i Seng, fortalte hans Forældre ham en anden Historie; de sagde, at de andre Børn ogsaa skulde i Vej, nu maatte han staa paa sine egne Ben, enten gaa i Lære hos en Haandværker, eller tage ud at tjene sit Brød. Han slugte Graaden<pb n="36" facs="044.jpg"/> og nikkede blot, men formaaede ikke at faa et Ord frem; hele Natten laa han vaagen og tænkte paa Fremtiden, og, skjønt Mørket laa over ham, øjnede han dog hele Tiden en lys Stribe, som førte til det Maal, han tragtede efter.
     »Den, som ærligt kæmper for at naa et hæderligt Maal, vil Gud ikke forlade«, tænkte han.
     Da otte Dage vare gaaede, sagde han en Aften til Olga: »Nu rejser jeg fra dig og bliver borte i lang Tid, men glemme mig maa du ikke, for jeg holder af dig, som var du min Søster; jeg vil tænke paa dig hver Dag, og naar jeg bliver til noget stort, vil jeg komme tilbage til min Fødeby, men hører du intet fra mig, maa jeg være død; thi jeg opgiver ikke Kampen, saa længe jeg lever.«
     Hun græd og lovede at tænke paa ham og hver Aften at bede den gode Gud, at det maatte gaa ham godt i Verden.
@@ -254,7 +258,8 @@ Der boede en Gang højt oppe i Norge en Dreng, som hed Olaf; han var hverken en 
     »Hvor agter du dig hen, min Gut?« spurgte en gammel Bonde ham en Kvæld, da Olaf træt og mødig satte sig til Bords.
     »Jeg! Nu, jeg gaar, for at søge Kongen op; han skal være saa mild af sig. han hjælper mig nok.«
     »Tror du, Kongen vil hjælpe alle de Fanter, som søge ham op?« svarede Bonden og lo.
-    »Det skjønner jeg ikke, men det véd jeg, at han vil hjælpe en ærlig Gut, som vil blive en nyttig og hæderlig Mand; næst efter Vorherre er Kongen den, som bedst kan hjælpe.«<pb n="38" facs="046.jpg"/> »Ja, saa det mener du«, sagde Bonden, — »saa agter du dig til Stockholm; kjender du nogen der?«
+    »Det skjønner jeg ikke, men det véd jeg, at han vil hjælpe en ærlig Gut, som vil blive en nyttig og hæderlig Mand; næst efter Vorherre er Kongen den, som bedst kan hjælpe.«
+<pb n="38" facs="046.jpg"/>    »Ja, saa det mener du«, sagde Bonden, — »saa agter du dig til Stockholm; kjender du nogen der?«
     »Nej, jeg kjender bare Kongen, for hans Portrait hænger i vor Storstue.«
     »Det Bekjendtskab er ikke nær nok til at faa Kongen i Tale; jeg faar nok give dig Brev med til mit Søskendebarn; han er Sergent ved det norske Jægerkorps, som ligger i Stockholm, han er en formaaende Mand, han vil nok hjælpe dig.«
     Olaf takkede og trode, at Sergenten maatte være en stor Mand, som kunde tale rent ud med Kongen, og sjæleglad puttede han Brevet i Lommen, tog igjen sin Vandrestav, og efter utrolige Anstrængelser naade han endelig Stockholm.
@@ -275,7 +280,7 @@ Der boede en Gang højt oppe i Norge en Dreng, som hed Olaf; han var hverken en 
   <title>Mestertyven</title>
   <subtitle>Af Ivar Ring.</subtitle>
   <source pages="41-59"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -311,7 +316,8 @@ I Dag vil jeg fortælle eder en Historie om Norges Mestertyv Ole Højland. Han v
     Lang Tid kunde han imidlertid ikke holde sig rolig, saa begyndte der atter at gaa Ry af hans forvovne Streger, og lige saa tit han blev fangen, brød han ud igjen.
 <pb n="49" facs="057.jpg"/>    En Dag, da han gik igjennem en lille By, mærkede han, at han blev skarpt forfulgt; hurtig ilede han om i en Gyde, og, da hans Forfølgere naade den, var han forsvunden.
     Sent om Aftenen sad en Dame og legede med sine smaa Børn i Dagligstuen; hendes Mand var rejst bort, saa de vare ene hjemme. Moderen sad og fortalte de smaa Eventyr; den yngste af Drengene bad hende at fortælle noget om Ole Højland, og hun var midt i en Historie om en af hans mest forvovne Streger, da en lille Pige sagde: »Uh, Ole Højland maa dog være en fæl Mand, Moder, gid han aldrig maa bryde ind hos os.«
-    I det samme saa’ Moderen op, og hendes Øje faldt paa et højt Fruentimmer, som stod i Døren og stirrede paa dem; Tørklædet, hun bar paa Hovedet, kunde kun daarligt skjule den skjæggede Kind og Hage. Hendes Hænder begyndte at skjælve lidt, hun vidste strax, hvem der stod foran dem, og uden at blinke svarede hun: »Ole Højland er aldrig fæl imod smaa Børn, han holder tvært imod af dem og gjør dem alt det gode, han kan.« Derpaa vendte hun sig rolig om til Konen og spurgte: »Hvad ønsker I, min gode Kone?« Da svarede en barsk Stemme: »Mad, jeg har intet faaet at spise hele Dagen.«<pb n="50" facs="058.jpg"/> »Det skal I gjærne faa, hvis I vil se lidt til mine smaa, imedens jeg henter det, da Pigen er syg.«
+    I det samme saa’ Moderen op, og hendes Øje faldt paa et højt Fruentimmer, som stod i Døren og stirrede paa dem; Tørklædet, hun bar paa Hovedet, kunde kun daarligt skjule den skjæggede Kind og Hage. Hendes Hænder begyndte at skjælve lidt, hun vidste strax, hvem der stod foran dem, og uden at blinke svarede hun: »Ole Højland er aldrig fæl imod smaa Børn, han holder tvært imod af dem og gjør dem alt det gode, han kan.« Derpaa vendte hun sig rolig om til Konen og spurgte: »Hvad ønsker I, min gode Kone?« Da svarede en barsk Stemme: »Mad, jeg har intet faaet at spise hele Dagen.«
+<pb n="50" facs="058.jpg"/>    »Det skal I gjærne faa, hvis I vil se lidt til mine smaa, imedens jeg henter det, da Pigen er syg.«
     »Har I hørt, at Ole Højland er brudt ud igjen, er I ikke bange for ham?« — spurgte Konen og saa’ fast paa hende.
     »Nej, han vil intet ondt gjøre os, naar han hører, at vi ere alene hjemme; min Mand er bortrejst, Ole Højland overfalder aldrig Kvinder og Børn,« — derpaa gik hun tilsyneladende rolig ud og hentede Mad til den høje, barske Kone; hun tog det bedste, hun ejede, ind til ham, og gav ham baade Sølvske og Gaffel at spise med. Da hun kom ind igjen, red hendes yngste Søn Ranke paa hans Knæ, men neden for Fruentimmerskjørtet saa’ Moderen store Mandsstøvler.
     Saa spiste og drak Ole Højland hos dem, og, da han gik bort, trykkede han den lille Dreng tæt ind til sit skjæggede Ansigt og sagde med blød Stemme: »Tak du Gud, du har en god og klog Moder, som vil opdrage dig godt; du vil aldrig blive saadan en slem Forbryder, som Ole Højland.«
@@ -320,12 +326,12 @@ I Dag vil jeg fortælle eder en Historie om Norges Mestertyv Ole Højland. Han v
     Denne Dame havde en dejlig stor Papegøje, den havde hun lært at sige: »Ole Højland skal hænges.«
     Det havde Ole faaet at høre, og han besluttede at hævne sig. Han forhørte sig om hendes Vaner, og da han fik at vide, at hun drak et Glas Vin hver Aften, før hun gik i Seng, listede han sig ind i hendes Soveværelse og blandede en Sovedrik i Vinen.
     Da alt var stille i Huset, og kun Vægterens regelmæssige Skridt løde, gik han bag om ham, tog Geværet, skjød det af, bandt Hænderne paa den forskrækkede Mand, som ingen Modstand gjorde, kastede en Løkke om hans Hals og fæstede den til en Krog i Væggen. Den stakkels Mand var halv død af Angest, da han ikke kunde røre sig af Pletten, uden at kvæles.
-    Saa tog Ole Højland den gamle Frøkens Seng og bar den ud paa Vejen, saa I kan tænke eder, hvor stærk han maatte være, og der laa hun og sov nok saa
-    tryg, uden at ane, hvad der var sket.
+    Saa tog Ole Højland den gamle Frøkens Seng og bar den ud paa Vejen, saa I kan tænke eder, hvor stærk han maatte være, og der laa hun og sov nok saa tryg, uden at ane, hvad der var sket.
 <pb n="52" facs="060.jpg"/>    Buret med Poppedrengen i havde han hængt paa et Grantræ, som ludede langt ud over Vejen, Roden holdt næppe fast paa det bare Fjæld, og Stien, som førte der op, var saa farlig, at kun en Vovehals turde gaa den Gang.
     Da hun vaagnede, var Sengen omringet af Folk, og paa hendes Dyne var der fæstet et Papir, hvorpaa der stod: »Lær Poppedrengen at sige: Ole Højland fortjener et Kys, ellers kommer han og henter det.«
     Da hun med Rædsel havde læst disse Ord og sét sig om i sit luftige Sovekammer, hørte hun sin Poppedreng raabe højt over hende: »Ole Højland skal hænges.« Da gav hun sig til at græde af Angest og lovede Bønderne mange, mange Penge, hvis de vilde hente hendes Yndling ned til hende; men de rystede alle paa Hovedet, det var for farligt et Arbejde, de holdt mere af deres Liv end af hendes Penge.
-    Pludselig traadte en høj, bredskuldret Sømand til, han saa’ sig omkring iblandt Bønderne og sagde haanlig: »Fejge Kjærringer ere I alle tilsammen, skamme jer skulde I, at lade en stakkels Fugl hænge og dø af Sult der oppe; vent bare lidt, gode Dame, til jeg faar fat i Takkelagen, jeg er vant til at gaa til Vejrs.«<pb n="53" facs="061.jpg"/> Bønderne trak sig skamfulde tilbage, imedens Matrosen ilede op ad Fjældet; kjækt vovede han sig ud paa Træet, som bragede under ham, og faa Øjeblikke efter satte han Buret paa den gamle Dames Seng, og Fuglen raabte ubarmhjertig: »Ole Højland skal hænges.«
+    Pludselig traadte en høj, bredskuldret Sømand til, han saa’ sig omkring iblandt Bønderne og sagde haanlig: »Fejge Kjærringer ere I alle tilsammen, skamme jer skulde I, at lade en stakkels Fugl hænge og dø af Sult der oppe; vent bare lidt, gode Dame, til jeg faar fat i Takkelagen, jeg er vant til at gaa til Vejrs.«
+<pb n="53" facs="061.jpg"/>    Bønderne trak sig skamfulde tilbage, imedens Matrosen ilede op ad Fjældet; kjækt vovede han sig ud paa Træet, som bragede under ham, og faa Øjeblikke efter satte han Buret paa den gamle Dames Seng, og Fuglen raabte ubarmhjertig: »Ole Højland skal hænges.«
     »Det passer sig ikke, lille Dame, at ligge under Guds frie Himmel, — hej, Kammerat, giv en Haandsrækning og lad os faa Sengen ind, den gamle Frøken kunde let faa Snue,« og saa hjalp Sømanden, under stormende Latter fra Bøndernes Side, at bære hende ind, løste derpaa Løkken og gav den stakkels Vægter Friheden, men, før han gik, hviskede han til den gamle Frøken: »Lær nu Poppedrengen pænt sin Lektie, ellers kommer Ole Højland selv og lærer ham den.
     I kan nok tænke eder, mine kjære unge Venner, at Papegøjen snart lærte at raabe: »Ole Højland fortjener et Kys,« og den gode gamle Dame fik ikke flere Besøg af ham.«
     Kort Tid efter blev Ole atter tagen til Fange, men denne Gang blev han lænket til en Blok og fik et strængt bevogtet Fængsel; nu trode man at være sikker paa at beholde ham.
@@ -340,7 +346,8 @@ I Dag vil jeg fortælle eder en Historie om Norges Mestertyv Ole Højland. Han v
     Saa lod hun ham lægge sig fladt ned i det grønne Græs, lagde alle Sengklæderne paa ham, og øverst paa Dynerne placerede hun sit lille Barn, som var falden i Søvn.
     Da Betjentene kom, sad hun rolig og strikkede. De spurgte hende, om hun ikke havde lagt Mærke til en vildt udseende Mand, som maatte have skjult sig der i Nærheden; hun rystede blot paa Hovedet og pegede paa Sengklæderne: »Her findes ikke anden Mand, end ham, der ligger.«
     De lo, saa’ paa den lille Dreng, som sov saa tryg, og gik hurtig videre; men da de vare borte, kom Ole Højland frem og rakte hende rørt Haanden: »Tak for Skjulet, du gav mig i Dag.«
-    »Gud give du kunde komme ud af Landet og blive til et skikkeligt Menneske, Ole Højland; du er saa vist født til noget bedre, end et Vildt, som Øvrigheden holder Jagt paa.«<pb n="57" facs="065.jpg"/> »Ja, kunde det blot lykkes mig at komme over til Amerika, saa vilde jeg ærligt arbejde for mit Brød, men her i Norge venter blot Slaveriet paa mig,« — saa løftede han paa Huen og sagde Farvel og Tak, pas godt paa din Dreng, der er saa meget ondt i Verden!« — og borte var han.
+    »Gud give du kunde komme ud af Landet og blive til et skikkeligt Menneske, Ole Højland; du er saa vist født til noget bedre, end et Vildt, som Øvrigheden holder Jagt paa.«
+<pb n="57" facs="065.jpg"/>    »Ja, kunde det blot lykkes mig at komme over til Amerika, saa vilde jeg ærligt arbejde for mit Brød, men her i Norge venter blot Slaveriet paa mig,« — saa løftede han paa Huen og sagde Farvel og Tak, pas godt paa din Dreng, der er saa meget ondt i Verden!« — og borte var han.
     I lang Tid hørte man intet til Ole Højland, den unge Kone trode, at det var lykkedes ham at slippe bort fra Norge, men da fandt hun en Dag en Vugge af kunstig udskaaret Træ i sin Stue, da hun kom hjem med sit Barn paa Armen. En Seddel laa i Vuggen, hvor paa der stod: »Træet er fortjent, jeg har levet af mit Arbejde, imedens jeg udskar det, Barnet kan sove trygt i Vuggen. Ole Højland.«
     Hun saa rørt paa det smukke Arbejde og syntes, at en Prins kunde have sovet i Vuggen, saa bad hun til Gud for ham, som havde skaaret den saa kunstfærdig ud, og tænkte, at ejede Ole Højland ikke andet end en Kniv og Træ, saa kunde han vel fortjene Brød, hvor i Verden han saa kom hen.
     Da hendes Mand sent paa Aftenen kom hjem, fortalte han, at Ole Højland atter var tagen til Fange.
@@ -360,10 +367,10 @@ I Dag vil jeg fortælle eder en Historie om Norges Mestertyv Ole Højland. Han v
 <text id="jueltv2026121303" author="jueltv">
 <head>
   <title>Mutter har sagt</title>
-  <subtitle>Af Carl Krone (Forf. til »Hans Lindberg«, »Fluen« etc.).</subtitle>
+  <subtitle>Af Carl Krone (Forf. til „Hans Lindberg“, „Fluen“ etc.).</subtitle>
   <firstline>Kristen: »Kom, Ole, Mutter kan intet se!</firstline>
   <source pages="60-61"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -413,7 +420,7 @@ Kristen: »Aa, jeg vil ej paa din Sludder høre!
   <title>Thyra Danebod</title>
   <subtitle>Af Ivar Ring.</subtitle>
   <source pages="62-76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -467,7 +474,8 @@ Kan I se den lille Have der henne, som ligger tæt op til det straatækkede Hus;
     Nu, Valdemar, hvorfor standser du din Trillebør, du sér saa undsélig op paa mig — hvad er det saa, du vil spørge mig om?
     »Tror du, Moder, naar jeg bliver voxen og gjør noget for Folket, at det saa vil kalde mig: Valdemar Daneast?«
     »Hvilken Gjerning vil du da udføre, min Søn, for at fortjene et saadant Navn?«
-    »Naar jeg faar Sabel og Gevær, kunde jeg tage Slesvig tilbage, saa blev jeg nok kaldet de danskes Fryd; men jeg er saa lille endnu, jeg maa vente.«<pb n="73" facs="081.jpg"/> »Ja, til du faar dit Danevirke færdig. Dog, min kjære Dreng, det skader aldrig at sætte sig et højt Maal, saa har du noget at stræbe efter. Lad nu Trillebøren staa og sæt dig ved Siden af dine Søstre, saa skal jeg fortælle videre.«
+    »Naar jeg faar Sabel og Gevær, kunde jeg tage Slesvig tilbage, saa blev jeg nok kaldet de danskes Fryd; men jeg er saa lille endnu, jeg maa vente.«
+<pb n="73" facs="081.jpg"/>    »Ja, til du faar dit Danevirke færdig. Dog, min kjære Dreng, det skader aldrig at sætte sig et højt Maal, saa har du noget at stræbe efter. Lad nu Trillebøren staa og sæt dig ved Siden af dine Søstre, saa skal jeg fortælle videre.«
     Da begge Brødrene vare Mænd, sejlede de paa store Skibe til England; de vare med de saa kaldte Vikingetog, som det den Gang blev ansét for en Hæder at deltage i.
     Knud Daneast kæmpede med sin Broder imod Englænderne og faldt i Kampen.
     Da blev Harald bange; han vidste, Kongen elskede Knud saa højt, at han havde svoret at dø med ham og at lade den dræbe, som bragte ham Underretning om den elskede Søns Død.
@@ -498,14 +506,14 @@ Kan I se den lille Have der henne, som ligger tæt op til det straatækkede Hus;
   <title>Lille Række</title>
   <subtitle>Af Fanny Suenssen (Forf. til »Amalie Vardum« etc.).</subtitle>
   <source pages="77-85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 Naa, Margrethe og Elise, kom saa med mig hen i Kakkelovnskrogen, saa vil jeg fortælle eder nogle Træk af lille Rækkes Liv.
     I véd, at Række var en dejlig Angorakat, altsaa af højbaaren Slægt, og nedstammede lige fra den zoologiske Have. Jeg fik den en Dag af Agnete, hende, I holde saa meget af, og jeg da med. Den lille hvide Killing gav jeg Navnet Række, og den blev min Yndling, ja hele vor Families Kjæledægge.
     Der var nogle, som sagde, vi holdt for meget af den, den var jo kun et Dyr, og det var ikke ret at give et Dyr lige saa megen Kjærlighed som et Menneske.
-<pb n="78" facs="086.jpg"/>    Dog, vi vare af en anden Mening. For ser I, Børn! naar et Dyr ved sin tro Tjeneste, med Forsagelse af sine Tilbøjeligheder, opfylder strængt de Pligter, vi paalægge det, og ved sin Kjærlighed til os aflokker os Gjenkjærlighed, — da mener jeg, at det til fulde fortjener den, lige saa vel som Mennesket.
+<pb n="78" facs="086.jpg"/>Dog, vi vare af en anden Mening. For ser I, Børn! naar et Dyr ved sin tro Tjeneste, med Forsagelse af sine Tilbøjeligheder, opfylder strængt de Pligter, vi paalægge det, og ved sin Kjærlighed til os aflokker os Gjenkjærlighed, — da mener jeg, at det til fulde fortjener den, lige saa vel som Mennesket.
     I det første Aar saa’ Række aldrig sin Lige; men omgikkes kun os, hvorfor den ogsaa blev saa menneskelig, at den ikke alene forstod os, naar vi talte til den, men den lærte vore Vaner at kjende og tilegnede sig flere af dem.
     Naar den vilde ud, saa’ den paa os og sagde »miauv«. Rejste vi os ikke strax, for at opfylde dens Bøn, thi Række var, som alle forkjælede Børn, til sine Tider fordringsfuld — altsaa uartig, saa sprang den op og hængte sig paa Dørlaasen, hvor den med Poterne søgte at aabne den, ligesom den havde sét os andre gjøre. Men det Tag mægtede lille Mis ikke, den maatte give tabt og kom nu slukøret tilbage, som enhver, der har lidt Nederlag, for paa ny at begynde sin Belejring, dog denne Gang paa en mere eftertrykkelig Maade end forhen. Mis sprang op paa vort Skjød og klappede os med Poten i Ansigtet; det skulde nu sige i Kattesproget<pb n="79" facs="087.jpg"/> det samme, som naar I sige til eders Moder: »Søde lille Moder, luk Døren op for mig.«
     I Almindelighed føjede vi den, men undertiden, naar vi sad og læste eller spillede, var det os ikke altid belejligt strax at holde op med vort Arbejde; se saa blev Række vred, den lagde da sin Pote paa Bogen eller paa Haanden, der løb over Tangenterne og søgte paa alle Maader at forhindre os i Arbejdet, indtil vi føjede den. Ja, Mis var en klog — om end ikke altid artig — Missekat.
@@ -543,7 +551,7 @@ Naa, Margrethe og Elise, kom saa med mig hen i Kakkelovnskrogen, saa vil jeg for
   <subtitle>Af Carl Krone.</subtitle>
   <firstline>Hun havde en Dukke, hun havde to</firstline>
   <source pages="86-87"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -586,14 +594,15 @@ Angrer og tager sit Hjerte paa Raad.
   <title>Kong Sverre og lille Gunhild</title>
   <subtitle>Af Ivar Ring.</subtitle>
   <source pages="88-106"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 For mange Hundrede Aar tilbage levede der paa Færøerne et ungt Menneske, som hed Sverre; han trode, at han var Søn af en Kammager Unas, og hans Forældre havde bestemt ham for den gejstlige Stand, skjønt han elskede Sværdet langt højere end Bogen og var stærk og modig som en ung Løve.
     Imedens han sad og læste i den hellige Skrift til langt ud paa Natten, faldt han i Søvn og drømte, at en Kongekrone hang i et Grantræ, som stod højt oppe paa et Fjæld, men at en mægtig Løve laa ved Træets Fod, for at vogte den kostbare Skat. Da kom der jagende op ad Fjældet en Ulv og en Bjørn, for at omstyrte Træet og tage Kronen; dog, hver Gang de nærmede sig,<pb n="89" facs="097.jpg"/> hævede Løven sin svære Pote og slog dem tilbage. Lidt efter saa’ han sig selv komme vandrende op ad Fjældet, indhyllet i en Munkekutte, og da han nærmede sig Løven, fik den pludselig Vinger og forvandlede sig til en Ørn, som fløj op i Træet, tog Guldkronen i sit Næb og sænkede den langsomt ned paa hans Hoved; i det samme forsvandt Munkekutten, og han stod rustet til Kamp med et stort Slagsværd i Haanden, som dryppede af Blod.
     Da Drømmen var til Ende, vaagnede han, men faldt lidt efter igjen i Søvn og havde samme Drøm.
-    Det maatte betyde noget, tænkte han, gik ind og vækkede sin Moder, for at fortælle hende den; da gav hun sig til at græde og sagde: »Saa vist maa Norges Land komme til at svømme i Blod, som du maa kæmpe, for at vinde den Krone, som tilkommer dig; thi vide det skal du nu, at din Fader var Kong Sigurd Haraldssøn, og kun for at frelse dit Liv, som jeg vidste vilde blive efterstræbt af den listige Erling Skakke, flygtede jeg med dig her hen og søgte at skjule dig i Munkekutten. Dog, Guds Vilje er stærkere end mit Ønske, drag i Herrens Navn til Norge, gjenvind din Faders Trone og bliv en vis og god Regent.«<pb n="90" facs="098.jpg"/> Fra den Dag af drømte Sverre kun om Guldkronen i Norge, og Færøerne vare ikke mere store nok for det kjække Mod og den Livskraft, han her maatte tøjle. Saa rejste han til Norge og opsøgte sin Faster, der var gift med den mægtige Jarl Birger Brosa, og bad ham om Hjælp; men han rystede paa Hovedet og sagde: »Gamle Norge er et haardt Fjæld, det Sværd skal have en skarp Od, som hugger sig Vej der.«
+    Det maatte betyde noget, tænkte han, gik ind og vækkede sin Moder, for at fortælle hende den; da gav hun sig til at græde og sagde: »Saa vist maa Norges Land komme til at svømme i Blod, som du maa kæmpe, for at vinde den Krone, som tilkommer dig; thi vide det skal du nu, at din Fader var Kong Sigurd Haraldssøn, og kun for at frelse dit Liv, som jeg vidste vilde blive efterstræbt af den listige Erling Skakke, flygtede jeg med dig her hen og søgte at skjule dig i Munkekutten. Dog, Guds Vilje er stærkere end mit Ønske, drag i Herrens Navn til Norge, gjenvind din Faders Trone og bliv en vis og god Regent.«
+<pb n="90" facs="098.jpg"/>    Fra den Dag af drømte Sverre kun om Guldkronen i Norge, og Færøerne vare ikke mere store nok for det kjække Mod og den Livskraft, han her maatte tøjle. Saa rejste han til Norge og opsøgte sin Faster, der var gift med den mægtige Jarl Birger Brosa, og bad ham om Hjælp; men han rystede paa Hovedet og sagde: »Gamle Norge er et haardt Fjæld, det Sværd skal have en skarp Od, som hugger sig Vej der.«
     »Og en stærk Arm til at føre det; laaner du mig Sværdet, giver jeg selv Armen,« svarede Sverre.
     »Et Fristed vil jeg give dig, naar du er betrængt, Plads for nogle af dine Mænd findes her vel ogsaa. Saml dig en Hær og drag til Nidaros, Trønderne vare din Fader hengivne, der finder du snart Fodfæste.«
     Det var al den Trøst, Jarlen gav ham. Hans Faster holdt ham tilbage i nogen Tid, hun havde ikke Mod til at slippe den unge Ørn ud i Farer og Kamp —; men den, som fik Vinger, vil flyve — den, som fik Næb og Kløer, vil kæmpe, og Sverre kunde ikke blive ved at leve i Fred i Jarlens Gaard.
@@ -628,7 +637,7 @@ For mange Hundrede Aar tilbage levede der paa Færøerne et ungt Menneske, som h
     »Kan jeg ikke advare ham, gode lille Bedstemoder; han sagde: Naar Løven er i Fare, kan selv det lille Lam bringe Hjælp.«
     »Nødig lader jeg dig gaa ene ud ved Nattetid; men Gud, som har bestemt Kongernes Bane, vil vel ogsaa lede dine Fjed,« svarede den gamle, tog saa en underlig Pels frem, som hun gav Barnet paa; det var et Lammeskind, som blev bundet over Brystet og indhyllede hende ganske; paa Hovedet fik hun en lille rød Hue, og paa Fødderne havde hun Sko med store Guldspænder, til<pb n="99" facs="107.jpg"/> sidst fik hun en Springstok i Haanden, som hun godt forstod at bruge, den sparede hende mange møjsomme Fjed.
     Saa gik hun da ind imellem Fjældene, for at finde sin Ven Kongen; dog, det var ikke saa let, thi selv Maanen havde skjult sig bag en mørk Sky; dog, lille Gunhild var aldrig bange, hun vidste, at Gud lige saa godt kunde se hende i den mørke Nat, som ved høj lys Dag, at smaa Børn aldrig behøve at være angest, naar Gud er med dem, og det er han altid, naar deres Vej er retfærdig.
-    Endelig, langt ud over Midnat, opdagede hun en svag Lysning imellem Fjældene; det var en Vagtild;; derhen ilede hun og kjendte strax Kongen iblandt hans Mænd. Nu fortalte hun ham, at Fjenden i Mørkningen var sejlet ind i Fjorden og havde fyldt den med deres Skibe, at en stor Del af Mandskabet var gaaet i Land og havde slaaet Lejr op. Da blev Kongen bedrøvet, han havde kun faa Skibe og en liden Flok trofaste Birkebejnere hos sig, mange af hans Mænd vare sendte til Bergen, og de øvrige vare spredte ad Landet over, men heller vilde han falde end flygte.
+    Endelig, langt ud over Midnat, opdagede hun en svag Lysning imellem Fjældene; det var en Vagtild; derhen ilede hun og kjendte strax Kongen iblandt hans Mænd. Nu fortalte hun ham, at Fjenden i Mørkningen var sejlet ind i Fjorden og havde fyldt den med deres Skibe, at en stor Del af Mandskabet var gaaet i Land og havde slaaet Lejr op. Da blev Kongen bedrøvet, han havde kun faa Skibe og en liden Flok trofaste Birkebejnere hos sig, mange af hans Mænd vare sendte til Bergen, og de øvrige vare spredte ad Landet over, men heller vilde han falde end flygte.
     Saa svøbte han Gunhild ind i et Tæppe og lagde<pb n="100" facs="108.jpg"/> hende tæt hen til Ilden, for at hun kunde finde Hvile, før hun atter gik hjem.
     Folkene bad han roligt sove, han vidste, at de vilde komme til at trænge til alle deres Kræfter, men selv vaagede han hele Natten.
     Næste Morgen, saa snart det gryde ad Dag, vækkede han Gunhild og sendte hende hjem. Hun gav ham Haanden til Afsked og sagde: »Lammet skal nok hjælpe dig næste Gang igjen«, satte derpaa sin lille Springstok til Jorden og fløj afsted.
@@ -644,7 +653,8 @@ For mange Hundrede Aar tilbage levede der paa Færøerne et ungt Menneske, som h
     Saa tog Kongen Gunhild ved Haanden, for at hun skulde føre ham til den skjulte Gang, og to og to af hans Mænd fulgte langsomt efter, til de alle vare skjulte.
     Da Kongen traadte ind i den fattige Hytte, luede hans Aasyn som af en hellig Ild, og han sagde til den gamle Kone: »Herren har hørt min Bøn; nu véd jeg, at min Gjerning vil blive til Velsignelse for. Norge; ikke vil jeg skjule mig her i Fjældet, men overraske Fjenden og bruge deres egne Skibe og Vaaben til Angreb imod dem.«
     Bedstemoderen nikkede bifaldende til ham.
-    Da gik Kong Sverre atter ud i Hulen til sine Stridsmænd og sagde: »Ikke saa vil jeg egenmægtig tvinge eder ud i en Kamp, som gjælder Liv eller Død — thi vide det skal I — at tapre har I altid været, men den, som før var en gjæv Helt, maa denne Gang være en Løve, da vi kun ere en Haandfuld Folk imod en Hær — og i Drømme fortalte min Fader mig, at en Konge skal finde Døden i den kommende Dag.«<pb n="104" facs="112.jpg"/> Først blev Birkebejnerne bange, de frygtede, at Sverre kunde være den Konge, som skulde dø; men da de saa’ den hellige Ild i hans Øjne, rejste Modet sig, og de svore alle som én at kæmpe som ingensinde før, at det maatte blive Kong Magnus, der kom til at bide i Græsset.
+    Da gik Kong Sverre atter ud i Hulen til sine Stridsmænd og sagde: »Ikke saa vil jeg egenmægtig tvinge eder ud i en Kamp, som gjælder Liv eller Død — thi vide det skal I — at tapre har I altid været, men den, som før var en gjæv Helt, maa denne Gang være en Løve, da vi kun ere en Haandfuld Folk imod en Hær — og i Drømme fortalte min Fader mig, at en Konge skal finde Døden i den kommende Dag.«
+<pb n="104" facs="112.jpg"/>    Først blev Birkebejnerne bange, de frygtede, at Sverre kunde være den Konge, som skulde dø; men da de saa’ den hellige Ild i hans Øjne, rejste Modet sig, og de svore alle som én at kæmpe som ingensinde før, at det maatte blive Kong Magnus, der kom til at bide i Græsset.
     Derpaa listede de sig sagte, som de vare komne ud af Hytten, og slog en Ring om Fjenden, der sov saa tryg og rolig, som havde de ligget i deres Bedstemoders Dragkisteskuffe.
     Snart havde Sverre bemægtiget sig en Del af de fjendtlige Skibe og Vaaben, og saa lød pludselig Krigsraabet.
     De søvndrukne Fjender styrtede om imellem hverandre og saa’ med Forfærdelse, at deres Skibe vare tagne af Sverre, som de trode saa fast indesluttet.
@@ -667,17 +677,16 @@ For mange Hundrede Aar tilbage levede der paa Færøerne et ungt Menneske, som h
   <title>Pjaak</title>
   <subtitle>Af Carl Krone.</subtitle>
   <source pages="107-119"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Du spurgte mig i Gaar, Frederik, om store Mennesker
-    nogensinde gjøre Børn Uret; dertil maa jeg des værre svare dig ja, nu og da med, men oftest, vil jeg haabe, mod deres Vilje og Vidende. Kom her hen og sæt dig ved Siden af Moder, saa skal jeg fortælle dig et Tilfælde, hvor en ellers god og retskaffen Familie i lang Tid daglig gjorde et Barn Uret, uden egentlig selv at vide det.
+Du spurgte mig i Gaar, Frederik, om store Mennesker nogensinde gjøre Børn Uret; dertil maa jeg des værre svare dig ja, nu og da med, men oftest, vil jeg haabe, mod deres Vilje og Vidende. Kom her hen og sæt dig ved Siden af Moder, saa skal jeg fortælle dig et Tilfælde, hvor en ellers god og retskaffen Familie i lang Tid daglig gjorde et Barn Uret, uden egentlig selv at vide det.
     Oppe i Sverrig, i en Præstegaard, tjente en lille Pige, der hed Bodil, men alle kaldte hende kun og kjendte hende kun under Navnet Pjaak, som hun havde faaet, fordi hun var baade frygtsom og kejtet.
 <pb n="108" facs="116.jpg"/>    Pjaak var kun ti Aar, da hun kom til Præstegaarden. Det var ligefrem af Menneskekjærlighed, Præsten tog hende i sin Tjeneste; da hun baade havde mistet Fader og Moder og stod ene i Verden, uden Frænde eller Ven, der skulde spørge efter hende.
     »Lad os tage Bodil,« sagde Præsten til sin Hustru. »Ellers kommer hun under Fattigvæsenet, og det er Synd, da Forældrene, medens de levede, kæmpede saa hæderlig, for at undgaa det.« Hans Kone gik villig ind herpaa, og man blev enig om at lade Pjaak udrette, hvad Gjerning, der faldt for, som ikke oversteg hendes Kræfter.
     Pjaak blev altsaa Hønsepige, Postbud — hun maatte bringe og hente Posttasken paa Stationen, der laa en Fjerdingvej fra Præstegaarden —, Gartnerdreng; om Sommeren vandede og lugede hun i Haven; om Vinteren passede hun Præstekonens Blomsterpotter, som Vinduerne vare overfyldte med. Nu og da var hun ogsaa Barnepige. Om Vinteren var det ogsaa hendes Forretning at sørge for, at der altid var rigelig Brænde i Brændekurven og en god Ild i Kakkelovnen. Kokkepigen brugte hende til Bydreng, Stupigen lod hende børste Klæder og Skotøj. Karlene gav hende Sokker at stoppe og Knapper at sy i deres Tøj og berøvede hende saaledes den Smule<pb n="109" facs="117.jpg"/> Fritid, der nu og da faldt i hendes Lod, medens Børnene raabte Pjaak her og Pjaak der og satte hendes Taalmodighed paa en Prøve, som man vel kunde beundre, hun bestod saa hæderlig. Hun maatte ogsaa passe at samle Æggene, fodre Smaakreaturerne og lukke dem ud om Morgenen og ind om Aftenen. Se, der var intet her, der oversteg hendes Kræfter; men naar du ret beregner den Masse Smaating, hun havde at huske paa, saa maa vel du og enhver forundre sig over, at den lille Pige aldrig glemte noget og altid udførte hver Gjerning tilfredsstillende. Dog, i Præstegaarden vare de alle blinde for Pjaaks gode Egenskaber, fordi hun gjorde sit Arbejde saa bramfri og saa villig, at ingen egentlig mærkede, hun gjorde noget. Dertil kom, at al hendes Gjerning var i det smaa, og vi vide jo af Erfaring, at vi alle have Øjnene aabne for det store, lægge mærke til det og beundre det, medens derimod det smaa som oftest gaar vort Øje ubemærket forbi. Og det er dog Smaating, hele vort Liv er sammenføjet af, som Kalk og Mursten er uundværlig ved en Bygning, hvor stor og mægtig den end er.
-    Pjaak spredte Velvære og Tilfredshed ud, hvor hun vendte sig hen. Hun pillede ubemærket Smaastenene op af Vejen, som vi i det daglige saa ofte snuble over<pb n="110" facs="118.jpg"/> og blive fortrædelige ved at støde paa. Men ingen ydede dette en Tanke. Alle brugte hende, alle nød godt af hendes Flid og Tjenstvillighed; men ingen takkede hende derfor, og ingen faldt det ind, hvor meget hun var for dem alle. Pjaak var intet, kunde intet og gjorde intet. Det var Meningen i Præstegaarden. Man gav hende Føde, Klæder og Husly af Menneskekjærlighed ; hun gjorde til Gjengjæld lidt Arbejde hist, lidt her, efter Evne og Kræfter; men hvad var det? Nu, man gik ikke haardt i Rette med hende; hun var et Barn, og dertil et forældreløst Barn; alle havde Medlidenhed med hende; hun gjorde ikke en Kat Fortræd, og man gjorde hende ingen Fortræd. Det trode man i alt Fald. Men hvad mener du, Frederik?
+    Pjaak spredte Velvære og Tilfredshed ud, hvor hun vendte sig hen. Hun pillede ubemærket Smaastenene op af Vejen, som vi i det daglige saa ofte snuble over<pb n="110" facs="118.jpg"/> og blive fortrædelige ved at støde paa. Men ingen ydede dette en Tanke. Alle brugte hende, alle nød godt af hendes Flid og Tjenstvillighed; men ingen takkede hende derfor, og ingen faldt det ind, hvor meget hun var for dem alle. Pjaak var intet, kunde intet og gjorde intet. Det var Meningen i Præstegaarden. Man gav hende Føde, Klæder og Husly af Menneskekjærlighed; hun gjorde til Gjengjæld lidt Arbejde hist, lidt her, efter Evne og Kræfter; men hvad var det? Nu, man gik ikke haardt i Rette med hende; hun var et Barn, og dertil et forældreløst Barn; alle havde Medlidenhed med hende; hun gjorde ikke en Kat Fortræd, og man gjorde hende ingen Fortræd. Det trode man i alt Fald. Men hvad mener du, Frederik?
     Her har du et af de Tilfælde, jeg før talte om, hvor de voxne synde imod et Barn, uden at tænke derpaa eller at vide det, og hvorfor? — Jo, fordi vi, som jeg før sagde, altid er rede til at tænke over det store, regne det sammen og se, hvad Facit vi faa ud af det, medens vi overse det smaa og glemme at lægge det sammen. Derfor sér man som oftest Smaatingene hobe sig op; uden at vi tænke paa at regne dem sammen, vil de blive saa store, at de voxe os over Hovedet og maaske en Dag ødelægge hele vor Fremtid.
 <pb n="111" facs="119.jpg"/>    Men saa store Resultater var det nu ikke min Mening for Tiden at aabne dine Øjne for, ved at omtale Smaatingene i Livet. Jeg vil kun holde mig til Pjaak og hendes tarvelige Historie.
     Tiden gik. Pjaak havde været i Præstegaarden i to Aar. Hun skulde snart konfirmeres, og Præsten og hans Hustru talte ofte om, hvorledes det skulde gaa, naar Pjaak nu maatte tage alvorlig fat paa at arbejde.
@@ -708,14 +717,17 @@ Du spurgte mig i Gaar, Frederik, om store Mennesker
     Der gled et glad Smil over Pjaaks Ansigt. »Tak!« hviskede hun og lukkede Øjnene, for at skjule Taarerne, som listede sig frem.
     Saa undertrykte Præsten et svagt Suk og forlod sagte det lille Kammer. »Hvad gaar der ad dig?« spurgte hans Hustru forundret. »Er du syg, du ligner dig jo ikke selv?« Men han gik ind paa sit Værelse, uden at svare noget.
     »Jeg vil se, hvad Posten bringer i Dag,« mumlede han og gik hen til sit Skrivebord, for at tage Posttasken. Der var ingen. »Pjaak!« sagde han mildt og rystede paa Hovedet.
-    »Gud forbarme sig!« raabte hans Hustru, styrtende ind i Værelset. »Høns, Ænder og Gæs ere løbne ud i Kjøkkenhaven og ødelægge alt, hvad de kan. Ingen har tænkt paa at lukke dem ind.«<pb n="116" facs="124.jpg"/> »Pjaak!« gjentog Præsten atter med en Hovedrysten.
+    »Gud forbarme sig!« raabte hans Hustru, styrtende ind i Værelset. »Høns, Ænder og Gæs ere løbne ud i Kjøkkenhaven og ødelægge alt, hvad de kan. Ingen har tænkt paa at lukke dem ind.«
+<pb n="116" facs="124.jpg"/>    »Pjaak!« gjentog Præsten atter med en Hovedrysten.
     Næste Morgen gik Folkene, som de plejede, i Marken. Fruen kom ud i Kjøkkenet; der var hverken hentet Vand eller Brænde. Præsten gik sin sædvanlige Morgentur i Haven. Der stod Blomsterne med bøjede Hoveder. Ingen havde vandet dem. I Hønsehuset larmede og støjede det. Smaakræet vilde ud. Præsten maatte selv gaa hen og lukke op for det.
     »Hvem skal bringe Posttasken?« spurgte hans Hustru, der stod i Kjøkkendøren med en forsagt Mine. »Og hvem skal bringe Maden i Marken til Folkene?«
     »Ingen har børstet vore Støvler! Skal vi tage dem ubørstede paa?« raabte Børnene i Munden paa hverandre.
     Præsten rystede paa Hovedet og skyndte sig ind paa sit Studereværelse.
     »Gud, hvilken en Dag!« udbrød Præstekonen, da hun om Aftenen, virkelig træt og udslidt, satte sig i sin Lænestol. »Det har været, som var der vendt op og ned paa alt.«
     »Har du saa tænkt paa Aarsagen hertil?« spurgte Præsten sagtmodig.
-    »Aarsagen! Ja, naar man skal gjøre alt og være overalt, saa er det saamænd let at finde Aarsagen.«<pb n="117" facs="125.jpg"/> »Ja,« sagde Præsten med et bebrejdende Blik paa sin Hustru. »Og naar saa Pjaak, som intet er og intet kan og intet gjør, ligger og har brækket Armen, naar Blomsterne staa og visne, Høns, Ænder og Gæs ødelægge Kjøkkenhaven, Posttasken hverken bliver bragt eller hentet, Støvlerne ikke børste sig selv, Brønden ikke bærer Vand ind i Kjøkkenet, og Brændeskuret ikke bærer Brænde samme Vej, naar alle disse Smaating, som Pjaak plejer at udføre ganske af sig selv, Dag efter Dag, pludselig ikke bliver udført, saa faar man endelig Øjnene op og ser, hvad Pjaak i Virkeligheden har været her i Huset, hvad hun er, og hvad hun med Tiden vil blive, og saa tror jeg nok, Kone, vi begge i vort stille Sind føle Trang til at gjøre hende en Afbigt, fordi vi hidtil har vurderet hende for lavt; ja, hvad værre er, slet ikke have vurderet hende. Hvad om vi saa for Eftertiden gjør det forsømte godt ved ikke blot selv at dømme hende efter Fortjeneste, men ogsaa ved vort Exempel lære hendes Medtjenere at gjøre det samme? — Fra i Dag af skal hun ikke mere kaldes Pjaak; hun har et Navn, hun hedder Bodil, og det Navn, tror jeg, hun vil gjøre Ære. »Det er kun Pjaak!« hører jeg dem endnu raabe. Og paa hvem, uden paa dig og mig, falde disse Ord bebrejdende tilbage?«<pb n="118" facs="126.jpg"/> Præstekonen gjorde store Øjne. Saa lang en Tale plejede hendes sagtmodige Husbond kun at holde, naar han stod paa Prædikestolen. Hun sad en lille Stund og grundede over den, medens han gik op og ned ad Gulvet og rent glemte at vedligeholde Ilden i sin Pibe. Saa rejste hun sig pludselig og gik med lette Trin, trods sin Træthed, hen til ham.
+    »Aarsagen! Ja, naar man skal gjøre alt og være overalt, saa er det saamænd let at finde Aarsagen.«
+<pb n="117" facs="125.jpg"/>    »Ja,« sagde Præsten med et bebrejdende Blik paa sin Hustru. »Og naar saa Pjaak, som intet er og intet kan og intet gjør, ligger og har brækket Armen, naar Blomsterne staa og visne, Høns, Ænder og Gæs ødelægge Kjøkkenhaven, Posttasken hverken bliver bragt eller hentet, Støvlerne ikke børste sig selv, Brønden ikke bærer Vand ind i Kjøkkenet, og Brændeskuret ikke bærer Brænde samme Vej, naar alle disse Smaating, som Pjaak plejer at udføre ganske af sig selv, Dag efter Dag, pludselig ikke bliver udført, saa faar man endelig Øjnene op og ser, hvad Pjaak i Virkeligheden har været her i Huset, hvad hun er, og hvad hun med Tiden vil blive, og saa tror jeg nok, Kone, vi begge i vort stille Sind føle Trang til at gjøre hende en Afbigt, fordi vi hidtil har vurderet hende for lavt; ja, hvad værre er, slet ikke have vurderet hende. Hvad om vi saa for Eftertiden gjør det forsømte godt ved ikke blot selv at dømme hende efter Fortjeneste, men ogsaa ved vort Exempel lære hendes Medtjenere at gjøre det samme? — Fra i Dag af skal hun ikke mere kaldes Pjaak; hun har et Navn, hun hedder Bodil, og det Navn, tror jeg, hun vil gjøre Ære. »Det er kun Pjaak!« hører jeg dem endnu raabe. Og paa hvem, uden paa dig og mig, falde disse Ord bebrejdende tilbage?«
+<pb n="118" facs="126.jpg"/>    Præstekonen gjorde store Øjne. Saa lang en Tale plejede hendes sagtmodige Husbond kun at holde, naar han stod paa Prædikestolen. Hun sad en lille Stund og grundede over den, medens han gik op og ned ad Gulvet og rent glemte at vedligeholde Ilden i sin Pibe. Saa rejste hun sig pludselig og gik med lette Trin, trods sin Træthed, hen til ham.
     »Du har Ret nu som altid,« sagde hun kjærligt og lagde sine Arme om hans Hals. »Bodil er et godt og skikkeligt Barn. Hun vil nok blive til noget i Tiden, og denne Dag har lært mig, at hun allerede har været mer for os, end vi selv have vidst. Jeg er glad, vi have faaet Øjnene op for det i Tide.«
     »I Tide,« svarede Præsten og rystede paa Hovedet. »Du mener nok før, at det var paa Tide. Lad os begge gaa over og se til hende.«
     »Bodil,« sagde Præstekonen og bøjede sig bevæget over den lille Pige. »Vi have ikke skjønnet nok paa dig. Men fra i Dag af skal det blive anderledes.«
@@ -732,7 +744,7 @@ Du spurgte mig i Gaar, Frederik, om store Mennesker
   <subtitle>Af Carl Krone.</subtitle>
   <firstline>Katten havde faaet Killinger</firstline>
   <source pages="120-122"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
