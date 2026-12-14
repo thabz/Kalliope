@@ -93,9 +93,8 @@ if kraken_path=$(command -v kraken 2>/dev/null); then
 fi
 
 printf '\nRecommended roles\n'
-printf '%-25s %s\n' 'Historical OCR / Fraktur :' kraken
+printf '%-25s %s\n' 'OCR model selection      :' tools/select-ocr-model
 printf '%-25s %s\n' 'PDF -> image             :' pdftoppm
 printf '%-25s %s\n' 'Existing PDF text        :' pdftotext
 printf '%-25s %s\n' 'Image preprocessing      :' magick
 printf '%-25s %s\n' 'PDF/OCR utility          :' ocrmypdf
-printf '%-25s %s\n' 'Modern OCR fallback      :' tesseract

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="wallace" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>John Aikman</firstname>
+    <lastname>Wallace</lastname>
+  </name>
+  <!-- https://hymnary.org/text/there_is_an_eye_that_never_sleeps (rettelsen til John Julians Dictionary of Hymnology). -->
+  <period>
+    <born>
+      <date>1802-01-19</date>
+      <place>Edinburgh</place>
+    </born>
+    <dead>
+      <date>1870</date>
+      <place>Trinity</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som skotsk præst og salmedigter, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <biography-status status="not-found" checked-on="2026-12-13">
+    <checked-source id="salmonsen2">Intet opslag fundet ved søgning på John Aikman Wallace i det digitaliserede leksikon.</checked-source>
+    <note>Skotsk præst og salmedigter uden påvist dansk tilknytning. Ingen sikker biografi fundet i Salmonsens søgbare udgaver.</note>
+  </biography-status>
+</person>

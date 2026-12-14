@@ -479,8 +479,15 @@ replace fresh OCR from the page images or direct visual proofreading.
 Follow `docs/facsimile-korrektur.md` when extracting embedded images or
 rendering PDF pages.
 
+Before full OCR, follow `docs/ocr-modelvalg.md` and run
+`tools/select-ocr-model prepare SOURCE.pdf SCRATCH`. Visually transcribe and
+verify the complete sampled pages from the images independently of any OCR.
+Run `select`, then `recognize` with the same PDF and scratch directory.
+Keep the verified report and its inputs until the review checkpoint.
+Never choose a primary engine by name, font, date, confidence or prior use.
+
 For historical Danish Fraktur, use `$prepare-fraktur-ocr` before transcription
-to create a validated scratch bundle with cleaned image variants, distributed
+to create a separate supplementary scratch bundle with cleaned image variants, distributed
 text-dense benchmark pages and separate Tesseract readings. Consume its TXT and
 TSV files as OCR evidence while retaining the bundle's page IDs and hashes. Do
 not copy its sampling heuristic into this skill, infer layout from its TSV
@@ -1773,7 +1780,7 @@ Create and verify the checkpoint with:
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js create \
   /tmp/<work>-checkpoint.json /tmp/<work>-findings.jsonl \
   /tmp/<work>-pages.jsonl /tmp/<work>-review.json \
-  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json
+  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json SOURCE.pdf SCRATCH
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js verify \
   /tmp/<work>-checkpoint.json
 ```
@@ -1887,6 +1894,7 @@ For a complete import, all applicable items below must be true:
 - [ ] The findings JSONL register preserves every finding and has no `open` or
       `fixed` status.
 - [ ] The PDF's existing OCR layer was not trusted as the transcription source.
+- [ ] The primary OCR model was selected by verified CER for this PDF.
 - [ ] OCR working images were rendered at 300 DPI.
 - [ ] The generated facsimile was synchronized to the Kalliope server and
       `npm run check-facsimiles` passed against the public `000.jpg`.

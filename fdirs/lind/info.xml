@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lind" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peter Engel</firstname>
+    <lastname>Lind</lastname>
+    <pseudonym>r. l. d.</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1814-04-08</date>
+      <place>Christianshavn</place>
+    </born>
+    <dead>
+      <date>1903-02-19</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q15481578</wikidata>
+    <wikipedia-da>P.E. Lind</wikipedia-da>
+    <viaf>61944670</viaf>
+    <gnd>102561737</gnd>
+    <biografisk-leksikon-lex-dk>P.E._Lind</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

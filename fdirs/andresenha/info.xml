@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="andresenha" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Albert</firstname>
+    <lastname>Andresen</lastname>
+    <fullname>Hans Albert Andresen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1834-04-28</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1913-04-27</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som teknisk forfatter og aktuar, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Albert_Andresen</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>AAlbertAndresen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

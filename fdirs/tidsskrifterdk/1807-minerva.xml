@@ -4,14 +4,41 @@
   <title>Minerva</title>
   <breadcrumbtitle>1807</breadcrumbtitle>
   <year>1807</year>
-  <source id="bd87" href="https://uforbederlig.dk/tidsskrifter/Minerva-22aarg.htm">
-    <title>Ny Minerva</title>
-    <volume>87</volume>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-13T16:31:57+01:00"/>
+  </proofreadings>
+  <errata in="bd87" status="reviewed" pages="[upagineret]" facsimile-pages="345"/>
+  <errata in="bd88" status="reviewed" pages="[upagineret]" facsimile-pages="345"/>
+  <notes>
+    <note editorial="true">Kun digte og øvrige versbidrag er medtaget fra årets første halvdel, bind 87–88. Prosaartikler, anmeldelser, korte verscitater og omslagsdigte er udeladt.</note>
+  </notes>
+  <pictures>
+    <picture src="1807-minerva-87-p1.jpg" type="titlepage" primary="true">
+      <transcription>Maanedskriftet / Ny Minerva. // Januarii, Februarii og Martii, / 1807. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
+    </picture>
+    <picture src="1807-minerva-88-p1.jpg" type="titlepage">
+      <transcription>Maanedskriftet / Ny Minerva. // April, Mai og Junii, / 1807. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
+    </picture>
+  </pictures>
+  <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. S. 113–224 erstattet med samme tryks farveskanning https://www.nb.no/items/6595c1a45ba9fda1e5ced09a7eabf4d3; s. 225–332, titelblad og indhold med https://www.nb.no/items/c74be627ba8f2407882c574f6c2fcd7e. Fælles rettelsesliste fra majomslagets inderside tilføjet som 344.jpg; den vedrører kun udeladt prosa i bind 87, s. 253, 262, 272 og 293, og bind 88, s. 156. -->
+  <source id="bd87" href="https://books.google.com/books?id=0YY3AAAAMAAJ" facsimile="1807-minerva-87" facsimile-pages-num="345">
+    <title>Maanedskriftet Ny Minerva</title>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>87 (22. årgangs 3. bind)</volume>
+    <place>Kiøbenhavn</place>
+    <publisher>Directeur Johan Frederik Schultz</publisher>
+    <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1807</year>
   </source>
-  <source id="bd88" href="https://uforbederlig.dk/tidsskrifter/Minerva-22aarg.htm">
-    <title>Ny Minerva</title>
-    <volume>88</volume>
+  <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. S. 113–224 erstattet med samme tryks farveskanning https://www.nb.no/items/a6279a2670ded38500810c8e32942cfc; s. 225–332, titelblad og indhold med https://www.nb.no/items/98219aa6517cefa7767e5935b6912c13. Fælles rettelsesliste fra majomslagets inderside tilføjet som 344.jpg; den vedrører kun udeladt prosa i bind 87, s. 253, 262, 272 og 293, og bind 88, s. 156. -->
+  <source id="bd88" href="https://books.google.com/books?id=Goc3AAAAMAAJ" facsimile="1807-minerva-88" facsimile-pages-num="345">
+    <title>Maanedskriftet Ny Minerva</title>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>88 (22. årgangs 4. bind)</volume>
+    <place>Kiøbenhavn</place>
+    <publisher>Directeur Johan Frederik Schultz</publisher>
+    <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1807</year>
   </source>
   <source id="bd89" href="https://uforbederlig.dk/tidsskrifter/Minerva-23aarg.htm">
@@ -25,5 +52,4121 @@
     <year>1807</year>
   </source>
 </workhead>
-<workbody/>
+<workbody>
+
+<section level="1">
+<head>
+  <title>Januar 1807</title>
+</head>
+<content>
+<text id="hedegaardjc2026121301" author="hedegaardjc">
+<head>
+  <title>Themistokles</title>
+  <subtitle>Frit efter Metastas</subtitle>
+  <linktitle>Themistokles, Første Act</linktitle>
+  <firstline>Hvad er din Agt</firstline>
+  <notes>
+    <note editorial="true">Se også Hedegaards <xref poem="hedegaardjc2026121302"/>.</note>
+  </notes>
+  <source in="bd87" pages="73-101" facsimile-pages="81-109"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<center>ved<br/>Joh. Christ. Hedegaard,<br/>Krigsraad.</center>
+</prose>
+<castList>
+<head>
+  Personerne.
+</head>
+<castItem><role>Xerxes,</role> <roleDesc>Konge i Persien.</roleDesc></castItem>
+<castItem><role>Themistokles.</role></castItem>
+<castGroup rend="braced">
+<castItem><role>Aspasia</role></castItem>
+<castItem><role>Neokles</role></castItem>
+<roleDesc>hans Børn.</roleDesc>
+</castGroup>
+<castItem><role>Roxane,</role> <roleDesc>en Prindsesse af kongeligt Blod, elsket af Xerxes.</roleDesc></castItem>
+<castItem><role>Lysimak,</role> <roleDesc>Gesandt fra Grækenland.</roleDesc></castItem>
+<castItem><role>Sebast,</role> <roleDesc>Xerxes’s Fortrolige.</roleDesc></castItem>
+</castList>
+<poetry>
+<nonum><center><w>Første Act.</w></center></nonum>
+
+<nonum><center><w>Første Scene.</w></center></nonum>
+<nonum><center><wrap>Themistokles og Neokles.</wrap></center></nonum>
+
+<nonum><center>Themistokles.</center></nonum>
+Hvad er din Agt?
+
+<nonum><center>Neokles.</center></nonum>
+                      O lad mig straffe den
+Hovmodige! Du mærkede dog vel,
+Med hvilken Mine han, min Fader! hørte
+<pb n="74" facs="081.jpg"/>Paa din Begiæring? og hvormange slige
+Fornærmelser bør vi da taale?
+
+<nonum><center>Themistokles.</center></nonum>
+                                  Tæm
+Utidig Hidsighed! — Endnu du troer
+I Grækenland at være, og at see
+Mig staae, omringet af den Hyklerskare,
+Der stimler om hver Lykkens Yngling; nei!
+Alt er forandret; Skiæbnens Love bør
+Den Viise underkaste sig med Taalmod.
+See denne Borg er Fiendens; og jeg
+Er ikke meer Athenens Haab og Yndling.
+Landflygtig, betlende, ukiændt, forladt,
+Jeg vandrer om, som den, der Alt har tabt.
+Kuns een Ting — men det Bedste og — mig blev
+Tilbage: min Standhaftighed.
+
+<nonum><center>Neokles.</center></nonum>
+                              Just den
+Opægger mig: Jeg seer dig udelukt
+Fra disse Mure, som du med dit Blod
+Har reddet; hvor du end dig vender hen,
+Dig Fædrelandets grumme Had forfølger;
+Ei under det dig et Asyl, ja higer
+At drive det saavidt, du ei skal finde
+Et Jordsmon, hvor du fæste kan din Fod;
+Og dog, og dog jeg hører ingen Klage,
+Og dog jeg seer dig rolig! O hvorledes
+<pb n="75" facs="082.jpg"/>Kan du med saadan Siælero betragte
+En slig vanartig og usalig Skiæbne?
+
+<nonum><center>Themistokles.</center></nonum>
+Min Søn! paa Livets Bane du end er
+En ung og uerfaren Vandrende,
+Og derfor synes dig hver Hændelse
+Saa overdreven. Din Forbauselse
+Jeg ei fordømmer: thi Forundring er
+En Datter af Vankundighed, men og
+Til Viisdom Moder. Dette Had, hvis Grund
+Du ikke fatter, er, som oftest, Lønnen
+For store, vigtige Velgierninger.
+Den Utaknemmelige — deres Tal
+Er stort — han hader Vægten af Velgierningen
+Selv i Velgiøreren, mens denne elsker
+Hiin desto høiere, da selv han var
+Velgiøreren? See, derfor hades jeg
+Af Fædrelandet, som jeg elsker høiest.
+
+<nonum><center>Neokles.</center></nonum>
+Jeg skulde taale Alt, hvis Mennesker
+Blot krænkede Retfærdighedens Love;
+Men ogsaa Guderne ....
+
+<nonum><center>Themistokles.</center></nonum>
+                          Hvad, Guderne!
+
+<nonum><center>Neokles.</center></nonum>
+Er denne sørgelige Skiæbne da
+Belønning for din Tapperhed?
+
+<pb n="76" facs="083.jpg"/><nonum><center>Themistokles.</center></nonum>
+                            Du mellem
+Den blide og ublide Skiæbne ei
+Kan skielne, hvilken er Belønning, hvilken
+Er Revselse.
+
+<nonum><center>Neokles.</center></nonum>
+              Hvorledes?
+
+<nonum><center>Themistokles.</center></nonum>
+                            Dyden
+Selv under Modgang luttres, og i Medgang
+Den taber sig. Klar er jo Bækken, naar
+Den rinder mellem Stenene, men hvis
+Den stille staaer, da bli’r den ureen; Sværdet,
+Der ligger hen til ingen Brug og Nytte,
+Det skinnede i Krigen, under Freden
+Henruster det.
+
+<nonum><center>Neokles.</center></nonum>
+              Men denne Overgang
+Fra Seierskrandsen til saa haard en Skiæbne ...
+
+<nonum><center>Themistokles.</center></nonum>
+Den fierne Fremtid mere — det er muligt —
+Misunde skal mig denne Tilstand, end
+Triumpherne.
+
+<nonum><center>Neokles.</center></nonum>
+            Lad end saa være; men
+Hvad har bevæget dig, paa dette Sted
+At løbe lige ind i nye Farer!
+<pb n="77" facs="084.jpg"/>Du regner da for intet Grækers Had?
+Du og for Persers Hævn dig blotte vil?
+Og glemme, det bestormede Athen
+Ved dig blev reddet, da du trodsed’ Xerxes
+Og Broen, som Forvovenhed lod slaae.
+Du ikke troe en Konges Had at vare
+Kuns blot et Døgn! Hvis du opdages nu,
+Hvor flygter du da hen? du overalt
+Har Fiender, men her dig Alle hade.
+Enhver jo i det store Nederlag
+Ved dig har seet sig sørgelig berøvet
+En Fader eller Søn, en Ven og Slægtning.
+O, lad os flygte!
+
+<nonum><center>Themistokles.</center></nonum>
+                      Tie! sig Nogen nærmer;
+Gak bort, og vent mig i hiin skiulte Krog.
+
+<nonum><center>Neokles.</center></nonum>
+Og jeg, min Fader! ei hos dig maa blive?
+
+<nonum><center>Themistokles.</center></nonum>
+Jeg stoler ei paa din Sagtmodighed,
+Og vores Tilstand høilig kræver den.
+
+<nonum><center>Neokles.</center></nonum>
+Men ...
+
+<nonum><center>Themistokles.</center></nonum>
+            Adlyd!
+
+<nonum><center>Neokles.</center></nonum>
+                      I det mindste du dog søge
+At redde, frelse dig i dette Uveir.
+
+<pb n="78" facs="085.jpg"/><nonum><center>Themistokles.</center></nonum>
+Gak! tie! og haab!
+
+<nonum><center><w>Anden Scene.</w></center></nonum>
+<nonum><center><wrap>Aspasia, Sebast, og Themistokles afsides.</wrap></center></nonum>
+
+<nonum><center>Themistokles.</center></nonum>
+<nonum><wrap>(Denne synes, efter hans Dragt og Mine at regne, at være en fornem Mand; han vil være mere høflig; ham tør jeg vel spørge ... men han medbringer et Fruentimmer, der forekommer mig, efter Dragten, som en Grækerinde.)</wrap></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+O bliv!
+
+<nonum><center>Sebast.</center></nonum>
+        Aspasia! jeg kan ei blive,
+Thi Kongen venter mig. Farvel! jeg gaaer.
+
+<nonum><center>Aspasia.</center></nonum>
+Kuns blot et Øieblik! siig, er det sandt,
+Det grusomme Edikt?
+
+<nonum><center>Sebast.</center></nonum>
+                      Ja, det er Sandhed:
+Den, som Temistokles til Xerxes bringer,
+Død eller levende, en stor Belønning
+Kan vente sig.
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+Den ulyksaligste blandt alle Fædre!
+
+<nonum><center>Themistokles <small>træder frem.</small></center></nonum>
+Min Herre! De tillade mig at spørge,
+<pb n="79" facs="086.jpg"/>Om Adgang aaben staaer til Xerxes Throne
+For hver, og da, til hvilken Tid, og hvor?
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+O, at min Fader havde Nys herom!
+
+<nonum><center>Sebast <small>med Foragt.</small></center></nonum>
+Du herom spørge kan en Anden.
+
+<nonum><center>Themistokles.</center></nonum>
+                                  Hvis
+Jeg feilede, du underrette mig
+Med Mildhed om Vildfarelsen; som Fremmed,
+Mig Landets Skikke ere ubekiændte.
+
+<nonum><center>Sebast.</center></nonum>
+Aspasia! farvel!
+
+<nonum><center><w>Tredie Scene.</w></center></nonum>
+<nonum><center><wrap>Themistokles og Aspasia.</wrap></center></nonum>
+
+<nonum><center>Themistokles.</center></nonum>
+Den ufordragelige Stolte!
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+                          Guder!
+Send ei min Fader hen til denne Strandbred!
+
+<nonum><center>Themistokles <small>for sig.</small></center></nonum>
+Hos denne Grækerinde vil jeg søge
+Oplysning midlertid. Min smukke Pige
+Hvis Himlen ... men, hvad seer jeg!
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+Du Himmel! denne er min Fader, eller
+Han ligner ham.
+
+<pb n="80" facs="087.jpg"/><nonum><center>Themistokles.</center></nonum>
+                  Aspasia!
+
+<nonum><center>Aspasia.</center></nonum>
+                            Min Fader!
+
+<nonum><center>Themistokles.</center></nonum>
+Min Datter!
+
+<nonum><center>Aspasia.</center></nonum>
+                Flygt! o flygt!
+
+<nonum><center>Themistokles.</center></nonum>
+                                Endnu du lever?
+
+<nonum><center>Aspasia.</center></nonum>
+O flygt, o flygt! min kiære, kiære Fader!
+Siig, hvilken sørgelig, forvorpen Stierne
+Har ført dig hid til denne Kongeborg?
+Ak! Xerxes vil din Død; Belønning har
+Han lovet den, som bringer dig; nu, dvæl
+Ei længer, du opdages kunde let.
+
+<nonum><center>Themistokles.</center></nonum>
+Med denne overdrevne Frygt du selv
+Mig kan forraade. — Siig mig, da til Argos,
+For at unddrage dig fra Krigens Bulder,
+Du hensendt blev, da strandede jo Skibet,
+Som førte dig?
+
+<nonum><center>Aspasia.</center></nonum>
+                  Det strandede, og Ingen
+Blev reddet, kuns jeg Ulyksalige
+Sank ei i Dødens Svælg; med Friheds Tab
+Mit Liv blev kiøbt.
+
+<pb n="81" facs="088.jpg"/><nonum><center>Themistokles.</center></nonum>
+                    Hvordan?
+
+<nonum><center>Aspasia.</center></nonum>
+                              Et fiendtligt Skib
+— En Gysen giennemfarer mine Lemmer —
+Mig raned’ halvdød bort fra Havets Bølger,
+Og bragte mig, som Fange, her til Stedet.
+
+<nonum><center>Themistokles.</center></nonum>
+Veed man dit Fødselssted?
+
+<nonum><center>Aspasia.</center></nonum>
+                          Nei! som en Gave
+Mig Xerxes, ukiændt, skiænkede til sin
+Roxane. O, hvor ofte har jeg paa
+Dig kaldt! Hvor ofte har ei mine Bønner
+Bestormet Himlen: at jeg engang maatte
+Dig see igien. — Da frygtede jeg ei
+Saa sørgeligen dette Ønske opfyldt.
+
+<nonum><center>Themistokles.</center></nonum>
+Vær rolig, Datter! Sorg og Glæde grændse
+Nær til hinanden; Overgangen ofte
+Er Øieblikkets Værk. Ja, selv i Dag
+Vor Skiæbne kan en anden Mine faae.
+Alt nu jeg mindre er ulykkelig,
+Da jeg dig finder.
+
+<nonum><center>Aspasia.</center></nonum>
+                    Men hvorledes finder
+Min Fader mig? som Fange; og hvorledes
+<pb n="82" facs="089.jpg"/>Er du vel kommet her? forviist, landflygtig!
+O, arme Fader! hvor er nu den Glands,
+Du skinned’ i? den Pragt, den Rigdom,
+De Tienere og Venner ... Guderne
+De ere uretfærdige! Athen!
+Hvor er du utaknemmelig! hvi bærer
+End Kloden dig! hvi tav du og dit Lynild,
+O Jupiter! ...
+
+<nonum><center>Themistokles.</center></nonum>
+                  Fornuftig Maadehold
+Du bruge i din Sorg — hvo Fædrelandet
+Kan ønske ødelagt, er ei min Datter.
+Saa skiændig jeg dig ikke tænke vil.
+
+<nonum><center>Aspasia.</center></nonum>
+Dets Brøde ved dit Forsvar end forøges.
+
+<nonum><center>Themistokles.</center></nonum>
+Nei aldrig ...
+
+<nonum><center>Aspasia.</center></nonum>
+                Flygt fra denne Himmelegn!
+
+<nonum><center>Themistokles.</center></nonum>
+Hvad frygter du, da jeg, ukiændt af Alle ...
+
+<nonum><center>Aspasia.</center></nonum>
+Du ukiændt! Nei, hvo kiænder ikke dig,
+Themistokles? din ædle Siæl, som læses
+I dine Ansigtstræk, forraader dig,
+Og just i Dag er Faren allerstørst:
+Til Susa er en Taler kommen fra
+Athenen; for hans Følge hvo kan skiule ...
+
+<pb n="83" facs="090.jpg"/><nonum><center>Themistokles.</center></nonum>
+Siig, kiænder du ham?
+
+<nonum><center>Aspasia.</center></nonum>
+                        Nei, men snart vil Kongen
+Ham høre; hisset kan du Folket see,
+Som iler hen til det bestemte Sted.
+
+<nonum><center>Themistokles.</center></nonum>
+Kan hver gaae did?
+
+<nonum><center>Aspasia.</center></nonum>
+                      Ja!
+
+<nonum><center>Themistokles.</center></nonum>
+                          Bliv da her; det Ønske,
+Jeg længe næret har, at see min Fiende,
+Tilfreds jeg stille vil.
+
+<nonum><center>Aspasia.</center></nonum>
+Stands! o jeg Arme! hvad begynder du!
+Du vil da, jeg skal døe af Skræk! O, hvis
+Du elsker mig, lad den Beslutning fare!
+Ved denne seiervante Haand, som nu
+Jeg skiælvende, ydmygeligen kysser,
+Ved Fædrelandet, som du ikke taaler
+Fornærmet, som du elsker, skiøndt det dig
+Forfølger, som, skiøndt utaknemmelig,
+Du dog forsvarer ...
+
+<nonum><center>Themistokles.</center></nonum>
+                      Lad mig trykke dig
+Op til min Barm. Dit Hiertes Banken vidner
+<pb n="84" facs="091.jpg"/>Om elsket Datters ømme Sindelag.
+Du ei fornedre dig! Om mig du ei
+Bekymre dig! Lev vel! Imidlertid
+Du af din Fader lære at foragte
+Den barske Lykkes Aasyn ...
+
+<nonum><center><w>Fierde Scene.</w></center></nonum>
+<nonum><center><wrap>Aspasia. Roxane.</wrap></center></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+Hvor hver en Nerve bæver!
+
+<nonum><center>Roxane.</center></nonum>
+                              Grund jeg har
+Tidt over dig, Aspasia! at klage.
+Hvi søger du at lægge Skiul paa din
+Saa lykkelige Fremgang? hvis jeg torde
+Ei haabe, du Veninde var, saa dog
+Jeg ventede mig meer Oprigtighed.
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+Themistokles opdaget er!
+
+<nonum><center>Roxane.</center></nonum>
+                        Du blegner!
+Er taus! det er da Sandhed! slig en Uven
+Jeg ved min Side har!
+
+<nonum><center>Aspasia.</center></nonum>
+                          Prindsesse!
+
+<nonum><center>Roxane.</center></nonum>
+                                      Tie!
+Du Utaknemmelige! — Jeg dig aabner
+<pb n="85" facs="092.jpg"/>Min hele Siæl, paa dig jeg stoler, og
+Imidlertid du Xerxes Hierte fra
+Mig lumskelig vil liste.
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+                      O, hun taler
+Ei om min Fader.
+
+<nonum><center>Roxane.</center></nonum>
+                    Er da sligt Belønning
+For de Velgierninger, jeg viste dig?
+
+<nonum><center>Aspasia.</center></nonum>
+Du uden Grund er opbragt, uden Grund
+Du paa mig vredes; længe nok du eie
+Din Xerxes Hierte; jeg det ikke dig
+Vil stridig giøre; jeg mig kiænder selv,
+Og ei mit Haab til Thronen stiger op.
+
+<nonum><center>Roxane.</center></nonum>
+Du ei forstille dig! jeg tusind Grunde
+Har til min Frygt: fra første Gang at Xerxes
+Dig saae, han ligegyldig blev; jeg mærker,
+Med Agtsomhed han Øiet paa dig hæfter.
+Forvirret, sandsesløs han er, naar jeg
+Om Elskov taler; og naar da han trygler
+Tilgivelse for al sin Lunkenhed,
+Han skyder Skylden paa sit Rige, som
+Hans hele Omsorg kræver.
+
+<nonum><center>Aspasia.</center></nonum>
+                              Muligen
+Han Medynk med mig bær.
+
+<pb n="86" facs="093.jpg"/><nonum><center>Roxane.</center></nonum>
+                            Hvad Medynk synes,
+Ei altid Medynk er.
+
+<nonum><center>Aspasia.</center></nonum>
+                        For stor en Afstand
+Er mellem Xerxes og Aspasia.
+
+<nonum><center>Roxane.</center></nonum>
+Langt større Amor ofte saæs at jævne.
+
+<nonum><center>Aspasia.</center></nonum>
+Men jeg er fremmed.
+
+<nonum><center>Roxane.</center></nonum>
+                      Dette just jeg frygter:
+Hvor Havet haver Overflod paa Perler,
+De agtes ikke stort, men blandt os ere
+De siældne, derfor agtes de som Skatte.
+
+<nonum><center>Aspasia.</center></nonum>
+Jeg beder dig, Roxane! søg dog ei
+Dig selv at martre; Xerxes, dig, og mig
+Fornærmer du. Hvis Elskov havde Deel
+I al den bittre Sorg, mit Hierte trykker,
+Dens Gienstand Xerxes aldrig kunde blive.
+Aspasia begriber ei endnu,
+Hvorledes man sin Elskov kan forvexle.
+
+<nonum><center>Roxane.</center></nonum>
+Du altsaa ....
+
+<pb n="87" facs="094.jpg"/><nonum><center><w>Femte Scene.</w></center></nonum>
+<nonum><center><wrap>Sebast og de Forrige.</wrap></center></nonum>
+
+<nonum><center>Sebast.</center></nonum>
+Prindsesse! hvis du ønsker Taleren
+At see, paa Veien han til Kongen er.
+
+<nonum><center>Roxane.</center></nonum>
+Jeg kommer!
+
+<nonum><center>Aspasia.</center></nonum>
+                Siig mig, er hans Navn bekiændt?
+
+<nonum><center>Sebast.</center></nonum>
+Det Lysimakus er.
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+                  O Gud, min Elsker!
+Hvi kommer han?
+
+<nonum><center>Sebast.</center></nonum>
+                      Man siger, at han søger
+Themistokles.
+
+<nonum><center>Aspasia <small>for sig.</small></center></nonum>
+              Saa er da ogsaa han
+Min Faders Fiende. Vil hele Verden
+Forent sig mod en Ulykkelig?
+
+<nonum><center>Roxane.</center></nonum>
+Du gaae foran, Sebast! Aspasia!
+Forraad mig ei!
+
+<nonum><center>Aspasia.</center></nonum>
+                  O, lad dit Hierte
+Ei nære slig en Jalousie, hvor kan
+<pb n="88" facs="095.jpg"/>Saa usel Lidenskab faae Indpas hos
+En ædel Siæl?
+
+<nonum><center><w>Siette Scene.</w></center></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+Saa er det sandt, at Lysimakus selv
+Forfølger her min Fader. Alt han har
+Mig glemt, den Ubestandige! han troer
+Mig død, og at det Daarskab er at vise
+Mod Døde Troskab. Denne Krænkelse
+Endnu tilbage var, I grumme Stierner!
+
+<nonum><center><w>Syvende Scene.</w></center></nonum>
+<nonum><center><wrap><small>(En prægtig Sal, bestemt til offentlige Audiencer; paa den ene Side en Throne, paa den anden Udsigt til Staden.)</small></wrap></center></nonum>
+<nonum><center><wrap>Themistokles og Neokles, derefter Xerxes og Sebast</wrap></center></nonum>
+<nonum><center><wrap>med et talrigt Følge.</wrap></center></nonum>
+
+<nonum><center>Neokles.</center></nonum>
+Hvor trænger du dig frem, min Fader! jeg
+Dig ei begriber; hvert et Blik jeg frygter.
+Mig hvert et Øie synes paa dig hæfter —
+Her kommer Kongens Vagt; o lad os gaae!
+
+<nonum><center>Themistokles.</center></nonum>
+Blandt Folket her vi let os skiule kan.
+
+<nonum><center>Neokles.</center></nonum>
+O, Faren den er stor!
+
+<nonum><center>Themistokles.</center></nonum>
+                      Saa tie dog stille!
+
+<pb n="89" facs="096.jpg"/><nonum><center>Neokles.</center></nonum>
+Jeg skiælver!
+
+<nonum><center>Xerxes.</center></nonum>
+              Lad Gesandten træde frem. —
+Endnu, Sebast! Themistokles man skiuler?
+Saa liden Lokkekraft har da min Gunst
+Og mine Løfter!
+
+<nonum><center>Sebast.</center></nonum>
+                  Længe skiult han ikke
+Skal blive; alt for vel jeg Fangegarnet
+Har spændt.
+
+<nonum><center>Xerxes.</center></nonum>
+            Ja aldrig, aldrig bli’r jeg rolig,
+Saalænge han skal drage Aande; han
+Saae Xerxes flygte; hver det er bekiændt,
+At jeg, der fyldte op ægeiske Hav
+Med mange, mange Skibe, maatte mig
+Til liden Baad betroe; at, for at stille
+Min Tørst, jeg maatte, liig en Betler, trygle
+Om plumret, blodigt Vand, ret som det var
+En lækker Drik. — Og den, som sig kan rose
+Af sligt, han skulde leve! Aldrig, aldrig!
+Nei, det skal ikke skee! Slig Ærgrelse
+Mig ei fortære skal!
+
+<nonum><center>Neokles.</center></nonum>
+                      O, hørte du ...
+
+<nonum><center>Themistokles.</center></nonum>
+Jeg hørte.
+
+<pb n="90" facs="097.jpg"/><nonum><center>Neokles.</center></nonum>
+            Flygt da bort!
+
+<nonum><center>Themistokles.</center></nonum>
+                            Nei, vær dog rolig!
+
+<nonum><center><w>Ottende Scene.</w></center></nonum>
+<nonum><center><wrap>Lysimakus med Følge af Græker, og de Forrige.</wrap></center></nonum>
+
+<nonum><center>Lysimakus.</center></nonum>
+Du ypperste Monark! skiøndt Fiende
+Du er, ei blot din høie Majestæt
+Athenen hylder; af dit ædle Hierte,
+Hvis Godhed strækker vidt, som Rigets Grændser,
+Den og en Gave venter sig, langt større
+End alle Gaver.
+
+<nonum><center>Xerxes.</center></nonum>
+                  Er det blot ei Fred,
+Da sæt dig ned, og tael!
+
+<nonum><center>Neokles <small>for sig.</small></center></nonum>
+                          O, Lysimakus?
+
+<nonum><center>Themistokles.</center></nonum>
+Ja det er ham.
+
+<nonum><center>Neokles.</center></nonum>
+                Saa kiær en Ven! han kunde
+Dog hielpe dig.
+
+<nonum><center>Themistokles.</center></nonum>
+                Tie, eller gak herfra!
+
+<nonum><center>Lysimakus.</center></nonum>
+Regenters fælles Interesse er
+<pb n="91" facs="098.jpg"/>At undertrykke hver, som vil forstyrre
+Den offentlige Fred. Selv Fiender
+Her række bør hinanden hielpsom Haand;
+Forbryderen at byde Fristed, er
+Mod Alle aabenbar Fornærmelse:
+Thi Haab om sligt det lokker let til Feiltrin. —
+Themistokles (tilgiv mig, ædle Ven!)
+Han er Forbryderen, Athenen søger.
+Den kunde fordre ham leveret, men
+Den som en Gave ham udbeder sig.
+
+<nonum><center>Neokles <small>for sig.</small></center></nonum>
+O skrækkelige Fordring! falske Ven!
+
+<nonum><center>Themistokles <small>for sig.</small></center></nonum>
+Oprigtigt Borgersind!
+
+<nonum><center>Xerxes.</center></nonum>
+                      For Tiden vil
+Jeg ikke undersøge, hvi du kom,
+Ei heller nu man trygt til Eders Ord
+Tør fæste Liid! med al den Kunst, hvormed
+Din sleske Tale du besmykke vil,
+Dog din dumdristige Begiæring ei
+Kan skiules. Ei Athenens Ro mig angaaer!
+Skal jeg udføre, hvad I lyste at
+Befale? hvo har nogensinde indført
+Blandt Fiender slig Skik? Siig, kommer du,
+At give Love eller Raad? de første
+Jeg taaler ei, det sidste er mig mistænkt.
+<pb n="92" facs="099.jpg"/>O lad en Luftning af en liden Seier
+Ei Eder blæse op; thi Grækers Skiæbne
+End uvis er, og Veien til Athenen
+End aaben staaer for Xerxes. —
+
+<nonum><center>Lysimakus.</center></nonum>
+                                Til hvad Nytte
+Kan da Themistokles for Eder være?
+
+<nonum><center>Xerxes.</center></nonum>
+Det skal du faae at vide, naar han først
+Er i min Vold.
+
+<nonum><center>Lysimakus.</center></nonum>
+                  Endnu han er det ei?
+
+<nonum><center>Xerxes.</center></nonum>
+Var han det end, jeg dig ei Regnskab skylder.
+
+<nonum><center>Lysimakus.</center></nonum>
+Dit Had, o Herre! det forblinder dig
+For meget, hvis en fredelig Forening ...
+
+<nonum><center>Xerxes.</center></nonum>
+Jeg dig forbudet har, om Fred at tale.
+
+<nonum><center>Lysimakus.</center></nonum>
+Det er vel saa, men ...
+
+<nonum><center>Xerxes.</center></nonum>
+                        Tie, jeg veed din Mening,
+Og min dig og forklaret er. Drag bort!
+
+<pb n="93" facs="100.jpg"/><nonum><center><w>Niende Scene.</w></center></nonum>
+<nonum><center><wrap>Xerxes, Sebast, Themistokles, Neokles.</wrap></center></nonum>
+
+<nonum><center>Xerxes.</center></nonum>
+Saa Grækenland formoder, at blandt Perser
+Themistokles skal findes! Du udfritte,
+Om Rygtet Sandhed er! — Kuns dette Offer
+Mit Had kan kiølne.
+
+<nonum><center>Neokles <small>for sig.</small></center></nonum>
+                      Fader! du ei flygter!
+
+<nonum><center>Themistokles.</center></nonum>
+Nu Øieblikket er forhaanden.
+
+<nonum><center>Neokles.</center></nonum>
+                                Fader!
+
+<nonum><center>Themistokles <small>gaaer til Thronen.</small></center></nonum>
+Du mægtigste Monark!
+
+<nonum><center>Xerxes.</center></nonum>
+                          Dumdristige!
+Man bringe denne Galning bort fra Thronen!
+
+<nonum><center>Themistokles.</center></nonum>
+Ved Dødeliges Bønner Guderne
+Fortørnes ei.
+
+<nonum><center>Sebast.</center></nonum>
+              Gak bort!
+
+<nonum><center>Xerxes.</center></nonum>
+                          Man høre ham!
+Tal, Fremmede! hvad er dit Ærinde?
+
+<pb n="94" facs="101.jpg"/><nonum><center>Themistokles.</center></nonum>
+Jeg Tilflugtssted mod tunge Skiæbne søger,
+Og ikkun her jeg venter det at finde.
+Kun Xerxes eller Jupiter mig kan
+Forsvare.
+
+<nonum><center>Xerxes.</center></nonum>
+          Nu! dit Navn?
+
+<nonum><center>Themistokles.</center></nonum>
+                            Mit Fødested
+Athenen er.
+
+<nonum><center>Xerxes.</center></nonum>
+            Og som en Græker tør du
+Dig her fremstille?
+
+<nonum><center>Themistokles.</center></nonum>
+                    Ja! vel veed jeg, at
+Et saadant Navn er her Forbrydelse;
+Men min Fortieneste den dog udsletter:
+Themistokles du søger; jeg ham bringer.
+
+<nonum><center>Xerxes.</center></nonum>
+Themistokles du bringer! er det Sandhed?
+
+<nonum><center>Themistokles.</center></nonum>
+Usandhed siges ei i Kongens Aasyn.
+
+<nonum><center>Xerxes.</center></nonum>
+Saa stor Fortieneste kan ei belønnes.
+Hvor er den Gienstand for mit Had?
+
+<nonum><center>Themistokles.</center></nonum>
+                                      Han alt
+Dig her for Øiet staaer.
+
+<pb n="95" facs="102.jpg"/><nonum><center>Xerxes.</center></nonum>
+                          Hvad! du!
+
+<nonum><center>Themistokles.</center></nonum>
+                                      Ja, jeg!
+
+<nonum><center>Neokles <small>for sig.</small></center></nonum>
+Hvor skiælver jeg nu ei!
+
+<nonum><center>Xerxes.</center></nonum>
+                          Saa lidet frygter
+Du da min Vrede ...
+
+<nonum><center>Themistokles.</center></nonum>
+                      Hør, og døm mig da!
+Ja her jeg staaer, som et Exempel paa,
+Hvor lunefuld, ustadig Lykken er.
+Jeg er Themistokles, den samme, som
+Din Throne rystede, og nu jeg tyer
+Til dig, og nu hos dig jeg søger Hielp.
+Jeg veed, du mægtig er, at du er opbragt,
+Og dog det faste Haab mig fører hid,
+Du være skal mit Forsvar. Herre, Herre!
+Saa stor en Tillid har jeg til din Dyd.
+Du har mig i din Haand, du kan mig redde;
+Du og kan hævne dig. — O, hvis dit Hierte
+Af ædel Ære luer, jeg dig aabner
+En udstrakt Mark, dit ædle Hierte værdig:
+Dig selv du overvinde! ræk din Haand
+Til undertrykte Fiende! — men hvis
+Du ikkun lader dig af Harme styre,
+<pb n="96" facs="103.jpg"/>Da for et Øieblik du standse den!
+Betænk, det Fordeel ikke bringer, naar
+Man knuser den Afmægtige; men at
+Erhvervelsen af trofast Ven er Baade;
+At du er Konge, at jeg er landflygtig,
+At paa dit Ædelmod jeg stolende,
+Ved denne Strandbred, som et villigt Offer,
+Fremstiller mig. O, dette overvei,
+Og døm mig saa!
+
+<nonum><center>Xerxes.</center></nonum>
+                    O Guder! hvilken Raskhed?
+Hvo saae dens Mage? hvilket usædvanligt
+Ophøiet Mod! han, ene, vaabenløs, som Uven,
+Til Xerxes kommer, han sig mig betroer.
+Nei! dette er for meget! — O hvad er
+Din Hensigt? vil du grunde ved mit Had
+Din Ære? Nei, her skal du ikke seire.
+Kom i min Favn, hos mig du finde skal
+Alt, hvad du ventede, og til dit Forsvar
+Skal mine Riger sig bevæbne, ja
+Themistokles og Xerxes fra i Dag
+Skal være eet og samme Navn.
+
+<nonum><center>Themistokles.</center></nonum>
+                                  Min Herre!
+Din Ædelmodighed langt overstiger
+Mit største Haab. Hvad kan til Giengiæld jeg
+Vel byde dig? min Tieneste, mit Blod,
+<pb n="97" facs="104.jpg"/>Mit Liv? mod din Velgierning de dog ikke
+Kan veie op.
+
+<nonum><center>Xerxes.</center></nonum>
+                Themistokles at kalde
+Min Ven, er Alt, hvad jeg til Giengiæld ønsker;
+Dog ei du tænke, vores Strid nu har
+En Ende! Nei! skiøndt jeg det gamle Had
+Nedlægger, jeg med dig begynde vil
+En mere ædel Kamp.
+
+<nonum><center><w>Tiende Scene.</w></center></nonum>
+<nonum><center><wrap>Themistokles allene.</wrap></center></nonum>
+Ustadig Skiæbnen er; den ofte Mine
+Forandrer. Nylig vilde den forrykke
+Min Hierne. Nei! for ofte jeg dig fandt
+Snart barsk, snart blid. Jeg paa din Yndest ei
+Forlader mig, og ei din Vrede ændser!
+
+<nonum><center><w>Ellevte Scene.</w></center></nonum>
+<nonum><center><wrap>Aspasia og derefter Roxane.</wrap></center></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+Hvor er han da? Jeg Ulyksalige!
+Hvo viser mig min Fader? ei jeg seer ham,
+Og dog fremstillede han sig for Kongen;
+Neokles sagde det, han feil ei tager. —
+Prindsesse! jeg, om Bistand, Medynk beder,
+Mod Xerxes Vrede du beskiærme ham!
+
+<nonum><center>Roxane.</center></nonum>
+Din Fader?
+
+<pb n="98" facs="105.jpg"/><nonum><center>Aspasia.</center></nonum>
+              O, jeg er den Armes Datter!
+
+<nonum><center>Roxane.</center></nonum>
+Hvorledes, du?
+
+<nonum><center>Aspasia.</center></nonum>
+                  Det hielper længer ei,
+Jeg for dig dølge vil min Stand.
+
+<nonum><center>Roxane <small>for sig.</small></center></nonum>
+                                      Nu vel!
+Medbeilerinden, trodsende, sig hæve!
+
+<nonum><center>Aspasia.</center></nonum>
+Du ædelmodigen udvirke Naade
+For ham.
+
+<nonum><center>Roxane.</center></nonum>
+          For ham? Du da ei veed det Hele?
+
+<nonum><center>Aspasia.</center></nonum>
+Jeg veed, min Fader selv sig har opdaget
+For Xerxes; ei det kunde hindres af
+Min Broder; flygtende, mig denne bragte
+Det Sorgens Budskab.
+
+<nonum><center>Roxane.</center></nonum>
+                        Hør da videre ...
+
+<nonum><center><w>Tolvte Scene.</w></center></nonum>
+<nonum><center><wrap>Sebast og de Forrige.</wrap></center></nonum>
+
+<nonum><center>Sebast.</center></nonum>
+Du skynde dig, Aspasia! du kaldes
+Af Xerxes. Alt Themistokles har sagt,
+<pb n="99" facs="106.jpg"/>Du er hans Datter; aldrig viste Kongen
+Ved nogen Tidende en større Glæde!
+
+<nonum><center>Roxane <small>for sig.</small></center></nonum>
+O hvilken Sorg!
+
+<nonum><center>Aspasia.</center></nonum>
+                  At Kongens Had dog ei
+For hæftigt var! gid han det styre vilde!
+
+<nonum><center>Sebast.</center></nonum>
+Hans Had? — O han din Fader elsker høit!
+
+<nonum><center>Aspasia.</center></nonum>
+Og nylig ønskede han jo hans Død.
+
+<nonum><center>Sebast.</center></nonum>
+Nu han omfavner ham; han er hans Glæde.
+Han viser ham for Folket, og hans Tale
+Er først og sidst om sin Themistokles.
+
+<nonum><center>Aspasia.</center></nonum>
+Farvel, Roxane! jeg for Glæde neppe
+Mig fatte kan.
+
+<nonum><center><w>Trettende Scene.</w></center></nonum>
+<nonum><center><wrap>Roxane og Sebast.</wrap></center></nonum>
+<nonum><center><wrap>Sebast for sig.</wrap></center></nonum>
+Alt Jalousien paa Roxane virker!
+O haab, min Siæl!
+
+<nonum><center>Roxane.</center></nonum>
+                      Hvi iler Kongen
+At tale med Aspasia?
+
+<pb n="100" facs="107.jpg"/><nonum><center>Sebast.</center></nonum>
+                        Jeg drister
+Mig ikke til at sige dig min Mening.
+
+<nonum><center>Roxane.</center></nonum>
+Men dog ...
+
+<nonum><center>Sebast.</center></nonum>
+              Jeg troer, hun elsket er af Xerxes:
+Da han om hendes Stand var bleven oplyst,
+Man i hans Øie Glæden tindre saae,
+Og det forraadte Siælens skiulte Tanker.
+
+<nonum><center>Roxane.</center></nonum>
+Gak fra mig! Sandhed ei er i din Drøm.
+
+<nonum><center>Sebast.</center></nonum>
+O gid du havde Ret! men ei det skader,
+Det Allerværste sig at tænke muligt.
+
+<nonum><center>Roxane.</center></nonum>
+Hvad giør jeg nu?
+
+<nonum><center>Sebast.</center></nonum>
+                      Du hævne dig! o let
+For slig en Skiønhed Hævnen er! Hvor sødt
+At straffe slig en utro Elsker!
+<nonum><center><wrap><small>(Hun gaaer.)</small></wrap></center></nonum>
+
+<nonum><center><w>Fiortende Scene.</w></center></nonum>
+
+<nonum><center>Sebast.</center></nonum>
+Nu Himlen til mig smiler; Xerxes elsker
+Aspasia. Roxane harmer sig. —
+Til hendes Vrede og til Kongens Elskov
+<pb n="101" facs="108.jpg"/>Jeg Tønder lægge vil. Hvis Hævn hun ønsker,
+Et vigtigt Spil jeg vove vil; og naar
+Med hendes jeg forener mine Venner,
+Jeg frygtelig endog for Xerxes bliver.
+Maaskee til Thronen selv .. hvo veed .. vel sandt,
+Sligt Haab er dristigt, men, som oftest, gaaer
+Forvovenhed og Lykke Haand i Haand.
+
+<nonum><center><w>Ende paa første Act.</w></center></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Februar 1807</title>
+</head>
+<content>
+<text id="martini2026121302" author="martini">
+<head>
+  <title>Det menneskelige Liv</title>
+  <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Anden Sang</linktitle>
+  <firstline>Alt Timeligt forandrer sig</firstline>
+  <notes>
+    <note editorial="true">Se også <xref poem="martini2026121301"/> og <xref poem="martini2026121303"/>.</note>
+  </notes>
+  <source in="bd87" pages="141-156" facsimile-pages="149-164"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>Anden Sang.<footnote>See første Sang i Octobermaaneds Hæfte.</footnote></center></nonum>
+Alt Timeligt forandrer sig,
+Kun Gud er uforanderlig.
+<pb n="142" facs="149.jpg"/>Snart smiler, festlig prydet, Jorden,
+Snart rystes den af Himlens Torden,
+I natlig Mørke hyllet ind;
+Snart Havet op mod Himl’n bruser,
+Og Stormen koldt fra Norden suser;
+Snart vifter lunkne Vestenvind.
+<pb n="143" facs="150.jpg"/>Saaledes smiler, bruser, bølger
+Den mennesk’lige Skiæbne her,
+Og Held, som Vanheld, stedse nær
+Hver Dødelig paa Livets Bane følger.
+See Croesus<footnote>Croesus er saa bekiendt, at neppe nogen Læser vil savne her en forklarende Anmærkning.</footnote> med sit Guld, sin Magt!
+Hans synes Lykkens Gunst at nyde.
+See Croesus paa et Baal er lagt,
+Og Jammerskrig høit fra hans Læbe lyde.
+Abdolominus<footnote>Da Alexander den Store havde forjaget Strato, Konge i Sidon, indsatte han Abdolominus, en fattig Gartner, i hans Sted.</footnote> sparsomt Brød
+Ved daglig Sveed og Møie nød.
+Nu Alexander ham en Throne giver;
+En Gartner Sidons Konge bliver.
+
+Alt Timeligt forandrer sig;
+Kun Gud er uforanderlig.
+I evig Kredsløb ruller Jorden
+Om Polerne i Syd og Norden;
+Dog ei det mindste Solegran,
+Dog ei den mindste Draabe Vand
+Tilintetgiøres og forsvinder.
+En Taare, som fra Øiet rinder,
+Af Veemods Smerte presset ud,
+<pb n="144" facs="151.jpg"/>Maaskee som Perledug skal smile
+Engang i Morgenrødens Glands
+Paa en Hyrdindes Blomsterkrands;
+Maaskee, som Tegn paa Glæde, hvile
+Paa Kinden af en yndig Brud.
+Det sidste Suk, som under Smerte
+Udstødtes fra en Ynglings Hierte,
+Da det af Dødens Haand blev knust,
+Kan blive til et Zephirpust,
+Som kysser Lauras Rosenkinder,
+Naar glad ved Maanens blide Skin
+Hun svæver hen med lette Trin
+Blandt Ungdoms Venner og Veninder.
+
+O du, som giennem Tid og Rum,
+Paa Havets Bund, i Havets Skum,
+I Jordens Skiød, i Skyens Folder
+En Draabe Vand vedligeholder!
+Hvor stor maa ei den Omsorg være,
+Du haver for det Væsens Vel,
+Hvis skiønne ypperlige Siæl
+Kan Præget af din Guddom bære?
+
+Naturen er saa underskiøn!
+Den Himmel med sin Morgenrøde
+Og Solelys, den Jord saa grøn,
+Og riig paa tusindfoldig Grøde,
+Den Eeg, den Bøg, den Fyr, den Gran,
+<pb n="145" facs="152.jpg"/>De Bierge, som til Skyen række,
+Den hvide Snee, det Ocean,
+De Strømme, og de Engebække,
+Det Liv, den Lyst i Kryb og Hval,
+I Luft og Vand, i Skov og Dal,
+Forkynde høit en Skabers Ære,
+Og af hans Godhed Præget bære.
+
+Men Mennesket, en Qvindes Søn,
+Naturens Underværker kroner;
+Skiøndt jordisk Skabning, himmelskskiøn,
+Han mellem Dyr og Engle throner;
+Skiøndt underkastet Sandsers Baand,
+Han Tankerigets Scepter fører;
+Et Guddomsbilled’ er hans Aand,
+Som Tid og Evighed tilhører.
+Bestemte Maal indskrænke ei
+Hans Gang paa Salighedens Vei;
+Kun han blandt Jordens Myriader
+Erkiender Verdners Gud og Fader.
+
+Han skaber vilde Ørkner om,
+En Guddom liig, til Paradiser.
+Hvo reiste dig, du stolte Rom,
+Som end i Faldet Storhed viser?
+Hvo byggede dit Capitol,
+Dit Pantheon med Triumphaler?
+<pb n="146" facs="153.jpg"/>Hvo bød hiin Venus og Apol<footnote>Den mediceiske Venus, og Apollo de Belvedere.</footnote>
+At være meer end Idealer,
+At vise sig i Sandsers Form? —
+Han, han, som trodser Hav og Storm,
+Som maaler Lysets Fart, og svinger
+Sig giennem Luften uden Vinger.
+
+Din Gienius, o Colon!<footnote>Columbus, det latinske Navn af Colon eller Colomb.</footnote> lod
+En Verden frem af Havet træde.
+Du, Franklin! lagde ved din Fod
+Lynilden, tæmmet med en Kiede.<footnote>Ved en saakaldet Drage af Papir, som var fastgiort til en Kiede af fiin Messingtraad, trak Franklin den elektriske Materie, som foraarsager Torden og Lynild, ned fra Skyerne.</footnote>
+Et Æble falder<footnote>Man fortæller, at Newton fik den første Idee til hans System over Himmellegemernes Bevægelse, da han saae et Æble blæses ned.</footnote>, og de Baand,
+Som Himlens Stiernekloder dreie,
+Opdages nu af Newtons Aand,
+Han viste Firmamentets Veie;
+Ja selv Naturens Fineste,
+Lysstraalernes Materie,
+Han med en Tryllestav lod byde
+Syvfoldigt sig at sønderbryde.
+
+<!-- Redaktionel strofegrænse ved sideskift: udledt af afsnittets gentagne strofeform; blankrummet kan ikke ses over sidegrænsen. -->
+<pb n="147" facs="154.jpg"/>Maa ei udelelige Siæl
+I tusind Følelser henflyde,
+Og løses op i Vee og Vel,
+Naar Iliadens Sange lyde?
+Naar Shakspears vilde Muse hen
+Imellem Liig og Gienfærd skrider,
+Og derpaa lunefuld igien
+Fremkalder Gnomer og Sylphider?
+Naar Klopstok med Seraphers Røst
+Opflammer Dyd, indgyder Trøst,
+Og Hermans Kamp og Laurbærkroner
+Foreviger ved Bardetoner?
+
+Hvor er det Tankerige stort,
+Som Schillers Aand forstod at styre!
+Hist lyder frygteligt hans Chor,
+Her stemme Gratier hans Lyre.
+Med Parcerne han stod i Pagt<footnote>Det kan vist anvendes paa Schiller, hvad han selv har sagt i Oden: die Macht des Gesanges:<poetry lang="de">
+Verbrüdert mit den furchtbaren Wesen,
+Die still’ des Lebens Faden dreh’n,
+Wer kann des Sängers Zauber lösen?
+Wer seine Töne widerstehn? &amp;c. &amp;c.
+</poetry></footnote>,
+Han Glædens Venner Blomster strødde;
+Men viste ogsaa Skiæbnens Magt,
+Og at selv Uskyld tidt maa bløde.
+<pb n="148" facs="155.jpg"/>Hans Muse, himmelsk skiøn og blid,
+Foreener Kunst, Natur og Vid;
+Sig som en Flammestrøm henvælter
+Dens høie Sang, og Hiertet smelter.
+
+Dog, hvor blev Tankegrændsen sat?
+Hvorhen kan ei Fornuften stige?
+Den giennembryder selv den Nat,
+Som skiuler Evighedens Rige,
+Og henter Haabets søde Frugt
+Fra Himlens skiønne Paradise;
+Belønnet bli’r dens høie Flugt,
+Den stiger ned med Trøst og Lise,
+Med overjordisk Fryd og Lyst
+Igien til det beklemte Bryst,
+Som blev af Skiæbnens Pile saaret,
+Og Kummers tunge Vægt har baaret.
+
+Saa hentede Alcmenes Søn<footnote>Herkules. See Bærens og Moritzes Mythologie.</footnote>
+Fra Hesperiders skiønne Hauge
+De gyldne Frugter, Kampens Løn,
+Og, Pallas! dig en Offergave.
+Ei skrækkede ham Lybien
+Med sine solforbrændte Zoner;
+Til Nattens Hiem han vandred’ hen,
+<pb n="149" facs="156.jpg"/>Og Kiækheds Held hans Møie kroner;
+Med stillet Længsels Fryd og Lyst
+Modtages han paa Hellas Kyst;
+Beundringsfuldt hvert Hierte luer,
+Da man det skiønne Bytte skuer.
+
+Ja stor og herlig er den Lod,
+Som dig, o Menneske! blev givet.
+At vorde viis, og glad, og god,
+Dertil du Ævne fik med Livet;
+Og fængsle end din ædle Aand,
+I Tidens snart hensvundne Dage,
+Uheldig Skiæbnes haarde Baand,
+Du ingenlunde bør forsage.
+Retfærdigheds og Godheds Gud,
+Som i dit Hierte Pligters Bud
+Med Almagts Træk lod dybt indskrive,
+Skal sikkert Dyd Belønning give.
+
+Stræb da, at naae det skiønne Maal,
+Paa hvilket Dydens Krone svæver!
+Drik modig Lidelsernes Skaal,
+Naar Himlens viise Bud det kræver!
+Tidt Siælekraft, af Sorg og Nød
+Opvakt, som Ørnen vældig stiger,
+Naar derimod, i Lykkens Skiød
+Henslumret, den Forhaabning sviger.
+<pb n="150" facs="157.jpg"/>Tidt Veien hen til Glæders Væld
+Gaaer over tornestrøet Field.
+Kun det, som er en Frugt af Møie,
+Kan ret den Viises Aand fornøie.
+
+Thi hvad der evig skal bestaae,
+Og ei i Tidens Hav forsvinde,
+Ved himmelsk Kraft frembringes maa,
+Maa ei fra Lykkens Gunst oprinde.
+Naar giennem Dødens mørke Nat
+Den mennesk’lige Aand skal bryde,
+Da bliver den af Alt forladt,
+Hvad sandselige Væsner fryde;
+Da ikkun, hvad den her har giort,
+Indlades med den ad den Port,
+Som Tid og Evighed adskiller,
+Og hen for Tankens Dommer stiller.
+
+”Saa er da Jorden ei med al sin Herlighed,
+Med al sin Pragt, det rette Sted,
+Hvor Støvets Børn, som ere dødelige,
+Kan vorde varig lykkelige?”
+
+Nei! kun en Reisende, som ofte træt
+Og utaalmodig bli’r paa vildsom Bane,
+Er her i Livet Mennesket;
+Ulykkelig han var, hvis ei han kunde ane,
+At hisset er et Land, der ei er underlagt
+<pb n="151" facs="158.jpg"/>Den frygtelige Skiæbnes Magt,
+Som hersker her paa denne Klode,
+Hvor Ondt omgiver hvert et Gode.
+
+Blandede er Sorg og Glæde
+Her i Støvets dybe Dal;
+Sammenbundne med een Kiede
+Er paa Jorden Fryd og Qval.
+
+Jublende dig Ungdom vinker
+Hen til Sandsers Tryllelyst;
+Skiæbnens Lynildstraale blinker,
+Og dybtsaaret er dit Bryst.
+
+Sundhed farver dine Kinder,
+Smuk som Ganymed du er;
+Døden aander, ak! da svinder
+Skiønheds favre Rosenskiær.
+
+Stolt du gaaer blandt gyldne Dynger,
+Som dig jordisk Lykke gav;
+Uveirssky en Flamme slynger,
+Og du tager Bettelstav.
+
+Du i Herskermagt og Ære
+Ingensteds din Lige seer;
+Snart skal Orme dig fortære,
+Snart du er en Haandfuld Leer.
+
+<!-- Redaktionel strofegrænse ved sideskift: udledt af afsnittets gentagne strofeform; blankrummet kan ikke ses over sidegrænsen. -->
+<pb n="152" facs="159.jpg"/>Ene Dyden er det Gode,
+Hvilket ei forandrer sig.
+Synker end vor hele Klode,
+Dydens Ven er lykkelig.
+
+O var det ikke saa; var dette Haab en Drøm,
+Et Skyggebillede, et Rov for Tidens Strøm;
+Hvad var da Mennesket? hvad var da Livet?
+Hvad var Fornuft? hvad var Samvittighed,
+Hvorved han Ondt og Godt at skielne veed?
+Og hvorfor har da Gud saa skiøn en Siæl ham givet?
+Behøves da en Platos Aand,
+For Sardanapalus at være?
+Og kunde ei en Daares Haand
+Et sybaritisk Folk regiere?
+
+Tøm Glædens fulde Bæger ud!
+Nyd Livets Vaar, nyd Livets Sommer!
+Og spørg dig saa, naar Døden kommer,
+Du, som foragter Pligtens Bud:
+”Hvad har jeg nydt, hvad har jeg vunden?”
+Og Svaret er: ”en Drøm, en Feberdrøm er svunden.”
+Men du, som Modgangs Skaal har maattet tømme ud,
+Og ei nød Livets Vaar og Sommer,
+Skiøndt stedse du har fulgt Samvittighedens Bud!
+Hvad har du tabt, naar Døden kommer,
+Som ikke tusindfold erstattes dig
+<pb n="153" facs="160.jpg"/>Ved Tanken, at du er udødelig?
+O hvilket yndigt Syn, at skue
+Et Menneske paa Dydens Vei med Mod
+Fremtræde, vove Liv og Blod,
+Og, giennemtrængt af Sandheds Himmellue,
+For ingen jordisk Vælde grue.
+Han seire eller segne ned
+I Kampen, Lønnen er den samme.
+Lad Dolken end hans Hierte ramme,
+Den dræber ei hans Siælefred.
+
+Hist staaer i Kiætterbaalets Blus
+Urokkelige<footnote>Man tilbød Hus adskillige Gange, ja endog, da han stod paa Baalet, Benaadning, naar han vilde gienkalde, hvad han havde lært.</footnote> Johan Hus;
+Han med et Ord har kundet redde
+Sit Liv; men nei! hans Siælero
+Med Hyldingen af Overtro
+Kan ei bestaae, han døer med Glæde.
+Og du, som traadde i hans Spor,
+Og lyste for den mørke Jord,
+Hvem ingen Vælde kunde bøie,
+O Luther! du har viist, hvad Siælemod og Møie
+Kan overvinde, da du brød
+Den frygtelige haarde Lænke,
+<pb n="154" facs="161.jpg"/>Som fængsled’ Sandhed, og forbød
+Den mennesk’lige Aand at tænke.
+
+Ja, liig det rene Guld, som Ildens Prøve
+Ei kan dets Egenskab berøve,
+Skal ogsaa Sandheds Ven i Død og Lidelser
+Uskadt beholde al sit Værd.
+
+Ikkun den Svage sig af Modstand lader skrække,
+Den Stærke derimod tidt Hindringer opvække,
+At bane sig en Vei, liig mægtigt Væld,
+Nedstyrtende fra steile Field,
+Hen til et Maal, som Ingen kiendte,
+Der ei en møisom Gang fuldendte.
+
+Men ak! der er saa saare faa
+Blandt Støvets Børn paa denne Klode,
+Som elske overalt det sande Gode,
+Som ei Bestemmelsen, de burde naae,
+Forglemme, saa med Angers Klage
+De ende Livets sidste Dage.
+
+O Yngling! som paa Skilleveien staaer,
+Hvor Dyd og Last hinanden møde!
+Endnu, imens dit Hierte fyrigt slaaer,
+Og skyldfrit glæder sig ved Livets Morgenrøde,
+Sværg ved din Kraft, ved din Samvittighed
+Til Dydens skiønne Himmelfane!
+Og hold din dyrebare Eed
+<pb n="155" facs="162.jpg"/>Ubrydelig, om end dens Bane
+Bli’r nok saa steil og trang, og Lastens brede Vei
+Dig synes være riig paa Glæde,
+Og saare yndig at betræde;
+Thi viid, at begge endes ei,
+Som de begynde; huldt dig leder
+Paa hiin en himmelsk Haand tilsidst til Saligheder;
+Naar derimod for hvert et Fied
+Paa denne, som tilsidst bli’r øde,
+Opvaagnet Angers Slangebid
+Forblændet Daare lader bøde.
+
+Held Enhver, som Dydens Stemme
+Følger fra sin Ungdoms Vaar,
+Indtil Dødens Time slaaer!
+Hist han Livets Sorg skal glemme.
+
+Hist, hvor talløs Hær af Kloder
+Funkle skiønt paa Himlens Blaa,
+Skal han af sin Skaber faae
+Uforgiængelige Goder.
+
+Her han ogsaa tidt skal nyde,
+Ved Naturens Moderbryst,
+Himmelsk Salighed og Lyst,
+Og ved Haabets Smiil sig fryde.
+
+Held Enhver, hvis svage Hierte,
+Naar det Lastens Stemme lød,
+<pb n="156" facs="163.jpg"/>Hen i Angers Taarer flød,
+Og at elske Dyden lærte!
+</poetry>
+<prose>
+<right>A. Martini.</right>
+</prose>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Marts 1807</title>
+</head>
+<content>
+<text id="dampe2026121301" author="dampe">
+<head>
+  <title>Af Signe</title>
+  <subtitle>Et utrykt Sørgespil.</subtitle>
+  <firstline>Siig, Ven! hvorfra du er! siig! mon du Hagbart kiænde</firstline>
+  <source in="bd87" pages="299-309" facsimile-pages="307-317"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><w>Anden Acts fierde Scene.</w></center></nonum>
+<nonum><center><wrap>Krigeren. Signe. Thora.</wrap></center></nonum>
+
+<nonum><center>Thora.</center></nonum>
+Siig, Ven! hvorfra du er! siig! mon du Hagbart kiænde?
+
+<nonum><center>Krigeren.</center></nonum>
+<small>(Sagte.)</small> O Fryd! der er hun! der! <small>(Høit.)</small> Ja Hagbart kiænder jeg.
+
+<nonum><center>Signe.</center></nonum>
+Du kiænder ham? o tal! tal! lever han?
+
+<nonum><center>Krigeren.</center></nonum>
+                                        Ak nei!
+Død er han, død, o Mø! jeg saae ham Livet ende.
+
+<nonum><center>Signe.</center></nonum>
+Død? — hvorfor spurgte jeg! — død er han, siger du,
+<nonum><center><wrap><small>(Segner ned paa et Leie.)</small></wrap></center></nonum>
+Død er min Ven, og jeg, jeg lever dog endnu.
+
+<nonum><center>Krigeren.</center></nonum>
+Du elskte ham?
+
+<nonum><center>Signe.</center></nonum>
+                Jeg elskte ham; endt er mig Livet.
+
+<pb n="300" facs="307.jpg"/><nonum><center>Krigeren.</center></nonum>
+Hun elskte ham; o Fryd! o Salighed!
+
+<nonum><center>Thora.</center></nonum>
+Død er han; intet Haab dig Arme meer er givet.
+
+<nonum><center>Signe.</center></nonum>
+Ei Haab, ei Trøst! mit Mod, min Høihed slog han ned.
+
+<nonum><center>Krigeren.</center></nonum>
+Hun græder for mig, for mig; jeg siger det
+Trefold høit! o Siæl! o hvor synker du
+Ned i Glæde og Vellyst.
+
+<nonum><center>Signe.</center></nonum>
+O Siæl! af dig udfoer
+Det sidste Haab!
+Thi hvad mit Hierte havde, er borte,
+Elskov, Glæde, Salighed, o Skiøbne!
+Har du bortjaget, som Billeder,
+Spøgende med den urolige Siæl.
+
+<nonum><center>Thora.</center></nonum>
+O Nat! — see! det Stille
+Taler jo, Mørket ynkes jo over dig,
+O Mø! jeg seer din Taare
+Trille i Natten,
+Ak, Arme! Arme!
+Du har ei meer.
+
+<nonum><center>Signe.</center></nonum>
+Mindende Spor af fordums Tryllen
+<pb n="301" facs="308.jpg"/>Vanke forgiæves hos dig, o Fødeland!
+Thi han, som dig hæved’, er borte,
+Og han, hvis elskede Stemme du gientog,
+Aander ei mere.
+Thi da han nedsank, bortrev Skiæbnens
+Rasende Storm din Ynde, din Skiønhed,
+Og Torden rammede mit Bryst.
+
+<nonum><center>Thora.</center></nonum>
+Vee os! thi Himmelen
+Sender ei mere Haab;
+Men hun, den forladte, den ulyksalige
+Pige, segner under den trykkende,
+Qvælende Byrde.
+
+<nonum><center>Signe og Thora.</center></nonum>
+Ei Haab, ei Trøst er meer!
+<nonum><center><wrap><small>(Pause)</small></wrap></center></nonum>
+
+<nonum><center>Signe.</center></nonum>
+Væbnende dig mid ulykkeligt
+Mordersværd, Skiæbne! foer du imod mig,
+Min stille Bolig gienlød af høie
+Klager; i Natten flød mine Taarer.
+Dog, om end Skiæbnen tordned’ rædsommere,
+Om vildere brusede Kampene,
+Dog skal jeg nævne dit Navn, o du Elskede!
+Naar jeg synker i Graven.
+Med mit Blod, med mit Liv, ei meer elsket, forsoner jeg
+<pb n="302" facs="309.jpg"/>Guder og Mennesker.
+Og naar du tiende ligger, o Legeme!
+Da tier den rasende Skiæbne.
+O vee mig! hvad Andre henrykker,
+Det glæder ei mig.
+O vee mig! naar Andre sig fryde
+Dybt bløder mit Hierte.
+Nei, meer skal jeg ei leve,
+Jeg skuer dig snart, du bortvisnede,
+Hist evigt levende Ven!
+
+<nonum><center>Thora.</center></nonum>
+Hvad Ende, hvad Udgang
+Paa de rædsomme Qvaler!
+O Mø! hvad vil du giøre?
+
+<nonum><center>Signe.</center></nonum>
+Døe, døe! den Ende
+Har Himmelen lagt i mit skiælvende,
+Bankende Bryst. Jeg forgiæves
+Modstaaer Himlen og Skiæbnen.
+
+<nonum><center>Krigeren.</center></nonum>
+Ei skal du døe!
+
+<nonum><center>Signe.</center></nonum>
+Skulde jeg leve,
+Naar han er død,
+Som jeg har elsket?
+
+<nonum><center>Krigeren.</center></nonum>
+Ei skal du døe!
+
+<pb n="303" facs="310.jpg"/><nonum><center>Signe.</center></nonum>
+Men af tungere, af rædsommere
+Sorger skal jeg fortæres.
+
+<nonum><center>Krigeren.</center></nonum>
+Ei græde du meer!
+
+<nonum><center>Signe.</center></nonum>
+Ei græde jeg meer!
+Og dog er han død.
+
+<nonum><center>Krigeren.</center></nonum>
+Og om han nu vaagnede
+Op af Dødens Dvale,
+O Mø! ei græde du meer.
+
+<nonum><center>Signe.</center></nonum>
+Hvilke afsindige, hvilke nedslaaende
+Haab indgyder du mig!
+Vaagne op, vaagne op! o hvad Afsind!
+Naar han ei aander meer,
+Hører ei mere mig,
+Op skal han vaagne?
+
+<nonum><center>Krigeren.</center></nonum>
+End hører han dig.
+
+<nonum><center>Signe.</center></nonum>
+Ja, hisset, hisset han hører,
+End hører han, hører han denne
+Afmægtige, klagende Stemme.
+End lever han, ja du har Ret,
+Og der, hvor han lever,
+<pb n="304" facs="311.jpg"/>Ham snart skal jeg skue.
+Mit Haab! du opvaagne! jeg hilser dig!
+End har jeg tilbage
+End de Ulyksaliges Haab.
+Hos ham, hos ham skal jeg leve,
+Da endes mit Liv og min Klage.
+
+<nonum><center>Krigeren.</center></nonum>
+Dog fra Mørket svæver Himmelens
+Lyse Haab dig imøde!
+Ak! om du skued’ det, da græd du ei,
+Ei veedst du din Skiæbne,
+Dit Hierte ei kiænder sin Lod.
+
+<nonum><center>Signe.</center></nonum>
+Ei kiænde min Lod?
+Jeg, som den rædsomme,
+Tunge Sorg rammede.
+
+<nonum><center>Krigeren.</center></nonum>
+Indbildt din Qval er,
+Drømmene ligner din Skiæbne.
+
+<nonum><center>Signe.</center></nonum>
+Ja, en Drøm, en Drøm! jeg det føler.
+O hvad var ikke Drøm?
+O nei! kun Sorgen var ei Drøm.
+Mit Hierte dem favned’,
+De tryllende Drømme, o vee mig! o vee mig!
+Og blev ulyksaligt.
+O Drøm! hvi forsvandt du?
+<pb n="305" facs="312.jpg"/>Vaagned’ jeg ei til en mørkere,
+Fælere Dag fra den tryllende Slummer?
+O Held! hvi forsvandt du?
+Din Fryd var som Midnattens
+De urolige, skuffende Billeder.
+Mit Øie dig søger forgiæves,
+Det omgav Ulykken med
+En trøstesløs, haabløs,
+Ak! aldrig forsvindende Nat!
+
+<nonum><center>Krigeren.</center></nonum>
+        Hvad, om han levede?
+
+<nonum><center>Thora.</center></nonum>
+        Levede? tal dog!
+
+<nonum><center>Signe.</center></nonum>
+        O Fremmede! tal!
+
+<nonum><center>Krigeren.</center></nonum>
+        Da flød ei din Taare,
+        Du herlige Mø!
+
+<nonum><center>Signe.</center></nonum>
+        Ei flyde min Taare!
+        Ha! Taarer udmatte,
+        Nedtrykke endnu det fortvivlede Hierte
+        End meer.
+
+<nonum><center>Krigeren.</center></nonum>
+        Dog græder du?
+
+<pb n="306" facs="313.jpg"/><nonum><center>Signe.</center></nonum>
+                            Græder?
+        Ak!
+
+<nonum><center>Thora.</center></nonum>
+              O, du Arme!
+
+<nonum><center>Krigeren.</center></nonum>
+        Han lever.
+
+<nonum><center>Thora.</center></nonum>
+                    Han lever?
+
+<nonum><center>Signe.</center></nonum>
+Ha! hvi vil du bedrage,
+End mere nedtrykke mig,
+Naar du mig nævner det Haab, som, ak! evig
+Er forsvunden.
+
+<nonum><center>Krigeren.</center></nonum>
+        Dog lever han.
+
+<nonum><center>Signe.</center></nonum>
+        Ak, Grumme!
+
+<nonum><center>Thora.</center></nonum>
+        Vee dig! om du skiertser
+        Med den Ulyksalige!
+        Vee! om ved den Armes
+        Taarer du smiler!
+
+<nonum><center>Krigeren.</center></nonum>
+Meer Græmmelse ei,
+Men trefold Haab, trefold Held
+Skal fra ham, som du skuer, udspringe.
+<pb n="307" facs="314.jpg"/>Aldrig, o Pige! med de Ulyksaliges
+Hellige Taarer jeg skiertsed’
+Ei heller blandt dem
+Var hun, som hørte min Tale.
+
+<nonum><center>Thora.</center></nonum>
+Og hvad var meer ulyksaligt,
+End i de blomstrende
+Aar at bortrives fra elskede Yngling?
+
+<nonum><center>Signe.</center></nonum>
+O tal! hvad var meer ulyksaligt?
+
+<nonum><center>Krigeren.</center></nonum>
+Men naar han tilbage
+Vender til den, som han elskede,
+Vender til den, han bortreves fra,
+Trefold Held, trefold Salighed nyder hun da.
+
+<nonum><center>Signe.</center></nonum>
+Og fra Dødens Steder hvo vendte
+I den Elskedes Arme tilbage?
+Afsindigt du taler,
+Ak! Haabet, Haabet er Afsind!
+
+<nonum><center>Krigeren.</center></nonum>
+Ei Døden fængslede den,
+Som end taler, og aander, og fryder sig.
+
+<nonum><center>Signe.</center></nonum>
+Han lever!
+
+<nonum><center>Thora.</center></nonum>
+                Han lever!
+
+<pb n="308" facs="315.jpg"/><nonum><center>Krigeren.</center></nonum>
+Han lever for dig!
+
+<nonum><center>Signe.</center></nonum>
+Du skuffed’ mig?
+
+<nonum><center>Krigeren.</center></nonum>
+                      Jeg skuffed’!
+
+<nonum><center>Signe.</center></nonum>
+O Fryd! o Følelse!
+O frembrydende Dag i den sorteste,
+Skumleste Midnat!
+Banker ei Hiertet, og vakler ei Foden?
+O tal! o tal! han lever?
+O tal! o tal! hvor er han?
+
+<nonum><center>Krigeren.</center></nonum>
+        Dit Øie skuer ham!
+
+<nonum><center>Signe.</center></nonum>
+        Mit Øie skuer ham?
+
+<nonum><center>Krigeren.</center></nonum>
+        Han er her, som du elsked’
+
+<nonum><center>Signe.</center></nonum>
+        O Anelse! o Fryd!
+
+<nonum><center>Krigeren.</center></nonum>
+        O Mø! i disse Arme
+        Skal da favnes af ham.
+
+<nonum><center>Signe.</center></nonum>
+        Dig?
+
+<pb n="309" facs="316.jpg"/><nonum><center>Krigeren</center></nonum>
+<nonum><center><wrap><small>(slaaer Hielmen op, og Hagbart staaer der.</small></wrap></center></nonum>
+                  Mig, mig er det.
+
+<nonum><center>Signe</center></nonum>
+<nonum><center><wrap><small>synker i hans Arme.</small></wrap></center></nonum>
+        Dig er det!
+
+<nonum><center>Hagbart.</center></nonum>
+O Guder! taler! hvo blandt Eder
+Var lykkelig, som jeg?
+
+<nonum><center>Signe.</center></nonum>
+O Fryd! som jeg ei kan udtrykke!
+
+<nonum><center>Thora <small>iler ud.</small></center></nonum>
+Kommer, o kommer, Veninder! og skuer!
+<nonum><center><wrap><small>(Kommer strax ind igien med Ternerne.)</small></wrap></center></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>April 1807</title>
+</head>
+<content>
+<!-- Kildekontrolleret gentagelse i trykket: Os Livet, den den hader uforsonligt. -->
+<text id="hennings2026121301" ignore-tests="repeated-adjacent-word" author="hennings">
+<head>
+  <title>Smaating</title>
+  <subtitle>
+    <line>Pløen 1806.</line>
+    <line>Tilskrift til den Ædle fra det Fierne.</line>
+  </subtitle>
+  <firstline>Almindelig hver roser gierne det</firstline>
+  <notes>
+    <note editorial="true">Fodnote 1 citerer Laurence Sternes <i>A Sentimental Journey through France and Italy</i>, »In the Street. Calais« <a href="https://www.gutenberg.org/cache/epub/804/pg804-images.html#:~:text=I%20pity%20the%20man">↬</a>.<br/>Fodnote 2 citerer første bog af Wielands <a poem="wieland2001102407">Musarion</a> i Claus Fastings oversættelse <a href="https://urn.nb.no/URN:NBN:no-nb_digibok_2018031928003">↬</a>.<br/>De engelske vers i fodnote 3 står uden forfatternavn i <i>Ny Minerva</i>, 1807, bd. 88, s. 91 <a href="https://books.google.com/books?id=Goc3AAAAMAAJ&amp;pg=PA91">↬</a>.<br/>Fodnote 4 citerer Oehlenschlægers <xref poem="oehlen1999062834"/>, en oversættelse af Petrarcas <xref poem="petrarca2018051201"/>.<br/>Fodnote 5 citerer Vergils <xref poem="vergil2026121401"/>, vers 225–226, 262 og 214–218.<br/>Fodnote 6 citerer Ælians <i>Varia historia</i> I, 17 <a href="https://penelope.uchicago.edu/aelian/varhist1.html#chap17">↬</a>, Plinius den Ældres <i>Naturalis historia</i> XXXIV, 83 <a href="https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/34*.html#83">↬</a> og Martials <xref poem="martial2026121401"/>, vers 9–10.</note>
+  </notes>
+  <source in="bd88" pages="77-97" facsimile-pages="85-105"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Almindelig hver roser gierne det,
+Han bringer selv til Torvs, og ikkun Smaating
+I Spøg og Alvor har et lidet Sted.
+Og Livets vigtige Begivenheder
+Henhøre for den større Skueplads,
+Og giøre, alt som Skiæbnen vil,
+Snart Stater blomstrende, og snart Provindser arme.
+Vor blev den Lod, ved det, der overgaaer
+I Viisdom og i Skiønhed hver en Storhed,
+Ved viis, veldædig Fyrstes Haand,
+Og ved Naturens gavmild rige Gaver,
+At vorde rige og lyksalige.
+Dog har den Lykke, som den Viise siger,
+Ei det, der brammer i Historien,
+Som næsten, saa forsikrer Arouet,
+Kun er Forbrydelsernes Krønike.
+Her bliver Livets Morgenrøde
+For Diebarnet oplyst af den Straale,
+Der end til Aftenglands forvandlet smiler
+Ved Maalet om den sølvgraa Oldings Pande.
+<pb n="78" facs="085.jpg"/>Den stille mellem Daad er Sæders Reenhed,
+Er glade Huusligheds de hulde Pligter,
+Samdrægtighedens Baand, der gierne deler
+Med Nabo Livets Fryd og Lidelser.
+Vel ikkun Smaating, dog blev meer Godt
+Og meget Stort i disse os til Deel.
+Og selv Naturen! hvad har den vel Andet?
+Borttag — hvad bliver da igien — dens Blomster,
+Og Træers Løv, og disse Sandkornhobe,
+Vi give Navn af Bierge og af Dale,
+De Draaber, Søer, Have dannes af,
+Det Farvespil, der rundt omkring os glimrer
+Med navnløs Tryllekraft i alle
+De Smaatings høie Sammensætning,
+Hvor bliver da det store Mesterværk,
+Som vi fra vore Høider overskue?
+Er mindste Halmstraa ei et Mesterstykke?
+I Rum, som ingen Tanke kan opnaae;
+I Tal, som ingen Regner tælle kan,
+Er Verdner, Sole udsaaet over os.
+Et herligt Skuespil! Tilbederen
+Henriver det til Andagt og Beundring,
+Dog har det ei de Yndigheder, som
+En venlig Foraarsmorgen en Viol
+Frembyder for en jordbeslægtet Aand.
+
+  Nu alt i otte Maaneder du saae,
+Fra skiønnest Kongestads den største Glands
+<pb n="79" facs="086.jpg"/>Udrevet, Smaatings Leg at tiene
+Til Vederqvægelse fra Arbeids Alvor;
+Ved dig ikkun bekom de den Værdt,
+Den Munterhedens indre Sialeglands,
+Som Venligheden, den meest himmelske
+Imellem Gratier, Elskværdighedens
+Blik, Ord, og kunstfri Hiertensgodhed skiænker.
+Dig sikkerlig, hvad Andres Vee og Vel
+Forfremmer, ingentid vil synes ringe.
+De mindste Glæder selv ret overalt
+Ved dig fremelskes til Velsignelser,
+Og voxe rundt om dig i vide Kreds.
+Thi vorde og din Lod den Glæde, der,
+Hvor du end er, forsøder dig dit Liv.
+Det Store og det Lidet flette huldt
+Dig Roser i den Krands af Dage, der
+Dets glade Øieblikke sammenkiæder.
+Din være Fylden af, hvad du saa gierne
+Meddeler Andre; vær den Kildes Vogter,
+Der uudtømmeligt tilstrømmer muntert Sind
+Til dine Timer, Held til dine Brødre.
+
+<nonum><center>Smaating.</center></nonum>
+Af Smaating meget ofte Menneskets
+Ulykke og dets Lykke er afhængig
+Thi lader os da og ved Smaating ei
+Forskiærtse Livets Lykke, lader os
+<pb n="80" facs="087.jpg"/>Den Smaating heller ei foragte, der
+Som Spil af Phantasien foregøgler
+Os Glædens Rækkebaand, der skaber
+Os i de mørke Øieblikke
+Opmuntrende Adspredelse.
+
+  Meer, end man troer, er det, at være barnlig,
+Det elskeligste af al Hiertets Fylde.
+Til muntert Sind det os indbyder, det
+Giør ubekymret, det giør føielig,
+Indgyder fordringsfri det milde Hang
+Til sand usøgt Velgiørenhed,
+Den milde Regn, liig Duggen, der
+I Sommerheden paa den tørre Eng,
+At qvæge Planterne, ved Nat neddrypper.
+
+  Jeg mangen Mand har seet, kun i sin Daadtørst,
+Sin Kamp for Roes, til Maal det Høie valge,
+Det Lavere med Stolthed at forsmaae,
+Om han opnaaede Maalet, veed jeg ei,
+For vanskeligt det er at vide det,
+Om under Laurbærkrandsen Storhed boer,
+Og om Berømmelsen er Dydens Krone.
+Kun siælden er det saare høie Maal
+Tilfredsheds virkelige Medpunkt.
+Det veed jeg, hvis han ingensinde har
+Aftørret Taaren, der i Løndom randt,
+Hvis aldrig han i Huuslighedens Kreds
+Har rundt om sig udbredet Munterhed,
+<pb n="81" facs="088.jpg"/>Da, som i Uveirsnat Tandslynet fængslet laae,
+Ophøiet Skrækspil at studse ved,
+Maaskee velgiørende i sine Følger,
+Men rædsomt i sit Udbruds Øieblik.
+Hvem Ætnas Glød i Hiernen ikke brænder,
+Hvem et Vesuv i Hiertet ikke luer,
+Hvem Munterhedens lunkne Vaartluft varmer,
+Ham være ingentid den Smaating liden,
+Der bringer Glæde eller Trøst.
+Den er imellem alle Smigerinder,
+Den eneste, som aldrig skuffer Nogen;
+Hun krandser ei alene Ungdommen
+Med Roser, men, hver Alder huld,
+Hun end i øde Ørk frembyder Blomster.
+
+  Beklagelig er den, der vandrer Veien <footnote>Jeg ynker den Mand, der kan reise fra Dan til Berseba, og raabe: det er Alt øde!” og saa er det, og saa er al Verden for den, der ikke vil dyrke de Frugter, den byder. Jeg erklærer, sagde jeg, i det jeg slog Haand i Haand, at var jeg i en Udørk, vilde jeg finde Noget, at kiærtegne mine Følelser ved. — Kunde jeg intet bedre, vilde jeg hæfte dem til en blid Myrthe, eller søge en melancholsk-Cypres, at knytte mig til. Jeg vilde beile til deres Skygge, og hilse dem venlig for deres Skiærm. — Jeg vilde skiere mit Navn i
+<pb n="82" facs="089.jpg"/>dem, og sværge, de vare de elskeligste Træer i Ørken; visnede deres Løv, vilde jeg lære mig selv at sørge, og naar de frydedes, vilde jeg frydes med dem.
+
+Den lærde Smelfungus reiste fra Boulogne til Paris, fra Paris til Rom, og saa fremdeles; men han reiste ud med Spleen og Gulsot, og hver Gienstand, han drog forbi, blev misfarvet eller fordreiet. — Han skrev en Beretning om dem, men det var kun en Beretning om hans elendige Følelser. Jeg vil fortælle Verden det! raabte Smelfungus. Du giorde bedre, sagde jeg, at fortælle din Læge det.
+
+Mundungus giorde med en umaadelig Formue hele Reisen fra Rom til Neapel, fra Neapel til Venedig, fra Venedig til Wien, til Dresden, til Berlin, uden at have en ædel Forbindelse, eller een morsom Anecdot at fortælle; men han havde reist ligefrem, uden at see enten til Høire eller Venstre, at ikke Kiærlighed eller Medynk skulde forlede ham af hans Vei.
+
+Fred med dem, om den er at finde, men selve Himlen, var det muligt at komme did med saadan Sindsstemning, vilde mangle Gienstande til at skiænke dem Fred. — Hver blid Aand vilde komme flyvende paa Kiærlighedens Vinger at hilse paa deres Komme. Smelfungus og Mundungus
+<pb n="83" facs="090.jpg"/>Siale vilde intet have, uden Glædens friske Jubelsange, Kiærlighedens friske Henrykkelser, og nye Lykønskninger med deres fælles Lyksalighed. Jeg ynker dem hiertelig; de havde ingen Evner medbragt hertil; og blev end den lykkeligste Bolig i Himlen tildeelt Smelfungus og Mundungus, vilde de være saa langt fra at blive lykkelige, at deres Støv der vilde giøre Bod i al Evighed.
+<right>Yoriks følsomme Reise.</right></footnote>
+Fra Dan til Berseba, og raaber: ”Alt
+<pb n="82" facs="089.jpg"/>Er tomt og øde!” saa er det da og,
+Og saa er hele Verden den, der veed ei
+At pleie Blomsterne, den rækker ham.
+
+<pb n="83" facs="090.jpg"/>  Jeg, raabte eengang Yorik: jeg erklærer —
+Og hierteglad slog Haand i Haand — at jeg
+Selv i en Udørk vilde finde Noget,
+Til at fremkalde blide Følelser.
+Fandt jeg end intet Andet, hæfted’ jeg
+Dem til et Sykomor, en Daddelpalme,
+En sørgende Cypres jeg vilde søge,
+At klynge mig til den, dens Skygge vilde
+Jeg kiæle for, og kiærlig hilse den
+For skiænket Ly, og i dens Bark
+Min Taks Erindring med mit Navn indgrave.
+Den vilde være mig den yndigste
+Blandt Ørkens Væxte, med dens visne Blade
+Jeg vilde sørge, vilde glæde mig,
+Naar den fremblomstrede paa ny igien.
+
+  Smelfungus reiste til Paris fra Dover,
+Og fra Paris til Rom; med Spleen og Gulsot
+Han reiser ud, med Spleen og Gulsot reiser
+<pb n="84" facs="091.jpg"/>Han videre, med Spleen og Gulsot komme
+Han hiem igien; jeg vil, saa sværger han,
+Fortælle Verden, at den overalt
+Kun bærer Torne! syge Mand, langt bedre
+Du giorde, at fortælle din Læge det.
+
+  Mundungus stedse ud den lige Vei,
+Med fulde Pung og tomme Hierte reiser,
+Han intet seer til Høire eller Venstre.
+Begiærlig søger han om Nydelse,
+Og flyer for Kedsomhed; paa slige Vei
+Indhenter den ham dog, da han ved Maalet
+Sin Reises Frugt at finde haaber. Da
+Er Alt ham tomt, fordi han ikke saae
+De Blomster, der ved Sideveiene
+Paa mangen liden Sti fremspire. Den,
+Hvem ei den uudtømte Nydelse
+Af stedse nye Glæder Dagens
+Det glade Løb forsøder, der, unøisom,
+Vel og uvidende, hvor uudtømmelig
+Vort Liv er paa Smaaglæder rigt,
+Ad større Lykke stræber, han veed ei,
+Den største Lykkes Nydelse er Stræben,
+Og ei Besiddelse. Hvo har, som Cæsar,
+Igiennemgaaet Farer, kiæmpet dristig,
+Giort Lykken til sin Træl, med stadig Haand
+I vilde Kast Tilfældesbolden grebet,
+Ved tynde Silkehaarlok Leiligheden
+<pb n="85" facs="092.jpg"/>Fastholdet, spottet Menneskets og Skiæbnens Magt?
+Og da han havde nu opnaaet Maalet,
+Da Verden han for sine Fødder saae,
+Tom var ham da den hele Verden, svunder
+Det Trylleri, der viste den saa stor.
+Han raabte i sit Øde: var det Alt?
+
+  Har Fader Wieland Ret, da levede
+Helt Alexander meer for Pøblen i Athen, <footnote><poetry>
+Var Philips Søn en Helt, som har unddraget sig
+    Den Vellyst, hvori Ninyer
+Saa uberømte smelted’ hen?
+Fra Seiervindinger til Seiervindinger,
+Blandt Throner udi Støv han fløi til Indien;
+Hans dræbende Triumph ei hviler, før den faaer
+Nedtraad den halve Jord i Blod — spørg ham, hvorfor?
+    At Pøblen i Athen,
+Skal under fulde Glas fortælle det igien.
+</poetry><right>Musarion, Fastings Oversættelse.</right></footnote>
+End for sig selv. Og Ingen saae det bedre,
+End Tøndeboeren fra Sinope.
+Dog vi, der hverken Verden eller Tønde
+Nu ville ønske os, vi lade Helte
+Og Philosopher svimle, giennemkrydse
+Vort Livs Solbane i Cometers Løb;
+Vi ville varme os ved Solens Lys,
+Og skulde dette falde os for hedt,
+<pb n="86" facs="093.jpg"/>Da i den kiøle Skygge qvæge os,
+Saaledes gribe Glædens mindste Spor;
+Med karrig Gridskhed, for med Ødselhed
+Igien at saae den ud! o! lærer dette,
+I Piger, Mand, og Qvinder! lærer dette,
+I skiønnest’ Mai af skiønnest’ Aar.
+
+  Hvad er det vel, der hæver Chloes Ynde,
+Besiæler tryllende det skiønne Smiil,
+Der, naar hun taler, og der, naar hun tier,
+Der, naar hun gaaende at svæve synes,
+Beundrere erhverver hende?
+Det er et Intet, et jeg veed ei hvad.
+En navnløs Yndighed i Alt, der aldrig
+Forfeiler nogentid sit Indtryk. Det er
+Den Smaating, som med intet Smykke tynges,
+Som Kunsten ikke opfandt, Gratien.
+Naar denne fattes i en Vending, i
+Et Intet, er den borte. I hver Smaating
+Er den, og er just derfor overalt,
+Uskyldigheden liig, der ikke taaler
+Den mindste Plet i sin sølvhvide Glands.
+
+  I Skiønne! I, som ei med Hvidt og Rødt,
+Med Uskyldsfarverne, Behagesygen
+Paa Kinder male, hvilke aldrig rødme;
+I Piger eller Koner, søger
+Ved Smaating at lyksaliggiøre.
+Forglemmer ingentid, at Elskovs Piil,
+<pb n="87" facs="094.jpg"/>Som Malere har malet, Digtre siunget,
+Der, som man siger, giennemborer Hierte,
+Er just det hurtigste, som vi betages,
+Og som dog træffer meest, et Øiekast.
+Hvor megen Vee, hvor meget Vel er vi
+Afhængig af den Smaating; saa er Alt
+I Kiærlighed, en ubetyd’lig Blomst
+Ved hver en Bæk i hver en Skov opvoxen;
+Hvo den forstaaer at skatte, plukker den,
+Og kalder den ved Navn: Forglem mig ikke.
+
+  I Mænd, som vil forvisse Eder om
+Det Held at elskes, søger ei den Kunst
+At elske, i en Platos Syner at
+Studere. Det, som ei er Kunst, kun blot
+Natur, at stedse synes elskelig,
+O lærer det af Livets Billedbog.
+Naar uadskilleligen Følelse
+Om vennehulde Siele Baandet knytter,
+Hvor yndigt er det da, naar hver en Glæde,
+Der knoppende for vores Phantasie,
+End uudviklet, og endnu usikker,
+Om de og blomstre vil, os foresvæver,
+De Elskende alt i hinandens Sial
+Ved Giætning læse, og saa let, som var
+Det egen Glæde, giøre virkelig.
+En lønlig Tryllekrafts Magie
+Forsøder hvert Minut, og venlig
+<pb n="88" facs="095.jpg"/>En frydfuld Genius med os
+Hendandser Livets svimle Hvirvelsti.
+
+  I Mødre, hvem alt Diebarnet med
+Sit Smiil giør lykkelige, naar I byde
+Ved Moderbryst det Livets Nectardrik,
+Hvor vække I ved Venlighed
+I spæde Siel huld Ømheds Morgenstraaler?
+Hvor glædelige er hvert et lidet Træk,
+Der, som en herlig Eftertids Prophet,
+For Eder sees; ved hulde Anelser
+Langt lykkeligere ved søde Varsel,
+End ved at see sin sene Efterslægt
+I Tartarus den Helt Æneas var.
+
+  Som en betænksom Amme Myggen
+Omhyggelig fra Barnets Leie gienner,
+At de ei skal forstyrre Barndoms Pleie,
+Den blide Søvn, saa vil og I, end meer
+Omhyggelige, hver en liden Adgang
+Til aabne Hierte for det Onde lukke,
+Hukommende den Varsel, at det Ukrud,
+Der voxer frodigst, tidt har finest Rod.
+De mindste Trævler uudryddelig
+Udbrede sig, og dræbe hver en Blomst,
+Som tørre Mos paa sure Eng.
+
+  I Rige, I, som troe, at Penge blot
+Formaae at give rige Overflod,
+Og som forfærdede, naar Nød i Graad
+<pb n="89" facs="096.jpg"/>Fra alle Sider stirrer hen paa Eder,
+Unddrage Armods Søn den fulde Haand,
+Af Angst for egen Uformuenhed;
+I Rige selv, der tænke mildere,
+Og yde Fattigdom af Eders Fylde,
+Dog tit, istæden for at frie den Arme
+Af sin Elendighed, ham bringe til
+At synke dybere, da lad han sælger
+For Vinding af en fremmed Støtte,
+Som han inddysses ved, sin egen Kraft.
+Seer til, hvordan Naturen øver Veldaad.
+Ei lader den paa os nedregne Manna,
+Ei paa vort Ord adsplittes Klippen,
+At sprudle Qvægedrik. Ei flyder Skoven
+Med Honning; Egens Frugt er ikke spiselig.
+Kun seene fremvoxer Sæden, der med Møie
+Af Agermandens Haand blev strøet i Furen,
+Som tungt i Aaget Studene har draget.
+Ei heller bærer stedse fede Grund
+De rige Høstes Overflødighed,
+Tidt skifter Maanen, inden Arbeids Løn
+I Laderne indsamlet ligger.
+Og mangt et Uheld, mangt et umildt Veirligt
+Bedrager ofte vor Forhaabning.
+Dog, lad den vredes eller smile!
+Med Moderhaand uddeler dog Naturen
+Sin Veldaad viselig, naar man med Viisdom
+<pb n="90" facs="097.jpg"/>Ikkun forstaaer at nytte det;
+Ei pludselig, og heller ei paa eengang,
+Snart skiult i Nattens Dug, og snart igien
+I klarest Sollys; selv naar ingen Gaver
+Hun giver til den Syge, hun bereder
+I store Moder Skiød et Hvileleie,
+Selv ham hun end balsamisk vederqvæger
+Med lunkne Foraarsvindes Vift,
+Ved Aftenrødens milde Straaler blidner
+Hans sidste Blik, og fører Banen ud,
+Igien at vaagne til den bedre Morgen.
+Selv, naar hun nægter Alt, den Hielpeløse
+Hun levner sidste Trøst i Smerten, Haabet.
+
+  Saa være Veldaad! vist kan rige Gave
+Tidt bære Giveren Velsignelsens
+Den glade Rente, naar fra Fliden han
+Borttager Vanmagt, Aandens Kraft bevinger,
+Naar han fortrængte Uskylds Frelse bliver.
+Dog, Sandhed lærte og Jean Jacques os:
+Ei er det Eders Guld, I Rige, der
+Formilder lave Hyttes Nød.
+En Qvægedrik af Eders Viinfad tidt
+Forfrisker hele Aar den Smægtende.
+Af Eders Taflers Overflødighed
+Kan ofte ikkun Lidet for den Syge
+En Bedrings og en Helsens Kilde vorde.
+<pb n="91" facs="098.jpg"/>Et venligt Ord, et Haandtryk er istand <footnote><poetry lang="en">
+From Virtues sadly drooping eye
+    To wipe the stealing tear,
+To sooth the bursting hearthdrawn sigh
+    Is happiness sincere
+Ye, who with power less amply blessd
+    Th’ enlarged sphere to fill
+Know charity is still possess’d
+    Tho center’d in the will
+Fortunes incertain Gift may fall,
+    Yet blame not heavens decree,
+To melt at Sorrows plaintive Tale
+    Is real Charity.
+</poetry></footnote>
+At hæve et nedbøiet Sind, som kun
+Saae Afgrundsdybet, hvortil han, forfulgt
+Af Farerne, var ført ved Mismods Nat.
+Ei alle Saar er til at læge, dog
+Hvordan de bløde, og hvordan de smerte,
+I hvert et Saar Samaritaneren
+Kan kiærlig dryppe Lindrings Balsom ned.
+
+  De Store, er det ofte sagt, at de
+Med Smiil, og blide Ord, og tidt med Tant
+Lyksaliggiøre; denne Forret har
+De Store ei allene. Det kan hver,
+Saasnart han blot med milde Venlighed
+Den Andens Venlighed imøde kommer,
+Og ei Fortrædenheds det vilde Blik
+<pb n="92" facs="099.jpg"/>Den spæde Glædens Spire sønderknuser.
+Saa yndefuld, som Blomsterregnen ned
+Paa Lauras <footnote><poetry>
+Ned fra de skiønne Grene,
+    Erindring! o, du søde!
+En Blomsterregn i hendes Skiød nedilte.
+    Hun sad saa ydmygt ene
+    I Skiønheds Morgenrøde,
+Bedækket med de fine Løv, og smilte.
+    Eet Løv paa Kiolen hvilte,
+    Eet funklende sig hæved’,
+    Af gyldne Lokker fundet,
+    Med klare Perler bundet,
+Eet laae paa Jorden, eet i Vandet bæved,
+    Eet syntes huldt at sige
+Med vildsom Svæven: Her er Elskovs Rige!
+    Hvor ofte da med Sukken
+    Jeg høist forundret sagde:
+Ved Gud! hun har i Paradiset hiemme!
+    Saavidt af Elskov drukken,
+    Mig hendes Miner bragde,
+Det Blik, det søde Smil, den hulde Stemme,
+    Alt kom mig til at glemme
+    Det skiønne Virkelige,
+    Saa selv jeg spørge kunde:
+    Naar kom du hid? — hvorlunde?
+    Jeg var i Himlen, ei paa Jorderige.
+    Fra den Tid disse Steder
+    Mit elskovsfulde Hierte ene glæder.
+</poetry><right>Petrarcas XIV Canzone, efter Oehlenschlæger.</right></footnote> skiønne Lokker faldt, og som
+<pb n="93" facs="100.jpg"/>Petrarc end skiønnere besang, bestrøer
+Den blide Venlighed os Livets Stier
+Med de Fortryllelser, som Tasso i
+Armidas Bælte har saa tryllende
+Indvævet, at Fortryllelsen
+Udødelig end stedse virker fort.
+Naar os af tusind Smaating da saaledes
+Den hulde Venlighed tilsmiler,
+O hvo forsage ei i Timers Dands
+De flygtende Minuter da hinanden?
+Og hvor forstenet staaer ei Tiden stille,
+Naar, af Fortrædenhedens Aand beaandet,
+Os Livets Blomsterflor henvisner?
+Fortrædenhed forvandler hver en Glæde
+Til Bitterhed, og den, der meest forsøder
+Os Livet, den den hader uforsonligt.
+Med Grund flyer Uskyld, som fortrolig nærmed,
+Som de Harpyer <footnote><poetry>
+Men brat med rædsomme Fald fra Borgen ere tilstæde
+Harpyerne, og med vældigt Skingen Vingerne baske.
+Hvad enten det er Gudinder, eller Gienfærd, og hæslige Fugle;
+Ei er et fælre Uhyre til, og ei har en værre
+Plage og Gudernes Vrede sig hævet af stygiske Bølger.
+<pb n="94" facs="101.jpg"/>Pigeansigter have de Fugle, og græsseligt Bugløb,
+Krogede Hænder, og stedse af Hunger blegnende Ansigt.
+</poetry><right><i>Virg. Æneid. Libr. 3.</i></right></footnote>, som Virgil har malet
+<pb n="94" facs="101.jpg"/>Saa træffende, saa ere og dens Luner.
+Meer vederstyggeligt er intet Udyr,
+Ei nogen Guders Vrede, nogen Pest
+Er mere rædsom. Hvor man flygter hen,
+Forfølge de. Forgiftet bliver Alt,
+Hvad de berøre, Ormen liig, der dybt
+I Huden sig indgraver, og med Saar
+Paa Saar den søndergnaver, som
+Dybtrængte Pidskesnærter; saa indgraver
+Fortrædenheden sig i Hiertet, blander Galde
+I hver en Draabe Blod, og faaer sin Næring
+Af alt det, hvad den seer, og mættes dog,
+Og tilfredsstilles ingentid. Dog kan vi
+Ved Smaating meer, end store Handlinger,
+Hvortil vi siælden kun opkaldes, førte
+Af meer ophøiet Genius, giensidig
+Hin andens Liv forsøde, og med Glæder
+Det krydre; aldrig være det
+Ved tomme Tant det Ondes Gøglespil,
+Et Ledertoug, som Aanden trækkes ved,
+Hvor ingen Streng i Hierte giver Lyd,
+Og Øiet stirrer sandsesløst i Fremtid,
+<pb n="95" facs="102.jpg"/>Og ved at see tilbage ikkun øiner
+Et Chaos af phantastisk Vilderede.
+Det Skiønne, parret med det Gode, blandet
+Det Søde med det Gavnlige.
+Som sig i Tidens Løb Minuter til
+Minuter hæfte, blive saa til Timer
+Og Aar, saa knytte Smaating sig
+I Virksomheden af Tilværelsen
+Til Handlinger, og til den store Virkning,
+Vor Aands og Hiertes Fylde i dem lægger.
+En høi Betydning drager megen Kraft
+Og milde Leveviisdoms Yndighed af dem.
+Som ei Barnagtighed er Barnlighed,
+Og Følsomhed er ikke Føleri,
+Saa er ei Smaahed Smaating. For den Aand,
+Der tænker smaat, det Smaa som stort og vigtigt
+Langt mere synes; han forstaaer saa lidet,
+Det Ubetydelige at vurdere
+Til sande Værd, som at vurdere Smaating.
+Man legende kan giøre meget Godt,
+Dog blive ingentid det Gode Leg,
+Og stilles Tant ei nogentid til Alvor!<footnote>See her, hvilke den milesiske Myrmecides’s og den lacedæmonske Callicrates Arbeider vare, Arbeider, der beundredes saameget, og der ikke ere at beundre uden for deres Lidenhed. De have giort <pb n="96" facs="103.jpg"/>Vogne til fire Heste, som en Flue kunde skiule; de have med Guldbogstaver skrevet et elegisk Distichon paa et Sesamkorn. I mine Tanker vil fornuftige Folk hverken rose den Ene eller den Anden, thi hvad har de giort Andet, end spildt møisommelig deres Tid paa unyttige Ting. *)
+<right><i>Ælian. var. hist.</i></right>
+
+Plinius fortæller noget ligesaa forunderligt om Theodor fra Samos. Theodor havde giort sin egen fuldkommen lignende Billedstøtte af Malm med en Fiil i høire Haand, og i venstre en Vogn med fire Heste, saa liden, at en Flue af Malm, som var af samme Billedhugger, dækkede baade Kudsken og Vognen. <i>Plin.</i> XXXIV Bog. 8 Cap.<br/>
+*) Martial udtrykker saaledes samme Tanke:
+<poetry>
+Det er en Skam, at have møisomt Fjas
+Og daarligt Arbeid spildt paa Narrestreger.
+</poetry><right>Forf. Anm.</right></footnote>
+<pb n="96" facs="103.jpg"/>Smaahedens Legeværk er mangengang
+Maal for Bestræbelsen at synes stor.
+
+  Saa øved Alcibiades
+Sig i den Kunst, i snare Løb
+At styre Vognens Kredsløb,
+Og aldrig at forfeile Kredsens Spor.
+O hvor beklager jeg, tilraabte ham
+Den Viise, denne Kunstners Tid.
+Tidt bruge listige Bedragere
+Den Kunst, at synes store i det Smaa,
+At lede Drømmen hen til deres Maal.
+<pb n="97" facs="104.jpg"/>En Trælle fietres da af Smaahed,
+Og villig lader da den Smaa sig drage,
+Hvorhen man vil. Ei ene Pøblen,
+Men mange og, der troe sig klogere,
+Vi saae, bedaarede at ile efter
+Saa mangt et Gøglespil. Saaledes Fordom
+Vandt Sandheds Rang og Gøglespiller Ærens,
+Den falske Glands Berømmelsens.
+Hvo slige Smaating skiænker Bifald,
+Han taber egen Selvheds Værdighed,
+Og bærer fremmed Daarskabs Lænker.
+
+  Saa sagde engang til Athenens Folk
+Demosthenes: ”Ei, som en Helt,
+Ei ved Bedrifters Troldom, river
+Philippus Eder hen; ham elsker
+Thessalien, fordi han dandser Kordax.” <footnote>En vellystig Dands.<right>Forf. Anm.</right></footnote>
+</poetry>
+<prose>
+K. R.<right>A. Hennings.</right>
+</prose>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Maj 1807</title>
+</head>
+<content>
+<text id="hedegaardjc2026121302" author="hedegaardjc">
+<head>
+  <title>Themistokles</title>
+  <subtitle>Anden Act.</subtitle>
+  <linktitle>Themistokles, Anden Act</linktitle>
+  <firstline>Du seer dig nu da i en anden Tilstand</firstline>
+  <notes>
+    <note editorial="true">Se også Hedegaards <xref poem="hedegaardjc2026121301"/>.</note>
+  </notes>
+  <source in="bd88" pages="188-217" facsimile-pages="196-225"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><w>Første Scene.</w></center></nonum>
+<nonum><center><wrap><small>(Et prægtigt Gemak paa Slottet, bestemt for Themistokles; man seer endeel Vaser, besatte med Guld og Ædelstene.)</small></wrap></center></nonum>
+<nonum><center><wrap>Themistokles, og derefter Neokles.</wrap></center></nonum>
+
+<nonum><center>Themistokles.</center></nonum>
+Du seer dig nu da i en anden Tilstand,
+Themistokles! hvor har din Skiæbne ikke
+Forandret sig! For ikke længe siden
+Du trængede til Alt; forgiæves søgte
+Du om en Hytte. Nu besidder du
+En Bolig, fyldt med idel Kostbarheder,
+Og Overflødighed af Skatte skinne
+Rundt om dig; selv et Rige og en Konge
+Behersker du. — Hvo veed, hvad andet Optrin
+<pb n="189" facs="196.jpg"/>Paa Verdens Skueplads dig end kan vente. —
+O alt for vel jeg seer, vort Liv er Fabel,
+Og min ei fuldendt er.
+
+<nonum><center>Neokles.</center></nonum>
+                  Omsider skinner
+En gunstig Stierne til din Dyd, min Fader,
+Til din Uskyldighed; omsider slap vi
+Af Faren ud. Ved denne Tidende
+Vil hver Athenens Borger frygtsom skiælve.
+Vor Lykkes Løb begynder nu; jeg alt
+Den glade Fremtid øiner: med dig høster
+Jeg Rigdom, Ære, Laurbær, og Triumpher;
+Vi overgaae Alciden selv; vi give
+Til Riger Love, undertvinge Konger.
+
+<nonum><center>Themistokles.</center></nonum>
+Endnu, endnu, min Søn, du ikke være
+Saa tillidsfuld. Nu overdriver du
+Din Glæde; før du overdrev din Frygt.
+Da Vinden var imod, du skiælvede
+Ved Siden selv af Havnen; nu, du seer,
+En Stund en gunstig Medbør viser sig,
+Du aabner strax hvert Seil for Vinden. Nei,
+En modsat Tænkemaade venter jeg.
+Den Stolthed, der før Tiden giøre dig modig,
+Er nu en Last, den forhen havde været
+En Dyd. Den Frygt, dig nylig ængstede,
+<pb n="190" facs="197.jpg"/>Var da en Last, og nu den vilde være
+Hos dig en Dyd.
+
+<nonum><center>Neokles.</center></nonum>
+                    Hvad har vi da at frygte?
+
+<nonum><center>Themistokles.</center></nonum>
+Og hvad at stole paa? Paa disse Skatte?
+Et Øieblik dem gav; et Øieblik
+Igien kan tage dem. Paa disse Venner,
+Som her jeg alt erhvervet har? De ere,
+Troe mig, Neokles, ikke mine Venner,
+De kom med Lykken, bort med den de gaae.
+
+<nonum><center>Neokles.</center></nonum>
+Men Xerxes er høimodig, og hans Yndest
+Gi’r dog vel Sikkerhed.
+
+<nonum><center>Themistokles.</center></nonum>
+                          Men Xerxes’s Vrede
+Er ogsaa nok til os at styrte.
+
+<nonum><center>Neokles.</center></nonum>
+                                Kongen
+Retfærdig er, og klog.
+
+<nonum><center>Themistokles.</center></nonum>
+                        Men en Monark,
+Der hersker over et saa udstrakt Rige,
+Med egne Øine ikke alt kan see;
+Han ofte feile kan, naar Nidinger
+Omringe ham; og hvilken Plet paa Jorden
+Er fri for Nidinger?
+
+<pb n="191" facs="198.jpg"/><nonum><center>Neokles.</center></nonum>
+                      Din ædle Dyd
+Dig hæver over al Bagvaskelse.
+
+<nonum><center>Themistokles.</center></nonum>
+Nei tværtimod; hvor hver vil broute af
+Fortienesten, den Dyd, som skinner meest,
+Mindst sikker er.
+
+<nonum><center>Neokles.</center></nonum>
+                  Men ...
+
+<nonum><center>Themistokles.</center></nonum>
+                          Gak! thi Kongen kommer.
+
+<nonum><center>Neokles.</center></nonum>
+O hvilken Tryllekraft er i hans Ord!
+Jeg troede mig lykkelig, og nu
+Mig aner Fare. I et Øieblik
+Sig Alting viser under andre Farver.
+
+<nonum><center><w>Anden Scene.</w></center></nonum>
+<nonum><center><wrap>Xerxes og Themistokles.</wrap></center></nonum>
+
+<nonum><center>Xerxes.</center></nonum>
+Themistokles!
+
+<nonum><center>Themistokles.</center></nonum>
+                Stormægtigste!
+
+<nonum><center>Xerxes.</center></nonum>
+                                  Vi end
+Dig noget skylder: Vi Belønning loved’
+<pb n="192" facs="199.jpg"/>Til den, som bragte os Themistokles,
+Og Løftet nu opfyldes skal.
+
+<nonum><center>Themistokles.</center></nonum>
+                              Saa mange
+Og store Gaver, giøre de ei fyldest!
+
+<nonum><center>Xerxes.</center></nonum>
+For slig Besiddelse, min sande Bram,
+Enhver Belønning synes mig for ringe.
+
+<nonum><center>Themistokles.</center></nonum>
+Du vil ...
+
+<nonum><center>Xerxes.</center></nonum>
+            Nu bøde paa en uretfærdig Skiæbne,
+Og, den til Trods, ophøie dig. Lampsakos,
+Minuta, og den Stad, Mæandren væder,
+De ere fra i Dag din Eiendom.
+Ja, Xerxes skal end større Prøver give,
+Med hvilken billig Kiærlighed han ærer
+Fortienester.
+
+<nonum><center>Themistokles.</center></nonum>
+              O brug dog Maadehold
+Med din Triumph! Find ei saa stor en Glæde
+Ved denne Rødme, du paanøder mig.
+Hvad har jeg hidindtil for dig udrettet?
+
+<nonum><center>Xerxes.</center></nonum>
+Hvad du udrettet har! Dig synes da,
+Det er ei meget stort, at stole paa
+Min Ædelmodighed, og mig betroe
+<pb n="193" facs="200.jpg"/>Saa dyrebart et Liv? at aabne mig
+En Vei, hvorpaa jeg hædre kan mit Minde?
+Ved dig at give mine Riger alt
+Tilbage, som var tabt?
+
+<nonum><center>Themistokles.</center></nonum>
+                          Men hine Strømme
+Af Blod, dit store Tab, det Nederlag,
+Som jeg var skyldig i?
+
+<nonum><center>Xerxes.</center></nonum>
+                          Den Stolthed: hos
+Min Fiende at kunne agte først
+Den sande Tapperhed, opveier Alt. —
+Hvad Skiæbnens Skiændsel var, er nu min Ære.
+
+<nonum><center>Themistokles.</center></nonum>
+O høie, ædle Siæl! O du er værdig
+At føre Jovis Scepter! Lykkelige
+Det Rige, som en slig Regent behersker.
+
+<nonum><center>Xerxes.</center></nonum>
+Hør nu min Villie: Jeg ædskede
+Til Kamp dig ud; den nu bestrides skal:
+Du til min Magt jo overgav dit Liv,
+Jeg til din Tapperhed min Magt betroer;
+Og for de persiske Phalanger dig
+Til Overgeneral udnævner. Kom,
+I hele Hærens Aasyn at modtage
+Kommandostaven. Nu for Tiden skal
+Egypterne — urolige de ere —
+<pb n="194" facs="201.jpg"/>Undgielde deres vilde Kaadhed, siden
+Vi prøve vil paa Ting af større Vægt;
+Thi med Themistokles ved Siden haaber
+Jeg hele Verden snart at undertvinge.
+
+<nonum><center>Themistokles.</center></nonum>
+Men ædle Konge, du saa yderlig ...
+
+<nonum><center>Xerxes.</center></nonum>
+Gak, og belav dig kun paa nye Trophæer,
+Og dine Handlinger skal da fortælle,
+Hvad du mig vilde sige her.
+
+<nonum><center>Themistokles.</center></nonum>
+                                O Guder!
+I naadig Varetægt tag denne Mand;
+Han Eder er saa ganske liig; jeg aldrig
+Forglemmer hans Velgierninger. Hvis ei
+Jeg seire kan, da lad mig døe for Xerxes.
+
+<nonum><center><w>Tredie Scene.</w></center></nonum>
+<nonum><center><wrap>Xerxes, derefter Roxane, og Sebast.</wrap></center></nonum>
+
+<nonum><center>Xerxes.</center></nonum>
+Ja sandelig, et Diadem det tynger
+Med Blyets Vægt, og mange tusinde
+Bekymringer det følge. Men dets Magt:
+At kunne hæve den fortiente Ædle;
+At kunne Dyden uafhængig giøre
+Af Skiæbnens blinde lunefulde Styren;
+At kunne giøre lykkelig, hvo ei
+<pb n="195" facs="202.jpg"/>Det er, men som dertil er værdig; o,
+Slig Glæde veier op mod al Besvær,
+Den fylder hele Siælen, og den bringer —
+Hvis Sammenligning ei formastelig
+Maa synes — Lighed mellem Jordens Konger
+Og Guderne. Fra Øieblikket, da
+Themistokles blev min, for en af disse
+Jeg selv mig anseer; men en slig Erobring
+Fra alle Kanter man sig sikre maa.
+Til Thronen op Aspasia skal stige,
+Selv hendes Fødsel, Dyd og Skiønhed den
+Fortiene. Selv Themistokles saaledes
+Skal hævde Søsterbarnets Arveret
+Til Rigers Krone, og vor Kiærlighed
+End knyttes fastere ved Slægtskabs Baand.
+Dog hendes Tanker først jeg vide maa;
+Dem at udfritte, alt Sebast er sendt. —
+See hist jeg troer at see ham komme. O,
+Det er Roxane, lad os vige bort.
+
+<nonum><center>Roxane.</center></nonum>
+Hvorhen saa ilende? Min Konge, flygter
+Du da for mig?
+
+<nonum><center>Xerxes.</center></nonum>
+                    Nei! hen til andet Sted
+Mig tunge Sysler kalde.
+
+<nonum><center>Roxane.</center></nonum>
+                              Dog der var
+<pb n="196" facs="203.jpg"/>En Tid, da du saa gierne deelte dem
+Med din Roxane.
+
+<nonum><center>Xerxes.</center></nonum>
+                    Nei, de er’ for store.
+
+<nonum><center>Roxane.</center></nonum>
+Jeg troer det, seer den hele Sammenhæng;
+Themistokles forøger dem; saa værdig
+En Giæst bør fylde Xerxes hele Hierte.
+Det er forvirret, intet Under, thi
+Imellem Faderens Fortieneste
+Og ...
+
+<nonum><center>Xerxes.</center></nonum>
+        Nu farvel!
+
+<nonum><center>Roxane.</center></nonum>
+                    Hør dog et Ord, du Grumme!
+
+<nonum><center>Xerxes.</center></nonum>
+(Hun skal det falske Haab ei længer nære.)
+Roxane, hør: det nu paa Tiden er,
+Jeg min Beslutning dig bør aabenbare,
+Du vide da, at ...
+
+<nonum><center>Sebast.</center></nonum>
+                      Atter, Herre, ønsker
+Gesandten Audients.
+
+<nonum><center>Xerxes.</center></nonum>
+                      Er han ei borte?
+
+<nonum><center>Sebast.</center></nonum>
+Nei! at Themistokles i Susa findes,
+<pb n="197" facs="204.jpg"/>Han veed, og byder Alt, for i sin Vold
+At fange ham.
+
+<nonum><center>Xerxes.</center></nonum>
+                Min Mildhed han misbruger,
+Jeg ham ei høre vil. Gak, og adlyd!
+
+<nonum><center>Roxane.</center></nonum>
+(Hans Harme er blot Kiærlighed.)
+
+<nonum><center>Xerxes.</center></nonum>
+                                    Dog hør!
+Jeg har mig nu betænkt; bring ham kuns hid,
+Han paa en anden Maade straffes skal.
+
+<nonum><center>Roxane.</center></nonum>
+Du om dit Forsæt nu oplyse mig.
+
+<nonum><center>Xerxes.</center></nonum>
+Ei Tiden det tillader.
+
+<nonum><center>Roxane.</center></nonum>
+                        Og du loved’
+Dig at forklare! Og du svarer intet!
+Og bort du gaaer!
+
+<nonum><center><w>Fierde Scene.</w></center></nonum>
+<nonum><center><wrap>Roxane, derefter Aspasia.</wrap></center></nonum>
+
+<nonum><center>Roxane.</center></nonum>
+                    Det nytter, hielper ikke,
+Jeg smigrer for mig selv; Aspasia
+Hun seirer. — See, den Stolte kommer, hvilke
+<pb n="198" facs="205.jpg"/>Fortienester mon Xerxes da kan hylde
+Hos hende?
+
+<nonum><center>Aspasia.</center></nonum>
+              Du endnu, Roxane, tvivler?
+
+<nonum><center>Roxane.</center></nonum>
+(Hvi mon dog dette Baand saa fast er knyttet!)
+
+<nonum><center>Aspasia.</center></nonum>
+Hvorledes? du betragter mig, og tier?
+
+<nonum><center><w>Femte Scene.</w></center></nonum>
+<nonum><center><wrap>Aspasia. Lysimak.</wrap></center></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+De bittre Ord! O, grumme Jalousie,
+Hvor martrer du et Hierte! Ogsaa jeg
+Dig prøver.
+
+<nonum><center>Lysimak.</center></nonum>
+              At endnu engang, blot for
+Et Øieblik jeg hende saae, og siden ...
+Men skuffer ei mit Syn? — Det er min Elskte,
+
+<nonum><center>Aspasia.</center></nonum>
+(Han veed, jeg lever; thi min Hændelse
+Bekiændt for Alle er. Af anden Elskov
+Den Utaknemmelige sikkert brænder.
+Men kan og ikke jeg forglemme ham?
+Ak jo! — fra disse Baand jeg vil ..)
+
+<nonum><center>Lysimak.</center></nonum>
+                                        Mit Liv!
+
+<pb n="199" facs="206.jpg"/><nonum><center>Aspasia.</center></nonum>
+Hvo kalder mig sit Liv? O Guder!
+
+<nonum><center>Lysimak.</center></nonum>
+                                        Jeg,
+Din tro Lysimakus. Omsider Skiæbnen
+Mig fører hen til min Aspasia.
+
+<nonum><center>Aspasia.</center></nonum>
+Aspasia er død; jeg ikke er
+Aspasia.
+
+<nonum><center>Lysimak.</center></nonum>
+          Jeg veed, at Rygtet, som
+Dig sagde død, var falskt; jeg veed, hvorledes
+Du saae dig frelst.
+
+<nonum><center>Aspasia.</center></nonum>
+                    Du veed saameget, viid
+Da ogsaa, jeg for dig ei mere lever.
+
+<nonum><center>Lysimak.</center></nonum>
+Hvi giennemborer, Grumme, du mit Hierte?
+
+<nonum><center>Aspasia.</center></nonum>
+I Sandhed, en saa trofast Ven og Elsker
+Fortiener større Agtelse! — Uskiønsom,
+Min Faders Uven, du fordrister dig,
+At komme for mit Aasyn, og at snakke
+Om Kiærlighed.
+
+<nonum><center>Lysimak.</center></nonum>
+                  Din Faders Uven? O,
+Min bange Ængstelse du ikke seer.
+<pb n="200" facs="207.jpg"/>At lyde Fædrelandet, hellig Pligt
+Mig byder; men en evig Strid og er
+Imellem Borgeren og Elskeren.
+
+<nonum><center>Aspasia.</center></nonum>
+Af disse tvende maa den ene glemmes.
+
+<nonum><center>Lysimak.</center></nonum>
+Den første bør, den anden kan ei glemmes.
+Og dog jeg higer efter det, mit Hierte
+Ei ønsker at erholde.
+
+<nonum><center>Aspasia.</center></nonum>
+                      (Tak, o Himmel!
+Endnu du intet har erholdt.)
+
+<nonum><center>Lysimak.</center></nonum>
+                                Jo Alt.
+Formeget mig indrømmet blev. Tilgiver,
+O I Athenens Guder! hvis et Suk
+Min sørgende Aspasia jeg offrer.
+
+<nonum><center>Aspasia.</center></nonum>
+Jeg skiælver, siig, hvad har du da erholdt?
+
+<nonum><center>Lysimak.</center></nonum>
+Themistokles, saaledes Kongen byder,
+Til Grækenland nu udleveres.
+
+<nonum><center>Aspasia.</center></nonum>
+                                  Himmel!
+
+<nonum><center>Lysimak.</center></nonum>
+Han lovede at sende ham tilbage,
+Og Løftet med en Eed stadfæstet blev.
+
+<pb n="201" facs="208.jpg"/><nonum><center>Aspasia.</center></nonum>
+Jeg Ulyksalige! (O Xerxes vil
+Mit Afslag hevne.) Medynk med mig hav,
+Du ene, ene, kan min Fader redde.
+
+<nonum><center>Lysimak.</center></nonum>
+Hvorledes? Kongen alt, maaskee, mig venter,
+Hvor Folket og hvor Hæren samlet er,
+For Alles Aasyn skal han udleveres.
+Du seer nu selv, hvad her jeg virke kan.
+
+<nonum><center>Aspasia.</center></nonum>
+Alt, hvis du vil. Tillad, at hemmeligen
+Vi flygte.
+
+<nonum><center>Lysimak.</center></nonum>
+            Hvad forlanger du?
+
+<nonum><center>Aspasia.</center></nonum>
+                                  Jeg fordrer,
+Du, som en sand, oprigtig Elsker, skal
+Mig paa din Kiærlighed en Prøve give.
+
+<nonum><center>Lysimak.</center></nonum>
+Jeg Borger var, før jeg din Elsker blev.
+
+<nonum><center>Aspasia.</center></nonum>
+Og dette skal Uskyldighed undgielde?
+
+<nonum><center>Lysimak.</center></nonum>
+Min Pligt, mit Ønske ei, adlyder jeg.
+
+<nonum><center>Aspasia.</center></nonum>
+Nu vel! saa vil vi begge lyde Pligten!
+Lev vel!
+
+<pb n="202" facs="209.jpg"/><nonum><center>Lysimak.</center></nonum>
+          Hvorhen?
+
+<nonum><center>Aspasia.</center></nonum>
+                    I Kongens aabne Arme.
+
+<nonum><center>Lysimak.</center></nonum>
+Hvorledes?
+
+<nonum><center>Aspasia.</center></nonum>
+              Han mig elsker; at jeg frelser
+Min Fader, mig Fornuftens Stemme byder,
+Og jeg var Datter, før jeg kiendte Elskov.
+
+<nonum><center>Lysimak.</center></nonum>
+En slig Utroskab du dog ikke vil
+For hele Verden vise?
+
+<nonum><center>Aspasia.</center></nonum>
+                        Som dig lyster,
+Du handle kan; jeg handler, som jeg bør.
+
+<nonum><center>Lysimak.</center></nonum>
+Saalidet det dig koster da?
+
+<nonum><center>Aspasia.</center></nonum>
+                                Saalidet!
+Du høre mig da! Utaknemmelige!
+Og rødme: hvis at Xerxes udleverer
+Min Fader, skeer det for at straffe mig.
+Mig nyligen sin Haand han lod tilbyde,
+Og ham, som det saa lidet koster dig
+At glemme, for i Troskab ei at svigte,
+Afslaaer en Krone.
+
+<pb n="203" facs="210.jpg"/><nonum><center>Lysimak.</center></nonum>
+                      O hvad siger du?
+
+<nonum><center>Aspasia.</center></nonum>
+Jeg har endnu ei Alting sagt. Af Grunde
+Jeg har de tusinde, for dig at afskye,
+Og dog jeg kan det ei, og dog, da nu
+Jeg seer mig bragt til det saa tunge Skridt,
+For evig at forlade dig, mit Hierte
+Vil sønderrives. Dølge sligt jeg burde,
+Og vilde gierne, men ei mægter jeg
+Min Graad at standse.
+
+<nonum><center>Lysimak.</center></nonum>
+                          Græd dog ikke saa.
+O jeg vil giøre Alt, Alt, hvad du ønsker.
+(Hvad sagde jeg!) Farvel, min Elskede!
+
+<nonum><center>Aspasia.</center></nonum>
+Hvorhen?
+
+<nonum><center>Lysimak.</center></nonum>
+            Jeg flygter for et Anfald, som
+Jeg ei kan staae imod.
+
+<nonum><center>Aspasia.</center></nonum>
+                        Hvis mindste Gnist
+Af Medynk ...
+
+<nonum><center><w>Siette Scene.</w></center></nonum>
+
+<nonum><center>Aspasia.</center></nonum>
+                Mig i Xerxes’s Vold at give,
+<pb n="204" facs="211.jpg"/>Er nu det Eneste, mig blev tilbage.
+Hvor smerter ei, hvor tungt er dette Bud?
+
+<nonum><center><w>Syvende Scene.</w></center></nonum>
+<nonum><center><wrap><small>(En stor og kostbar Telt, aaben til alle Sider; paa høire Haand en Throne, prydet med militaire Insignier. En stor Slette, paa hvilken den persiske Armee staaer opstillet.)</small></wrap></center></nonum>
+<nonum><center><wrap>Xerxes og Sebast med Følge af Satraper, Vagt, og Folket, derefter Themistokles og til Slutning Lysimak med Græker.</wrap></center></nonum>
+
+<nonum><center>Xerxes.</center></nonum>
+Det er da sandt, Sebast! Aspasia
+Ei Ægteskab med mig vil indgaae?
+
+<nonum><center>Sebast.</center></nonum>
+                                        Ved
+Det første Tilbud gierne hver en Skiønhed
+Sig giør lidt kostbar. Hemmelig, maaskee,
+Aspasia dig elsker. Sligt at vedgaae,
+Undseelsen forbyder; og maaskee
+Hun ikkun venter paa sin Faders Bud.
+
+<nonum><center>Xerxes.</center></nonum>
+Det ikke mangle skal.
+
+<nonum><center>Sebast.</center></nonum>
+                        Den ædle Flygtning
+Alt med Athenens Taler kommer.
+
+<pb n="205" facs="212.jpg"/><nonum><center>Xerxes.</center></nonum>
+                                    Nok,
+Kommandostaven hid!
+
+<nonum><center>Lysimak.</center></nonum>
+                      (Besværlig er
+Den Rolle, Skiæbnen byder mig at spille.
+Med hvilken Rødme ...)
+
+<nonum><center>Themistokles.</center></nonum>
+                            (Hvorfor rødmer du?
+Jeg veed at skielne mellem Ven og Borger,
+At Fædrelandet er en Guddom, værdig
+Enhver Opoffrelse, og at jeg selv,
+Hvis jeg var i dit Sted, og handled’ saa.)
+
+<nonum><center>Xerxes.</center></nonum>
+Du nærme dig, Themistokles! Her samlet
+Den største Deel af mine Krigere
+Du finder. Kun en værdig General
+Dem mangler; denne Post beklæde du.
+Med denne Stav jeg her dig vælger til
+At føre Hæren an; paa mine Vegne
+Du triumphere, straffe og belønne.
+Viid, Xerxes’s Ære, Persiernes Skiæbne
+I dine Hænder jeg betroer.
+
+<nonum><center>Lysimak.</center></nonum>
+                              (Mig Kongen
+Har skuffet, o han ham forsonet har.)
+
+<pb n="206" facs="213.jpg"/><nonum><center>Themistokles.</center></nonum>
+Stormægtigste! paa din Retskaffenhed
+Tryg stolende, den høie Ærespost,
+Hvortil du mig bestemmer, jeg modtager
+Med al dens Byrde, og dig Troskab sværger.
+O gid at Held og Lykke med mig stride.
+Gid, hvis at Himlen med et Uveir truer,
+Det ene træffe maa Themistokles.
+Han falde, naar kuns Hæren seirer; da,
+Med Laurbær krandset, ikke med Cypresser,
+De Seirende tilbagebringe mig.
+
+<nonum><center>Lysimak.</center></nonum>
+Themistokles saaledes udleveres?
+
+<nonum><center>Xerxes.</center></nonum>
+Min Eed var blot: at sende ham tilbage
+Til Grækenland, og læg nu Mærke til,
+Om ogsaa Løftet jeg opfylde vil. —
+Uovervindelige! nu er Tiden,
+At ublu Hovmod straffes; gak, og vær
+For Grækerne min Harmes Budskab. Brænd,
+Og ødelæg, og slaae, og undertryk,
+Og lad Corinth, og Argos, og Athenen,
+Og Sparta, Theben føle, vore Lænker
+Har Vægt.
+
+<nonum><center>Themistokles.</center></nonum>
+            (O Gud, jeg er ulykkelig!)
+
+<pb n="207" facs="214.jpg"/><nonum><center>Lysimak.</center></nonum>
+Og du indbyder mig til ...
+
+<nonum><center>Xerxes.</center></nonum>
+                              Ei et Ord!
+Drag bort, og bring den store Tidende
+Til dine Landsmænd, du berette dem,
+Hvorledes Flygtningen tilbagevender,
+Og hvilke Selskabsbrødre ham ledsage.
+
+<nonum><center>Lysimak.</center></nonum>
+Mit arme Fædreland! O utro Pige!
+
+<nonum><center><w>Ottende Scene.</w></center></nonum>
+<nonum><center><wrap>Themistokles. Xerxes. Sebast.</wrap></center></nonum>
+
+<nonum><center>Themistokles.</center></nonum>
+(Jeg en Forræder!)
+
+<nonum><center>Xerxes.</center></nonum>
+                        Du betænker dig?
+
+<nonum><center>Themistokles.</center></nonum>
+Min Konge, du forandre den Befaling.
+End gives der jo mange Riger, som
+Erobres kan.
+
+<nonum><center>Xerxes.</center></nonum>
+                Hvis ikke allerførst
+Jeg Grækenlands Dumdristighed betvinger,
+Jeg ændser ei, blev end den hele Verden
+Mig underlagt.
+
+<pb n="208" facs="215.jpg"/><nonum><center>Themistokles.</center></nonum>
+                Betænk!
+
+<nonum><center>Xerxes.</center></nonum>
+                        Beslutningen
+Er tagen, Modstand kuns opirrer mig.
+
+<nonum><center>Themistokles.</center></nonum>
+Du til Anfører da en Anden vælge!
+
+<nonum><center>Xerxes.</center></nonum>
+Hvorfor?
+
+<nonum><center>Themistokles.</center></nonum>
+          Jeg her Kommandoen nedlægger.
+
+<nonum><center>Xerxes.</center></nonum>
+Hvorledes?
+
+<nonum><center>Themistokles.</center></nonum>
+              Skal da Fædrelandets Mure
+Nedstyrte for min Arm? Nei, aldrig, aldrig
+Skal noget Vanheld saa beherske mig.
+
+<nonum><center>Sebast.</center></nonum>
+(O hvilket ædelt Mod!)
+
+<nonum><center>Xerxes.</center></nonum>
+                          Ei meer Athenen,
+Men dette Rige er dit Fædreland;
+Hiine dig forfølger lumskelig, mens dette
+Dig tager kiærligt i sin Favn, og vil
+Forsvare og beskytte dig.
+
+<nonum><center>Themistokles.</center></nonum>
+                            Lad mig
+Beskytte, hvo der vil. Athenen er
+<pb n="209" facs="216.jpg"/>Mit Fødested, og det at elske, byder
+Naturen selv. See! selv det vilde Dyr
+Jo elsker Hulen, hvor dets Liv begyndte.
+
+<nonum><center>Xerxes.</center></nonum>
+(Mit Blod af Harme koger.) Altsaa staaer
+Athenen end dig prentet dybt i Siælen?
+Hvad elskes da saa høit hos den?
+
+<nonum><center>Themistokles.</center></nonum>
+                                      O Alt:
+Dens Love, Tungemaal, og Fædres Aske,
+Dens Sæder, Skikke, og dens store Guder,
+Og de Opofrelser, som den mig koster;
+Den Roes og Ære, disse mig forskaffe;
+Ja Luften, Stæderne, og hvert et Træ;
+Ja selve Stenene, og hver en Jordklimp.
+
+<nonum><center>Xerxes.</center></nonum>
+Du for mit Aasyn her tør bramme af
+En Kiærlighed, som mig fornærmer!
+
+<nonum><center>Themistokles.</center></nonum>
+                                        Jeg,
+Jeg er ...
+
+<nonum><center>Xerxes.</center></nonum>
+              Du er endnu min Fiende;
+Det var forgiæves, ved Velgierninger
+At ville ...
+
+<nonum><center>Themistokles.</center></nonum>
+                Evig disse mindes skal.
+O viis mig blot en anden Fiende!
+<pb n="210" facs="217.jpg"/>Hver Draabe Blod jeg da for dig udøser.
+Men hvis du troer, min Harme at opvække
+Til Fædrelandets Tab, du skuffer dig:
+For det jeg offre vil mit Liv.
+
+<nonum><center>Xerxes.</center></nonum>
+                                Nu ti!
+Du overveie og beslutte; ei
+Du være kan Athenens Forsvar, og
+En Ven af Xerxes. Vælg!
+
+<nonum><center>Themistokles.</center></nonum>
+                                Mit Valg du veed.
+
+<nonum><center>Xerxes.</center></nonum>
+Betænk, at dette Øieblik bestemmer
+Din Skiæbne.
+
+<nonum><center>Themistokles.</center></nonum>
+                Det jeg veed.
+
+<nonum><center>Xerxes.</center></nonum>
+                              At du opirrer
+Mig, som dig giøre kan ulykkelig.
+
+<nonum><center>Themistokles.</center></nonum>
+Men ikke til Forræder.
+
+<nonum><center>Xerxes.</center></nonum>
+                          Du mig skylder
+Dit Liv.
+
+<nonum><center>Themistokles.</center></nonum>
+          Ei Æren.
+
+<nonum><center>Xerxes.</center></nonum>
+                      Grækenland dig hader
+
+<pb n="211" facs="218.jpg"/><nonum><center>Themistokles.</center></nonum>
+Jeg elsker det.
+
+<nonum><center>Xerxes.</center></nonum>
+                (Hvor han fornærmer mig!)
+Saaledes Xerxes du belønne vil?
+
+<nonum><center>Themistokles.</center></nonum>
+Athenen er mit Fødeland.
+
+<nonum><center>Xerxes.</center></nonum>
+                            Nei dette
+Gaaer for vidt! Den Utaknemmelige
+Man bringe bort. Til Straffeimen slaaer,
+Man vogte ham! Maaskee vi dog skal see,
+At dette kiække Mod kan skiælve, frygte.
+
+<nonum><center>Themistokles.</center></nonum>
+Hvor ingen Brøde findes, Frygt ei kiændes.
+
+<nonum><center><w>Niende Scene.</w></center></nonum>
+<nonum><center><wrap>Xerxes, Sebast, Roxane, siden Aspasia.</wrap></center></nonum>
+
+<nonum><center>Roxane.</center></nonum>
+Jeg troer det neppe ...
+
+<nonum><center>Xerxes.</center></nonum>
+                        Nei, Prindsesse, hvo
+Har kunnet tænke sligt. Themistokles
+Her paa mit Slot, i Alles Paasyn, mig
+Fornærmer, og Athenen hylder; for
+Dens Skyld har ringeagtet mine Gaver og
+Min Kiærlighed, ja roser sig af sligt.
+
+<pb n="212" facs="219.jpg"/><nonum><center>Roxane.</center></nonum>
+(Mit Haab tilbagevender.) Men maaskee
+Ham Datteren paa andre Tanker bringer?
+
+<nonum><center>Xerxes.</center></nonum>
+O Datteren og Faderen, de ere
+Jo mine Fiender, og Xerxes hades
+Af alle Græker; paa dem begge vil
+Jeg hevne mig.
+
+<nonum><center>Roxane.</center></nonum>
+                (Jeg Lykkelige!) Alle ikke eie
+Et Hierte, trofast, som Roxanes.
+
+<nonum><center>Xerxes.</center></nonum>
+                                    Jeg
+Erkiænder det, og blues næsten ved
+At tænke mig, hvad foregaaet er.
+
+<nonum><center>Roxane.</center></nonum>
+Jeg frygter blot, hvis nu Aspasia
+Hun kom.
+
+<nonum><center>Xerxes.</center></nonum>
+              Aspasia! Nei, ikke tør
+Hun vove sligt.
+
+<nonum><center>Aspasia.</center></nonum>
+                  O Medynk, Medynk! Herre!
+
+<nonum><center>Roxane.</center></nonum>
+(Du seer nu selv, om hun tør vove det;
+Du hende vise bort!)
+
+<nonum><center>Xerxes.</center></nonum>
+                        Nei! lad os høre,
+Hvad hun at sige har.
+
+<pb n="213" facs="220.jpg"/><nonum><center>Aspasia.</center></nonum>
+                        O Xerxes! lad
+Min Fader mig beholde! Lad min Graad,
+Dit ædle Hierte, saadant Offer bringes!
+
+<nonum><center>Xerxes.</center></nonum>
+(Hvor underlig er denne Ængstelse.)
+
+<nonum><center>Roxane.</center></nonum>
+(Jeg frygter denne Storm.)
+
+<nonum><center>Xerxes.</center></nonum>
+                              Og du, du kommer
+En Naade at udbede? du, som mere
+End nogen Anden mig foragter?
+
+<nonum><center>Aspasia.</center></nonum>
+                                    Du
+Bedrager dig. Min Vægring grundet er
+Blot i Undseelse, og den tilsløret
+Vil blive, hvis du skiænker mig min Fader;
+Mit Hierte skal du eie.
+
+<nonum><center>Roxane.</center></nonum>
+                        (Ha, jeg raser!)
+
+<nonum><center>Xerxes.</center></nonum>
+Bør jeg da taale slig en Mand, der elsker
+Min Fiende saa høit?
+
+<nonum><center>Aspasia.</center></nonum>
+                        Saa meget jeg
+Forlanger ei. Kun for et Øieblik
+Din Harme tie! Muligen, jeg skal
+<pb n="214" facs="221.jpg"/>Ham overtale til at lyde dig. —
+Du nægter mig min Bøn! Saa blev jeg da
+Til idel Uheld skabt. Endnu er Ingen
+Mistrøstet gaaet bort fra Xerxes; jeg
+Den første blev, der friste skal hans Haardhed.
+O nei! jeg troer det ei, det er umuligt;
+Nei, denne Strænghed er dig ikke medfødt,
+Den Møie koster dig; en bitter Vrede
+Med Medynk blander sig, den første er
+Forstillelse, den sidste Sandhed. O,
+Min Konge, følg dit Hiertes Følelse,
+Lad ei mit Haab til Skamme staae, hvis ei
+Du vil mig see at falde med min Fader!
+
+<nonum><center>Xerxes.</center></nonum>
+Stat op! (Hvor er hun dog fortryllende!)
+
+<nonum><center>Roxane.</center></nonum>
+(Jeg skuffet er!)
+
+<nonum><center>Xerxes.</center></nonum>
+                  Hvis du til Lydighed
+Din Fader bringer, jeg tilgiver ham.
+
+<nonum><center><w>Tiende Scene.</w></center></nonum>
+<nonum><center><wrap>Aspasia. Roxane. Sebast.</wrap></center></nonum>
+
+<nonum><center>Roxane.</center></nonum>
+Jeg døer.
+
+<nonum><center>Aspasia.</center></nonum>
+          Tilgiv, Roxane, men min Pligt ...
+
+<pb n="215" facs="222.jpg"/><nonum><center>Roxane.</center></nonum>
+Viig fra mit Øiesyn, Hovmodige!
+Jeg indseer, jeg erkiænder, du har seiret;
+Jeg Pladsen viger dig; siig, ønsker du
+End mere? Herover du vil triumphere,
+Og fryde dig. Nei, den Fornærmelse
+Er alt for stor; og nok jeg prøvet har.
+
+<nonum><center>Aspasia.</center></nonum>
+Jeg rolig hører paa din Harmelse.
+
+<nonum><center><w>Ellevte Scene.</w></center></nonum>
+<nonum><center><wrap>Roxane. Sebast.</wrap></center></nonum>
+
+<nonum><center>Sebast.</center></nonum>
+(Hun opbragt er, og dette maa benyttes)
+
+<nonum><center>Roxane.</center></nonum>
+O kunde du, Sebast, dog Hevn mig skaffe
+Paa Xerxes.
+
+<nonum><center>Sebast.</center></nonum>
+              Veien staaer os aaben. Naar
+Med dine Venner du forener mit
+Parti, du hevnet er, og Rigets Scepter
+Er i vor Haand.
+
+<nonum><center>Roxane.</center></nonum>
+                    Og hvilke Venner kan
+Du byde mig?
+
+<pb n="216" facs="223.jpg"/><nonum><center>Sebast.</center></nonum>
+                  Egyptens Hære lyde
+Mit Vink; Orontes som Befalingsmand
+For dem jeg haver sat. Læs, hvad han mælder.
+<nonum><center><wrap><small>(Hun tager et Brev, som han rækker hende.)</small></wrap></center></nonum>
+
+<nonum><center>Roxane.</center></nonum>
+Min Ven, gak hen til mit Gemak, og der
+Du vente mig, der snart skal følge efter.
+At tale her om sligt, er farligt.
+
+<nonum><center>Sebast.</center></nonum>
+                                  Tør
+Jeg efter fuldbragt Handling da vel haabe ...
+
+<nonum><center>Roxane.</center></nonum>
+Taknemmelig jeg blive skal; jeg veed,
+Hvad jeg dig skylder, at du er min Elsker.
+
+<nonum><center>Sebast.</center></nonum>
+(Et heldigt Øieblik jeg greb omsider!)
+
+<nonum><center><w>Tolvte Scene.</w></center></nonum>
+
+<nonum><center>Roxane.</center></nonum>
+Roxane, har du da Standhaftighed,
+Ham, som du elskede, at undertrykke?
+Jo! han mig har foragtet, og den Utro
+Undgielde skal en slig Fornærmelse.
+Med tørre Øine skal jeg see ham blottet
+For tusind Dolkestød, og naar han strider
+<pb n="217" facs="224.jpg"/>Med Døden ... Gud! jeg praler med mit Mod,
+Og Hiertet skiælver! —
+
+<nonum><center><w>(Ende paa anden Act.)</w></center></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Juni 1807</title>
+</head>
+<content>
+<text id="grundtvig2026121303" author="grundtvig">
+<head>
+  <title>Bruden fra Messina</title>
+  <firstline>Ærbødig jeg hilser</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af uddrag af tredje og fjerde scene i første akt af Schillers <xref type="translation" poem="schiller2026121402"/>.</note>
+  </notes>
+  <source in="bd88" pages="234-248" facsimile-pages="242-256"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Messinas Borgere, kiede af Fyrsternes Strid, have fordret af Moderen, at hun skal forlige dem. Hun har nu samlet begge sine Sønner hos sig, og paa Skuepladsen se vi Koret, deelt i tvende Halvkor. Det første bestaaer af Oldinge, det andet af Ynglinge.
+
+Korenes Anførere tale:
+</prose>
+<poetry>
+<nonum><center><w>Første Kor.</w></center></nonum>
+        Ærbødig jeg hilser
+        Dig, brammende Halle,
+        Dig, min Beherskers
+        Glimr’ende Vugge,
+Taget, som hviler paa Søilernes Pragt.
+<pb n="235" facs="242.jpg"/>        Dybt udi Skeden
+        Hvile mit Sværd!
+        Bunder ved Porten
+Stridens Uhyre med Slanger i Haaret!
+        Thi den giæstmilde Vaanings
+        Hellige Dørtræ
+Vogtes af Eden, Erinnernes Søn,
+Den rædsomste blandt Underverdners Guder.
+
+<nonum><center><w>Andet Kor.</w></center></nonum>
+      Vildt udi Barmen mit Hierte luer,
+      Og min Haand er til Kampen hvædt,
+      Thi et Medusahoved jeg skuer
+      Hist i min Fiendes forhadte Gestalt.
+      Skal jeg unde ham Dyders Hæder?
+      Neppe jeg stiller det sydende Blod.
+      Skal jeg lyde det brusende Mod?
+      Da jeg frygter for disse Stæder,
+      Hvor Eumeniden er dalet ned,
+      Fra den herskende Gudefred.
+
+<nonum><center><w>Første Kor.</w></center></nonum>
+        Visere Fatning
+        Alderen sømmer.
+Jeg, den Fornuftige, hilser da først.
+<nonum><center><wrap><small>(Til det andet Kor.)</small></wrap></center></nonum>
+        Vær mig velkommen,
+        Du, som med mig
+        Broderlig samme
+<pb n="236" facs="243.jpg"/>      Følelser deler,
+      Frygtende ærer
+      Dette Palladses
+      Vogtende Guder.
+Da vore Fyrster samtale venlig,
+Ville og vi nu harmløse vexle
+Fredsomne Ord her med rolige Blod,
+Thi og den lægende Tale er god.
+Mødes vi atter paa luftige Slette,
+Hæve sig Kampens den blodige Jette!
+Staalet da prøve det luende Mod!
+
+<nonum><center><w>Hele Koret.</w></center></nonum>
+Mødes vi atter paa luftige Slette,
+Hæve sig Kampens den blodige Jette!
+Staalet da prøve det luende Mod!
+
+<nonum><center><w>Første Kor.</w></center></nonum>
+Fiendskab og Had ei opfylder vort Bryst.
+Staden, den ene, os begge undfanged’,
+Hine udsprunge af fremmede Æt;
+Men, naar Fyrster hinanden bekrige,
+Tienerne skulle da myrde og dræbe;
+Saa er det Skikken, og saa er det Ret.
+
+<nonum><center><w>Andet Kor.</w></center></nonum>
+      Selv maa de vide,
+      Hvi de saa blodig
+Kæmpe tilsammen, ei gaaer det mig an.
+<pb n="237" facs="244.jpg"/>Men vi maa fægte deres Stride,
+Ei er han tapper, ei Hædersmand,
+Som vil sin Herre haanet vide.
+
+<nonum><center><w>Det hele Kor.</w></center></nonum>
+Men vi maa fægte i deres Stride,
+Ei er han tapper, ei Hædersmand,
+Som vil sin Herre haanet vide.
+
+<nonum><center><w>En af Koret.</w></center></nonum>
+Hør! hvad jeg, overladt til Tanken,
+Veiede hos mig paa ledig Vanken
+Hen ad de snevre, de yndige Gange
+Hist giennem Kornets gyldne Vange.
+
+Saalænge den grumme Kamp nu stod,
+Tankeløse vi vildt fremfore,
+Thi os bedaared det brusende Blod.
+Er da ei disse Sletter vore?
+Er den Sol da ei vores, hvis Lue
+Skaber og modner Rankens Drue?
+Kunde vi ikke i Nydelsens Fryd
+Harmløs leve fornøiede Dage,
+Lystig see Aarene rulle tilbage?
+Hvorfor skulle vi rasende drage
+Sværd og Skiold for den fremmede Æt?
+Ei den til disse Lande har Ret;
+Thi paa Skibet den hid er draget
+Hist fra Solens rødlige Nedgang,
+<pb n="238" facs="245.jpg"/>Giæstfri have vi den modtaget,
+(Vore Fædre, den Tid er lang)
+Nu som Trælle vi for den bukke,
+Under fremmede Aag vi sukke.
+
+<nonum><center><w>En Anden.</w></center></nonum>
+Gode! vi besidde et lykkeligt Land,
+Som den himmelomvankende Solgud
+Stedse beskuer med venlige Øie.
+Vi dets Blomster med Fryd kunde plukke,
+Dersom det kun lod sig spærre og lukke;
+Men os Havets rundtbølgende Vove
+Røber for de forvovne Korsarer,
+Der omsværme de Kyster saa nær.
+Vi en Velsignelse ha at bevare,
+Som kun vinker Udlændingens Sværd.
+Landet kan ei sine Børn beskytte,
+Slaver vi ere i Fædrenehytte.
+Ei hvor om Agerens gyldne Held
+Pans den fredsomme Fløite toner,
+Hvor Jernet fremvoxer i takkede Field,
+Drotterne fødes til Jordens Throner.
+
+<nonum><center><w>Første Kor.</w></center></nonum>
+Naturen, den evig retfærdige Moder,
+Underlig uddeelte Livets Goder
+Til den flygtige Menneskeslægt.
+Os den skiænkede Fylde og Marv,
+<pb n="239" facs="246.jpg"/>Der sig skabende stedse fornyer;
+Mægtige Vilje fik hine i Arv.
+For hvert Ønske, der luer i Barmen,
+Frygtelig Styrke nedlagdes i Armen,
+Jorden de fylde med tordnende Skrald;
+Men hvo Fieldets Tinde bestiger,
+Frister det dybe, det dundrende Fald.
+Derfor glad i det Lave jeg viger,
+Hyllende mig i min Svaghed ind.
+
+Flokke af Hagelens Kugler blande
+Sig med Skyens nedstyrtende Vande,
+Og i svulmende Bække sig gyde;
+Ned fra Bierget de skummende flyde,
+Og giennem Dalen sig brusende skyde,
+Broernes Hvælving og Dæmninger følge,
+Hvirvlende sig i de rullende Bølger,
+Intet kan standse de Vældiges Færd.
+Dog kun et Øieblik var deres Styrke,
+Og deres Baner, det rædsomme Spor,
+Rindende hen giennem Sander, sig røber;
+Kun i Forstyrrelsen Minder end boer.
+De fremmede Herskere komme og gaae,
+Vi adlyde, men fast vi staae.
+<nonum><center><wrap><small>(Bagdørren aabner sig, og Donna Isabella træder ind mellem sine Sønner, Don Manuel, og Don Cæsar.)</small></wrap></center></nonum>
+
+<nonum><center><w>Begge Halvkor.</w></center></nonum>
+        Priser og ærer
+<pb n="240" facs="247.jpg"/>      Solen, som hist
+      Straalende opstaaer!
+Knælende hylder jeg herlige Lys.
+
+<nonum><center><w>Første Kor.</w></center></nonum>
+      Deilig er Maanens
+      Mildere Klarhed
+Mellem de Stierners blinkende Glands.
+      Liflig en Moders
+      Kiærlige Høihed
+Mellem de Sønners ildige Kraft.
+      Ikke paa Jorden
+Faae vi et lignende Billed at see.
+
+      Blomstrende slutter
+      Denne Gestalt
+Skiønheds-Kredsen paa Livets Tinde,
+Vi som Krone den stedse finde,
+Pryde det herlig fuldendede Alt.
+Skiønnere Kirken, den hellige, har ei
+Stillet paa Thronen i Himmelaus Borg,
+      Høiere danner
+Konsten end ikke den gudlig undfangne,
+End en Moder og hendes Søn.
+
+<nonum><center><w>Andet Kor.</w></center></nonum>
+Af sit Skiød hun med Glæde skuer
+Sig fremhæve en blomstrende Stamme
+Til Gienfødsel evige Liv,
+<pb n="241" facs="248.jpg"/>Thi hun haver en Slægt undfanget,
+Som skal stedse vandre med Solen,
+Give de rullende Tider sit Navn.
+      Slægter bortviskes,
+      Navne henklinge,
+      Mørke Forglemmelse
+Breder de natindhyllede Vinger
+Ud over Tidens hensovede Æt.
+
+      Derimod Fyrsters
+      Ensomme Isser
+      Glimre i Lys,
+      Aurora dem kysser
+      Med evige Straaler,
+Som Verdens fremragende Tind.
+
+<nonum><center>Isabelle</center></nonum>
+<nonum><center><wrap><small>træder frem med sine Sønner.</small></wrap></center></nonum>
+Sku ned til mig, du himmelhøie Dronning!
+Og hold paa dette Hierte fast din Haand,
+At Overmod med Svulmen det ei hæver,
+Thi let forglemmer sig en Moders Glæde,
+Naar den sig speiler udi Sønnens Glands.
+For første Gang, fra den Tid jeg dem fødte,
+Omfatter jeg min Lykkes Fylde heel;
+Thi indtil denne Dag, jeg maatte voldsom
+Det ømme Hiertes glade Udbrud dele;
+Forglemme maatte jeg den ene Søn,
+<pb n="242" facs="249.jpg"/>Naar ved den andens Nærhed jeg mig fryder.
+O een, kun een er Moderkiærligheden.
+Og mine Sønner vare stedse to!
+— Siig! tør jeg uden Banghed overgive
+Mig i det drukne Hiertes søde Vold?
+<nonum><center><wrap><small>(Til Don Manuel.)</small></wrap></center></nonum>
+Naar jeg din Broders Haand saa kiærlig trykker,
+Siig! støder jeg ei Dolken i dit Bryst?
+<nonum><center><wrap><small>(Til Don Cæsar.)</small></wrap></center></nonum>
+Naar ved hans Syn mit Hierte sig forlyster,
+Er det ei Rov fra dig? — O jeg maa frygte,
+At Kiærligheden selv, jeg Eder viser,
+Kun vil forøge Eders Fiendskabs Lue.
+<nonum><center><wrap><small>(Efter spørgende at have betragtet dem.)</small></wrap></center></nonum>
+Hvad tør jeg love mig af Eder? Siger,
+Med hvilket Hierte I er’ komne hid?
+Er end det gamle, uforligte Had
+Med Eder fulgt herind i Fædreborg,
+Og venter Krigen hist ved Slottets Porte,
+Og tygger den, kun øiebliklig tæmmet,
+End skummende paa jernfaste Bidsle,
+For strax, saasnart I Ryggen mig har vendt,
+Med Raseri paa ny sig at løsrive?
+
+<nonum><center><w>Koret.</w></center></nonum>
+Fred eller Feide! End Lodderne ligge
+Hylled’ i Fremtid for søgende Blikke.
+<pb n="243" facs="250.jpg"/>Snart vil sig hæve det skiulende Dække,
+Vi ere rede og rusted’ til begge.
+
+<nonum><center>Isabelle.</center></nonum>
+O hvilket rædsomme Syn af Vaabenklædte!
+Hvad skulle disse her? Er det et Slag,
+Hvortil man sig i disse Sale ruster?
+Hvortil et saadant Vidne, naar en Moder
+Sit Hierte vil for sine Børn udgyde?
+O frygte I da selv i Moders Skiød
+For Trædskheds Snarer, lumsk Forræderi,
+Da Eders Ryg I saa forsigtig dække?
+— O disse vilde Bander, som Jer følge,
+Som rask adlyde Vredens Vink, de ere
+Ei Eders Venner. Troer aldrig dog,
+At de med kiærlig Hu vil Eder raade?
+Hvor kunne de af Hiertet Eder ynde,
+Udlændinge! den Æt, der sig indsvang,
+Med Magt fordrev dem fra en arvet Throne,
+Og svinged’ sig paa Herresædet op?
+Tro’r mig! det ønske Alle, for sig selv
+At leve frit, kun lyde egen Lov,
+Og fremmed Herskab kun af Nød udholdes.
+Den Lydighed, som de saa gierne mægted’,
+De vise kun af Frygt for Eders Magt.
+O! lærer dog den falske Slægt at kiænde,
+Der, avindsyg, sig vil ved Skadefryd
+Paa Eders Lykke, Eders Storhed hævne!
+<pb n="244" facs="251.jpg"/>Kun Herrens Fald og Fyrstens Undergang
+Er Stof til deres Sange, og de Sagn,
+Som Oldefædre lære yngre Slægt,
+Naar Vintren dem ved Arnestedet samler.
+— O, mine Sønner! fiendtlig, falsk i Sind
+Er Verden, og Enhver sig selv kun elsker.
+Usikkre, skiøre ere alle Baand,
+Som Lykken snoede med lette Finger,
+Og Lune løser, hvad kun Lune knytted’;
+Naturen kun er trofast, ene den
+Kan hvile paa en evig Ankerbund,
+Naar Storme drive Alt omkring paa Livets Bølger,
+Kun Følgesvende kiøber man med Guld,
+Tilbøielighed ene Vennen skaber.
+Vel den, som Fødselen en Broder gav!
+Ham Lykken Intet give kan, thi medskabt
+Er Vennen ham, og dobbelt strider han
+Imod en Verden, fuld af Krig og List.
+
+<nonum><center><w>Koret.</w></center></nonum>
+Ja som de glimrende Stierner paa Himmelens Bue
+Jeg min Fyrstinde maa ære, thi blid,
+Som de, og med rolige Klarhed hun skuer
+Ud over Menneskets Vandel og Id.
+Vi, som Forvildede, famle i Mørke,
+Drives afsted giennem Livets Ørke.
+
+<pb n="245" facs="252.jpg"/><nonum><center>Isabella</center></nonum>
+<nonum><center><wrap><small>Til Don Cæsar.</small></wrap></center></nonum>
+Du, som dit Sværd imod din Broder drog,
+See dig omkring i hele denne Hob!
+Hvor er et Billed’, ædelt som din Broders?
+<nonum><center><wrap><small>(Til Don Manuel.)</small></wrap></center></nonum>
+Hvem mellem disse, som du kalder Venner,
+Tør stille sig ved Siden af din Broder?
+Enhver af Eder er sin Alders Mønster,
+Ei overgaae, ei vige I hinanden.
+O, trodser Nids og Avinds Raseri,
+Og vover dog hinanden at beskue!
+Ham vilde du blandt Tusinde udseet,
+Til Ven ham kaaret, til dit Hierte
+Ham sluttet, som den Eneste.
+Og nu — da ham den hellige Natur
+Dig gav, og alt i Vuggen kiænked’, træder
+Du, som en Synder mod dit eget Kiød,
+Dens Skiænk med Stolthed under Fødder,
+Dig kaster i en mindre Værdigs Arm,
+Til Fiender og til Fremmede dig slutter.
+
+<nonum><center>Don Manuel.</center></nonum>
+Hør mig, min Moder!
+
+<nonum><center>Don Cæsar.</center></nonum>
+                    Moder, o hør mig!
+
+<nonum><center>Isabella.</center></nonum>
+Nei, denne sørgelige Strid med Ord
+<pb n="246" facs="253.jpg"/>Ei endes kan. — Her kan ei Mit og Dit,
+Og Hævnen ei fra Brøden mere skilles.
+— Hvem vilde søge gamle Leie, hvorhen
+Hiin Svovelstrøm sig glødende udgiød?
+Naar Ætnas Ild med haarde Fødselssmerte
+Sig har fremkiæmpet, hviler Lavaelven
+Med Truen over Dødeliges Hoved.
+Og paa Forstyrrelse hvert Fodtrin vanker.
+— Kun Eet jeg Eder lægge vil paa Hierte:
+Det Onde, som en Mand, den myndige,
+Tilføier Manden, det, saa vil jeg troe,
+Tilgives og forsones neppe, Manden
+Han vil sit Had, og ingen Tid forandrer
+Beslutninger, han velbetænksom fatted’.
+Men Eders Fiendskabs Udspring taber sig
+I uforstandig Barndoms aarle Tid,
+Og selv dets Alder burde det afvæbne.
+Spørg selv! hvad var det, som Jer først adskilte?
+I veed det ei, og hvis I det udfandt,
+I vilde Jer for Børnetævlen skamme.
+Og dog det er den første Barnevist,
+Der, gienfødt i en ulyksalig Kiæde,
+Blev Sæden til de sidste Dages Skiændsel;
+Thi alle slette Handler, som I hidtil øved,
+Kun vare Hævnens og Mistankens Sønner.
+— Og denne Drengefeide ville I
+Fortsætte end, nu da I ere Mænd?
+<pb n="247" facs="254.jpg"/><nonum><center><wrap><small>(Hun griber Begges Hænder.)</small></wrap></center></nonum>
+O, mine Sønner! kom, beslutter Eder
+Til Regningen giensidig at udslette,
+Thi Eders Uret er paa begge Sider lige.
+Stormodig, Ædle! skiænke I hinanden
+Den ubetalelige store Giæld!
+Den gudligste blandt Seire er Forsoning.
+I Eders Faders Grav nedkaster hiint
+Det gamle Had fra spæde Barndomstid!
+Til Enighed og kiærlige Forsoning
+Opoffrer Eders nybegyndte Liv!
+
+<nonum><center><w>Koret.</w></center></nonum>
+Hører en Moders formanende Tale!
+Visselig taler hun vægtige Ord.
+Krigen ophøre, og Hadet sig svale!
+Eller vedbliver med Feide og Mord!
+Hvad Eder lyster, behager mig vel,
+I ere Herrer, og jeg er kun Træl.
+
+<nonum><center><wrap><small>(Efterat have tiet en Stund, og forgiæves ventet en Yttring af Brødrene, bliver hun ved med undertrykt Smerte.)</small></wrap></center></nonum>
+Ei veed jeg mere nu, thi Ordets Kogger
+Forgiæves jeg udtømte, spildte Bønnens Kraft,
+I Graven hviler han, som vældig Eder tæmmed’,
+Og Moderen staaer kraftløs mellem Eder.
+— Fuldender! fri er Eders Magt, adlyder
+Dæmonens Bud i Raseries Færd!
+Husgudens Alter Jer ei helligt være,
+<pb n="248" facs="255.jpg"/>Lad denne Sol, som skued’ Eders Fødsel,
+Og nu beskue Eders Brodermord!
+Udrydder Jer for Eders Moders Øine
+Med Eders egen, ei med fremmed Haand!
+Bryst imod Bryst, som det thebanske Par,
+Fast favnende med Jernets Arm hinanden,
+Gaaer paa hinanden ind, og kiæmper modig!
+Indborer Dolken i hinandens Bryst,
+Ombytter Liv med Liv, og seirer Begge!
+Ei Døden da skal Eders Tvedragt læge,
+Men Flammen selv, hiin Ildens røde Støtte,
+Tvekløvet skal fra Eders skumle Grav
+Sig hæve, blusse op i to adskilte Luer,
+Som Eders Livs og Døds det gyselige Billed!
+<nonum><center><wrap><small>(Hun gaaer.)</small></wrap></center></nonum>
+</poetry>
+<prose>
+Jeg vil ikke dennesinde bebyrde Publikum med mere, og blot med Hensyn paa Oversættelsen tilføie, at jeg under samme havde det dobbelte Maal, tro at giengive Originalens Ideer, og saalidet som muligt erindre Læseren om, at han havde en Oversættelse for sig. Ogsaa stræbte jeg at beholde Originalens Ord og Versemaal, men dette var i det mindste ikke mig stedse muligt, uden at glemme mit Maal.
+
+<right>Nik. Fred. Sev. Grundtvig,<br/>Kandidat i Theologien.</right>
+</prose>
+</body>
+</text>
+
+<text id="martini2026121303" author="martini">
+<head>
+  <title>Det menneskelige Liv</title>
+  <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Tredie Sang</linktitle>
+  <firstline>Paa lette Vinger Tiden iler</firstline>
+  <notes>
+    <note editorial="true">Se også <xref poem="martini2026121302"/>.</note>
+  </notes>
+  <source in="bd88" pages="264-276" facsimile-pages="272-284"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>Tredie Sang.</center></nonum>
+Paa lette Vinger Tiden iler
+Mod det Uendelige hen;
+Ei noget Øieblik den hviler;
+Den vender aldrig om igien.
+Forgiæves ønsker du tilbage
+Henrundne Ungdoms Blomsterdage,
+Naar du paa Mandens Fieldsti gaaer!
+Kun eengang smiler Livets Vaar;
+Kun eengang Støvets Søn ublandet Glæde nyder
+Ved Barndoms Rosenhegn, som uden Torne er;
+Kun eengang Verden han i Tryllespeilet seer,
+Som Ynglings Phantasie ham byder:
+Ak! snart Erfaring Glasset bryder,
+Og koldt betragtes nu som Tant,
+Hvad før saa glimrende han fandt.
+End klager han da tidt veemodig:
+”Hvor er det Eden, som saa frodig,
+Saa smilende jeg nylig saae?
+Ak! kun i Barndoms Drøm det laae.
+<pb n="265" facs="272.jpg"/>Fornuftens Middagsglands opklaret har mit Øie,
+Og overalt mit Blik kun møder Sorg og Møie!”
+
+Ja tidt er Ungdoms Fryd og Haab
+En Drøm, der ender sig med Klageraab;
+Dog ogsaa da dens kiære Minde
+Os skiænker, liig en huld Veninde,
+Paa mandlig Alders tunge Vei
+Erindringens Forglemmigei,
+Som lokker af det møre Øie
+En stille Lindrings Taareflod,
+Og minder om, at Gud er god,
+Selv naar han fordrer Kamp og Møie.
+
+Før Verdens Lys mit Øie saae,
+Før jeg blev kiendt med Fryd og Smerte,
+Et Forsyn bød en Moders Hierte
+For min Opholdelse at slaae.
+
+Endnu da Graad kun var min Røst,
+Da jeg, fordi jeg intet bragte
+Til Verden, mangled’ Alt, hun lagde
+Mig kiærlig til sit ømme Bryst.
+
+Da stilledes min Graad, min Trang,
+Da fandt jeg Næring, Skiul, og Hvile,
+Da først begyndte jeg at smile,
+Og fryde mig ved Spøg og Sang.
+
+<pb n="266" facs="273.jpg"/>Da voxte jeg, og fyrigt Blod
+Igiennemstrømmede mit Hierte;
+Da af en kiærlig Leder lærte
+De første Trin min svage Fod.
+
+Da vaagnede min spæde Siel
+Af Ubevidstheds dybe Dvale;
+Jeg lærte da at tænke, tale,
+Og skielne mellem Vee og Vel.
+
+Erindring! o da vaagned’ du,
+Og rakte mig en yndig Kiæde
+Af Glemmigeier; svunden Glæde
+Du atter kaldte mig ihu.
+
+O Plet af Jord, hvor Barndoms Lyst
+Jeg nød — ak kun i føie Dage —
+Endnu har Intet kundet drage
+Dit elskte Billed af mit Bryst!
+
+Endnu jeg ofte hen til dig
+I Phantasiens Drømme iler,
+Og føler, medens du mig smiler,
+At jeg kan være lykkelig,
+
+At Støvets Søn er skabt til Fryd,
+At Jorden den er riig paa Goder,
+At Nøisomhed er Glædens Moder,
+At den kan dæmpe Klagers Lyd.
+
+<pb n="267" facs="274.jpg"/>Ja, Nøisomhed! du er en Talisman,
+Langt dyrebarere end Kongers gyldne Smykke;
+For Perus Guld du ikke kiøbes kan,
+Og uden dig er ingen jordisk Lykke.
+Hvem du tilhører, han er riig,
+Og boer han end i straatakt Hytte;
+Men hvo, der ikke eier dig,
+Er fattig, fik han end den hele Jord til Bytte.
+Du straaler med en dobbelt Glands,
+Og tryller frem en jordisk Himmel,
+Der, hvor ei Uskylds skiønne Krands
+Henvisner blandt Forfører-Vrimmel;
+Hvor kun ved Flid forhverves Brød,
+Hvor Mennesket ei anden Glæde nyder,
+End den, der, liig en Bæk i Dalens Skiød,
+Ukunstlet giennem Sielen flyder.
+
+Men der, hvor Overflødighed,
+Som vilde Lidenskaber nærer,
+Og mere, end den gi’r, fortærer,
+Forundedes et Opholdssted,
+Der snart forsvinder du, og med dig Fryd og Fred.
+Der høres midt i Glædens Tummel
+Tidt dybe Suk fra sorgbeklemte Barm;
+Selv Ynglingen tidt kold og skummel
+Omslynget staaer af Yppighedens Arm;
+Thi snart kan Sandserne udtømme
+<pb n="268" facs="275.jpg"/>De Glædeskilder, som ei strømme
+Ud fra Naturens store Væld,
+Der, lige rigt og reent, bestandig flyder,
+Og Jordens bedste Fryd og Held
+Tilbringer hver, som deraf gyder.
+
+      Over alle Jordens Zoner,
+      Over Sø, og Bierg, og Dal,
+      Giennem Luftens Regioner,
+      Giennem Himlens Stiernesal,
+      Om den hele Verdenskiæde
+      Strømme stedse Liv og Glæde.
+
+      Liv og Glæde sammensmile,
+      Selv naar Lundens Sang hendøer.
+      Gaaer Naturen end til Hvile,
+      Hyllet i sit Vinterslør:
+      Høstens gyldne Frugt den byder,
+      Førend den sin Slummer nyder.
+
+      O, den vaagner! atter kommer
+      Henimod den kolde Pol,
+      Med sit Følge, Vaar og Sommer,
+      Lysets Konge, Himlens Sol.
+      Øiet tindrer, Hiertet bæver
+      Af den Fryd, som da nedsvæver.
+
+<pb n="269" facs="276.jpg"/>      Men kun den, der barnlig standser
+      Ved hvert Værk af Almagts Haand,
+      Og hvis siælefulde Sandser
+      Fængsles ei af Modens Baand,
+      Glædens Fylde ganske nyder,
+      Som Naturens Smiil indgyder.
+
+      Lad Diogenes blot drikke,
+      Uforstyrret ved sit Fad,
+      Solens Straaler, da selv ikke
+      Philips Søn er mere glad,
+      Medens efter vunden Seier
+      Han den halve Klode eier.
+
+      Hvorfor da sig ængste, plage,
+      For at blive riig og stor,
+      Naar man Edens Fryd kan smage
+      Paa en lille Plet af Jord,
+      Hvor i Nøisomhedens Skygge
+      Kiærlighed og Venskab bygge?
+
+Ja, uden Klagelyd, selv Ungdoms blide Vaar
+Af Levealderen skal svinde
+For den, der nøisom er i alle Kaar,
+Thi Kiærlighed og Venskab ham skal binde
+En Krands, der visner ei i Livets kolde Aar.
+<pb n="270" facs="277.jpg"/>Hvad er vel Aarsag til den Jammer,
+Som høres paa vor skiønne Jord?
+Hvad fylder den med Rov og Mord?
+Hvad tænder Krigens vilde Flammer?
+O det er Meerbegiær, den Lyst at vorde riig og stor.
+
+”Men skal da Mennesket sig dreie
+Bestandig i den snævre Kreds,
+Hvori en barnlig Aand er meest tilfreds,
+Men hvor Genie og Konst er uden Liv og Pleie?
+Fortiener Rigdom, Rang og Pragt,
+Naar Videnskaber derved trives,
+Og Flid og Virksomhed oplives,
+Den Vises Haan og Ringeagt?”
+
+Nei, ogsaa i den høie Sphere,
+Hvor Vid og Genies kun modne Frugter bære,
+Og som bortfiernet staaer langt fra den snevre Kreds,
+Hvori en barnlig Aand er meest tilfreds,
+Du nøisom, viis, og god, og lykkelig kan være.
+
+Men glemmer du i Lykkens Skiød,
+At lindre dine Brødres Nød,
+Som under Armods Byrder sukke,
+Og lader Yppighed dit Hierte lukke
+For Sædelærens Bud, for Ret og Dyd,
+For Fædrelandets Krav, for stille huuslig Fryd:
+O da, Forblindede, jeg dig beklager;
+<pb n="271" facs="278.jpg"/>Thi sand Lyksalighed du aldrig smager.
+Forgiæves henter du fra fierne Kyst
+Da Alt, hvad der kan gyde Lyst
+I hver en Sands, og paa dit Taffel sætter,
+I gyldne Kar, i klareste Krystal,
+Tidt heliogaalske Retter,
+Og sødest’ Druesaft; dit haarde Hierte skal
+Dog ikke blive fri for Qval;
+Skal aldrig banke af en Glæde,
+Der ligner hans, hvis ædle Aand
+Er Dydens Tempel, og hvis Haand
+Taknemmeligheds Taarer væde.
+
+Forunderligt paa denne Jord
+Uddeler Himlen Lykkens Gaver.
+Den ene Støvets Søn er riig og stor,
+Den anden neppe Raad mod Hungerdøden haver.
+Du gyser, tvivlende, om Gud er god
+Mod alle Mennesker, om han er Alles Fader.
+Forvovne Tvivl, forsvind! her Trang og Overflod
+Den evig Vise, Gode, Høie
+Forunderligt sig blande lod,
+For Barm mod Barm at sammenføie
+I Broderkiærlighedens Baand,
+Og skiænke der vor ufuldkomne Aand
+En Salighed, et himmelsk Gode,
+Som ellers ei den fandt paa denne Klode.
+<pb n="272" facs="279.jpg"/>Lyksaligt Folk, lyksaligt Land,
+Hvor den Forskiellighed af Kaar og Stand,
+Som frem af Borgersamfund flyder,
+Den Kiæde ikke sønderbryder,
+Hvormed Naturen moderligt
+Den ene Dødeliges Lykke
+Bandt til den andens underligt,
+For deres Barm med Dyd at smykke!
+
+O du, som Overflod af Jordens Gaver fik,
+Forglem da ei dermed at stille Armods Klage,
+Og lad et kiærligt Broderblik
+Din Understøttelse ledsage!
+Da du saae Lyset første Gang,
+Du intet meer end andre eied’;
+Du skylder den, som i din Barndom pleied’
+Og leded’ dig, din Menneskrang.
+Thi meget svagere end Dyret kommer
+Til Verden den Fornuftige;
+Med Møie bli’r hans Aand opvækket af sin Slummer,
+Og dannet ved Opdragelse.
+Ei blot dig selv, men tusind Andre
+Du har at takke for dit Guld.
+Ak! for at hente dig det røde Muld,
+Maa Trælle sukkende i dybe Huler vandre.
+Hvor let forandrer Skiæbnen sig,
+Og giør den fattig, som er riig!
+<pb n="273" facs="280.jpg"/>Den Een i Dag kan høit ophøie,
+Og Morgen ham i Støvet bøie.
+Vær da medlidende, og lad en Deel
+Af det, du eier, Andre fryde;
+Først naar du ligner en Aurel,
+Skal du din Lykke ganske nyde.
+Først naar du har betalt den Giæld,
+Som du dit Fødeland og Menneskheden skylder,
+Du Himlens Øiemed opfylder,
+Og kiænder ret dit sande Held.
+
+Tusind søde Glæders Minde,
+Tusind søde Pligters Baand
+Os til Fødelandet binde,
+Fængsle tryllende vor Aand.
+Hver en Tanke paa de Dage,
+Som i Uskylds Vaar svandt hen,
+Drage os saa mildt tilbage
+Til vort Fædrehjem igien,
+Naar vi blændte det forlode,
+For at naae et fremmed Gode.
+
+Selv det Folk, som tæt ved Polen,
+Hvor ei Løv, ei Blomster groe,
+Eller det, som under Solen,
+Smægtende af Hede, boe,
+Elske, om end Skiæbnen flytter
+<pb n="274" facs="281.jpg"/>Dem til milde Zoner hen,
+Stedse deres Fædrehytter,
+Og sig ønske did igien,
+Hvor i barnlig Venskabs Kiæder
+De nød deres første Glæder.
+
+Sødt det er, i Blomsterdale
+Al Naturens Trylleri,
+Og i Fyrsters gyldne Sale
+Smags og Kunsters Harmonie
+At beundre, føle, nyde;
+Sødt det er, ved Bægerklang,
+At istemme, mens vi yde
+Selskabs Venner Tak, en Sang,
+Som af Harpelyd ledsages,
+Og af Echos Røst gientages.
+
+Men er dette vel at ligne
+Mod den Ædles Sialefryd,
+Naar ham Reddede velsigne
+Høit med Glædens Jubellyd,
+Naar han Borgerkrandsen vinder
+For at have virket Gavn
+I sit Fædreland, og finder
+Der blandt Hædersmænd sit Navn
+Straale, uden Smigers Stempel,
+I den sande Æres Tempel.
+<pb n="275" facs="282.jpg"/>Ja, Held os, naar vort Fædreland
+Vi elske høit! i hvilken Stand
+Os Skiæbnen sætter da, vi skal opfylde
+De Pligter, vi os selv og Andre skylde.
+Da ligne vi det ædle Træ,
+Som, medens i indhegnet Hauge
+Det tryg og frodig staaer i Læ
+Mod Nordens Storm, erstatter Jordens Gave,
+Dens Næringssaft, taknemmelig,
+Og stræber kun at hæve sig,
+For Menneskene meer at fryde,
+Og flere Frugter dem at yde.
+
+Men ligesom venskabelig
+En Snylteplante slynger sig
+Omkring en ædel Væxt, og dog bortstiæler
+Dens Næringssaft, og tidt den ganske qvæler:
+Saa Egennytte i vort Bryst
+Udslukker hver en Kraft og Lyst
+Til Dyd og ædel Daad at øve,
+Og giør selv vore Sandser sløve
+I Nydelsen af Livets Fryd,
+I det, den dem formeget giver,
+Og Nøisomhed af Hiertet driver,
+Imens den til det raaber: ”Nyd!”
+
+Bort da med Overdaad og Yppighed,
+Som Egennytte ene skaber!
+<pb n="276" facs="283.jpg"/>Bort med hver Lyst, hvorved du taber
+Din Sialekraft og Sialefred!
+Da skal ei Tiden i sin Flugt
+Dig bort fra Glædens Kilde drage;
+Da rolig du skal see tilbage
+Paa hver hensvunden Dag, og Livets bedste Frugt
+I Livets kolde Alder smage.
+Da skal du selv, naar hvide Haar
+Din Tinding dækker, muntert smile,
+Og troe dig i din Barndoms Vaar,
+Naar Døden kalder dig til Hvile.
+</poetry>
+<prose>
+<right>A. Martini.</right>
+</prose>
+</body>
+</text>
+
+<text id="schoenberg2026121301" author="schoenberg">
+<head>
+  <title>Til Minna</title>
+  <subtitle>ved Borgruinerne.</subtitle>
+  <firstline>Giennem Aftendæmring hen mit Øie svæver</firstline>
+  <source in="bd88" pages="298-300" facsimile-pages="306-308"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Giennem Aftendæmring hen mit Øie svæver,
+  Hvor til evig Glemsel alt sig vældigt hælder,
+  Hvor paa rædsomt Chaos tætbevoxne Nelder,
+Liig en lille Skov, for Æols Kræfter bæver.
+    Strømme Regn fra høie Tinde bruse,
+      Truende selv Jordens Skiød at sprænge,
+    Giennem brustne Mure Vinde suse,
+      Sukkende, liig Vemodharpens Strænge;
+<pb n="299" facs="306.jpg"/>        Tordner rulle hen i rædsomt Brag —
+        Alt — Alt minder om vor sidste Dag.
+
+Denne store Tanke dig forskrækker ikke,
+  Rolig venter du din sidste Stund at komme,
+  Stolende paa Herrens milde Straffedomme,
+Smiler blid Hengivenhed i dine Blikke.
+    Luna liig, der giennem Mørket skuer
+      Ned paa Pragtens halvnedsiunkne Stene,
+    Straaler fra dit Øie Uskylds Luer
+      Ud i Nattens dunkle Rædselscener.
+        Og hvad i dit Blik sig viser her,
+        Af dit fromme Hierte Præget er!
+
+Ja! hvad Phantasus i Underdrømme talte
+  Til min Siæl om gyldne Fortids giæve Koner,
+  Lyder længer ei som Troubadourens Toner;
+Idealet du til herlig Sandhed malte!
+    Kunde jeg med siældne Farver tegne,
+      Hvad der præges i mit indre Øie,
+    Evig skulde guusne Avind blegne,
+      Naar du, skinnende bag Gravens Høie,
+        Levede i evig Straaleglands,
+        Flettende mig selv en Laurbærkrands.
+
+Fromhed, Ynde, Blidhed, Gudsfrygt, Qvindens Krone,
+  Gav Alfader dig, til kiærlig Mages Glæde;
+<pb n="300" facs="307.jpg"/>  Eders Salighed er Eders Ægteskiæde,
+Thi om Eders Fryd min Lyra vilde tone.
+    Og hvad har vel større Ret at leve,
+      Lydende med umodstaa’lig Vælde
+    Hen til senest Slægt som Mønster svæve,
+      End den Kiærlighed, ei Tid kan fælde,
+        Naar den glædedrukne Sanger glad
+        Huld betroer den sit beskedne Qvad?
+
+Kan ei Venskab skiulte Kræfters Ild optænde?
+  O! jeg vil i Fryd, naar Sorger Hiertet nage,
+  Offre Eder alle — alle mine Dage!
+Lær i Kamp det Mulige mig at fuldende!
+    Ædle! und mig da den siældne Lykke,
+      At mit Hiertes Tak jeg tør udfolde,
+    Saa skal Mismod ei min Aand nedtrykke,
+      Da jeg troer mig Skiæbnens Spil at holde —
+        Men hvad mig i Glands her viste sig,
+        Herren sikkert hist forjætter mig!
+</poetry>
+<prose>
+<right>Albr. Schönberg.</right>
+</prose>
+</body>
+</text>
+
+<text id="baggesen2026121301" author="baggesen" lang="de">
+<head>
+  <firstline>Wo ist ein Land, deß Himmel nährt den Fleiß</firstline>
+  <source in="bd88" pages="324-324" facsimile-pages="332-332"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Wo ist ein Land, deß Himmel nährt den Fleiß
+Mit Vaterhuld, gleich fern von Glut und Eis,
+Das nicht zu klein, dem Starken gleich gehört,
+Und nicht zu groß, des Schwächern Ruhe stört.
+Dan, Angul, Nord! dies Land, dies Land
+Ist dein Gebiet, dein Wald und Berg und Strand!
+
+  Wo ist ein Volk, das fleißig, stille, gut,
+Entfernt von Furcht, und frei von Uebermuth,
+Das Meer besucht, und seinen Boden baut,
+Dem gleich vor Druck und vor Empörung graut.
+Dan, Angul, Nord! nur dir, nur dir
+Entsprang dies Volk! dies gute Volk sind wir.
+
+  Wo ist der Fürst, den jede Tugend ziert,
+Der, einzigselbst, dem einzgen Stat regiert,
+Vom Volk geliebt, vom Fremden rings verehrt,
+Das Land beglückt, und seinen Feinden wehrt.
+Du, Friedrich, bist’s! Heil dir! heil dir!
+Du segnest uns! und dich, dich segnen wir!<footnote>Vaterlandslied am Geburtstage des Kronprinzen von J. Baggesen.</footnote>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</workbody>
 </kalliopework>
