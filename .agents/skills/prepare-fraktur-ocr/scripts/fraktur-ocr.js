@@ -452,7 +452,7 @@ const prepareBundle = async (source, root, options = {}) => {
   }
   const isPdf = fs.statSync(resolvedSource).isFile() === true
     && path.extname(resolvedSource).toLowerCase() === '.pdf';
-  checkDependencies({ pdf: isPdf, recognition: true });
+  checkDependencies({ pdf: isPdf, recognition: options.recognition ?? true });
   ensureDirectory(resolvedRoot);
   const dpi = options.dpi ?? defaultDpi;
   const inputs = sourceImages(resolvedSource, resolvedRoot, dpi);
@@ -503,8 +503,8 @@ const parseTsvMetrics = tsv => {
   };
 };
 
-const scoutPage = (input, output) => {
-  const result = runCommand('tesseract', [input, 'stdout', '-l', 'frk', '--oem', '1', '--psm', '3', 'tsv'], {
+const scoutPage = (input, output, language = 'frk') => {
+  const result = runCommand('tesseract', [input, 'stdout', '-l', language, '--oem', '1', '--psm', '3', 'tsv'], {
     allowFailure: true,
   });
   ensureDirectory(path.dirname(output));
@@ -513,8 +513,8 @@ const scoutPage = (input, output) => {
   return parseTsvMetrics(result.stdout ?? '');
 };
 
-const selectDensePages = (pages, sampleSize = defaultSampleSize) => {
-  const eligible = pages.filter(page => page.pdf_page > 5);
+const selectDensePages = (pages, sampleSize = defaultSampleSize, skip = 5) => {
+  const eligible = pages.filter(page => page.pdf_page > skip);
   const count = Math.min(sampleSize, eligible.length);
   if (count === 0) return { selected: [], status: 'insufficient_sample' };
   const selected = [];
@@ -621,6 +621,9 @@ const recognizeBundle = (root, options = {}) => {
   checkDependencies({ recognition: true });
   const scope = options.scope ?? 'sample';
   if (scope !== 'sample' && scope !== 'all') throw new Error('--scope skal være sample eller all.');
+  if (scope === 'all' && bundle.source.kind === 'file') {
+    throw new Error('Brug tools/select-ocr-model recognize til en hel PDF.');
+  }
   const selectedPages = scope === 'all' ? pages : pages.filter(page => page.sample?.selected === true);
   if (selectedPages.length === 0) throw new Error('Ingen sider er valgt til OCR. Kør sample først.');
   const configurations = balancedConfigurations({ includeBinarized: options.includeBinarized === true });
@@ -842,6 +845,14 @@ const main = async () => {
 };
 
 export {
+  commandVersion,
+  levenshtein,
+  readJson,
+  readJsonLines,
+  runCommand,
+  scoutPage,
+  sha256File,
+  writeJson,
   balancedConfigurations,
   compareBundle,
   comparisonNormalize,

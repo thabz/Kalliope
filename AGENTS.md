@@ -48,14 +48,17 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   sort-hvid-udgave, når der ikke findes en farveudgave af den valgte kilde.
 - Kør `tools/ocr-environment` som første trin ved OCR- og PDF-opgaver. Kontrollér
   eksisterende værktøjer, før et nyt systemværktøj installeres.
-- Kraken er den foretrukne OCR-motor til historiske tryk og fraktur. Brug den
-  eksisterende installation; geninstallér den ikke, og læg ikke
-  projektdependencies i Krakens pipx-miljø. Brug projektets eget venv/uv-miljø
-  til projektkode.
+- Ved PDF-import skal `tools/select-ocr-model` vælge den primære OCR-model
+  efter `docs/ocr-modelvalg.md`. Kontrollér referenceteksterne direkte mod
+  sidebillederne. Fortsæt først med fuld OCR, når rapporten er valideret
+  mod PDF'ens SHA-256. Vælg aldrig selv ud fra modelnavn, skrift, årstal,
+  confidence eller tidligere erfaring.
+- Genbrug eksisterende OCR-installationer. Geninstallér ikke Kraken, og læg
+  ikke projektdependencies i Krakens pipx-miljø. Brug projektets eget
+  venv/uv-miljø til projektkode.
 - Brug `pdftoppm` til PDF-sider som billeder og `pdftotext` til eksisterende
   PDF-tekst. Brug ImageMagick (`magick`) til billedbehandling. `ocrmypdf` kan
-  bruges til almindelige PDF/OCR-workflows. Tesseract er et hjælpeværktøj og
-  ikke nødvendigvis førstevalg til historisk fraktur.
+  bruges til almindelige PDF/OCR-workflows.
 
 ## Kalliopes dækningsmål
 
