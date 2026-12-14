@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1861" author="boeghmfg" status="incomplete" type="poetry">
+<kalliopework id="1861" author="boeghmfg" status="complete" type="poetry">
 <workhead>
   <title>Valkyrien</title>
   <subtitle>Et nordisk Digt i 20 Sange</subtitle>
@@ -15,6 +15,10 @@
   </source>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-14T23:27:06+01:00"/>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-15T00:12:27+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -23,7 +27,7 @@
   <title>Odins Raad med Gulland</title>
   <firstline>Hist ligger Gulland i Østersø</firstline>
   <source pages="1-4" facsimile-pages="8-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -108,7 +112,7 @@ Baaden gynger paa Bølge.
   <title>Konning Sivards Gilde</title>
   <firstline>Alt Blæsten vildt henover Marken ryger</firstline>
   <source pages="5-16" facsimile-pages="12-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -297,7 +301,7 @@ Og tog saalunde paa i Hal at kvæde:
      Midien er smal, og med sært Trylleri
      Svinge de smidigt, ti og ti,
      Om i Krandse.
-     Evis et berusende Smiil du da fik,
+     Hvis et berusende Smiil du da fik,
      Glemmer du flux i det Øieblik
      At sandse,
 
@@ -411,7 +415,7 @@ Kun Ravnen flyer med Skrig hen over Borgen.
   <title>Alvilde ganger til sin Moder Dronning Sired</title>
   <firstline>Borte i Bure</firstline>
   <source pages="17-26" facsimile-pages="24-33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -663,7 +667,7 @@ Og kysser dig.
   <title>Trude, en Troldkvind</title>
   <firstline>Det var sig en Torsdag Morgen</firstline>
   <source pages="27-36" facsimile-pages="34-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -920,7 +924,7 @@ Med alle de Terner smaae.
   <title>Beilerne komme</title>
   <firstline>Alt Frigg over Landet henaander og bringer</firstline>
   <source pages="37-49" facsimile-pages="44-56"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1259,7 +1263,7 @@ Thi haster, I Kæmper! — heelt svarligt jeg længes!«
   <title>Drømmen</title>
   <firstline>Velkomsthornet blev tømt, og den Skjel, der skyldes en Fremmed</firstline>
   <source pages="50-64" facsimile-pages="57-71"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1554,7 +1558,7 @@ Alf stod ene tilbage, stirred med Haand over Brynet.
   <title>Kampen</title>
   <firstline>Vaagnende Dag</firstline>
   <source pages="65-71" facsimile-pages="72-78"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1682,7 +1686,7 @@ Af Ædder og rygende Øgleblod.
         Med gule Skjel,
         Hist hvor den lange
         Bladgrønne Slange
-        Dukker i -Væld;
+        Dukker i Væld;
         Smaafugle svinge
         Den sorte Vinge
 Og flyver i Luft fra det mørke Blod,
@@ -1722,7 +1726,7 @@ Bøier sit Hoved med sorrigfuldt Sind.
   <title>Dronning Sired ganger til Alvilde</title>
   <firstline>Atter alene</firstline>
   <source pages="72-87" facsimile-pages="79-94"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1924,7 +1928,7 @@ Mø vil jeg blive
 Mit hele Liv.
 
 <nonum><center><w>Sired.</w></center></nonum>
-Husk, hvor dm Moder
+Husk, hvor din Moder
 Længst maatte lide
 Hiin svare Meen;
 Vil Du vel sidde
@@ -1991,7 +1995,7 @@ Trøst jeg dig bringer
 Troligt for Brøsten
 Og Sorgers Tal.
 
- <nonum><center><w>Sired.</w></center></nonum>
+<nonum><center><w>Sired.</w></center></nonum>
 — Datter, du drømmer!
 Faaer du vel Freden
 I Hjemmet? Raad?
@@ -2121,7 +2125,7 @@ Dit Billed meer.
   <title>Alvilde kvæder alene</title>
   <firstline>Svunden er Glæden</firstline>
   <source pages="88-89" facsimile-pages="95-96"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2178,7 +2182,7 @@ Freia jeg skuer!
   <title>Alvilde vorder en Skjoldmø</title>
   <firstline>Ved Havets Bred hun stod paastand</firstline>
   <source pages="90-96" facsimile-pages="97-103"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2352,6 +2356,7 @@ Som Ypperst høit man hylder
 Alvilde, der i Nød blev sendt
 Fra Thor, hvem Priis man skylder.
 — Saalunde Nornens Viisdom bød.
+
 Alvilde staaer ved højen Roer,
 Heelt prægtigt styrer hun mod Nord
 Den egestærke Drage.
@@ -2369,7 +2374,7 @@ Og herligt glædtes Asa-Thor.
   <title>Alf drager fra Gulland</title>
   <firstline>Den lange Dag for Alf saa langsomt gaaer</firstline>
   <source pages="97-102" facsimile-pages="104-109"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2510,7 +2515,7 @@ Han røres dybt, og Kjærligheden taler:
   <title>Alvilde paa Havet</title>
   <firstline>Paa den rappe Dragesnekke</firstline>
   <source pages="103-109" facsimile-pages="110-116"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2630,7 +2635,7 @@ Ei Fred kunde finde,
 De modige Taarer ad Kinden maae rinde.
 
 <pb n="108" facs="114.jpg"/>Liden Else hun ganger til Blote-Steen
- Hver Aften, naar Skyggerne daler;
+Hver Aften, naar Skyggerne daler;
 Hun kaster sig ned bag den løvrige Green,
 Til Guderne ham hun befaler:
 At trygt han maa fare
@@ -2672,7 +2677,7 @@ Atter vækked Kraftens Datter.
   <title>Alf sidder i Stavn</title>
   <firstline>Atter alene jeg sidder i Kvælde</firstline>
   <source pages="110-115" facsimile-pages="117-122"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2816,7 +2821,7 @@ Havets Mø.
   <title>Alvilde i Stormen</title>
   <firstline>Himmelen drager sin Aande</firstline>
   <source pages="116-121" facsimile-pages="123-128"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2960,7 +2965,7 @@ Først da bleve Bølgerne fuldeligt klare!
   <title>I Kvælde</title>
   <firstline>Der Alf sad i Kvælde og saae over Havet, kom</firstline>
   <source pages="122-128" facsimile-pages="129-135"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3114,7 +3119,7 @@ Hos Freia blomstrer dobbelt rigt dens Flor.
   <title>Alf og Alvilde</title>
   <firstline>Den hoie Norne stander kold</firstline>
   <source pages="129-133" facsimile-pages="136-140"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3234,7 +3239,7 @@ Mig Seierfader føre!«
   <title>Alvilde vorder en Valkyrie</title>
   <firstline>Bekymret i Aanden</firstline>
   <source pages="134-140" facsimile-pages="141-147"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3406,7 +3411,7 @@ Til Herlighedens Glands.
   <title>Alf kvæder alene</title>
   <firstline>Vundet har Loke</firstline>
   <source pages="141-143" facsimile-pages="148-150"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3472,7 +3477,7 @@ Sluger min Harme!
   <title>Alf drager til Sjelund</title>
   <firstline>Saadan gjennem Nattens Mørke lød den blinde Smertes Ord</firstline>
   <source pages="144-151" facsimile-pages="151-158"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3501,12 +3506,12 @@ Der skal Tvivlen engang klares, svinde hist i Odins Gaard,
 Did han længes, hvor den Elskte herligt bygger nu og boer,
 Og med større Fred i Sinde talede han disse Ord:
 <pb n="146" facs="152.jpg"/>»Galen er jeg, at jeg klager her i dette korte Blund;
- Svag er den, som kan sig vaande ved en Kval i Livets Stund;
- Hvad er Tvivlen vel paa Jorden, Eet er sikkert dog og vist,
- At hos Odin Helte mødes efter denne svare Frist.
+Svag er den, som kan sig vaande ved en Kval i Livets Stund;
+Hvad er Tvivlen vel paa Jorden, Eet er sikkert dog og vist,
+At hos Odin Helte mødes efter denne svare Frist.
 
- Og i Gladheims lyse Sale, hisset iblandt Heltes Tal
- Min Valkyrie, du hoie, sikkert jeg dig finde skal;
+Og i Gladheims lyse Sale, hisset iblandt Heltes Tal
+Min Valkyrie, du hoie, sikkert jeg dig finde skal;
 Livet vil da trygt jeg bære med en Kæmpes ægte Hu,
 At jeg kan for Guder stedes uden Frygt og uden Blu.
 
@@ -3568,18 +3573,18 @@ Einheriar kalder med luende Sværd.
 
 <pb n="150" facs="156.jpg"/>I Vingolf ruger ei lumske Død,
 I Faldet ret Ingen blegner,
- Hvor Ydun sin Sundheds Rosenglød
- Paa Kinden evindeligt tegner.
- Hvor Hærfader bød,
- At Jammer og Nød
- Ret aldrig skal høres i Gladheimas Skjød.
+Hvor Ydun sin Sundheds Rosenglød
+Paa Kinden evindeligt tegner.
+Hvor Hærfader bød,
+At Jammer og Nød
+Ret aldrig skal høres i Gladheimas Skjød.
 
- I Vingolfs lysende Sommerluft
- Sig Livet jublende fryder;
- I kølige friske Blomsterduft
- Smaafuglenes Gammen lyder:
+I Vingolfs lysende Sommerluft
+Sig Livet jublende fryder;
+I kølige friske Blomsterduft
+Smaafuglenes Gammen lyder:
 Hvert Fnug er saa glad
- I Solstraalens Bad,
+I Solstraalens Bad,
 Ei Ormen sig skjuler i spirende Blad.
 
 I Vingolf høres ei Bækkens Suk,
@@ -3606,7 +3611,7 @@ At hun kan dig føre til Gudernes Hær!
   <title>Holmgangen</title>
   <firstline>Alt monne det mod Høstens Dage lide</firstline>
   <source pages="152-158" facsimile-pages="159-165"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3653,11 +3658,11 @@ Og Sorgen slog sit Drømmeslør om Brynet,
 Nu Læben var i Taushed bleven lukket,
 Ei længer Skjemten om hans Læbe spilled;
 
-<pb n="154" facs="160.jpg"/> Nu færdedes han eensomt hist i Skove,
- Paa Jagten drog han ene, og først silde,
- Naar Maanen lyste, vendte han tilbage.
- — Saa var det. — Hun, som i hans Hjerte boede,
- Har i hans Sind saamange Tanker vækket,
+<pb n="154" facs="160.jpg"/>Nu færdedes han eensomt hist i Skove,
+Paa Jagten drog han ene, og først silde,
+Naar Maanen lyste, vendte han tilbage.
+— Saa var det. — Hun, som i hans Hjerte boede,
+Har i hans Sind saamange Tanker vækket,
 At altid fast han tænke maa paa hende:
 Saamange Hilsener han hende bragte
 Ved lysen Dag, som Solen ejer Straaler;
@@ -3697,7 +3702,7 @@ Et Pileskud fra Landet, hist paa Holmen
 Skal Kredsen ridses, og de bolde Kæmper
 Med deres Mænd henover Vandet styred.
 Da treen de begge mandeligt i Kredsen;
-Ung Habor kvad: »Nu hjæpe du mig, Uller,
+Ung Habor kvad: »Nu hjælpe du mig, Uller,
 Du Stærke, som med Kampens Fare leger!«
 Men Alf stod stille, taled ei et Ord.
 Paa Ryggen brat de begge kasted Skjoldet,
@@ -3719,7 +3724,7 @@ Og stramme sig, det hvasse Sværd at slynge!
 Du hugger herligt, Alf, — min Hjertenskjære!
 — Nu maa jeg sige det i denne Time,
 Da Jordens Kval os snart ei længer skiller,
-    Nornen har med vise Raad besluttet:
+Da Nornen har med vise Raad besluttet:
 For Elskovs Haand du falde skal — for Habor!«
 Og ret som disse Ord hun havde kvædet,
 Da vakled Alf, til Jorden brat han styrted
