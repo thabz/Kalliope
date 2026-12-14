@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1887" author="boeghmfg" status="incomplete" type="poetry" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text">
+<kalliopework id="1887" author="boeghmfg" status="complete" type="poetry" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text">
 <workhead>
   <title>Efterladte Arbejder</title>
   <subtitle>I Udvalg</subtitle>
@@ -20,6 +20,9 @@
     <year>1887</year>
   </source>
   <errata status="applied" pages="[upagineret]" facsimile-pages="17"/>
+  <proofreadings>
+    <proofreading model="opencode/muse-ember-1.1-free" datetime="2026-12-15T00:09:33+01:00"/>
+  </proofreadings>
   <pagebreaks/>
 </workhead>
 <workbody>
@@ -29,7 +32,7 @@
   <title>Væddemaalet</title>
   <firstline>Det er dog rigtig gru'ligt</firstline>
   <source pages="1-6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -181,7 +184,7 @@ November 1855.
   <title>Det første Brev</title>
   <firstline>Vel over hundred Gange</firstline>
   <source pages="6-9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -268,7 +271,7 @@ November 1855.
   <subtitle>(Til Moder.)</subtitle>
   <firstline>Jeg husker godt, hvor ilde</firstline>
   <source pages="9-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -333,7 +336,7 @@ Juli 1856.
   <title>En Sommerrejse</title>
   <firstline>Bertha, se, her er Galochen</firstline>
   <source pages="11-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -414,8 +417,11 @@ April 1857.
 <head>
   <title>Hende</title>
   <firstline>Síg, hvor tror Du vel jeg længes?</firstline>
+  <dates>
+    <written>1857-04-25</written>
+  </dates>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -438,7 +444,7 @@ Helga, Hertha, Bella, Bertha.
   <title>Frederiksborg Slots Brand</title>
   <firstline>Kong Kristian den Fjerde, vor Stolthedsdrot</firstline>
   <source pages="15-17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -514,7 +520,7 @@ December 1859.
   <title>Helenes Under</title>
   <firstline>Derude ved Tidsvilde</firstline>
   <source pages="17-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -762,7 +768,7 @@ Juni 1860.
   <subtitle>(Til Fru Jerichaus Maleri.)</subtitle>
   <firstline>Sorrigfuldt Havet til Ro sig lægger</firstline>
   <source pages="26-29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -839,7 +845,7 @@ mens Himmelkoret saa klarlig klinger:
   <title>Skoledrengens Foraarssang</title>
   <firstline>Hvor Foraarsluften er liflig og skær</firstline>
   <source pages="29-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -881,7 +887,7 @@ Maj 1862.
   <title>Trøst i Mismod</title>
   <firstline>Hvi vil Du Dig plage med selvskabte Sorger</firstline>
   <source pages="30-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -960,7 +966,7 @@ September 1862.
   <title>Til Fru Amalie Hagen, født Price</title>
   <firstline>Godmorgen! Godmorgen! Jeg ønsker Gudsfred</firstline>
   <source pages="33-35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1028,7 +1034,7 @@ at selv en Visit bør faa Ende.
   <title>Juristen</title>
   <firstline>Hvor de Love dog kan trætte</firstline>
   <source pages="35-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1097,7 +1103,7 @@ Du brød ind ved Nattetide.
   <title>En Moder</title>
   <firstline>Tærende Længsel, som dier mit Bryst!</firstline>
   <source pages="37-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1139,7 +1145,7 @@ og naar det dages, Din Fader vil komme.
   <title>Emmys Hjærte</title>
   <firstline>Dit Hjærte er som et lille Hus</firstline>
   <source pages="38-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1224,7 +1230,7 @@ jeg tror, det er bedst — at flytte.
   <title>Blikket</title>
   <firstline>Det er, som Byen drømmer</firstline>
   <source pages="41-60"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1754,7 +1760,7 @@ Oktober 1862.
   <title>Julehilsen<footnote>Digtet fulgte med et Klaver, der blev sendt til Frederiks Hjem som Julegave fra N. G. Blædel og hans Hustru.</footnote></title>
   <firstline>Der var saa godt i det gamle Hjem</firstline>
   <source pages="60-62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1820,7 +1826,7 @@ om Sjælens Fred i den sidste Kvæld!
   <title>I Fru Therese Henriques' Album</title>
   <firstline>Vi sad i Havestuen</firstline>
   <source pages="63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1862,7 +1868,7 @@ Din Følelse gav Vinger.
     <written>1862-04-12</written>
   </dates>
   <source pages="64-67"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1974,7 +1980,7 @@ Den 12te April 1862.
   <title>De Forelskede</title>
   <firstline>I maa dog min Lykke høre</firstline>
   <source pages="68-73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2134,7 +2140,7 @@ April 1862.
   <title>Ved Oehlenschlægers Grav</title>
   <firstline>Tys, hører han mig træde</firstline>
   <source pages="73-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2199,7 +2205,7 @@ med Graad derover.
     <written>1862-07-04</written>
   </dates>
   <source pages="75-77"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2274,7 +2280,7 @@ Den 4de Juli 1862.
     <written>1863-02-25</written>
   </dates>
   <source pages="78-79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2326,7 +2332,7 @@ Den 25de Februar 1863.
     <written>1863-10-28</written>
   </dates>
   <source pages="79-81"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2397,36 +2403,36 @@ at Ingen gjør sit Fædreland til Skamme.
     <written>1864-04-03</written>
   </dates>
   <source pages="81-82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-    I disse Sange
-    der banker et Hjærte,
-    lige fortroligt
-    med Fryd og med Smerte;
-    en Aandens Fylde
-    er her nedlagt,
-    som drager os til sig
-    med sælsom Magt.
-<pb n="82" facs="098.jpg"/>    En Sjæl sig svinger
-    fra disse Blade,
-    fulde af Vemod,
-    jublende glade,
-    lyse som Vaaren,
-    dæmrende, dunkle,
-    med Smil, som ud
-    gjennem Taarer funkle.
+I disse Sange
+der banker et Hjærte,
+lige fortroligt
+med Fryd og med Smerte;
+en Aandens Fylde
+er her nedlagt,
+som drager os til sig
+med sælsom Magt.
+<pb n="82" facs="098.jpg"/>En Sjæl sig svinger
+fra disse Blade,
+fulde af Vemod,
+jublende glade,
+lyse som Vaaren,
+dæmrende, dunkle,
+med Smil, som ud
+gjennem Taarer funkle.
 
-    Herlige Sange!
-    Eder jeg bringer.
-    Sjælen I styrke!
-    Giv Aanden Vinger!
-    Til Hjærtet I sikkert
-    en Vej vil finde,
-    og derfor en Kvinde
-    I let maa vinde.
-    Den 3die April 1864.
+Herlige Sange!
+Eder jeg bringer.
+Sjælen I styrke!
+Giv Aanden Vinger!
+Til Hjærtet I sikkert
+en Vej vil finde,
+og derfor en Kvinde
+I let maa vinde.
+Den 3die April 1864.
 </poetry>
 </body>
 </text>
@@ -2440,7 +2446,7 @@ at Ingen gjør sit Fædreland til Skamme.
     <written>1864-07-13</written>
   </dates>
   <source pages="82-84"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2503,7 +2509,7 @@ tusende Kys fra Din Mund jeg mig stjæler.
     <written>1864-07-21</written>
   </dates>
   <source pages="84-85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2538,7 +2544,7 @@ Den 21de Juli 1864.
     <written>1864-07-21</written>
   </dates>
   <source pages="85-86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2572,7 +2578,7 @@ Den 21de Juli 1864.
     <written>1864-09-04</written>
   </dates>
   <source pages="86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2595,7 +2601,7 @@ Den 4de September 1864.
   <title>Aftenvandring</title>
   <firstline>Du bruger ikke mange Ord</firstline>
   <source pages="86-88"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2654,7 +2660,7 @@ Din stille Rigdoms Fylde.
     <written>1864-09-17</written>
   </dates>
   <source pages="88-93"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2802,7 +2808,7 @@ at Du mig godt det mener!
     <event>1864-10-31</event>
   </dates>
   <source pages="93-97"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2917,7 +2923,7 @@ Den 31te Oktober 1864.
   <title>Den Lystige</title>
   <firstline>Han ejed mit Hjærte, han ejed min Tro</firstline>
   <source pages="97-99"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2970,7 +2976,7 @@ April 1865.
   <title>Lykke</title>
   <firstline>Jeg kjender hele Kyssets Lyst</firstline>
   <source pages="99"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2994,7 +3000,7 @@ Juni 1865.
 <head>
   <title>Hvorledes Frøken Camilla blev forlovet</title>
   <source pages="100-132"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -3040,7 +3046,7 @@ det skulde forekomme Dem, at jeg glemmer min Pligt ligeoverfor Den, mod hvem jeg
     <written>1866-05-04</written>
   </dates>
   <source pages="132-133"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3088,7 +3094,7 @@ Den 4de Maj 1866.
     <written>1866-05-06</written>
   </dates>
   <source pages="133"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3114,7 +3120,7 @@ Den 6te Maj 1866.
     <written>1866-05-09</written>
   </dates>
   <source pages="134"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3155,7 +3161,7 @@ Den 9de Maj 1866.
     <written>1866-05-14</written>
   </dates>
   <source pages="135"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3178,7 +3184,7 @@ Den 14de Maj 1866.
     <written>1866-10-28</written>
   </dates>
   <source pages="135-137"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3260,7 +3266,7 @@ mig følger paa alle mine Veje.
     <written>1867-02-14</written>
   </dates>
   <source pages="138-141"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3367,7 +3373,7 @@ Den 14de Februar 1867.
     <written>1867-06-27</written>
   </dates>
   <source pages="141-142"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3403,7 +3409,7 @@ Den 27de Juni 1867.
     <written>1867-06-29</written>
   </dates>
   <source pages="142-143"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3433,7 +3439,7 @@ Den 29de Juni 1867.
     <written>1867-11-15</written>
   </dates>
   <source pages="143-144"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3491,7 +3497,7 @@ Den 15de November 1867.
   <title>En Tidselstok</title>
   <firstline>En Tidselstok jeg rykked op</firstline>
   <source pages="145"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3519,7 +3525,7 @@ Juni 1867.
   <title>Vi To</title>
   <firstline>Hun og jeg</firstline>
   <source pages="145-146"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3561,7 +3567,7 @@ Juni 1867.
     <performed>1868-03-02</performed>
   </dates>
   <source pages="146-149"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3653,7 +3659,7 @@ i klare Syner sig male.
 <head>
   <title>Manchetterne</title>
   <source pages="150-193"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -3753,7 +3759,7 @@ i klare Syner sig male.
     <written>1869-02-12</written>
   </dates>
   <source pages="193-196"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3845,7 +3851,7 @@ Den 12te Februar 1869.
     <written>1869-10-04</written>
   </dates>
   <source pages="196-201"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3997,7 +4003,7 @@ og bære Blomst og Frugt!
     <written>1870-06-19</written>
   </dates>
   <source pages="201-203"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4069,7 +4075,7 @@ Kjærlighedens Lykke!
     <written>1870-11-30</written>
   </dates>
   <source pages="203-205"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4128,7 +4134,7 @@ og vil Sejer vinde.
   <title>Foraar</title>
   <firstline>Nu grønnes alle Grene</firstline>
   <source pages="205-206"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4167,7 +4173,7 @@ Maj, 1872.
   <title>Da hun rejste</title>
   <firstline>Dengang da Skibet letted</firstline>
   <source pages="206-207"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4208,7 +4214,7 @@ vil vende fro tilbage.
   <title>Af en Forfaldens Dagbog</title>
   <firstline>Hun passer ej for mig</firstline>
   <source pages="208-224"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4692,7 +4698,7 @@ og over mig de klare Stjerner smile.
   <title>Lorens Frølich</title>
   <subtitle>(„Illustreret Tidende“, December 1865.)</subtitle>
   <source pages="227-232"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4712,7 +4718,7 @@ og over mig de klare Stjerner smile.
   <title>Theophilus Hansen</title>
   <subtitle>(„Illustreret Tidende“, Marts 1868.)</subtitle>
   <source pages="232-235"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4730,7 +4736,7 @@ og over mig de klare Stjerner smile.
   <title>J. A. Jerichau</title>
   <subtitle>(„Illustreret Tidende“, Maj 1868.)</subtitle>
   <source pages="235-242"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4755,7 +4761,7 @@ og over mig de klare Stjerner smile.
   <title>Abildgaard og Eckersberg</title>
   <subtitle>(„Illustreret Tidende“, Juni 1868.)</subtitle>
   <source pages="242-244"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4769,7 +4775,7 @@ og over mig de klare Stjerner smile.
   <title>Carl Bloch</title>
   <subtitle>(„Fremtidens“ Nyaarsgave 1873.)</subtitle>
   <source pages="244-283"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -4809,7 +4815,7 @@ og over mig de klare Stjerner smile.
     <written>1874-09-14</written>
   </dates>
   <source pages="285-324"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5599,7 +5605,7 @@ som Tvillinger omslyngede drømte.
   <subtitle>Til min Hustru.</subtitle>
   <firstline>Vort første idylliske Liv var endt</firstline>
   <source pages="327-328"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5642,7 +5648,7 @@ Januar 1873.
   <subtitle>Til min Hustru.</subtitle>
   <firstline>Du, som ejer Drømme</firstline>
   <source pages="328-335"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5854,7 +5860,7 @@ Vinteren 1872 — 73.
     <written>1874-07-18</written>
   </dates>
   <source pages="336-337"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5912,7 +5918,7 @@ fra Himlen Lyset faa!
   <subtitle>Til min Hustru.</subtitle>
   <firstline>Bevinget har Lykken flagret omkring</firstline>
   <source pages="338"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5945,7 +5951,7 @@ Septbr. 1874.
   <subtitle>Til min Hustru.</subtitle>
   <firstline>I Morgenens Time jeg Skjønheden saâ</firstline>
   <source pages="338-340"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5998,7 +6004,7 @@ Oktober 1874.
   </subtitle>
   <firstline>Idag er det rige Momenter af Lykke</firstline>
   <source pages="340-345"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6149,7 +6155,7 @@ vi Haabet med Tillid dog altid bevare.
     <written>1876-03-24</written>
   </dates>
   <source pages="345-347"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6204,7 +6210,7 @@ som Mørket kan forjage!
     <written>1876-06-02</written>
   </dates>
   <source pages="347-349"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6269,7 +6275,7 @@ I lykkelige To!
     <written>1876-06-02</written>
   </dates>
   <source pages="349-350"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6323,7 +6329,7 @@ Liv i Lys og Skygge!
     <written>1876-08-16</written>
   </dates>
   <source pages="350-352"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6383,7 +6389,7 @@ igjennem det klare Blaa!
     <written>1876-10-01</written>
   </dates>
   <source pages="352"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6402,7 +6408,7 @@ Den 1ste Oktober 1876,
   <title>Den Syge</title>
   <firstline>Uden Hygge, uden Fred</firstline>
   <source pages="353-355"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6471,7 +6477,7 @@ November 1876.
   <title>Modløs</title>
   <firstline>Det er aldeles ikke nemt</firstline>
   <source pages="355"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -6490,7 +6496,7 @@ Helligtrekongersdag 1881.
 <head>
   <title>En Afsløring</title>
   <source pages="356-382"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -6547,7 +6553,7 @@ Helligtrekongersdag 1881.
 <head>
   <title>Efterskrift</title>
   <source facsimile-pages="400"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
