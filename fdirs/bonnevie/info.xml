@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bonnevie" country="no" lang="da" type="poet">
+  <!-- Livsdata: DBL1II1888,495, https://runeberg.org/dbl/2/0497.html. DBLoplyser kun fødselsår og skelner udtrykkeligt dåb15Marts. Fødselsdato6Marts omtales i Wikidata, men foreslås ikke uden egen primær facsimilekontrol. Wikidata/VIAF/Wikipediaidentifikatorer kontrolleret på https://www.wikidata.org/wiki/Q4585142. Dødsdato10Marts følger DBL1ogMoe, ikke den modstridende Wikipediaangivelse10April. -->
+  <name>
+    <firstname>Andreas</firstname>
+    <lastname>Bonnevie</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1782</date>
+      <place>Mandal</place>
+    </born>
+    <baptized>
+      <date>1782-03-15</date>
+      <place>Mandal</place>
+    </baptized>
+    <dead>
+      <date>1833-03-10</date>
+      <place>Øjestad</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="De undersøgte biografiske kilder dokumenterer forfatterskab, men ingen sikker tilknytning til katalogets litteraturperioder."/>
+  <identifiers>
+    <wikidata>Q4585142</wikidata>
+    <wikipedia-en>Andreas Bonnevie</wikipedia-en>
+    <viaf>6130149296246380670007</viaf>
+  </identifiers>
+</person>

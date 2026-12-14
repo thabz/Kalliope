@@ -16,6 +16,19 @@
       ]
     },
     {
+      "id": "goldsmith-the-traveller",
+      "poetId": "goldsmith",
+      "title": "The Traveller",
+      "status": "open",
+      "source": "Den nye Salmonsen, 4. udgave, 1949, sp. 1638, omtaler Goldsmiths digt fra 1764.",
+      "mentions": [
+        {
+          "file": "fdirs/goldsmith/bio.xml",
+          "text": "The Traveller"
+        }
+      ]
+    },
+    {
       "id": "grundtvig-koeligt-falder-aftenduggen",
       "poetId": "grundtvig",
       "title": "Køligt falder Aftenduggen",
@@ -1196,7 +1209,7 @@
       "id": "hyphoff-aeneide-1-4",
       "poetId": "hyphoff",
       "title": "Æneide, I.–IV. Sang",
-      "source": "Erslew1843 I722 dokumenterer Hyphoffs oversættelse af Æneide I–IV i Minerva1803–1805. Disse årgange er uden for denne PR.",
+      "source": "Erslew 1843 I, s. 722 dokumenterer Hyphoffs oversættelse af Æneide I–IV i Minerva 1803–1805. Tredje og fjerde sang er indsat i tidsskrifterdk/1805-minerva som hyphoff2026121401 og hyphoff2026121402. Ønsket om den samlede oversættelse er fortsat åbent; første og anden sang mangler.",
       "status": "open",
       "mentions": [
         {
@@ -1769,6 +1782,175 @@
         {
           "file": "fdirs/voltelen/bio.xml",
           "text": "«Konferensraad Wegener, den brave»"
+        }
+      ]
+    },
+    {
+      "id": "moeller-historisk-anthologi",
+      "poetId": "moeller",
+      "title": "Bidrag til en dansk historisk Anthologi",
+      "source": "L. Koch, Dansk biografisk Lexikon, 1. udgave, bd. XII, 1898, s. 69, angiver digtene i Mnemosyne I. https://runeberg.org/dbl/12/0071.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/moeller/bio.xml",
+          "text": "Bidrag til en dansk historisk Anthologi"
+        }
+      ]
+    },
+    {
+      "id": "bullh-landsfaderens-ros",
+      "poetId": "bullh",
+      "title": "Landsfaderens Ros fremfor Erobrerens",
+      "source": "D. Thrap, Dansk biografisk Lexikon, 1. udgave, bd. III, 1889, s. 249. https://runeberg.org/dbl/3/0251.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/bullh/bio.xml",
+          "text": "Landsfaderens Ros fremfor Erobrerens"
+        }
+      ]
+    },
+    {
+      "id": "bullh-landmandens-lyksalighed",
+      "poetId": "bullh",
+      "title": "Landmandens Lyksalighed ved Frihed og Ejendom",
+      "source": "D. Thrap, Dansk biografisk Lexikon, 1. udgave, bd. III, 1889, s. 249. https://runeberg.org/dbl/3/0251.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/bullh/bio.xml",
+          "text": "Landmandens Lyksalighed ved Frihed og Ejendom"
+        }
+      ]
+    },
+    {
+      "id": "martini-poetiske-markblomster",
+      "poetId": "martini",
+      "title": "Poetiske Markblomster",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Poetiske Markblomster"
+        }
+      ]
+    },
+    {
+      "id": "martini-belinde",
+      "poetId": "martini",
+      "title": "Belinde, eller den røvede Haarlok",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Belinde, eller den røvede Haarlok"
+        }
+      ]
+    },
+    {
+      "id": "martini-olger-danske-1814",
+      "poetId": "martini",
+      "title": "Olger Danske som Ridder uden Dadel",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Olger Danske som Ridder uden Dadel"
+        }
+      ]
+    },
+    {
+      "id": "martini-olger-danske-1844",
+      "poetId": "martini",
+      "title": "Olger Danske med Samtidige",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Olger Danske med Samtidige"
+        }
+      ]
+    },
+    {
+      "id": "martini-pater-noster-coelestis",
+      "poetId": "martini",
+      "title": "Pater noster coelestis",
+      "status": "open",
+      "source": "Erslew, Supplement II (1864), s. 333: Herrens Bøn i fire Sprog, versificeret og med en egen Melodie for Pianoforte. Kbh. (1845). https://runeberg.org/almiforf/sup2/0341.html. Ingen selvstændig tekstpost fundet i det genererede korpus.",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Pater noster coelestis"
+        }
+      ]
+    },
+    {
+      "id": "muellerof-frode-den-fredegode",
+      "poetId": "muellerof",
+      "title": "Frode den fredegode",
+      "source": "DBL1 XI p.595, https://runeberg.org/dbl/11/0597.html: Danish Hyrdestykke published 1760, revised in Forsøg i de skjønne og nyttige Videnskaber, 6. Stykke, 1767. No author-matching corpus text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/muellerof/bio.xml",
+          "text": "Frode den fredegode"
+        }
+      ]
+    },
+    {
+      "id": "nissennl-aeneidens-foerste-og-anden-bog",
+      "poetId": "nissennl",
+      "title": "Æneidens 1. og 2. Bog",
+      "source": "DBL1 XII p.302, https://runeberg.org/dbl/12/0304.html, attributes the 1799 translation of books 1 and 2 to Niels Lang Nissen. Whole poetic translation requested; this entry does not assert a verse form. Erslew II p.456, https://runeberg.org/almiforf/2/0464.html, lists the first part 1796 and second book 1799. Do not reconcile to J. Z. Hyphoff’s books III–IV in Minerva 1805 or Fogtmann’s sixth song.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/nissennl/bio.xml",
+          "text": "Æneidens 1. og 2. Bog"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-skiaebnen",
+      "poetId": "schmidthj",
+      "title": "Skiæbnen",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Norske Intelligenz-Seddeler 1803, no.5. Existing similarly titled corpus texts have different authors; no matching Schmidt text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "Skiæbnen"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-kirkegaarden",
+      "poetId": "schmidthj",
+      "title": "Kirkegaarden",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Norske Intelligenz-Seddeler 1804, no.19. Existing same-title corpus texts have different authors; no matching Schmidt text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "Kirkegaarden"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-universitets-oprettelse-i-norge",
+      "poetId": "schmidthj",
+      "title": "I Anledning af et Universitets Oprettelse i Norge",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Budstikken III (1812), pp.275–276. No author/title-matching corpus text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "I Anledning af et Universitets Oprettelse i Norge"
         }
       ]
     }
