@@ -4226,7 +4226,8 @@ Flagdugen peger agter ud, og dér staar <i>Æren</i> bag!
 <content>
 
 <!-- Trykkets forlængede »skraaa-lede« på s. 136 er kontrolleret mod facsimilet. -->
-<text id="drachmann2026121477" ignore-tests="smaa">
+<!-- Trykkets »de de røde Lys« (pronomen + artikel) er kontrolleret mod facsimilet (s. 124). -->
+<text id="drachmann2026121477" ignore-tests="smaa,repeated-adjacent-word">
 <head>
   <title>Det store Pinseslag</title>
   <firstline>Inderst i Bugten laa Lejet — Fiskebæks Leje — og Vest og Øst efter skød Landet sig ud i Pynter</firstline>
@@ -5690,7 +5691,8 @@ Hans sidste Blik over Bogen gled:
 <content>
 
 <!-- Sammenskrivningen »Smaaarbejder« giver »aaa«-sekvensen; ordet er kontrolleret mod facsimilet. -->
-<text id="drachmann2026121485" ignore-tests="smaa">
+<!-- Trykkets »sidsteTid« uden mellemrum er kontrolleret mod facsimilet (s. 206). -->
+<text id="drachmann2026121485" ignore-tests="smaa,internal-uppercase">
 <head>
   <title>Sølvskibet</title>
   <firstline>Det var Lørdagaften, og det var Mødeaften paa Kroen i Fiskerbyen</firstline>
@@ -6786,7 +6788,8 @@ en ringe Krambodsvend.
 </head>
 <content>
 <!-- Trykkets »Billlede« med tre l'er på s. 329 er kontrolleret mod facsimilet (sic). -->
-<text id="drachmann2026121491" ignore-tests="lll">
+<!-- Trykkets »Er det det samme« (pronomen + artikel) er kontrolleret mod facsimilet. -->
+<text id="drachmann2026121491" ignore-tests="lll,repeated-adjacent-word">
 <head>
   <title>Foraarsgrønt</title>
   <firstline>Hver ringe Plante sig til Livet kræder</firstline>
@@ -7889,7 +7892,7 @@ Dig og mig, og saa er Visen ude med vor Død.
     Jeg saa' ud paa den sovende lille By og derfra op over den sovende Nattehimmel, hvor Stjernerne vaagede. Jeg var intet mindre end sentimental i dette Øjeblik; jeg stod og grundede paa et eller andet prak-<pb n="367" facs="375.jpg"/>tisk Raad, hvormed jeg kunde hjælpe min unge Myndling. Alligevel blev jeg adspredt. Det var Stjerneskuddenes Tid: det stundede mod Høst, og Nattehimlen lod sine Smykker falde til Jorden. Nu og da løsnede en saadan glimrende lille Ting sig deroppe paa den mørke blaa Fløjelspude og gled og faldt hurtigere og hurtigere og forsvandt, som om en Haand pludselig havde lukket sig om den. Jeg véd ikke, hvad det var for en bizar Idé, men jeg kom til at tænke paa Kotillon. Nu deles Ordnerne ud: de betyder ikke meget, men lige saa glimrende de ser ud, lige saa mange Illusioner knytter sig til dem. Det blev en formelig Regn. Er det da <i>alle</i> Illusioner i Verden, som forgaa i denne Nat!
     Jeg saa paa de faste, rolige Stjernebilleder, som graver Menneskeslægtens Urmyter om Kamp og Kærlighed i Guldbogstaver ind paa uforgængelig Grund; jeg dvælede ved de høje, rene Fiksstjerner med denne Tankens dybe Hengivelse i en uforanderlig Skæbnemagt, som en Søndagspræst saa gerne vil erklære for Vantro — og jeg traadte tilbage til Bordet, samlede mine Tanker og skrev en Billet til den unge Forstraad. Han maatte fjerne hende paa nogen Tid fra Byen; han vilde derved bedst understøtte mine Bestræbelser for at undgaa „Kvalm“.
     Saa gik jeg i Seng og sov de retfærdiges Søvn.
-    Jeg var den, som vaagnede tidligst næste Morgen, og jeg lod Karlen bringe Billetten af Sted. Henrik sad ved Skriveriet hele Dagen, men syntes ikke at være tilfreds med sit Arbejde. Karlen var instrueret af mig. Ud paa Eftermiddagen fik jeg Svar. Hun var taget i Besøg til en Slægtning i Nabobyen. Jeg kunde have ønsket hende længere bort, men foreløbig var der allerede vundet noget. Henrik gik ud og kom tilbage hen imod Mørkningen. Han var nedslået og tavs. Jeg selv sad ved min Oversættelse af et spansk Drama i rimede Vers; et Arbejde, som jeg kaldte min „Høvlebænk“, som optog mig fuldstændig, og hvorved Sveden ofte brast mig ud af alle Porer.
+    Jeg var den, som vaagnede tidligst næste Morgen, og jeg lod Karlen bringe Billetten af Sted. Henrik sad ved Skriveriet hele Dagen, men syntes ikke at være tilfreds med sit Arbejde. Karlen var instrueret af mig. Ud paa Eftermiddagen fik jeg Svar. Hun var taget i Besøg til en Slægtning i Nabobyen. Jeg kunde have ønsket hende længere bort, men foreløbig var der allerede vundet noget. Henrik gik ud og kom tilbage hen imod Mørkningen. Han var nedslaaet og tavs. Jeg selv sad ved min Oversættelse af et spansk Drama i rimede Vers; et Arbejde, som jeg kaldte min „Høvlebænk“, som optog mig fuldstændig, og hvorved Sveden ofte brast mig ud af alle Porer.
     Henrik og jeg spiste til Aften sammen saa godt som i Tavshed. Jeg læste ham noget for, men han hørte ikke efter. Da jeg gik i Seng, gik han ud at spadserere. Han har formodenlig set paa Stjerneskuddene.
     Hans Udseende den næste Formiddag var næsten ængsteligt. Stakkels Ven. Jeg talte alvorlig og indtrængende til ham om at rejse. Han forlangte to Dages Udsættelse, som jeg indrømmede ham imod det Løfte, ikke at forlade Byen i disse to Dage uden i Følge med mig.
     Han skrev et Brev og lagde det selv i Postkassen udenfor. Han pakkede ind og pakkede ud, nød intet ved Maaltiderne; og i Mørkningen, da vi sad sammen, brast han i Graad.
@@ -8151,7 +8154,7 @@ kun det blev mod for tidlig Kulde sparet;
 <pb n="390" facs="398.jpg"/>    Hun svarede ikke, men stak Mappen og Stolen under Armen. Han rakte hende Haanden. Hun tog den. De saa' hinanden ind i Øjnene. Saa vendte hun og gik, som hun plejede, rask op over Bakkerne. Han saa' efter hende og gjorde et Par Skridt frem. Saa standsede han sig med et Ryk og bed sig i Læberne. Han pakkede langsomt sammen og gik langsomt hjem efter uden at nynne.
     Hun kom den næste Dag og fremdeles. Der blev tegnet og malet og nynnet en Del, og man passiarede om mange forskjellige Ting, men om Malerens Forlovede blev der ikke talt. Man tog ikke hinanden i Haanden, naar man skiltes. Hun havde straks den næste Dag vidst at undgaa det, og den unge Kunstner havde Takt til øjeblikkelig at forstaa det og holde sig tilbage og kun gøre et høfligt, venligt Buk, ledsaget af en spøgende Bemærkning om Flid eller Ikke-Flid og det sædvanlige: „Paa Gensyn i Morgen!“ hvortil hun i Reglen svarede: „Ja, hvis Mama tillader!“
     Den sidste Dag havde det forekommet ham, som om der blev lagt særligt Eftertryk paa denne Slutning. Det havde berørt ham lidt ubehagelig. Han grundede derover; han følte — han vidste i Grunden ikke hvad derved. Han følte, at det dog maaske var det bedste saaledes, at „Mama“ maaske var i sin Ret ved at træde imellem, og at han selv — ja hvad var der da med ham selv? Vilde han ikke savne disse behagelige Timer? Jo, sikkert vilde han det. Men der var saa mange Behageligheder, som man maatte give Afkald paa, naar man ikke fuldstændig vilde gaa efter sine Stemninger. Han var, med sin alvorlige Stræben og sin ærlige Natur, kommen over saa mange Skær. Dette var rigtignok kun en lille Sandtue, hvor han informerede en Elev. Men en liden Tue o. s. v. Desuden led hans Arbejde derunder. Nej, Mama havde Ret. Han vilde endnu i Dag sige sig fra sin Lærerpost. Blot han kunde faa gjort det tilstrækkelig fint!
-    I Dag syntes hun at ville komme paafaldende sent, men heri var maaske Vejret Skyld! Mens han sad og ventede og blev lidt nedslået over, at hun ikke kom, og atter ønskede, at hun vilde blive borte, for at han kunde slippe for en maaske ikke ganske nem Forklaring, saa gik Solen, der lige fra Middagen af havde blinket nu og da, pludselig bag store Klodeskyer af en mat, ubestemt Farve. Han saa' til Vejrs og forvissede sig om, at Solen næppe for i Dag vilde tillade ham at arbejde. Alle Toner blev ensformige, graa, „kedelige“ omkring ham. Han tørrede sin Pande med sit Lommetørklæde. Det var lummervarmt, af og til rejste et gipsende Vindpust sig, ubestemt hvorfra, og malede rundt i Flyvesandet for atter at falde tilbage og forsvinde i Luftens Sløvhed.
+    I Dag syntes hun at ville komme paafaldende sent, men heri var maaske Vejret Skyld! Mens han sad og ventede og blev lidt nedslaaet over, at hun ikke kom, og atter ønskede, at hun vilde blive borte, for at han kunde slippe for en maaske ikke ganske nem Forklaring, saa gik Solen, der lige fra Middagen af havde blinket nu og da, pludselig bag store Klodeskyer af en mat, ubestemt Farve. Han saa' til Vejrs og forvissede sig om, at Solen næppe for i Dag vilde tillade ham at arbejde. Alle Toner blev ensformige, graa, „kedelige“ omkring ham. Han tørrede sin Pande med sit Lommetørklæde. Det var lummervarmt, af og til rejste et gipsende Vindpust sig, ubestemt hvorfra, og malede rundt i Flyvesandet for atter at falde tilbage og forsvinde i Luftens Sløvhed.
     Saa kom hun. Han havde lukket Laaget paa sin Kasse, og da hun <pb n="391" facs="399.jpg"/>saa' det, standsede hun lidt i Afstand og vinkede med Mappen, som hun holdt i Haanden: „Jeg kommer for sent, ser jeg!“
     „Gør ingen Ting; vi kunne godt tegne, fordi Solen er borte. Blot det ikke var saa trykkende!“
     „De har Ret, vi faar vist Regn. Moder vilde helst have, at jeg blev hjemme; hun mente, at vi fik et rigtigt Uvejr. Men det tror jeg dog næppe.“
