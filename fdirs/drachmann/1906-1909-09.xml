@@ -9,7 +9,7 @@
   <year>1908</year>
   <notes>
     <note><i>I Erindring om min afdøde Ven Viggo Drewsen den mest fordomsfri, den ridderligste!</i></note>
-    <note editorial="true">Kun mottoet, forordet og romanens digte og sange er medtaget fra bindet. Den øvrige prosa er udeladt.</note>
+    <note editorial="true">Kun mottoet, forordet og romanens digte, sange og verscitater er medtaget fra bindet. Den øvrige prosa er udeladt.</note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1906-1909-09-p1.jpg">
@@ -36,8 +36,11 @@
 
 <section id="drachmann2026120601">
 <head>
-  <title>Forskrevet</title>
-  <subtitle>Roman</subtitle>
+  <title>Forskrevet —</title>
+  <subtitle>
+    <line>Roman</line>
+    <line><i>(Foraar 1890)</i></line>
+  </subtitle>
 </head>
 <content>
 
@@ -121,13 +124,13 @@ Sidste Kys og sidste Ord!
 Ve, det gælder Dig og mig.
     Giv Asyl med Stormes Læ i,
     Rast og Ro paa Stridens Vej;
-        Treuga Dei! Treuga Dei!
+        <span lang="la">Treuga Dei! Treuga Dei!</span>
     Klærk og Kriger, store, smaa:
     Næven op mod Himlens Gud!
     Trygl ham, tru ham, skrig det ud:
         Guds-Fred! førend vi forgaa!
 
-Treuga Dei for de smaa,
+<span lang="la">Treuga Dei</span> for de smaa,
     Dem i Aanden, dem af Kroppen —
     For de „lykkelige faa“,
         Som med Sved maa værge Toppen!
@@ -139,10 +142,104 @@ Treuga Dei for de smaa,
 </body>
 </text>
 
+<text id="anonymuk2026121509001" author="anonymuk" lang="en">
+<head>
+  <firstline>Confound their politics</firstline>
+  <source pages="26" facsimile-pages="31"/>
+</head>
+<body>
+<poetry>
+Confound their politics,
+Frustrate their knavish tricks,
+  God save the King!
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800de2026121509002" author="anonym1800de" lang="de">
+<head>
+  <firstline>Lass die Musik erschallen!</firstline>
+  <source pages="39" facsimile-pages="44"/>
+</head>
+<body>
+<poetry>
+Lass die Musik erschallen!
+Ihr stellt die Reihen wieder!
+Drum — drum!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121509003" author="goethe" lang="de" variant="goethe2001061607">
+<head>
+  <firstline>O schöner Brunnen, der uns fliesst!</firstline>
+  <source pages="43" facsimile-pages="48"/>
+</head>
+<body>
+<poetry>
+O schöner Brunnen, der uns fliesst!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121509004" author="goethe" lang="de" variant="goethe2001061607">
+<head>
+  <firstline>Uns ist ganz kanibalisch wohl</firstline>
+  <source pages="43" facsimile-pages="48"/>
+</head>
+<body>
+<poetry>
+Uns ist ganz kanibalisch wohl,
+Als wie fünf hundert Säuen!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121509005" author="goethe" lang="de" variant="goethe2001061607">
+<head>
+  <firstline>Nur hütet Euch, dass Ihr mir nichts vergiesst</firstline>
+  <source pages="43" facsimile-pages="48"/>
+</head>
+<body>
+<poetry>
+Nur hütet Euch, dass Ihr mir nichts vergiesst.
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121509006" author="goethe" lang="de" variant="goethe2001061623">
+<head>
+  <firstline>Mephisto, siehst Du dort</firstline>
+  <source pages="44" facsimile-pages="49"/>
+</head>
+<body>
+<poetry>
+Mephisto, siehst Du dort
+Ein blasses, schönes Kind allein und ferne stehen? —
+Ich muss bekennen, dass mir däucht,
+Dass sie dem guten Gretchen gleicht!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026121509007" author="goethe" lang="de" variant="goethe2001061623">
+<head>
+  <firstline>Das ist die Zauberei, Du leicht verführter Thor</firstline>
+  <source pages="44" facsimile-pages="49"/>
+</head>
+<body>
+<poetry>
+Das ist die Zauberei, Du leicht verführter Thor:
+Denn jedem kommt sie wie sein Liebchen vor.
+</poetry>
+</body>
+</text>
+
 <text id="drachmann2026120611" variant="drachmann2005112701">
 <head>
   <firstline>Dér sidder hun! Jeg ser et Kredsløb svinde</firstline>
   <source pages="46" facsimile-pages="51"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -172,6 +269,7 @@ Var det ej hende, blir det vel en anden!
 <head>
   <firstline>Her sidder jeg — og stirrer op mod hende</firstline>
   <source pages="46-47" facsimile-pages="51-52"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -201,6 +299,7 @@ Jeg nævner <i>Dig</i> — og mener nogen <i>anden!</i>
 <head>
   <firstline>Her sidder vi — tre ældre Ungersvende —</firstline>
   <source pages="47" facsimile-pages="52"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -222,6 +321,47 @@ Ifald De svarer Ja, før vi gaar bort.
 At kende Dem ved Navn har vi den Ære: —
 For ikke selv incognito at være,
 vedlægges her de tre Poeters Kort!
+</poetry>
+</body>
+</text>
+
+<text id="dumas2026121509008" author="dumas" lang="fr" variant="dumas2026121501">
+<head>
+  <firstline>Je suis pris par une femme</firstline>
+  <source pages="61" facsimile-pages="66"/>
+</head>
+<body>
+<poetry>
+Je suis pris par une femme,
+Cheveux blonds et teint de lait ...
+</poetry>
+</body>
+</text>
+
+<!-- Trykket har »Ju«. -->
+<text id="dumas2026121509009" author="dumas" lang="fr" variant="dumas2026121501">
+<head>
+  <firstline>Ju suis pris par une femme</firstline>
+  <source pages="79" facsimile-pages="84"/>
+</head>
+<body>
+<poetry>
+Ju suis pris par une femme
+Cheveux blonds et teint de lait; ...
+</poetry>
+</body>
+</text>
+
+<!-- Victor Hugo, »Guitare«, omkvæd med »la montagne«: https://fr.wikisource.org/wiki/Page:Hugo_-_Œuvres_complètes,_Impr._nat.,_Poésie,_tome_II.djvu/618 -->
+<text id="hugo2026121509010" author="hugo" lang="fr">
+<head>
+  <firstline>le vent, qui vient à travers les montagnes</firstline>
+  <source pages="104" facsimile-pages="109"/>
+</head>
+<body>
+<poetry>
+le vent, qui vient à travers les montagnes,
+me rendra fou!
 </poetry>
 </body>
 </text>
@@ -293,6 +433,49 @@ Und ich lache mit — und sterbe.
   <title>Anden Bog</title>
 </head>
 <content>
+
+<text id="aarestrup2026121509011" author="aarestrup" variant="aarestrup2018110601">
+<head>
+  <firstline>At Natten er saa mørk, det er en Lykke</firstline>
+  <source pages="123" facsimile-pages="128"/>
+</head>
+<body>
+<poetry>
+At Natten er saa mørk, det er en Lykke;
+Det passer sig saa godt. Det var om Natten,
+At Amor gjorde sit Besøg hos Psyche.
+Paa hver en Skygge spejdende hun stirred
+Og lytted efter ......
+</poetry>
+</body>
+</text>
+
+<text id="aarestrup2026121509012" author="aarestrup" variant="aarestrup2018110601">
+<head>
+  <firstline>lytted efter hver en Lyd i Natten</firstline>
+  <source pages="124" facsimile-pages="129"/>
+</head>
+<body>
+<poetry>
+    ... lytted efter hver en Lyd i Natten,
+Bestandig smukkere og meer forvirret.
+</poetry>
+</body>
+</text>
+
+<text id="aarestrup2026121509013" author="aarestrup" variant="aarestrup2001052601">
+<head>
+  <firstline>Til Kys indbyder Armen, hvid og kjælen</firstline>
+  <source pages="124" facsimile-pages="129"/>
+</head>
+<body>
+<poetry>
+Til Kys indbyder Armen, hvid og kjælen,
+En dejlig Tumleplads den runde Skulder;
+Men Kys paa Barmen gaae ret ind i Sjælen ...
+</poetry>
+</body>
+</text>
 
 <text id="drachmann2026120615">
 <head>
@@ -388,6 +571,9 @@ Siden det er umuligt at leve!
 <text id="drachmann2026120616">
 <head>
   <firstline>I Nat er jeg det skabtes Herre</firstline>
+  <notes>
+    <note editorial="true">Ulfs improvisation fortsætter i <xref poem="drachmann2026120617"/>.</note>
+  </notes>
   <source pages="132" facsimile-pages="137"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -409,6 +595,9 @@ I Overmorgen ......
 <text id="drachmann2026120617">
 <head>
   <firstline>Men førend Natten er forbi</firstline>
+  <notes>
+    <note editorial="true">Fortsættelse af <xref poem="drachmann2026120616"/>.</note>
+  </notes>
   <source pages="132" facsimile-pages="137"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -434,6 +623,49 @@ Der strømmer ligeligt mod en og hver
 </head>
 <content>
 
+<!-- Schiller, »Kastraten und Männer«, senere »Männerwürde«: https://www.gutenberg.org/files/43759/old/43759-h/43759-h.htm -->
+<text id="schiller2026121509014" author="schiller" lang="de">
+<head>
+  <firstline>Zum Teufel ist der Spiritus</firstline>
+  <source pages="198" facsimile-pages="203"/>
+</head>
+<body>
+<poetry>
+Zum Teufel ist der Spiritus,
+Das Flegma ist geblieben.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800dk2026121509015" author="anonym1800dk">
+<head>
+  <firstline>Her sad nu Rigens bedste Mænd tilsammen</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Dansk gengivelse af v. 40–41 i Shakespeares <i>Macbeth</i>, III, 4, <xref poem="shakespeare2026121509001"/>.</note>
+  </notes>
+  <source pages="210" facsimile-pages="215"/>
+</head>
+<body>
+<poetry>
+Her sad nu Rigens bedste Mænd tilsammen,
+hvis kun vor vakre Banquo var til Stede —
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121509016">
+<head>
+  <firstline>Den hvide Hind — den hvide Hind</firstline>
+  <source pages="226" facsimile-pages="231"/>
+</head>
+<body>
+<poetry>
+Den hvide Hind — den hvide Hind
+i Skoven ...!
+</poetry>
+</body>
+</text>
+
 <text id="anonym1800de2026120610" author="anonym1800de" lang="de">
 <head>
   <firstline>Mei Schatzerl is hübsch</firstline>
@@ -453,6 +685,9 @@ Das Geld küss i nit.
 <text id="anonym1800de2026120611" author="anonym1800de" lang="de">
 <head>
   <firstline>Ach wie ist’s möglich denn</firstline>
+  <notes>
+    <note editorial="true">Sangen fortsætter i <xref poem="anonym1800de2026120612"/>.</note>
+  </notes>
   <source pages="242" facsimile-pages="247"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -469,6 +704,9 @@ Das glaube mir!
 <text id="anonym1800de2026120612" author="anonym1800de" lang="de">
 <head>
   <firstline>Du hast die Seele mein</firstline>
+  <notes>
+    <note editorial="true">Fortsættelse af <xref poem="anonym1800de2026120611"/>.</note>
+  </notes>
   <source pages="242" facsimile-pages="247"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -478,6 +716,19 @@ Du hast die Seele mein
 So ganz genommen ein,
 Dass ich kein’ Andre lieb’
 Als dich allein.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800de2026121509017" author="anonym1800de" lang="de" variant="anonym1800de2026120612">
+<head>
+  <firstline>Du hast die See—eele mein</firstline>
+  <source pages="243" facsimile-pages="248"/>
+</head>
+<body>
+<poetry>
+Du hast die See—eele mein
+so ganz genom—om—men ein ...
 </poetry>
 </body>
 </text>
@@ -569,6 +820,75 @@ skall all min sorg gå forbi.
 </body>
 </text>
 
+<text id="anonym1800dk2026121509018" author="anonym1800dk">
+<head>
+  <firstline>Hønsefødder og Gulerødder</firstline>
+  <source pages="319" facsimile-pages="324"/>
+</head>
+<body>
+<poetry>
+Hønsefødder og Gulerødder
+og Halsen af en Svane ....
+</poetry>
+</body>
+</text>
+
+<text id="bellman2026121509019" author="bellman" lang="sv" variant="bellman2001061335">
+<head>
+  <firstline>Min flicka har glömt mig, jag dör trogen</firstline>
+  <source pages="319" facsimile-pages="324"/>
+</head>
+<body>
+<poetry>
+Min flicka har glömt mig, jag dör trogen;
+Natt och dag jemt i fylleri
+skall all min Sorg gå forbi!
+</poetry>
+</body>
+</text>
+
+<!-- Lauritz Kruse: Don Juan, 1807, s. 23 (»Coquetter«): https://www.kb.dk/e-mat/dod/115608023640.pdf#page=30 -->
+<text id="krusel2026121509020" author="krusel">
+<head>
+  <firstline>Selv tre Snese Aars Koketter</firstline>
+  <notes>
+    <note editorial="true">Citat fra Lauritz Kruses oversættelse af Lorenzo Da Pontes <xref type="translation" poem="daponte2026121509002"/> fra <i>Don Giovanni</i>, I, 5.</note>
+  </notes>
+  <source pages="321" facsimile-pages="326"/>
+</head>
+<body>
+<poetry>
+Selv tre Snese Aars Koketter
+Han med Lyst paa Listen sætter ...
+</poetry>
+</body>
+</text>
+
+<text id="bellman2026121509021" author="bellman" lang="sv" variant="bellman2001061362">
+<head>
+  <firstline>Mowitz valdthornet proberar</firstline>
+  <source pages="325" facsimile-pages="330"/>
+</head>
+<body>
+<poetry>
+Mowitz valdthornet proberar,
+och sin tuggbuss valkar i mund ...
+</poetry>
+</body>
+</text>
+
+<text id="bellman2026121509022" author="bellman" lang="sv" variant="bellman2001061362">
+<head>
+  <firstline>Friskt Courage på Gröna Lund!</firstline>
+  <source pages="325" facsimile-pages="330"/>
+</head>
+<body>
+<poetry>
+Friskt Courage på Gröna Lund!
+</poetry>
+</body>
+</text>
+
 <text id="dumas2026120610" author="dumas" variant="dumas2026121501" lang="fr">
 <head>
   <firstline>Je suis pris par une femme</firstline>
@@ -609,6 +929,9 @@ Verse-nous du vin tout plein.
   <notes>
     <note editorial="true">Fri gendigtning af Alexandre Dumas fils’ <xref type="translation" poem="dumas2026121501"/> fra <i>Diane de Lys</i>.</note>
   </notes>
+  <pictures>
+    <picture type="score" src="1906-1909-09-bourgogne.jpg" href="https://kalliope.org/facsimiles/drachmann/115208024930-color/331.jpg">Bourgogne. Allegretto.</picture>
+  </pictures>
   <source pages="328-329" facsimile-pages="333-334"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -629,7 +952,7 @@ Drikke vil jeg, til jeg dør;
 Tag mig med, naar jeg blir ør!
 
 Og vi drak Bourgognes Drue,
-Hver en <i>cru</i> fra hvert et Sted,
+Hver en <i><span lang="fr">cru</span></i> fra hvert et Sted,
 Drak paa Død for mangen Frue
 Ja og mangen Jomfru med.
   Satanas! ...
@@ -667,6 +990,35 @@ Saa jeg ej blir vild og ør;
 Draabevis indtil jeg dør;
             Elskede!
 <i>Draabevis</i> indtil jeg dør.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121509023" variant="drachmann2026121509016">
+<head>
+  <firstline>Den hvide Hind, den hvide Hind</firstline>
+  <source pages="338" facsimile-pages="343"/>
+</head>
+<body>
+<poetry>
+Den hvide Hind, den hvide Hind
+    I Skoven —
+</poetry>
+</body>
+</text>
+
+<text id="aarestrup2026121509024" author="aarestrup" variant="aarestrup2018111007">
+<head>
+  <firstline>I denne store Brigantine</firstline>
+  <notes>
+    <note editorial="true">Omkvædet fra Emil Aarestrups gendigtning af Victor Hugos <xref type="translation" poem="hugo2018111002"/>.</note>
+  </notes>
+  <source pages="346" facsimile-pages="351"/>
+</head>
+<body>
+<poetry>
+I denne store Brigantine
+Er lutter tapre Mænd om Bord.
 </poetry>
 </body>
 </text>
@@ -709,6 +1061,45 @@ Kongen ned fra Svalen sprang,
 Han ganger i Dands ved Hr. Hagens Haand.
 
 Saa herlig dandser han Hagen. —
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121509025" variant="drachmann2026120620">
+<head>
+  <firstline>For da dandser Hr. Hagen med kruset Lok</firstline>
+  <source pages="353" facsimile-pages="358"/>
+</head>
+<body>
+<poetry>
+For da dandser Hr. Hagen med kruset Lok
+Den fejreste Ridder i al den Flok.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121509026" variant="drachmann2026120620">
+<head>
+  <firstline>Hr. Hagen under Sobel og Maar</firstline>
+  <source pages="354" facsimile-pages="359"/>
+</head>
+<body>
+<poetry>
+Hr. Hagen under Sobel og Maar
+Den fejreste Ridder i Kongens Gaard.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann2026121509027" variant="drachmann2026120620">
+<head>
+  <firstline>Hvem er den Ridder, der Dandsen for træder?</firstline>
+  <source pages="354" facsimile-pages="359"/>
+</head>
+<body>
+<poetry>
+Hvem er den Ridder, der Dandsen for træder?
+Hvem er den, der over de andre kvæder?
 </poetry>
 </body>
 </text>
@@ -932,6 +1323,19 @@ Velkommen i min — i vor ur-gamle Stand!
 </head>
 <content>
 
+<text id="drachmann2026121509028" variant="drachmann2026121509016">
+<head>
+  <firstline>Den hvide Hind, den hvide Hind</firstline>
+  <source pages="386" facsimile-pages="391"/>
+</head>
+<body>
+<poetry>
+Den hvide Hind, den hvide Hind
+I Skoven.
+</poetry>
+</body>
+</text>
+
 <text id="drachmann2026120631">
 <head>
   <title>Bægret</title>
@@ -1064,6 +1468,23 @@ Jeg kigger ind ad Hjertets Rude,
 </head>
 <content>
 
+<!-- Se også citatet i En Journalist, s. 43: https://www.kb.dk/e-mat/dod/130019377858-bw.pdf#page=52. Kruses Don Juan (1807), s. 10, har en anden ordlyd. -->
+<text id="anonym1800dk2026121509029" author="anonym1800dk">
+<head>
+  <firstline>Jeg sværger</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Fri dansk gengivelse af Don Ottavios ed i Lorenzo Da Pontes <xref poem="daponte2026121509001"/> fra <i>Don Giovanni</i>, I, 3.</note>
+  </notes>
+  <source pages="441" facsimile-pages="446"/>
+</head>
+<body>
+<poetry>
+Jeg sværger,
+Jeg sværger ved min Ære! ..
+</poetry>
+</body>
+</text>
+
 <text id="drachmann2026120635" variant="drachmann2026120614">
 <head>
   <firstline>Agnes vom Graben, træd ind, gak ud!</firstline>
@@ -1081,9 +1502,23 @@ Agnes vom Graben, træd ind, gak ud!
 </body>
 </text>
 
+<text id="goethe2026121509030" author="goethe" lang="de" variant="goethe2001061623">
+<head>
+  <firstline>Fürwahr, es sind die Augen eines Todten —</firstline>
+  <source pages="452" facsimile-pages="457"/>
+</head>
+<body>
+<poetry>
+Fürwahr, es sind die Augen eines Todten —
+Das ist die Brust, die Gretchen mir geboten,
+Das ist der süsse Leib, den ich genoss!
+</poetry>
+</body>
+</text>
+
 <text id="drachmann2026120636">
 <head>
-  <title>Vi vil Guder</title>
+  <title>Vi vil Guder!</title>
   <firstline>Andre Stier lad os træde</firstline>
   <source pages="457-459" facsimile-pages="462-464"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1176,6 +1611,9 @@ Druen dufter, Øjet skinner,
 <text id="drachmann2026120637">
 <head>
   <firstline>Op, alle Mand! nu gælder det</firstline>
+  <notes>
+    <note editorial="true">Sangen fortsætter i <xref poem="drachmann2026120638"/>.</note>
+  </notes>
   <source pages="477" facsimile-pages="482"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1199,6 +1637,9 @@ Op, alle Mand! nu gælder det
 <text id="drachmann2026120638">
 <head>
   <firstline>Vort Sprog — det blev vel misbrugt tidt</firstline>
+  <notes>
+    <note editorial="true">Fortsættelse af <xref poem="drachmann2026120637"/>.</note>
+  </notes>
   <source pages="477-478" facsimile-pages="482-483"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
