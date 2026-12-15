@@ -6393,7 +6393,8 @@ Højt Helten, som vender med Sejren hjem. —
 </body>
 </text>
 
-<text id="drachmann2026121573" variant="drachmann1999050307">
+<!-- »Billede Billede« som trykt s. 375. -->
+<text id="drachmann2026121573" ignore-tests="repeated-adjacent-word" variant="drachmann1999050307">
 <head>
   <title><num>I.</num>Fra den store nordiske Krig</title>
   <firstline>Der slingrer en Smakke af Sted over Sø</firstline>
@@ -7002,7 +7003,8 @@ Nu segned den stolteste Helt i Nord!
 </content>
 </section>
 
-<text id="drachmann2026121579" variant="drachmann2018012936">
+<!-- »Livet Livet« som trykt s. 387. -->
+<text id="drachmann2026121579" ignore-tests="repeated-adjacent-word" variant="drachmann2018012936">
 <head>
   <title>Lægen paa Valpladsen</title>
   <firstline>Det store Slag var slaaet. Nattens Slør</firstline>
