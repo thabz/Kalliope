@@ -71,7 +71,7 @@ at vise hele årgangens rækkefølge.
 | 348 | 01.06.1884 | 429–440 | Venezia (429–433)<br>Samvittighedskval, 3 (436–438) |
 | 349 | 08.06.1884 | 441–452 | Tre Dødsfald (443–444)<br>Hesiodos’ Raad (443)<br>Din Sorg er din (443)<br>Rejsebillede (444–446)<br>Farvestudie (446–448) |
 | 350 | 15.06.1884 | 453–464 | Blændværk, 1 (460–462) |
-| 351 | 22.06.1884 | 465–476 | Fra Danmarks far west (465–468)<br>Blændværk, 2 (468–472)<br>Ejendomsret (470)<br>To Skitser (473–475) |
+| 351 | 22.06.1884 | 465–476 | Fra Danmarks far west (465–467)<br>Blændværk, 2 (468–472)<br>Ejendomsret (470)<br>To Skitser (473–475) |
 | 352 | 29.06.1884 | 477–488 | Fra Landet (477–479)<br>Peerke fra Helgoland, 1 (481–485) |
 | 353 | 06.07.1884 | 489–500 | To Episoder af »Krig og Fred« (492–497)<br>Efter Slaget (498–500) |
 | 354 | 13.07.1884 | 501–512 | Store-Jens (503–506)<br>Peerke fra Helgoland, 2 (506–510) |

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="heilbuth" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ida</firstname>
+    <lastname>Heilbuth</lastname>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Dansk Forfatterleksikon anfører oversættelser, men savner biografiske oplysninger."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>HIdaHeilbuth</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-15">
+    <checked-source id="dbl1">Bind 7 har ingen Ida Heilbuth i registret.</checked-source>
+    <checked-source id="dbl2">Bind 9 har et opslag om Paul Herman Heilbuth, men intet om oversætteren.</checked-source>
+    <checked-source id="salmonsen2">Intet opslag om Ida Heilbuth i registret til bind 11.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen Ida Heilbuth i registret til bind 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag mellem Heilbronn og Heilmann på https://runeberg.org/salmonsen/4/0700.html.</checked-source>
+    <note>Menuet er signeret Ida Heilbuth i Ude og Hjemme, 7. årgang, s. 180. Dansk Forfatterleksikon anfører fornavnene Sofie Hansine med forbehold. Oversættelsen fra 1884 ligger efter Erslews og Ehrencron-Müllers dækningsperioder.</note>
+  </biography-status>
+</person>
