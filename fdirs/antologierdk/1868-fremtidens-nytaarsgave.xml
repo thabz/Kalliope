@@ -881,7 +881,8 @@ Man ei ham permitterer.
 </body>
 </text>
 
-<text id="holten2026121502" author="holten">
+<!-- ignore-tests="internal-uppercase": trykt „omStendigheder“ med stort S i skrædderens brev (s. 72), bevaret som trykt -->
+<text id="holten2026121502" author="holten" ignore-tests="internal-uppercase">
 <head>
   <title>Breve til Jeronimus Knagholt</title>
   <subtitle>fra forskjellige Tidsaldere og til Belysning af forskjellige Charakterer.</subtitle>
@@ -1127,7 +1128,8 @@ Om hun havde glemt sit Rosteskaft!“
 </body>
 </text>
 
-<text id="bruun2026121501" author="bruun">
+<!-- ignore-tests="single-a-ring-in-text": svensk titel „Fänrik Stål“ i epigrafen (s. 78) -->
+<text id="bruun2026121501" author="bruun" ignore-tests="single-a-ring-in-text">
 <head>
   <title>Mellem Klitterne og ved Stranden</title>
   <subtitle>Et oplevet Reiseeventyr.</subtitle>
