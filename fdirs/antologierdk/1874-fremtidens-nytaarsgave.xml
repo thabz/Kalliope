@@ -27,7 +27,7 @@
 </workhead>
 <workbody>
 
-<text id="horn20261214101" author="horn" ignore-tests="pagebreak-count,smaa,loose-letters">
+<text id="horn20261214101" author="horn" ignore-tests="smaa,loose-letters">
 <head>
   <title>Jens Jacob Asmussen Worsaae</title>
   <pictures>
@@ -38,6 +38,7 @@
     </picture>
   </pictures>
   <source pages="5-33" facsimile-pages="5-33"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -108,6 +109,7 @@ Fr. Winkel Horn.
 <head>
   <title>To Stridsmænd</title>
   <source pages="33-41" facsimile-pages="33-41"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -129,6 +131,7 @@ F.
   <title>I Schwyz</title>
   <subtitle>(En Reiseskitse.)</subtitle>
   <source pages="42-46" facsimile-pages="42-46"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -163,6 +166,7 @@ E. F. Koch.
   <firstline>Du gamle Flag, fra Stavn og Mast</firstline>
   <dates><performed>1872-01-29</performed></dates>
   <source pages="47-48" facsimile-pages="47-48"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -223,6 +227,7 @@ Vaj stolt, mens Bølgen bruser!
   <subtitle>Da han havde udgivet »Brogede Blade«.</subtitle>
   <firstline>Kan Du da aldrig blive træt</firstline>
   <source pages="48-50" facsimile-pages="48-50"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -287,6 +292,7 @@ Og det er kun Smaa, der fødes.
   <title>Kransen</title>
   <firstline>Kreben, den gamle Pebersvend</firstline>
   <source pages="50-51" facsimile-pages="50-51"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -337,6 +343,7 @@ Men Kransen fulgte den Døde i Graven.
   <title><num>I.</num>Ved Søen gjennem Gurre Vang</title>
   <firstline>Den lille Sti er smal og trang</firstline>
   <source pages="52" facsimile-pages="52"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -366,6 +373,7 @@ Det sukked gjennem Skoven
   <title><num>II.</num>Foraarsluft</title>
   <firstline>Saa svulmende varm er den vaarfriske Luft</firstline>
   <source pages="53" facsimile-pages="53"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -396,6 +404,7 @@ Det, som har vakt min Længsel, mit Savn.
   <title>Løvejægeren</title>
   <firstline>Alt bliver det lyst</firstline>
   <source pages="53-56" facsimile-pages="53-56"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -496,11 +505,11 @@ Nu Liv eller Død! nu jeg eller den!
   <subtitle>(Efter Arthur Schopenhauer.*)</subtitle>
   <firstline>Han Guldet strøg paa Stenen sort og glat</firstline>
   <source pages="57" facsimile-pages="57"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
-<footnote>„Parerga und Paralipomena“, II, S. 995.</footnote>
 <poetry>
-Han Guldet strøg paa Stenen sort og glat;
+Han Guldet strøg paa Stenen sort og glat;<footnote>„Parerga und Paralipomena“, II, S. 995.</footnote>
 Men ingen gule Streger blev der sat.
 Uægte Guld! lød hurtig Alles Dom,
 Og blandt de ringe Malme Guldet kom.
@@ -515,11 +524,12 @@ Kun ægte Sten grant viser ægte Guld!
 </body>
 </text>
 
-<text id="gregersen20261214101" author="gregersen">
+<text id="gregersen20261214101" author="gregersen" variant="gregersen2019082002">
 <head>
   <title>Forglemmigej</title>
   <firstline>Forglemmigej — en lille Blomst paa Jord</firstline>
   <source pages="57-59" facsimile-pages="57-59"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -575,6 +585,7 @@ Thi Naadens Gud kan kun vor Brøde glemme.
   <title>Til den ubekendte Sanger</title>
   <firstline>Der sad en Fugl bag Rude</firstline>
   <source pages="59-63" facsimile-pages="59-63"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -699,6 +710,7 @@ Din Fremtid her og hist.
   <title>Drikkevise</title>
   <firstline>See, luerød gik Solen ned</firstline>
   <source pages="63-64" facsimile-pages="63-64"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -758,6 +770,7 @@ Og Natten er vor egen!
   <firstline>Disse høie Sale</firstline>
   <dates><performed>1870-11-14</performed></dates>
   <source pages="65-66" facsimile-pages="65-66"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -818,6 +831,7 @@ Endnu din Meisels Slag!
   <firstline>Venlig laa Sletten ved Midsommertid</firstline>
   <dates><performed>1872-06-13</performed></dates>
   <source pages="66-68" facsimile-pages="66-68"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -870,6 +884,7 @@ Tag hele den lyse Perlerad!
   <subtitle>(Ved Femogtyveaars Jubilæet for Studenterne fra 1848).</subtitle>
   <firstline>Mindets Syner drage</firstline>
   <source pages="68-70" facsimile-pages="68-70"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -955,6 +970,7 @@ Hører end I til!
   <subtitle>(Efter Rob. Burns).</subtitle>
   <firstline>Min Ven og dyrebare Bro'er</firstline>
   <source pages="71-77" facsimile-pages="71-77"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1146,15 +1162,15 @@ Maa blot med Dig jeg følges ad,
 <head>
   <title>Digteren Hölderlin</title>
   <source pages="77-98" facsimile-pages="77-98"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
-<footnote>Hertil er benyttet: Hettner, Litteraturgeschichte d. 18. Jahrh. III, 3; Dietrichson, Det poetiske Vanvid og Selvmord, Nordisk Tidsskrift for Litteratur og Kunst 1862; men især en Artikel af Adolf Wilbrandt i Raumers historisches Taschenbuch V. 1.</footnote>
 <prose>
-Enhver ny Tid gaar ind med Martyrer i Spidsen; saaledes ogsaa Revolutionsperioden i Slutningen af forrige Aarhundrede. Medens de adleste Hoveder falde under Guillotinens Kniv i Fraufrig, gaa de storste Sjale til Grunde paa. den anden Side af Nhinen ved Ideernes voldsomme Strom og Forholdenes uhyre Tryk. En saadan stor Sjeel var Friederich Hölderlin.
+Enhver ny Tid gaar ind med Martyrer i Spidsen; saaledes ogsaa Revolutionsperioden i Slutningen af forrige Aarhundrede. Medens de adleste Hoveder falde under Guillotinens Kniv i Frankrig, gaa de største Sjæle til Grunde paa den anden Side af Rhinen ved Ideernes voldsomme Strøm og Forholdenes uhyre Tryk. En saadan stor Sjæl var Friederich Hölderlin.<footnote>Hertil er benyttet: Hettner, Litteraturgeschichte d. 18. Jahrh. III, 3; Dietrichson, Det poetiske Vanvid og Selvmord, Nordisk Tidsskrift for Litteratur og Kunst 1862; men især en Artikel af Adolf Wilbrandt i Raumers historisches Taschenbuch V. 1.</footnote>
 
-    Er det sandt, at hvad man ikke kjender, det existerer heller ikke for en, saa kan man sige, at Naturen egentlig ikke existerede for Middelalderens Folk. Hvad var Naturen dengang? En ond Skabning, dannet af Menneskets Fjende. Den gamle gnostiske Anskuelse, at Demiurgen (Satan) har skabt V« den og deri fanget Anima (Sjælen), som nu længes bort til Pleroma (Ideernes store Rige, den syndefri Guds Bolig), kommer atter og atter frem i Middelalderens aandelige Kampe. Derfor er Naturen befolket af onde Væsener, der gjække, drille og strebe at skade Mennesket paa alle mulige Maader. Naturen har ingen Sjal, kan aldrig blive salig, derfor klager Havmanden for Agnete, derfor sukker det saa tungt i Skoven <pb n="78" facs="077.jpg"/>vg jamrer i Vindens Susen. Mennesket er Guds udvalgte Skabning, der har forvildet sig ind i Naturen, kun ved aldeles at fornægte denne, kan han atter vende tilbage til Samfundet med Gud. = Hvilken uhyre Spaltning i Livet, hvilke Modsigelser og hvilke Forvildelser ere ikke groede op af denne Livsanskuelse. Hvor er Enkeltmanden ikke bleven bundet og hindret i sin Stræben og sin aandelige Udvikling, og hvor hjælpeløs har Mennesket ikke maattet staa ligeoverfor de mest paatrængende Phænomener! Og ve den, der vovede at have en anden Mening, for ham tændtes Baalet som for Giordano Bruno. Striden mellem Natur og Menneske var drevet til sin yderste Spidse, maatte der ske en Revolution, dersom Livet ikke skulde tørres ind; det maatte komme til en Forsoning, hvis ikke alt skulde tilintetgjøres; og denne Forsoning feiredes i Revolutionsperioden. Hvad vi senere hore og se til Striden, selv i vore Dage, er kun svage Efterdønninger af den uhyre Kamp; der er indgaaet utallige Compromisser : den middelalderlige, strengt asketiske Christendom = Kirkegaard var dens sidste Repræsentant hos os =- har med en maaske ubevidst Takt iført sig Humanitetens Klædebon; ja herhjemme har jo endogsaa de theoretiske Grundtvigianere forsøgt at stille Christendom og Natur som jævnsides ligeberettigede Faktorer, der ingenlunde kunne undvære hinanden, og ingen tanter nu paa at forfølge Naturalisterne med Baal og Brand. Alt vidner som sagt om, at den store Kamp forlængst er kjæmpet til Ende, og paa hvis Side Sejren er, vil vel ikte verre vanskelig at afgjøre. Men da i Slutningen af forrige Aarhundrede Naturevangeliet prædikedes for den ganske Menne: stehed, da var Spiittelsen endnu betydelig og Brydningen stark; for de rigt begavede og fint construerede Personligheder var Synet af den ny Gud, den store Pan, saa griben de, at de maatte betale Aabenbaringen med deres Liv.
+    Er det sandt, at hvad man ikke kjender, det existerer heller ikke for en, saa kan man sige, at Naturen egentlig ikke existerede for Middelalderens Folk. Hvad var Naturen dengang? En ond Skabning, dannet af Menneskets Fjende. Den gamle gnostiske Anskuelse, at Demiurgen (Satan) har skabt V« den og deri fanget Anima (Sjælen), som nu længes bort til Pleroma (Ideernes store Rige, den syndefri Guds Bolig), kommer atter og atter frem i Middelalderens aandelige Kampe. Derfor er Naturen befolket af onde Væsener, der gjække, drille og strebe at skade Mennesket paa alle mulige Maader. Naturen har ingen Sjæl, kan aldrig blive salig, derfor klager Havmanden for Agnete, derfor sukker det saa tungt i Skoven <pb n="78" facs="077.jpg"/>og jamrer i Vindens Susen. Mennesket er Guds udvalgte Skabning, der har forvildet sig ind i Naturen, kun ved aldeles at fornægte denne, kan han atter vende tilbage til Samfundet med Gud. = Hvilken uhyre Spaltning i Livet, hvilke Modsigelser og hvilke Forvildelser ere ikke groede op af denne Livsanskuelse. Hvor er Enkeltmanden ikke bleven bundet og hindret i sin Stræben og sin aandelige Udvikling, og hvor hjælpeløs har Mennesket ikke maattet staa ligeoverfor de mest paatrængende Phænomener! Og ve den, der vovede at have en anden Mening, for ham tændtes Baalet som for Giordano Bruno. Striden mellem Natur og Menneske var drevet til sin yderste Spidse, maatte der ske en Revolution, dersom Livet ikke skulde tørres ind; det maatte komme til en Forsoning, hvis ikke alt skulde tilintetgjøres; og denne Forsoning feiredes i Revolutionsperioden. Hvad vi senere hore og se til Striden, selv i vore Dage, er kun svage Efterdønninger af den uhyre Kamp; der er indgaaet utallige Compromisser : den middelalderlige, strengt æstetiske Christendom — Kirkegaard var dens sidste Repræsentant hos os — har med en maaske ubevidst Takt iført sig Humanitetens Klædebon; ja herhjemme har jo endogsaa de theoretiske Grundtvigianere forsøgt at stille Christendom og Natur som jævnsides ligeberettigede Faktorer, der ingenlunde kunne undvære hinanden, og ingen tænker nu paa at forfølge Naturalisterne med Baal og Brand. Alt vidner som sagt om, at den store Kamp forlængst er kjæmpet til Ende, og paa hvis Side Sejren er, vil vel ikke være vanskelig at afgjøre. Men da i Slutningen af forrige Aarhundrede Naturevangeliet prædikedes for den ganske Menneskehed, da var Spaltelsen endnu betydelig og Brydningen stærk; for de rigt begavede og fint konstruerede Personligheder var Synet af den ny Gud, den store Pan, saa gribende, at de maatte betale Aabenbaringen med deres Liv.
 
-    En Natur som Hölderlins er vanskelig at forstaa for Nu- et maatte komme til en Forsoning, <pb n="79" facs="078.jpg"/>tidens Mennesker; thi den horer til en Generation, der ikke alene er aldre, men i mange Henseender forskjellig fra vor. Skjønt en af de betydeligste tyste Digtere, er han forholdsvis kun lidet kjendt i Tyskland, hvormeget mindre da ikke i Danmark, hvor man forgjæves vil soge en beslægtet Digter- eller Kunstnernatur. Man erindrer sig enkelte af Heibergs „Ny Digte“ eller Pal. Müllers „Nattevagt;“ man standser et Øieblik ved Aarestrup og Thorvaldsen, men nej, begge hine vare hver paa sin Maade langt mere lyse og forsonede Naturer end Hölderlin, skjont de alle tre mer eller mindre ere grebne af det græske Skjønhedsideal; men Schack-Staffeldt, den mest pantheistiske af alle danske Digtere = jo her maa vi da have en Digterbroder til Hölderlin =- og dog, det er heller ikke Schac&gt;-Staffeldt. Det er sandt, Hölderlin kun de have skrevet et Digt som „Indvielsen“, men Schack-Staffeldt er dog langt mere paavirket af den novalis « schlegelske Stole; tank paa det farvede Lys, der dæmrer over hans Romancer. Man maa opgive enhver Sammenligning. Hölderlin er enestaaende i Literaturen, som han var det i Livet. Derfor man siger, at Hölderlin vilde det samme som Goethe: Harmonien, Enheden af Natur og Menneske, Sammensmeltningen af det aandelige og stoflige, at begge folte som Scha&gt; - Staffeldt „Et Hierte slog varmt og kjærligt i alt, i alt mig vinked min egen Gestalt“, at begge vare berusede af Naturens Almagt, dens Allestedsnærværelse, dens magtige Arbejden i det store som dens fine, omhyggelige Virken i det smaa, at de begge saa' Menneskets Freise i dets fri, harmoniske Udvikling paa Grundlag af de i det selv givne Love, tor man vel komme det rette temmelig nar; men længere gaar Sammenligningen heller ikke. Medens Goethe kraftigt hævdede Individets, altsaa Frihedens, Ret ligeoverfor Naturen, bemestrede den theoretisk og praktisk =- man erindre sig hans geniale naturvidenskabelige Undersøgelser =- lod <pb n="80" facs="079.jpg"/>Hölderlin sig indsuge og opløse af den. Skjont langt fra saa pessimistisk, minder hans Livsanskuelse stærkt om Arthur Schopenhauers philosophiske Hypothese. Hölderlin er født i Schwaben, de gamle Minnesangeres og de moderne Romantikeres Hjem; han mistede tidlig sin Fader og var nu alene overgivet til sin Moders Varetægt. Den Ømhed, hvormed han gjennem hele sit Liv omfattede hende, maa vare et Vidnesbyrd om den store Kjærlighed, hun nærede for Sonnen. Han trængte ogsaa i hoj Grad hertil; han var et blodt og modtageligt Gemyt, den ringeste Kran. kelse, som hver lille Glæde, gjorde et sterkt Indtryk paa ham, og Taarer og Bitterhed gik hos ham Haand i Haand med den mest overstadige Fryd. Allerede i Moderhjemmet gjorde han Bekjendtskab med Klopstock og Oösian. Endnu den Dag i Dag kunne disse Digtere gjore et sterkt Indtryk paa den ungdommelige Læser, men dengang: paa de Tider, hvor Følelsen svulmede i sin ny Frihed og Tanken trodsede paa sin Kraft, som den unge Orn, der nylig har prøvet Vingerne, hvilken Virkning maa de dengang ikke have havt paa den unge Slægt, Goethe og hans Søster tilegnede sig Klopstock med en saadan Begeistring, at de kunne eitere lange Stykker af hans Messiade; da Werther staar ved Lottes Side og indaander Duften fra Skoven, hvor det nylig har regnet, undslipper Klopstocks Navn ham som et Suk, og da hans Følelse for hende er lige ved at svulme over sine Bredder, behøver han blot at forelæse hende af sin Oversættelse af Ossian for at bringe Krisen til Udbrud. Udviklet ved en saadan Læsning, kom Hölderlin til et schwabisk Klosterseminarium, for her efter Moderens Onske at uddanne sig til Gejstlig. Schelling og Hegel studerede her paa samme Tid og Hölderlin sluttede et inderligt Venskab med de vordende store Philosopher. Gjennem dette Forhold maa han have følt sig sterkt hendraget til Philosophien; han hilste den som den eneste Videnstab, der var værdig at blive Digterens Vej <pb n="81" facs="080.jpg"/>leder og danne Grundlaget for hans Poesi. Heller ikke de samtidige revolutionære Bevægelser i Frankrig kunde han forblive uberørt af. Han, der sværmede for den classiske Oldtids fri Menneskeideal, maatte absolut begeistres af den franske Nationalforsamlings stolte Erklæringer; ligesaavel som Hegel kaldte han sig Jacobiner og plantede Frihedstræet paa den tübinske Torveplads. Men nogen directe Andel har han dog neppe taget i Datidens demo- kratiste Rore, dertil var hans Vasen for zart og blufærdigt; han sogte mest Studerekammerets Ensomhed, hvor han kunde beskjæftige sig med Spinoza og Studiet af de græske Digtere, eller den stille Natur, for som Rousseau at hengive sig til dens betagende Indtryk :
+    En Natur som Hölderlins er vanskelig at forstaa for Nu<pb n="79" facs="078.jpg"/>tidens Mennesker; thi den horer til en Generation, der ikke alene er aldre, men i mange Henseender forskjellig fra vor. Skjønt en af de betydeligste tyste Digtere, er han forholdsvis kun lidet kjendt i Tyskland, hvormeget mindre da ikke i Danmark, hvor man forgjæves vil soge en beslægtet Digter- eller Kunstnernatur. Man erindrer sig enkelte af Heibergs „Ny Digte“ eller Pal. Müllers „Nattevagt;“ man standser et Øieblik ved Aarestrup og Thorvaldsen, men nej, begge hine vare hver paa sin Maade langt mere lyse og forsonede Naturer end Hölderlin, skjont de alle tre mer eller mindre ere grebne af det græske Skjønhedsideal; men Schack-Staffeldt, den mest pantheistiske af alle danske Digtere = jo her maa vi da have en Digterbroder til Hölderlin =- og dog, det er heller ikke Schac&gt;-Staffeldt. Det er sandt, Hölderlin kun de have skrevet et Digt som „Indvielsen“, men Schack-Staffeldt er dog langt mere paavirket af den novalis « schlegelske Stole; tank paa det farvede Lys, der dæmrer over hans Romancer. Man maa opgive enhver Sammenligning. Hölderlin er enestaaende i Literaturen, som han var det i Livet. Derfor man siger, at Hölderlin vilde det samme som Goethe: Harmonien, Enheden af Natur og Menneske, Sammensmeltningen af det aandelige og stoflige, at begge folte som Scha&gt; - Staffeldt „Et Hierte slog varmt og kjærligt i alt, i alt mig vinked min egen Gestalt“, at begge vare berusede af Naturens Almagt, dens Allestedsnærværelse, dens magtige Arbejden i det store som dens fine, omhyggelige Virken i det smaa, at de begge saa' Menneskets Frelse i dets fri, harmoniske Udvikling paa Grundlag af de i det selv givne Love, tør man vel komme det rette temmelig nær; men længere gaar Sammenligningen heller ikke. Medens Goethe kraftigt hævdede Individets, altsaa Frihedens, Ret ligeoverfor Naturen, bemestrede den theoretisk og praktisk — man erindre sig hans geniale naturvidenskabelige Undersøgelser — lod <pb n="80" facs="079.jpg"/>Hölderlin sig indsuge og opløse af den. Skjont langt fra saa pessimistisk, minder hans Livsanskuelse stærkt om Arthur Schopenhauers philosophiske Hypothese. Hölderlin er født i Schwaben, de gamle Minnesangeres og de moderne Romantikeres Hjem; han mistede tidlig sin Fader og var nu alene overgivet til sin Moders Varetægt. Den Ømhed, hvormed han gjennem hele sit Liv omfattede hende, maa vare et Vidnesbyrd om den store Kjærlighed, hun nærede for Sonnen. Han trængte ogsaa i hoj Grad hertil; han var et blodt og modtageligt Gemyt, den ringeste Kran. kelse, som hver lille Glæde, gjorde et sterkt Indtryk paa ham, og Taarer og Bitterhed gik hos ham Haand i Haand med den mest overstadige Fryd. Allerede i Moderhjemmet gjorde han Bekjendtskab med Klopstock og Oösian. Endnu den Dag i Dag kunne disse Digtere gjore et sterkt Indtryk paa den ungdommelige Læser, men dengang: paa de Tider, hvor Følelsen svulmede i sin ny Frihed og Tanken trodsede paa sin Kraft, som den unge Orn, der nylig har prøvet Vingerne, hvilken Virkning maa de dengang ikke have havt paa den unge Slægt, Goethe og hans Søster tilegnede sig Klopstock med en saadan Begeistring, at de kunne eitere lange Stykker af hans Messiade; da Werther staar ved Lottes Side og indaander Duften fra Skoven, hvor det nylig har regnet, undslipper Klopstocks Navn ham som et Suk, og da hans Følelse for hende er lige ved at svulme over sine Bredder, behøver han blot at forelæse hende af sin Oversættelse af Ossian for at bringe Krisen til Udbrud. Udviklet ved en saadan Læsning, kom Hölderlin til et schwabisk Klosterseminarium, for her efter Moderens Onske at uddanne sig til Gejstlig. Schelling og Hegel studerede her paa samme Tid og Hölderlin sluttede et inderligt Venskab med de vordende store Philosopher. Gjennem dette Forhold maa han have følt sig sterkt hendraget til Philosophien; han hilste den som den eneste Videnstab, der var værdig at blive Digterens Vej <pb n="81" facs="080.jpg"/>leder og danne Grundlaget for hans Poesi. Heller ikke de samtidige revolutionære Bevægelser i Frankrig kunde han forblive uberørt af. Han, der sværmede for den classiske Oldtids fri Menneskeideal, maatte absolut begeistres af den franske Nationalforsamlings stolte Erklæringer; ligesaavel som Hegel kaldte han sig Jacobiner og plantede Frihedstræet paa den tübinske Torveplads. Men nogen directe Andel har han dog neppe taget i Datidens demo- kratiste Rore, dertil var hans Vasen for zart og blufærdigt; han sogte mest Studerekammerets Ensomhed, hvor han kunde beskjæftige sig med Spinoza og Studiet af de græske Digtere, eller den stille Natur, for som Rousseau at hengive sig til dens betagende Indtryk :
 </prose>
 <poetry>
 — — — — — O dine Dage!
@@ -1187,7 +1203,7 @@ et Billed paa det store Vexelspil,
 som ogsaa du og jeg er undergivet,
 da aanded Æthrens friske paa din Pande
 og lægede mit ellers øde Bryst
-og som en Ås i det dunkle Blaa
+og som en Aas i det dunkle Blaa
 opløste sig min Sorg — — — — —
 </poetry>
 <prose>
@@ -1392,10 +1408,11 @@ Aar efter Aar med det uvise hen!
 <head>
   <title>En Forlystelse ved et Badested</title>
   <source pages="99-107" facsimile-pages="99-107"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
-Denne Overskrift lader vist for Manges Phantasie eller Erindring fremdukke Billeder, rige paa Luxus og Elegans; thi mærkværdig nok ere Badestederne, hvor saa mange Lidende soge hen for at finde Sundhed, , en Sammenblanding af Li vets dybeste Alvor og Verdens Lyst og Glimmer. Moden, denne magtige Herskerinde, der trods alle de Strømninger, der gage over Landene, lige uhindret svinger sit despotiske Scep ter over Jordens civiliserede Folkeslag, sender ikke faa af sine yndige Staver, =- eller maaste rigtigere, Stavinder, til Sundhedsbrøndene og Badekurene. Mangen gusten Kind, mangen et mat Blik søger at dække sig med Pynt og friske Farver, og forbausende er den Udholdenhed, hvormed de svage Stakler underkaste sig et vexlende, Toilets Besværligheder. Dog, derom ville vi ikke holde Dom, men haabe, at denne Forfængelighedens Tilfredsstillelse mildner dem Svaghedens Tryk, og at der imellem alle de Tanker, fom offres Pynten, dog bliver Tid og Plads til at tauke og troe paa Livets og Sundhedens Giver.
+Denne Overskrift lader vist for Manges Phantasie eller Erindring fremdukke Billeder, rige paa Luxus og Elegans; thi mærkværdig nok ere Badestederne, hvor saa mange Lidende soge hen for at finde Sundhed, en Sammenblanding af Livets dybeste Alvor og Verdens Lyst og Glimmer. Moden, denne magtige Herskerinde, der trods alle de Strømninger, der gaae over Landene, lige uhindret svinger sit despotiske Scepter over Jordens civiliserede Folkeslag, sender ikke faa af sine yndige Slaver, — eller maaske rigtigere, Slavinder, til Sundhedsbrøndene og Badekurene. Mangen gusten Kind, mangen et mat Blik søger at dække sig med Pynt og friske Farver, og forbausende er den Udholdenhed, hvormed de svage Stakler underkaste sig et vexlende, Toilets Besværligheder. Dog, derom ville vi ikke holde Dom, men haabe, at denne Forfængelighedens Tilfredsstillelse mildner dem Svaghedens Tryk, og at der imellem alle de Tanker, som offres Pynten, dog bliver Tid og Plads til at tænke og troe paa Livets og Sundhedens Giver.
 
     Hvad vi hellere ville dvale ved, er de Sunde, som ogsaa have deres Plads ved Badestederne og med mere Berettigelse soge Livets Fornøielser. Dog, inden vi gaa videre, ville vi tilhviske de unge Læserinder, at hvis de vente en detailleret Beskrivelse af Coiffure, Tül, Volants, Rober, Perler og alt hvad en Nutids Dragt fordrer, da blive de skuffede, = et heelt andet Billede agte vi at oprulle. Ofte kan der ligge Interesse i Modsatningen og vi vilte forsøge at vække den for vor korte Beskrivelse af en Slags Fest, som i Sommer blev givet ved et af Norges primitive, men hyggelige Badesteder. Ind i selve Badecabinetterne mage vi fore vore Lasere, men her behove de slet ikke at bruge Oiets Sands, thi selv om en <pb n="100" facs="099.jpg"/>Venusskikkelse gik ind i de to smaa Rum, i hvilke Badegjæsten daglig er Objectet for en temmelig strong Behandling, saa gjemmes Formernes Ynde og Hvidhed snart under den sorte, grødliggende Masse, der forvandler enhver Gnugjæst til en Broncestatu For ikke at virke afskrækkende paa muligt vordende Badegjæster, ile vi med at tilføie, at kun en knap Time er man naturligvis de Badegjæsten underkastet denne Proces, da gaaer man atter med si lige Form og Farve nd i den friske Luft, som gjor Sjal og Legeme saa godt.
 
@@ -1490,18 +1507,19 @@ Elisabeth Martens.
 <head>
   <title>Den gamle Syjomfru</title>
   <source pages="108-117" facsimile-pages="108-117"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
 Een er pan; Sengen, der staar i en Krog, er dækket med et blaat= og guulstribet Sirtsetæppe. Bordet, et rigtig solidt Fyrretræsbord, staaer midt i Stuen; Pladen er lidt slidt, men hvad gjor sag det, man kan jo dog ikke see den, saa overfyldt er den af Sytoi. To færdige Veste ligge udbredte paa den ene Side, medens de tilskaarne, med det nødvendige Silke og Garn, ligge i en Bunke i fortrolig Nærhed af de andre. Et gammelt Mahognichatol med gule Messingzirater staaer nærved Kakelovnen; det skinner saa blankt, at man kan speile sig deri, og har den bedste Plads i hele Værelset, men det har ogsaa sin egen Historie, om hvilken vi maaske senere ville hore Et og Andet. De to Fag Vinduer ere vel smaa, men man har en god Udsigt igjennem dem over til Volden og til Bartou, Derfra kan hun hver Sondag hore Psalmesangen, naar hun ikke i rette Tid er bleven fardig med det bestilte Arbeide; thi Mester er en streng Herre, og skjøndt hun har arbeidet for ham i elleve Aar, veed hun dog godt, at han giver hende Afsked, som han har gjort ved Andre, naar det itte gaaer som han vil, og derfor har hun oftere meget imod sin Villie maattet give Afkald paa at hore Præstens Ord og har maattet nøies med Evangeliet, medens hun har fulgt Prædiken nen i Kanterne, 3 hvert Fag staae nogle Blomsterpotter, Gyldenlak, Reseda og Geranium. I Vindueskarmen nærmest Do ren ligger en gammel, ærværdig, graa Mis, der med inderligt Velbehag strækker sine Poter og foler sig paa den smukke Juni Dag; ved Siden af den staaer en velpudset Skildpaddessnuusdase. daase, om hvilken hun fortæller til Alle, at den er lige saa gammel i Verden som hun selv, altsaa idag accurat 67 Aar; der stager jo tydelig nok i Laaget 7de Juni 1800. <pb n="109" facs="108.jpg"/>16
 
-    Og der sidder hun selv. Hun er bleven lidt krumboiet i den sidste Tid, men derfor kan den sorte Merinoskjole sidde lige net paa den engang hoie og ranke Figur. Kinderne ere blege og Rynkerne, der fordum have varet Smil, have for doblet sig i Aarenes Lob, medens Oinene, der i hendes unge Dage vare bekjendte for deres smukke blaa Farve, ere blevne matte og glandslose, og hun maa oftere tage sin Tilflugt til de store Mes Men der er i hendes Udsigt et Prag af inderlig Tilfredshed, briller, der ligge ved Siden af Snuusdåsen. naar hun af og tit haver Blikket fra Arbeidet og lader det svave rundt i Stuen, nikker hen til hver Ting derinde, som om hun vilde sige: „Zo jo, vi ere gode Bekjendte, og have oplevet Meget sammen!“ Det har jo ogsaa i saa mange Aar været en Verden for hende; i mange Aar har hendes Vandring været indskrænket til den naste Gade, hvor hun spiser til Mid. dag hos en Familie, der har kjendt hende fra ældre Tid =- dog jo, nu husker jeg det, enkelte Gange har hun vovet sig op paa Bolden og har med Forbauselse og Hovedrysten seet paa de Forandringer, der ere foregaaede paa den anden Side af Voldgraven, Alt er saa nyt og forunderligt for hende, hun kan ikke ret folge med Tiden, der gager med Jernbanefart, og hun foler sig forst hjemme, naar hun sidder paa sin vante Plads.
+    Og der sidder hun selv. Hun er bleven lidt krumboiet i den sidste Tid, men derfor kan den sorte Merinoskjole sidde lige net paa den engang hoie og ranke Figur. Kinderne ere blege og Rynkerne, der fordum have varet Smil, have for doblet sig i Aarenes Lob, medens Oinene, der i hendes unge Dage vare bekjendte for deres smukke blaa Farve, ere blevne matte og glandslose, og hun maa oftere tage sin Tilflugt til de store Mes Men der er i hendes Udsigt et Prag af inderlig Tilfredshed, briller, der ligge ved Siden af Snuusdaasen. naar hun af og tit haver Blikket fra Arbeidet og lader det svave rundt i Stuen, nikker hen til hver Ting derinde, som om hun vilde sige: „Zo jo, vi ere gode Bekjendte, og have oplevet Meget sammen!“ Det har jo ogsaa i saa mange Aar været en Verden for hende; i mange Aar har hendes Vandring været indskrænket til den naste Gade, hvor hun spiser til Mid. dag hos en Familie, der har kjendt hende fra ældre Tid =- dog jo, nu husker jeg det, enkelte Gange har hun vovet sig op paa Bolden og har med Forbauselse og Hovedrysten seet paa de Forandringer, der ere foregaaede paa den anden Side af Voldgraven, Alt er saa nyt og forunderligt for hende, hun kan ikke ret folge med Tiden, der gager med Jernbanefart, og hun foler sig forst hjemme, naar hun sidder paa sin vante Plads.
 
     Hun er heller ikke altid saa ganske ene. Vertinden, der anseer hende for et gammelt Huusinventarium, stikker af og til Hovedet ind af Døren, naar der er noget særdeles Nyt i Folkets Avis, som hun onsker at meddele hende. Saa er der den unge raske Smedesvend, der boer Dor om Dor med yende og synger omfaps med Larken og figer saa venligt Godmorgen til hende, og det gjor rigiig et gammelt Hierte godt, naar Ung dommen er lidt opmærksom imod dem, med hvem det gaaer nedad Bakte. Saa er der endvidere == = == men hvorfor lergger hun saa hastigt Arbeidet og Brillerne tilside, og lader <pb n="110" facs="109.jpg"/>Hænderne synke i Skjødet, medens hun lyttende dreier Hovedet? Lyden af en Klokke fra Kjøkkenet nager hendes Ore, med et fornøiet Smil griber hun nogle Papirer, der ligge paa Bordet, og aabner Kjøkkendøren. Væggene ere noget tomme derude, der findes hverken Messing- eller Kobbertøi, og kun nogle faa Tallerkener stage opstillede i Rækken. Skorstenen seer meget ugjæstfri ud, ikke et eneste Stykke Brande er lagt tilrette der; men Alt maa vel vare efter hendes OQuske, faaledes om det engang er, thi hun skjenker neppe de tomme Vægge et Blik og langt mindre et Suk. Gaarden dernede er grum me suaver, 09 Gjenboens Baghuus er i en temmelig truende Nærhed af hendes Vindue, men hvad gjor saa det til Sage: naar man blot lever i en god Forstaaelse med dets Beboere? Og det lader til, at det er saa, at domme efter de Snore, der ere trufne tværs over Gaarden, og som de i venskabelig Enighed benytte til deres Vadsk.
 
     I Vinduet histovre staaer en aldre Kone, Hendes Ansigt har ikke nogen fin Runding, nei tvertimod, det er bredt og fyldigt, og omlring hendes temmelig store Mund, der mangler adskillige Tander, spiller et godmodigt Smil; den venstre Arm hviler i Vindueskarmen, medens hun i den høire Haand holder en Kop dampende Kaffe, Ærmerne ere halvt opsmøgede, og jeg skulde tage meget feil, om hun ikke var Vadskerkone af Profession, idetmindste maa jeg slutte saa af den glindsende Hud, der pryder Hander og Arme, og der er egen for dem, der sysle meget med Lud og Sæbeskum.
 
-    „Gratulerer mange Gange, Jomfru Madsen, og onsker alt muligt Godt i det nye Aar!" raabte hun fornoiet, da hun fik Oie paa vor Syjomfru. „Var saa artig, her er Kaffen, den er ordentlig varm, maa De troe, og saa beder jeg om ikke at forsmaae.“ Hermed præsenterede hun en Mand af Kagedeig, paa hvilken Bogstaverne: C. M. skinnede i det reneste hvide Sukker. „Za ja, De veed nok, at man skal spørge lidt; ogsaa <pb n="111" facs="110.jpg"/>u mine andre Kunder yer i Huset sige, naar jeg bringer dem deres Kaffe: Madam Kop, og saa bringer hun os ovenikjøbet et godt det er mange P, ne?“ tilføiede hun hvidskende, idet hun strakte 5 Sorensen laver en god Kop og en stor Humeur, og ge vard! Men hvorledes stage saa Sager- Hovedet længere frem, „hvad siger Bestyrelsen derovre for godt!“ Jomfru Madsen havde inde fra Stol hentet en Stol, og nod med synlig god Appetit Frokosten, der stod paa det hvide Kjøkkenbord; uden at svare, rakte hun Papirerne over til den Spor- gende og fortsatte Maaltidet, medens hun af og til kastede et Sideblik til hende, for at se hvad Virkning Löningen af dem frembragte. - Ieg
+    „Gratulerer mange Gange, Jomfru Madsen, og onsker alt muligt Godt i det nye Aar!" raabte hun fornoiet, da hun fik Oie paa vor Syjomfru. „Var saa artig, her er Kaffen, den er ordentlig varm, maa De troe, og saa beder jeg om ikke at forsmaae.“ Hermed præsenterede hun en Mand af Kagedeig, paa hvilken Bogstaverne: C. M. skinnede i det reneste hvide Sukker. „Za ja, De veed nok, at man skal spørge lidt; ogsaa <pb n="111" facs="110.jpg"/>u mine andre Kunder yer i Huset sige, naar jeg bringer dem deres Kaffe: Madam Kop, og saa bringer hun os ovenikjøbet et godt det er mange P, ne?“ tilføiede hun hvidskende, idet hun strakte 5 Sorensen laver en god Kop og en stor Humeur, og ge vard! Men hvorledes stage saa Sager- Hovedet længere frem, „hvad siger Bestyrelsen derovre for godt!“ Jomfru Madsen havde inde fra Stol hentet en Stol, og nod med synlig god Appetit Frokosten, der stod paa det hvide Kjøkkenbord; uden at svare, rakte hun Papirerne over til den Spørgende og fortsatte Maaltidet, medens hun af og til kastede et Sideblik til hende, for at se hvad Virkning Löningen af dem frembragte. - Ieg
 
     vil just ikke paastaae, at vor Veninde, Vadskerkonen, var nogen Hexemester i den Kunst at læse Bogstaver, hvad enten de vare trykte eller skrevne; idetmindste varc e det meget Sængeende, inden hun ret fattede Meningen deraf, men pludselig stod det klart for hende, hvad det var, og idet hun slog et kraftigt Slag i Vindueskarmen med Haanden, raabte hun overlydt: „Gratulerer, gratulerer igjen, Jomfru Madsen, jeg mener, jeg gratulerer, saa veed De nok Besteed,“ tilføiede hun sagtere, idet hun med Forskækkelse blev de mange Hoveder vaer, der viste sig omkring i Vinduerne; „man kan da heller aldrig vare ene = og naar skal Flytningen gage for sig?“
 
@@ -1542,7 +1560,8 @@ fac.
 <head>
   <title>Morgen</title>
   <firstline>Solen stiger frem over Skovens grønne Rande</firstline>
-  <source pages="118-119" facsimile-pages="118-119"/>
+  <source pages="118" facsimile-pages="118"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1574,6 +1593,7 @@ Aben ved Teltet slider i sit Buur.
   <title>Opad Dagen</title>
   <firstline>Folk sove for det meste</firstline>
   <source pages="119-122" facsimile-pages="119-122"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1691,6 +1711,7 @@ Der var gaaet af Kog.
   <title>En Kunstner</title>
   <firstline>Første Akt og første Scene</firstline>
   <source pages="122-123" facsimile-pages="122-123"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1718,6 +1739,7 @@ Jeg siger — ingen Krøsus paa Jord er rig som jeg!
   <title>To Sangerinder</title>
   <firstline>I Teltet her med Flaget</firstline>
   <source pages="123-125" facsimile-pages="123-125"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1822,6 +1844,7 @@ Hjerterne i Vaffelteltet.
   </subtitle>
   <firstline>Vor Hjerte-Juryen idag</firstline>
   <source pages="126-128" facsimile-pages="126-128"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1847,7 +1870,7 @@ Tilslut dets Dør, trods Laas og Slaa,
 Sprang op paa sine Hængsler.
 Da Hjerteskamret aabent laa,
 Dets Savn, dets Haab og Længsler,
-Dets Sorg og Glæde — Alting bort
+<pb n="127" facs="126.jpg"/>Dets Sorg og Glæde — Alting bort
 Vor Mand eksaminerte“.
 — Saaledes Aktor Sagen ført
 Og kyndigt refererte
@@ -1921,6 +1944,7 @@ Jer Skaal vi drikke ville!
   <title>To løse Blade af Antons Dagbog</title>
   <firstline>Jeg sender en afsides Have</firstline>
   <source pages="129-132" facsimile-pages="129-132"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="de">
@@ -2026,6 +2050,7 @@ Lyster frem til Gud.
   <title>Moses' Død</title>
   <firstline>Høit løftet over Ørkenens golde Sand</firstline>
   <source pages="132-134" facsimile-pages="132-134"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2115,6 +2140,7 @@ Den store Moses, Israels Profet.
   <title><num>I.</num>Eftermiddag i Februar</title>
   <firstline>Dagen svinder</firstline>
   <source pages="134-135" facsimile-pages="134-135"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2155,6 +2181,7 @@ Mod Klokken hen.
   <title><num>II.</num>Det aabne Vindue</title>
   <firstline>Det gamle Hus ved Linden</firstline>
   <source pages="135-136" facsimile-pages="135-136"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2194,6 +2221,7 @@ Han kunde ej forstaa.
   <title><num>III.</num>Havets Hemmelighed</title>
   <firstline>Fagre Syner altid vækkes</firstline>
   <source pages="136-138" facsimile-pages="136-138"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2252,7 +2280,8 @@ Stryger imod Kysten ind.
 <head>
   <title><num>IV.</num>Kong Witlafs Bæger</title>
   <firstline>Da Witlaf, Saxernes Konge</firstline>
-  <source pages="138-140" facsimile-pages="138-140"/>
+  <source pages="138-139" facsimile-pages="138-139"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2320,6 +2349,7 @@ Paa Dansk ved Sophus Bauditz.
 <head>
   <title>Et folkeligt Foredrag</title>
   <source pages="140-160" facsimile-pages="140-160"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2345,7 +2375,7 @@ Paa Dansk ved Sophus Bauditz.
 
     Her staar jeg midt i Kvindespørgsmaalet. Jeg stal itte dvale lange derved, men for jeg forlader det, maa jeg dog oplyse mine Tilhørere om, at det ikke Ydre saaledes: „Hvad stal den ugifte Kvinde, den aldre Pige, leve af, naar hendes Foraldre ere dode uden at efterlade hende Formue?“ == Det har to Paragrafer, hvoraf den forste hedder: „Hvad skal der giores for at skirme den gifte Kvinde mod Udplyndring og Mishandling?* == og den anden : „Hvad skal den unge Pige gribe til, naar hun ikte i sine egne og i Verdens Ojne vil staa som den, der soger en Forsorger?“ = Naar jeg derfor laser om Folk, der i den bedste, kjærligste Mening af Verden have sat Kapitaler fast, der, saalange Zorden staar, skulle bere Renter til Livsophold for ugifte Dottre af en eller anden Samfundsklasse, kunde jeg baade le og grade derved, og saa tænker jeg: gid dog blot en Tiendedeel af de Summer, der saaledes offres paa Fordommens Alter = den Fordom, at en Dame er for fin og strøbelig til at arbejde, eller at det er ufravigeligt at sorge for sig selv og Andre == gid blot en Tiendedeel var anvendt til at hjælpe unge fremadstræbende kvindelige Talenter til en nyttig, hæderlig og indbringende Virksomhed! Hvor lange vil dog Verden misforstaa Kvindens <pb n="154" facs="153.jpg"/>Fordring paa Net til at udvikle og bruge sine Evner? Dette er ikke godt at sige, men Grunden, hvorfor Spørgsmaalet hidtil er blevet misforstaaet, skal jeg let forklare Dem: det er bragt frem nærmest af gamle Jomfruer, ergo, mener man, drejer det sig om gamle Jomfruer; thi at Nogen, Mand eller Kvinde, Gift eller Ugift, kan tale og handle aldeles uegennyttigt, det kan Mængden, det høit priste Flertal, ikke forstaa, og i denne forgjelige Sandhed ligger Kilden ogsaa til al vor politiske Ulykke. Jeg siger ikke, at Mængden er hjerteløs : hvor der er øjeblikkelig, øienfaldende Nod og Armod, hvor Ild og Vand have anrettet Ødelæggelser, der strømme Folk til med deres Gaver, Mange give efter Evne, Nogle maaskee over Evne. Zeg siger heller ikke, at i Kampen for en eller anden Sag tanke de Fleste udelukkende hver paa sin egen Fordel og Are, nej tvertimod, de Fleste ville, idet de tjene sig selv, tillige tjene Andre: deres Nærmeste, deres Standsfaeller, en snævrere Kreds, hvis Trang og Onsker de klart forstaa =- men et Blik ud over denne snævrere Kreds, et Hjerte for det store Hele, det have kun Faa, og saavidt er det kommet her i Danmark, at disse Faa, dem kan man aldeles ikke begribe. Mængdens Valgsprog, Tidsaandens Losen er blevet: Enhver er sig selv nermest == og under denne Tingenes Tilstand vil man, at Flertallet af de voxne Mandfolk skal afgjøre Folkets og Rigets Skjæbne!
 
-    Lad os se lidt nærmere paa dette Ord: et Flertalsherrredømme! Det er en Selvfølge, at ved enhver Afstemning gjor de fleste Stemmer Udslaget: hvad Folkethinget ved tager med et Flertal af Stemmer, det er Folkethingets Beslut- ning, og den, fom ved et Valg i en Kreds fager de fleste Stemmer, han er valgt af Kredsen, det forstaar sig. Men lige saa lidt fom de 102 Folketingsmand og de 66 Landsthingsmænd udgjør et Flertal af det danske Folk, ligesaa lidt ere de Mand, der have stemt eller kunnet stemme om deres Valg = hele Folket. Vor Grundlov er rigtignok en af de <pb n="155" facs="154.jpg"/>frieste i Europa: her i Danmark er omtrent hvert niende Menneske en Vælger, medens f. Ex. i Holland kun hvert fyrretyvende er det; men en Niendedel er alligevel. ikke det Hele, 09 den megen Tale om „almindelig Stemmeret“, den uu i 24 Aar ved hver Grundlovsfest og ved mangfoldige andre Lejligheder gjentagne Paastand, at Kong Frederik den Syvende har givet hele Folket Valgret og Valgbarhed = denne Usandhed og Overdrivelse hor ester min Mening gjort grumme megen Skade; thi den har hos Menigmand fremkaldt den Forestilling, at Grundloven virkelig sigter til et Flertalsherrredømme, og den har sat ondt Blod hos alle dem, der ikke vare Vælgere men alligevel regnede sig, og det med god Grund, med til Folket. „Hvad “ tænker den unge Mand, der endnu har langt frem, inden han syller sit tredivte Aar, „horer jeg ikke med til Fol. fet?“ == „Hvad,“ tænker den danske Kvinde, naar hun har nogen Følelse af sit Kjøns Værdighed -- „bestaar Folket al. ene af Mandspersoner?“ == Forstaa mig rigtigt! jeg siger ikke at Kvinden i Almindelighed attraar politisk Balgret, det „hele gior hun ikke; men naar det fra høire Side Ydre Folket har Balgret“, og der svares fra venstre Side: „nej, men hele Folket, alle voxne Mandspersoner bor have Valg ret“ == saa forstaar dog Kvinden, at hverken Høire eller Venstre regner hende med. Og det er mu ikke alene Kvinderne og de unge Mand, man fornærmer ved dette Sprog; den tredive aarige Tjeneste uden egen Husstand foler samme Nag, ja, 'man gjor ved denne uoverlagte Tale endog en Skjælm Uret; thi det var jo ganste Kjæltring, Forvalter, Huslærer eller Fuldmægtig fandt, hvad Tugthusfangerne i Kjøbenhavn sagde i 184=, da de bad Krigsministeren at modtage deres Sparepenge som Hjælp til Krigen, at, vare de end Tyveknægtene, saa vare de dog danske Tyveknægte =- til Folket horte de, skjønt ikke tit dets hæderligste Deel.
+    Lad os se lidt nærmere paa dette Ord: et Flertalsherrredømme! Det er en Selvfølge, at ved enhver Afstemning gjor de fleste Stemmer Udslaget: hvad Folkethinget ved tager med et Flertal af Stemmer, det er Folkethingets Beslutning, og den, fom ved et Valg i en Kreds fager de fleste Stemmer, han er valgt af Kredsen, det forstaar sig. Men lige saa lidt fom de 102 Folketingsmand og de 66 Landsthingsmænd udgjør et Flertal af det danske Folk, ligesaa lidt ere de Mand, der have stemt eller kunnet stemme om deres Valg = hele Folket. Vor Grundlov er rigtignok en af de <pb n="155" facs="154.jpg"/>frieste i Europa: her i Danmark er omtrent hvert niende Menneske en Vælger, medens f. Ex. i Holland kun hvert fyrretyvende er det; men en Niendedel er alligevel. ikke det Hele, 09 den megen Tale om „almindelig Stemmeret“, den uu i 24 Aar ved hver Grundlovsfest og ved mangfoldige andre Lejligheder gjentagne Paastand, at Kong Frederik den Syvende har givet hele Folket Valgret og Valgbarhed = denne Usandhed og Overdrivelse hor ester min Mening gjort grumme megen Skade; thi den har hos Menigmand fremkaldt den Forestilling, at Grundloven virkelig sigter til et Flertalsherrredømme, og den har sat ondt Blod hos alle dem, der ikke vare Vælgere men alligevel regnede sig, og det med god Grund, med til Folket. „Hvad “ tænker den unge Mand, der endnu har langt frem, inden han syller sit tredivte Aar, „horer jeg ikke med til Fol. fet?“ == „Hvad,“ tænker den danske Kvinde, naar hun har nogen Følelse af sit Kjøns Værdighed -- „bestaar Folket al. ene af Mandspersoner?“ == Forstaa mig rigtigt! jeg siger ikke at Kvinden i Almindelighed attraar politisk Balgret, det „hele gior hun ikke; men naar det fra høire Side Ydre Folket har Balgret“, og der svares fra venstre Side: „nej, men hele Folket, alle voxne Mandspersoner bor have Valg ret“ == saa forstaar dog Kvinden, at hverken Høire eller Venstre regner hende med. Og det er mu ikke alene Kvinderne og de unge Mand, man fornærmer ved dette Sprog; den tredive aarige Tjeneste uden egen Husstand foler samme Nag, ja, 'man gjor ved denne uoverlagte Tale endog en Skjælm Uret; thi det var jo ganste Kjæltring, Forvalter, Huslærer eller Fuldmægtig fandt, hvad Tugthusfangerne i Kjøbenhavn sagde i 184=, da de bad Krigsministeren at modtage deres Sparepenge som Hjælp til Krigen, at, vare de end Tyveknægtene, saa vare de dog danske Tyveknægte =- til Folket horte de, skjønt ikke tit dets hæderligste Deel.
 
     Til en Forandring hed det engang i Bladet „Fædrelandet“, at Grundloven havde givet „hele den selvstændige og hæderlige <pb n="156" facs="155.jpg"/>Deel af Folket Valgret og Valgbarhed.
 
@@ -2353,7 +2383,7 @@ Paa Dansk ved Sophus Bauditz.
 
     Men til den Niendedel af Folket eller Befolkningen *, i hvis Hauder Valgretten blev lagt, havde Grundlovens Giver *) At diöse to Udtryk kunne tages i forskjellig Betydning, veed Ingen Smaaskrifter og Foredrag“, S. 68); men sev naar man med Grundtvig kun ben- bedre end jeg, der sev har bestemt Forskjellen (See „ regner til Folket dem, der „har for Moderömaalet Ore, bar for Fædrelandet Did“ bliver det dog lige usandfærdigt, at hele Follet har Stemme- xetz desværre er neppe nogen store Broktel af Folket i denne Forstand end af hele Befolkningen optagen i den store V; dt vg vel de %. Ten eneste Maade, hvorpaa Talen om hese 3 d Billes nye D Aabning have Lod algermaöse; thi af den udgjør Kvinder eg unge Mand maaske 3 tet fan forsvaret, er ved Hr. Folketing ion: „Folket er alle de, der if relse". == Men saa demonstrerer man rigtignok i en Cirkler, ze vor Forf Del i Landets Sty<pb n="157" facs="156.jpg"/>den Tillid, at den vilde sende sine bedste, sine dygtigste og mest agtede Mand til den danske Rigsdag. I 1848, da Stemningen var loftet og fun sjelden en skurrende Mislyd faldt ind i det tusindstemmige Kor, der havde sin Rost under Kongens og Folkets Fane, i 1848, da „Broderskabet“ ikke var et Mundsvijr, da troede Kong Frederik den Syvende og hans cend, at den nye Aand, der var vakt, vilde blive over de Danske, at alt Klassfe1 3 var glemt og strengt, at alle Standshensyn for stedse maatte vige for den ene Følelse, der dengang opfyldte Hoje og Lave: Kjærlighed til Fædrelandet Derfor delte man ikke hos os som i Norge Vælgerfolket i Kjøbstad- og Landkredse; man ventede at Borgere og Bonder, Herremand og Arbejdere skulde fole sig som et Folk. =- Er denne tillidsfulde Forventning bleven opfyldt? = Er det vir kelig de hæderligste og dygtigste Mand i Landet, de varmeste Fædrelandets Venner = dem, der har vor storste Agtelse og Tillid = er det virkelig dem, som Belgerne nu i 24 Aar have sendt ind til Rigsdagen? Ak nej! det viste fig altfor snart, at man havde taget fejl. Arbeiderspørgsmaalet var ikke oppe endnu; der var in gen Kløft mellem Gaardmand og Husmand; de regnede sig til en Stand, Bondebestanden. Men denne ene Stand, der var ig, at den af 100 Folketingsvalg kunde beherske de jaa ta 87, den var paa mange Steder uoplyst nok til at lade sig indbilde, at dens Interesser vare truede ved den frie Forfatning, og at den behøvede Formyndere, Beskytt Venner, der i Rigsdagen vilde tale dens Sag, og saa sendte den ved hver Fornyelse af Folkethinget flere og flere, dels af sine egne Mand, dels af de saakaldte Bondevenner ind i det. Hvad der paa Valgmøderne spurgtes ester, var ikke Vedkommendes Hæderlighed og Dygtighed, men haus Stilling til de forskjellige indre Sporgsmaal, der Tid efter anden bleve dragne frem. Hele Vælgermassen drev Politik, man dømte ikke om Personer, som man kjendte og kunde have en grundet Mening €, Talsmænd, <pb n="158" facs="157.jpg"/>om, men om Sager, hvis Grund og Lærne laa udenfor Menigmands Synskreds. At dette aldeles ikke var Grundlovens Mening, fremgaar blandt Andet kart nok af den Bestemmelse, at en ellers valgberettiget and taber sin Stemmeret, naar han ikke har boet et Aar i Valgkredsen. Tanken, som ligger deri, ex naturligvis ikke og kan ikke vare den, at en Prast, Larer eller Byfoged, der forflyttes, en Landmand, der sælger fin Gaard og kjøber en anden nogle Mile borte, derved i et Aar bliver politisk omtaaget, faa at han ikke kjender Høire fra Venstre; men Tanken er, at Vælgere i Almindelighed ikke ere eller kunne vare Politikere; de kunne kun domme om Valg kandidaterne, der i de fleste Tilfalde ere Mand af Kredsen; men for at domme om dem, maa de forst en Tid have varet i deres Nærhed og set deres Fard. Den uheldige Vending, Udviklingen tog, var, det tror jeg nok, for en stor Deel fremtraadt ved Valgloven selv = ikke ved Valgrettens Udstilning, men ved Maaden, hvorpaa Valgene foregaa. Den taugte man imidlertid ikke paa at forandre; men Kjøbstadsbefolkningen og Herremændene frygtede == ikke uüden Grund = at den stigende Velstand slulde give saa mange onder og „Bondevenner“ Valgbarhed, ogsaa til Landstinget, at et Bondeherredømme vilde blive den nærmeste Folge deraf. Et Ministerium benyttede sig derfor af de sorgelige slesvigske Forviklinger og af de Kjendsgjerninger, der forelaa efter So Sønderjyllands Tab, til at drive den nu gjaldende gjennemsete Grundlov igiennem, ganske vist paa aldeles lovlig Maade, men uden at Stemningen i det Hele var med. Det var neppe klogt. Havde man vidst, hvorledes det om nogle Aar vilde see ud == at Modsætningen da ikke længer vilde vere mellem By og Land men mellem Arbejdögivere og misfornøiede Arbejdere med deres Førere == saa havde man maaskee ikke andret Grundloven af 1849, der i alle Tilfælde vilde have sikret os et ikte-socialistisk Landsting; man vilde have indset, at i en agerdyrkende Stat som Danmark er et Bondeherredømme <pb n="159" facs="158.jpg"/>ikke den storste Ulykke -- varre er en Styrelse, sammensat af Daglejere og Dagdrivere<footnote>Da her efter Foredraget blev afkrævet mig en Forklaring af dette Udtryk, vil jeg ogsaa give den her: Det er ingenlunde min Mening, at en eventuel Grundlovsforandring skulde berøve Daglejerskassen dens Valgret og Valgbarhed; men meget ubetydeligt vilde det rigtignok finde det, om Daglejerne under den nuværende Tingenes Orden endnu benytte deres Talmagt til at besætte de fleste Pladser i begge Thing, hvilket nu er muligt, med Folk af deres egen Klasse eller med dem, der love dem Guld og grønne Skove. En Valgkandidat skal engang have holdt følgende Tale: „Kjære Vælgere! tre Rigsdaler om Dagen, hvad er ikke det for en Mand i min Stilling!“ — Saadanne Folk ønsker jeg ikke i Rigsdagen.</footnote>. = Men kan man vel med Grund bebrejde Mændene fra 1866, at de ikke saa' Stillingen i 1873, og at de, belerte af Fortidens Erfaring, ikke vovede at lægge hele Magten i Hænderne paa en Stand, der hidtil ikte ridder ligt, ikke negennyttigt og Fædrelandskjærligt havde brugt sin Deel af den.
 
-    Hvad vil man nu? Det er allerede ikke længer Junigrundloven, man nøies med at fordre tilbage, man for- langer Stemmeret for alle voxne Mandfolk. Jeg negter ikke, at mange af dem, Valgloven udelukker, kunne vare en hel Deel værdigere end Flertallet af dem, den tager med, og engang under roligere Forhold, hvis vort Fædreland nogensinde op- lever dem, vil et nyt' Gjennemsyn af Grundloven komme af fig selv. Men at reise en Grundlovskamp nn, er uforsvarligt, det er at sette Danmarks Tilværelse paa Spil. Og selv om Vovestykket lob heldigt af, selv om det lykkedes uden Borgerkrig og uden fremmed Indblanding at gjennemfore en Forfatningsforandring, vilde Intet, aldeles Intet vare vundet, saalænge Flertallet ikke ser Andet i Fri heden end en Magtstilling og i Magten ikke Andet end en Lejlighed til at fremme en Klasses Fordeel paa de Andres Be- *) Ta der ester Foredraget blev Afsnit mig en Forklaring af dette Up- trygt, vil jeg ogsaa give den hee: Det er ingenlunde min Mening, at en eventuel Grundlovöforondri ng slulde berove DagLejerklassen dens Valgret og Valgbarhed; men meget uheldigt vilde jeg rigtignok finde det, om Daglejerne under den nuværende Tingenes Orden vilde bemytte deres Taktstyrke til at besatte de største hvilket nu er muligt, med Folk af deres egen Mitte eller med dem, ve, En Valgt, have holdt folgende Tale: „Kjare Valgere! tre Nigörat: illande i begge Thing, der love tem Guld og gronne S dat stal engang x om Da 3 hvad er ikke det for en Mand j min Stilling!“ ønskter jeg ikke i Nigsdogen. danne Folk <pb n="160" facs="159.jpg"/>kostning; Det er ikke Formerne, der skabe Livet; for Aanden fra 1848 vaagner igjen, vil det danske Folk hverken kunne bare den Frihed, det har, eller den, det forlanger; thi kun paa Fædrelandskjærlighedens, ikke paa Egennyttens eller Standsinteressernes Grund kan der bygges et Tempel for Frihed, Lighed og Broderskab.
+    Hvad vil man nu? Det er allerede ikke længer Junigrundloven, man nøies med at fordre tilbage, man forlanger Stemmeret for alle voxne Mandfolk. Jeg negter ikke, at mange af dem, Valgloven udelukker, kunne vare en hel Deel værdigere end Flertallet af dem, den tager med, og engang under roligere Forhold, hvis vort Fædreland nogensinde op- lever dem, vil et nyt' Gjennemsyn af Grundloven komme af fig selv. Men at reise en Grundlovskamp nn, er uforsvarligt, det er at sette Danmarks Tilværelse paa Spil. Og selv om Vovestykket lob heldigt af, selv om det lykkedes uden Borgerkrig og uden fremmed Indblanding at gjennemfore en Forfatningsforandring, vilde Intet, aldeles Intet vare vundet, saalænge Flertallet ikke ser Andet i Fri heden end en Magtstilling og i Magten ikke Andet end en Lejlighed til at fremme en Klasses Fordeel paa de Andres Be- *) Ta der ester Foredraget blev Afsnit mig en Forklaring af dette Up- trygt, vil jeg ogsaa give den hee: Det er ingenlunde min Mening, at en eventuel Grundlovöforondri ng slulde berove Daglejerklassen dens Valgret og Valgbarhed; men meget uheldigt vilde jeg rigtignok finde det, om Daglejerne under den nuværende Tingenes Orden vilde bemytte deres Taktstyrke til at besatte de største hvilket nu er muligt, med Folk af deres egen Mitte eller med dem, ve, En Valgt, have holdt folgende Tale: „Kjare Valgere! tre Nigörat: illande i begge Thing, der love tem Guld og gronne S dat stal engang x om Da 3 hvad er ikke det for en Mand j min Stilling!“ ønskter jeg ikke i Nigsdogen. danne Folk <pb n="160" facs="159.jpg"/>kostning; Det er ikke Formerne, der skabe Livet; for Aanden fra 1848 vaagner igjen, vil det danske Folk hverken kunne bare den Frihed, det har, eller den, det forlanger; thi kun paa Fædrelandskjærlighedens, ikke paa Egennyttens eller Standsinteressernes Grund kan der bygges et Tempel for Frihed, Lighed og Broderskab.
 
 Pauline Worm.
 </prose>
@@ -2371,6 +2401,7 @@ Pauline Worm.
   <title><num>I.</num>Udmarsch</title>
   <firstline>Hvor sad han rank og stolt til Hest</firstline>
   <source pages="160-161" facsimile-pages="160-161"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2431,6 +2462,7 @@ De vaagned op og sang. —
   <title><num>II.</num>Retræte</title>
   <firstline>Kør sagte, Bonde, kør sagtelig</firstline>
   <source pages="162-164" facsimile-pages="162-164"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2521,6 +2553,7 @@ Visselig ingen stridt. —
   <title>Kasper Storks Indfald</title>
   <subtitle>aktmæssig fremstillet.</subtitle>
   <source pages="165-197" facsimile-pages="165-197"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2540,7 +2573,7 @@ SD ung Mand, der tilhører de dannede Klasser baade ved Fødsel og Opdragelse, o
 
     Bedste Kasper! Kun et Par Linier for efter dit Ønske at holde Dig ä jour med den bevidste Sag! Ieg vil skrifte ganske oprigtigt for Dig. Trods al min Misfornojelse og Harme havde jeg dog en hemmelig Lyst til ikke ganske at slippe den Traad, jeg unen Gang havde faget i Hænderne, Det hjalp ikke, at min For Lyst nok jaa meget sagde mig, hvor ukvindeligt det var af en Dame at svare paa etsaadant Avertissement, thi saa kom min Fan Fantasi strafs og sagde: Bah, bryd Dig bare ikke om det, se hvor nydelig hun er! vag Marke til det stille Blik i hendes blaa Ojne og den guddommelige lille Amorin, der ligger skjult i Smilehullet i hendes Kind! Ja, Du maa ikke blive vred, gode Kasper, men jeg tænkte mig hende paa Ære akkurat faaledes som Du bestriver din lille Fe, der forsoner Dig med Tilværelsen ude i Taarbæk under denne gronne Vinter = hende maa Du strive noget mere om, kjære Ven, Du har jo ikke en Gang sagt mig, hvad hun hedder! Naa, hvorom Al ting er, jeg vaklede, men da jeg fik dit Brev, blev jeg fast be sluttet paa at skrive til hende == til V. S., mener j tage Papiret frem og dyppe Pennen var et Øiebliks Sag, men hvad saa? Det er en egen Sag at skulle strive til en Person, man set ikke kender, isar naar man ikke veed, hvad man skal skrive om. Jeg ødelagde da ogsaa et meget respek tabelt Antal Arf af Brevpapir, inden jeg blev fardig. Forst begyndte jeg „Min smukke Fr, at jeg modtog Deres henrivende Billet ==“ men denne ual. mindelig modbydelige Blanding af Forretnings- og Labans stil overlevede ikte sin Fødsel ret lange. Et Forsog i denne Retning : Det var med sand Henrykkelse, <pb n="172" facs="171.jpg"/>„Det jeg gaar ud fra, at De, ubekendte V. S., har optaget min Annonce ligesaa alvorlig som den er ment =“ var mig for hykkelsk og svarede heller ikke til Hensigten. Omsider blev jeg stagende ved det, jeg her sender Dig i Afskrift. Du vil naturligvis gjore Nar deraf og sporge, om det er mig, der med foldt Blod og roligt Overlag gaar paa psykologiste Opdagelsesrejser og ikke har anden Hensigt end at komme „under Vejr med, hvorvidt Vedkommende har anglet efter et Giftermaal eller ikke. Men jeg duer nu en Gang ikke til Diplomat med mit fordømte Hang til Ærlighed. Altsaa, hvad jeg skrev, det skrev jeg, og jeg afleverede det selv paa Posthuset. Og, kan Du tanke Dig! To Dage efter faar jeg Svar - her er det, men tag vare paa det, thi jeg vil nodig miste det! Hvad skal jeg nu tro. og taufe! Mit Hoved brander og mit Hjarte banker. Jeg har last det hundrede Gange, men endnu er jeg lige klog. Er hun en Engel eller en Djævel, driver hun Spot med mig eller har hun Medfølelse med mig, har jeg forelsket mig i et Fantasibillede eller hvad er det, der er i Vejen med mig? Gamle Ven, kom med din klare Forstand og hjelp mig! Din Paul Breling.
 
-    7. (Til V. S. = poste restante). „Min Froken -- eller Frue, hvem De saa er! De har bevist mig den Ære at indlægge en Billet paa mit Avertissement i „Berl. Tid.“ for den 11te ds. De stri ver, at De aufer mig for en Gentleman og derfor modtager mit Tilbud om en Korrespondance. De har taget feil, og det er kun min simple Pligt at oplyse Dem herom, for at De strax kan trafke Dem tilbage. Da jeg ikte kender Dem og De formodentlig lige saa lidt aner, hvem jeg er, vil min Ube sindighed forhaabentlig ikke kunne have videre Folger. <pb n="173" facs="172.jpg"/>Ieg har skrevet dette ulykkelige Avertissement som ey Folge af en Strid med en Ven, der paastod, at vore Damer med Begjærlighed vilde gribe en saadan Lejlighed til at opleve Noget udenfor det daglige Livs Begivenheder, medens jeg hævdede, at ingen virkelig Dame vilde indlade sig paa Stigt. Jeg har tabt, thi De har svaret mig. De ser, at jeg ikke en Gang tager i Betænkning at vere uartig imod Dem, for at sige Dem Sandheden. Jeg tror dog at skyldte mig selv at tilfoje, at min Annonce ikke indeholder nogen Usandhed. Jeg staar virkelig saa godt som ene i Verden, idet jeg har mistet mine Forældre i min Barndom og bestandig har boet mellem Fremme: jeg ikte har kunnet slutte mig nøiere til. it Viv har jeg tilbragt med Studeringer, og jeg er kun kommen lidt i Berøring med Mennesker, særlig ikke i Selskabslivet, allermindst selvfølgelig med Damer. Og, Froken = eller Frue, jeg er fun 22 Aar gammel. Hvorledes det gaar Mand i en senere Alder, veed jeg itte, men for mig staar Kvinden endnu som et Ideal, som Skjønhedens Aabenbaring paa Zorden, fom det bedste Maal for Mandens Streben. Maaske trakier De paa Smilebaandet ved denne ungdommelige Yttring == efter hvad min Ven siger ere Damerne i vor Tid mere praktisk end romantisk anlagte =- men det faar at vare, jeg har lovet mig selv at vare fuldt oprigtig. Stødte jeg derfor skrev Avertissementet i Underfundighed, nærede jeg alligevel i mit Hjerte det mest levende Ønske om virkelig at trade i Korrespondance med en ung Dame, og stondt jeg maatte haabe at vinde mit Værdemaal og triumfere over min Ven ved itle at modtage noget Svar, tilstaar jeg aabent, at jeg i Grunden bley mere glad ved at faa Deres Billet — og tabe. Nu har jeg stiftet ganske ærligt. At De herefter ikke paa nogen Maade vil indlade Dem i en yderligere Korrespondance med mig, folger af sig selv. Enten De saa har skrevet Deres Billet, fordi De er i en lignende Stilling som <pb n="174" facs="173.jpg"/>jeg og virkelig kunde finde en aandelig Tilfredsstillelse i en saa dan Brevveksling, eller De kun har handlet i Overgivenhed eller hvilken un Deres Hensigt har veret, vil De naturligvis aldrig mere satte Pen til Papiret for at strive til en Mand, der selv har erklæret, at han anser et saadant Skrivdt for ukvin- deligt = om han end i egen Interesse nok kunde onske en saadan Ukvindelighed. Og dog vover jeg at bede Dem om at vare mig =- blot denne ene Gang; jeg skal ikke oftere lede Dem i Fristelse. Jeg beder Dem om at besvare mit Skrifte maal med et lignende. Sig mig ganske oprigtigt, hvorfor De reflekterede paa mit Avertissement! Da vi ikke kende hinanden og efter al menneskelig Beregning heller aldrig ville komme til at kende hinanden, kan De jo gore det uden mindste Fare; Jeg sværger Dem til, at for mig vil Deres Svar verre af storste Betydning. Har De derfor tilgivet mig, hvilket jeg vover at haabe, saa skriv blot nogle faa Linier, poste restante, til den angerfulde Synder P. B.
+    7. (Til V. S. = poste restante). „Min Froken -- eller Frue, hvem De saa er! De har bevist mig den Ære at indlægge en Billet paa mit Avertissement i „Berl. Tid.“ for den 11te ds. De stri ver, at De aufer mig for en Gentleman og derfor modtager mit Tilbud om en Korrespondance. De har taget feil, og det er kun min simple Pligt at oplyse Dem herom, for at De strax kan trafke Dem tilbage. Da jeg ikte kender Dem og De formodentlig lige saa lidt aner, hvem jeg er, vil min Ube sindighed forhaabentlig ikke kunne have videre Folger. <pb n="173" facs="172.jpg"/>Ieg har skrevet dette ulykkelige Avertissement som ey Folge af en Strid med en Ven, der paastod, at vore Damer med Begjærlighed vilde gribe en saadan Lejlighed til at opleve Noget udenfor det daglige Livs Begivenheder, medens jeg hævdede, at ingen virkelig Dame vilde indlade sig paa Stigt. Jeg har tabt, thi De har svaret mig. De ser, at jeg ikke en Gang tager i Betænkning at vere uartig imod Dem, for at sige Dem Sandheden. Jeg tror dog at skyldte mig selv at tilfoje, at min Annonce ikke indeholder nogen Usandhed. Jeg staar virkelig saa godt som ene i Verden, idet jeg har mistet mine Forældre i min Barndom og bestandig har boet mellem Fremme: jeg ikte har kunnet slutte mig nøiere til. it Viv har jeg tilbragt med Studeringer, og jeg er kun kommen lidt i Berøring med Mennesker, særlig ikke i Selskabslivet, allermindst selvfølgelig med Damer. Og, Froken = eller Frue, jeg er fun 22 Aar gammel. Hvorledes det gaar Mand i en senere Alder, veed jeg itte, men for mig staar Kvinden endnu som et Ideal, som Skjønhedens Aabenbaring paa Zorden, fom det bedste Maal for Mandens Streben. Maaske trakier De paa Smilebaandet ved denne ungdommelige Yttring == efter hvad min Ven siger ere Damerne i vor Tid mere praktisk end romantisk anlagte =- men det faar at vare, jeg har lovet mig selv at vare fuldt oprigtig. Stødte jeg derfor skrev Avertissementet i Underfundighed, nærede jeg alligevel i mit Hjerte det mest levende Ønske om virkelig at trade i Korrespondance med en ung Dame, og stondt jeg maatte haabe at vinde mit Værdemaal og triumfere over min Ven ved itle at modtage noget Svar, tilstaar jeg aabent, at jeg i Grunden bley mere glad ved at faa Deres Billet — og tabe. Nu har jeg stiftet ganske ærligt. At De herefter ikke paa nogen Maade vil indlade Dem i en yderligere Korrespondance med mig, folger af sig selv. Enten De saa har skrevet Deres Billet, fordi De er i en lignende Stilling som <pb n="174" facs="173.jpg"/>jeg og virkelig kunde finde en aandelig Tilfredsstillelse i en saa dan Brevveksling, eller De kun har handlet i Overgivenhed eller hvilken un Deres Hensigt har veret, vil De naturligvis aldrig mere satte Pen til Papiret for at strive til en Mand, der selv har erklæret, at han anser et saadant Skrivdt for ukvindeligt = om han end i egen Interesse nok kunde onske en saadan Ukvindelighed. Og dog vover jeg at bede Dem om at vare mig =- blot denne ene Gang; jeg skal ikke oftere lede Dem i Fristelse. Jeg beder Dem om at besvare mit Skrifte maal med et lignende. Sig mig ganske oprigtigt, hvorfor De reflekterede paa mit Avertissement! Da vi ikke kende hinanden og efter al menneskelig Beregning heller aldrig ville komme til at kende hinanden, kan De jo gore det uden mindste Fare; Jeg sværger Dem til, at for mig vil Deres Svar verre af storste Betydning. Har De derfor tilgivet mig, hvilket jeg vover at haabe, saa skriv blot nogle faa Linier, poste restante, til den angerfulde Synder P. B.
 
     8. (Til P. B. = poste' restante). Det forundrer Dem vist, at De faar Svar paa Deres Brev, men var vis paa, at det forundrer mig selv lige saa meget, at jeg skriver det. Baade paa egne og endnu mere paa mit Kons Vegne burde jeg jo fole mig vred og frantet baade over Deres Skriftemaal og over det Sporgsmaal, De selv efter en saadan Tilstaaelse vover at gore mig. Hvorfor jeg indlagde Billet paa Deres Avertissement? Det er jo ganske, som om De trods Deres pane Ord vilde have mig selv til at sige, enten at jeg er en mildest talt letsindig Flane, der har haft Lyst til et lille pikant Eventyr, eller at jeg har giort Spekulationer efter en anstendig Livsforsorgelse. ZItke sandt, det er det, De gerne onskede at vide? == og De vit <pb n="175" facs="174.jpg"/>vist indrømme mig, at en stolt Taushed vilde vare det bedste Svar herpaa. Naar jeg derfor ikke desto mindre har besluttet mig til at give Dem et Svar paa Deres Spørgsmaal, saa vil jeg aabent bekende, at det kommer deraf, at jeg har fattet en god Mening om Dem efter Deres Brev, hvis Indhold og Tone virkelig overraskede mig. Deres ligefremme Tilstaaelse af, hvorledes det var gaaet til med Avertissementet, tiltalte mig straks, og De gay i det Hele saa mange Beviser paa en Naivetet, fom man i vore Dage knap tiltror vore unge Damer, end sige vore unge Herrer, og vel allermindst dem, der skriver mystiske An noneer i Bladene, at jeg har faaet den Ide, at De er et godt Menneske. Deres Forsog paa alligevel at faa en Korrespondance dance i Stand ved at gore mig et bestemt Sporgsmaal forekom mig vel noget mistænkeligt, men da Sagen jo dog maa verre endt hermed, og da Oprigtighed kraver Oprigtighed til Gjengjæld, har jeg efter moden Overvejelse bestemt mig til for anden Gang at gore mig skyldig i den „ukvindelige“ Handling: at skrive til en mig ubekendt Herre. De maa da vide, at det slet ikke var mit eget Indfald med den Billet. Jeg har tværtimod kun varet Redskab for en Anden, og denne Anden er en Herre, hvilket maaske kan bidrage lidt til at have Damerne igen i Deres Omdømme. Han er oven i Købet teologisk Kandidat og som Folge deraf forpligtet til at fe alvorligt [paa Livet. Billetten er skrevet efter hans Diktat, og han har selv afleveret den paa Posthuset. Hvad hans Hensigt har veret kan jeg naturligvis itte sige, men formodenlig har han dog hverken tænkt paa Gifter maal eller paa Eventyr. Efter hans Yttringer lod det ja rere til, at han havde Lyst til at give den ubekjendte Avisstriver „en Lektion“, og det var i Grunden dette, der bragte mig til at hjælpe ham, da jeg nok syntes, at samme Herre kunde have ganske godt af at blive taget lidt ved Nasen. Hau var imidlertid nappe gaaet med Billetten, forend jeg fortrod <pb n="176" facs="175.jpg"/>hvad jeg havde gjort, og blot længtes efter Enden paa Historien; jeg har derfor ogsaa selv hentet Deres Svar, og jeg har hverken viist ham dette eller det Brev, jeg nu skriver paa. Her har De den hele Sandhed. Endnu vil jeg blot sige Dem nogle faa Trostens Ord. Det kan gerne vare, at vi Damer ogsaa lide noget af vor Tids kritiserende Aand og kunne verre lidt tilbøjelige til at gore os lystige over en fukkende Ridder, men vi maatte vare ganske frafaldne fra vor oprindelige Natur, hvis vi ikke satte Pris paa den agtelsesfulde Opmærksomhed, som desto værre nu kun saa faa Mand vise 08. Jeg forstaar herved netop det Modsatte af det tomme Galanteri, vi i Reglen modes med, og. jom i mine Ojne mere ligner en Fornærmelse end noget An det, fordi det kun er et Skalkeskjul for en indbildt Overlegen hed. Naar en Herre besvarer en Bemarkning med en Kom pliment eller afslutter en Samtale med et Buk, et Smil og ei „Damerne have altid Net“, saa forekommer det mig, at han fornærmer 08 dybere, end om han havde afviist os med det mest haanlige Svar, ti et Svar er dog altid et Spar, men dette er kun en Udflugt, hvis eneste Mening er, at vi ikke ere et Svar verd. De horer ikke til denne Klasse, det ser jeg af Deres Brev, og naar De beklager Dem over, at Forholdene ikke have fort dem sammen med Damer, saa beklager jeg til Gjengjæld, at Damerne ikke have leert Dem at kende. skulde det imidlertid foje sig saa =- og hvorfor skulde det ikke ske = at De og Verden komme i nærmere Berøring med hinanden, jaa vil jeg give Dem et godt Raad, De stal hverken betragte Damerne som et Slags ophøiede Veesener, som De knap tor nærme Dem, eller som Born, der skulle afspises med sode Taleaader og tomt Pjat, Betragt dem som Mennesker, tal tit dem som til Mennesker, og De vil finde Mennesker! Balg den rette Mellemvej mellem uklædelig Undselighed og fornærmende <pb n="177" facs="176.jpg"/>Overlegenhed! Zeg lykønsker Dem paa Forhaand til de gode Resultater, De vil opnaa. Deres forb. V. S.
 
@@ -2560,7 +2593,7 @@ SD ung Mand, der tilhører de dannede Klasser baade ved Fødsel og Opdragelse, o
 
     Kjæreste Tante! Uagtet der nu Gud ske Lov ikke er længere til din Hjemkomst, end at jeg snart kan telle Timerne dertil, maa jeg dog fende Dig et Par Ord for at betro Dig, at jeg har gjort en stor Opdagelse. Hvem tror Du Manden med Avertissementet - nej, jeg maa fortelle Dig det Hele i Sammenhang!
 
-    Dagen efter at vi, som jeg skrev Dig til, havde gjort Bekjendtskab med Student Breling, kom Hr. Stork ned til os. Han var yderst konversabel og sagde mig en hel Del smukke Ting, men jeg har aldrig syntes mindre om ham end den Aften; hans Ironi over Verden og Menneskene, som tidt har moret mig, - forekom mig skærende og uretfærdig, hans over- legne Tone stodte mig. Moder udspurgte ham naturligvis om Hr. Breling, men ere de To Venner, saa maa der virkelig findes et underligt Slags Venskab mellem Mandfolk, thi skont Stork ikke egentlig sagde noget Ondt om sin Ven, lagde han dog tydelig nok for Dagen, at han i Grunden betragtede ham som et temmelig ubegavet og karakterløst, kortfattet som et meget ubetydeligt Menneske. Ja, jeg kendte ham jo saa lidt, at jeg ingen Mening kunde have derom, men han havde ikke gjort det Indtryk paa mig, og det sagde jeg Hr. Stork. „Damerne ere i Reglen meget overbærende", fik jeg til Svar, „med unge Mennesker med krøllet Haar og melankolske Øine, og disse Egenskaber horer jo ogsaa noget nar til de vigtigste i Livet“.
+    Dagen efter at vi, som jeg skrev Dig til, havde gjort Bekjendtskab med Student Breling, kom Hr. Stork ned til os. Han var yderst konversabel og sagde mig en hel Del smukke Ting, men jeg har aldrig syntes mindre om ham end den Aften; hans Ironi over Verden og Menneskene, som tidt har moret mig, - forekom mig skærende og uretfærdig, hans overlegne Tone stodte mig. Moder udspurgte ham naturligvis om Hr. Breling, men ere de To Venner, saa maa der virkelig findes et underligt Slags Venskab mellem Mandfolk, thi skont Stork ikke egentlig sagde noget Ondt om sin Ven, lagde han dog tydelig nok for Dagen, at han i Grunden betragtede ham som et temmelig ubegavet og karakterløst, kortfattet som et meget ubetydeligt Menneske. Ja, jeg kendte ham jo saa lidt, at jeg ingen Mening kunde have derom, men han havde ikke gjort det Indtryk paa mig, og det sagde jeg Hr. Stork. „Damerne ere i Reglen meget overbærende", fik jeg til Svar, „med unge Mennesker med krøllet Haar og melankolske Øine, og disse Egenskaber horer jo ogsaa noget nar til de vigtigste i Livet“.
 
     Jeg tav stille, men jeg tænkte rigtignok ved mig selv, at selv om det ikke var saa overordenlig vigtigt, saa vilde jeg dog i Hr. Storks Sted foretrække at have det Slags Haar og Øie fremfor hans stride Paryk og smaa stikkende Oine, som Brillerue ikke kunne skjule. <pb n="186" facs="185.jpg"/>Da jeg Dagen efter var oppe paa Anstalten, saa jeg Hr. Han hilste mig ærbødigt, men talte naturligvis ikke til mig. Naste Dag modte jeg ham paa Vejen op til Skovkapellet, samme Scene, Jeg tænkte, han vilde hen til Hr. Stork, og kunde ikke lade vare at beklage ham i mit Hjarte, at han holdt saa meget af denne Ven, som i Grunden saa ned paa ham. Men da jeg var naaet til Enden af Vejen og uvilkaarlig vendte mig om, saa jeg, at han bøiede til Venstre og altsaa ikke gik ned til Etatsraadindens, hvilket rigtignok forundrede mig noget. Det var imidlertid tydeligt, at han holdt meget af Taarbæk, thi et Par Dage efter stodte jeg igjen paa ham, ligesom jeg kom ud af vor Havelaage. Han stod paa den anden Side af Vejen og saa udover Sundet, men den Raslen, Laagen gjorde, da jeg aabnede den, rev ham ud af hans Betragtninger, han vendte sig om og stod Ansigt til Ansigt med mig. Jeg veed ikke hvorfor, men jeg foer uvilkaarligt sammen og maa vist have taget mig høist latterlig ud. Heldigvis lagde han aabenbart ikke Marke dertil, han saa markeligt nok lige saa forvirret ud og stod og mumlede Noget om et heldigt Mode og det dejlige Vejr og den smukke UÜdsigt og saadant Noget. Det er dog lojerligt, at en Herre fan vare saa forlegen og ubehjælpsom, Imidlertid kom Samtalen dog i Gang, uden at jeg egenlig veed hvorledes. Han fortalte mig om sin sorgelige Barndom, hvorledes han i sin spade Alder havde mistet bagge sine Foraldre og var bleven opdraget af en Slægtning, en sar“ gammel Pebersvend, der næsten levede et Eremitliv og isar afskyede Kvindekjønnet, saa at han ikke taalte noget Fruentimmer indenfor sine Dore og omhyggelig vogtede sin Myndling for at komme i Berøring med disse farlige Væsener. „De finder mig vistnok meget kejtet, Froken,“ yttrede han, og da jeg gjorde en høflig afvergende Bevægelse, tilføiede han hurtig: „Zo, jeg veed kun altfor godt, at det er Tilfaldet, men De maa bare over med mig, Fejlen ligger i min Opdragelse. Zeg er virkelig langt fra at <pb n="187" facs="186.jpg"/>dele min salig Plejefaders Anskuelse i den Retning, tværtimod er jeg maaske for tilbojelig til at se Kvinden i et ideelt Lys i Stedet for at betragte hende blot som et Menneske og tale til hende som til et Menneske, men det er nu en Gang ikke anderledes med mig". Kare Tante Dora! Det var jo næsten mine egne Ord i det Svar, jeg skrev til den ubekendte Avisfrier! I samme Øieblik slog det mig, hvormeget Hr. Brelings Ydre og Basen svarede til det Billede, jeg havde dannet mig af den anonyme P. B. =- P. B., endogsaa Bogstavet passede. „Hvad hedder De til Fornavn, Hr. Breling?“ spurgte jeg hurtigt. „Paul, min Frøken", svarede han i en meget forbavset Tone P. B., Paul Breling. Ganske rigtigt, det var selve min ubekendte Korrespondent, jeg havde for mig! Zeg blev saa forvirret over denne mærkelige Opdagelse, at jeg er starkt bange for, at jeg gav ham god Anledning til at holde sig op over mig. Jeg folte, at Blodet steg mig til Hovedet, og jeg svarede usammenhængende paa hans Sporgsmaal, og tilsidst vidste jeg ingen anden Udvej end at trække mig tilbage under et eller andet, jeg husker ikke engang mere hvilket, intetsigende Paaskud, uden at bede ham trade indenfor, hvad dog den simple Hof lighed bod. Zeg mindes godt det forundrede Udtryk i haus rare Ansigt, da jeg sagde ham Farvel, og han hilste mig tit Afsked. Men om det havde geeldt mit Liv, havde jeg ikke kunnet bede ham om at folge med, jeg trængte altfor meget tit at famle mine Tanker. Io mere jeg tænker over Sagen, desto tydeligere bliver det mig, at det virkelig er ham. husker Du, :d vii at Hr. Stork sagde, at han med temmelig stor Sitt hvem Avisfrieren var, og Hr. Breling er jo en af hans Venner eller Bekendte! Og tank, om han nu opdagede, at det var mig, der havde handlet saa ukvindeligt = som han meget rigtigt har betegnet det = at reflektere paa hans Tilbud! <pb n="188" facs="187.jpg"/>Jeg turde aldrig vise mig for ham mere. Og hvor let kan det ikke blive opdaget, Hr. Stork behover jo blot at lade et Ord falde, der kan lede hans Mistanke i den Retning. Det vilde virkelig giore mig ondt, da jeg synes saa godt om ham. Ja mu maa Du bare ikke tro, lille Tante, at jeg er forelsket i Hr. Breling, det er jeg slet ikke, og det kunde desuden ikke nytte mig Noget, da han efter Hr. Storks Sigende er „halvvejs forlovet“ med en ung Dame i Jylland. Men det vilde alligevel verre trist, at et Menneske, som jeg satter Pris paa, skulde komme til at se mig i et saa uheldigt Lys. Gud ske Lov, at Du kommer hjem, sode Tante, og kan hjelpe mig til at finde Rede i alt dette! Ieg har ikke set Hr. Breling siden, og nu er der gaaet over otte Dage. Din Niece og Veninde Sara.
 
@@ -2570,9 +2603,7 @@ SD ung Mand, der tilhører de dannede Klasser baade ved Fødsel og Opdragelse, o
 
     14. (Berlingske Tidende for d. 24. Juni 1873, 2. Spalte, nederst). (Medlidenhed Nr. 101). Hvis den Herre, der midt i forrige Maaned i Anledning af et af ham i dette Blad indrykket Avertissement modtog en Billet fra en Dame med ovenstaaende Udskrift og undertegnet A. B. C., vil galde for en Gentleman, opgiver han sit Navn og Bopæl i et Brev, der bedes afleveret paa det i Billetten betegnede Sted, eller bestemmer i det Mindste, hvor man kan træffe ham eller skrive ham til.
 
-<pb n="190" facs="189.jpg"/>   
-
-    15. (Til Hr. Student P. Breling, Skindergade 22, 3. Sal). Den 2. Juli 1873.
+<pb n="190" facs="189.jpg"/>    15. (Til Hr. Student P. Breling, Skindergade 22, 3. Sal). Den 2. Juli 1873.
 
     Min Herre! De maa tillade mig at finde Deres Opførsel mildest talt mærkelig, Naar De er faa dristig at avertere efter en Dame, der vil korrespondere med Dem, og der virkelig findes en Dame, fom nedlader sig til at gaa ind herpaa, saa skylder De hende i det Mindste saa megen Høflighed at sende et Par Ord til Svar. Det har De ikke anset for nødvendigt, og skont hun derefter henvender sig til Dem og Deres Ære som Gentleman, tier De dog bomstille. Men hun er ikke af dem, der lade fig Sligt byde, og da hun, som De ser, er fuldkommen bekendt med Deres Navn og Bopæl, saa forkynder hun Dem herved = og hun haaber, at De for Deres egen Skyld agter vel herpaa =- at hun vil vare at træffe i Morgen Formiddag Al. 1 i Taarbæk, det 5te Sted paa venstre Haand efter Opgangen til Skranten, hvor Bogstaverne A B C. strafs ville skaffe Dem Adgang 16. Uddrag af Kasper Storks Dagbog). =
 
@@ -2603,6 +2634,7 @@ K. V.
   <subtitle>af en utrykt Fortælling.</subtitle>
   <firstline>Hil dig, klare Vinterdag</firstline>
   <source pages="198-200" facsimile-pages="198-200"/>
+  <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
