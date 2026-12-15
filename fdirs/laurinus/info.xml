@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="laurinus" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Laurentius Laurentii</firstname>
+    <lastname>Laurinus</lastname>
+  </name>
+  <!-- Datoer og steder efter Svenska män och kvinnor IV, s. 494, https://runeberg.org/smok/4/0542.html. Dødsstedet er her angivet som sandsynligt. Afvigende år og datoer er anført på https://sv.wikipedia.org/wiki/Laurentius_Laurinus. -->
+  <period>
+    <born>
+      <date>1577</date>
+      <place>Söderköping</place>
+    </born>
+    <dead>
+      <date>1656-11-22</date>
+      <place>Häradshammar</place>
+    </dead>
+  </period>
+  <!-- Den svenske stormagtstids salmedigtning. Om »I Himmelen« fra 1622, se Den gamla psalmboken, https://litteraturbanken.se/txt/lb8374747/lb8374747.pdf#page=366 -->
+  <literary-periods>se-stormagtstid</literary-periods>
+  <identifiers>
+    <wikidata>Q5940702</wikidata>
+    <viaf>275531374</viaf>
+    <gnd>122191919</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-15">
+    <checked-source id="salmonsen2">https://runeberg.org/salmonsen/2/15/ har ingen biografi om salmedigteren under Laurin eller Laurinus.</checked-source>
+    <checked-source id="salmonsen-supplement">Opslaget om Laurin gælder K. G. J. Laurin, https://runeberg.org/salmonsen/2/26/0676.html.</checked-source>
+    <note>Svensk præst i Häradshammar. Ingen kendt dansk tilknytning til brug for DBL eller de danske forfatterleksika. Ingen tilgængelig artikel fundet ved søgning efter navnet i Den nye Salmonsen.</note>
+  </biography-status>
+</person>
