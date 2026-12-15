@@ -39,7 +39,7 @@ at vise hele årgangens rækkefølge.
 | 316 | 21.10.1883 | 25–36 | Paa Hjemvejen fra Skole (25)<br>Spahiens Ur (26–28) |
 | 317 | 28.10.1883 | 37–48 | De to første Afsnit af Karl Gjellerups nye Novelle »G-Dur« (38–40)<br>Kilde-Rim (38)<br>Herremandsbruden (45–46) |
 | 318 | 04.11.1883 | 49–60 | En Fiskerrede (50–56) |
-| 319 | 11.11.1883 | 61–72 | En Dag paa Fanø (66–69) |
+| 319 | 11.11.1883 | 61–72 | Ein feste Burg ist unser Gott (61)<br>En Dag paa Fanø (66–69) |
 | 320 | 18.11.1883 | 73–84 | Vårt land (73)<br>Lille Karl (74–78)<br>Jubilarerne drikke for Ungdommen (81) |
 | 321 | 25.11.1883 | 85–96 | Fra Helsingørs gamle Færgelav (86–87)<br>Jeg vilde saa gjærne vide! (86)<br>Morgen- og Aftensange (86)<br>Gode Engle (86)<br>Lille Wjæra (88–92) |
 | 322 | 02.12.1883 | 97–108 | Frokost paa en Studs (99–101)<br>Til Frøken Frederike Balle (99)<br>Hexepræsten, 1 (101–106) |
