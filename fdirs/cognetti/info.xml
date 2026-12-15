@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="cognetti" country="it" lang="it" type="poet">
+  <name>
+    <firstname>Leonardo Maria</firstname>
+    <lastname>Cognetti</lastname>
+  </name>
+  <!-- Navn og førstelinje: https://catalogue.bnf.fr/ark:/12148/cb13920433m -->
+  <!-- Årstal efter https://imslp.org/wiki/Category:Cognetti,_Leonardo_M. Der er ikke fundet primærkilder til livsdatoerne. -->
+  <period>
+    <born>
+      <date>1848</date>
+    </born>
+    <dead>
+      <date>1906</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Ingen sikker periodetilknytning dokumenteret i de undersøgte kilder til sangteksterne."/>
+  <biography-status status="not-found" checked-on="2026-12-15">
+    <checked-source id="salmonsen2">Bind V har et opslag om økonomen Salvatore Cognetti de Martiis, men intet om Leonardo Maria Cognetti.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Cognetti eller Corgnetti i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen går fra cognac til Cohen på https://runeberg.org/salmonsen/4/0307.html.</checked-source>
+    <note>Ingen biografi fundet om den italienske sangtekstforfatter. De danske biografiske leksika og forfatterleksika dækker ikke hans forfatterskab.</note>
+  </biography-status>
+</person>
