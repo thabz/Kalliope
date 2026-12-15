@@ -1,20 +1,3565 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1906-1909-07" author="drachmann" status="incomplete" type="poetry" parent="1906-1909">
+<kalliopework id="1906-1909-07" author="drachmann" status="complete" type="poetry" parent="1906-1909">
 <workhead>
   <title>Samlede poetiske Skrifter</title>
   <subtitle>Syvende Bind</subtitle>
   <toctitle><num>Bind 7.</num>Samlede poetiske Skrifter</toctitle>
   <linktitle>Samlede poetiske Skrifter, bind 7</linktitle>
   <breadcrumbtitle>Bind 7</breadcrumbtitle>
-  <year>1906-1909</year>
-  <source href="https://www.kb.dk/e-mat/dod/130023571057-color.pdf" facsimile="130023571057-color" facsimile-pages-num="388">
+  <year>1908</year>
+  <pictures>
+    <picture type="titlepage" src="1906-1909-07-p1.jpg">
+      <transcription>Holger Drachmann / Samlede poetiske / Skrifter // Folkeudgave // Syvende Bind // Kjøbenhavn og Kristiania / Gyldendalske Boghandel / Nordisk Forlag / Forlagets Bogtrykkeri / 1908</transcription>
+    </picture>
+    <picture type="frontpage" src="1906-1909-07-p2.jpg">
+      Grafisk omslag til 7. hæfte med portræt af Holger Drachmann, signeret »STRUCKMANN«.
+      <!-- Kilde: https://www.kb.dk/e-mat/dod/130023571057-color.pdf, PDF-side 4. Trykt omslag med fotografisk portræt og ornamentik. Signaturen »STRUCKMANN« står langs portrætovalens højre kant; fuld kunstneridentitet og fotograf er ikke sikkert identificeret. Intet sikkert STRUCKMANN-match i poets.jsonl.gz, derfor direkte registrering. -->
+      <!-- Bladet er udateret og indbundet i bindet med titelblad 1908. Fysiske mål og særskilt originalteknik er ikke dokumenteret. KB's digitaliseringsnotice angiver almindelige vilkår for ophavsretligt frie værker; ingen særskilt fotograflicens er angivet. Kun scannerkanter er beskåret; facsimilet er uændret. -->
+      <!-- metadata checked: 2026-12-06 -->
+    </picture>
+  </pictures>
+  <source href="https://www.kb.dk/e-mat/dod/130023571057-color.pdf" facsimile="130023571057-color" facsimile-pages-num="385">
     <author id="drachmann">Holger Drachmann</author>
     <title>Samlede poetiske Skrifter</title>
     <edition>Folkeudgave</edition>
     <volume>7</volume>
     <publisher>Gyldendalske Boghandel, Nordisk Forlag</publisher>
+    <printer>Forlagets Bogtrykkeri</printer>
     <place>Kjøbenhavn og Kristiania</place>
-    <year>1906-1909</year>
+    <year>1908</year>
   </source>
+  <errata status="none"/>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.1-sol" datetime="2026-12-06T22:40:28.557477+00:00"/>
+  </proofreadings>
 </workhead>
+<workbody>
+
+<section id="drachmann20261206100">
+<head>
+  <title>Lykken i Arenzano</title>
+  <subtitle>Skuespil i en Akt</subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206249" skip-index="true">
+<head>
+  <firstline>Opført første Gang paa det kgl. Teater den 8. Oktober 1884</firstline>
+  <dates>
+    <performed>1884-10-08</performed>
+  </dates>
+  <source facsimile-pages="11"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<center><small><i>Opført første Gang paa det kgl. Teater den 8. Oktober 1884.</i></small></center>
+</prose>
+</body>
+</text>
+
+<text id="drachmann20261206250" skip-index="true">
+<head>
+  <linktitle>Personerne</linktitle>
+  <source facsimile-pages="12"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<front>
+<castList rend="smallcaps">
+<castItem><role>Fru Elisabeth Palmer</role></castItem>
+<castItem><role>Hilma Palmer</role></castItem>
+<castItem><role>Arnfelt</role></castItem>
+<castItem><role>Inger</role>, <roleDesc>i Fru Palmers Tjeneste</roleDesc></castItem>
+</castList>
+<set rend="center">
+<p>Handlingen foregaar i den lille By Arenzano,<br/>ved Rivieraen i Nærheden af Genua.</p>
+</set>
+</front>
+</text>
+
+</content>
+</section>
+
+<text id="drachmann20261206200">
+<head>
+  <title>Kantate</title>
+  <subtitle>
+    <line>til</line>
+    <line>Holbergfesten 3. Decbr. 1884</line>
+  </subtitle>
+  <firstline>Det var hin fjerne, mørke Tid</firstline>
+  <dates>
+    <event>1884-12-03</event>
+  </dates>
+  <source pages="44-48" facsimile-pages="49-53"/>
+  <keywords>holberg</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><i>Kor.</i></center></nonum>
+Det var hin fjerne, mørke Tid,
+Da Norden laa i Genbyrds Strid
+Og ødsled Marv og Blod og Guld
+I lange, bitre Krige.
+
+Da var dog Danmark-Norges Muld
+Af Kræfters Kim endnu saa fuld,
+At mellem Ymper, Revl og Krat,
+Som Vartegn mod en Uvejrsnat,
+To mandevoksne Stammer
+Skød op i samme Rige.
+
+To Kæmper det var, to Helte det blev;
+Den ene greb Sværdet og ridsed og skrev
+Sit Mærke paa Vikingeskjoldet:
+Om Søhelten synger den svageste Vind,
+Hvor Dannebrogs Flagdugen ud og ind
+Af Nordsøens Brise bli’r foldet.
+
+Men <i>over</i> hint Mærke, med dybere Klang,
+Imellem de Folk, som var fælles en Gang
+Og endnu har Fælles-Maal inde,
+Der toner en Saga, der klinger et Navn —
+Og Danmark kan aabne den Kæmpe sin Favn
+Som Mester paa Digtningens Tinde.
+
+<nonum><center><i>Recitation.</i></center></nonum>
+<nonum><center>(Første Karakterskuespiller.)</center></nonum>
+<pb n="45" facs="049.jpg"/>Tungt træder Danmarks Genius sin Gang,
+Bag Kaaben kendes Sørgeflorets Flige.
+Lyt, Landsmand! I vil høre Vaadesang
+Med Klager fra et kløvet Fortidsrige.
+Men Folket, som i Mørkets Tid blev prøvet,
+Som stred og led og bøjed sig bedrøvet,
+<i>Det</i> fik i Arv en naadig Guddoms Skænk:
+Var Slaget tabt, var Len og Land os røvet,
+Med <i>godt Humør</i> vi rysted af os Støvet —
+Og fik saa Vunden lægt langs Ovnens Bænk.
+Den største Lægemester for en Slægt,
+Der mangler Pathos ej, men vel den hule,
+Der har en Sømands Sind elastisk-kækt,
+Der ler, saa snart som Frembørs Vinde kule —
+Den største Læge blandt de Lærdes Skarer,
+Som Danmarks Kyst med Snillets Skib befarer
+Og spreder Aand og Vid fra Havn til Havn.
+<i>Han</i> kom med Raad mod Mørketidens Marer,
+Med Kunst, hvis Kraft den Dag i Dag vedvarer —
+Og <i>Ludvig Holberg</i> er den Læges Navn!
+
+<nonum><center><i>Kor og Solo.</i></center></nonum>
+Han rummed sin Samtids og Fremtidens Viden,
+Han havde Recepter for Dagen, for Tiden;
+Den Slægt, som med Offer til Overtro skatted,
+Han indgav en Dosis saa kryddersød-stærk
+Og leded mod Helse sit Lægedoms-Værk.
+Han følte den syge paa Pulsen med Lempe,
+Han vidste, Patientens <i>Natur</i> var sund:
+Hin Sygdom vist lod sig med Latter bekæmpe —
+Da spilled et Smil om den kyndiges Mund,
+Og rask fra sin Scene han Forhænget trak
+og sagde: Stat op, tag din Seng og gak!
+
+<nonum><center><i>Recitation.</i></center></nonum>
+
+<nonum><center>(Den ældre Holberg-Fremstiller.)</center></nonum>
+Han tog sit Stof, hvor Tiden i Favnfuld ham det bød,
+Hans Lærer var Naturen, han øste af dens Skød;
+Paa Smerter ej han tæred, til selv han blev fortært —
+Han havde ej i nogen „moderne“ Skole lært.
+
+Det laa der alt og vented — det vented kun paa <i>ham</i>.
+Til Uld-Haar og Parykker i Haand han havde Kam;
+Ej, hvor de skreg og skældte, men mange flere lo —
+En saadan Stads-Satyricus frisere kan, min Tro!
+
+Han drog dem frem paa <i>Scenen</i>. Man tabte fast sit Vejr:
+En akademisk Lærer, skønt ekstraordinær,
+Det var jo dog at haane det hele lærde Lav!
+Men Kongen holdt af Latter — og Alma mater tav.
+
+<pb n="46" facs="050.jpg"/>Hvor lyste da for Lampen hans muntre Billedbog!
+Hvor lød det ud til Folket, hans djærve danske Sprog!
+Og mens hvert Ord de slugte — han tegned med et Smil
+Tilhørerne paa Bladet, i halv og hel Profil.
+
+Det mored dem at finde, som fra den alfar Vej,
+Af Nabo og af Genbo saa ligt et Kontrafej.
+At man sig selv i Rækken blandt Slægt og Venner saa’,
+At paa <i>En selv</i> det passed — det faldt jo ingen paa!
+
+Men følte man sig truffen: nuvel, man rømmed sig;
+Og var man meget saarbar, kan hænd’s man ømmed sig;
+Om en og anden Taabe tog Sagen mindre let,
+Hvad siger sligt? De kloge gav „Fader Holberg“ Ret.
+
+Han brugte jo dog Svøben med Lune kun og Vid,
+Han vilde Daarskab revse — men ej af Nag og Nid;
+Dog lunt sin Pil han prøved og strammed Buens Snor,
+Men lytted til Olympens udødelige Kor.
+
+Satiren var hans Vaaben — men Gratien holdt hans Skjold,
+Som Kunstner var han Læge — men ingen skeptisk-kold,
+Hans Øje var en Nordmands — dybt saa’ han og bestemt,
+Men om hans Læber pusled’ de danske Nissers Skæmt.
+
+I ham en Tid sig spejled, han mestrede dens Aand,
+Han skrev sit Folks Historie med myndig Digterhaand:
+Og har ej „Elskov“ gæstet den ensomt-stille Mand,
+I <i>Kærlighed</i> han leved til Folk og Sprog og Land!
+
+Saaledes for os gamle vor store Mester staar,
+Han hører til de „Støtter“, der trodser Støvets Aar;
+<i>Han</i> staar, om saa hans Støtte paa Pladsen sank i Grus,
+Om saa man vendte Mølle med Holbergs gamle „Hus“.
+
+— Det gærer dybt i Slægten; om Gæringen er sund,
+Det skal vor Ungdom vise, med Haand saa vel som Mund.
+Lad Kunstens Former skifte, som evig det er sket: —
+Af Kunsten kræves evigt for <i>Storhed</i> Pietet!
+
+<nonum><center><i>Kor.</i></center></nonum>
+Lad os ej tænke ham gammel og lille —
+Stor var han, stor ved sit mægtige Snille;
+Byrden, han løfted, var centnertung —
+Men Kæmpen, som bar den, var evig ung.
+Støv har sig lagt over Bind af hans Værker —
+Mindst i hans <i>Digtning</i> man Alderen mærker:
+Yngest og kraftigst hans Genius naar
+Videst, hvor friest med Vingen den slaar.
+
+<nonum><center><i>Recitation.</i></center></nonum>
+
+<nonum><center>(Den yngre Holberg-Fremstiller.)</center></nonum>
+Vi nærmer os til Dig med Hatten i Haand!
+Vor Ungdom — som stundom et Fejlsyn har set ’en —
+<pb n="47" facs="051.jpg"/>Fik Skyld for Restancer i Aands-Pieteten:
+Vist ikke! <i>saa</i> slem er ej Ungdommens Aand!
+Den løsner, kan hændes, et strammende Baand,
+Kan hændes den sprænger en tyngende Lænke —
+Men <i>Du</i> har jo selv givet Ungdommen Ret,
+Og for Dig vil den Fanerne sænke.
+De gamle bør hævde Dig Storhedens Stemme,
+Bør hædre Dit Hus som en indviet Plet,
+Hvor Alvor og Visdom har hjemme;
+De gamle har Ret til at give os Raad:
+Men at Du var <i>ung</i>, ja saa lystig og kaad —
+Det bør dog ej Ungdommen glemme!
+
+Nej, <i>lystige</i> Du, med dit <i>lysende</i> Smil,
+Hvori der en Verden af Skælmsstykker gemmes —
+Endnu har vort Folk Fastelavn og April,
+Hvori Regler og Regnekunst glemmes.
+Endnu vi som Børn ved din Spøg os fornøjer,
+Vi sér Dig som en af de gladeste glade:
+<i>Du</i> hitted’ paa alle de „Julestu’-Løjer“
+Og mored Dig paa „Maskerade“;
+Du fandt paa hin „Bømand“ med Horn og med Hale,
+Paa „Abracadabra“ — for ikke at tale
+Om Kongen i Djærvhedens dristigste Riger,
+„Ulysses“ — som ikke tør spilles for Piger.
+
+Men maa vi endog stikke Fingren i Jord
+Og lugte os til, hvad vor Tidsaand kan taale,
+Vi bør dog vel ikke <i>for</i> knapt os tilmaale
+De Krummer, der tilfalder os fra dit Bord.
+Nej, gentage bør i et tætsluttet Kor
+Vor Ungdom saa tidt, til den Tidsaanden fylder,
+At Latterens Fader vor Helsen vi skylder:
+Men just dér hvor Holberg al „Hensigt“ lod falde,
+Hvor <i>kun</i> han paa Latteren syntes at kalde,
+Dér blev han den Læge mod snigende Onder
+Saa sandt som hans Kunst selv i Sundheden bunder —
+Og dér, hvor hans Musa gik gladest omkring
+Og nævned, selv kysk, de naturligste Ting:
+Der findes Komediens ur-gamle Kraft,
+Der rinder af Stammen den nærende Saft,
+Som lydig skal staa under Gæringens Bud —
+Men aldrig bør tyndes til Sukkervand ud!
+
+<nonum><center><i>Kor og Solo.</i></center></nonum>
+
+<nonum><center><i>Kor.</i></center></nonum>
+Gammel eller ung;
+Alle staar i Gæld!
+Alle har vi drukket af dit sprudlende Væld.
+Er end Tiden tung:
+Lettet i vort Sind,
+Vier vi din Festdag med din Musas Trolddom ind.
+<pb n="48" facs="052.jpg"/><nonum><center><i>Solo.</i></center></nonum>
+Folket klædt til Fest:
+<i>Folket</i> er din Gæst!
+Ikke delt vilkaarligt efter Livskald og Læst;
+Her er Enhed vundet,
+Her er Løsnet fundet,
+Her er atter Samlingsdag for Land og By oprundet.
+
+<nonum><center><i>Kor.</i></center></nonum>
+Høje, store Magter,
+Hvordan end I nævnes:
+Se herned paa Templets Grund, hvortil der folkestævnes,
+Landes Skæbner veksler,
+Kunstens Storhed ej:
+Holberg viser end for Landets Livskraft Haabets Vej!
+</poetry>
+</body>
+</text>
+
+<section id="drachmann20261206101">
+<head>
+  <title>Fjældsange og Æventyr</title>
+  <subtitle>(Foraar 1885)</subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206201">
+<head>
+  <title>Til Jens</title>
+  <subtitle>(Paa hans fireaarige Fødselsdag, 1. Juni 1884, Tarvis i Kärntneralperne.)</subtitle>
+  <firstline>Og skulde jeg i denne Stund</firstline>
+  <dates>
+    <event>1884-06-01</event>
+  </dates>
+  <source pages="49-50" facsimile-pages="56-57"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Og skulde jeg i denne Stund
+Bekende her med Haand og Mund,
+Hvad der paa hele Jordens Rund
+  Mig ligger mest paa Hjerte,
+Da blev det <i>Dig</i>, min egen Dreng,
+Der, lys og fin som Blomst i Eng,
+Slog Øjet op i Moders Seng,
+  Hvor Du blev født med Smerte.
+
+Fra samme Stund hver Dag, der gaar,
+Du som en Gaade for mig staar
+Med denne Glans om Kind og Haar
+  Og Øjets Smil, det stille:
+Mon ej der er Smaaalfer til,
+Som griber ind i Livets Spil,
+Fra hvem man ej, om og man vil,
+  Sin Banes Løb kan skille?
+
+Jeg <i>véd</i>, hvad man i Reglen véd
+Om slige Sandsagns Trolighed;
+<i>Du</i> kan ej give mig Besked,
+  Men det er og det samme!
+Hvad jeg vil <i>tro</i>, det tror jeg her:
+At der fra Dig udgaar et Skær,
+Hvori jeg færdes fjern og nær
+  Som i en mystisk Flamme.
+
+Knap var Du født, før paa en Studs
+Jeg grant fornam, mit lille Puds,
+At saadan <i><span lang="la">sanctus spiritus</span></i>
+  Omkring mit Hjerte spøged;
+<pb n="50" facs="056.jpg"/>En indre Magt betog min Sjæl
+Og gænned bort saa mangen fæl
+Forvorpen Orm, som om min Hæl
+  I ringet Kreds sig krøged.
+
+Og saared Ormens Brod min Fod,
+Da fik ved <i>Dig</i> jeg Magt og Mod
+Til — først at gøre bitter Bod
+  Og saa mit Saar at rense:
+<i>Du</i> hopped selv med glade Spring
+Frit som et lidet Føl omkring,
+<i>Jeg</i> gav min Ganger Bidslets Ring,
+  Min Lidenskab sin Trense.
+
+Vidunderbarn — det er Du ej;
+En Markblomst er Du ved en Vej,
+Hvor Tidens Dampvogn med Staahej
+  Forbi som Lynet farer;
+Om Du skal spares eller ej,
+Det véd ej Du, saa lidt som jeg,
+Men o min Blomst, jeg elsker Dig,
+  Saa længe Blomster varer!
+
+Og har jeg ej dit lyse Smil,
+Fordi vor Tid med rastløs Il
+Og altfor negativ hvert Hvil
+  Fra sine Sønner jager:
+Jeg vidner dog med Kindens Blus,
+At Hjertedybets stille Plus
+Fra Dig, min <i><span lang="la">sanctus spiritus</span></i>,
+  Min Søn, i Arv jeg tager!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206202">
+<head>
+  <title>Alene!</title>
+  <firstline>Dumpt lyder Braget gennem Skovens Hvælv —</firstline>
+  <source pages="50-51" facsimile-pages="57-58"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Dumpt lyder Braget gennem Skovens Hvælv —
+    Hvad er det? styrter Bjerget sammen!
+O Herre, messed Du for Altret selv
+    Og sang en Menighed Dig Amen!
+En Menighed af Al-Naturens Andagtsstemmer?
+    En Isnen risler over mine Lemmer,
+    Mit Hjerte bøjer sig, mit Knæ mod Jorden slaar —
+Ve mig! en Storm igennem Skoven gaar,
+<pb n="51" facs="057.jpg"/>Den største Gran med sammenslagne Grene
+    Brudt som et Straa langs Jorden ligger;
+Nys var jeg Skovens Drot, nu er jeg Tigger,
+Et kølsprængt Vrag ved Flodens vilde Bred:
+    O rædselsfulde, skønne Ensomhed — Alene!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206203">
+<head>
+  <title>Jeg er kommen fra et Underland</title>
+  <firstline>Jeg er kommen fra et Underland —</firstline>
+  <source pages="51-52" facsimile-pages="58-59"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg er kommen fra et Underland —
+Ak, med Savn jeg ser mig alt tilbage
+Dér, hvor Bjergets Top i stille Brand
+Gløder op mod lutter Solskinsdage;
+Solen sank og Bjergets Glød blev slukt,
+Men den store, klare Maane sejled
+Ud paa Himmelhavets aabne Bugt
+Og i Dybet sin Lanterne spejled.
+
+Og i Dybet dér gik Flodens Brus
+Nat og Dag med samme fjerne Stemmer,
+Ret som naar i Fyrreskoves Sus
+Kendte Melodier vi fornemmer.
+Floden, Fyrren, Jorden, Luften sang,
+Og jeg lytted, til min Sjæl blev øde
+Paa hvert andet Indtryk — og da klang
+Livets store Salme mig i Møde!
+
+Kan jeg raade Flodens Mesterstykke?
+Nej umuligt! men om stykkevis
+Jeg blot gribe kan den Vellyds Lykke:
+Da, o Livets Herre, Lov og Pris!
+Haardt mit Knæ mod Klippens Sten har slaaet,
+Ydmyg har jeg bøjet mig og kendt,
+At den Røst, som Sanger-Ret har faaet,
+Tidt har falske Guders Kultus tjent.
+
+Vejvild har i Verden om jeg stormet
+Med min hede Trang til Kærlighed,
+Paa min Tunge tidt jeg Guder formed
+Ud af Øjeblikkets Herlighed;
+Træt blev Gangerpilten af at vandre,
+Lokken graaned, Værget blev ham svært:
+Han har glemt, hvad han har lært af andre,
+Glem, I andre, hvad han Jer har lært!
+
+<pb n="52" facs="058.jpg"/>Intet véd jeg nu — og hvad jeg tror,
+Det kan daarligt skrives, siges, synges;
+Paa en indre Glød dets Værd beror,
+Paa en Ilddaab, hvori alt forynges;
+Slaar da Flammer ud af denne Sang:
+Det er ikke Vredens eller Hadets —
+Jeg har dykket mig i Flodens Klang,
+Stemmens Renhed, ja den skyldes Badets!
+
+Jeg er kommen fra et Underland —
+Hvilket? nævn det geografisk nøje!
+<i>Derfra</i>, hvor i sælsom, indre Brand
+Gletschertoppe gløder mod det høje,
+Hvor et Blik, da Bjergets Glød blev slukt,
+Traf mig fra en stor og kærlig Fader,
+Der ej blot vil Skyldner-Bod og Tugt,
+Men som naadigt Skyldneren forlader.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206204">
+<head>
+  <title>Ud over Fjældsøen</title>
+  <firstline>Elskede, saa dybt er ej dit Øje</firstline>
+  <source pages="52" facsimile-pages="59"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Elskede, saa dybt er ej dit Øje,
+Intet Blik saa dragende jeg véd,
+Som den Fjældsø, hvori fra de høje
+Brinker vi har stirret sammen ned:
+Himlens lyse Sky gled tyst derover,
+Tyst et Vindpust krused Fladens Vover,
+Hen ad Strømmen Baaden sagte gled;
+Lodret Granens Mast fra Klippeøen,
+Lodret Kirkens Spir stak ned i Søen,
+Lodret Solens Straaler faldt derned —
+  Men om de fandt Bund, jeg ikke véd.
+
+Vi to sad ved Fjældets Brink og saa’,
+Hvor det grønne tabtes i det blaa,
+Hvor den Sky, som under Himlen sejled,
+Sine Vingers Glans dernede spejled —
+Til en blaagrøn Dis for Øjet laa,
+Til en egen lønlig Magt betog os;
+Og fra Brinken vi tilbage drog os,
+Og mit Blik ind i dit Øje gled
+Uden Angest, uden Svimmelhed …
+  Elskede, hvor dybt er dog dit Øje,
+  Og hvor trofast er dit lyse Blik!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206205">
+<head>
+  <title>Paa Toppen</title>
+  <firstline>En Luft saa ren som Bjergets kyske Sne</firstline>
+  <source pages="53" facsimile-pages="60"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Luft saa ren som Bjergets kyske Sne,
+Hvor intet Jægerfodspor er at se,
+Hvor knap en Gemsejomfru satte Mærket;
+Vi stiger, trækker Vejret, standser, staar —
+Nej, vi skal meget længer end i Gaar:
+Fat Stok i Haand igen, og Haand paa Værket!
+
+Det knager i hvert dovent Senebaand,
+Men vi skal blive svaje som en Vaand,
+Med Viljen smøres skal hvert Knæleds Hængsel;
+I Dalen ædes Brød i Ansigts Sved,
+Men her paa Toppen om din Pande hed
+Skal Bjergets Aande slaa med evig Længsel.
+
+Frygt ikke Længslen, Vandrer, naar Du staar
+Paa Toppen, hvor i Bølger Skyen gaar
+Om Klippens Kant og Fyrrebullens Rødder:
+Men tørrer Dalens Sved Du bort af Bryn,
+Saa se Dig ej for mæt i Dalens Syn —
+Et Jordens Paradis for dine Fødder!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206206">
+<head>
+  <title>Morgenhilsen</title>
+  <firstline>Godmorgen! langs ad Bjergets Sti</firstline>
+  <source pages="53-54" facsimile-pages="60-61"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Godmorgen! langs ad Bjergets Sti,
+Godmorgen! Du, som gaar forbi;
+Hver Orm i Hul, hver Fugl saa fri —
+Imens vi stiger, synger vi:
+Vel mødt! i denne Morgen!
+
+Og Fjeren nikker i min Hat;
+Hvem tror I vel, det Tegn har sat?
+Paa Skellet mellem Dag og Nat,
+Just dengang Taagen skiltes brat,
+Min Hjertenskær mig smykked.
+
+Men hvem er da min Hjertenskær?
+Hun skjuler sig ved Dagens Skær,
+Men er mig dog bestandig nær
+Og titter frem bag Klippens Trær
+Og følger mig paa Vandring.
+
+<pb n="54" facs="060.jpg"/>Mens Dalens Mølle maler Gryn,
+Højt staar hun dér med Haand for Bryn,
+Hun jager Svimlen fra mit Syn,
+Og snubler jeg, hun som et Lyn
+I Haanden fast mig tager.
+
+Godmorgen! Du, hvis Længsels Suk
+Er ren som Blomstens Blad i Dug,
+Som Gletschersneens fine Fnug;
+Vel mødt! min Hjertenskær saa smuk
+Som ingen Jordens Kvinde.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206207">
+<head>
+  <title>Bjerg-Salme</title>
+  <firstline>Og dengang han steg gennem Kløften ned</firstline>
+  <source pages="54-55" facsimile-pages="61-62"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>I.</center></nonum>
+Og dengang han steg gennem Kløften ned,
+Da hørte han Børnene støje —
+Langs Dalen et smilende Solglimt gled
+Og dugged den Vandringsmands Øje.
+
+Han havde deroppe ved Stjerneskin,
+Hvor Snetæppet Fodtrinnet dæmper,
+Med aandelig Længsel i Menneskesind
+Søgt Selskab blandt Alpernes Kæmper.
+
+Han havde ved Morgenens første Gry
+Følt Verdensskabelsens Øde,
+Da Bjerggiganten stak frem bag Sky
+Zeustrækkene kolde og døde.
+
+Saa var han steget derned i Læ,
+Hvor Fjældets Dyrkning begynder,
+Dér hang en Kristus paa Korsets Træ
+Som en hudflettet, blødende Synder.
+
+Han steg gennem Kløften til Hytterne ned,
+Da hørte han Børnene støje: —
+Morgenens Sol over Dalen gled
+Med Tindren i Smaafolkets Øje.
+
+---
+
+<nonum><center>II.</center></nonum>
+Javist var det Kristusbilled
+Baade gammelt og grimt at se,
+Knap var af Træsniderkunsten
+Et tarveligt Glimt at se,
+
+<pb n="55" facs="061.jpg"/>Men barnlige Hænder i Gave
+Havde, med rørende Sans
+For Smaablomsters fineste Farver,
+Om Sømnaglen vundet en Krans.
+
+Der sukked de hvide Bellis
+Ved Guld-Akelejernes Bryst,
+Og Gøgeurternes Læber
+Rødmed med hviskende Røst,
+Forglemmigejernes Øjne,
+Dugget af Perler smaa,
+Bedende op mod det stakkels
+Træsniderkunstværk saa’.
+
+Javist er vort Gudebilled
+Til Tider et tarveligt nok,
+Men <i>noget</i> rører sig hos os —
+Det <i>noget</i> er „arveligt“ nok:
+Med Øje for Blomsternes Farver
+Og Øre for Blomsternes Sprog
+Vi hænger vor Bøn i Gave
+Paa en rusten Sømnagles Krog.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206208">
+<head>
+  <title>To ærlige Mænd</title>
+  <subtitle>Heegaard — Schiødte</subtitle>
+  <firstline>Først sent jeg lægger Krans paa Jeres Baare</firstline>
+  <source pages="55-57" facsimile-pages="62-64"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Først sent jeg lægger Krans paa Jeres Baare,
+Men rastløs har jeg flakket viden om,
+Indtil en Aften, i det gamle Rom,
+Det samme Bud forkyndte begges Død —
+Og tavs jeg vied Dødens Bud en Taare.
+Nu landed her min Ark i Tarvis’ Skød,
+Hvor Alpers Ararat mod Skyen rager,
+Og frem jeg Rejsens Mindeblade tager;
+Der er et ubeskrevet Blad endnu,
+Jeg stirrer paa det; ja det pletted Du,
+Dødsbudets Vemod mellem Forums Grave!
+
+Jeg ser, hvor Solen gennem Skyer lave
+Bag Bjerget sænker træt sit Diadem:
+Det er, som om det store Livs-Problem,
+Hvori vi fra den Stund, vi kunde stave,
+Dybt grublende har Sind og Sansning sænket —
+Det er, som om Problemets store Gaade
+Har Solen til den store Faust-Pult lænket,
+Og som om Solen Skyers Omslag vaade
+For Pandens Glød i Nattens Grublen søgte.
+Saa synker den. Og Maanens Ny sin Lygte,
+Sin magiske Lanterne rækker frem,
+Den leder mig fra Fjældet til mit Hjem,
+Hvor Elven bruser dæmpet i det fjerne,
+Hvor Aftnen tænder over Sky sin Stjerne.
+
+<pb n="56" facs="062.jpg"/>Dalen i Damp! De høje Toppe glimter
+Med evigt Sne-Skær gennem Luftens Skygger:
+Ud over Taagen Tanken Bro sig bygger
+Ad Bjerget op, hvor Gran ved Gran Du skimter,
+Som Spir ved Spir langs Mailands Kirketag;
+Og her, paa Skellet mellem Nat og Dag,
+Hvor endnu Landevejens Baand kan øjnes,
+Hvor, Afsats over Afsats, Fjældet højnes,
+Som stødte det i Himlen ind sin Pande —
+Her mødes jeg med Jer, I tabte Venner,
+Som mødtes Mænd fra fjerne, delte Lande.
+
+Ja, det er Jer! De kendte Træk jeg kender —
+To Filosoffer af forskellig Tro,
+Men under begges Bryn en Klarhed brænder,
+Der vidner om, at Sjælen er i Ro:
+For tidligt segnet under Arbejdsaaget,
+Men adlet i et ærligt Arbejds Kamp,
+Med Dødens Lysning over Øjelaaget
+I kommer mod mig gennem Dalens Damp!
+
+Skal jeg da ræddes, at min Dal I gæster?
+Skal jeg med Undren spørge hver: hvordan?
+Den ene død som Forsknings frie Mand —
+Den anden stedt til Jord af Kirkens Præster!
+Den ene blev, til Døden Øjet lukked,
+Trods Smerter „Filosof“, sin Viden tro —
+Den anden, under for en Byrde bukket,
+Slog Fjælen over den afbrudte Bro:
+Tilsammen Vidner om, at Livet leder
+Fra fælles Udgang bort mod delte Maal —
+Tilsammen ærlige Personligheder
+Og hver for sig gedigent Guld og Staal!
+
+Jeg spørger ej. I kan mig dog ej svare;
+Se kan I paa mig, men jer Mund er lukt;
+Selv maa jeg mig de store Spørgsmaal klare,
+Selv maa jeg med hver Ængstelse faa Bugt:
+Men at I staar der <i>sammen</i> for mit Syn,
+Mod Nattens Stund saa rolige, saa milde,
+Med denne Fredens Klarhed over Bryn —
+<i>Det</i> leder mig paa Vej mod Svarets Kilde.
+
+<pb n="57" facs="063.jpg"/>Naar Atlasvægten paa vort Bryst nedruller,
+Naar pludselig en Dag vor matte Haand
+Ej jage kan en Flue fra vor Skulder,
+Naar Hjærnen snøres sammen som med Baand —
+Lad <i>ham</i> da, som har stærke Skuldre, trække
+Filosofiens Vogn paa tunge Hjul,
+Men lad den slagne Mand med Fred sig lægge
+I Skyggen ned bag Korsets milde Skjul!
+
+Fred med hans Valg! Men er din Granskning ærlig,
+Du, som har alt sat ind paa Videns Kort,
+Som har udhamret Forknings Malm i særlig
+Livsgyldig Vægt, og drages Du ej bort
+Af Slag, af Stød, af Smerter fra din Lære:
+Da skal Du hædres som en frigjort Aand,
+Men da vil ogsaa Du den første være,
+Som rækker Troens Broder Vennehaand!
+
+Og da skal ingen under Anathemer
+Udslynge Ban ved denne „Tvivlers“ Død,
+Med <i>sine</i> Bidrag til vort Livs Problemer
+I Fred han sænkes skal i Jordens Skød:
+De mødes <i>begge</i> dog i Sjælens Renhed,
+I Sandheds Søgen over Døgnets Kiv,
+Dér staar de, Haand i Haand, i fælles Enhed,
+Dér har de fundet hver et evigt Liv.
+
+Tag her min Krans, I to, hvis Træk nu skjuler
+Bag Nattens Taage sig og Dalens Damp:
+Vor Tid, som altfor emsigt Kløften huler,
+Vil vel betragte Jer som to i Kamp!
+Hos mig en Bro for stedse Jer forbinder,
+Jeg føler begges Sag som Fælles-Sag,
+Mens her paa Skellet mellem Nat og Dag,
+Halvt en Nomade, men ved Arnens Havn,
+Jeg ser Jer som to dyrebare Minder
+Om danske Mænd, der øger Danmarks Navn.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206209">
+<head>
+  <title>Morgen-Taage</title>
+  <firstline>End er det store Forhængs Tæppe nede</firstline>
+  <source pages="57-58" facsimile-pages="64-65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+End er det store Forhængs Tæppe nede
+— Saa er jo Tæppet for vor Fremtid med;
+Der hænger det med perlesømte Flige,
+<pb n="58" facs="064.jpg"/>Saa tungt, som trak ej Dampkraft det af Sted,
+Og dog saa let, som om en Barnefinger
+Ved sin Berøring straks gav Sløret Vinger.
+
+Og se, Naturen vaagner af sin Ro,
+Mod Tæppet tumler Kæmpers Fod og Skulder,
+Som havde Maskinisten Morgen-Rus:
+Da fløjter Vindens første, friske Sus,
+Og langsomt Forhængstæppets Søm opruller.
+
+Hvad ser Du, Vandrer? Gaar det Dig for smaat?
+Dagen er lang, Naturen haster ikke;
+Først viser den et Landskab, graat i graat,
+Et a la prima-Studie, vaadt i vaadt —
+Det er et Udkast kun; Naturen „grunder“.
+Saa kommer Mesterhaandens sejge Flid,
+      Giv Tid, giv Tid!
+Her bruser Vandfald frem, her stiger Skrænten,
+Trætop ved Trætop, Fyr og Gran og Lærk,
+Og øverst Bjergets Jomfru kysk som stærk,
+Smækker og slank, i snehvid Søndagssærk —
+Lys straaler Toppen som et dejligt Under!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206210">
+<head>
+  <title>Hoch-Osterwitz!</title>
+  <firstline>Jeg ser en Borg paa Klippens Top</firstline>
+  <source pages="58-61" facsimile-pages="65-68"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg ser en Borg paa Klippens Top,
+En Borgruin, Hoch-Osterwitz;
+Fra Taarn til Taarn det gaar derop —
+Et Æventyr: Hoch-Osterwitz!
+
+De gamle Tider maner mig
+Om Ridder-Ret og Ridder-Pligt;
+Fra Taarn til Taarn jeg baner mig
+En Vej igennem Sagnets Digt.
+
+En Borg — ej noget Fe-Palads:
+Du sover ej i Dyner ind,
+Du ligger paa en haard Madras
+Med Arm som Pude for din Kind.
+
+Du staar beredt paa første Bud,
+Naar Kuren støder i sin Lur,
+<pb n="59" facs="065.jpg"/>At gaa for Vindebroen ud
+Og møde Fjenden paa din Mur.
+
+At dække med dit Panser-Bryst
+Dit eget og din Skares Liv,
+At vove, forrest, Mande-Dyst
+For Børneflok og Ægteviv.
+
+Du staar beredt paa Konge-Bud
+— Som Lensmand har Du Slot og Bo —
+I Tyrkekrig at drage ud
+For Landets og din egen Tro.
+
+Ej Søndags-Kristendom er nok,
+Men heller ej „Filosofi“;
+Højt truer dér paa Klippens Blok
+Kapellet med Guds Moder i.
+
+Guds Moder, myndig, klædt i Sorg,
+Der fordrer for sin dræbte Søn
+— I Kongeslot og Greveborg —
+Først Mande-Bod og derpaa Bøn!
+
+Thi Fæstnings-Liv er Borgens Liv,
+Et Ørne-Bo det Greveslot,
+Hvor ingen kælen Ægteviv
+I Giftermaal vil „ha’ det godt“.
+
+Ej Fruen gaar roman-forlæst
+I Stuen om med Øje-Glar —
+Knap er til Strid i Luren blæst,
+Før Øjet lyner med sit Svar.
+
+Undfanget sundt i Elskovs Lyst
+Et Ørnekuld paa Bjerget højt
+Faar Modermælk af hvælvet Bryst —
+Ej Patteflaskens lunkne Pøjt.
+
+---
+Ak, hvor den Saga maner mig
+Om svundne Tiders Ret og Pligt,
+Imens min Vej jeg baner mig
+Fra Taarn til Taarn mod Toppens Digt.
+
+<pb n="60" facs="066.jpg"/>Der stirrer fra den sprængte Port,
+Som gjorde Fjenden Vejen trang,
+Fra Kurens tomme Glug et stort
+Mistænksomt Øje paa min Gang.
+
+Og mens fra møre Skydeskaar
+Der drysser Kalk ned paa min Vej,
+Det er, som jeg et Spørgsmaal faar —
+Men den, som spørger, ser jeg ej:
+
+Om jeg er den, hvad eller den
+Af Slægtens Blod, en Adelsmand,
+Der nu som „Ahne“ gaar igen
+Med Lejdebrev fra Dødens Land? —
+
+Jeg ser mod Kurens tomme Glug
+Som ind i Kæmpetidens Nat,
+Og svarer med et stille Suk
+Idet mit Skridt jeg standser brat:
+
+Jeg er ej Schenck v. Osterwitz,
+Der maalte henved otte Fod,
+Hin vældige Schenck Osterwitz,
+Der <i>ene</i> Mand mod femten stod.
+
+Jeg passer i hans Rustning ej,
+Saa lidt som i de Tider ind —
+Og dog jeg baner mig min Vej
+Derop mod Ørne-Klippens Tind.
+
+Jeg er en fremmed Sanger kun,
+Der søger ind bag Murens Værn,
+Der flygter, for en stakket Stund,
+Fra Tidens Damp- og Møllekværn.
+
+Jeg fører med mig Lejdebrev —
+Mit Rejse-Pas jeg vise kan:
+Det var min Længsel, som det skrev,
+Min Længsel efter Sagnets Land.
+
+Fra Kævl og Tvivl og Haan og Grin
+Mod svunden Tid og svunden Skik
+Jeg drages af hin Borgruin —
+Skønt længst <i>det</i> Maal af Mode gik!
+
+<pb n="61" facs="067.jpg"/>Jeg ser en Borg paa Klippens Top
+— Et Æventyr, Hoch-Osterwitz —
+Fra Taarn til Taarn det gaar derop:
+Et Riddersagn, Hoch-Osterwitz!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206211">
+<head>
+  <title>Nu slaar Ørnen med Vinge</title>
+  <firstline>Nu slaar Ørnen med Vinge</firstline>
+  <source pages="61" facsimile-pages="68"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Nu slaar Ørnen med Vinge,
+Stigende fylder den Lungen med Luft,
+Mættet af Engenes krydrede Duft
+Lader den Hærskriget klinge —
+    Nu slaar Ørnen med Vinge.
+
+Skyerne kløves af Brystet,
+Toppen med spaltede Tinder er naaet;
+Dér hvor den springende Stenbuk blev flaaet,
+Luften af Skriget blir rystet —
+    Skyerne kløves af Brystet.
+
+Højere stiger den stolte,
+Gletscherne synes kun Lærred paa Eng,
+Bjergkæmpen bliver en maabende Dreng,
+Fjældskredet hoppende Boldte —
+    Højere stiger den stolte.
+
+Aa, hvor dog Jorden er lille!
+Menneskemyren har knebent om Plads;
+Hvad er nu Hytte? og hvad er Palads?
+Svaret det klinger helt ilde —
+    Gud, hvor dog Jorden er lille!
+
+Nu slaar Ørnen med Vinge;
+Staal er i Fjedrenes spændende Fang,
+Vidt gennem Rummet i brændende Trang,
+Som skulde Lungerne springe,
+Lader den Hærskriget klinge …
+
+    Nu slaar Ørnen med Vinge!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206212">
+<head>
+  <title>Idyl og Æventyr</title>
+  <subtitle>Sagn-Rune</subtitle>
+  <firstline>Det nærmer sig mod Banens Maal vort store</firstline>
+  <source pages="62-64" facsimile-pages="69-71"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det nærmer sig mod Banens Maal vort store,
+Vort overkultiverte Seculum;
+Man har ej Tid, ej Lyst til sig at more,
+Hver fordums Spøgefugl er blevet stum;
+Alligevel man styrter sig i Nyden,
+Bedøver sig i Hvirvelstrømmens Syden,
+Beler, begaber og begramser alt —
+Og, hvis til Slut vort Sekel sammen faldt,
+Hvad fandt man da blandt sværtede Ruiner? —
+Et Aftryk af et stramt Fysiognomi
+Med dødeligt fortrukne Latterminer,
+En Lystighed, som var — Epilepsi!
+
+Det gik just saa mod Enden af det sidste,
+Det overkultiverte Seculum:
+Da var der Folk, som ogsaa saa' det briste,
+Ja, som hjalp til at give Stødet Rum —
+Men naar de træt af Skældsord og af Taler,
+Af Skriven imod Dit og imod Dat,
+Af Læsen bagvendt Slægternes Annaler,
+Befandt sig vaagen i en Sommernat,
+<i>Da</i> kunde det for deres Øjne flimre
+Med noget af en sælsom Barne-Glans,
+De saa’ en Skat for deres Blikke glimre,
+De greb, i Blinde halvt, imod en Krans —
+Sødt dufted den og vakte blide Minder,
+Og Rødme farved deres blege Kinder.
+
+Idyllen, Æventyret, det naive:
+Hvordan man nævner nu hin Folkets Skat,
+Der kaldes „død“ og er dog helt i Live —
+<i>Det</i> saa’ de for sig, slig en Sommernat;
+De tænkte sig i hine fjerne Tider
+Tilbage, hvori Barnets Liv flød hen,
+Og Tanken skrev de ned paa hvide Sider,
+Mens Fantasien førte deres Pen.
+
+Er denne Tanke-Leg nu at foragte?
+— Vi har dog Mesterskab just i den Leg —;
+Bør ej Poeten heller eftertragte
+At lægge Godtfolks Vask i Sol til Bleg?
+<pb n="63" facs="069.jpg"/>Ja kanske, førend Sol faar Tid at hvidne
+De slemme Pletter, burde han med Flid
+Først vise Godtfolk Godtfolks Tøj det skidne —
+Hvorfor skal just Kuløren være <i>hvid</i>?
+
+„Bekend Kulør!“ saa lyder Tidens Løsen.
+„Sig Sandhed! Trepanér! Skær op! Søg ud!
+Bryd frem i Dagen — bort fra Drømme-Døsen —
+Erkendelsen er Poesiens Brud!“
+Javist; jeg véd det: nu om Stunder tæller
+Jert Forsker-Kor et daglig øget Tal —
+Kan hændes for <i>Poeten</i> dog det gælder
+At staa imod, hvor Tiden gaar mod Fald!
+
+Anatomér saa meget, som I lyster —
+Den Kunst kan <i>læres</i>, om den end er svær!
+End dier Poesien Ammebryster
+Saa hvide som de høje Alpers Brær;
+End strømmer Guddomsblod i Digtets Aarer,
+Hvis Stof ved Mikroskop ej regnes ud: —
+Tilbed Naturen, under Smil som Taarer,
+Og den blir Digter-Længslens store Brud.
+
+Ej den „Natur“, som i de kvalme Byer
+Pestsmittet stønner for en Forskers Kniv —
+Nej den Natur, som <i>deres</i> Hænder flyer,
+Der voldelig vil skænke Digtet Liv.
+Enhver Mand sit! Lad Lægen Kunsten drive
+Til Slægtens Gavn — det er hans Ret, hans Lov,
+Men for de sunde skal Poeten skrive:
+De karske har hans Lægedom behov!
+
+Thi det er Sagen: medens Slægten stønner
+Af Had i den saakaldte „Sandheds“ Favn,
+Saa hører dog <i>Naturen</i> kun de Bønner,
+Der vies den i Kærlighedens Navn;
+Den kaared Digteren, fra gamle Dage,
+Til Tempeltjener i sit rene Hjem —
+Bestandig drager ham hans Kald tilbage
+Dér hvor I raaber blindt og emsigt: frem!
+
+Han kan og vil ej se den hele Klode
+Som en Bakterie-Verden, som et Rum
+Hvor Døden synes fast det ene gode,
+Hvor Livs-Fortrøstningen staar isnet, stum;
+<pb n="64" facs="070.jpg"/>Der er en Bom for Digterhorisonten,
+Dér bør han række Viden Afskedshaand
+Og bære saa sit Barn til Døbefonten,
+Sit Digt — og give Barnet Navnet „Aand“.
+
+I ler! Det Navn er længst af Listen strøget
+I Jeres Fadder-Bog — nuvel, saa le!
+I Lyset er snart hundred Navne røget,
+Der dannes af jer Dogme-ABC.
+Find op en Slump endda — læg frem Citater,
+Bevis, at „Aand“ er noget luftigt Vaas:
+Jeg sidder her, „oplyste“ Kammerater,
+Og fryder mig ved Sagnets liden Praas.
+
+Jeg sidder her og ridser denne Rune
+Halvtsmilende for mig i Luften hen,
+Mens Æventyrets Alf, med Kinder brune,
+Kuldbøtter slaar langs Skaftet paa min Pen;
+En Frilufts-Alf, et kækt og sorgløst Væsen,
+Der nylig gav en Bladlus sin Bekomst,
+Og holder med et: „Lugt!“ mig under Næsen
+En dejlig duftende Vidunderblomst.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206213">
+<head>
+  <title>I Schlitza-Kløften</title>
+  <firstline>Der var en Plet, saa fredelig, saa hyggelig, saa stille</firstline>
+  <source pages="64-66" facsimile-pages="71-73"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der var en Plet, saa fredelig, saa hyggelig, saa stille,
+Som om just <i>dér</i> sin Middagslur Naturen tage vilde;
+Ej Folk der var, ej Fæ, som mægted Søvnen at forstyrre:
+Dér laa jeg i Naturens Skød, strakt under Skovens Fyrre.
+
+Dybt under mig — hvor dybt i Fod jeg ej angive vover —
+Ret som en nordisk Huldres Sang lød Schlitza-Flodens Vover;
+Jeg véd jo nok, paa sligt maa Folk ej nu om Stunder ænse:
+Og dog, det var en „Huldre-Sang“ — saa nær Italiens Grænse!
+
+Højt over mig — hvor højt i Fod jeg heller ej tør sætte —
+Om Manhart-Alpens Klippetaarn trak Silkeskyer lette;
+Der skued Taarnet frit og vidt mod det uendelige:
+En Æventyrets Kongeborg — skønt sligt man ej tør sige.
+
+For Pokker! bort med „tør“ og „maa“ … Det var, som her jeg siger:
+Bjergtagen følte sig min Sjæl i Æventyrets Riger;
+<pb n="65" facs="071.jpg"/>Der dufted Urter rundt om Mossets bløde Fløjelspuder,
+Hvor Fyrren hundredaarig over Flodens Afgrund luder.
+
+I denne Duft saa kryddersød, saa fuld af Hjemmets Minder,
+Jeg gled og sank og svæved atter højt mod Bjergets Tinder;
+Paa Sommerskyer fo'r jeg hjem, de lange, lange Veje:
+Dér greb i Flugten jeg en Skat blandt Folkets bedste Eje.
+
+Det var et Sagn, et Æventyr, et af de gode, gamle,
+Som endnu højt mod Nord de lader sig blandt Folket samle;
+Det tog jeg med, det gransked jeg, mens atter ført af Blæsten
+Jeg strøg herhid, saa let som red jeg selve Vingehesten.
+
+Og undervejs, mens mangt et Syn stod for mit indre Øje,
+Det fine Blads Guldslagerhud jeg prøved selv at bøje;
+Jeg dybed ud Konturers Løb og Flader til jeg føjed —
+Men da jeg ret betragted det, jeg var ej ret fornøjet.
+
+Det var, som fra mit eget Sind, af mangen Stormflod hærget
+— Endda jeg havde Livet og min Tro paa Livet bjærget —
+En Tvivlens Uro gennem Linjens sarte Løb blev skimtet,
+Som under Æventyrets Guld en Kiselflade glimted!
+
+Saa faldt der Tomhed paa min Sjæl, og Øjets Laag sig lukked,
+Og over mig og rundt omkring det var, som Skoven sukked;
+Og Schlitza-Flodens Sang i Søvn for Alvor ind mig vugged,
+Som havde jeg af Huldrens Skaal en Dvaledrik mig drukket.
+
+Op sprang da Klippens lyse Væg, just <i>dér</i>, hvor Mosset tegner
+En Stribe, som er halvvejs skjult af Venushaar og Bregner;
+Paa nøgen Fod, en Fod saa spæd, mod Skovens Dyb fremtryllet
+En underdejlig Kvinde stod i Vandfalds Flor indhyllet.
+
+Hun smiled — som et Barn, der ej til bitre Sorger kender,
+Som Kvinden, der har toet sin Sjæl ren som de hvide Hænder,
+Der, sansesund og legemskøn, et aabent Blik udsender
+Fra Øjet, i hvis varme Sprog ej Slangens Spørgsmaal brænder.
+
+Hun rakte mig sin ene Haand, hun rakte mig dem begge;
+Ved hendes Side sad jeg under Bregnetagets Dække,
+Og Humlebier surred som i Rus om Granens Rødder,
+Mens Kronens fine Naale dryssed ned for vore Fødder.
+
+<pb n="66" facs="072.jpg"/>Mit Æventyr fortalte jeg. Paa Hovedet hun rysted,
+Og tog min Haand og holdt den trykket op til sig mod Brystet,
+Og sagde: „Det var meget kønt; men efter mine Tanker,
+Der mangler noget af den Slags, som — føl! — herinde banker!“
+
+Jeg bøjed mig, jeg sitred let, jeg følte mig beskæmmet:
+Hvad selv jeg havde tænkt saa varmt, det var saa koldt, saa fremmed;
+Hun bøjed sig, hun sitred let, hun kyssed mig paa Munden:
+Det bølged taaget for mit Blik — og saa var hun forsvunden.
+
+Jeg vaagned. Paa min Læbe laa, som Dug paa Blomsterbæger,
+Den Sødme, som et oprørt Sind med Fred og Mildhed kvæger;
+Og Schlitza-Floden sang og klang didop fra Klippelejet,
+Og højt fra Bjergets Alpeborg et Silkebanner vajed.
+
+Og jeg sprang op og jeg gik hjem; jeg sad paa Natten silde:
+Frem strømmed Æventyret som en munter Skovens Kilde;
+Det Præg af Enfold, hvormed os Naturens Ro forlener,
+Det, syntes mig, gled med hint Kys hen over disse Scener.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206102">
+<head>
+  <title>Der var en Gang —</title>
+  <subtitle>
+    <line>Æventyr-Komedie i fem Akter og et Forspil</line>
+    <line>(Optrykt efter femte Udgave 1902)</line>
+  </subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206251" skip-index="true">
+<head>
+  <firstline>Opført første Gang paa det kgl. Teater den 23. Januar 1887</firstline>
+  <dates>
+    <performed>1887-01-23</performed>
+  </dates>
+  <source facsimile-pages="75"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<center><small><i>Opført første Gang paa det kgl. Teater den 23. Januar 1887.</i></small></center>
+</prose>
+</body>
+</text>
+
+<text id="drachmann20261206252" skip-index="true">
+<head>
+  <linktitle>Personerne</linktitle>
+  <source facsimile-pages="76"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<front>
+<castList rend="smallcaps">
+<castGroup>
+<head>
+  I Illyrien
+</head>
+<castItem><role>Kongen</role></castItem>
+<castItem><role>Prinsessen</role></castItem>
+<castItem><role>1. Kavaler</role></castItem>
+<castItem><role>2. Kavaler</role></castItem>
+<castItem><role>1. Hofdame</role></castItem>
+<castItem><role>2. Hofdame</role></castItem>
+<castItem><role>3. Hofdame</role></castItem>
+<castItem><role>En Schweizer</role></castItem>
+<castItem><role>1. Frier</role></castItem>
+<castItem><role>2. Frier</role></castItem>
+<castItem><role>Prinsen af Danmark</role></castItem>
+<castItem><role>Kasper Røghat</role>, <roleDesc>hans Følgesvend</roleDesc></castItem>
+<castItem><role>En Sanger hos Prinsen</role></castItem>
+<castItem type="list"><role>Hofkavalerer, Hofdamer, Tjenere, Vagt, Prinsens Følge, 2 Vægtere</role></castItem>
+</castGroup>
+<castGroup>
+<head>
+  I Danmark
+</head>
+<castItem><role>Prinsen</role></castItem>
+<castItem><role>Prinsessen af Illyrien</role></castItem>
+<castItem><role>Kasper Røghat</role></castItem>
+<castItem><role>Prinsens Jæger</role></castItem>
+<castItem><role>Anden Jæger</role></castItem>
+<castItem><role>En Kulsvier</role></castItem>
+<castItem><role>Formanden for Byvagten</role></castItem>
+<castItem><role>Første Byvagt</role></castItem>
+<castItem><role>Anden Byvagt</role></castItem>
+<castItem><role>Første Junker</role></castItem>
+<castItem><role>Anden Junker</role></castItem>
+<castItem><role>Første Mesterlektianer</role></castItem>
+<castItem><role>Overkokkepigen</role></castItem>
+<castItem><role>Fadebursternen</role></castItem>
+<castGroup rend="braced">
+<castItem><role>Første Pige</role></castItem>
+<castItem><role>Anden Pige</role></castItem>
+<castItem><role>Tredje Pige</role></castItem>
+<castItem><role>Fjerde Pige</role></castItem>
+<castItem><role>Femte Pige</role></castItem>
+<roleDesc>i Stegerset paa Borgen</roleDesc>
+</castGroup>
+<castItem><role>En Borger</role></castItem>
+<castItem type="list"><role>Prinsens Jægere, Borgervagten, Markedssælgere, Tatere, Gøglere, Studenter, Musikanter, Bønder og Borgere</role></castItem>
+</castGroup>
+</castList>
+</front>
+</text>
+
+<section id="drachmann20261206116">
+<head>
+  <title>Anden Akt</title>
+  <source pages="85" facsimile-pages="92"/>
+</head>
+<content>
+
+<section id="drachmann20261206117">
+<head>
+  <title>Første Billed</title>
+  <source pages="85" facsimile-pages="92"/>
+</head>
+<content>
+
+<text id="drachmann20261206253">
+<head>
+  <firstline>Paa Gærdet vokser Jordbær</firstline>
+  <source pages="86" facsimile-pages="93"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Kasper <small>synger.</small></nonum>
+Paa Gærdet vokser Jordbær,
+Paa Gærdet vokser Brombær,
+Paa Gærdet græsser Gæslinger —
+      Eja, eja, eja;
+Og Ræven saa’ til Jordbær,
+Og Ræven saa’ til Brombær,
+Og Ræven aad de Gæslinger —
+      Eja, eja, eja!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206254">
+<head>
+  <firstline>Jeg véd saa stolt en Kongeborg</firstline>
+  <source pages="86" facsimile-pages="93"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Prinsen.</nonum>
+
+<nonum><center><wrap><small>Spiller og synger.</small></wrap></center></nonum>
+        Jeg véd saa stolt en Kongeborg,
+        Jeg véd saa stor en Landesorg,
+            Prinsessen er forhekset,
+            Prinsessen er besat;
+                  Aa ja!
+Men Rosenknoppen brister i saa kort en Sommernat.
+
+        Da kom der en Zigeunerkvind’,
+        Hun førtes for Prinsessen ind:
+            Hvad Djævel kan vel plage
+            Saa kongelig en Mø?
+                  Aa ja:
+De klager sig saa jammerligt, men kan ej deraf dø.
+
+        Hun kaldte frem af Skovens Skjul
+        Sin Sønneke, sin Galgenfugl:
+            Den ene Djævel driver
+            Den anden Djævel ud;
+                  Aa ja:
+Naar Natteduggen falder, saa staar Rosenknoppen Brud.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206255">
+<head>
+  <firstline>Haa — hulia — haa!</firstline>
+  <source pages="87" facsimile-pages="94"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Prinsen.</nonum>
+Haa — hulia — haa!
+Jeg sliber Sakse, jeg sliber Knive,
+Jeg flikker Kedler, jeg flikker Hjerter;
+Jeg stiller Tandværk og alle Smerter —
+      Haa — hulia — hu!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206256">
+<head>
+  <firstline>Legetøj for store, Legetøj for smaa</firstline>
+  <source pages="87" facsimile-pages="94"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Prinsen.</nonum>
+
+<nonum><center><wrap><small>tager en forgyldt Bilbouquet ud af Posen, svinger den over sit Hoved, synger.</small></wrap></center></nonum>
+Legetøj for store, Legetøj for smaa:
+Byd Du mig din røde Mund, saa kysser jeg derpaa!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206257">
+<head>
+  <firstline>Sommerfugle, Guldfugle, Gærdesmutter smaa</firstline>
+  <source pages="87" facsimile-pages="94"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Prinsen <small>kaster, Sommerfuglene flyver igen; synger.</small></nonum>
+Sommerfugle, Guldfugle, Gærdesmutter smaa:
+Lokkemad for den, som kun har Leg at tænke paa!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206258">
+<head>
+  <firstline>Nu staar Kornet paa Marken grønt</firstline>
+  <source pages="89" facsimile-pages="96"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Nu staar Kornet paa Marken grønt,
+Og Engen er tavlet med Blommer,
+Lærken synger i Luften kønt,
+Den byder til Dans hos Skærsommer;
+Tror Du, Blomsten for ingenting
+Er smuttet i Helligdags Særken?
+Ej, saa spørg hos den Spillemand,
+Der stemmer sin Streng efter Lærken!
+
+<nonum>Kasper <small>synger.</small></nonum>
+Først kommer gangende Fruer tre,
+Den Ugle, den Ravn og den Krage,
+Nid og Nag var i Øjet at se,
+Til Dans vilde ingen dem tage;
+Saa kom Paafugl med Sidenslæb,
+For Fode vi skal hende tigge,
+Saa kom Duen med snehvidt Bryst —
+Dér lyster mit Hoved at ligge.
+
+<nonum>Prinsen.</nonum>
+Tog jeg Duen saa fast i Favn
+Og fløj gennem Skoven med hende,
+Vistnok skræpped den Krage og Ravn,
+Men se nu, om I kan os finde!
+Højt til Vejrs er den Rede skjult;
+Lad dem i Krogen kun murre:
+Døv er <i>den</i> for al Smædesang,
+Som gemt hos sin Due kan kurre!
+
+<nonum>Kasper.</nonum>
+Duen er ej saa kælen endda,
+Kurrer paa Traaden kan komme:
+Hvor skal Høsten ta Solskin fra,
+Naar Sommer og Godtvejr er omme?
+
+<nonum>Prinsen.</nonum>
+Lærer min var den Spillemand,
+Baded i Sol sig om Sommer,
+Sang bag Ruden i Frostens Tid
+Om Kornet og duftende Blommer!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206118">
+<head>
+  <title>Andet Billed</title>
+  <source pages="92" facsimile-pages="99"/>
+</head>
+<content>
+
+<text id="drachmann20261206259">
+<head>
+  <firstline>Natten er svanger med Vellugt fin</firstline>
+  <source pages="92-93" facsimile-pages="99-100"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>En Stemme (Prinsens Sanger) <small>synger.</small></nonum>
+Natten er svanger med Vellugt fin,
+Med Virak for Dig, med Røgelsen din,
+Med Hyldest i hældende Skaaler:
+Det vælder didop, hvor om Dagen Du gik,
+Hver Længsel, Du kued, den blev til Musik,
+Formælet med Natten et Liv den undfanger,
+Som bæres til Daaben med funklende Spanger
+    I Maanens fortryllede Straaler.
+
+<pb n="93" facs="099.jpg"/>Kvinde, som lukker dit Hjerte til
+For Røgelsens Duft, for Tonernes Spil,
+For Fostret af favnende Drømme:
+Der kommer den Dag, hvor din Tanke blir hed,
+Hvor Øjet i Vildelse sænker sig ned;
+Da kan Du ej vælge, Du har ikke Vilje,
+For Overmagt segner den smægtende Lilje,
+    Som Sivet for Hvirvlernes Strømme.
+
+Hjertet er lagt under Kærligheds Lov,
+Som Akset for Leen, for Øksen en Skov,
+Som Natten for Solgudens Straaler:
+Der stirrer imod os fra Døden et Blik,
+Det kan kun besværges ved Livets Musik;
+Hengiv under Tonen dit Offer med Glæde,
+Din Elsker Dig lønner med Højsalens Sæde
+    Med Vin af Lyksaligheds Skaaler!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206260">
+<head>
+  <firstline>Hvem driver der langs Bakkens Kam</firstline>
+  <source pages="96" facsimile-pages="103"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Hofdamen <small>synger.</small></nonum>
+Hvem driver der langs Bakkens Kam
+Sin Hjord med Hyrdestav i Haand?
+Det er — Tirli! — Chloë — Tirla! —
+Som driver sine hvide Lam
+Ad Bakkens grønne Skrænter;
+Og til de Lam med røde Baand
+Hun Vand fra Kilden henter —
+Men Daphnis fik ej Sløjfen,
+Skøndt Daphnis paa den venter!
+
+<nonum>Kor.</nonum>
+Tirli — Tirla — Den søde Lyst,
+Til Nattergalens blide Røst,
+Ved sin Hyrdindes ømme Bryst
+  En anden Hyrde henter.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206261">
+<head>
+  <firstline>Da klædte Daphnis sig i Sorg</firstline>
+  <source pages="97" facsimile-pages="104"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Hofdamen <small>synger.</small></nonum>
+Da klædte Daphnis sig i Sorg
+Og vikled Fløjten om med Flor;
+Det lød — Tirli! — Chloë — Tirla! —
+Og Luna fra sin høje Borg
+I Taarer til ham smilte.
+Hyrdinden rejste sig fra Jord
+Og til sin Elsker ilte —
+Mon Daphnis da fik Sløjfen,
+Da hos Chloë han hvilte?
+
+<nonum>Kor.</nonum>
+Tirli — Tirla — Den søde Lyst
+Ej røbed Nattergalens Røst,
+Men ned til Parret, Bryst mod Bryst,
+  Med Ømhed Luna smilte.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206262">
+<head>
+  <firstline>Uskyldig som en Fugl, ren som en Blomst</firstline>
+  <source pages="97-98" facsimile-pages="104-105"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><wrap><small>Hen til Prinsessens Seng og bøjer sig over hende.</small></wrap></center></nonum>
+Uskyldig som en Fugl, ren som en Blomst,
+Der kun har drukket Morgenduggens Væde,
+Skøn som en Æventyrets gode Fe —
+Og dog saa lidet skabt til andres Glæde!
+Naturen støber i den rige Form
+Saa mangt et Billed, der paa Sansen virker
+Med Andagts Glød, men dog er iskoldt selv —
+O jeg maa mindes disse stolte Kirker,
+Der svulmer under Orgelbrusets Elv
+Men som er Sten paa Sten kun, intet andet:
+Man lægger <i>selv</i> derind sit Haab, sin Tro,
+Men Stenens Hvælving lader det bero
+Med Kniplingen, som Mejslens Slag har dannet.
+
+<pb n="98" facs="104.jpg"/>Hvad er dog Manden, som betages kan
+saa pludselig og dybt af dette Syn!
+Fængsles hans Blik af Øjets fine Bryn,
+drages hans Drift af Svanehalsens Krumning,
+hildes hans Længsel i den Labyrint
+af Tanker, som fra Bølgebarmen vælder? —
+Er det da dette Legeme, det gælder?
+Han kan jo købe sig, om han er rig,
+fra Morgenlandet hundred Kvinders Skønhed
+som, allermindst, er denne Skønhed lig!
+
+Nej, det er ene hende, som han attraar,
+thi det er ikke blot en Kødets Magt,
+der har i Baand for hendes Fod ham lagt:
+han aander selv sin Aand i Kødet ind,
+han digter hende til de hundred Evner,
+idet han hendes Navn med Andagt nævner,
+og ejer hun kun Hælvten af den Rigdom,
+han digted hende til, saa gør hans Tro
+paa Kærlighedens Magt ham rig for to.
+
+Er han da Mand i Hu og fast i Sind,
+og elsker han, saa som en Mand bør elske,
+da tager han den Form, Naturen bød,
+og danner paa den som en moden Kunstner;
+thi Kvinden ejer Evnen i sit Skød,
+ej blot til Liv ved Livet at gengive,
+men til, som Barnet selv, en Vækst at blive,
+der vokser under myndig Røgt og Pleje.
+Den Mand, der virkelig vil Kvinden eje,
+maa som en Gartner al sin Indsigt bruge,
+maa stævne vilde Skud og Ukrudt luge,
+maa, fuld af Kærlighed til Plantens Liv,
+ej altfor nænsom spare Saks og Kniv:
+haard maa han synes, mens hans Hjerte bløder —
+og naar da Frugten sødt i Solen gløder,
+og naar den i et Kys hans Læbe møder,
+da vil den takke Gartneren, hvis Haand
+gav Kærnen under Skallen Liv og Aand.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206119">
+<head>
+  <title>Tredje Akt</title>
+  <source pages="100" facsimile-pages="107"/>
+</head>
+<content>
+
+<text id="drachmann20261206263">
+<head>
+  <firstline>Det dæmrer i den dunkle Skov</firstline>
+  <source pages="104-105" facsimile-pages="111-112"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Jægeren <small>synger.</small></nonum>
+Det dæmrer i den dunkle Skov,
+til Hornets Klang, Hallo! og Hou!
+nu er det Tid at jage:
+dér flygter Hjort paa skærpet Klov,
+men vender sig og spørger,
+hvem der for Hinden sørger?
+Godnat, Hr. Hjort,
+Skynd sig kun bort,
+vi sørger for hans Mage;
+Det var en daarlig Jægersmand,
+<pb n="105" facs="111.jpg"/>der beder Vildt og ikke kan
+af Fruerne sig tage!
+
+<nonum>Kor.</nonum>
+Saa rasler Kvist og Blad,
+saa skilles Løvet ad,
+saa lukker sig bag Jæger og Hunde
+med Taageslør de dæmrende Lunde.
+
+<nonum>Jægeren.</nonum>
+Men som vi jog den slanke Hind,
+der sused bort som Nattens Vind,
+vi standsed ved en Kilde;
+dér stod med Smilehul i Kind
+og Mund som Amors Bue,
+saa morgenfrisk en Frue:
+Godnat! — Goddag!
+hvad er til Behag?
+saa lo den vennemilde;
+vi stod med Bøsse, Horn og Hund,
+med opladt Blik og aaben Mund,
+og endda tav vi stille!
+
+<nonum>Kor.</nonum>
+Saa rasler Kvist og Blad,
+saa skilles Løvet ad,
+saa lukker sig bag Jæger og Hunde
+med Taageslør de dæmrende Lunde.
+
+<nonum>Jægeren.</nonum>
+Saa svaj som Ellebuskens Gren
+hun fletted Arm og strakte Ben
+og slog i Bugter Siden:
+hun tog i Haand os, en for en,
+hun bød os Vand at drikke —
+men Ryggen saa’ vi ikke.
+Det lyse Blik,
+dengang da vi gik,
+os fulgte hele Tiden:
+kun en af os tilbage blev:
+vi sendte Bud omkring og Brev —
+han fandtes aldrig siden.
+
+<nonum>Kor.</nonum>
+Saa rasler Kvist og Blad,
+saa skilles Løvet ad,
+saa lukker sig bag Jæger og Hunde
+med Taageslør de dæmrende Lunde.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206120">
+<head>
+  <title>Fjerde Akt</title>
+  <source pages="108" facsimile-pages="115"/>
+</head>
+<content>
+
+<section id="drachmann20261206121">
+<head>
+  <title>Første Billed</title>
+  <source pages="108" facsimile-pages="115"/>
+</head>
+<content>
+
+<text id="drachmann20261206264">
+<head>
+  <firstline>Den første Gang da jeg stod Brud</firstline>
+  <source pages="110-111" facsimile-pages="117-118"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Kasper.</nonum>
+
+<nonum><center><wrap><small>tager sin Violin frem, spiller og synger.</small></wrap></center></nonum>
+      Den første Gang da jeg stod Brud,
+              — Fedlen ud! —
+      jeg var saa skær og fin af Hud.
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+      Min Mand han var saa ejegod,
+      han spændte Skoen for min Fod,
+      men Baandet bundet var i Hast
+      og Ægteskab og Skorem brast.
+
+<nonum>Kor.</nonum>
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+<pb n="111" facs="117.jpg"/><nonum>Kasper.</nonum>
+      Den anden Gang da jeg stod Brud,
+              — Fedlen ud! —
+      da var ej nær saa fin min Hud.
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+      For Penge købte jeg min Mand,
+      hans Lige fandtes ej i Land,
+      jeg løb og sprang, hvorhen han saa’,
+      til selv han løb og lod mig staa.
+
+<nonum>Kor.</nonum>
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+
+<nonum>Kasper.</nonum>
+      Den tredje Gang da jeg stod Brud,
+              — Fedlen ud! —
+      jeg havde Rynker paa min Hud.
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+      Min Mand var baade vind og skæv,
+      men lige godt han slog sin Væv,
+      han slog, saa Stol og Skammel brast,
+      av av! jeg sad i Væven fast.
+
+<nonum>Kor.</nonum>
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+
+<nonum>Kasper.</nonum>
+      Den sidste Gang da jeg stod Brud,
+              — Fedlen ud! —
+      min Kjortel var et linned Skrud.
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+      Jeg havde kun min blotte Særk;
+      min Mand han var saa knokkelstærk,
+      han tog mig i sin kolde Favn,
+      dér sov jeg bort fra Sorg og Savn.
+
+<nonum>Kor.</nonum>
+Fedlen ud, og Fedlen da, og Fedlen mens vi danser!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206234">
+<head>
+  <firstline>En — to, en — to</firstline>
+  <source pages="111" facsimile-pages="118"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><wrap><small>Naar Visen er endt, rykker Borgervagten frem til Musik.</small></wrap></center></nonum>
+<nonum>Formanden for Borgervagten <small>idet de marscherer paa Stedet.</small></nonum>
+En — to, en — to;
+Borgervagten rykker frem,
+passer godt paa Hus og Hjem,
+vogter Næstens Gods og Guld,
+    drikker sig aldrig fuld.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206265">
+<head>
+  <firstline>Langvejs Færden er Krigsmands Sag</firstline>
+  <source pages="112-113" facsimile-pages="119-120"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Prinsen <small>synger.</small></nonum>
+Langvejs Færden er Krigsmands Sag,
+Verden ligger ham aaben,
+Feltherren stikker for Telt sit Flag,
+  og straks er Soldaten i Vaaben!
+Jægeren kryber i Marken langs Furen,
+tjener paa Maven sit daglige Brød,
+Krigsmanden spiller i Breschen paa Muren
+  Tærning med Fjenden om Liv og Død:
+  vinder han Spillet, se saa kan han synge,
+  danse paa Tomten, hvor Byen blev brændt;
+  Penge i Masser og Piger i Klynge —
+:|: taber han, ja saa er Visen endt!
+
+Langvejs Færden er Taabers Sag,
+hjemme kan Sejren vindes,
+<pb n="113" facs="119.jpg"/>ud af hvert Vindve der stikker et Flag,
+  og Kranse til Krigsmanden bindes!
+Borgeren bejler med Hatten for Brystet,
+hværver sig Kone for Kælder og Bod,
+Krigsmanden ler, naar han Glutten har krystet,
+  gaar, naar hun græder, det unge Blod:
+  Løfter han gav ej, og brød dem ej heller,
+  Faklen han har kun for Brylluppet tændt,
+  nu kan den lyse i Bod og i Kælder,
+:|: slukkes den — ja saa er Visen endt!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206122">
+<head>
+  <title>Femte Akt</title>
+  <source pages="120" facsimile-pages="127"/>
+</head>
+<content>
+
+<section id="drachmann20261206123">
+<head>
+  <title>Første Billed</title>
+  <source pages="120" facsimile-pages="127"/>
+</head>
+<content>
+
+<text id="drachmann20261206266">
+<head>
+  <firstline>Min Fader var fra Flandrens By, fra Flandren var min Broder</firstline>
+  <source pages="121-122" facsimile-pages="128-129"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Fadebursternen.</nonum>
+
+<nonum><center><wrap><small>Har faaet alle Pigerne ud paa Gulvet og stiller dem op; hun danser en Slags Kæde-Dans med dem og synger selv dertil.</small></wrap></center></nonum>
+Min Fader var fra Flandrens By, fra Flandren var min Broder,
+men jeg har lært i Spanjeland at danse hos min Moder.
+— Træd let paa grønne Vold, træd let, I Piger! —
+
+Og jeg var ung og jeg var skøn, mig vilde hvermand have,
+med Ridder dansed jeg og Præst, med Kejser og med Pave.
+
+Jeg dansed op for Himlens Port; dér stod St. Peder inde:
+„Nej Himlen har ej Tilje for slig danselysten Kvinde!“
+
+<pb n="122" facs="128.jpg"/>Da gik jeg mig for Troldens Høj: „Og er Du, Trold, tilstede,
+saa stig herud paa grønne Vold og lad os Dansen træde!“
+
+Han tog mig i sin laadne Favn og stræbte, hvad han kunde,
+vi dansed ret i Luften op, højt over grønne Lunde.
+
+Vi dansed Maanen helt omkuld og alle smaa Planeter,
+vi dansed imod Himlens Dør; vi dansed mod St. Peder.
+
+St. Peder mæled: „Er Du dér, Du dansegalne Kvinde,
+giv Trolden Løbepas — Du kan vel bedre Selskab finde!“
+
+„Vor Tilje blev just skuret blank til Pintse dennesinde,
+saa slip din lede Trold og dans med Englene herinde!“
+— Træd let paa grønne Vold, træd let, I Piger! —
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206124">
+<head>
+  <title>Andet Billed</title>
+  <source pages="126" facsimile-pages="133"/>
+</head>
+<content>
+
+<text id="drachmann20261206214" variant="drachmann1885a0">
+<head>
+  <firstline>Vi elsker vort Land</firstline>
+  <source pages="127-128" facsimile-pages="134-135"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Jægeren <small>synger.</small></nonum>
+      Vi elsker vort Land,
+      naar den signede Jul
+tænder Stjernen i Træet med Glans i hvert Øje,
+      naar om Vaaren hver Fugl
+      over Mark, under Strand
+lader Stemmen til hilsende Triller sig bøje:
+      vi synger din Lov over Vej, over Gade,
+      vi kranser dit Navn, naar vor Høst er i Lade,
+            men den skønneste Krans
+            blir dog <i>din</i>, Sante-Hans!
+den er bunden af Sommerens Hjerter saa varme, saa glade.
+
+<nonum>Kor.</nonum>
+            Men den skønneste Krans o. s. v.
+
+<nonum>Jægeren.</nonum>
+      Vi elsker vort Land,
+      men ved Midsommer mest,
+naar hver Sky over Marken Velsignelser sender,
+      naar af Blomster er flest,
+      og naar Kvæget i Spand
+giver rigeligst Gave til flittige Hænder;
+<pb n="128" facs="134.jpg"/>      naar ikke vi pløjer og harver og tromler,
+      naar Koen sin Middag i Kløveren gumler:
+            da gaar Ungdom til Dans
+            paa dit Bud, Sante Hans!
+ret som Føllet og Lammet, der frit over Engen sig tumler.
+
+<nonum>Kor.</nonum>
+            Da gaar Ungdom til Dans o. s. v.
+
+<nonum>Jægeren.</nonum>
+      Vi elsker vort Land,
+      og med Sværdet i Haand
+skal hver udenvælts Fjende beredte os kende,
+      men mod Ufredens Aand
+      over Mark, under Strand
+vil vi Baalet paa Fædrenes Gravhøje tænde:
+      hver By har sin Heks, og hvert Sogn sine Trolde,
+      dem vil vi fra Livet med Glædesblus holde;
+            vi vil <i>Fred</i> her til Lands,
+            Sante Hans, Sante Hans!
+den kan vindes, hvor Hjerterne aldrig blir tvivlende kolde!
+
+<nonum>Kor.</nonum>
+            Vi vil Fred her til Lands o. s. v.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206215" variant="drachmann20261206214">
+<head>
+  <firstline>Vi elsker vort Land</firstline>
+  <source pages="131" facsimile-pages="138"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Jægeren <small>synger.</small></nonum>
+      Vi elsker vort Land,
+      og vi hilser den Drot,
+som har prøvet og valgt sig den rette Fyrstinde:
+      paa hans Æventyr-Slot
+      kan hver Kvinde, hver Mand
+et Eksempel for Livet i Kærlighed finde!
+      Lad Tiderne ældes, lad Farverne blegne,
+      et Minde vi vil dog i Hjertet os tegne:
+            fra det sagnrige Nord
+            gaar en Glans over Jord —
+det er Genskær af Vidunderlandets fortryllede Egne!
+
+<nonum>Kor.</nonum>
+            Fra det sagnrige Nord o. s. v.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206103">
+<head>
+  <title>Strenge Herrer</title>
+  <subtitle>Skuespil i fire Akter.</subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206216" skip-index="true">
+<head>
+  <title>Motto</title>
+  <firstline>Man er allerede kommen saa vidt hos os med at lade sig indbilde, at det onde Menneske altid er det stærkeste, at det af mange vilde kaldes Unatur („Romantik“), hvis i en Nutidsdigtning et faldent Menneske rejste sig igen, hvis en vildfarende kom i Havn, og en Roman eller et Drama endte lyst. . . </firstline>
+  <dates>
+    <published>1884-01-13</published>
+  </dates>
+  <source facsimile-pages="140"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph max-width="70%">— Man er allerede kommen saa vidt hos os med at lade sig indbilde, at det onde Menneske altid er det stærkeste, at det af mange vilde kaldes Unatur („Romantik“), hvis i en Nutidsdigtning et faldent Menneske rejste sig igen, hvis en vildfarende kom i Havn, og en Roman eller et Drama endte lyst. . . .
+
+<right><i>C. Hostrup.</i></right>
+      „Morgenbladet“,
+Søndag d. 13. Januar 1884.
+</epigraph>
+</body>
+</text>
+
+<text id="drachmann20261206217" skip-index="true">
+<head>
+  <firstline>Skuespillet „Strenge Herrer“, der her for første Gang offentliggøres i sin oprindelige Skikkelse, blev under Navn „Efter Syndefaldet“ i ændret Form opført første Gang paa det kongelige Teater den 30. November 1887</firstline>
+  <dates>
+    <performed>1887-11-30</performed>
+  </dates>
+  <source facsimile-pages="140"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<center><i>(Trykt, men ikke udgivet, 1885.)</i></center>
+
+---
+
+    <small>Skuespillet „Strenge Herrer“, der her for første Gang offentliggøres i sin oprindelige Skikkelse, blev under Navn „Efter Syndefaldet“ i ændret Form opført første Gang paa det kongelige Teater den 30. November 1887.</small>
+</prose>
+</body>
+</text>
+
+<text id="drachmann20261206218" skip-index="true">
+<head>
+  <title>Personerne</title>
+  <source facsimile-pages="141"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<front>
+<castList rend="smallcaps">
+<castItem><role>Rudolphi,</role> <roleDesc>Rentier.</roleDesc></castItem>
+<castGroup rend="braced">
+<castItem><role>Franciska,</role></castItem>
+<castItem><role>Thusnelda,</role></castItem>
+<castItem><role>Isabella,</role></castItem>
+<roleDesc>hans Døtre.</roleDesc>
+</castGroup>
+<castGroup rend="braced">
+<castItem><role>Plade,</role></castItem>
+<castItem><role>Lilielund,</role></castItem>
+<roleDesc>hans Svigersønner.</roleDesc>
+</castGroup>
+<castItem><role>Knud Brink,</role> <roleDesc>medicinsk Kandidat.</roleDesc></castItem>
+<castItem><role>Dr. med. Syrling.</role></castItem>
+<castItem><role>Hoppe.</role></castItem>
+<castItem><role>Myre.</role></castItem>
+<castItem><role>Louis Faust.</role></castItem>
+<castItem><role>Pjerrot.</role></castItem>
+<castItem><role>Doris,</role> <roleDesc>Husjomfru.</roleDesc></castItem>
+<castItem><role>En Sygeplejerske.</role></castItem>
+<castItem><role>En Opvarter.</role></castItem>
+</castList>
+<set rend="center">
+<p>Handlingen foregaar: Første Akt bag Teltene paa Dyrehavsbakken. Anden, tredje, fjerde Akt i en Villa ved Taarbæk. Mellem tredje og fjerde Akt et Tidsrum af et Par Maaneder.</p>
+</set>
+</front>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206104">
+<head>
+  <title>Danmark leve!</title>
+  <subtitle>
+    <line>Blade fra en Rejse paa begge Sider af Grænsen</line>
+    <line>(Foraar 1885)</line>
+  </subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206219" skip-index="true">
+<head>
+  <firstline>Udenfor Nationaliteten er der hverken Kunst, Sandhed eller Liv; der er ingenting, slet ingenting</firstline>
+  <source facsimile-pages="194"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph>— — Udenfor Nationaliteten er der hverken Kunst, Sandhed eller Liv; der er ingenting, slet ingenting.
+
+<right><i>Turgénjew.</i></right>
+</epigraph>
+</body>
+</text>
+
+<text id="drachmann20261206220">
+<head>
+  <title>Postillon-Vise</title>
+  <firstline>Jeg rejste fra vor gode Stad</firstline>
+  <source facsimile-pages="196-197"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg rejste fra vor gode Stad,
+  Det var saa frisk en Morgen,
+  Men Staden selv var ikke frisk —
+  Og brændt var Kongeborgen.
+
+Nuvel! det var dog kun et Hus,
+  Og Huse kan man rejse;
+  Men der var noget <i>inden i</i>,
+  Man først skal sammensvejse.
+
+<i>Hvem</i> der vel evner det? Gud véd!
+  Jeg sætter Horn for Munden
+  Og sætter til Vorherre Lid —
+  Det er dog bedst, i Grunden.
+
+Jeg sætter Hornet for min Mund
+  Og Sporen i min Krikke;
+  Min Ganger hedder Pegasus
+  — En Krik’ det er hun ikke!
+
+Nej; intet Øgenavn jeg be’er:
+  Hun bar mig dog saa trolig;
+  <i>Hun</i> kan ej for, at Tiden led
+  Og hun blev mere rolig.
+
+Mærkværdigt nok; den slemme Tid
+  Blir mer og mer balstyrig —
+  Kan hænd’s, hun netop <i>derfor</i> blev
+  Saa meget mindre fyrig!
+
+Dog har hun „Blod“ i sig endnu,
+  Og trave ud, det kan hun;
+  Og blev hun „spag“, det tages maa
+  I relativ Forstand kun.
+
+<pb n="190" facs="196.jpg"/>Saa rejser vi da, hun og jeg,
+  Som to, der hører sammen;
+  Og Maalets Alvor deler vi,
+  Saa vel som Vejens Gammen.
+
+Hun strækker ud — hun flyver jo,
+  Nej se, min Hest faar Vinger.
+  Saa sætter Hornet jeg for Mund
+  Og blæser, saa det klinger:
+
+En Sang, som ej ved Splid og Kævl,
+  Men helst ved <i>Haab</i> vil dvæle —
+  Kan hænd’s, et Ekko svarer mig
+  Fra ligestemte Sjæle!
+</poetry>
+</body>
+</text>
+
+<section id="drachmann20261206125">
+<head>
+  <title>Frisk Luft</title>
+  <source pages="191" facsimile-pages="198"/>
+</head>
+<content>
+
+<section id="drachmann20261206126">
+<head>
+  <title>Første Kapitel</title>
+  <subtitle>Fire i Kupéen.</subtitle>
+  <source pages="191" facsimile-pages="198"/>
+</head>
+<content>
+
+<text id="drachmann20261206221">
+<head>
+  <firstline>Har Du Vejr i Dig endnu</firstline>
+  <source pages="192" facsimile-pages="199"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Har Du Vejr i Dig endnu:
+Løs da for din Tunge;
+Tiltal frit enhver med Du,
+    De gamle som de unge.
+Er vi spundet kunstig ind:
+Bort med Edderkoppens Spind;
+Dybt paa Bunden af hvert Sind
+    En Sommerfugl har Rede.
+
+Kald den ikke Døgnets Fugl
+Mellem Dagens Larver:
+Aaret rundt, fra Jul til Jul,
+    Den bærer Haabets Farver;
+Evig lys og skøn, som den,
+Ingens Fjende, Hvermands Ven,
+Morgnens Sang blandt sunde Mænd
+    Udflagrer fra din Rede.
+
+Op med Glugger, op med Favn!
+Hvorfor er I bange?
+Hvem gav Haabet Øgenavn,
+    Som var det Mørkets Fange?
+Hvem er ej Vorherres Barn?
+Var vi hildet end i Garn,
+Var vi dykket selv i Skarn;
+    En Frelse staar os rede!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206127">
+<head>
+  <title>Tredje Kapitel</title>
+  <subtitle>Fagre Land!</subtitle>
+  <source pages="198" facsimile-pages="205"/>
+</head>
+<content>
+
+<text id="drachmann20261206222">
+<head>
+  <firstline>Fagre Land!</firstline>
+  <source pages="199-200" facsimile-pages="206-207"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Fagre Land!
+Saga støtter Skjoldet imod Knæet,
+Ridser Runer under Kæmpetræet,
+  Kalder Helte hjem fra Vikingtog;
+Og som Fisk i Stime de sig flokker,
+Solens Guld i Glød om gyldne Lokker,
+  Sølverhjaltet Sværd langs røde Brog.
+
+<pb n="200" facs="206.jpg"/>Fagre Strand!
+Skuden slynger Vimplen imod Skyen,
+Kirken løfter Spiret over Byen,
+  Koret svulmer af Te Deums Røst;
+Orlogshæder paa den dybe Bølge,
+Admiral og Gast i samme Følge,
+  Havets Pulsslag i et Sømandsbryst.
+
+Fagre Mark!
+Bøssens Løb bag Gærdets Volde blinker,
+Skuddet lyner, Røgens Kranse vinker
+  Tapre Skarer frem til Sejersdød;
+Ædelvildt kan fældes under Jagten,
+Ædle Sønner faldt mod Overmagten,
+  Marken gemmer Mindet i sit Skød.
+
+Fødejord!
+Drukket har Du Blod og salte Taarer,
+End dog strømmer Kraft i dine Aarer,
+  End dit Hjertes Puls i Hjerter slaar;
+Endnu kan vor Røst Te Deum synge,
+Endnu fylker Tapperhed sin Klynge,
+  End vort gamle Danmarks Land bestaar!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206128">
+<head>
+  <title>Højskamling</title>
+  <source pages="200" facsimile-pages="207"/>
+</head>
+<content>
+
+<section id="drachmann20261206129">
+<head>
+  <title>Første Kapitel</title>
+  <subtitle>Rejsen derud.</subtitle>
+  <source pages="200" facsimile-pages="207"/>
+</head>
+<content>
+
+<text id="drachmann20261206223">
+<head>
+  <firstline>Gammel Gaard paa gammel Grund</firstline>
+  <source pages="201-202" facsimile-pages="208-209"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Gammel Gaard paa gammel Grund,
+  Vidt til Væg, skøndt lavt til Lofte,
+Velkomstsmil om Alvorsmund,
+  Hjertet varmt bag Vadmelskofte;
+Denne Patriark er <i>Mand</i>,
+  Mærket ej af Tidens Vunde:
+  Det er Danmarks Hædersstand,
+  Det er Landets Odelsbonde!
+
+Denne Viv er mild i Ord,
+  Stærk af Sjæl, om ej af Lemmer,
+Fredens Alf bag Arnen bor,
+  Ude, inde Du det nemmer;
+Bænket under gæstfrit Tag
+  Intet artigt Bud Dig tvinger:
+  Ordet farer vel i Mag,
+  Tanken løfter sig med Vinger!
+
+Op ved Gry i Stald og Lo,
+Arbejdsdragt og Arbejdshænder,
+Aftnen er til Gammens-Ro,
+  Hvor den muntre Lampe brænder;
+Bondesønnen skifter Ham,
+  Lader regnvaad Kittel tørre,
+  Holder Dovenskab for Skam,
+  Men Vankundighed for større!
+
+Bondens Datter, som hans Søn,
+  Sparer ikke sunde Kræfter,
+Oppebærer Arbejdsløn —
+  Slaar saa Bogens Sider efter,
+Dykker sig i Kundskabs Bad,
+  Fin Natur og grove Hænder:
+  Det er her — ja spørg kun ad —
+  Hvor vor Grænse-Baune brænder;
+
+<pb n="202" facs="208.jpg"/>Og den kaster Blink mod Syd,
+  Og det fanges op dernede,
+Hvor den samme Streng gi’r Lyd,
+  Samme Hænder Baalet frede;
+Hvad er Skellet? kun en Pæl
+  Rammet ned af Magtbuds Hammer:
+  Hellig Ild fra Sjæl til Sjæl
+  Over Landegrænsen flammer!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206130">
+<head>
+  <title>Tredje Kapitel</title>
+  <subtitle>Skamlingsbanke.</subtitle>
+  <source pages="212" facsimile-pages="219"/>
+</head>
+<content>
+
+<text id="drachmann20261206224">
+<head>
+  <firstline>Vær uden Frygt, Du Jomfru god</firstline>
+  <source pages="212" facsimile-pages="219"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vær uden Frygt, Du Jomfru god;
+Det er de gærende Tider,
+Men Sønnen er Arving til Faderens Blod —
+Det skal dog vel kendes omsider;
+Vær dobbelt fast i dit Haab, din Tro,
+Nu har din Gerning et Maal for to,
+Du stille Jomfru i Præstens Bo,
+    Hvor Tiden saa sagtelig skrider!
+
+Vær uden Frygt, Du Datter fin;
+Din Fader var blandt de gæve,
+Og dækker en Gang ham de hvide Lin,
+Af Dig vil sit Amen! han kræve;
+Du hyller ham ind i din varme Bøn,
+Saa ser Du i Øjet hans eneste Søn —
+O der er Taarers Løsen i Løn,
+    Som Hjerteskatten kan hæve!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206225">
+<head>
+  <firstline>Det er Volden, af Naturen rejst</firstline>
+  <source pages="212" facsimile-pages="219"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det er Volden, af Naturen rejst,
+Mur mod Fjender, Maal for Folke-Stævne;
+Her ved Støtten blir den Fane hejst,
+Som den fattigste sin Arv tør nævne.
+Selve Støtten som en Flagstang synes;
+Her med Ord fra Højens Top der lynes,
+Indtil Sværdslag dirrer i hver Tanke.
+Det er Danmarks gamle Helligdom,
+Strenge Tider paa de store kom,
+Højen maner: Se Dig for og om! …
+Det er Sønderjyllands Skamlingsbanke.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206226">
+<head>
+  <firstline>Du spidser tidt din Tunge til</firstline>
+  <source pages="218" facsimile-pages="225"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du spidser tidt din Tunge til
+Og fløjter skarpt: Vi vil, vi vil —
+    Ja vi vil ud at slaa’s nu!
+Hvad slaa’s I for? Kun En det véd,
+Og han kan sige Dig Besked:
+    Det er den pure Trods, Du!
+
+Slaa af paa dit — og Du paa dit,
+Og bo og byg i Huset frit,
+    Som vi Smaafugle gør’ det;
+Men kommer der med Vold ved Nat
+En fremmed Tyv, saa tag ham fat —
+    Lad se, om Fyren tør det!
+
+At slaa for Rede, Hus og Hjem,
+Den Sag, den er saa ligefrem,
+    Som nogen Sag kan være.
+Ved Genbyrdsstrid og huslig Kiv
+Forgiftes kun det korte Liv —
+    Skal sligt en Fugl Jer lære?
+
+Vi frygter Ugle, Ræv og Kat,
+Aarvaagen i vort lille Krat
+    Bestandig I os finder;
+Men opstaar Strid imellem os,
+Vi glemmer ej, at <i>skal</i> vi slaa’s,
+    Saa har vi ydre Fjender!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206227">
+<head>
+  <firstline>Se, det lysner — Aandens Solblink falder</firstline>
+  <source pages="223" facsimile-pages="230"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Se, det lysner — Aandens Solblink falder
+Over Skarer af forskellig Alder,
+  Vidt forskellig Dont, Natur, Forstand.
+Enfolds Barn staar her ved højtbegavet:
+Nu gaar Bølgen over Folkehavet,
+  Samme Løftning gennem hver en Mand.
+
+Og det var, som Bjergets Indre bæved,
+Som om hver fra Græssets Brink blev hævet
+  Op mod Verdner af en ukendt Pragt.
+Bristed Boblen? — sank de stolte Strømme?
+Naa, saa brist! I Folkehjertets Drømme
+  Holder Ærens Røst sin Nattevagt.
+
+Gennem tunge Tider, gennem mørke,
+Som en Skare gennem Sandets Tørke,
+  Baner Folkets Længsel sejgt sig frem;
+Den kan ledes ret — og ledes ilde —
+Men til sidst den finder Bjergets Kilde,
+  Som har Udspring højt i Sandheds Hjem.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206131">
+<head>
+  <title>Blandt dem, der venter</title>
+  <source pages="224" facsimile-pages="231"/>
+</head>
+<content>
+
+<section id="drachmann20261206132">
+<head>
+  <title>Første Kapitel</title>
+  <subtitle>Kolding og Ruiner.</subtitle>
+  <source pages="224" facsimile-pages="231"/>
+</head>
+<content>
+
+<text id="drachmann20261206228">
+<head>
+  <firstline>Min Frue, hvorfor sitrer vel</firstline>
+  <source pages="225" facsimile-pages="232"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Min Frue, hvorfor sitrer vel
+  Den skønne Mund, den fine Kind,
+Og hvorfor gaar der Skygger vel
+  Saa tidt igennem Deres Sind?
+  De véd det ej; De svarer blot,
+  At, som De har det, er det godt —
+  Kun ønsked De, at kunne
+                Dø for en ædel Sag!
+
+Ak, først maa vi dog <i>leve</i> vel,
+  Betænk den Ting, min Frue god;
+Til Livet fordres, mærk det vel,
+  Det daglige, det største Mod.
+  Har vi som Pligtens svorne Ven
+  Hvert Aar lagt Dag til Time hen,
+  Saa vil vi paa <i>vor sidste</i>
+                Dø for en ædel Sag!
+
+Min Frue, De har Fantasi,
+  Som næres vil af Fantasi,
+Der vaander sig dér indeni
+  En krank, urolig Melodi.
+  Sligt har vor Tid, af alting ked,
+  — tro mig — paa min Samvittighed;
+Bekæmp vor Tid, min Frue:
+                Lev for en ædel Sag!
+
+De studser; og det fine Blod
+  Bag Hudens Hylster røber sig:
+„Jeg mener dog, vor Tid er god,
+  Jeg, som dens „Værker“ køber mig,
+  Ja, køber Deres egne med
+  Og kan citere Sted paa Sted,
+  Der viser, hvad De mener
+                Om <i>Tidens</i> ædle Sag!“
+
+Min Frue, hvorfor rippe vel
+  Bestandig op i gammel Strid?
+Jeg har paa Forhaand tabt — javel —
+  Som Barn og Ætling af vor Tid!
+  Men der kan fra et „daarligt“ Hjem
+  Ved Livets Tugt gaa Spirer frem,
+  Som stræber, selv i Skyggen,
+                mod Lysets ædle Sag!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206133">
+<head>
+  <title>Andet Kapitel</title>
+  <subtitle>Paa en nordslesvigsk Gaard.</subtitle>
+  <source pages="234" facsimile-pages="241"/>
+</head>
+<content>
+
+<text id="drachmann20261206229" skip-index="true">
+<head>
+  <firstline>Fædrelandet kan undvære enhver af os; men ingen af os kan undvære Fædrelandet. Ve den, som mener, at han kan det, og dobbelt Ve den, som mener, at han intet Fædreland har. — Udenfor Nationaliteten er der hverken Kunst, Sandhed eller Liv; der er ingenting, slet ingenting</firstline>
+  <source pages="234" facsimile-pages="241"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph>Fædrelandet kan undvære enhver af os; men ingen af os kan undvære Fædrelandet. Ve den, som mener, at han kan det, og dobbelt Ve den, som mener, at han intet Fædreland har. — Udenfor Nationaliteten er der hverken Kunst, Sandhed eller Liv; der er ingenting, slet ingenting.
+
+<right><i>Turgénjew.</i></right>
+</epigraph>
+
+<prose>
+<center><small>(Senest citeret af Forfatteren Karl Hede: „Højskamling eller Skamlingsbankes Historie“.)</small></center>
+</prose>
+</body>
+</text>
+
+<text id="drachmann20261206230">
+<head>
+  <firstline>Hopla! Du raske Ganger</firstline>
+  <source pages="235-236" facsimile-pages="242-243"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hopla! Du raske Ganger;
+Tøjet er pudset og Klingen er blank:
+Det er de danske Husarer,
+Hver Karl i Sadlen saa rank.
+
+<pb n="236" facs="242.jpg"/>Hver Karl en Del af det hele,
+Lydig mod Fanen og „Ka’l for sin Hat“:
+Det er de danske Husarer,
+Med Tysken de leger Tagfat.
+
+Kan være, de bider i Græsset,
+Thi Fjenden derovre har fylket sig tæt:
+Det er de danske Husarer,
+De fægter for Ære og Ret.
+
+De funklende Klinger i Næven;
+Fanen i Spidsen, og Rækkerne frem!
+Det er de danske Husarer —
+Af dem kom kun Hestene hjem.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206231">
+<head>
+  <firstline>Lad Søen kun søle ind over Dæk</firstline>
+  <source pages="237" facsimile-pages="244"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Lad Søen kun søle ind over Dæk,
+Lad Skibet stønne og knage;
+Dér staar Kaptajnen de Døgn i Træk,
+Sydvestens Rem under Hage;
+Han staar for Styret paa Broen støt,
+Med Kikkerten klemt i Næven —
+Aldrig har Øjet en Fare mødt,
+Som Hjertet undveg med Bæven.
+
+Han kender sig selv, sit Skib, sin Dont,
+Han véd, hvad Skuden kan taale;
+Hvad saa? om en Passager faar ondt,
+Et Barn begynder at skraale!
+Præcist i Maskinen Stemplerne slaar —
+Lad Røgen i Røret saa hvæse;
+Paa Broen deroppe Kaptajnen staar,
+Mod Vinden den vejrende Næse.
+
+Det er, som han lugted mod Landet sig frem
+Igennem Havrøg og Taage;
+Han „logger“ sin Fart og han blinker sig hjem
+Med Øjnenes saltsprængte Laage.
+Saa stiger en Passager til ham op
+Og nikker: Vi naaede dog Landet!
+Kaptajnen ler i sin Kaffekop:
+For Pokker, har <i>han</i> tænkt andet? —
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206232">
+<head>
+  <firstline>Du tror, og syn’s det end absurd</firstline>
+  <source pages="248" facsimile-pages="255"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du <i>tror</i>, og syn’s det end absurd,
+Du tror dog, at hver Markens Urt
+Vil føres frem til Lys fra Vintrens Fængsel;
+Som Spiren sprænger dybest Sne,
+Du tror, at en Gang <i>det</i> vil ske,
+Hvortil Du, fangne Jomfru, har Forlængsel.
+
+Du <i>haaber</i>, skønt det hvisker tidt,
+At Haabet kun gør korte Skridt
+Om Kap med Voldsmand klædt i Staal og Plade;
+Men klinger end hans Jern med Hast,
+Den fangne Jomfru haaber fast,
+At han for Overmand sit Liv vil lade.
+
+Men fremfor alting <i>elsker</i> Du,
+Saa ren i Sjæl, saa varm i Hu,
+Med al dit Væsens yderste Formue:
+Dit Sprog, dit Folk, dit Land, dets Ret —
+Og Du skal føres hjem af det,
+Vor fangne Brud, en Gang som Husets Frue!“
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206233">
+<head>
+  <firstline>Vi venter, vi, der har et Haab</firstline>
+  <source pages="249-250" facsimile-pages="256-257"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vi venter, vi, der har et Haab,
+  Som bærer os igennem trange Stunder,
+Vi venter, vi, der fik en Snevands Daab,
+  Hvori de kælne Spirer bukker under:
+  Vi venter med taalmodigt Sind,
+  Og skulde Rosen falme paa vor Kind,
+  <i>Den</i> Jomfrupryd vor Enkestand ej ænser:
+    Vi sætter først vor faste Tro til Gud,
+    Og saa til Folke-Rettens store Bud,
+    Der flytted Troner — og kan flytte Grænser.
+
+Vi elsker, vi, der har en Skat,
+  En Helligdom, som Nonnen i sin Celle,
+Vi freder om den, vaagen, Dag og Nat,
+  Som skulde Vagtens Gerning Livet gælde:
+  Vi elsker af et barnligt Sind,
+  Og farver Kærlighedens Blus vor Kind,
+  Vi véd knap selv, hvorfra den Skælven kommer:
+    Vi elsker Modersmaalets søde Klang,
+    Vor Favn i Fængslet aabnes for den Sang,
+    Der flyver hid til os fra Danmarks Sommer.
+
+O Tak til Dig, vor Gud, der gav
+  Os Tro og Haab og Kærlighed til Livet;
+Vi staar ej ved en dyb og aaben Grav,
+  Kun ved en Kløft, hvis Maal af Mand blev givet:
+<pb n="250" facs="256.jpg"/>  Vi huser intet hævnfuldt Sind,
+  Men menneskeligt flammer paa vor Kind
+  <i>Den</i> Rødme, som er Urets tavse Dommer:
+    Hen over os kan Tidens Bølger gaa,
+    Men én Gang vil de samme Bølger naa
+    Didhen, hvorfra Forargelsen nu kommer!
+</poetry>
+</body>
+</text>
+
+<text id="anonym1800de20261206100" author="anonym1800de" lang="de">
+<head>
+  <firstline>So wir schiessen, ja</firstline>
+  <source pages="250" facsimile-pages="257"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+So wir schiessen, ja,
+Und wir stecken, ja,
+    Und wir hauen alle, alle todt!
+    Hulia, lalalala, lalalala osv....
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206144">
+<head>
+  <title>Tredje Kapitel</title>
+  <subtitle>Danmark leve!</subtitle>
+  <source pages="251" facsimile-pages="258"/>
+</head>
+<content>
+
+<text id="drachmann20261206235">
+<head>
+  <firstline>Krigen er ude, den ganger paa Rov</firstline>
+  <source pages="254-255" facsimile-pages="261-262"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Krigen er ude, den ganger paa Rov,
+  Nu plovkører Kuglerne Marken,
+  Heden blir trampet af Hestenes Hov,
+  Det lysner op i den nære Skov,
+  Hvor Stammen staar flænget for Barken:
+    Fjenden er i Landet! Krigen i Gang!
+    Saa synger Slesvig sin Kæmpesang.
+
+Rejser sig Skyggernes jordede Hær
+  Og vil I evindelig stride?
+  Svaret blir slængt med de malmede Spær,
+  Det raaber herud fra de stumme Trofæer,
+  Fra Kæmpernes stungede Side:
+    Fjenden er i Landet! Død og Fordærv!
+    Nu bringer Nøden sin blodige Skærv.
+
+Ser da det bristende Øje min Søn
+  Og ligger han fældet paa Valen:
+<pb n="255" facs="261.jpg"/>  Saa ser jeg vel ogsaa den straalende Løn,
+  Løvfanen svinges saa foraarsgrøn
+  Til Hejmdals Hanernes Galen:
+    Isted er vundet! Slesvig er dækt!
+    Paa Porten er kastet den holstenske Knægt.
+
+Krigen er ude — den rejser sig rapt,
+  Nu bliver vel Spillet det sidste;
+  Værnet staar øde, som Mindet har skabt,
+  Dybbøl er stormet, og Øen er tabt —
+  Det var dog for meget at miste.
+    Æren er vundet! En imod to —:
+    Det lader vi vel paa en Sandhed bero.
+
+Krigen er ude. Den blusser igen;
+  Skal Borger mod Borger nu stride?
+  Rejser jer, rejser jer, Fædrelands Mænd,
+  Vend saa det mørknede Øje derhen,
+  Hvor Slesvig er stunget i Side:
+    Fanden er i Landet! Fanden i Vold ...
+    Vorherre for Danmark er Sværd og Skjold!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206105">
+<head>
+  <title>Alkibiades</title>
+  <subtitle>
+    <line>eller</line>
+    <line>Grækere i Forfald</line>
+    <line>Et tragisk Drama i fem Handlinger</line>
+    <line>(Foraar 1886)</line>
+  </subtitle>
+</head>
+<content>
+
+<text id="drachmann20261206236" skip-index="true">
+<head>
+  <title>De optrædende Personer</title>
+  <source facsimile-pages="265"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<front>
+<castList>
+<castItem><role><sc>Alkibiades,</sc></role> <roleDesc><sc>Klejnias Søn.</sc></roleDesc></castItem>
+<castItem><role><sc>Hipparete,</sc></role> <roleDesc><sc>hans Hustru.</sc></roleDesc></castItem>
+<castItem><role><sc>Kallias,</sc></role> <roleDesc><sc>hans Svoger.</sc></roleDesc></castItem>
+<castItem><role><sc>Axiochos,</sc></role> <roleDesc><sc>hans Onkel.</sc></roleDesc></castItem>
+<castItem><role><sc>Timandra,</sc></role> <roleDesc><sc>hans Veninde.</sc></roleDesc></castItem>
+<castItem><role><sc>Damon,</sc></role> <roleDesc><sc>hans Yndlingsslave.</sc></roleDesc></castItem>
+<castItem><role><sc>Antiochos,</sc></role> <roleDesc><sc>hans Skibschef.</sc></roleDesc></castItem>
+<castItem><role><sc>Theramenes,</sc></role> <roleDesc><sc>Strateg og Politiker.</sc></roleDesc></castItem>
+<castItem><role><sc>Adejmantos,</sc></role> <roleDesc><sc>ligeledes.</sc></roleDesc></castItem>
+<castGroup rend="braced">
+<castItem><role><sc>Kritias,</sc></role></castItem>
+<castItem><role><sc>Thrasybulos,</sc></role></castItem>
+<castItem><role><sc>Thrasyllos,</sc></role></castItem>
+<castItem><role><sc>Charmides,</sc></role></castItem>
+<castItem><role><sc>Polemarch,</sc></role></castItem>
+<castItem><role><sc>Polystratos,</sc></role></castItem>
+<castItem><role><sc>Pherecles,</sc></role></castItem>
+<castItem><role><sc>Pulytion,</sc></role></castItem>
+<castItem><role><sc>Andokides,</sc></role></castItem>
+<roleDesc><sc>Adelsmænd, de fornemste „hetairister“, Alkibiades’ politiske Venner.</sc></roleDesc>
+</castGroup>
+<castItem><role><sc>Mantitheos,</sc></role> <roleDesc><sc>Senator.</sc></roleDesc></castItem>
+<castItem><role><sc>Apsepion,</sc></role> <roleDesc><sc>ligeledes.</sc></roleDesc></castItem>
+<castItem><role><sc>Phaiax,</sc></role> <roleDesc><sc>ung Adelsmand.</sc></roleDesc></castItem>
+<castItem><role><sc>Skuespilleren Hegemon.</sc></role></castItem>
+<castItem><role><sc>Astrologen Meton.</sc></role></castItem>
+<castItem type="list"><roleDesc><small><sc>Archon-Basileus</sc>, <sc>Heliast</sc>, <sc>Præst</sc>, forskellige Embedsmænd, <sc>Borgere</sc> af de politiske Partier. Typer ud af Folket. Hetærer, Fløjtespillersker, Danserinder, Adelsmændenes Slaver, en Sømand, Soldater, Matroser, Bueskytter, Tempelvagt, Herolder, Gesandter fra Sparta og fra Egesta. Kvinder af Folket.</small></roleDesc></castItem>
+<castItem><role><sc>Nikias,</sc></role> <roleDesc><sc>Feltherre og Politiker.</sc></roleDesc></castItem>
+<castItem><role><sc>Lamachos,</sc></role> <roleDesc><sc>Feltherre.</sc></roleDesc></castItem>
+<castGroup rend="braced">
+<castItem><role><sc>Demagogen Androkles,</sc></role></castItem>
+<castItem><role><sc>Pythonikos,</sc></role> <roleDesc><sc>Sykofant,</sc></roleDesc></castItem>
+<castItem><role><sc>Dioklejdes,</sc></role> <roleDesc><sc>ligeledes,</sc></roleDesc></castItem>
+<castItem><role><sc>Metøken Teukros,</sc></role></castItem>
+<castItem><role><sc>Philokles,</sc></role> <roleDesc><sc>Demagog,</sc></roleDesc></castItem>
+<roleDesc><sc>af Folkepartiet.</sc></roleDesc>
+</castGroup>
+<castGroup rend="braced">
+<castItem><role><sc>Pejsandros,</sc></role></castItem>
+<castItem><role><sc>Charikles,</sc></role></castItem>
+<roleDesc><sc>Førere for Oligarkerne.</sc></roleDesc>
+</castGroup>
+<castItem><role><sc>Kong Agis i Sparta</sc></role></castItem>
+<castItem><role><sc>Timaia,</sc></role> <roleDesc><sc>hans Dronning.</sc></roleDesc></castItem>
+<castItem><role><sc>Endios,</sc></role> <roleDesc><sc>første Ephor.</sc></roleDesc></castItem>
+<castItem><role><sc>Euander,</sc></role> <roleDesc><sc>dronningens Broder.</sc></roleDesc></castItem>
+<castItem type="list"><roleDesc><small><sc>Chalkideus</sc>, <sc>Derkyllidas</sc>, <sc>Geradas</sc>, Befalingsmænd over Krigere. <sc>Paidaret</sc>, <sc>Pleistonax</sc>, <sc>Demaratos</sc>, adelige Ynglinge. Ephorer, en Løber, en Spejder, et Sendebud, Hopliter, Vagt, Heloter. Thrakiske Krigere, persiske Slaver og Slavinder.</small></roleDesc></castItem>
+</castList>
+<set rend="center">
+<p>Første Handling og anden Handling: i Athen. Tredje Handling: i Sparta. Fjerde Handling: dels i Athen dels paa Thrakiens Kyst. Femte Handling: hos Satrapen Pharnabazus paa Lilleasiens Kyst.</p>
+<p>Tidsrummet: den peloponnesiske Krig.</p>
+</set>
+</front>
+</text>
+
+<text id="drachmann20261206237" lang="fr" skip-index="true">
+<head>
+  <firstline>Il semble qu’ Alcibiade, comme un génie tutélaire, portait en lui la bonne et la mauvaise fortune d’ Athènes. Son élévation ouvrait pour la République l’ère des victoires et de la puissance; sa chute marquait les temps des défaites et de l’abaissement. — Athènes perdit la liberté l’année même ou Alcibiade perdit la vie!</firstline>
+  <source facsimile-pages="266"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="fr">Il semble qu’ Alcibiade, comme un génie tutélaire, portait en lui la bonne et la mauvaise fortune d’ Athènes. Son élévation ouvrait pour la République l’ère des victoires et de la puissance; sa chute marquait les temps des défaites et de l’abaissement. — Athènes perdit la liberté l’année même ou Alcibiade perdit la vie!
+
+Et nul doute, que seul peut-être des hommes du monde antique, Alcibiade, transporté soudain dans le monde moderne, ne se sentit aussitôt familier à cette existence nouvelle, et ne fût le premier à Paris, de même qu’il était le premier à Athènes et le premier à Sparte. On le voit dans la vie privée, joueur magnifique, duelliste invincible, sportman renommé, arbitre de la mode, homme à beaux mots et à bonnes fortunes; dans la vie publique, général, ministre d’État, ambassadeur, orateur et chef de parti à l’Assemblée, et, aux époques de troubles, dictateur.
+
+Les temps contemporains mêmes ont eut leurs Alcibiades dans la politique et dans l’armée. — La vie d’Alcibiade doit être un exemple pour les ambitieux de tous les temps qui s’appuient sur la faveur populaire. „Le peuple“, disait Phocylide, „est mouvant comme le sable de la mer“. On ne s’élève que pour tomber.
+
+Si on juge Alcibiade avec impartialité, comme homme, comme homme politique et comme homme de guerre, on aura la certitude que sa mauvaise fortune presque constante ne vint ni de ses excès, ni de ses fautes, mais du millieu impossible où le sort l’avait jeté.
+
+L’histoire d’Athènes est le martyrologe de ses héros.
+
+<right><i>Henry Houssaye:</i></right>
+<right><small><i>Histoire d’Alcibiade.</i> Troisième Édition II.</small></right>
+</epigraph>
+</body>
+</text>
+
+<section id="drachmann20261206134">
+<head>
+  <title>Første Handling</title>
+  <subtitle>Forspillet paa Torvet i Athen.</subtitle>
+  <source pages="260" facsimile-pages="267"/>
+</head>
+<content>
+
+<text id="drachmann20261206238">
+<head>
+  <firstline>Hvem gjorde Nattens Stjerner til Faar i Faarefold</firstline>
+  <source pages="267" facsimile-pages="274"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><small>Sang bag Scenen af Drikkebrødre.</small></center></nonum>
+<nonum>Strofe:</nonum>
+Hvem gjorde Nattens Stjerner til Faar i Faarefold
+  og Maanens Lygte til en gammel Hyrdes:
+Hej! Nattens Børn blir baaren fra Stævnet paa et Skjold —
+  den Nat, hvori der elskes og myrdes.
+
+<nonum>Modstrofe:</nonum>
+Hvast funkler Himlens Stjerner som Rævens lystne Blik
+  fra Kløften, i hvis Dyb en domfældt styrtes:
+ved Nattens Tyvelygte vor Dyd sin Bane fik —
+  den Nat, hvori der elskes og myrdes.
+
+<nonum>Kor:</nonum>
+Vor Dyd er Dagens Fabel om Faar i Faarefold,
+  vort Udtryk er den gode gamle Hyrdes:
+ved Natten er vi Stimænd, dækt under Mørkets Skjold —
+  den Nat, hvori der elskes og myrdes!
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206239">
+<head>
+  <firstline>Tre Gange først omkring Apollons Støtte</firstline>
+  <source pages="271-272" facsimile-pages="278-279"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><small>river en Lyra fra en af Kvinderne.</small></center></nonum>
+Tre Gange først omkring Apollons Støtte;
+langsomt — kun langsomt bør I Foden flytte,
+mens Fløjten fælder ham sin bløde Graad.
+Er det mon Duggen, som gør Kinden vaad —?
+o Du, som var saa morgenfrisk og kaad:
+her vier jeg Dig Dødens Aftenhymne!
+<nonum><center><wrap><small>Reciterer til Akkorder paa Lyren og under Fløjternes dæmpede Ledsagelse:</small></wrap></center></nonum>
+Se, Skyggen fra Platanen søger ned
+igennem Haven, der mod Søen hælder;
+den vokser, bliver kæmpestor og bred:
+Mulmets Herold, som Nattens Ankomst melder;
+den dækker Græs og Blomst og Kildens Kumme,
+for <i>den</i> blir alle Fuglerøster stumme,
+Du hører Træets Blad, der faldt til Jord.
+<pb n="272" facs="278.jpg"/>Tavs ligger Haven, skummel ligger Stranden —
+men lyt! — derude synges der i Kor:
+Posejdons Døtre, kædet til hinanden.
+
+Der synges om de dødeliges Lod:
+se, Dagen hælder, Livets Skygge falder,
+den store Nat opsluger Jordens Børn,
+mildnes ved Offer ej, ved fagrest Alder;
+i Kunstner-Rus Olympens høje Guder
+skabte vor Jord, saa rig, saa lys, saa skøn,
+men, ædru, strakt paa Morgendagens Puder,
+beklipped Værket de — det var vor Løn!
+De satte Dødens Mærke, som en Gaade,
+<i>Olympen</i> vel, men Jorden ej kan raade;
+de satte Bøder for hver Lyst, vi nød,
+de drypped salte Taarer paa vort Brød,
+Malurt i Vinens Bæger de os blanded —
+den skønne Jord ved <i>Smerten</i> blev forbandet!
+
+Dog, mere naadig end den høje Himmel,
+Havdybet fra de skjulte Kræfters Vrimmel,
+— de kogende, de kolde Strømmes Kilder —
+lod Aphrodite stige fra sit Skød.
+Ved Smil hun vore Smerter os formilder,
+i Favntag ved sin Barm saa skumhvid-blød
+hun vier ved sit Kys os ind til Livet,
+Elskovens Liv — den mystisk-dybe Død.
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206240">
+<head>
+  <firstline>Karyapis var en Slagter</firstline>
+  <source pages="276" facsimile-pages="283"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>En Slagterdreng <small>med et Trug paa Skuldren, kommer fløjtende ind; synger.</small></nonum>
+Karyapis var en Slagter,
+saa blev han en Folkeleder,
+saa hakked han Folket til Pølser —
+    og aad sine Pølser selv.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206135">
+<head>
+  <title>Anden Handling</title>
+  <source pages="283" facsimile-pages="290"/>
+</head>
+<content>
+
+<section id="drachmann20261206136">
+<head>
+  <title>Første Optrin</title>
+  <subtitle>Folkeforsamlingen paa Pnyx</subtitle>
+  <source pages="283" facsimile-pages="290"/>
+</head>
+<content>
+
+<text id="drachmann20261206241">
+<head>
+  <firstline>Fortæl: hvorfor maatte de Blomster vel dø</firstline>
+  <source pages="289" facsimile-pages="296"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Kvinderne ved Adonisfesten.</nonum>
+<nonum><center><small>Sang udenfor Scenen.</small></center></nonum>
+Fortæl: hvorfor maatte de Blomster vel dø,
+som Vaaren gav Liv i det spirende Frø?
+        grønnes og dø!
+saa byder de møriske Love.
+        Adonis, Adonis,
+        vi bringer Dig Gaver:
+dit Legem er skrinlagt i Kvindernes Haver;
+Du grønnes til Live, Du blegner i Død,
+Du lægges i Kyprias sitrende Skød,
+        Anemonen i vaarmilde Skove!
+
+Persephone, Dronning, Du høre paa mig:
+den Yngling i Døden ej tilfalder dig;
+        dele med mig!
+saa byder de vekslende Love. —
+        Adonis, Adonis,
+        vi bringer dig Gaver,
+vi Kvinder, som freder om Kærligheds Haver;
+det rivende Vilddyr, den grusomme Død,
+besejres af Kvindens velsignede Skød,
+        Anemonen i Livsmytens Skove!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206137">
+<head>
+  <title>Andet Optrin</title>
+  <subtitle>Gæstebudet hos Alkibiades</subtitle>
+  <source pages="295" facsimile-pages="302"/>
+</head>
+<content>
+
+<text id="drachmann20261206242">
+<head>
+  <firstline>I denne Majnat, i denne Time</firstline>
+  <source pages="302-305" facsimile-pages="309-312"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><wrap><small>Bordene rykkes til Side. En Skare Danserinder kommer ind, ledsaget af Piger med Fløjter, Cymbler og Lyrer. Indvielsesdans foran Tæppet i Baggrunden. Alkibiades (som Hierophant) kaster Røgelse paa Dionysosaltret; ved hans Side Hegemon (som Herold) og Pulytion (som Daduch, Fakkelbærer).</small></wrap></center></nonum>
+
+<nonum>Hierophant <small>(Alkibiades).</small></nonum>
+I denne Majnat, i denne Time,
+    hvor selv en Artemis i Lunden ler,
+hvor Natte-Stjerner som Fiske-Stime
+    paa Himlen vender sig af Lyst og ler,
+hvor de som Guldfisk bag Skyen svømmer,
+    de jomfru-væne Nattens Terner smaa,
+og om Kometernes Hajfisk drømmer
+    og om at avle med dem Guldfisk smaa:
+
+  I denne Majnat, hvor Stranden sukker,
+  men véd ej selv, hvorfor den er i Nød,
+  i denne mystiske Time dukker
+  Gudinden havfødt op af Bølgens Skød!
+
+I denne Majnat, hvor Saften stiger
+    fra Jordens Moderbug i Planten op,
+hvor Pan, til Navlen af Blomster-Riger
+    bedækket, slaar i Bugtninger sin Krop,
+hvor sødt han gyser og aander Vanvid
+    i Syrinx ind, der skælver for hans Mund —
+i denne Gaadernes Nat fuldbyrdes
+    Mysteriernes store Fødselsstund!
+<pb n="303" facs="309.jpg"/><nonum>Daduch <small>svinger Faklen højt.</small> Stig frem, stig frem, Begyndelsens Begyndelse!</nonum>
+
+<nonum><center><wrap><small>Forhænget gaar til Side. Et Fjældlandskab skimtes gennem Taager.</small></wrap></center></nonum>
+
+<nonum>Hierophant.</nonum>
+Over det hellige Bjerg, over Klippernes Tinde
+letter de taarnede Skyer — Olympen staar klar;
+dybt dog i Dalen gaar Bruset af flygtende Vinde;
+Jorden laa nylig i Fødsel, og Smerten var svar;
+væltende hid sig og did
+véd ikke Luften de levende Raad for sit Leje,
+Floder med Floder i Strid
+søger ved krydsende Spring sig de sælsomste Veje,
+Jordsmonnet skælver endnu efter Byrden, det bar;
+      — stolt over Strid og Forvirring
+      Olympen staar rolig og klar.
+
+<nonum><center><wrap><small>Guderne stiger frem, lejrer sig i en Halvkreds omkring Zeus i Midten.</small></wrap></center></nonum>
+
+<nonum>Herold.</nonum>
+I Halvkreds hviler hist de høje Guder;
+<i>dem</i> skræmmer ingen Strid paa bløde Puder.
+Dog se, Kroniden fremadbøjet luder,
+som savned han dog <i>noget!</i>
+I Tavshed bider Ares paa sit Sværdgreb,
+Apollon sagte Kluk af Lyren vækker —
+men der er ingen Daphne, som ham rækker
+de dyrtbetalte Laurbær!
+Der øjnes selv hos Artemis et Savn,
+som hun med hele Gudekredsen deler,
+men hvortil ingen Gud vil give Navn.
+De venter noget. Det vil ikke komme,
+de stirrer ud i Luften, i den tomme —
+men Luften kan ej give dem Besked.
+Saa svinder de.
+        Vi gaar til Jorden ned!
+
+<nonum><center><wrap><small>Taagen sænker sig, indhyller Guderne og Olympen. Vilde Jægere og deres Kvinder stiger frem over Klipperne.</small></wrap></center></nonum>
+
+<nonum>Herold.</nonum>
+    Han og hun!
+nøgne, med Stenkniv imellem de grinende Tænder,
+    Slyngen i opløftet Haand —
+en susende Sten efter Hjorten fra Baghold de sender.
+    Og Dyret styrter,
+    men Mand og Kvinde
+rives om Byttet og flaar det med blodige Hænder,
+<pb n="304" facs="310.jpg"/>    rister ved Ilden det bævende Kød,
+dækker med Huden de kraftfulde Lænder,
+    og ser paa hinanden med Blikke, som Vilddyr kun kender! —
+
+<nonum>Hierophant.</nonum>
+De ødes ved den Kraft, som drev dem frem. —
+Stig ned, Olympens Guder, fra jert Hjem! ...
+
+<nonum><center><wrap><small>Svinger Drikkeskaalen.</small></wrap></center></nonum>
+I hører ikke! — Saa kom til dem, Du,
+der tæmmer værste Vilddyr i et Nu!
+
+<nonum><center><wrap><small>En bred Vinranke skyder i Vejret. Dionysos staar i Løvet og kaster smilende Drueklaser ned til dem. Mænd og Kvinder nyder med Begærlighed. Silener og Fauner frem med et Dyrekid, som de rækker Dionysos. Vild Musik; bakkantisk Tummel; snart ligger Mænd og Kvinder bedøvede paa Jorden. Hetairisterne er sprungen op fra deres Pladser og deltager med Fløjtespillersker og Danserinder i Larmen.</small></wrap></center></nonum>
+
+<nonum>Hierophant <small>svinger Drikkeskaalen.</small></nonum>
+Ja, ras og larm kun, mens Guden raser
+igennem mig og raaber af min Mund:
+jeg ser ham drukken, med Kødets Traser
+og blodigt Skum i Bølger om hans Mund;
+jeg ser ham hæve mod Himlen Kiddet,
+som han i Offer bragte selv sin Lyst:
+den spæde skælver endnu af Biddet,
+der blotted Hjertet i det bløde Bryst.
+
+Hil Jer, Epopter, hil Jer, Bakkanter!
+her hæver Hierophanten Offerskaal:
+larm, Eumolpider, larm Korybanter,
+som var Forrykthed selve Livets Maal!
+Og falder Stilhed paa Sindet atter,
+mens Pandesveden perler over Bryn:
+Skumvovens Perle, Havdybets Datter,
+vis Dig, o Kypris, som et Regnbu-Syn!
+
+<nonum><center><wrap><small>Baggrunden forandres til Havet. Anadyomene (Timandra) hæver sig op, staaende paa en Muslingskal; hun er omslynget af et regnbufarvet Slør; Haaret ruller gyldentglinsende ned over Skuldrene.</small></wrap></center></nonum>
+
+<nonum>Hierophant <small>kaster Drikkeskaalen.</small></nonum>
+I Støvet ned den Drik, som kun forvilder!
+Tal, Aphrodite Anadyomene!
+Du straalende, som frem af Havet dukker,
+Du, som hver dødelig hans Lod formilder!
+Er Du det Syn, hvorefter Guder sukker
+hist paa Olympen i den kolde Luft?
+Er Du den Bølgens Blomst, hvis Aandes Duft,
+den Fugl, hvis Stemmes Nattergaletriller
+faar Hjertet til at vaande saligt sig,
+som drak dets Svælg af Livets rette Kilder?
+<pb n="305" facs="311.jpg"/><nonum>Anadyomene <small>fører Pegefingren op til Læben, vinker afværgende med den anden Haand.</small></nonum>
+
+<nonum>Hierophant. Du, min Daduch, tal til den dejlige!</nonum>
+
+<nonum>Daduch <small>svinger Faklen.</small></nonum>
+  Hil, Aphrodite Anadyomene!
+  Som Fakkeldrager ved din egen Fest
+  besværger jeg Dig: tal!
+
+<nonum>Hierophant.</nonum>
+                Hun drejer sig;
+det skønne Aasyn undgaar vore Blikke ...
+
+<nonum><center><wrap><small>Griber fra Væggen et skinnende Skjold, hvorpaa er afbildet en Eros, der svinger Zeus’ Lynild.</small></wrap></center></nonum>
+Nej, Kypris! saadan slipper Du os ikke.
+Her ved den Eros, som sin Lynild slynger
+i Flæng ud over alle dødelige —
+her ved det Barn, som Digterne besynger,
+indtil de selv, skrækslagne, Lyren slipper —
+her ved dit Kød af Kød, dit Blod af Blod,
+besværger jeg Dig: vend os ikke Ryggen!
+
+<nonum><center><wrap><small>bøjer Knæ.</small></wrap></center></nonum>
+Har jeg Dig krænket, fagre Regnbu-Syn?
+Nej, se — Du strækker mod mig dine Hænder:
+        Hellige Guder, jeg bekender,
+jeg er uværdig til min Præstestav!
+Tag her tilbage, hvad I gav:
+Hierophantens Embed’ og hans Krans!
+Som uindviet vil jeg styrte mig
+ud, ud i alle Længslers Bølgedans.
+
+For dine Fødder, Kypris, vil jeg dykke
+til Dybder ned, som ikke selv Du kender,
+og atter vise mig for dine Fødder
+med Verdners Skatte klemt i mine Hænder;
+svøb mig da, Fagre, i dit gyldne Haar,
+dæk, dæk for Verden os, og vi vil stige,
+mens Luften som i Flammer om os slaar,
+tilsammen op til Guders stolte Rige!
+
+<nonum><center><wrap><small>Springer op paa Scenens Forhøjning; omfavner Timandra (Anadyomene), som han indhyller i sin Kappe.</small></wrap></center></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206243">
+<head>
+  <firstline>Olympens Guder! tag disse Kranse</firstline>
+  <source pages="306-307" facsimile-pages="313-314"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Timandra</nonum>
+<nonum><center><wrap><small>med Blomsterguirlander, som hun kaster ud til Gæsterne; reciterende til Musik:</small></wrap></center></nonum>
+Olympens Guder! tag disse Kranse,
+slyng dem om Hjælm, om Sværd, om Brystets Hvælv.
+<i>Jeg</i> slynger Kransen om Ares’ Lanse,
+jeg slynger Guden ind i Lænken selv.
+<nonum><center><small>Bekranser Alkibiades.</small></center></nonum>
+Hvad er mig Skjoldet, hvad er mig Spydet? —
+    nej, Armen, Haanden vil jeg have kun,
+dertil det bedste, som Kvinder fryded:
+    et Kys af Gudens eros-skønne Mund!
+
+I denne Majnat, Olympens Guder,
+    slaar Bølgens Fosfor over hver Fornuft,
+hver Tinding banker mod hede Puder,
+    hver Blomst beruses ved sin egen Duft.
+
+Hver Bejler stønner, hver Helt fortæres
+    af Feberlængsel efter Hædersdaad,
+mens Maanens Ny over Dybet bæres
+    og Voven hulker i en sagte Graad.
+
+<pb n="307" facs="313.jpg"/>I denne Majnat forundret stiger
+    den nye Verden af den gamles Frø;
+for Graad den jubler, af Fryd den skriger,
+    den sprænger Livets Hylster, for at dø.
+
+Den kan ej rumme det Grænseløse,
+    den stormer vildt imod sin Undergang ...
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206138">
+<head>
+  <title>Tredje Handling</title>
+  <source pages="318" facsimile-pages="325"/>
+</head>
+<content>
+
+<section id="drachmann20261206139">
+<head>
+  <title>Første Optrin</title>
+  <subtitle>I Sparta</subtitle>
+  <source pages="318" facsimile-pages="325"/>
+</head>
+<content>
+
+<text id="drachmann20261206244">
+<head>
+  <firstline>Hvor er din Fjendes Vagtbaal?</firstline>
+  <source pages="318-319" facsimile-pages="325-326"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><wrap><small>Ynglingerne rejser sig. En synger Strofen; de andre Koret.</small></wrap></center></nonum>
+
+<nonum>Strofe.</nonum>
+Hvor er din Fjendes Vagtbaal?
+  spejd imod Nord og Sønder,
+  søg det bag Landegrænsen,
+    hvor Røgen en Lejr forkynder:
+men aldrig din Mur skal Belejreren se,
+    skrækindjagende Sparta!
+<pb n="319" facs="325.jpg"/><nonum>Kor.</nonum>
+nej aldrig din Mur skal Belejreren se,
+    skrækindjagende Sparta!
+
+<nonum>Strofe.</nonum>
+Hvor blev din Fjendes Anslag?
+  splittet som Støv for Vinden;
+  Lansen, med Malm beslagen,
+    i Støvet nedstyrtede Fjenden:
+saa tryk med din Tommel hans Øjesten ud,
+    skrækindjagende Sparta!
+
+<nonum>Kor.</nonum>
+ja tryk med din Tommel hans Øjesten ud,
+    skrækindjagende Sparta!
+
+<nonum>Strofe.</nonum>
+Hvor er din Vældes Grænser?
+  spejd imod Nord og Sønder!
+  Byer med Jorden jævnet
+    den vældiges Veje forkynder:
+hvor Benhøje bleges, dér staar din Trofæ,
+    skrækindjagende Sparta!
+
+<nonum>Alle <small>gentager Omkvædet.</small></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section id="drachmann20261206140">
+<head>
+  <title>Andet Optrin</title>
+  <subtitle>Hos Timaia</subtitle>
+  <source pages="327" facsimile-pages="334"/>
+</head>
+<content>
+
+<text id="drachmann20261206245">
+<head>
+  <firstline>Hvem nærmer sig Huset til Fløjternes Klang</firstline>
+  <source pages="335-336" facsimile-pages="342-343"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Damon <small>synger til Lyren.</small></nonum>
+Hvem nærmer sig Huset til Fløjternes Klang,
+med Fakler og Blus ad Cypressernes Gang? —
+Jeg kommer med Klang og med Faklernes Skær:
+        er Kleobuline, mit Gedekid, her? —
+Nej, Astyanassa
+og Megalostrate,
+Talarchis, Philænis
+<pb n="336" facs="342.jpg"/>og Botrys er her —
+men Kleobuline hun drukned i Gaar sig,
+forladt af sin troløse Hjertenskær!
+
+Ak, angerfuld kom jeg til Fløjternes Klang,
+at søge min Glut i Cypressernes Gang;
+sving Faklerne højt om det begsorte Kær:
+        er Kleobuline, mit Gedekid, her? —
+Nej, Kleobuline
+hun sprang ej i Vandet,
+hun løb ud af Landet
+sin Elsker til Trods —
+men nu skal vi kaste Dig selv ud i Kæret,
+om ikke du bliver og danser med os!
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206141">
+<head>
+  <title>Fjerde Handling</title>
+  <source pages="339" facsimile-pages="346"/>
+</head>
+<content>
+
+<section id="drachmann20261206142">
+<head>
+  <title>Første Optrin</title>
+  <subtitle>Hjemkomsten</subtitle>
+  <source pages="339" facsimile-pages="346"/>
+</head>
+<content>
+
+<text id="drachmann20261206246" variant="drachmann20261206247">
+<head>
+  <firstline>Der stod en Tidsel og en Rosenbusk —</firstline>
+  <source pages="350" facsimile-pages="357"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Damon <small>nynner.</small></nonum>
+Der stod en Tidsel og en Rosenbusk —
+</poetry>
+</body>
+</text>
+
+<text id="drachmann20261206247">
+<head>
+  <firstline>Der stod en Tidsel og en Rosenbusk</firstline>
+  <source pages="350-351" facsimile-pages="357-358"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Damon <small>synger.</small></nonum>
+Der stod en Tidsel og en Rosenbusk,
+havde lidet med hinanden at gøre;
+saa kom der en Pige,
+brød Rosen og lo.
+Der kan Du se! sagde Tidslen.
+  Men Krigen koster mange, mange Taarer.
+
+Der stod den Tidsel, blev fed af Støv,
+ingen havde Tanke den at røre;
+<pb n="351" facs="357.jpg"/>saa kom der et Æsel,
+brød Tidslen og lo.
+Du smager godt! sagde Dyret.
+  Men Krigen koster mange, mange Taarer.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+<section id="drachmann20261206143">
+<head>
+  <title>Femte Handling</title>
+  <subtitle>Hos Pharnabazus</subtitle>
+  <source pages="358" facsimile-pages="365"/>
+</head>
+<content>
+
+<text id="drachmann20261206248">
+<head>
+  <firstline>Sol omstraaler</firstline>
+  <source pages="358-359" facsimile-pages="365-366"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>Myrtis <small>synger.</small></nonum>
+Sol omstraaler
+skumklædte Kyster,
+Attika flimrer i Lys under Søvindens Pust;
+Borgen paa Klippen af Evigheds Sang er omsust,
+Havdybets Røster
+ledsager Sangen, og Digteren Rytmen udmaaler.
+
+Men om Naturen og Digteren end sig forbandt:
+aldrig de Farven i Tonen, o Attika, fandt,
+som din blødt-smeltende Styrke med Sandhed gengiver.
+<pb n="359" facs="365.jpg"/>Guderne selv paa din Klippestrands straalende Bred
+maa fra Olympen til Jorden begive sig ned:
+synlig en salig din Dejligheds Almagt beskriver.
+
+Nat kan sløre
+skumklædte Kyster,
+Attika stedes til Fald for Barbarernes Fod:
+Borgen paa Klippen vil staa, som den straalende stod —
+Evigheds Røster
+lader fra Slægternes Bølgegang Korsangen høre.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</content>
+</section>
+
+</workbody>
 </kalliopework>
