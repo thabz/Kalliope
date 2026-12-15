@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="zinck" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ludvig Henrik Olaus</firstname>
+    <lastname>Zinck</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1833-04-12</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1902-08-26</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Ludvig_Zinck_-_ark%C3%A6olog</biografisk-leksikon-lex-dk>
+    <wikidata>Q6253141</wikidata>
+  </identifiers>
+</person>
