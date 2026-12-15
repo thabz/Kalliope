@@ -12,6 +12,7 @@ export const flagMap = Object.freeze(Object.assign(Object.create(null), {
   be: '🇧🇪',
   gr: '🇬🇷',
   ir: '🇮🇷',
+  sa: '🇸🇦',
   fi: '🇫🇮',
   ru: '🇷🇺',
   is: '🇮🇸',
