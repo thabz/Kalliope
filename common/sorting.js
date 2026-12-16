@@ -50,9 +50,42 @@ export const localeForCountry = (country) => localesByCountry[country] || daDK;
 export const lineSectionTitleForLang = (line, lang) =>
   sectionLetter(line, localeForLang(lang));
 
+// Málráðið's extended alphabet, https://malrad.fo/529. Each group shares
+// a heading. ICU folds Á into A and sorts AA after Ø in Faroese.
+const faroeseGroups = [
+  'a aa à â ã', 'á', 'b', 'c ç č', 'd', 'ð', 'e é è ê ë ę', 'f', 'g', 'h',
+  'i ì î ï', 'í', 'j', 'k', 'l ł', 'm', 'n ñ', 'o ò ô õ', 'ó', 'p', 'q',
+  'r', 's ß ş š', 't', 'þ', 'u ù û ü', 'ú', 'v', 'w', 'x', 'y ÿ', 'ý',
+  'z ž', 'æ ä', 'ø ö', 'å',
+];
+const faroeseLetters = new Map();
+for (const group of faroeseGroups) {
+  for (const letter of group.split(' ')) {
+    faroeseLetters.set(letter, { heading: group[0].toUpperCase(), rank: faroeseLetters.size });
+  }
+}
+
+const faroeseRanks = value => {
+  const letters = value.normalize('NFC').toLowerCase().match(/aa|[^\p{P}\s]/gu) ?? [];
+  return letters.map(letter =>
+    faroeseLetters.get(letter)?.rank ?? faroeseLetters.size + letter.codePointAt(0)
+  );
+};
+
+const compareFaroese = (left, right) => {
+  const a = faroeseRanks(left);
+  const b = faroeseRanks(right);
+  for (let i = 0; i < Math.min(a.length, b.length); i++) {
+    if (a[i] !== b[i]) return a[i] - b[i];
+  }
+  return a.length - b.length;
+};
+
 export const sectionLetter = (line, locale) => {
   const lang = locale.split('-')[0];
-  const initial = line.normalize('NFC')[0].toUpperCase()[0];
+  const first = line.normalize('NFC')[0];
+  const initial = first.toUpperCase()[0];
+  if (lang === 'fo') return faroeseLetters.get(first.toLowerCase())?.heading ?? initial;
   if (lang === 'da' || lang === 'nb') {
     if (/^aa/i.test(line)) return 'Å';
     if (initial === 'Ö') return 'Ø';
@@ -60,7 +93,6 @@ export const sectionLetter = (line, locale) => {
   }
   const base = initial.normalize('NFD')[0];
   if (initial === base) return initial;
-  if (lang === 'fo' && 'ÁÍÓÚÝ'.includes(initial)) return initial;
 
   // Fold accents only when the alphabet treats both forms as the same letter.
   return initial.localeCompare(base, locale, { sensitivity: 'base' }) === 0
@@ -142,12 +174,18 @@ export const linesPairsByLine = (a, b) => {
 export const linesPairsByLineForLang = (lang) => {
   const locale = localeForLang(lang);
   const collator = new Intl.Collator(locale, lineCollatorOptions);
+  const compare = lang === 'fo'
+    ? (left, right) => {
+        const order = compareFaroese(left, right);
+        return order === 0 ? collator.compare(left, right) : order;
+      }
+    : collator.compare;
   return (a, b) => {
-    const lineOrder = collator.compare(a.sortBy, b.sortBy);
+    const lineOrder = compare(a.sortBy, b.sortBy);
     if (lineOrder !== 0) {
       return lineOrder;
     }
-    const alternativeOrder = collator.compare(
+    const alternativeOrder = compare(
       a.sortByAlternative ?? '',
       b.sortByAlternative ?? ''
     );

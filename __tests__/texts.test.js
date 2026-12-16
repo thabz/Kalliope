@@ -53,6 +53,8 @@ describe('alphabetical sections in poet indexes', () => {
     ['sv', ['Ö', 'Å', 'Ä', 'Z', 'Aa'], ['A', 'Z', 'Å', 'Ä', 'Ö']],
     ['da', ['Aa', 'Ö', 'Å', 'Z', 'Æ'], ['Z', 'Æ', 'Ø', 'Å']],
     ['is', ['Á', 'Æ', 'A', 'Ö', 'Þ'], ['A', 'Á', 'Þ', 'Æ', 'Ö']],
+    ['fo', ['Ö', 'Ø', 'Ä', 'Æ', 'Á', 'Aa', 'Í', 'I', 'Ó', 'O', 'Ú', 'U', 'Ý', 'Y'],
+      ['A', 'Á', 'I', 'Í', 'O', 'Ó', 'U', 'Ú', 'Y', 'Ý', 'Æ', 'Ø']],
     ['es', ['Ñ', 'N', 'Ó'], ['N', 'Ñ', 'O']],
     ['uk', ['Ї', 'І', 'Й', 'И'], ['И', 'І', 'Ї', 'Й']],
   ])('uses the %s alphabet for titles and first lines', (lang, values, expected) => {
@@ -60,6 +62,12 @@ describe('alphabetical sections in poet indexes', () => {
     for (const type of ['titles', 'first']) {
       expect(groupLines(lines, type, lang).map(group => group.title)).toEqual(expected);
     }
+  });
+
+  it('uses the Faroese alphabet within a section, including medial aa and á', () => {
+    const lines = ['Bá', 'Baa', 'Baz', 'Bb'].map(title => ({ title }));
+    const [group] = groupLines(lines, 'titles', 'fo');
+    expect(group.items.map(item => item.title)).toEqual(['Baz', 'Baa', 'Bá', 'Bb']);
   });
 
   it('interleaves Russian Ё and Е in dictionary order under Е', () => {
