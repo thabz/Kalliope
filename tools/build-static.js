@@ -835,11 +835,20 @@ const validateWorkYear = (year, filename) => {
 };
 
 const textDatePattern = /^-?\d{3,4}(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/;
+// En skrivedato med kun år eller år og måned kan fejlagtigt knytte tekster
+// sammen under »andre tekster knyttet til samme dato«, så den kræver en
+// fuld dato: https://github.com/thabz/Kalliope/issues/2764
+const fullTextDatePattern = /^-?\d{3,4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
 
 const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => {
   const value = date == null ? null : date.trim();
   if (value == null || value.length === 0) {
     return;
+  }
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
   }
   if (textDatePattern.test(value) === false) {
     throw new Error(
