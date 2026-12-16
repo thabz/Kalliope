@@ -45,7 +45,7 @@ export const groupLines = (lines, type, contentLang) => {
   // A multilingual index still needs a single consistent order across sections.
   const sortedGroups = [];
   const indexLang = languages.size === 1 ? [...languages][0] : contentLang;
-  const headings = new Intl.Collator(Sorting.localeForLang(indexLang));
+  const locale = Sorting.localeForLang(indexLang);
   groups.forEach((group, key) => {
     const firstLang = group[0].lang ?? contentLang;
     const groupLang = group.every(item => (item.lang ?? contentLang) === firstLang)
@@ -56,7 +56,7 @@ export const groupLines = (lines, type, contentLang) => {
       items: group.sort(Sorting.linesPairsByLineForLang(groupLang)),
     });
   });
-  return sortedGroups.sort((a, b) => headings.compare(a.title, b.title));
+  return sortedGroups.sort(Sorting.sectionsByTitleForLocale(locale));
 };
 
 const TextsPage = (props) => {

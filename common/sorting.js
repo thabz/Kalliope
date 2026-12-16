@@ -25,7 +25,7 @@ const localesByLang = {
 
 const localesByCountry = {
   ancgr: 'el',
-  ancrom: 'la',
+  ancrom: localesByLang.la,
   de: 'de',
   dk: daDK,
   fr: 'fr-FR',
@@ -47,9 +47,13 @@ export const hasSortingForLang = (lang) => Object.hasOwn(localesByLang, lang);
 export const localeForLang = (lang) => hasSortingForLang(lang) ? localesByLang[lang] : daDK;
 export const localeForCountry = (country) => localesByCountry[country] || daDK;
 
-export const lineSectionTitleForLang = (line, lang) => {
+export const lineSectionTitleForLang = (line, lang) =>
+  sectionLetter(line, localeForLang(lang));
+
+export const sectionLetter = (line, locale) => {
+  const lang = locale.split('-')[0];
   const initial = line.normalize('NFC')[0].toUpperCase()[0];
-  if (lang === 'da' || lang === 'no') {
+  if (lang === 'da' || lang === 'nb') {
     if (/^aa/i.test(line)) return 'Å';
     if (initial === 'Ö') return 'Ø';
     if (initial === 'Ä') return 'Æ';
@@ -60,7 +64,7 @@ export const lineSectionTitleForLang = (line, lang) => {
   if (lang === 'fo' && 'ÁÍÓÚÝ'.includes(initial)) return initial;
 
   // Fold accents only when the alphabet treats both forms as the same letter.
-  return initial.localeCompare(base, localeForLang(lang), { sensitivity: 'base' }) === 0
+  return initial.localeCompare(base, locale, { sensitivity: 'base' }) === 0
     ? base
     : initial;
 };
@@ -163,15 +167,18 @@ export const dictItemsByTitle = (a, b) => {
   return a.title.localeCompare(b.title, daDK);
 };
 
-export function sectionsByTitle(a, b) {
-  if (a.title.startsWith('Ukendt') || a.title.startsWith('Unknown')) {
-    return 1;
-  } else if (b.title.startsWith('Ukendt') || b.title.startsWith('Unknown')) {
-    return -1;
-  } else {
-    return a.title.localeCompare(b.title, daDK);
-  }
-}
+export const sectionsByTitleForLocale = (locale) => {
+  const collator = new Intl.Collator(locale);
+  const unknown = title => title.startsWith('Ukendt') || title.startsWith('Unknown');
+  return (a, b) => {
+    const aUnknown = unknown(a.title);
+    const bUnknown = unknown(b.title);
+    if (aUnknown || bUnknown) return Number(aUnknown) - Number(bUnknown);
+    return collator.compare(a.title, b.title);
+  };
+};
+
+export const sectionsByTitle = sectionsByTitleForLocale(daDK);
 
 const poetYearSectionSortKey = (title) => {
   const match = title.match(/^(-?\d+) - (-?\d+)$/);
