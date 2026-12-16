@@ -60,7 +60,6 @@ export const sectionLetter = (line, locale) => {
   }
   const base = initial.normalize('NFD')[0];
   if (initial === base) return initial;
-  if (lang === 'ru' && initial === 'Ё') return initial;
   if (lang === 'fo' && 'ÁÍÓÚÝ'.includes(initial)) return initial;
 
   // Fold accents only when the alphabet treats both forms as the same letter.

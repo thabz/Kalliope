@@ -48,7 +48,7 @@ describe('poet text lists', () => {
 describe('alphabetical sections in poet indexes', () => {
   it.each([
     ['ru', ['Ex ungue leonem', 'Черная шаль', 'Клеветникам России'], ['К', 'Ч', 'E']],
-    ['ru', ['Й', 'Ж', 'И', 'Ё', 'Е'], ['Е', 'Ё', 'Ж', 'И', 'Й']],
+    ['ru', ['Й', 'Ж', 'И', 'Ё', 'Е'], ['Е', 'Ж', 'И', 'Й']],
     ['grc', ['Ω', 'Ἄ', 'Β', 'ἀ', 'Α\u0301'], ['Α', 'Β', 'Ω']],
     ['sv', ['Ö', 'Å', 'Ä', 'Z', 'Aa'], ['A', 'Z', 'Å', 'Ä', 'Ö']],
     ['da', ['Aa', 'Ö', 'Å', 'Z', 'Æ'], ['Z', 'Æ', 'Ø', 'Å']],
@@ -60,6 +60,13 @@ describe('alphabetical sections in poet indexes', () => {
     for (const type of ['titles', 'first']) {
       expect(groupLines(lines, type, lang).map(group => group.title)).toEqual(expected);
     }
+  });
+
+  it('interleaves Russian Ё and Е in dictionary order under Е', () => {
+    const lines = ['Ель', 'Ёж', 'Еда'].map(title => ({ title }));
+    const groups = groupLines(lines, 'titles', 'ru');
+    expect(groups.map(group => group.title)).toEqual(['Е']);
+    expect(groups[0].items.map(item => item.title)).toEqual(['Еда', 'Ёж', 'Ель']);
   });
 
   it('uses the text language within a monolingual section of a mixed index', () => {
