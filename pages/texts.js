@@ -14,7 +14,8 @@ import SectionedList from '../components/sectionedlist.js';
 import ErrorPage from './error.js';
 
 export const groupLines = (lines, type, contentLang) => {
-  let groups = new Map();
+  const groups = new Map();
+  const languages = new Set();
   const lineIndexField = type === 'titles' ? 'index_title' : 'index_firstline';
   lines
     .filter((linePair) => linePair[lineIndexField] !== false)
@@ -31,37 +32,31 @@ export const groupLines = (lines, type, contentLang) => {
         return;
       }
       line = line.replace(',', '').replace('!', '');
+      if (line.length === 0) return;
       linePair.sortBy = line;
       linePair.sortByAlternative = alternative ?? '';
-      let letter = Sorting.lineSectionTitleForLang(line, contentLang);
-      if (line.indexOf('Aa') === 0) {
-        letter = 'Å';
-      }
-      if (line.indexOf('Ö') === 0) {
-        letter = 'Ø';
-      }
-      if (line.indexOf('È') === 0) {
-        letter = 'E';
-      }
-      // Oldgræsk. Nedenstående dog virker ikke lige her, men
-      // er OK i Node-terminalen.
-      letter = letter
-        .normalize('NFD') // splitter prækomponerede tegn
-        .replace(/[\u0300-\u036f]/g, '') // fjern kombinerende diakritika
-        .normalize('NFC');
-      letter = letter.toUpperCase();
-      let array = groups.get(letter) || [];
+      const lang = linePair.lang ?? contentLang;
+      languages.add(lang);
+      const letter = Sorting.lineSectionTitleForLang(line, lang);
+      const array = groups.get(letter) ?? [];
       array.push(linePair);
       groups.set(letter, array);
     });
-  let sortedGroups = [];
+  // A multilingual index still needs a single consistent order across sections.
+  const sortedGroups = [];
+  const indexLang = languages.size === 1 ? [...languages][0] : contentLang;
+  const headings = new Intl.Collator(Sorting.localeForLang(indexLang));
   groups.forEach((group, key) => {
+    const firstLang = group[0].lang ?? contentLang;
+    const groupLang = group.every(item => (item.lang ?? contentLang) === firstLang)
+      ? firstLang
+      : indexLang;
     sortedGroups.push({
       title: key,
-      items: group.sort(Sorting.linesPairsByLineForLang(contentLang)),
+      items: group.sort(Sorting.linesPairsByLineForLang(groupLang)),
     });
   });
-  return sortedGroups.sort(Sorting.sectionsByTitle);
+  return sortedGroups.sort((a, b) => headings.compare(a.title, b.title));
 };
 
 const TextsPage = (props) => {

@@ -1,15 +1,26 @@
 const daDK = 'da-DK';
 
 const localesByLang = {
+  cs: 'cs',
   da: daDK,
   de: 'de',
+  el: 'el',
   en: 'en-GB',
   es: 'es',
   fa: 'fa',
+  fo: 'fo',
   fr: 'fr-FR',
+  grc: 'el',
+  is: 'is',
   it: 'it-IT',
+  // ICU has no separate Latin or Occitan collation. Use standard Latin-script order.
+  la: 'en',
+  nl: 'nl',
   no: 'nb-NO',
+  oc: 'en',
+  ru: 'ru',
   sv: 'sv-SE',
+  uk: 'uk',
 };
 
 const localesByCountry = {
@@ -32,22 +43,26 @@ const lineCollatorOptions = {
   ignorePunctuation: true,
 };
 
-export const localeForLang = (lang) => localesByLang[lang] || daDK;
+export const hasSortingForLang = (lang) => Object.hasOwn(localesByLang, lang);
+export const localeForLang = (lang) => hasSortingForLang(lang) ? localesByLang[lang] : daDK;
 export const localeForCountry = (country) => localesByCountry[country] || daDK;
 
 export const lineSectionTitleForLang = (line, lang) => {
-  if (lang === 'da' && line.indexOf('Aa') === 0) {
-    return 'Å';
+  const initial = line.normalize('NFC')[0].toUpperCase()[0];
+  if (lang === 'da' || lang === 'no') {
+    if (/^aa/i.test(line)) return 'Å';
+    if (initial === 'Ö') return 'Ø';
+    if (initial === 'Ä') return 'Æ';
   }
-  if (lang === 'da' && line.indexOf('Ö') === 0) {
-    return 'Ø';
-  }
+  const base = initial.normalize('NFD')[0];
+  if (initial === base) return initial;
+  if (lang === 'ru' && initial === 'Ё') return initial;
+  if (lang === 'fo' && 'ÁÍÓÚÝ'.includes(initial)) return initial;
 
-  const normalizedLetter =
-    lang === 'da'
-      ? line[0]
-      : line[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  return normalizedLetter.toUpperCase()[0];
+  // Fold accents only when the alphabet treats both forms as the same letter.
+  return initial.localeCompare(base, localeForLang(lang), { sensitivity: 'base' }) === 0
+    ? base
+    : initial;
 };
 
 const nvl = (x, v) => {
