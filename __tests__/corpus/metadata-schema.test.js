@@ -3,6 +3,7 @@ import { execFileSync } from 'child_process';
 import { DOMParser } from '@xmldom/xmldom';
 import { flagMap, poetFlag } from '../../common/flags.js';
 import { poetNameString } from '../../components/poetname-helpers.js';
+import { getChildByTagName } from '../../tools/build-static/xml.js';
 
 const infoXmlFiles = () =>
   execFileSync('git', ['ls-files', 'fdirs/*/info.xml'], { encoding: 'utf8' })
@@ -33,10 +34,29 @@ describe('info.xml RELAX NG schema', () => {
     return {
       filename,
       id: person.getAttribute('id'),
+      type: person.getAttribute('type'),
+      identifiers: getChildByTagName(person, 'identifiers'),
       country: person.getAttribute('country'),
       nationality: person.hasAttribute('nationality')
         ? person.getAttribute('nationality') : null,
     };
+  });
+
+  it('keeps Wikidata, VIAF and GND identifiers unique across poets', () => {
+    const owners = new Map();
+    for (const { id, type, identifiers } of people()) {
+      if (type !== 'poet' || identifiers == null) continue;
+      for (const tag of ['wikidata', 'viaf', 'gnd']) {
+        const value = getChildByTagName(identifiers, tag)?.textContent.trim() ?? '';
+        if (value.length === 0) continue;
+        const key = `${tag}:${value}`;
+        if (owners.has(key) === false) owners.set(key, []);
+        owners.get(key).push(id);
+      }
+    }
+
+    const duplicates = [...owners].filter(([, ids]) => ids.length > 1);
+    expect(duplicates).toEqual([]);
   });
 
   it('requires a non-empty nationality for every country="un" entry', () => {
