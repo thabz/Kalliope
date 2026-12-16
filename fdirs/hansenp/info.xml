@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hansenp" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hans Christian Peter</firstname>
+    <lastname>Hansen</lastname>
+    <pseudonym>Cabiro</pseudonym>
+    <pseudonym>Zodiacus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1840-04-27</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1905-04-05</date>
+      <place>Hellerup</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikipedia-da>Peter Hansen (journalist)</wikipedia-da>
+    <biografisk-leksikon-lex-dk>P._Hansen</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

@@ -60,7 +60,7 @@ Wohin die Quellen alle streben.
 </head>
 <content>
 
-<text id="drachmann2026102634" skip-index="true">
+<text id="drachmann2026102634" variant="drachmann2018051001" skip-index="true">
 <head>
   <title>Nu, kom du gode Gige</title>
   <firstline>Nu, kom du gode Gige</firstline>
@@ -348,7 +348,7 @@ Som spørger, om nogen er hjemme? —
 </head>
 <content>
 
-<text id="drachmann2026102635" skip-index="true">
+<text id="drachmann2026102635" variant="drachmann2018051050" skip-index="true">
 <head>
   <title>Frejdig flyver den unge Fugl</title>
   <firstline>Frejdig flyver den unge Fugl</firstline>
@@ -375,7 +375,7 @@ gav for den graasprængte Tinding
 </body>
 </text>
 
-<text id="drachmann2026102605">
+<text id="drachmann2026102605" variant="drachmann1999050804">
 <head>
   <title>Den farende Svend</title>
   <firstline>Baretten i Haand</firstline>
@@ -1101,7 +1101,7 @@ Nu har Druerne gæret!
 </head>
 <content>
 
-<text id="drachmann2026102636" skip-index="true">
+<text id="drachmann2026102636" variant="drachmann1999050826" skip-index="true">
 <head>
   <title>Walther von der Vogelweide</title>
   <firstline>Walther von der Vogelweide</firstline>
@@ -1841,7 +1841,7 @@ Fy, hvilke stygge Tanker.
 </head>
 <content>
 
-<text id="drachmann2026102637" skip-index="true">
+<text id="drachmann2026102637" variant="drachmann2018051030" skip-index="true">
 <head>
   <title>Fagre Nat med Blomsterstrømme</title>
   <firstline>Fagre Nat med Blomsterstrømme</firstline>
@@ -2592,7 +2592,7 @@ Der er Kræfter endnu i Norden!
 </head>
 <content>
 
-<text id="drachmann2026102674" ignore-tests="repeated-adjacent-word">
+<text id="drachmann2026102674" variant="drachmann201902232" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Ungdom</title>
   <subtitle>Den gamle Mesters Syn.</subtitle>
@@ -9451,6 +9451,9 @@ Og synge paa hver en erobret Plet
 <head>
   <title>Paatag bedre Klæder</title>
   <firstline>Paatag bedre Klæder</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Mottoet citerer i dansk oversættelse Cordelias replik <xref poem="shakespeare202612159002"/> fra Shakespeares <i>King Lear</i>, IV, 7.</note>
+  </notes>
   <source pages="267"/>
   <keywords>shakespeare</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>

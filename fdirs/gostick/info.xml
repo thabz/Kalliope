@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gostick" country="gb" lang="en" type="poet">
+  <!-- Joseph Gostick tog senere navnet Joseph Gostwick. Leveår og VIAF efter https://dvpp.uvic.ca/gost1.html -->
+  <name>
+    <firstname>Joseph</firstname>
+    <lastname>Gostick</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1814</date>
+    </born>
+    <dead>
+      <date>1887</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-16" reason="DVPP dokumenterer virket som digter og oversætter, men ingen sikker litterær retning."/>
+  <identifiers>
+    <viaf>12153479</viaf>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-16">
+    <checked-source id="salmonsen2">Ingen artikel under Gostick eller Gostwick i https://runeberg.org/salmonsen/2/9/.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen af navneformerne i https://runeberg.org/salmonsen/2/26/.</checked-source>
+    <note>Engelsk digter uden kendt dansk tilknytning til brug for DBL eller de danske forfatterleksika. Ingen tilgængelig artikel fundet i Den nye Salmonsen.</note>
+  </biography-status>
+</person>
