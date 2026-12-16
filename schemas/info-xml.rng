@@ -54,6 +54,7 @@
           <ref name="christened"/>
           <ref name="realname"/>
           <ref name="pseudonym"/>
+          <ref name="kb-creator"/>
           <ref name="alternative"/>
           <ref name="alternativ"/>
           <ref name="latin"/>
@@ -160,6 +161,13 @@
   <define name="sortname"><element name="sortname"><text/></element></define>
   <define name="christened"><element name="christened"><text/></element></define>
   <define name="realname"><element name="realname"><text/></element></define>
+  <define name="kb-creator">
+    <element name="kb-creator">
+      <data type="token" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+        <param name="minLength">1</param>
+      </data>
+    </element>
+  </define>
   <define name="pseudonym"><element name="pseudonym"><text/></element></define>
   <define name="alternative"><element name="alternative"><text/></element></define>
   <define name="alternativ"><element name="alternativ"><text/></element></define>
