@@ -234,7 +234,8 @@ Ene under Templets brede Skygger.
 </body>
 </text>
 
-<text id="tolderlund2026121501" author="tolderlund">
+<!-- Tekstkvalitet: »langt langt« (s. 24) er bevaret som trykt gentagelse; verificeret i korrektur2. -->
+<text id="tolderlund2026121501" author="tolderlund" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Vesterpaa</title>
   <subtitle>(Af Hother Tolderlund (Dr. H.))</subtitle>
@@ -454,7 +455,8 @@ Ved Naadens Under Stenen lettet.
 </body>
 </text>
 
-<text id="preetzmann2026121506" author="preetzmann">
+<!-- Tekstkvalitet: dobbelttrykket »en en deilig Blomst« (s. 52) er bevaret som trykt; verificeret i korrektur2. -->
+<text id="preetzmann2026121506" author="preetzmann" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Erindringer fra et Ophold i Norditalien</title>
   <subtitle>(Af Caralis.)</subtitle>
@@ -1158,7 +1160,8 @@ Vinked, guldblank af dit Lys!
 </body>
 </text>
 
-<text id="anonym1800dk20261215121" author="anonym1800dk">
+<!-- Tekstkvalitet: »gik af af sig selv« (s. 139) er bevaret som trykt gentagelse, og sammenskrivningen »JanitscharKorpset« (s. 135) gengiver det trykte ord uden bindestreg; verificeret i korrektur2. -->
+<text id="anonym1800dk20261215121" author="anonym1800dk" ignore-tests="internal-uppercase,repeated-adjacent-word">
 <head>
   <title>Kalabaliken ved Bender</title>
   <subtitle>(Historisk Skizze. Af S. f.)</subtitle>
