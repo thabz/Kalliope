@@ -1,6 +1,6 @@
 # Ude og Hjemme, syvende årgang (1883–1884)
 
-Udvalget til #2517 under #2510 omfatter 139 tekstposter i 49 af de 52 numre.
+Udvalget til #2517 under #2510 omfatter 140 tekstposter i 49 af de 52 numre.
 Der er 82 prosabidrag, herunder 33 afsnit af ti føljetoner. Nr. 330, 332
 og 343 har ingen bidrag i udvalget. Bindet står som ufuldstændigt i XML,
 da artikler, anmeldelser og andet ikke-skønlitterært stof som hovedregel
@@ -51,7 +51,7 @@ at vise hele årgangens rækkefølge.
 | 324 | 16.12.1883 | 121–136 | Høg over Høg (121)<br>Gjærdekongen (122)<br>Hexepræsten, 3 (122–124)<br>Det tabte Paradis (131) |
 | 325 | 23.12.1883 | 137–160 | Jul 1883 (140)<br>En Juleaften (140–143)<br>Dobbelt Strøm (143)<br>Antigone (144)<br>Lirekassen (148)<br>Fra Landet (148–149)<br>Sommeraften (150)<br>Mod Nat (150)<br>Sygebesøget (150–155) |
 | 326 | 30.12.1883 | 161–172 | Et Brev fra Alexander L. Kielland (162)<br>Hexepræsten, 4 (162–169) |
-| 327 | 06.01.1884 | 173–184 | Menuet (180–181)<br>Fra Landet (181–182) |
+| 327 | 06.01.1884 | 173–184 | Fremad! (174)<br>Menuet (180–181)<br>Fra Landet (181–182) |
 | 328 | 13.01.1884 | 185–196 | Vilhelm Wiehe (186)<br>Fortrudt! (192–194) |
 | 329 | 20.01.1884 | 197–208 | Fra Sommerferien, (200–201) |
 | 330 | 27.01.1884 | 209–220 | — |
