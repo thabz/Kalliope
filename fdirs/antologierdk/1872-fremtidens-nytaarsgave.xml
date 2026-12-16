@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1872-fremtidens-nytaarsgave" author="antologierdk" status="incomplete" type="anthology" parent="1866-1888-fremtidens-nytaarsgave">
+<kalliopework id="1872-fremtidens-nytaarsgave" author="antologierdk" status="complete" type="anthology" parent="1866-1888-fremtidens-nytaarsgave">
 <workhead>
   <title>Nytaarsgave</title>
   <subtitle>
@@ -24,6 +24,10 @@
   </source>
   <pagebreaks/>
   <errata status="applied" pages="4" facsimile-pages="4"/>
+  <proofreadings>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-16T08:00:53+01:00"/>
+    <proofreading model="muse-ember-1.1-free" datetime="2026-12-16T09:02:22+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -34,7 +38,7 @@
     <note editorial="true" type="credits">Indholdsfortegnelsen angiver C. Holten som forfatter til tabellen.</note>
   </notes>
   <source pages="6-7" facsimile-pages="6-7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -48,7 +52,7 @@
   <title>Med Christian Winthers Portrait</title>
   <source pages="8-13" facsimile-pages="8-13"/>
   <keywords>winther</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -149,7 +153,7 @@ P. Hansen.
   <title>Niels Siegfred Nebelong</title>
   <firstline>Saa sank, o Mester! brat dit Hus</firstline>
   <source pages="14-15" facsimile-pages="14-15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -198,7 +202,7 @@ Saa vil vi dæmpe Klagen.
 <head>
   <title>Det gamle og det nye Rom</title>
   <source pages="16-34" facsimile-pages="16-34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -268,7 +272,7 @@ C. St. A. Bille.
   <title>Ved Afsløringen af en Mindetavle</title>
   <firstline>Her en Mindetavle staar</firstline>
   <source pages="35-36" facsimile-pages="35-36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -324,7 +328,7 @@ Endnu Herren raader!
   <title>Til en dansk Dreng</title>
   <firstline>Du lille Jakob, som legende gaar</firstline>
   <source pages="36-37" facsimile-pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -364,7 +368,7 @@ Saa har du valgt dig det Bedste.
   <title>Bryllupsvise</title>
   <firstline>Det lyder stolt i Sangen, det er af Skjalden sagt</firstline>
   <source pages="37-38" facsimile-pages="37-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -413,7 +417,7 @@ Nu glad med Tak til Himlen, med Lykken fast i Havn!
   <title>Ferieliv</title>
   <firstline>Hvor Kirketaarnet kneiser</firstline>
   <source pages="38-41" facsimile-pages="38-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -540,7 +544,7 @@ Jeg tit med Tak derhen.
   </subtitle>
   <firstline>Holla god' Venner! Hvad dog man maa høre</firstline>
   <source pages="42-43" facsimile-pages="42-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -597,7 +601,7 @@ Vi er vist begge for grønne!
   <title><num>I.</num>Mit Hjerte vugger et sygeligt Barn og luller det blidt</title>
   <firstline>Mit Hjerte vugger et sygeligt Barn og luller det blidt</firstline>
   <source pages="43" facsimile-pages="43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -619,7 +623,7 @@ om det saa til sit sidste Slag skal bløde derved!
   <title><num>II.</num>De binde Kors og Kranse til din Grav</title>
   <firstline>De binde Kors og Kranse til din Grav</firstline>
   <source pages="43-45" facsimile-pages="43-45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -685,7 +689,7 @@ at Duggens Draaber dækket har dens Blade,
   <title><num>III.</num>Naar Sorgens Nat har lagt sig paa din Pande</title>
   <firstline>Naar Sorgens Nat har lagt sig paa din Pande</firstline>
   <source pages="45" facsimile-pages="45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -712,7 +716,7 @@ kan finde Rum i dette Faderhjerte,
   <title><num>IV.</num>Solens sidste Glød er svunden</title>
   <firstline>Solens sidste Glød er svunden</firstline>
   <source pages="45-46" facsimile-pages="45-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -773,7 +777,7 @@ medens lyse Minder følge!
   <title>Svar paa en versificeret Indbydelse til Fadderskabs</title>
   <firstline>Men kan vi dog troe vore egne Øjne</firstline>
   <source pages="47-48" facsimile-pages="47-48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -846,7 +850,7 @@ Fra min Hustru og
 <head>
   <title>Kort Oversigt over Luftsejladsens Historie</title>
   <source pages="49-65" facsimile-pages="49-65"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -910,7 +914,7 @@ Adolph Steen.
     <note editorial="true">Oversættelse af Miltons <xref type="translation" poem="milton1999063011"/>.</note>
   </notes>
   <source pages="65-89" facsimile-pages="65-89"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1751,7 +1755,7 @@ og Satan og hans Engleflok holdt Raad.
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="90" facsimile-pages="90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1782,7 +1786,7 @@ Og fryde Dødelige fjernt og nær!
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="90" facsimile-pages="90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1813,7 +1817,7 @@ En Kjendelse, der lyder kort og klart:
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="91" facsimile-pages="91"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1843,7 +1847,7 @@ Ak! af dit Billed ikkun spredte Træk:
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="91" facsimile-pages="91"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1874,7 +1878,7 @@ Hvad Du om kort Tid, Elskede, maa favne.
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="92" facsimile-pages="92"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1904,7 +1908,7 @@ Hvad Under da, om Synet slaaer mig Klik?
     <note editorial="true" type="translation-source">Oversættelse efter <a poet="shakespeare">William Shakespeare</a>.</note>
   </notes>
   <source pages="92" facsimile-pages="92"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1942,7 +1946,7 @@ Naar Du er min, er Ingen rig som jeg —
     <note editorial="true">Oversættelse af Heines <xref type="translation" poem="heine2001102257"/>.</note>
   </notes>
   <source pages="93-96" facsimile-pages="93-96"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2063,7 +2067,7 @@ Priis være, Maria, Dig!
     <note editorial="true" type="translation-source">Oversættelse efter en engelsk version af originale zigeunervers.</note>
   </notes>
   <source pages="96" facsimile-pages="96"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2094,7 +2098,7 @@ Til Verden, naar Rugetiden var omme!
 <head>
   <title>Det danske Vaaben</title>
   <source pages="97-98" facsimile-pages="97-98"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2112,7 +2116,7 @@ Pauline Worm.
 <head>
   <title>Fyrst Otto Bismarck</title>
   <source pages="99-160" facsimile-pages="99-160"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2250,7 +2254,7 @@ Emil Elberling.
   <title>Paa Ballerne</title>
   <subtitle>(Skisser fra en lille jydsk Kjøbstad.)</subtitle>
   <source pages="161-178" facsimile-pages="161-178"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2388,7 +2392,7 @@ Camillo Bruun.
   <title>Skolepigerne synge i Skoven</title>
   <firstline>Ride, ride Ranke!</firstline>
   <source pages="178-179" facsimile-pages="178-179"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2465,7 +2469,7 @@ Visse, visselulle!
   <title>Kalanus<footnote>Emnet til nærværende Digt, der, som det vel vil være en Del af Læserne bekjendt, danner Grundlaget for en stor Komposition af Professor Niels W. Gade, er grundet paa historiske Beretninger. Ved Udarbejdelsen er tillige benyttet Motiver fra Fr. Paludan-Müllers dramatiske Digtning af samme Navn.</footnote></title>
   <firstline>O milde Lys</firstline>
   <source pages="180-192" facsimile-pages="180-192"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2868,7 +2872,7 @@ hans lutrede Sjæl!
 <head>
   <title>De senere Aars Undersøgelser over Dyrelivet paa de store Havdybder</title>
   <source pages="193-225" facsimile-pages="193-225"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2941,7 +2945,7 @@ Chr. Lütken.
   <subtitle>(Skrevet i August 1864.)</subtitle>
   <firstline>De gav Jer hen: det var, som faldt</firstline>
   <source pages="225-227" facsimile-pages="225-227"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3016,7 +3020,7 @@ Jer mødte til Farvel!
   <title>Attilas Gravlægning</title>
   <firstline>Med Fakler de kom i den stormende Nat</firstline>
   <source pages="227-229" facsimile-pages="227-229"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3075,7 +3079,7 @@ Men nægter en fredet Plet Jord ham til Grav!
   <subtitle>En Kjærlighedshistorie.</subtitle>
   <indextitle>Sarons Rose</indextitle>
   <source pages="229-272" facsimile-pages="229-272"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
