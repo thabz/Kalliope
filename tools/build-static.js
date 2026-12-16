@@ -1,4 +1,4 @@
-import { textDateEntries, addTextDates } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
@@ -835,10 +835,6 @@ const validateWorkYear = (year, filename) => {
 };
 
 const textDatePattern = /^-?\d{3,4}(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/;
-// En skrivedato med kun år eller år og måned kan fejlagtigt knytte tekster
-// sammen under »andre tekster knyttet til samme dato«, så den kræver en
-// fuld dato: https://github.com/thabz/Kalliope/issues/2764
-const fullTextDatePattern = /^-?\d{3,4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
 
 const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => {
   const value = date == null ? null : date.trim();

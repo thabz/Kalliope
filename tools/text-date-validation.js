@@ -1,5 +1,5 @@
 import { extractDates } from './build-static/parsing.js';
-import { textDateEntries } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries } from './build-static/text-dates.js';
 import {
   getChildByTagName,
   getChildren,
@@ -90,18 +90,13 @@ const textDateCandidates = text => {
   return candidates;
 };
 
-const fullDatePattern = /^-?\d{3,4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
-
-// Skrivedatoer med kun år eller år og måned kan fejlagtigt knytte tekster
-// sammen under »andre tekster knyttet til samme dato«.
-// Se https://github.com/thabz/Kalliope/issues/2764
 const findImpreciseTextDates = ({ file, data }) => {
   const document = parseXMLFragment(data);
   const findings = [];
   for (const text of getElementsByTagName(document, 'text')) {
     const head = getChildByTagName(text, 'head');
     for (const { date } of textDateEntries(extractDates(head), ['written'])) {
-      if (fullDatePattern.test(date) === true) continue;
+      if (fullTextDatePattern.test(date) === true) continue;
       findings.push({ file, textId: text.getAttribute('id'), date, location: 'written' });
     }
   }
