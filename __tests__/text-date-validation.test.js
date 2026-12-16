@@ -1,4 +1,8 @@
-import { fullDatesInText, findMissingTextDates } from '../tools/text-date-validation.js';
+import {
+  findImpreciseTextDates,
+  findMissingTextDates,
+  fullDatesInText,
+} from '../tools/text-date-validation.js';
 
 it.each([
   ['5te Marts 1898', '1898-03-05'], ['4. Dec. 1909', '1909-12-04'],
@@ -49,4 +53,24 @@ it('accepts all registered types, including repeated dates of the same type', ()
   const data = '<text><head><subtitle>1. Januar 1800 — 2. Februar 1880</subtitle>' +
     '<dates><event>1800-01-01</event><event>1880-02-02</event></dates></head></text>';
   expect(findMissingTextDates({ file: 'work.xml', data })).toEqual([]);
+});
+
+it('flags written dates that only give a year or a year and month', () => {
+  const data = '<kalliopework><workhead><dates><written>1814</written></dates></workhead><workbody>' +
+    '<text id="year"><head><dates><written>1845</written><published>1880-09-12</published></dates></head></text>' +
+    '<text id="month"><head><dates><written>1879-06</written></dates></head></text>' +
+    '<text id="full"><head><dates><written>1841-05-01</written></dates></head></text>' +
+    '<text id="repeated"><head><dates><written>1841-05-01</written>' +
+    '<written>1841</written></dates></head></text>' +
+    '</workbody></kalliopework>';
+  expect(findImpreciseTextDates({ file: 'work.xml', data }).map(f => [f.textId, f.date]))
+    .toEqual([['year', '1845'], ['month', '1879-06'], ['repeated', '1841']]);
+});
+
+it('ignores other date types and work-head dates when checking written dates', () => {
+  const data = '<kalliopework><workhead><dates><written>1814</written></dates></workhead><workbody>' +
+    '<text id="poem"><head><dates><published>1880</published><event>1881-06</event>' +
+    '<performed>1880-02-01</performed></dates></head></text>' +
+    '</workbody></kalliopework>';
+  expect(findImpreciseTextDates({ file: 'work.xml', data })).toEqual([]);
 });

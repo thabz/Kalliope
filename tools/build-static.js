@@ -1,4 +1,4 @@
-import { textDateEntries, addTextDates } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
@@ -840,6 +840,11 @@ const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => 
   const value = date == null ? null : date.trim();
   if (value == null || value.length === 0) {
     return;
+  }
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
   }
   if (textDatePattern.test(value) === false) {
     throw new Error(
