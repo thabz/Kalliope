@@ -47,6 +47,9 @@
   <subtitle>Skitse af <b>Feodor Dostojèwskij</b>; fra Russisk ved <b>Thor Lange.</b></subtitle>
   <dates><published>1883-10-07</published></dates>
   <source pages="4-5" facsimile-pages="12-13"/>
+  <places>
+    <place ref="moscow" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -80,6 +83,16 @@
   <subtitle>Af <b>Stephan Sinding.</b></subtitle>
   <dates><published>1883-10-07</published></dates>
   <source pages="5-9" facsimile-pages="13-17"/>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="monte-cavo" relation="mentioned"/>
+    <place ref="vatican-city" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="capitoline-hill" relation="mentioned"/>
+    <place ref="roman-forum" relation="mentioned"/>
+    <place ref="spanish-steps" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -376,6 +389,10 @@ Saa vil vi <w>mod</w> det i Kamp os vove:
   <subtitle>Novellette i Situationer af <b>Iver Iversen.</b></subtitle>
   <dates><published>1883-10-14</published></dates>
   <source pages="17-21" facsimile-pages="25-29"/>
+  <places>
+    <place ref="fano" relation="setting" primary="true"/>
+    <place ref="nordby-fano" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -543,6 +560,12 @@ men husk, hvor Jens var støt og var sindig.
   <subtitle>Af <b>Jacques Viaud</b> (Forfatteren til »Lotis Kjærlighedshistorie«)<footnote>Ovenstaaende er et Brudstykke af den i 1881 udkomne »En Spahis Roman«. Ligesom i sin første Roman, der vil være »Ude og Hjemme«s Læsere bekjendt (se Nr. 145—148), har Forfatteren, der er en ung Søofficer, henlagt Scenen til Egne, hvor hen almindelige Turister ikke vende deres Fjed. Bogens Helt er en ung Bondeknøs fra Cevennerne, der aftjener sin Værnepligt mellem Spahierne, og som i Senegal har fundet sig en Elskerinde i Negerpigen Fatu, der en Gang har frelst hans Liv.</footnote>. (Et Brudstykke.) Ved <b>N. J. B.</b></subtitle>
   <dates><published>1883-10-21</published></dates>
   <source pages="26-28" facsimile-pages="34-36"/>
+  <places>
+    <place ref="senegal" relation="setting" primary="true"/>
+    <place ref="africa" relation="mentioned"/>
+    <place ref="babylon" relation="mentioned"/>
+    <place ref="timbuktu" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -674,6 +697,10 @@ men husk, hvor Jens var støt og var sindig.
   <firstline>Ud af Jordens Skjød</firstline>
   <dates><published>1883-10-28</published></dates>
   <source pages="38" facsimile-pages="46"/>
+  <places>
+    <place ref="bruges" relation="writtenAt" primary="true"/>
+    <place ref="minnewater" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -754,6 +781,9 @@ giver ham Tro paa sig selv.
   <title>De to første Afsnit af Karl Gjellerups nye Novelle »G-Dur«</title>
   <dates><published>1883-10-28</published></dates>
   <source pages="38-40" facsimile-pages="46-48"/>
+  <places>
+    <place ref="herlufsholm" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -890,6 +920,9 @@ hvad mine Studeringer slet ikke taaler.
   <subtitle>Af <b>Henrik Pontoppidan.</b></subtitle>
   <dates><published>1883-11-04</published></dates>
   <source pages="50-56" facsimile-pages="58-64"/>
+  <places>
+    <place ref="kattegat" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1147,6 +1180,13 @@ ein wortlin kan in fellen
   <dates><published>1883-11-11</published></dates>
   <source pages="66-69" facsimile-pages="74-77"/>
   <keywords>oehlenschlaeger</keywords>
+  <places>
+    <place ref="fano" relation="subject" primary="true"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="ribe" relation="mentioned"/>
+    <place ref="nordby-fano" relation="mentioned"/>
+    <place ref="north-sea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1247,6 +1287,9 @@ ein wortlin kan in fellen
   <firstline>Vårt land, vårt land, vårt fosterland</firstline>
   <dates><published>1883-11-18</published></dates>
   <source pages="73" facsimile-pages="81"/>
+  <places>
+    <place ref="finland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1281,6 +1324,9 @@ Vår fosterländska sång.
   <subtitle>En Skitse fra Provinsen. Af <b>Arne Vendt.</b></subtitle>
   <dates><published>1883-11-18</published></dates>
   <source pages="74-78" facsimile-pages="82-86"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1610,6 +1656,14 @@ nu har jeg ikke ondt ved at forstaa,
   <dates><published>1883-11-25</published></dates>
   <source pages="86-87" facsimile-pages="94-95"/>
   <keywords>oehlenschlaeger</keywords>
+  <places>
+    <place ref="helsingor" relation="subject" primary="true"/>
+    <place ref="helsingborg" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="als" relation="mentioned"/>
+    <place ref="saint-petersburg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1648,6 +1702,12 @@ som misted alt, som er i Nød. —
   <dates><published>1883-11-25</published></dates>
   <source pages="88-92" facsimile-pages="96-100"/>
   <keywords>turgenev,brandescec</keywords>
+  <places>
+    <place ref="moscow" relation="setting" primary="true"/>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1742,6 +1802,11 @@ det er kun min Sjæl, der er ung og glad.
   <dates><written>1883-11-22</written><published>1883-12-02</published></dates>
   <source pages="99" facsimile-pages="107"/>
   <keywords>baggesen</keywords>
+  <places>
+    <place ref="strasbourg" relation="writtenAt" primary="true"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1873,6 +1938,11 @@ Og glemmer, salig, hver en Livets Harme.
     <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen202612156119">nr. 323</a>.</note>
   </notes>
   <source pages="101-106" facsimile-pages="109-114"/>
+  <places>
+    <place ref="pomerania" relation="setting" primary="true"/>
+    <place ref="stettin" relation="setting"/>
+    <place ref="wittenberg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1991,6 +2061,10 @@ Og glemmer, salig, hver en Livets Harme.
   </subtitle>
   <dates><published>1883-12-09</published></dates>
   <source pages="110" facsimile-pages="118"/>
+  <places>
+    <place ref="siberia" relation="setting" primary="true"/>
+    <place ref="russia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2013,6 +2087,9 @@ Og glemmer, salig, hver en Livets Harme.
   </subtitle>
   <dates><published>1883-12-09</published></dates>
   <source pages="110-111" facsimile-pages="118-119"/>
+  <places>
+    <place ref="siberia" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2031,6 +2108,12 @@ Og glemmer, salig, hver en Livets Harme.
   <subtitle>Af <b>Arne Vendt.</b> (Text til et Billede.)</subtitle>
   <dates><published>1883-12-09</published></dates>
   <source pages="111-112" facsimile-pages="119-120"/>
+  <places>
+    <place ref="arild" relation="subject" primary="true"/>
+    <place ref="kullaberg" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+    <place ref="kattegat" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2072,6 +2155,12 @@ Og glemmer, salig, hver en Livets Harme.
     <note editorial="true">Forrige afsnit: <a poem="magnussen202612156108">nr. 322</a>. Næste afsnit: <a poem="magnussen202612156129">nr. 324</a>.</note>
   </notes>
   <source pages="112-116" facsimile-pages="120-124"/>
+  <places>
+    <place ref="pomerania" relation="setting" primary="true"/>
+    <place ref="stettin" relation="setting"/>
+    <place ref="stralsund" relation="mentioned"/>
+    <place ref="anklam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2262,6 +2351,10 @@ saa lær mig højt at synge, naar Solen lavest staar,
     <note editorial="true">Forrige afsnit: <a poem="magnussen202612156119">nr. 323</a>. Næste afsnit: <a poem="magnussen202612156169">nr. 326</a>.</note>
   </notes>
   <source pages="122-124" facsimile-pages="130-132"/>
+  <places>
+    <place ref="pomerania" relation="setting" primary="true"/>
+    <place ref="africa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2346,6 +2439,10 @@ spore til rasende Hævntørst min Sjæl«
   <!-- Citeret i O. B., »Holger Drachmann: Skyggebilleder fra Rejser i Indland og Udland«. -->
   <dates><published>1883-12-16</published></dates>
   <source pages="127" facsimile-pages="135"/>
+  <places>
+    <place ref="france" relation="mentioned"/>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2404,6 +2501,10 @@ det tabte Paradis.
   <firstline>Verdenskejseren sad i Rom</firstline>
   <dates><published>1883-12-23</published></dates>
   <source pages="140" facsimile-pages="148" href="https://archive.org/details/ude-og-hjemme-aarg-7/page/n147/mode/1up"/>
+  <places>
+    <place ref="bethlehem" relation="setting" primary="true"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2481,6 +2582,10 @@ Freden, der <w>gaar over al vor Forstand.</w>
   <subtitle>Naturstudie af <b>Holger Drachmann.</b> Med to Tegninger af <b>Frants Henningsen.</b></subtitle>
   <dates><published>1883-12-23</published></dates>
   <source pages="140-143" facsimile-pages="148-151"/>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+    <place ref="sejero" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2568,6 +2673,9 @@ Du steg, et lidet Barn til Jord . . .
   <firstline>Hvor frem af via mala’s Svælg</firstline>
   <dates><published>1883-12-23</published></dates>
   <source pages="143" facsimile-pages="151" href="https://archive.org/details/ude-og-hjemme-aarg-7/page/n150/mode/1up"/>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2670,6 +2778,9 @@ fra Kjærlighedens evige Kilde.
   <title>Fra Landet</title>
   <dates><published>1883-12-23</published></dates>
   <source pages="148-149" facsimile-pages="156-157"/>
+  <places>
+    <place ref="dybbol" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2808,6 +2919,9 @@ kom, lette Fugl, kom dristigt, kom!
   <subtitle>Af <b>S. Schandorph.</b> Med Vignet af <b>Tom Petersen.</b></subtitle>
   <dates><published>1883-12-23</published></dates>
   <source pages="150-155" facsimile-pages="158-163"/>
+  <places>
+    <place ref="aaby-mark" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2950,6 +3064,12 @@ kom, lette Fugl, kom dristigt, kom!
   <subtitle>(som desværre kom for sent til Julenumret.)</subtitle>
   <dates><published>1883-12-30</published></dates>
   <source pages="162" facsimile-pages="170"/>
+  <places>
+    <place ref="stokke-stavanger" relation="writtenAt" primary="true"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="osterbro" relation="mentioned"/>
+    <place ref="stavanger" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2989,6 +3109,11 @@ kom, lette Fugl, kom dristigt, kom!
     <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen202612156129">nr. 324</a>.</note>
   </notes>
   <source pages="162-169" facsimile-pages="170-177"/>
+  <places>
+    <place ref="pomerania" relation="setting" primary="true"/>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="stolp" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3189,14 +3314,63 @@ kom, lette Fugl, kom dristigt, kom!
   <dates><published>1884-01-06</published></dates>
 </head>
 <content>
+<text id="lie2026121601" author="lie" lang="no">
+<head>
+  <title>Fremad!</title>
+  <firstline>Saa vandre vi frem i Ørknens Sand</firstline>
+  <dates><published>1884-01-06</published></dates>
+  <source pages="174" facsimile-pages="182"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa vandre vi frem i Ørknens Sand,
+vi længes og søge mod Sandheds Land
+    ved Solens Kys,
+    ved Maanens Lys,
+ved Dag og ved Nat gjennem Mulmets Gys.
+
+Tit tørste vi ser mod Regn i Skyn,
+til Øjet blir hildet i Palmesyn,
+    ser Kildesprang
+    saa mangen Gang
+med Sjælens forlokkende Skjønhedstrang.
+
+Vi brød os ej om den unge Vaar,
+om Bruden, som smilte med Krans i Haar,
+    ej om vor Gang
+    hed Nød og Trang,
+kun Aandens Guldregn ved Vejen hang.
+
+Og ej, om vi sank, og ej, om vi steg
+i Livets den vexlende Bølgeleg,
+    om Guldets Klang
+    i Lykkens Fang,
+om Dødens indviede Offergang.
+
+Vi søgte kun ét, — det sidste Ord,
+som inderst i Hjærtet og Verden bor,
+    det sidste Svar,
+    som Altet har, —
+i Sandhedens vigende Skyggefar<footnote>»Far« er Sporene efter.</footnote>.
+</poetry>
+</body>
+</text>
+
 <text id="heibergjl202612157181" author="heibergjl" lang="da">
 <head>
   <title>Til Minde om Adelaide, Grevinde af Bombelles</title>
   <firstline>De samle sig, lig underfulde Drømme</firstline>
   <!-- Citeret i Jul. Lange, »Germansk og klassisk«. -->
   <dates><published>1884-01-06</published></dates>
+  <notes>
+    <note editorial="true">Uddrag fra <a poem="heibergjl2001042803">»Adelaide Grevinde af Bombelles«</a>.</note>
+  </notes>
   <source pages="174" facsimile-pages="182"/>
   <keywords>elegi</keywords>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3245,6 +3419,9 @@ die der Griechen Meisel schuf.
   <subtitle>Af <b>Guy de Maupassant.</b> Paa Dansk ved <b>Ida Heilbuth.</b></subtitle>
   <dates><published>1884-01-06</published></dates>
   <source pages="180-181" facsimile-pages="188-189"/>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3299,6 +3476,9 @@ die der Griechen Meisel schuf.
   <subtitle>Med Vignet af <b>Tom Petersen.</b></subtitle>
   <dates><published>1884-01-06</published></dates>
   <source pages="181-182" facsimile-pages="189-190"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3590,6 +3770,9 @@ afklædte jordisk Dragt og jordisk Attraa?</i>
   <firstline>Ser du de gamle derhenne, min Ven?</firstline>
   <dates><published>1884-01-20</published></dates>
   <source pages="200-201" facsimile-pages="208-209"/>
+  <places>
+    <place ref="ringsted" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3732,6 +3915,10 @@ Poetisk var det vel næppe, Jansen!
   <subtitle>Af <b>Feodor Dostojewskij</b>, fra Russisk ved <b>Thor Lange</b><footnote>Dette Brudstykke af Romanen »De undertrykkede og forurettede« er oversat i Følge Enkefru Dostojewskijs Ønske.</footnote>.</subtitle>
   <dates><published>1884-02-03</published></dates>
   <source pages="222-224" facsimile-pages="230-232"/>
+  <places>
+    <place ref="saint-petersburg" relation="setting" primary="true"/>
+    <place ref="russia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3760,6 +3947,9 @@ Poetisk var det vel næppe, Jansen!
   </notes>
   <source pages="228" facsimile-pages="236"/>
   <keywords>byron</keywords>
+  <places>
+    <place ref="danube" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3803,6 +3993,9 @@ skal den ej hævnes? Goter, sving jert blanke Sværd!
   <subtitle>Ungarsk Novelle af <b>Stefania Wohl.</b> Oversat efter Forfatterindens franske Gjengivelse af <b>C. M.</b></subtitle>
   <dates><published>1884-02-17</published></dates>
   <source pages="246-250" facsimile-pages="254-258"/>
+  <places>
+    <place ref="budapest" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3989,6 +4182,12 @@ for Hecuba! o. s. v.
   <subtitle>Fortælling af <b>S. Schandorph.</b> Med Vignet af <b>Erik Henningsen.</b></subtitle>
   <dates><published>1884-02-24</published></dates>
   <source pages="258-266" facsimile-pages="266-274"/>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="roskilde" relation="mentioned"/>
+    <place ref="koege" relation="mentioned"/>
+    <place ref="ousted" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4325,6 +4524,9 @@ elsk du dog mig!
   <firstline>Naar jeg beder dig, Kusine</firstline>
   <dates><published>1884-02-24</published></dates>
   <source pages="268" facsimile-pages="276"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4452,6 +4654,9 @@ Kun Stubbe var igjen,
   <dates><published>1884-03-02</published></dates>
   <source pages="274-275" facsimile-pages="282-283"/>
   <keywords>turgenev</keywords>
+  <places>
+    <place ref="southern-russia" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4494,6 +4699,10 @@ Kun Stubbe var igjen,
   <dates><published>1884-03-09</published></dates>
   <source pages="286" facsimile-pages="294"/>
   <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="vallekilde" relation="setting" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4682,6 +4891,13 @@ som i Vaarens Glans sit Ansigt soler!«
   <firstline>Den lavagule Tiber forbi mit Vindu flød</firstline>
   <dates><published>1884-03-09</published></dates>
   <source pages="292" facsimile-pages="300"/>
+  <places>
+    <place ref="rome" relation="subject" primary="true"/>
+    <place ref="tiber" relation="mentioned"/>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="iceland" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4850,6 +5066,10 @@ kan kaste den i Støvet for Kunstens hellige Grâl.
   </notes>
   <source pages="300-304" facsimile-pages="308-312"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="black-forest" relation="mentioned"/>
+    <place ref="prussia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5478,6 +5698,13 @@ og se ej mer tilbage.
   <subtitle>Lidt fra Fjeldbygden af <b>Jonas Lie.</b></subtitle>
   <dates><published>1884-04-06</published></dates>
   <source pages="334-336" facsimile-pages="342-344"/>
+  <places>
+    <place ref="norway" relation="setting" primary="true"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="scania" relation="mentioned"/>
+    <place ref="atlantic-ocean" relation="mentioned"/>
+    <place ref="jotunheimen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5542,6 +5769,14 @@ og se ej mer tilbage.
   <title>Fra Landet</title>
   <dates><published>1884-04-06</published></dates>
   <source pages="340-343" facsimile-pages="348-351"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="america" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="north-zealand" relation="mentioned"/>
+    <place ref="nyhavn" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5686,6 +5921,10 @@ og se ej mer tilbage.
   <firstline>Godtfolk hjemme, hvis Pulses Takt</firstline>
   <dates><written>1884-04-01</written><published>1884-04-13</published></dates>
   <source pages="346" facsimile-pages="354"/>
+  <places>
+    <place ref="arenzano" relation="writtenAt" primary="true"/>
+    <place ref="genoa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6020,6 +6259,10 @@ Sejerssymfoni.
   <subtitle>Af <b>Leo Tolstòys</b> »Fortællinger fra Sebastopol«. Efter det Russiske ved <b>Thor Lange.</b></subtitle>
   <dates><published>1884-04-20</published></dates>
   <source pages="360-361" facsimile-pages="368-369"/>
+  <places>
+    <place ref="saint-petersburg" relation="mentioned"/>
+    <place ref="tula" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6195,6 +6438,9 @@ Sejerssymfoni.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="lange202612156408">nr. 345</a>.</note>
   </notes>
   <source pages="382-388" facsimile-pages="390-396"/>
+  <places>
+    <place ref="russia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6447,6 +6693,9 @@ og at drømme er at drømme.
   </notes>
   <source pages="390" facsimile-pages="398"/>
   <keywords>calderon</keywords>
+  <places>
+    <place ref="poland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6483,6 +6732,14 @@ længe smykke jer!
   <dates><published>1884-05-11</published></dates>
   <source pages="393-395" facsimile-pages="401-403"/>
   <keywords>hauch</keywords>
+  <places>
+    <place ref="non-catholic-cemetery-rome" relation="subject" primary="true"/>
+    <place ref="rome" relation="setting"/>
+    <place ref="tiber" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6994,6 +7251,13 @@ som dinglar dèr på sin krok.« —
   </notes>
   <source pages="406-412" facsimile-pages="414-420"/>
   <keywords>strindberg</keywords>
+  <places>
+    <place ref="france" relation="setting" primary="true"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="normandy" relation="mentioned"/>
+    <place ref="brittany" relation="mentioned"/>
+    <place ref="fontainebleau" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7128,6 +7392,22 @@ som dinglar dèr på sin krok.« —
   </notes>
   <source pages="419-424" facsimile-pages="427-432"/>
   <keywords>strindberg,byron</keywords>
+  <places>
+    <place ref="switzerland" relation="setting" primary="true"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="ferney-voltaire" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="chillon-castle" relation="mentioned"/>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="geneva" relation="mentioned"/>
+    <place ref="vevey" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7271,6 +7551,16 @@ Sol og Lys over al din Færden,
   <subtitle>En Rejsefantasi af Holger Drachmann.</subtitle>
   <dates><published>1884-06-01</published></dates>
   <source pages="429-433" facsimile-pages="437-441"/>
+  <places>
+    <place ref="venice" relation="subject" primary="true"/>
+    <place ref="bridge-of-sighs" relation="mentioned"/>
+    <place ref="st-marks-basilica" relation="mentioned"/>
+    <place ref="st-marks-square" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="rialto-bridge" relation="mentioned"/>
+    <place ref="murano" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7363,6 +7653,11 @@ man Byens Liv kun sig tilegne kan.
   <firstline>Baldyret paa Guld</firstline>
   <dates><published>1884-06-01</published></dates>
   <source pages="433" facsimile-pages="441"/>
+  <places>
+    <place ref="venice" relation="subject" primary="true"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7453,6 +7748,22 @@ og med <w>det</w> i min Hu for dit Billed maa dybt jeg mig bøje.
   </notes>
   <source pages="436-438" facsimile-pages="444-446"/>
   <keywords>strindberg</keywords>
+  <places>
+    <place ref="switzerland" relation="setting" primary="true"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="america" relation="mentioned"/>
+    <place ref="ferney-voltaire" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="prussia" relation="mentioned"/>
+    <place ref="geneva" relation="mentioned"/>
+    <place ref="vevey" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7626,6 +7937,11 @@ din Sorg er din, óg du bør selv den bære.
   </notes>
   <source pages="444-446" facsimile-pages="452-454"/>
   <keywords>winther</keywords>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7823,6 +8139,13 @@ er vor Sommer forbi.
   <dates><published>1884-06-22</published></dates>
   <source pages="465-467" facsimile-pages="473-475"/>
   <keywords>hostrup</keywords>
+  <places>
+    <place ref="blaavandshuk" relation="subject" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="fano" relation="mentioned"/>
+    <place ref="blaavand" relation="mentioned"/>
+    <place ref="varde" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7901,6 +8224,10 @@ din’ Taarers bitter Flod.
     <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="mallingjv202612156467">nr. 350</a>.</note>
   </notes>
   <source pages="468-472" facsimile-pages="476-480"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8028,6 +8355,12 @@ Kalven har Førsteret — hører I! bæh!
   <subtitle>af <b>Gustaf af Geijerstam.</b></subtitle>
   <dates><published>1884-06-22</published></dates>
   <source pages="473-475" facsimile-pages="481-483"/>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+    <place ref="lake-siljan" relation="setting"/>
+    <place ref="stockholm" relation="mentioned"/>
+    <place ref="america" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8097,6 +8430,15 @@ Kalven har Førsteret — hører I! bæh!
     <note editorial="true">Der er 6 afsnit i alt. Føljetonen fortsættes i <a poem="pontoppidan202612156523">nr. 355</a>.</note>
   </notes>
   <source pages="477-479" facsimile-pages="485-487"/>
+  <places>
+    <place ref="lake-balderod" relation="setting" primary="true"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="hamburg" relation="mentioned"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="randers" relation="mentioned"/>
+    <place ref="hungary" relation="mentioned"/>
+    <place ref="salling" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8177,6 +8519,10 @@ Kalven har Førsteret — hører I! bæh!
     <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen202612156513">nr. 354</a>.</note>
   </notes>
   <source pages="481-485" facsimile-pages="489-493"/>
+  <places>
+    <place ref="heligoland" relation="setting" primary="true"/>
+    <place ref="north-sea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8232,6 +8578,10 @@ det Banner vajer paa Helgoland.
   <subtitle>Fra Russisk ved <b>Thor Lange.</b></subtitle>
   <dates><published>1884-07-06</published></dates>
   <source pages="492-497" facsimile-pages="500-505"/>
+  <places>
+    <place ref="austerlitz" relation="setting" primary="true"/>
+    <place ref="tilsit" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8333,6 +8683,9 @@ det Banner vajer paa Helgoland.
   <subtitle>Fortælling af <b>Gustaf af Geijerstam.</b></subtitle>
   <dates><published>1884-07-06</published></dates>
   <source pages="498-500" facsimile-pages="506-508"/>
+  <places>
+    <place ref="stockholm" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8413,6 +8766,11 @@ det Banner vajer paa Helgoland.
   <subtitle>Skitse af <b>Alfred Ipsen.</b></subtitle>
   <dates><published>1884-07-13</published></dates>
   <source pages="503-506" facsimile-pages="511-514"/>
+  <places>
+    <place ref="koblenz" relation="mentioned"/>
+    <place ref="cologne" relation="mentioned"/>
+    <place ref="frankfurt-am-main" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8455,6 +8813,12 @@ det Banner vajer paa Helgoland.
     <note editorial="true">Forrige afsnit: <a poem="magnussen202612156488">nr. 352</a>. Næste afsnit: <a poem="magnussen202612156524">nr. 355</a>.</note>
   </notes>
   <source pages="506-510" facsimile-pages="514-518"/>
+  <places>
+    <place ref="heligoland" relation="setting" primary="true"/>
+    <place ref="hamburg" relation="mentioned"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="holstein" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8552,6 +8916,10 @@ det Banner vajer paa Helgoland.
     <note editorial="true">Forrige afsnit: <a poem="pontoppidan202612156484">nr. 352</a>. Næste afsnit: <a poem="pontoppidan202612156532">nr. 356</a>.</note>
   </notes>
   <source pages="516-517" facsimile-pages="524-525"/>
+  <places>
+    <place ref="balderod-inn" relation="setting" primary="true"/>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8608,6 +8976,9 @@ det Banner vajer paa Helgoland.
   </notes>
   <source pages="517-521" facsimile-pages="525-529"/>
   <keywords>luther</keywords>
+  <places>
+    <place ref="heligoland" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8664,6 +9035,16 @@ ej Jorden har hans Lige.
   </notes>
   <source pages="521-523" facsimile-pages="529-531"/>
   <keywords>goethe</keywords>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="strasbourg" relation="mentioned"/>
+    <place ref="heidelberg" relation="mentioned"/>
+    <place ref="mainz" relation="mentioned"/>
+    <place ref="cologne" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="baden-baden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8721,6 +9102,9 @@ ej Jorden har hans Lige.
     <note editorial="true">Forrige afsnit: <a poem="pontoppidan202612156523">nr. 355</a>. Næste afsnit: <a poem="pontoppidan202612156548">nr. 357</a>.</note>
   </notes>
   <source pages="525-526" facsimile-pages="533-534"/>
+  <places>
+    <place ref="balderod-inn" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8776,6 +9160,9 @@ ej Jorden har hans Lige.
   </notes>
   <source pages="531-534" facsimile-pages="539-542"/>
   <keywords>goethe,schiller</keywords>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8904,6 +9291,11 @@ ej Jorden har hans Lige.
     <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen202612156538">nr. 356</a>.</note>
   </notes>
   <source pages="544-547" facsimile-pages="552-555"/>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+    <place ref="switzerland" relation="mentioned"/>
+    <place ref="cologne" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8984,6 +9376,10 @@ ej Jorden har hans Lige.
   <subtitle>Satirisk Novellette af den bøhmiske Forfatter <b>Svatopluk Cech.</b></subtitle>
   <dates><published>1884-08-10</published></dates>
   <source pages="551-553" facsimile-pages="559-561"/>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="china" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9068,6 +9464,14 @@ ej Jorden har hans Lige.
   <dates><published>1884-08-10</published></dates>
   <source pages="553-560" facsimile-pages="561-568"/>
   <keywords>petrarca</keywords>
+  <places>
+    <place ref="idro" relation="setting" primary="true"/>
+    <place ref="genoa" relation="mentioned"/>
+    <place ref="milan" relation="mentioned"/>
+    <place ref="padua" relation="mentioned"/>
+    <place ref="lake-idro" relation="mentioned"/>
+    <place ref="chiese" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9259,6 +9663,12 @@ ej Jorden har hans Lige.
   <subtitle>Skitse af <b>Paul Bourget.</b></subtitle>
   <dates><published>1884-08-17</published></dates>
   <source pages="563-564" facsimile-pages="571-572"/>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="russia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9366,6 +9776,10 @@ ej Jorden har hans Lige.
   <dates><published>1884-08-17</published></dates>
   <source pages="569-571" facsimile-pages="577-579"/>
   <keywords>goethe</keywords>
+  <places>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="america" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9449,6 +9863,16 @@ ej Jorden har hans Lige.
   <subtitle>Situationer i løs Ramme af <b>Iver Iversen.</b></subtitle>
   <dates><published>1884-08-24</published></dates>
   <source pages="573-576" facsimile-pages="581-584"/>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="kongens-nytorv" relation="mentioned"/>
+    <place ref="roskilde" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="kings-garden-copenhagen" relation="mentioned"/>
+    <place ref="osterbro" relation="mentioned"/>
+    <place ref="lake-peblinge" relation="mentioned"/>
+    <place ref="frederiksberg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9655,6 +10079,22 @@ Ingeborg.«</right>
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann202612156606">nr. 362</a>.</note>
   </notes>
   <source pages="586-593" facsimile-pages="594-601"/>
+  <places>
+    <place ref="southern-jutland" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="dannevirke" relation="mentioned"/>
+    <place ref="scandinavia" relation="mentioned"/>
+    <place ref="kattegat" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="dybbol" relation="mentioned"/>
+    <place ref="provence" relation="mentioned"/>
+    <place ref="hamburg" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="austerlitz" relation="mentioned"/>
+    <place ref="waterloo" relation="mentioned"/>
+    <place ref="fontainebleau" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9832,6 +10272,15 @@ Ingeborg.«</right>
   <subtitle>Med 5 Tegninger af <b>Sigvard Hansen.</b></subtitle>
   <dates><published>1884-09-07</published></dates>
   <source pages="597-599" facsimile-pages="605-607"/>
+  <places>
+    <place ref="nikolaj-church" relation="subject" primary="true"/>
+    <place ref="copenhagen" relation="setting"/>
+    <place ref="roskilde-cathedral" relation="mentioned"/>
+    <place ref="christianshavn" relation="mentioned"/>
+    <place ref="saint-petersburg" relation="mentioned"/>
+    <place ref="hojbro" relation="mentioned"/>
+    <place ref="gothersgade" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9897,6 +10346,14 @@ Ingeborg.«</right>
     <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann202612156593">nr. 361</a>.</note>
   </notes>
   <source pages="599-605" facsimile-pages="607-613"/>
+  <places>
+    <place ref="america" relation="mentioned"/>
+    <place ref="mediterranean-sea" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+    <place ref="amager" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10030,6 +10487,12 @@ Lisbeth, Lisbeth, o hvor er du sød og net.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen202612156631">nr. 364</a>.</note>
   </notes>
   <source pages="613-619" facsimile-pages="621-627"/>
+  <places>
+    <place ref="corfu" relation="setting" primary="true"/>
+    <place ref="gastouri" relation="setting"/>
+    <place ref="kefalonia" relation="mentioned"/>
+    <place ref="benitses" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10107,6 +10570,10 @@ Lisbeth, Lisbeth, o hvor er du sød og net.
     <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen202612156620">nr. 363</a>.</note>
   </notes>
   <source pages="624-629" facsimile-pages="632-637"/>
+  <places>
+    <place ref="corfu" relation="setting" primary="true"/>
+    <place ref="gastouri" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

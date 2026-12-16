@@ -271,6 +271,11 @@ paa ham hun har sin første Ømhed ødet,
   <dates><published>1877-10-21</published></dates>
   <source pages="21" facsimile-pages="27"/>
   <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="uppsala" relation="subject" primary="true"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -498,6 +503,9 @@ Og deres Stemmer fandt Gjenklang inde paa Strandbredden. Dér gik Aaen over sine
     <note editorial="true">Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="buddel2026120404">nr. 4</a>.</note>
   </notes>
   <source pages="43-46" facsimile-pages="49-52"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -548,6 +556,10 @@ Og deres Stemmer fandt Gjenklang inde paa Strandbredden. Dér gik Aaen over sine
   <dates><published>1877-11-04</published></dates>
   <source pages="47" facsimile-pages="53"/>
   <keywords>rom</keywords>
+  <places>
+    <place ref="circus-maximus" relation="subject" primary="true"/>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -695,6 +707,16 @@ i Hast at faa Ende paa Tiden.
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0163/sknr163601.htm -->
   <source pages="53-58" facsimile-pages="59-64"/>
+  <places>
+    <place ref="berlin" relation="setting" primary="true"/>
+    <place ref="friedenau" relation="setting"/>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="mount-lebanon" relation="mentioned"/>
+    <place ref="serbia" relation="mentioned"/>
+    <place ref="turkey" relation="mentioned"/>
+    <place ref="vienna" relation="mentioned"/>
+    <place ref="constantinople" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -921,6 +943,9 @@ hvem der var en Tyrekalv!“
   <dates><published>1877-11-25</published></dates>
   <source pages="73-74" facsimile-pages="79-80"/>
   <keywords>goethe</keywords>
+  <places>
+    <place ref="lake-skarreso" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1079,6 +1104,13 @@ Herpaa jeg lever, og — paa <w>det</w> jeg tror.
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
   <source pages="74-76" facsimile-pages="80-82"/>
+  <places>
+    <place ref="wolowce" relation="setting" primary="true"/>
+    <place ref="germany" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+    <place ref="galicia-eastern-europe" relation="mentioned"/>
+    <place ref="barnow" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -1128,6 +1160,11 @@ En yngre tysk Forfatter — <w>Karl Emil Franzos</w> — samlede forrige Aar en 
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
   <source pages="79-82" facsimile-pages="85-88"/>
+  <places>
+    <place ref="wolowce" relation="setting" primary="true"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="barnow" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -1224,6 +1261,11 @@ men blinde var kun vi.
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
   <source pages="91-95" facsimile-pages="97-101"/>
+  <places>
+    <place ref="wolowce" relation="setting" primary="true"/>
+    <place ref="spain" relation="mentioned"/>
+    <place ref="barnow" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -1272,6 +1314,9 @@ men blinde var kun vi.
   </notes>
   <source pages="95-96" facsimile-pages="101-102"/>
   <keywords>goethe</keywords>
+  <places>
+    <place ref="lake-skarreso" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1401,6 +1446,11 @@ i Dødens evigkolde Marmorsale.
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
   <source pages="99-102" facsimile-pages="105-108"/>
+  <places>
+    <place ref="wolowce" relation="setting" primary="true"/>
+    <place ref="austria" relation="mentioned"/>
+    <place ref="barnow" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -1579,6 +1629,10 @@ som hist ved Albanos Sø.
   <subtitle>Af <b>Johan.</b> Med Tegning af <b>Carl Thomsen.</b></subtitle>
   <dates><published>1877-12-23</published></dates>
   <source pages="109-111" facsimile-pages="115-117"/>
+  <places>
+    <place ref="ringsted" relation="mentioned"/>
+    <place ref="lolland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1933,6 +1987,13 @@ der var dog saa meget endnu at se!
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2396.htm -->
   <source pages="126-128" facsimile-pages="132-134"/>
+  <places>
+    <place ref="leipzig" relation="setting" primary="true"/>
+    <place ref="dresden" relation="setting"/>
+    <place ref="hungary" relation="mentioned"/>
+    <place ref="saxony" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2001,6 +2062,11 @@ Efterstaaende lille Tidsbillede kunde maaske passende indledes af nogle historis
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2396.htm -->
   <source pages="132-134" facsimile-pages="142-144"/>
+  <places>
+    <place ref="leipzig" relation="setting" primary="true"/>
+    <place ref="dresden" relation="setting"/>
+    <place ref="saxony" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2159,6 +2225,9 @@ den rystede Nissen, men sé, om han slap!“
   <dates><published>1878-01-13</published></dates>
   <source pages="141" facsimile-pages="151"/>
   <keywords>rom,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2212,6 +2281,12 @@ vi hilse dig med Jubelstemme!
   <dates><published>1878-01-20</published></dates>
   <source pages="154" facsimile-pages="164"/>
   <keywords>legende</keywords>
+  <places>
+    <place ref="jons-kapel" relation="subject" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="valhalla" relation="mentioned"/>
+    <place ref="bethlehem" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2354,6 +2429,9 @@ Aandens Susen.
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
   <source pages="163-167" facsimile-pages="173-177"/>
   <keywords>schiller</keywords>
+  <places>
+    <place ref="barnow" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -2476,6 +2554,10 @@ for Fader min at staa!“
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
   <source pages="174-175" facsimile-pages="184-185"/>
   <keywords>schiller</keywords>
+  <places>
+    <place ref="barnow" relation="setting" primary="true"/>
+    <place ref="lviv" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -2526,6 +2608,9 @@ In <w>einem</w> Strom des Lichts zurück!
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
   <source pages="182-183" facsimile-pages="192-193"/>
   <keywords>schiller</keywords>
+  <places>
+    <place ref="barnow" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <!-- Oversætteren er Ferdinand Christensen (Frederik Ferdinand Christensen, 1848–1908): https://www.danskforfatterleksikon.dk/1850bib/CFerdinandChristensenf1848.htm . -->
 </head>
@@ -2568,6 +2653,12 @@ In <w>einem</w> Strom des Lichts zurück!
   <toctitle>I Gjæstgivergaarden, 1</toctitle>
   <dates><published>1878-02-17</published></dates>
   <source pages="191-194" facsimile-pages="201-204"/>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="regensen" relation="mentioned"/>
+    <place ref="koege" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2641,6 +2732,9 @@ Huset med den pæne, moderne, adstadige Facade ud mod Vestergade sér ud som hun
   <toctitle>I Gjæstgivergaarden, 2</toctitle>
   <dates><published>1878-02-17</published></dates>
   <source pages="196-196" facsimile-pages="206-206"/>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2705,6 +2799,17 @@ selv naar jeg er i Himmerig.
   <dates><published>1878-02-24</published></dates>
   <source pages="197-199" facsimile-pages="207-209"/>
   <keywords>winther</keywords>
+  <places>
+    <place ref="lake-esrum" relation="subject" primary="true"/>
+    <place ref="paris" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="ithaca" relation="mentioned"/>
+    <place ref="elysium" relation="mentioned"/>
+    <place ref="helicon" relation="mentioned"/>
+    <place ref="borsen-copenhagen" relation="mentioned"/>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3213,6 +3318,14 @@ og støtter ved Trefoldigheds-Kanonen!
   <dates><published>1878-03-03</published></dates>
   <source pages="210" facsimile-pages="220"/>
   <keywords>drachmann,winther,satire</keywords>
+  <places>
+    <place ref="lake-esrum" relation="subject" primary="true"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="fredericia" relation="mentioned"/>
+    <place ref="dybbol" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3399,6 +3512,13 @@ og uden dem man kan sin Bane bryde.
     <note editorial="true">Der er 12 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026120452">nr. 24</a>.</note>
   </notes>
   <source pages="213-216" facsimile-pages="223-226"/>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3589,6 +3709,9 @@ og lige liflig er dens Aftenrøde.
     <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120451">nr. 23</a>. Næste afsnit: <a poem="drachmann2026120453">nr. 25</a>.</note>
   </notes>
   <source pages="225-228" facsimile-pages="235-238"/>
+  <places>
+    <place ref="oresund" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3736,6 +3859,9 @@ evig i Bølgernes Røst.
   <firstline>Vistnok er de mørke og tunge</firstline>
   <dates><published>1878-03-17</published></dates>
   <source pages="229" facsimile-pages="239"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3939,6 +4065,11 @@ før det er for sent!
   </pictures>
   <source pages="239" facsimile-pages="249"/>
   <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="rome" relation="writtenAt" primary="true"/>
+    <place ref="naples" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4075,6 +4206,10 @@ han <w>hugger sig næppe igjennem</w> mod Fjenden.
     <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120453">nr. 25</a>. Næste afsnit: <a poem="drachmann2026120455">nr. 27</a>.</note>
   </notes>
   <source pages="241-243" facsimile-pages="251-253"/>
+  <places>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="saint-petersburg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4153,6 +4288,9 @@ han <w>hugger sig næppe igjennem</w> mod Fjenden.
   <dates><published>1878-03-31</published></dates>
   <source pages="246" facsimile-pages="256"/>
   <keywords>barkarole</keywords>
+  <places>
+    <place ref="venice" relation="writtenAt" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4378,6 +4516,16 @@ Den 25 Marts 1878.
   <dates><published>1878-04-07</published></dates>
   <source pages="251-252" facsimile-pages="265-266"/>
   <keywords>michelangelo,renaessance,borchsenius</keywords>
+  <places>
+    <place ref="alps" relation="setting" primary="true"/>
+    <place ref="frejus-rail-tunnel" relation="setting"/>
+    <place ref="st-marks-basilica" relation="setting"/>
+    <place ref="rome" relation="writtenAt"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4891,6 +5039,9 @@ hvor Fossen bryder sig vilde Baner.
   <dates><published>1878-04-14</published></dates>
   <source pages="269-270" facsimile-pages="283-284"/>
   <keywords>vise</keywords>
+  <places>
+    <place ref="elbe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4948,6 +5099,19 @@ Enker er de sønderjyske Piger!
   <dates><published>1878-04-21</published></dates>
   <source pages="276-277" facsimile-pages="290-291"/>
   <keywords>byron,shelley</keywords>
+  <places>
+    <place ref="asia" relation="mentioned"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="spree" relation="mentioned"/>
+    <place ref="dybbol" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="padua" relation="mentioned"/>
+    <place ref="adriatic-sea" relation="mentioned"/>
+    <place ref="jordan-river" relation="mentioned"/>
+    <place ref="bosporus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5347,6 +5511,9 @@ Jeg har Lodskud; Grunden er pejlet!
     <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120456">nr. 28</a>. Næste afsnit: <a poem="drachmann2026120458">nr. 31</a>.</note>
   </notes>
   <source pages="279-282" facsimile-pages="293-296"/>
+  <places>
+    <place ref="atlantic-ocean" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5577,6 +5744,10 @@ Skandale! Ligefrem Skandale! — Ikke en Gang i en fast Livsstilling, og den fjo
   <firstline>Han kom igjen</firstline>
   <dates><published>1878-05-12</published></dates>
   <source pages="301" facsimile-pages="315"/>
+  <places>
+    <place ref="nile" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5651,6 +5822,25 @@ de voxe nu til Farten.
   <title>Et Rejsebrev</title>
   <dates><published>1878-05-12</published></dates>
   <source pages="304-306" facsimile-pages="318-320"/>
+  <places>
+    <place ref="kiel" relation="setting" primary="true"/>
+    <place ref="helsingor" relation="setting"/>
+    <place ref="sanremo" relation="writtenAt"/>
+    <place ref="trekroner-fort" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="schleswig" relation="mentioned"/>
+    <place ref="holstein" relation="mentioned"/>
+    <place ref="frankfurt-am-main" relation="mentioned"/>
+    <place ref="strasbourg" relation="mentioned"/>
+    <place ref="baltic-sea" relation="mentioned"/>
+    <place ref="kronborg-castle" relation="mentioned"/>
+    <place ref="bordeaux" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5733,6 +5923,9 @@ de voxe nu til Farten.
     <note editorial="true" type="translation-source">Oversættelse af Edgar Allan Poe: <xref type="translation" poem="poe2001070302"/>, in: <i>The Raven and Other Poems</i>, 1845, s. 1–5. Oversættelsen er signeret „A. B.“.</note>
   </notes>
   <source pages="312" facsimile-pages="326"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5881,6 +6074,11 @@ og min Sjæl af denne Skygge, som paa Gulvet hist man sér,
     <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120458">nr. 31</a>. Næste afsnit: <a poem="drachmann2026120460">nr. 34</a>.</note>
   </notes>
   <source pages="313-314" facsimile-pages="327-328"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="vatican-city" relation="mentioned"/>
+    <place ref="dresden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6236,6 +6434,13 @@ ret ofte maa mødes i Sommerhumør.
     <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120460">nr. 34</a>. Næste afsnit: <a poem="drachmann2026120462">nr. 36</a>.</note>
   </notes>
   <source pages="333-334" facsimile-pages="347-348"/>
+  <places>
+    <place ref="borsen-copenhagen" relation="setting" primary="true"/>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="scandinavia" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="amsterdam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6619,6 +6824,10 @@ naar Haabet er vakt og Maven er tom,
     <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="nielsenanton2026120402">nr. 39</a>.</note>
   </notes>
   <source pages="360-361" facsimile-pages="374-375"/>
+  <places>
+    <place ref="amsterdam" relation="setting" primary="true"/>
+    <place ref="dam-square" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6840,6 +7049,11 @@ hvem det er, de jorde.
     <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="nielsenanton2026120401">nr. 38</a>.</note>
   </notes>
   <source pages="364-368" facsimile-pages="378-382"/>
+  <places>
+    <place ref="amsterdam" relation="setting" primary="true"/>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="kalverstraat" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7237,6 +7451,9 @@ Lykkeligere, end Guttorm nu var, kunde ikke let et Menneske være. Han gik og sy
   <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <source pages="395" facsimile-pages="413" href="https://archive.org/details/ude-og-hjemme-aarg-1/page/n412/mode/1up"/>
   <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="china" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7322,6 +7539,9 @@ fløjted, da det var forbi.
   </notes>
   <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <source pages="395" facsimile-pages="413" href="https://archive.org/details/ude-og-hjemme-aarg-1/page/n412/mode/1up"/>
+  <places>
+    <place ref="san-francisco" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7615,6 +7835,10 @@ I vor „Slotshave“, som hørte til det tidligere hertugelige Slot, men i Mand
   </notes>
   <source pages="421-424" facsimile-pages="439-442"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="hamburg" relation="mentioned"/>
+    <place ref="amsterdam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7694,6 +7918,10 @@ saa ere Menneskenes Kaar.
     <note editorial="true" type="translation-source">Oversættelse af François Coppée: <xref type="translation" poem="coppee2026120301"/>, in: <i>Les Récits et les Élégies</i>, 1878, s. 14–16.</note>
   </notes>
   <source pages="426" facsimile-pages="444" href="https://archive.org/details/ude-og-hjemme-aarg-1/page/n443/mode/1up"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="himalayas" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7784,6 +8012,10 @@ begræd nu som et Barn den døde Svale.
   </notes>
   <source pages="433-437" facsimile-pages="451-455"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="lubeck" relation="mentioned"/>
+    <place ref="hamburg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7907,6 +8139,10 @@ og hvisker sagte: „Pluk den!“ —
   </notes>
   <source pages="441-445" facsimile-pages="459-463"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="hamburg" relation="setting" primary="true"/>
+    <place ref="elbe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8016,6 +8252,10 @@ en Tøffel just har været Trappetrin!
   <subtitle>Af <b>Sophus Bauditz.</b> Med Tegning af <b>Aug. Jerndorff.</b></subtitle>
   <dates><published>1878-09-01</published></dates>
   <source pages="447-450" facsimile-pages="465-468"/>
+  <places>
+    <place ref="regensen" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8099,6 +8339,10 @@ Jeg havde kun et Par Dage holdt Sommerferie i Præstegaarden, og det var mig sel
   </notes>
   <source pages="452-453" facsimile-pages="470-471"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="amsterdam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8248,6 +8492,12 @@ Det fløj mig denne Sinde gjennem Tankerne, og jeg maatte bittert le; thi nu var
   </notes>
   <source pages="463-465" facsimile-pages="481-483"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="hamburg" relation="setting" primary="true"/>
+    <place ref="kiel" relation="mentioned"/>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="amsterdam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8330,6 +8580,10 @@ Men der var endnu længe til Middagsringningen. Altsaa bad jeg Hans Ottsen, at h
   </notes>
   <source pages="475-476" facsimile-pages="493-494"/>
   <keywords>stormhtw</keywords>
+  <places>
+    <place ref="north-sea" relation="mentioned"/>
+    <place ref="hamburg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
