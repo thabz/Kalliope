@@ -54,7 +54,6 @@
           <ref name="christened"/>
           <ref name="realname"/>
           <ref name="pseudonym"/>
-          <ref name="kb-creator"/>
           <ref name="alternative"/>
           <ref name="alternativ"/>
           <ref name="latin"/>
@@ -152,6 +151,7 @@
       <optional><ref name="danskforfatterleksikon-dk"/></optional>
       <optional><ref name="runeberg-org"/></optional>
       <optional><ref name="gutenberg-org"/></optional>
+      <zeroOrMore><ref name="kb-creator"/></zeroOrMore>
     </element>
   </define>
 
@@ -161,13 +161,6 @@
   <define name="sortname"><element name="sortname"><text/></element></define>
   <define name="christened"><element name="christened"><text/></element></define>
   <define name="realname"><element name="realname"><text/></element></define>
-  <define name="kb-creator">
-    <element name="kb-creator">
-      <data type="token" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
-        <param name="minLength">1</param>
-      </data>
-    </element>
-  </define>
   <define name="pseudonym"><element name="pseudonym"><text/></element></define>
   <define name="alternative"><element name="alternative"><text/></element></define>
   <define name="alternativ"><element name="alternativ"><text/></element></define>
@@ -202,4 +195,11 @@
   <define name="danskforfatterleksikon-dk"><element name="danskforfatterleksikon-dk"><text/></element></define>
   <define name="runeberg-org"><element name="runeberg-org"><text/></element></define>
   <define name="gutenberg-org"><element name="gutenberg-org"><text/></element></define>
+  <define name="kb-creator">
+    <element name="kb-creator">
+      <data type="token" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+        <param name="minLength">1</param>
+      </data>
+    </element>
+  </define>
 </grammar>

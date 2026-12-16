@@ -3,7 +3,6 @@
   <name>
     <firstname>Hans</firstname>
     <lastname>Bull</lastname>
-    <kb-creator>Bull Hans</kb-creator>
   </name>
   <period>
     <born>
@@ -18,4 +17,7 @@
   <literary-periods status="unclassified" checked-on="2026-12-13" reason="Den kontrollerede DBL-biografi dokumenterer ikke en sikker litteraturperiodetilknytning."/>
   <!-- Livsdata: D. Thrap, DBL 1, bd. III, 1889, s. 249–250: https://runeberg.org/dbl/3/0251.html -->
   <!-- Portrætsøgning 2026-12-13: ingen sikkert identificeret brugbar gengivelse fundet ved navne- og portrætsøgning. Nutidige Hans Bull-navnefæller er fravalgt. -->
+  <identifiers>
+    <kb-creator>Bull Hans</kb-creator>
+  </identifiers>
 </person>

@@ -11,12 +11,13 @@ const infoXmlFiles = () =>
     .filter(filename => filename.length > 0);
 
 describe('info.xml RELAX NG schema', () => {
-  it('accepts multiple KB search names and rejects blank values', () => {
-    const validate = names => execFileSync('xmllint', ['--noout', '--relaxng', 'schemas/info-xml.rng', '-'], {
-      input: `<person id="test" country="dk" lang="da" type="poet"><name><lastname>Test</lastname>${names}</name></person>`,
+  it('accepts multiple nonblank KB search names only in identifiers', () => {
+    const validate = (identifiers, names = '') => execFileSync('xmllint', ['--noout', '--relaxng', 'schemas/info-xml.rng', '-'], {
+      input: `<person id="test" country="dk" lang="da" type="poet"><name><lastname>Test</lastname>${names}</name><identifiers>${identifiers}</identifiers></person>`,
       stdio: 'pipe',
     });
     expect(() => validate('<kb-creator>Test Hans</kb-creator><kb-creator>Test H</kb-creator>')).not.toThrow();
+    expect(() => validate('', '<kb-creator>Test Hans</kb-creator>')).toThrow();
     expect(() => validate('<kb-creator>  </kb-creator>')).toThrow();
   });
 
