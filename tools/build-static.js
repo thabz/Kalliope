@@ -1147,6 +1147,7 @@ const works_first_pass = (collected) => {
         }
         const baseText = {
           id: textId,
+          lang: safeGetAttr(part, 'lang'),
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
           ...(tagName(part) === 'text' ? extractPublicationFlags(part) : {}),
