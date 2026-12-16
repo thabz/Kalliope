@@ -5,6 +5,7 @@
     <lastname>Nyegaard</lastname>
     <pseudonym>Johannes Novilla</pseudonym>
   </name>
+  <!-- Livsdata efter https://www.krogsgaard.name/pafg2598.htm -->
   <period>
     <born>
       <date>1824-02-08</date>
@@ -12,11 +13,15 @@
     </born>
     <dead>
       <date>1893-05-13</date>
+      <place>København</place>
     </dead>
   </period>
   <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
   <identifiers>
     <wikidata>Q8293984</wikidata>
+    <wikipedia-da>Hans Haagen Nyegaard</wikipedia-da>
+    <viaf>68618728</viaf>
+    <danskforfatterleksikon-dk>NHansHaagenNyegaard</danskforfatterleksikon-dk>
   </identifiers>
   <!-- Identitet og livsdata: https://runeberg.org/dbl/12/0341.html; pseudonym: https://danskforfatterleksikon.dk/1850/NHansHaagenNyegaard.htm -->
 </person>

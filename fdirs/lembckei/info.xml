@@ -6,6 +6,7 @@
     <pseudonym>Emil L.</pseudonym>
     <pseudonym>Flemming</pseudonym>
   </name>
+  <!-- Livsdata efter https://www.gravsted.dk/person.php?navn=immanuellembcke -->
   <period>
     <born>
       <date>1854-04-05</date>
@@ -13,12 +14,14 @@
     </born>
     <dead>
       <date>1932-02-10</date>
+      <place>Åbyhøj</place>
     </dead>
   </period>
   <literary-periods status="unclassified" checked-on="2026-12-16" reason="Dansk Forfatterleksikon dokumenterer bidragene i Ude og Hjemme, men giver ikke en entydig litterær periodetilknytning."/>
   <identifiers>
     <wikidata>Q15967050</wikidata>
     <wikipedia-da>Immanuel Lembcke</wikipedia-da>
+    <gravsted-dk>immanuellembcke</gravsted-dk>
     <danskforfatterleksikon-dk>LImmanuelLembcke</danskforfatterleksikon-dk>
   </identifiers>
 </person>
