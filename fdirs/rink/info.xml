@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rink" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Signe</firstname>
+    <lastname>Rink</lastname>
+  </name>
+  <!-- Livsdata kontrolleret mod biografiens kilde og https://www.wikidata.org/wiki/Q11293415 -->
+  <period>
+    <born>
+      <date>1836-01-24</date>
+      <place>Godthaab</place>
+    </born>
+    <dead>
+      <date>1909-04-19</date>
+      <place>Oslo</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Biografien dokumenterer ingen sikker tilknytning til en litterær periode."/>
+  <identifiers>
+    <wikidata>Q11293415</wikidata>
+    <wikipedia-da>Signe Rink</wikipedia-da>
+    <viaf>56104327</viaf>
+    <gnd>124941766X</gnd>
+  </identifiers>
+</person>

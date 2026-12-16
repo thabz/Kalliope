@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="elmgaard" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Bertel</firstname>
+    <lastname>Elmgaard</lastname>
+    <fullname>Hans Bertel Marius Elmgaard</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1861-10-16</date>
+      <place>Sandvad</place>
+    </born>
+    <dead>
+      <date>1894-03-21</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Opslaget i Dansk biografisk Lexikon og Dansk Forfatterleksikons bibliografi dokumenterer ikke en sikker litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q17306852</wikidata>
+    <wikipedia-da>Bertel Elmgaard</wikipedia-da>
+    <danskforfatterleksikon-dk>EBertelElmgaard</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

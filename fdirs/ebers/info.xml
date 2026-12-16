@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ebers" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Georg Moritz</firstname>
+    <lastname>Ebers</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q62765 -->
+  <period>
+    <born>
+      <date>1837-03-01</date>
+      <place>Berlin</place>
+    </born>
+    <dead>
+      <date>1898-08-07</date>
+      <place>Tutzing</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q62765</wikidata>
+    <wikipedia-en>Georg Ebers</wikipedia-en>
+    <wikipedia-fr>Georg Moritz Ebers</wikipedia-fr>
+    <wikipedia-de>Georg Ebers</wikipedia-de>
+    <viaf>67259743</viaf>
+    <gnd>118681559</gnd>
+  </identifiers>
+</person>

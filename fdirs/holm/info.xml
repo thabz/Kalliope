@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="holm" country="dk" nationality="fo" lang="da" type="poet">
+  <name>
+    <firstname>Peter Alberg</firstname>
+    <lastname>Holm</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1823-05-24</date>
+      <place>Nordstrømø</place>
+    </born>
+    <dead>
+      <date>1892-05-02</date>
+      <place>Gamtofte</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Vilh. Bangs biografi og Dansk Forfatterleksikon dokumenterer ingen sikker tilknytning til en litterær periode for den færøske præst."/>
+  <identifiers>
+    <wikidata>Q2073627</wikidata>
+    <wikipedia-de>Peter Alberg Holm</wikipedia-de>
+    <viaf>291917543</viaf>
+    <danskforfatterleksikon-dk>HPeterAlbergHolm</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

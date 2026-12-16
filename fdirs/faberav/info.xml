@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="faberav" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Andreas Villiam</firstname>
+    <lastname>Faber</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q4480276 -->
+  <period>
+    <born>
+      <date>1847-01-02</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1883-05-01</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q4480276</wikidata>
+    <wikipedia-da>Villiam Faber</wikipedia-da>
+    <viaf>161001882</viaf>
+    <gnd>143010964</gnd>
+  </identifiers>
+</person>

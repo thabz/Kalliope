@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="giusti" country="it" lang="it" type="poet">
+  <name>
+    <firstname>Giuseppe</firstname>
+    <lastname>Giusti</lastname>
+  </name>
+  <!-- Livsdata: Salmonsen 2, IX, s. 736 og Treccanis Dizionario Biografico degli Italiani, Giuseppe Giusti. Datoen 13. maj følger disse kilder; andre kilder angiver 12. maj. https://www.treccani.it/enciclopedia/giuseppe-giusti_(Dizionario-Biografico)/ -->
+  <period>
+    <born>
+      <date>1809-05-13</date>
+      <place>Monsummano</place>
+    </born>
+    <dead>
+      <date>1850-03-31</date>
+      <place>Firenze</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-11" reason="De undersøgte kilder beskriver Giusti som toskansk satiriker under Risorgimento; kataloget har ingen sikker tilsvarende italiensk periode."/>
+  <identifiers>
+    <wikidata>Q982512</wikidata>
+    <wikipedia-en>Giuseppe Giusti</wikipedia-en>
+    <viaf>64072355</viaf>
+    <gnd>118939408</gnd>
+  </identifiers>
+</person>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lermontov" country="un" nationality="ru" lang="ru" type="poet">
+  <name>
+    <firstname>Mikhail Jurjevitj</firstname>
+    <lastname>Lermontov</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1814-10-15</date>
+      <place>Moskva</place>
+    </born>
+    <dead>
+      <date>1841-07-27</date>
+      <place>Pjatigorsk</place>
+    </dead>
+  </period>
+  <literary-periods>ru-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q46599</wikidata>
+    <wikipedia-da>Mikhail J. Lermontov</wikipedia-da>
+    <wikipedia-en>Mikhail Lermontov</wikipedia-en>
+    <wikipedia-fr>Mikhaïl Lermontov</wikipedia-fr>
+    <wikipedia-de>Michail Jurjewitsch Lermontow</wikipedia-de>
+    <viaf>14772733</viaf>
+    <gnd>11857194X</gnd>
+    <lex-dk>Mikhail_Lermontov</lex-dk>
+    <gutenberg-org>469</gutenberg-org>
+  </identifiers>
+</person>

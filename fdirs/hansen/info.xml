@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hansen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>H.L.</firstname>
+    <lastname>Hansen</lastname>
+    <fullname>Hans Larsen Hansen</fullname>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/HHLHansen.htm og P. R. Hvelplund, nr. 205, https://slaegtsbibliotek.dk/927450.pdf#page=82 . Lærereksamen fra Ranum i 1865, lærer ved Tøxens Skole i Køge, translatørbevilling i tysk og engelsk 28. februar 1882. -->
+  <period>
+    <born>
+      <date>1845-06-22</date>
+      <place>Aalborg</place>
+    </born>
+    <dead>
+      <date>1910-02-03</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Dansk Forfatterleksikon dokumenterer oversættelser, men ingen litterær retning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>HHLHansen</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-15">
+    <checked-source id="dbl1">Bind VI, registret under Hansen har ingen Hans Larsen Hansen.</checked-source>
+    <checked-source id="dbl2">Bind IX går fra Hans Jensen Hansen til Hans Marius Hansen. Intet opslag om læreren fra Køge.</checked-source>
+    <checked-source id="salmonsen2">Ingen Hans Larsen Hansen i registret til bind X.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen matchende lærer eller translatør i registret under Hansen i bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Ingen matchende person blandt Hansen-opslagene på https://runeberg.org/salmonsen/4/0685.html.</checked-source>
+    <note>Hvelplunds translatørregister dokumenterer identiteten. Hansens oversættelser ligger efter Erslews og Ehrencron-Müllers dækningsperioder.</note>
+  </biography-status>
+</person>

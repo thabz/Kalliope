@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="strindberg" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Johan August</firstname>
+    <lastname>Strindberg</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q7724 -->
+  <period>
+    <born>
+      <date>1849-01-22</date>
+      <place>Stockholm</place>
+    </born>
+    <dead>
+      <date>1912-05-14</date>
+      <place>Stockholm</place>
+    </dead>
+  </period>
+  <literary-periods>se-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <wikidata>Q7724</wikidata>
+    <wikipedia-da>August Strindberg</wikipedia-da>
+    <wikipedia-en>August Strindberg</wikipedia-en>
+    <wikipedia-fr>August Strindberg</wikipedia-fr>
+    <wikipedia-de>August Strindberg</wikipedia-de>
+    <viaf>54154627</viaf>
+    <gnd>118619314</gnd>
+  </identifiers>
+</person>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="collin" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Edvard</firstname>
+    <lastname>Collin</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q16912293 og https://runeberg.org/dbl/4/0064.html -->
+  <period>
+    <born>
+      <date>1808-11-02</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1886-04-10</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Dansk biografisk Lexikon omtaler familiesangene uden at placere dem i en litterær retning."/>
+  <identifiers>
+    <wikidata>Q16912293</wikidata>
+    <wikipedia-da>Edvard Collin</wikipedia-da>
+    <viaf>47686095</viaf>
+    <gnd>124102042</gnd>
+  </identifiers>
+</person>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="berendsen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>N. J.</firstname>
+    <lastname>Berendsen</lastname>
+    <fullname>Nathan Joseph Berendsen</fullname>
+    <pseudonym>N. J. B.</pseudonym>
+    <pseudonym>En gammel Pariser</pseudonym>
+  </name>
+  <!-- Fødested: Dansk Portrætgalleri IV, 1908, sp. 265. https://slaegtsbibliotek.dk/907581.pdf#page=25 -->
+  <period>
+    <born>
+      <date>1849-03-31</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1920-04-28</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-16" reason="Dansk Forfatterleksikon dokumenterer oversættelser og journalistik, men giver ikke en entydig litterær periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BNJBerendsen</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-16">
+    <checked-source id="dbl1">Bind 2 går fra Berendt til Berengaria uden en artikel om Berendsen.</checked-source>
+    <checked-source id="dbl2">Bind 2, s. 415–417, og supplementet har Ivar Berendsen. Nathan Joseph Berendsen er kun nævnt som kilde.</checked-source>
+    <checked-source id="salmonsen2">Bind 3 har Berendt, men ingen artikel om Berendsen.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har Berendt og Berenger.</checked-source>
+    <checked-source id="salmonsen4">Ingen artikel om Berendsen før Berengar i sp. 385–387.</checked-source>
+    <note>Ingen biografi om journalisten og oversætteren Nathan Joseph Berendsen. Erslew og Ehrencron-Müller dækker ikke hans forfatterperiode.</note>
+  </biography-status>
+</person>

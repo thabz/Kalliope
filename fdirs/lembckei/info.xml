@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lembckei" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Immanuel</firstname>
+    <lastname>Lembcke</lastname>
+    <pseudonym>Emil L.</pseudonym>
+    <pseudonym>Flemming</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1854-04-05</date>
+      <place>Haderslev</place>
+    </born>
+    <dead>
+      <date>1932-02-10</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-16" reason="Dansk Forfatterleksikon dokumenterer bidragene i Ude og Hjemme, men giver ikke en entydig litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q15967050</wikidata>
+    <wikipedia-da>Immanuel Lembcke</wikipedia-da>
+    <danskforfatterleksikon-dk>LImmanuelLembcke</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
