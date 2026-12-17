@@ -9662,10 +9662,14 @@
       "reason": "contained-collected-selected-or-later-edition"
     },
     {
-      "decision": "exclude",
+      "decision": "register-first-edition",
       "entity": "work",
       "id": "i-skumringens-time-1940",
-      "reason": "copyright-until-2032"
+      "kalliope": {
+        "poet_id": "nielsena",
+        "work_id": "1940"
+      },
+      "reason": "standalone-danish-poetry-candidate"
     },
     {
       "decision": "exclude",
@@ -18684,10 +18688,14 @@
       "reason": "contained-collected-selected-or-later-edition"
     },
     {
-      "decision": "exclude",
+      "decision": "register-first-edition",
       "entity": "work",
       "id": "to-haver-1941",
-      "reason": "copyright-until-2032"
+      "kalliope": {
+        "poet_id": "nielsena",
+        "work_id": "1941"
+      },
+      "reason": "standalone-danish-poetry-candidate"
     },
     {
       "decision": "exclude",

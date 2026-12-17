@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="nielsena" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Anton</firstname>
+    <lastname>Nielsen</lastname>
+  </name>
+  <period>
+    <!-- Store Heddinge kirkebog, 1873, s. 44, nr. 34. https://api.rigsarkivet.dk/ao/v1/images/39094568 -->
+    <born>
+      <date>1873-08-29</date>
+      <place>Store Heddinge</place>
+    </born>
+    <!-- De Gamles Bys kirkebog, 1961, s. 46, nr. 227. https://api.rigsarkivet.dk/ao/v1/images/24444255
+         Korrektør, 88 år. Begravet 21. december 1961 på Assistens Kirkegård.
+         Fødselsdato, fødested og forældre bekræfter identiteten. Søn af graver Peter Nielsen og Kirsten Hermansen.
+         Københavns Skifterets hovedregister, 1961, nr. 8294. https://api.rigsarkivet.dk/ao/v1/images/37933306 -->
+    <dead>
+      <date>1961-12-16</date>
+      <place>De Gamles By, København</place>
+    </dead>
+  </period>
+  <!-- Dansk skønlitterært Forfatterleksikon 1900–1950, bind III (1964), s. 13. https://slaegtsbibliotek.dk/2025/947703.pdf#page=21
+       Forfatter og korrektør. Almindelig forberedelseseksamen i 1891, derefter apotekerdiscipel i Randers og Sæby.
+       Sejlede som steward til bl.a. Nord- og Sydamerika og arbejdede som handelsrejsende.
+       Korrektør ved Berlingske Tidende 1927–1940. Debut i Social-Demokraten i 1898 med en artikel om August Palm.
+       Bogdebut som 48-årig med Den danske Landsby (1921). -->
+  <!-- »Digteren Anton Nielsen« i Store Heddinge før og nu (1995). https://stevnslokalarkiv.dk/udgivelser/store-heddinge-f-r-og-nu
+       Fotografi i Vor tids hvem skrev hvad 1914–1964, bind 1. https://www.litteraturpriser.dk/aut/NAntonNielsen1873.htm -->
+  <!-- Navneforveksling med Antonius Nielsen (f. 1894). De to jagtfortællinger i Pressens Magasin fra 1917
+       kan være hans. Se navnemeddelelsen i Illustreret Tidende, 15. april 1923, s. 594.
+       https://illustrerettidende.kb.dk/haefter/iti_haefte_64_0029_1923.pdf#page=4 -->
+  <literary-periods>dk-tidlig-modernisme</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>NAntonNielsen1873</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-11-03">
+    <checked-source id="dbl1">DBL 1. udgave, bind 12, navneregisteret under efternavnet er kontrolleret uden en sikkert identificeret biografi om denne digter.</checked-source>
+    <checked-source id="dbl2">DBL 2. udgave, bind 17, samt supplementet i bind 27 er undersøgt uden en sikkert identificeret artikel om denne digter.</checked-source>
+    <checked-source id="salmonsen2">Salmonsens 2. udgave, bind 17, de relevante efternavnsartikler og artikelregistre er kontrolleret uden et sikkert personopslag.</checked-source>
+    <checked-source id="salmonsen-supplement">Supplementet til Salmonsens 2. udgave, bind 26, er undersøgt under efternavn og relevante navneformer uden et sikkert personopslag.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen (1949), digitale sider 1205–1210, er gennemgået i det alfabetiske vindue: https://runeberg.org/salmonsen/4/1205.html . Intet sikkert relevant personopslag.</checked-source>
+    <note>Anton Nielsen (født 29. august 1873 i Store Heddinge), forfatter til bl.a. Digte (1923), er ikke Anton Lauritz Nielsen (1827–1897), som har opslag i DBL og Salmonsen. Hans forfatterskab ligger efter Erslews og Ehrencron-Müllers dækningsperioder.</note>
+  </biography-status>
+</person>
