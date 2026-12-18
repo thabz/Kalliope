@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import {
-  commandVersion, exactNormalize,
+  commandVersion, exactNormalize, frakturLanguage,
   levenshtein, prepareBundle, readJson, readJsonLines, runCommand, scoutPage,
   selectDensePages, sha256File, writeJson,
 } from '../.agents/skills/prepare-fraktur-ocr/scripts/fraktur-ocr.js';
@@ -189,7 +189,7 @@ export const main = async args => {
     const { pages } = await prepareBundle(pdf, root, { recognition: false });
     const { languages } = tesseractInventory();
     const extra = configuration(root).tesseract ?? [];
-    const scout = [...new Set(['dan', 'script/Fraktur', 'frk', ...extra])].filter(name => languages.has(name)).join('+');
+    const scout = [...new Set(['dan', frakturLanguage(languages), 'frk', ...extra])].filter(name => languages.has(name)).join('+');
     if (scout.length === 0) throw new Error('Mangler Tesseract-model til sideudvælgelse.');
     for (const page of pages) {
       page.scout = scoutPage(imageFile(root, page), path.join(root, 'scout', `${page.page_id}.tsv`), scout);

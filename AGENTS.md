@@ -167,3 +167,14 @@ personer kan dele samme søgeform.
 - Når brugeren beder dig merge en PR, skal det ske som squash merge.
 - Ved `gh pr create`, `gh issue create`, `gh pr comment` og `gh issue comment` skal brødteksten skrives til en midlertidig fil og sendes med `--body-file`. Skriv ikke markdown direkte i shell-argumenter, fordi backticks og anden shell-syntaks kan blive evalueret som kommandoer.
 - Avoid commands that dump large amounts of text into context. Use grep -l, head, targeted searches, counts, or write large intermediate output to a temporary file and inspect only relevant portions.
+
+## Stop tokenspild
+
+- Når en ekstern bidragyder beder om Stop tokenspild, følg
+  [STOP-TOKENSPILD.md](STOP-TOKENSPILD.md). Reservér kun ét issue ad gangen.
+- Brug `upstream/master` fra `thabz/Kalliope` som grundlag i et fork, hvor
+  `origin` er bidragyderens eget fork. Push kun til en ny gren i eget fork.
+  Brug bidragyderens egen konfigurerede Git-identitet ved commit.
+- Ved denne arbejdsgang har redaktionen allerede publiceret facsimilerne.
+  Kontrollér dem som beskrevet i vejledningen. Kør aldrig serversynkronisering
+  fra et fork. Alle krav til korrektur, validering og PR gælder fortsat.
