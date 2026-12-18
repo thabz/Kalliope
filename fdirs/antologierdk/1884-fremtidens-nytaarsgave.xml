@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1884-fremtidens-nytaarsgave" author="antologierdk" status="incomplete" type="anthology" parent="1866-1888-fremtidens-nytaarsgave">
+<kalliopework id="1884-fremtidens-nytaarsgave" author="antologierdk" status="complete" type="anthology" parent="1866-1888-fremtidens-nytaarsgave">
 <workhead>
   <title>Nytaarsgave</title>
   <subtitle>
@@ -21,6 +21,9 @@
   </source>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-19T00:24:17+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 <text id="andresenha2026121601" author="andresenha" ignore-tests="smaa">
@@ -28,7 +31,7 @@
   <title>Paafund og Smaafund</title>
   <subtitle>Af Albert Andresen.</subtitle>
   <source pages="1-39" facsimile-pages="9-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -290,7 +293,7 @@ At jeg tør Vaave Liv og Blod.
   <title>Der skinner et Sejl!</title>
   <firstline>Tungt, som et smeltet Metal</firstline>
   <source pages="40-41" facsimile-pages="48-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -339,7 +342,7 @@ nej, hvis kun En holder Stand og for Slægten gjør Bod,
   <title>Ved en med Vinløv bevoxet Vulkan</title>
   <firstline>Den milde Brise fra den milde Himmel</firstline>
   <source pages="41" facsimile-pages="49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -366,7 +369,7 @@ Der slumrer Udbrud i den gamle Kæmpe!
   <title>Bertaldas Ridder</title>
   <subtitle>Novelle af Rudolf Schmidt.</subtitle>
   <source pages="42-68" facsimile-pages="50-76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -392,7 +395,7 @@ Der slumrer Udbrud i den gamle Kæmpe!
     Og har nogensinde Nogen havt Evne til at fylde en oppustet Situation ved sin blotte Tilsyneladelse, saa var det ham; har nogensinde Nogen besiddet det Modsatte af den Skamfuldhed, der griber en Hund, hvem den hele Steg bydes, saa var det ham; har nogensinde Nogen været en til Overmaal forvansket Aladdin med Karikaturen af Ønskets <pb n="48" facs="055.jpg"/>Kommando-Stav og Begjære-Evnens Dygtighed, saa var det ham. Med denne skraa Pande, der knejsede som en Granitvæg, hvorover det tætte, lysblonde Haar stod som et stridigt Buskads, medens Øjnene nedenunder i deres Huler brændte med korte, glødende Blink, som slikkede en indre Brand uafladelig, men haabløst, paa Forsteningen deroppe; med dette Smil, der paa een Gang var saa solklart aabent og saa legende underfundigt; med denne høje, herdebrede Figur; med denne syngende, skrigende Røst, der snubbede k'erne af til j'er og anbragte j'er, hvor de paa Dansk ikke findes — var han saa ganske anlagt paa at betage en skandinavisk præpareret, i en lang æsthetisk Traditions Eftervirkninger bedærvet Kreds af forfjamskede Mennesker, paa hvem han øvede samme Tiltrækning, det Raa altid øver paa det Raadne. Trods sin Skulderbrede og Højde virkede han egentlig paa dem med en rent kvindelig Bedaarelse. De fandt ham liflig overtalende som Fjeldets Huldre; men den Kohale, der er en barok Tilgift til Huldrens kvindelige Skjønhed, slog dem rigtignok ikke sjeldent med korteste Varsel om Ørene!
     Saa gik han da om iblandt dem, sagde: »Hold Mund!« naar Talen ikke gefaldt ham, stillede lejlighedsvis de Matte og Ufrugtbare »En paa Tuden« i Udsigt og var i Et og Alt som den, der vel faar lade sig nøje med Hæderspladsen ved Livets Gjæstebord, siden en højere nu engang ikke gives. Hvert af hans flygtigste Ønsker var Udtryk tor, hvad han med en hellig Begjæring »trængte«, og hvad han »trængte«, det »krævede« han altid — og fik det ubegribelig ofte.
     Talen var om en stor Komposition med Recitativer, som han, for at bevare Enhed i Tonen, selv havde begyndt at digte. Det var en splinterny Frembringelses-Form med Toner og Ord i hidtil ukjendt Forening — saa kolossalt overgaaende Alt, hvad der tidligere var ydet, navnlig af dansk Musik! — Ildtilbederne vare paa Forhaand overvældede og betagne.
-    Men saa blev Talen om, hvem der skulde sige disse - Recitativer med Fjeldlurens Lyd i sin Stemme, med Regnbue<pb n="49" facs="056.jpg"/>Glansen i Fosseris Vandstøv over sin Skabning, med Duften af Hæg og Bringebær i det hele Foredrag. Man henledte hans Opmærksomled paa hende. Paa en Soirée saa han hende saa med de blaagrønne, tvivlsomme Øjne, de lyse, ringlende Krøller om den hvide Nakke, med den higende Uro over hele sin viltre Person, og strax »trængte« han netop denne Ungdom i dens halvt udfoldede Knop, denne ubevidste jomfruelige Sanselighed som et Bidrag til at faa Begejstringens Ildaarer til at flyde. Men hvad han »trængte«, det »krævede« han, efter Sædvane, brutalt, uden Omsvøb — og fik det!
+    Men saa blev Talen om, hvem der skulde sige disse - Recitativer med Fjeldlurens Lyd i sin Stemme, med Regnbue<pb n="49" facs="056.jpg"/>Glansen i Fossens Vandstøv over sin Skabning, med Duften af Hæg og Bringebær i det hele Foredrag. Man henledte hans Opmærksomled paa hende. Paa en Soirée saa han hende saa med de blaagrønne, tvivlsomme Øjne, de lyse, ringlende Krøller om den hvide Nakke, med den higende Uro over hele sin viltre Person, og strax »trængte« han netop denne Ungdom i dens halvt udfoldede Knop, denne ubevidste jomfruelige Sanselighed som et Bidrag til at faa Begejstringens Ildaarer til at flyde. Men hvad han »trængte«, det »krævede« han, efter Sædvane, brutalt, uden Omsvøb — og fik det!
     Medens den forelskede juridiske Hyrde, om han havde kunnet skrive Vers, gjerne havde digtet en Krans af Sonnetter til hendes Øjenbryn og følt sig løftet og stolt, saafremt hun med sine viltre Fingre havde villet blade deri, svælgede den Kejsede og Kaarne i Nydelsen af sit tilfredsstillede Krav. — Hvor kunde det være anderledes? Den tummelumske, balstyrige Tilværelse med Alles Øjne rettede paa hendes Person, hvortil Scenen blot skulde være en Indgangsdør, den rakte hende jo her, som var det paa Bestilling, sin Haand. Mindelsen om hendes uægte Fødsel havde i Forening med den brydske Rørelse af det fædrene Blod forudbestemt hende til Kurtisane. Her fik hun alle løjede Idealers Glans kastet over sin Vej lige ved Begyndelsen, og en dunkel Fornemmelse sagde hende, at det var en Forgyldning, det vilde være rart at have at slide paa. Saa gav hun sig da hen med en stille Viden om, at det Hele ikke vilde være af lang Varighed.
     Det blev det naturligvis heller ikke! En rig norsk Trægrosserer kom paa Vejen til Rom herned med Kone og Datter. Deres Landsmands Ry gjorde dem øre i Hovederne; de tog ved Afskeden det bestemte Løfte af ham, at han skulde samles med dem i den evige Stad, saasnart det store Rejsestipendium, han laa og ventede paa, var forfaldet til Udbetaling. Under deres Ophold her havde han ganske rolig fortsat Forbindelsen og i Stilhed anstillet Sammenligninger mellem den krøllede Vildkat og Grosserer<pb n="50" facs="057.jpg"/>datterens, af hundredtusind Specier underbyggede, stilfulde Skjønhed. Fjorten Dage efter Familiens Bortrejse »trængte« han ikke mere, eller, rettere sagt, hans Trang skiftede Gjenstand. Nu »trængte« han den blaa Luft over store, rene Formtanker i Marmor med Cypressernes tungsindige Baggrund, nu »trængte« han Romas Sol, Fontana Trevis blinkende Vande, Mylret af et skjønhedsbegavet Folk ovenpaa Museernes andagtsfulde Ro. Der vilde de store Tanker komme i udødelige Kunstværkers Paasyn! Did længtede han med sin Sjæls hele stormende Kraft; det »skrek« i ham efter at »stryge af!«
     Da Stipendiet saa kort efter var forfaldet, strøg han en Morgen af med Damperen til Stettin.
@@ -504,7 +507,7 @@ Der slumrer Udbrud i den gamle Kæmpe!
   <title>Gamle Minder</title>
   <firstline>Min favre Brud, min dyre Skat</firstline>
   <source pages="69-73" facsimile-pages="77-81"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -687,7 +690,7 @@ Bragte jeg med mig min Lykke!
     <note editorial="true" type="credits">Bidrag fra -ldh.</note>
   </notes>
   <source pages="74-93" facsimile-pages="82-101"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -814,7 +817,7 @@ Freja Snekken styrer!«
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="94-95" facsimile-pages="102-103"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -887,7 +890,7 @@ For Geniet Nikke!
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="96-98" facsimile-pages="104-106"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -988,7 +991,7 @@ Paa Æventyr!
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="98-99" facsimile-pages="106-107"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1062,7 +1065,7 @@ Da vi raabe her!
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="100-101" facsimile-pages="108-109"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1131,7 +1134,7 @@ Som en skjøn og stolt Fru Helvig!
     <note editorial="true" type="credits">Bidrag fra Bernhard Olsen.</note>
   </notes>
   <source pages="102-116" facsimile-pages="110-124"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1211,14 +1214,14 @@ a Copenhagen
 
 <prose lang="de">
     Ihro Excellenz Geheimbter Raht wund ober hoffmeister Debet.
-    Von Anno 1716 1sten Juni vomir zwey Stück Persianisch Stuff mit goldt und silberne blumen durch gewürcket bordo genand jedes Stück haltendt 8 Elen die Ele vor 4 marck lübß behandelt worden summa 21 Rdl. ,, ß darauß mir bezahlt 4 marck in zettel alß restiret 16 Rtß welche shuldt er itzo in seiner Krankheit Vor Vielen Vornehmen leuten der ihm besuchet haben zum offteren erwehnet so Vol auch für seine Domestiquen Ich bin M. Franchenberg shuldig ich habe nichts kan ihm itzo nichts bezahlen kurtz Vor seinem Tode wiederhollet welches ich gleich bey seinen abscheiden den heren Marschall von benzon in presens Ihro königl hochhaiten H. Camer<pb n="110" facs="117.jpg"/>diner und anderen zuwißen gethan und umbracht<footnote>ɔ: um Rath.</footnote> gefraget wie ich mich darbey vor halten soll.
+    Von Anno 1716 1sten Juni vomir zwey Stück Persianisch Stuff mit goldt und silberne blumen durch gewürcket bordo genand jedes Stück haltendt 8 Elen die Ele vor 4 marck lübß behandelt worden summa 21 Rdl. ,, ß darauß mir bezahlt 4 marck in zettel alß restiret 16 Rtß welche shuldt er itzo in seiner Krankheit Vor Vielen Vornehmen leuten der ihm besuchet haben zum offteren erwehnet so Vol auch für seine Domestiquen Ich bin M. Franchenberg shuldig ich habe nichts kan ihm itzo nichts bezahlen kurtz Vor seinem Tode wiederhollet welches ich gleich bey seinen abscheiden den heren Marschall von benzon in presens Ihro königl hochhaiten H. Camer<pb n="110" facs="117.jpg"/>diner und anderen zuwißen gethan und umbraht<footnote>ɔ: um Rath.</footnote> gefraget wie ich mich darbey vor halten soll.
 </prose>
 
 <prose>
     Geheimeraad Walther var Over-Hofmester og indtog altsaa en meget fremragende og højt betroet Post ved Frederik den Fjerdes Hof. Han oppebar en aarlig Gage af 8000 Rdlr. Courant, en meget betydelig Sum, naar man erindrer, at Pengene i Begyndelsen af forrige Aarhundrede vel havde den femdobbelte Værdi imod i vore Dage. Til Trods herfor vare hans Pengeaffærer i en gyselig Forfatning, og mellem Papirerne i hans Bo vrimler det af ubetalte Regninger, Vexler, Forskrivninger, Laanesedler o. s. v., og man faar her et overvældende Indtryk af ødsel Overdaadighed i det Ydre og en skjult Misère, der vist dengang var temmelig almindelig i de højeste Samfundskredse. Grev de Plélo, som var fransk Gesandt her i den Tid, har vist Ret, naar han siger i et af sine Breve, at Hoffolkene (han taler særlig om Damerne) vare lige saa fattige som hoffærdige. Walthers Tjener havde 135 Rdl. Cour. tilgode eller omtrent 12 Aars Løn samtidig med, at det ses, at Gehejmeraaden i den Tid har baaret de mest pralende Klæder, f. Ex. har han laant paa »en Rød Fløiels Kiol med Zobel underfoer, <i>brocaden</i> opslag og Guld <i>massiv</i> knapper og Guld knaphulder, en <i>brocaden</i> Vest med <i>massiv</i> knapper af Guld, et rødfløiels par buxer til kiortelen« o. s. v.
     Hans Bo viste ved Registreringen en saa yderlig Armod, at han tilsidst kun ejede en »rød kioel«, men den var til Gjengjæld ogsaa »guld chamerered« (vurderet til 24 Rdl.), formodentlig den eneste Dragt, han havde at vise sig i ved Hoffet, »en rød slet kiol med fodderwerck under« (6 Rdl. C.) og en Hermelins Muffe (3 Rdl.) Hans Vinterdragt, et Par røde Silkestrømper til Hove og et Par brune dito til Hjemmebrug, »en alonge Paruque« vurderet til 1 Rdl.)<footnote>Prisen for hans nye Parykker var 84 Rdlr. Cour.</footnote>, en Hat (8 Sk.), 4 Par Netteldugs Manchetter, 4 Netteldugs »Klude« (Halsklude).
     Om det, der ellers fandtes, lod Skiftekommissærerne tilføre Protokollen:
-    »Det øvrige lintøy blev vurderet for 2 ß og befandtes saa ilde <i>conditioneret</i>, at <i>Committerede</i> det icke holdt anstaeligt at sette det paa Auction for icke at <i>tortere</i> dend Sl. herres <i>honneur</i>, hvorfor det til Herrens tiennere bortskienckedes«.
+    »Det øvrige lintøy blev vurderet for 2 ß og befandtes saa ilde <i>conditioneret</i>, at <i>Committerede</i> det icke holdt anstaaeligt at sette det paa Auction for icke at <i>tortere</i> dend Sl. herres <i>honneur</i>, hvorfor det til Herrens tiennere bortskienckedes«.
     I Boet fandtes blandt andre kuriøse Ting et Fuglebur af Pindsvinepinde, »en italiensk fruentimmer laasz« (værd 3 ß), en ibenholtz Krazer med en elphenbeens haand (8 Sk.) samt »een Magenkradser«, et mysteriøst Instrument, som blev taxeret til 2 Sk. Det Hele giver en Forestilling om Indboet hos Don Ranudo.
     Tjenernes Stilling i et fornemme, men forgjældet Hus var grumme sørgelig. Løn saa de ofte ikke i hele deres Tjenestetid, skjønt den undertiden varede en halv Menneskealder eller mere, og muligvis var dette Mo<pb n="111" facs="118.jpg"/>tivet, som drev dem til at blive paa det synkende Vrag til det Sidste og til at sulte i Aarevis i et chamarreret Livré i Haabet om dog til Syvende og sidst at faa deres Tilgodehavende udlagt i den naadige Herres Dødsbo. Holbergs pjaltede Page, der rapser Kager i Barselstuen, er greben lige ud af Livet, thi hver Standsperson, hvor fattig han end var, havde mindst een Tjener. Hofjunker Christopher v. Lytzow, som nød Hofgage, skyldte sin Vaskerske »for tvet« i ni Maaneder, men han havde dog to Tjenere.
     Baron Rodsteen, som ejede det nuværende Marselisborg, havde følgende Tjenerstab: Hofmesteren Mons. Støfer, Mr. Niels Hansen, Kammertjeneren Christen Bruun, Haandskriveren, Gartneren, 8 Lakajer, Kusken og en Gaardskarl, til hvilke der blev syet Sørgeklædninger efter hans Død. I hans Bo indkom følgende Fordringer, ledsagede af ynkelige Skrivelser fra Tjenerne:
@@ -1334,7 +1337,7 @@ a Copenhagen
   </subtitle>
   <firstline>At Danmark er et lidet Land</firstline>
   <source pages="117-118" facsimile-pages="125-126"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1412,7 +1415,7 @@ Et Bæger til hans Minde!
   <title><num>I.</num>Ved Festballet. 1860</title>
   <firstline>Ihr Herren! Jeg vædder, I veed maaske</firstline>
   <source pages="119-121" facsimile-pages="127-129"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1505,7 +1508,7 @@ Thi nu skal det være en rigtig Skaal:
   <title><num>II.</num>Paa Møen. 1873</title>
   <firstline>Fra Nor og Svea's Klippehjem</firstline>
   <source pages="121-122" facsimile-pages="129-130"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1575,7 +1578,7 @@ Paa »Høje Møens« Bakker!
     <event>1883-11-10</event>
   </dates>
   <source pages="123-125" facsimile-pages="131-133"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1676,7 +1679,7 @@ Hans Navn velsignes og æres!
   <subtitle>(Text til en Melodi af J. P. E. Hartmann.)</subtitle>
   <firstline>Naar Isens Dække længst er brudt af Solen</firstline>
   <source pages="125-126" facsimile-pages="133-134"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1716,7 +1719,7 @@ Hurra! Det evig unge Foraars Pris!
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="127-160" facsimile-pages="135-168"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1867,7 +1870,7 @@ Har røde Roser i sin Have!“
   <title><num>I.</num>Der er ikke Mange, som rigtig lytte til</title>
   <firstline>Der er ikke Mange, som rigtig lytte til</firstline>
   <source pages="161" facsimile-pages="169"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1904,7 +1907,7 @@ At mødes med et Hjerte, som gaar i samme Takt.
   <title><num>II.</num>Nordslesvig</title>
   <firstline>De rev et Barn af Moders Favn</firstline>
   <source pages="162-163" facsimile-pages="170-171"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1964,7 +1967,7 @@ Det lysner, det lysner derinde!
   <title><num>III.</num>Paa Vejen hjem</title>
   <firstline>Hjemad gaar Farten, hjem for fulde Sejl</firstline>
   <source pages="163-166" facsimile-pages="171-174"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2081,7 +2084,7 @@ For evigt at forenes i Guds Stad?
   <title><num>IV.</num>Kjærlighed er en Frilandsplante</title>
   <firstline>Kjærlighed er en Frilandsplante</firstline>
   <source pages="166-167" facsimile-pages="174-175"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2128,7 +2131,7 @@ Troens Visdom, Haabets Guld.
   <title><num>V.</num>Ranke, Fugl og Stjerne</title>
   <firstline>Frodige Ranke, som Dugperler bade</firstline>
   <source pages="167-168" facsimile-pages="175-176"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2164,7 +2167,7 @@ Lær mig din Kjærligheds Straaler at sprede
   <title><num>VI.</num>Det er smukt —</title>
   <firstline>Det er smukt, naar det rislende Væld</firstline>
   <source pages="168-169" facsimile-pages="176-177"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2221,7 +2224,7 @@ De holdt ud til den sildige Høst.
   <title><num>VII.</num>Lad de brede Laurbærkroner</title>
   <firstline>Lad de brede Laurbærkroner</firstline>
   <source pages="169-170" facsimile-pages="177-178"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2283,7 +2286,7 @@ Om min egen glade Sang.
   <title>Den gamle Bogholder</title>
   <subtitle>Fortælling af G. Betzonich.</subtitle>
   <source pages="171-188" facsimile-pages="179-196"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2387,7 +2390,7 @@ Om min egen glade Sang.
     <note editorial="true" type="credits">Bidrag fra V. K.</note>
   </notes>
   <source pages="189-191" facsimile-pages="197-199"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2473,7 +2476,7 @@ Til Pris for det sluttede Barsel.
     <note editorial="true" type="credits">Bidrag fra K. V.</note>
   </notes>
   <source pages="191" facsimile-pages="199"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
