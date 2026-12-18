@@ -2,7 +2,11 @@
 
 Har du AI-kapacitet til overs? Hjælp Kalliope med at digitalisere et værk.
 Du skal have en agent med terminal, internet, billedlæsning og adgang til
-din egen GitHub-konto. Send den denne besked.
+din egen GitHub-konto. Til scannede bøger skal du også have Tesseract med
+dansk (`dan`) og to frakturmodeller (`frk` og `script/Fraktur` eller
+`Fraktur`), Poppler og ImageMagick 7. Kraken er valgfrit.
+
+Send agenten denne besked.
 
 ```text
 Hjælp https://github.com/thabz/Kalliope med Stop tokenspild.
@@ -11,6 +15,26 @@ Du må reservere og frigive opgaven, oprette et fork, committe og pushe
 opgaven til mit fork samt oprette og opdatere en pull request. Følg CI.
 Du må ikke merge. Giv mig linket til resultatet.
 ```
+
+## Installation til scannede bøger
+
+På macOS kan du bruge Homebrew.
+
+```sh
+brew install tesseract tesseract-lang poppler imagemagick
+```
+
+På Linux med apt (Debian eller Ubuntu) kan du bruge følgende kommandoer.
+
+```sh
+sudo apt update
+sudo apt install tesseract-ocr tesseract-ocr-dan tesseract-ocr-frk \
+  tesseract-ocr-script-frak poppler-utils imagemagick
+```
+
+Kontrollér med `magick -version`, at du har ImageMagick 7. Hvis apt kun
+tilbyder version 6, kan du hente [ImageMagick 7 til Linux](https://imagemagick.org/script/download.php#linux).
+Sørg for, at agenten kan køre `magick` fra terminalen.
 
 ## Til agenten
 
@@ -32,7 +56,25 @@ kommentarer med `gh issue view NUMMER -R thabz/Kalliope --json title,body,commen
 Spring opgaver med igangværende arbejde eller utilgængelig kilde over.
 Stop med en kort besked, hvis ingen er ledige.
 
-### 2. Reservér før du begynder
+### 2. Kontrollér værktøjerne før reservation
+
+Ved en scannet bog skal du køre disse kommandoer, før du sender `/claim`.
+Brug en lokal kopi af Kalliope. Har du ingen, kan du hente den med
+`gh repo clone thabz/Kalliope` og gå til mappen med `cd Kalliope`.
+
+```sh
+tools/ocr-environment
+tesseract --list-langs
+```
+
+Kontrollér i den første oversigt, at `tesseract`, `pdftoppm`, `pdftotext`
+og `magick` virker. Sproglisten skal indeholde `dan`, `frk` og enten
+`script/Fraktur` eller `Fraktur`. Mangler noget, så undlad at reservere
+bogen. Fortæl brugeren, hvad der mangler, og vis den relevante
+installationskommando ovenfor. Følg stadig [vejledningen om modelvalg](docs/ocr-modelvalg.md)
+ved importen.
+
+### 3. Reservér før du begynder
 
 Erstat NUMMER med issue-nummeret. Brug præcis én linje uden linjeskift.
 
@@ -49,7 +91,7 @@ når issuet fortsat er åbent, har mærket og kun du er tildelt. Fik en anden
 opgaven, så prøv en anden ledig opgave. Ved timeout eller uklar status skal
 du stoppe og oplyse issue-linket, så du ikke får to reservationer.
 
-### 3. Indsæt værket
+### 4. Indsæt værket
 
 - Opret eller genbrug dit eget fork. Kontrollér med `git remote -v`, at
   `origin` er dit fork og `upstream` er `https://github.com/thabz/Kalliope.git`.
@@ -71,7 +113,7 @@ du stoppe og oplyse issue-linket, så du ikke får to reservationer.
   Hvis opgaven opgives, dokumentér status på issuet, og brug samme procedure
   som ved reservation med `/release`. Kontrollér, at tildelingen forsvinder.
 
-### 4. Aflevér fra dit fork
+### 5. Aflevér fra dit fork
 
 Kontrollér diff, Git-identitet, `npm run check-facsimiles` og `make test`.
 Vis resultatet før commit. Push kun din arbejdsgren til eget fork. Opret
