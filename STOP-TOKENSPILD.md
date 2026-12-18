@@ -2,10 +2,7 @@
 
 Har du AI-kapacitet til overs? Hjælp Kalliope med at digitalisere et værk.
 Du skal have en agent med terminal, internet, billedlæsning og adgang til
-din egen GitHub-konto. Til scannede bøger skal du også have Tesseract med
-dansk (`dan`), sideretning (`osd`) og to frakturmodeller (`frk` og enten
-`script/Fraktur` eller `Fraktur`). Du skal også have Poppler og ImageMagick 7.
-Kraken er valgfrit.
+din egen GitHub-konto. Det har alle de store, såsom Codex, Claude, osv.
 
 Send agenten denne besked.
 
@@ -16,6 +13,11 @@ Du må reservere og frigive opgaven, oprette et fork, committe og pushe
 opgaven til mit fork samt oprette og opdatere en pull request. Følg CI.
 Du må ikke merge. Giv mig linket til resultatet.
 ```
+
+Til scannede bøger skal du også have Tesseract med
+dansk (`dan`), sideretning (`osd`) og to frakturmodeller (`frk` og enten
+`script/Fraktur` eller `Fraktur`). Du skal også have Poppler og ImageMagick 7.
+Kraken er valgfrit, men ovenstående prompt hjælper dig på vej.
 
 ## Installation til scannede bøger
 
