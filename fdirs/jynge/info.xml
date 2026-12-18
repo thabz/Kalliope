@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jynge" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Andreas Grimelund</firstname>
+    <lastname>Jynge</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1870-09-03</date>
+      <place>Skien</place>
+    </born>
+    <dead>
+      <date>1955-06-13</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q4755482</wikidata>
+    <viaf>121272849</viaf>
+    <gnd>141453745X</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-13">
+    <checked-source id="salmonsen2">Salmonsens Konversationsleksikon, 2. udgave, bind 13 (1917), indeks: intet opslag Jynge mellem Jyllandsposten og Jymön (sp. 285).</checked-source>
+    <note>Andreas Grimelund Jynge er norsk forfatter (1870–1955). Salmonsens 2. udgave har intet personopslag om ham. Reservekilderne Erslew og Ehrencron-Müller kan ikke indeholde ham, da de udkom før hans fødsel hhv. kun dækker tiden indtil 1814. Forgæves søgning efter en tilladt biografikilde er dokumenteret i PR for issue #2677; Store norske leksikon (snl.no/Andreas_Grimelund_Jynge) bekræfter identitet og livsdata, men er ikke en tilladt biografikilde efter dokumentationens prioritering.</note>
+  </biography-status>
+</person>
