@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="caspari" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Theodor</firstname>
+    <lastname>Caspari</lastname>
+    <fullname>Carl Theodor Caspari</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1853-02-13</date>
+      <place>Christiania</place>
+    </born>
+    <dead>
+      <date>1948-02-12</date>
+      <place>Oslo</place>
+    </dead>
+  </period>
+  <literary-periods>no-nationalromantik,no-nyromantik</literary-periods>
+  <identifiers>
+    <wikidata>Q1773735</wikidata>
+    <wikipedia-da>Theodor Caspari</wikipedia-da>
+    <wikipedia-en>Theodor Caspari</wikipedia-en>
+    <viaf>41760854</viaf>
+    <gnd>1032770562</gnd>
+    <runeberg-org>caspathe</runeberg-org>
+  </identifiers>
+</person>
