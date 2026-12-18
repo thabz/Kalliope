@@ -273,7 +273,7 @@ bevares. Schemaet og `make test` håndhæver oprydningen.
 
 ## Identifiers
 
-`<identifiers>` samler eksterne id'er:
+`<identifiers>` samler eksterne id'er og søgeformer.
 
 ```xml
 <identifiers>
@@ -312,6 +312,12 @@ Almindelige felter:
 - `<danskforfatterleksikon-dk>`: Dansk Forfatterleksikon-id fra Wikidata-egenskaben P12386.
 - `<runeberg-org>`
 - `<gutenberg-org>`
+- `<kb-creator>` gemmer en søgeform fra Det Kgl. Biblioteks katalog. Brug
+  værdien efter `$$Q` i `pnx.display.creator` frem til næste feltmarkør,
+  fx `<kb-creator>Bruun Camillo</kb-creator>`. Brug værdien i en
+  `creator,exact`-søgning. Registrér hver verificeret form én gang under
+  `<identifiers>`. Kontrollér personen mod fx leveår eller en kendt udgave.
+  Flere personer kan dele søgeform. Feltet er ikke et entydigt person-id.
 
 Wikipedia-felterne indeholder artikeltitler fra Wikidatas sitelinks. Grænsefladen
 vælger feltet for det aktuelle Kalliope-sprog og falder tilbage til

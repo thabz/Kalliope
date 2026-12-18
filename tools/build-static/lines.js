@@ -31,7 +31,7 @@ const selectPoetLines = (poetTexts, poet, collected) =>
       return {
         id: text.id,
         work_id: text.workId,
-        lang: poet.lang,
+        lang: text.lang ?? poet.lang,
         title: text.indexTitle,
         firstline: text.firstline,
         index_title: isPrimary || text.forceTitleIndex === true,

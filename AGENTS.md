@@ -69,6 +69,12 @@ Løsninger må ikke optimere for enkelte kendte forfattere på bekostning af
 det langsigtede mål om dokumenterbar dækning af alle relevante danske
 digtere.
 
+Ved søgning efter tekster hos Det Kgl. Bibliotek kan du med fordel bruge
+værdierne i `<identifiers><kb-creator>` i digterens `fdirs/<id>/info.xml`.
+Søg på hver form for sig som præcis ophavssøgning (`creator,exact`), fx
+`Bruun Camillo`. Kontrollér person og ophavsrolle i hver post, da flere
+personer kan dele samme søgeform.
+
 ## Forespørgsler på korpusdata
 
 - Brug de genererede JSONL-gzipfiler i `public/api/v1/` til opslag,
