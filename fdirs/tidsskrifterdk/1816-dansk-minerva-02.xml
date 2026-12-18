@@ -305,7 +305,9 @@ Vel Dig! <w>Dig selv Du eier!</w>
 </body>
 </text>
 
-<text id="anonym1800dk20261218304" author="anonym1800dk">
+<!-- Th. H. Erslew, Almindeligt Forfatter-Lexicon, I (1843), s. 281, under Peter Atke Castberg:
+     https://runeberg.org/almiforf/1/0287.html -->
+<text id="castberg2026121801" author="castberg">
 <head>
   <title>Til Sophie Anine Buchholm</title>
   <subtitle>paa hendes Bryllupsdag, Nytaarsaften 1815.</subtitle>
@@ -313,6 +315,12 @@ Vel Dig! <w>Dig selv Du eier!</w>
   <dates>
     <event>1815-12-31</event>
   </dates>
+  <notes>
+    <!-- https://biografiskleksikon.lex.dk/P.A._Castberg og Personalhistorisk Tidsskrift,
+    1891, s. 243, https://slaegtsbibliotek.dk/900902.pdf#page=58
+    Slægtsoptegnelsen har Anine Sophie Buchholm og kalder moderen Magdalena Sybilla Bentzen. -->
+    <note editorial="true">Bruden, Sophie Anine Buchholm, var Castbergs halvsøster. Deres mor var <a person="buchholm">Magdalene Sophie Buchholm</a>. Bruden blev gift med købmand Michael Rendtier i Kragerø den 31. december 1815.</note>
+  </notes>
   <source pages="50" facsimile-pages="244" facsimile-sequence="244"/>
 </head>
 <body>
