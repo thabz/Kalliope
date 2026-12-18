@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1880" author="caspari" status="incomplete" type="poetry">
+<kalliopework id="1880" author="caspari" status="complete" type="poetry">
 <workhead>
   <title>Polemiske Sonetter</title>
   <year>1880</year>
   <pictures>
-    <picture type="titlepage" src="1880-p1.jpg" primary="true"><transcription>Polemiske Sonetter / af / Theodor Caspari. // Christiania: / Forlagt af Alb. Cammermeyer. / 1880.</transcription></picture>
+    <picture type="titlepage" src="1880-p1.jpg" primary="true"><transcription>Polemiske Sonetter / af / Theodor Caspari. // Christiania. / Forlagt af Alb. Cammermeyer. / 1880.</transcription></picture>
   </pictures>
   <source href="https://www.kb.dk/e-mat/dod/115308049671.pdf" facsimile="115308049671" facsimile-pages-num="105" facsimile-pages-offset="5">
     <author id="caspari">Theodor Caspari</author>
@@ -16,6 +16,9 @@
   </source>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-18T22:23:33+00:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -24,12 +27,12 @@
   <title>Forord</title>
   <firstline>For i et Forord straks at sammenknytte</firstline>
   <source facsimile-pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 For i et Forord straks at sammenknytte
-de spredte Traade i Sonettens Flære;
+de spredte Traade i Sonettens Hære,
 for straks Tendentsens Tanke frem at bære,
 vil jeg dit Ord, Diogenes, benytte:
 
@@ -38,7 +41,7 @@ og turde ønske dig al Verdens Ære:
 »Hm!« var dit Svar, »vil I saa venlig være
 Jer ud af Solen lidet Gran at flytte!«
 
-— Ja, om I vilde det, I Norges Skalde,
+— Ja, om I vilde <w>det</w>, I Norges Skalde,
 I Suveræner uden Maal og Grændser,
 med eders Politik og Samfundskvaler,
 
@@ -54,7 +57,7 @@ at Solens Straaler kunde paa os falde.
   <title><num>I.</num>Hvor Poesien ikke længer brammer</title>
   <firstline>Hvor Poesien ikke længer brammer</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -84,12 +87,12 @@ til Vaabendyst med hvasse Sværd ihænde,
   <title><num>II.</num>I mandigt Mod, men uden Kvindetraaden</title>
   <firstline>I mandigt Mod, men uden Kvindetraaden</firstline>
   <source pages="6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 I mandigt Mod, men uden Kvindetraaden
-skred hin i Labyrinthens Virvar ind,
+skred <w>hin</w> i Labyrinthens Virvar ind,
 i Dybets Gange hørte man hans Trin,
 men »fram og atter« lige fjern var Gaaden.
 
@@ -114,14 +117,14 @@ fordi han aldrig vandt den fulde Tro,
   <title><num>III.</num>Med Kvindens varme, bløde Hjertelag</title>
   <firstline>Med Kvindens varme, bløde Hjertelag</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Med Kvindens varme, bløde Hjertelag,
 med Kvindens raske Lid til Affektionen,
-med Kvindens Dybhedsbrist- i Reflektionen
-faldt denne altfor snart i Selvbedrag.
+med Kvindens Dybhedsbrist i Reflektionen
+faldt <w>denne</w> altfor snart i Selvbedrag.
 
 Skjøn som ei mange, under Hjemmets Tag,
 saa man ham hist i Markedsregionen
@@ -144,7 +147,7 @@ og stedse sjeldnere blev Digterguldet.
   <title><num>IV.</num>Hvad varslet er i Tidens dunkle Morgen</title>
   <firstline>Hvad varslet er i Tidens dunkle Morgen</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -174,7 +177,7 @@ thi — hvad er Sandhed — i et hullet Kar?!
   <title><num>V.</num>Som Barnet læser Fadertankens Nag</title>
   <firstline>Som Barnet læser Fadertankens Nag</firstline>
   <source pages="9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -184,7 +187,7 @@ vemodig aner Moderhjertets Møie
 af Brystets Flugt i høje Bølgeslag,
 
 Saa saa mit Aandslivs første Morgendag
-vel Glimt af eders Strid »I Aandens Høijie«,
+vel Glimt af eders Strid »I Aandens Høie«,
 men Ungdom ta'r og grubler ikke nøie,
 men tømmer Bægeret i raske Drag.
 
@@ -204,7 +207,7 @@ igjennem Modermelken i mig podet.
   <title><num>VI.</num>Ja, jeg var vakt, men som en Foraarsfrugt</title>
   <firstline>Ja, jeg var vakt, men som en Foraarsfrugt</firstline>
   <source pages="10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -234,7 +237,7 @@ faldt klart og venligt paa min tunge Blund.
   <title><num>VII.</num>Et klarere Bevis er ikke bragt</title>
   <firstline>Et klarere Bevis er ikke bragt</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -264,7 +267,7 @@ mit Syn Forjættelsernes Aabningspant.
   <title><num>VIII.</num>Som en walesisk Marsch paa lydlet Fod</title>
   <firstline>Som en walesisk Marsch paa lydlet Fod</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -276,7 +279,7 @@ hvert Vindpust hæver Melodiens Flod,
 Saa bares mig en taktfast Strøm imod:
 Snart dæmpet frem af Skovens Dyb det klinger,
 snart mod en Klippe det tilbage springer,
-nu bøjer det omkring i Seiersmod.
+nu bøier det omkring i Seiersmod.
 
 Og da, som svulmende i Viljetrang
 til fuldklart Gjennembrud sig Strømmen trængte
@@ -294,7 +297,7 @@ jeg saa et sælsomt Syn i samme Stund.
   <title><num>IX.</num>Spredt over myrteklædte Fjeldterasser</title>
   <firstline>Spredt over myrteklædte Fjeldterasser</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -324,14 +327,14 @@ alt stod i rene Billeder dernede.
   <title><num>X.</num>Med Banr'e bølgende for dybe Rækker</title>
   <firstline>Med Banr'e bølgende for dybe Rækker</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Med Banr'e bølgende for dybe Rækker,
 med Straaler springende fra staalfast Pantser,
 med Laurbær lænket om de lange Landser
-et talløst Riddertog fra Højden trækker.
+et talløst Riddertog fra Høiden trækker.
 
 De tunge Trin et trodsigt Ekko vækker,
 Marschbølgen bryder sig rundt alle Skandser,
@@ -344,7 +347,7 @@ gaar eders Tog maaske mod Jordans Sletter? —
 
 Se da lød bag mig pludselig en Stemme:
 »De, du her ser, er pantsrede Sonetter,
-hør nu og mærk dig, hvorfor og hvorhen !«
+hør nu og mærk dig, hvorfor og hvorhen!«
 </poetry>
 </body>
 </text>
@@ -354,7 +357,7 @@ hør nu og mærk dig, hvorfor og hvorhen !«
   <title><num>XI.</num>Fra Top til Taa i Pantser og i Plader</title>
   <firstline>Fra Top til Taa i Pantser og i Plader</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -384,7 +387,7 @@ men skifter Spillet, staalsat indtil Munden.
   <title><num>XII.</num>Og Leg er leden, Spil er brat brudt af</title>
   <firstline>Og Leg er leden, Spil er brat brudt af</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -414,7 +417,7 @@ og om den snuse Hundene paa Spor.
   <title><num>XIII.</num>Hint Babeltaarn, der engang skulde ene</title>
   <firstline>Hint Babeltaarn, der engang skulde ene</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -444,7 +447,7 @@ der hverken frossen eller varm sig ved.
   <title><num>XIV.</num>At gjøre Tvivlen til sin Digtnings Kjærne</title>
   <firstline>At gjøre Tvivlen til sin Digtnings Kjærne</firstline>
   <source pages="18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -474,7 +477,7 @@ desflere Stjerneskud maa Synet blænde.
   <title><num>XV.</num>Som Skumringen i tvende Magters Møde</title>
   <firstline>Som Skumringen i tvende Magters Møde</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -486,15 +489,15 @@ hvor Tanken tygger Drøv paa alskens Føde,
 Maa ogsaa Tvivlen Skaberevnen døde;
 thi, hvad der ulmer, kan ei magte Flammen;
 thi Frugten kan kun blive til af Stammen,
-og kun det Værende har Kraft af føde:
+og kun det Værende har Kraft at føde.
 
 Men hvor en marvfuld Digteraand har magtet
 at lægge Kjød og Blod om Reflektionen,
 er Kjød og Blod dog bare Overnettet.
 
 Man føler Knoglerne paa Digtskelettet,
-det subjektive: over hele Tonen:
-han er ei stor fordi, men desuagtet.
+det Subjektive over hele Tonen;
+han er ei stor <w>fordi</w>, men <w>desuagtet</w>.
 </poetry>
 </body>
 </text>
@@ -504,7 +507,7 @@ han er ei stor fordi, men desuagtet.
   <title><num>XVI.</num>Hvor kan et Sind, der føler Tvivlen grave</title>
   <firstline>Hvor kan et Sind, der føler Tvivlen grave</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -534,13 +537,13 @@ fordi den savner høiere Forklaring.
   <title><num>XVII.</num>Man ser ei ofte dette Anomale</title>
   <firstline>Man ser ei ofte dette Anomale</firstline>
   <source pages="21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Man ser ei ofte dette Anomale,
 at en kan spekulere og arbeide,
-mens »rings umher ist grine schéne Weide«,
+mens »rings umher ist grüne schöne Weide«,
 paa Tvivlen selv, som den var det Centrale.
 
 Men der, hvor det Æsthetiske faar svale
@@ -554,7 +557,7 @@ slaa om sig ærgerlig til hver en Kant.
 
 Og hvad kan ogsaa være mer pikant
 end det at blotte alskens sminked Penhed
-og drysse Peber over Livs-Haut-gouten!
+og drysse Peber over Livs-Haut-goûten!
 </poetry>
 </body>
 </text>
@@ -564,7 +567,7 @@ og drysse Peber over Livs-Haut-gouten!
   <title><num>XVIII.</num>Det Postament, hvorpaa din Tanke throner</title>
   <firstline>Det Postament, hvorpaa din Tanke throner</firstline>
   <source pages="22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -594,7 +597,7 @@ end dine Solveig-Noraske Gudinder!
   <title><num>XIX.</num>Det er ei svært at sprænge rundt om Flanken</title>
   <firstline>Det er ei svært at sprænge rundt om Flanken</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -624,7 +627,7 @@ men for et Vindpust tit det Hele ramler,
   <title><num>XX.</num>Der er ved Vidden altid et Slags Træghed</title>
   <firstline>Der er ved Vidden altid et Slags Træghed</firstline>
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -634,7 +637,7 @@ et evigt Maal — kan bare did man trænge,
 da er det sidste Høidedrag besteget, —
 
 De samme Grændsers ufrugtbare Bleghed,
-den samme Heilomol fra Hjertets Strænge, —
+den samme Heilomol fra Hjertets Strænge. —
 Saa gaar man da og grubler der saalænge,
 til Viljen synker hen i Viddens Veghed.
 
@@ -654,7 +657,7 @@ indtil man midt i femte Akt maa høre:
   <title><num>XXI.</num>Den, der vil naa Ideens Paradis</title>
   <firstline>Den, der vil naa Ideens Paradis</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -682,21 +685,21 @@ men stemmer i: »Torpedo under Arken!«
 <text id="caspari2026121323">
 <head>
   <title><num>XXII.</num>I Sangens Børn, I Smaafioler søde</title>
-  <firstline>I Sangens Børn, I Smaafioler søde !</firstline>
+  <firstline>I Sangens Børn, I Smaafioler søde!</firstline>
   <source pages="26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 I Sangens Børn, I Smaafioler søde!
-hvi er I flygtede fra Skovens Rede?
+hvi er I flygtede fra Skovens Rede? —
 »Os holder Livsproblemets Tanker nede,
 Ideens Cedre under os ei Føde.« —
 
-I Jordbærklynger duftende og røde!"
-Hvorfor forstummer eders Barneglæde?
+I Jordbærklynger duftende og røde!
+Hvorfor forstummer eders Barneglæde? —
 »Gaa til Kulturens fede Drivhusbede!
-Os har Ideen brændt og stegt tildøde.
+Os har Ideen brændt og stegt tildøde.« —
 
 Ak Digter! Hører du, hvad disse sige?
 Ser du, hvor Skovens blye Blomster smuldre,
@@ -714,7 +717,7 @@ dør Sangen ud i Poesiens Rige.
   <title><num>XXIII.</num>Skarpt holder du det Ideale frem</title>
   <firstline>Skarpt holder du det Ideale frem</firstline>
   <source pages="27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -744,7 +747,7 @@ og denne Kvinde skal ei være levende?
   <title><num>XXIV.</num>Hvis der var Liv i disse skjønne Træk</title>
   <firstline>Hvis der var Liv i disse skjønne Træk</firstline>
   <source pages="28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -764,7 +767,7 @@ naar bort den flygter som en trodsig Unge,
 
 Og at den holder dette for det Tunge,
 at spekulere solo i det Blaa
-paa Samfundets og Præsten Hansens kære!
+paa Samfundets og Præsten Hansens Lære!
 </poetry>
 </body>
 </text>
@@ -774,7 +777,7 @@ paa Samfundets og Præsten Hansens kære!
   <title><num>XXV.</num>I otte Aar har Nora ikke fundet</title>
   <firstline>I otte Aar har Nora ikke fundet</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -790,7 +793,7 @@ ja, da er Naadetiden ogsaa rundet.
 
 De kjære Børn, dem faar Vorherre tage,
 for hendes Synder maa de Stakler bøde,
-som Doktor Rank for Farens Løitnantsdage. —
+som Doktor Rank for F'arens Løitnantsdage. —
 
 Saa slaar en Digter os med Fynd og Klem
 ei blot det lille Dukkehjem tildøde,
@@ -804,7 +807,7 @@ men Lov og Samfund, Ægteskab og Hjem.
   <title><num>XXVI.</num>Din Digterverden tit mit Øie blænder</title>
   <firstline>Din Digterverden tit mit Øie blænder</firstline>
   <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -816,14 +819,14 @@ hvorhelst mit Øie undrende sig vender.
 Og se, alligevel det ofte hænder,
 at Dybets Stjerner pludseligen blegne;
 jeg ser Ideen sidde der og regne,
-og bag den Dragen: vise sine Tænder:
+og bag den Dragen vise sine Tænder.
 
 Det er saa smukt, saa sandt i mange Dele;
 men Dybets gjækkende og falske Skjær
 gjør til en Drømmeleg saa tit det hele
 
 Formegen Øde og formegen Stumhed,
-forlidet Luft og Lys og grønne Trær,
+forlidet Luft og Lys og <w>grønne</w> Trær,
 ja — »Kløgt paa Spidsen sat, her er det Dumhed!«
 </poetry>
 </body>
@@ -834,7 +837,7 @@ ja — »Kløgt paa Spidsen sat, her er det Dumhed!«
   <title><num>XXVII.</num>Noureddin lig forstaar du altfor godt</title>
   <firstline>Noureddin lig forstaar du altfor godt</firstline>
   <source pages="31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -864,7 +867,7 @@ en farlig Tankeleg for saare mange.
   <title><num>XXVIII.</num>Den Aand, hvori din Digtning sig bevæger</title>
   <firstline>Den Aand, hvori din Digtning sig bevæger</firstline>
   <source pages="32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -894,7 +897,7 @@ behager sig i det at koketere
   <title><num>XXIX.</num>Der nævnes nutildags, men tit med Smil</title>
   <firstline>Der nævnes nutildags, men tit med Smil</firstline>
   <source pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -924,7 +927,7 @@ fra Tid til anden mindre Tankeskred.
   <title><num>XXX.</num>Her sprøiter Skummet fra en Digters Gjæring</title>
   <firstline>Her sprøiter Skummet fra en Digters Gjæring</firstline>
   <source pages="34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -940,7 +943,7 @@ gaar let i Røg en hel Carnaster-Fjerding.
 
 Her kritiseres alle Tidens Magter,
 her døber man forlængst bestegne Toppe
-Hi og suger Fedtet af sig i Abstrakter;
+og suger Fedtet af sig i Abstrakter;
 
 Og staar man hele Dagen som Styliter
 paa Mesters Vis paa Vidderne deroppe,
@@ -954,7 +957,7 @@ har Nattens Mørke ingen Eremiter.
   <title><num>XXXI.</num>Mens du i Luften »rider stærkt paa Bukke«</title>
   <firstline>Mens du i Luften »rider stærkt paa Bukke«</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -974,7 +977,7 @@ og Tvivlens »digteriske Perspektiv«.
 
 Et Ørkenpust endnu i Tidens Liv,
 og alle Farver blegne uden Redning
-for deres Syn, der selve Stoffet hade.
+for <w>deres</w> Syn, der selve Stoffet hade.
 </poetry>
 </body>
 </text>
@@ -984,7 +987,7 @@ for deres Syn, der selve Stoffet hade.
   <title><num>XXXII.</num>En Slægt vil komme i Materiens Fedt</title>
   <firstline>En Slægt vil komme i Materiens Fedt</firstline>
   <source pages="36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1014,11 +1017,11 @@ for vek, for vek en Digterkonges Bue.
   <title><num>XXXIII.</num>Thi over Tiden maa den Digter staa</title>
   <firstline>Thi over Tiden maa den Digter staa</firstline>
   <source pages="37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Thi over Tiden maa den Digter staa,
+Thi <w>over</w> Tiden maa den Digter staa,
 hvis Brød med Tiden ei skal blive Stene,
 man maa ei se ham smøre og betjene
 og gaa bag Hjulene og skyve paa.
@@ -1044,7 +1047,7 @@ i altid nye, spændende Portrætter.
   <title><num>XXXIV.</num>Der staar et Slag imellem to Armeer. —</title>
   <firstline>Der staar et Slag imellem to Armeer. —</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1062,7 +1065,7 @@ Og dog vil Part og Modpart maaske staa
 ens foran Billedet i Conclusionen,
 hvor fjernt Præmisserne end maatte gaa;
 
-Thi de stod Bryst mod Bryst paa Kuglehold,
+Thi <w>de</w> stod Bryst mod Bryst paa Kuglehold,
 men han sad fjernt paa Klippebastionen
 og kolorerte deres Vaabenskjold.
 </poetry>
@@ -1074,7 +1077,7 @@ og kolorerte deres Vaabenskjold.
   <title><num>XXXV.</num>Men kunde Kampens Alvor faa et Tag</title>
   <firstline>Men kunde Kampens Alvor faa et Tag</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1104,42 +1107,42 @@ en sløv Bevidstheds stærke Sekundant,
   <title><num>XXXVI.</num>Hvor længe skal vi end for Storm og Slud</title>
   <firstline>Hvor længe skal vi end for Storm og Slud</firstline>
   <source pages="40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvor længe skal vi end for Storm og Slud
 imellem Kana'n og Ægypten kravle?
 hvormangen guldbeskreven Digtertavle
-skal endnu gaa i Knas med sine Bud?!
+skal endnu gaa i Knas med sine Bud?
 
-Hvormange »Ofre« kræver end hans Gud:
+Hvormange »Ofre« kræver end hans Gud?
 hvormangen Julian paa »Jordens Navle«,
 hvormangen Brand dybt under Sneens Skavle,
-hvormange »Stedbørn« skikker end han ide —
+hvormange »Stedbørn« skikker end han ud? —
 
-Der gaar hans Knappestøber over Sletten
+Der gaar hans Knappestøber over Sletten! —
 Hic et ubique! Hvad er hans Instruks?
 At gjøre alle Tankens Grændser flydende,
 
 At støbe alle Aandens Bjelder lydende,
 at gjøre alle Veie til et Crux
-og skaffe Fjerdemand til »Fjeldkvarteten«,
+og skaffe Fjerdemand til »Fjeldkvarteten«.
 </poetry>
 </body>
 </text>
 
 <text id="caspari2026121338">
 <head>
-  <title><num>XXXVII.</num>Nei »fram og atter« er ei: Veien lige</title>
-  <firstline>Nei »fram og atter« er ei: Veien lige</firstline>
+  <title><num>XXXVII.</num>Nei »fram og atter« er ei Veien lige</title>
+  <firstline>Nei »fram og atter« er ei Veien lige</firstline>
   <source pages="41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Nei »fram og atter« er ei: Veien lige;
-thi »den, der ei gaar frem, han gaar tilbage,
+Nei »fram og atter« er ei Veien lige;
+thi den, der ei gaar frem, han gaar tilbage,
 og den, der ikke giver, han maa tage,
 naar Trinet slutter paa hans Himmelstige.
 
@@ -1152,9 +1155,9 @@ Men der, hvor Lyset kun formaar at svide,
 er Skylden tit en Safternes Forarmen,
 en Tidsmarasmes Peg mod det Senile.
 
-Man oparbeider sig og tror at tvivle,
+Man oparbeider sig og <w>tror</w> at tvivle,
 men væk er Viljekraft og Hjertevarmen,
-og Tvivlen glattet til en Tankesklide,
+og Tvivlen glattet til en Tankesklide.
 </poetry>
 </body>
 </text>
@@ -1164,12 +1167,12 @@ og Tvivlen glattet til en Tankesklide,
   <title><num>XXXVIII.</num>Hvor er du Tid med Ungdomsblod i Aaren</title>
   <firstline>Hvor er du Tid med Ungdomsblod i Aaren</firstline>
   <source pages="42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvor er du Tid med Ungdomsblod i Aaren,
-med gothisk Himmelflugt i al din Daad:
+med gothisk Himmelflugt i al din Daad?
 Hvor er du Slægt, som Vismænd kalde kaad,
 fordi de se dig smile gjennem Taaren?
 
@@ -1184,7 +1187,7 @@ Og Reflektionens Haand har lukt dit Øie.
 
 Dog kunde Livets dybe Ve dig bøie,
 og derfor skjælver end i stille Strøm
-hin Frelsens Stemme over dig fra Koret,
+hin Frelsens Stemme over dig fra Koret.
 </poetry>
 </body>
 </text>
@@ -1192,13 +1195,13 @@ hin Frelsens Stemme over dig fra Koret,
 <text id="caspari2026121340">
 <head>
   <title><num>XXXIX.</num>Tilbage Faust til Margaretha-Graven</title>
-  <firstline>Tilbage Faust til Margaretha-Graven</firstline>
+  <firstline>Tilbage Faust til Margaretha-Graven!</firstline>
   <source pages="43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Tilbage Faust til Margaretha-Graven
+Tilbage Faust til Margaretha-Graven!
 Lad Tids-Homunklerne kun lege sig,
 du kan dog ei satirisk maale dig
 med Fanden selv, der holder dem i Kraven.
@@ -1224,7 +1227,7 @@ en Korstogstro mod Tankesottens Plager.
   <title><num>XL.</num>Frem, frem i sluttet Phalanks da Sonetter</title>
   <firstline>Frem, frem i sluttet Phalanks da Sonetter</firstline>
   <source pages="44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1242,7 +1245,7 @@ Spir over Spir, en gothisk Stormtitan,
 høin eders Himmeldom, I slanke Rader,
 høit over Dragekrybet lavt paa Muren!
 
-"Skyl som et skumsat Verdensocean
+Skyl som et skumsat Verdensocean
 udover Tankernes Saharaflader!
 thi Troen er, hvad Vand er for Naturen.
 </poetry>
@@ -1254,14 +1257,14 @@ thi Troen er, hvad Vand er for Naturen.
   <title><num>XLI.</num>Saa talte denne Hamlet-Aand, der skrider</title>
   <firstline>Saa talte denne Hamlet-Aand, der skrider</firstline>
   <source pages="45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa talte denne Hamlet-Aand, der skrider
 fra Slægt til Slægt igjennem Tiden ned,
 den hele Digtekunsts Samvittighed,
-en Areopagus for alle Tider,
+en Areopagus for alle Tider.
 
 Og som et Lyn fra Klippens steile Sider
 han over Riddertogets Rader gled
@@ -1273,7 +1276,7 @@ med Imperatorblik ved Indtogsmøde,
 med Digtertankens støbte Harmoni,
 
 Med det Antikes skjønne Symmetri
-en Mand, en Adelsmand ved Navnet Gøthe
+en Mand, en Adelsmand ved Navnet <w>Gøthe</w>
 og rent og skarpt gik Ordet fra hans Mund.
 </poetry>
 </body>
@@ -1284,7 +1287,7 @@ og rent og skarpt gik Ordet fra hans Mund.
   <title><num>XLII.</num>Som Digteraanden ikke nogensinde</title>
   <firstline>Som Digteraanden ikke nogensinde</firstline>
   <source pages="46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1314,7 +1317,7 @@ som den, der her og der gjør Vind og Blæst.
   <title><num>XLIII.</num>Saa sang en Skald: »I længst forgangne Dage</title>
   <firstline>Saa sang en Skald: »I længst forgangne Dage</firstline>
   <source pages="47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1333,7 +1336,7 @@ men sænker varmt Ideernes Konturer
 herned i Livet, Digtertankens Hjem;
 
 Men kun derovenfra han øiner dem,
-hvor Sphærers Klang har glattet Stormens Furer
+hvor Sphærers Klang har glattet Stormens Furer,
 og hvor det Flade bues i det Runde.
 </poetry>
 </body>
@@ -1344,7 +1347,7 @@ og hvor det Flade bues i det Runde.
   <title><num>XLIV.</num>Den Digter, der sit Jeg vil sandt befæste</title>
   <firstline>Den Digter, der sit Jeg vil sandt befæste</firstline>
   <source pages="48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1374,7 +1377,7 @@ men Shakspeare denne med Jehovas Torden.
   <title><num>XLV.</num>Du stakkels Digter i en Tid, som jasker</title>
   <firstline>Du stakkels Digter i en Tid, som jasker</firstline>
   <source pages="49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1386,9 +1389,9 @@ saa er alt Gutteflokken der og nasker,
 Hvor Livsmystiken bruger Mund og Masker
 i anonyme smaa Avisquereller,
 og Folk staar læsende paa Kvist, i Kjælder:
-Den — X! Nu der igjen og trasker!
+»Den ÷ ×! Nu der igjen og trasker!« —
 
-En' Tid, uendelig i Travestier,
+En Tid, uendelig i Travestier,
 naar Kongen gjør til Ridder af en Orden; —
 saa sies Myggen, hvor Kamelen gli'er,
 
@@ -1404,7 +1407,7 @@ og slides om at være Blæsebelgen.
   <title><num>XLVI.</num>Du stakkels Digter i en Tid, som chemisk</title>
   <firstline>Du stakkels Digter i en Tid, som chemisk</firstline>
   <source pages="50"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1434,7 +1437,7 @@ gaar Jorden rundt som epidemisk Byge.
   <title><num>XLVII.</num>Du stakkels Digter i en Slægt, som enes</title>
   <firstline>Du stakkels Digter i en Slægt, som enes</firstline>
   <source pages="51"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1446,7 +1449,7 @@ for egen Skaberaands: »Noch nie Gesehnes!« —
 Og hvor det Enige igjen forgrenes
 i Nationalitetens Strid og Kiv,
 hvor selv det mindste Folk-Diminutiv
-som Créme du Créme af sine Sønner tjenes.
+som Crême du Crême af sine Sønner tjenes.
 
 Du stakkels Skald, som i et Folk blev til,
 der fik sin Daab i Libertets-Typhonen,
@@ -1464,7 +1467,7 @@ paa børnevis, hvor hver vil bære Kronen:
   <title><num>XLVIII.</num>Ved denne reviderte Jord-Tilmaalen</title>
   <firstline>Ved denne reviderte Jord-Tilmaalen</firstline>
   <source pages="52"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1494,7 +1497,7 @@ Nu maa jeg ned og blive Ekstraskriver!«
   <title><num>XLIX.</num>Hvem bær' det tyngste, hvem er Folkets Søile</title>
   <firstline>Hvem bær' det tyngste, hvem er Folkets Søile?</firstline>
   <source pages="53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1503,7 +1506,7 @@ Den, som er altid foran, altid fremme,
 som allesteds med Straalemester-Stemme
 er alle Laases patenterte Nøgle?
 
-Nei! den, som bærer sin; ei Tidens Tøile,
+Nei! den, som bærer <w>sin</w>, ei <w>Tidens</w> Tøile,
 som ei har allesteds, men etsteds hjemme,
 som først har Lære og saa Lærernemme
 og ei krokeres Bøile fra til Bøile.
@@ -1524,7 +1527,7 @@ sin lille Klods, sin store Klodsmajor.
   <title><num>L.</num>Som Folk i gammel Tid ved Kongeféter</title>
   <firstline>Som Folk i gammel Tid ved Kongeféter</firstline>
   <source pages="54"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1533,7 +1536,7 @@ fik Lov at titte paa bag Gitterstænger:
 »Nu drak han Snaps, nu ædel Limousiner,
 nu tog han sig en Mundfuld med Poteter!« —
 
-Saa er det Skalden nu, hvis Aandsdiæter
+Saa er det <w>Skalden</w> nu, hvis Aandsdiæter
 serveres aarligaars i Bulletiner,
 Alt hvad han aad og æder ikke længer
 fra Isoppen til Israels Profeter.
@@ -1544,7 +1547,7 @@ er altid nyt og uhørt under Solen. —
 
 Saa løber Gutten aandeløs fra Skolen
 og patenterer nyeste Problema:
-»Ved I det Godtfolk, at vor Jord er rund!«
+»Ved I det Godtfolk, at vor Jord er rund?«
 </poetry>
 </body>
 </text>
@@ -1554,7 +1557,7 @@ og patenterer nyeste Problema:
   <title><num>LI.</num>Mod Athanasius, mod Augustin og Luther</title>
   <firstline>Mod Athanasius, mod Augustin og Luther</firstline>
   <source pages="55"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1568,7 +1571,7 @@ med Hyrdebreve daglig du os propper,
 og hvis din Løbebane ikke stopper,
 saa blir du sagtens Pave før du slutter! —
 
-Hvad da, en Digter, tror og ikke tror,
+Hvad du, en Digter, tror og ikke tror,
 skal udbasunes som en Trosbekjendelse
 for hele Verdens aandeløse Slægt.
 
@@ -1584,7 +1587,7 @@ end andre Dødeliges paa vor Jord?
   <title><num>LII.</num>Du er en Digter, og hvad David kvad</title>
   <firstline>Du er en Digter, og hvad David kvad</firstline>
   <source pages="56"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1614,7 +1617,7 @@ hvor Folket lagde sine Ekskrementer.
   <title><num>LIII.</num>Til Digterarvingens Apotheosis</title>
   <firstline>Til Digterarvingens Apotheosis</firstline>
   <source pages="57"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1626,7 +1629,7 @@ fyldt med en ildnende politisk Dosis;
 Saa kom Colenzo til med Bibelgnosis
 og løste Barnet af dets Vuggesvøb;
 og saa gav Zola sit Amén paakjøb
-og satte Kronen paa Metamorphosis.
+og satte Kronen paa Metamorphosis. —
 
 Man fandt det fordum lidt for meget sigende
 at vise Folk in puris sin Fagade,
@@ -1644,7 +1647,7 @@ alt siden Heyse gjenvandt »Paradiset«.
   <title><num>LIV.</num>Saa fint fingrerte I, I Modegjække</title>
   <firstline>Saa fint fingrerte I, I Modegjække</firstline>
   <source pages="58"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1674,7 +1677,7 @@ at I har tømret eders egen Kiste.
   <title><num>LV.</num>Hvis du vil se i Billedsprogets Ord</title>
   <firstline>Hvis du vil se i Billedsprogets Ord</firstline>
   <source pages="59"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1704,7 +1707,7 @@ og tusind Stemmer juble: »Nilen! Nilen!«
   <title><num>LVI.</num>Som Evigheden etsteds fødte Tiden, —</title>
   <firstline>Som Evigheden etsteds fødte Tiden, —</firstline>
   <source pages="60"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1734,7 +1737,7 @@ og vandrer mægtig sine vide Veie.
   <title><num>LVII.</num>Fordi dens Forgaard, Vievand-bestænket</title>
   <firstline>Fordi dens Forgaard, Vievand-bestænket</firstline>
   <source pages="61"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1754,7 +1757,7 @@ og atter hviler den i Evigheden. —
 
 Men se omkring sig har den skabt et Eden
 af gylden Sæd og svaiende Plataner,
-og under Palmer høres Høstfolks Latter,
+og under Palmer høres Høstfolks Latter.
 </poetry>
 </body>
 </text>
@@ -1764,7 +1767,7 @@ og under Palmer høres Høstfolks Latter,
   <title><num>LVIII.</num>Om dine Kilder, Skald, man turisterer</title>
   <firstline>Om dine Kilder, Skald, man turisterer</firstline>
   <source pages="62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1794,7 +1797,7 @@ der knapt kan skabe Pharaos syv Magre!
   <title><num>LIX.</num>Man kaldte engang Poesien bunden</title>
   <firstline>Man kaldte engang Poesien bunden</firstline>
   <source pages="63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1814,7 +1817,7 @@ i Trællekaar hos stolte Romerinder,
 
 Er Poesien Træl hos Messaliner,
 snart maa den sminke tøilesløse Kinder,
-snart røre Plek'tret, naar »Superba« hviner, —
+snart røre Plek'tret, naar »Superba« hviner. —
 </poetry>
 </body>
 </text>
@@ -1824,14 +1827,14 @@ snart røre Plek'tret, naar »Superba« hviner, —
   <title><num>LX.</num>Hvad der gaar an, og hvad der ei gaar an</title>
   <firstline>Hvad der gaar an, og hvad der ei gaar an</firstline>
   <source pages="64"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvad der gaar an, og hvad der ei gaar an,
 hvad gaar det Tiden an, dens Skjønheds-Lære!
-Hvad Sandhed er, hvem skal vel det besvære?
-men være sand, det pligter alle Mand.
+Hvad Sandhed <w>er</w>, hvem skal vel <w>det</w> besvære?
+men <w>være</w> sand, det pligter alle Mand.
 
 Thi Poesien holder ikke Ban,
 din Næstes Hustru kan du frit begjære,
@@ -1844,7 +1847,7 @@ som skal fortrænge Lovens: »Du skal ikke!«?
 
 Det er i Livets tusind Øieblikke
 med lige Sikkerhed at puste ud
-hver Lyst, hvert Skum, hver Stemnings Sæbeblære,
+hver Lyst, hvert Skum, hver Stemnings Sæbeblære.
 </poetry>
 </body>
 </text>
@@ -1854,7 +1857,7 @@ hver Lyst, hvert Skum, hver Stemnings Sæbeblære,
   <title><num>LXI.</num>Hid med en Pensel, hid med en Palet</title>
   <firstline>Hid med en Pensel, hid med en Palet!</firstline>
   <source pages="65"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1866,7 +1869,7 @@ en sammenrablet digterisk Pamphlet.
 Lidt opkogt Labskaus fra en Valgbanket,
 hvad Dagens Grønt man hist og her kan sanke,
 paa slig en Kost en Digter rider Ranke
-og tvinger Pegasus til kaade Spret
+og tvinger Pegasus til kaade Spret!
 
 En Skald, som tumler sig med Marodører
 i et politiskt lumpent Maskepi,
@@ -1884,7 +1887,7 @@ af Generaler, Amtmænd, Redaktører!
   <title><num>LXII.</num>Se Adelsvældets hemmeligste Folder</title>
   <firstline>Se Adelsvældets hemmeligste Folder</firstline>
   <source pages="66"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1914,12 +1917,12 @@ er Fluesværmen om det røde Plaster.
   <title><num>LXIII.</num>Tidsaandens Drag mod det Industrielle</title>
   <firstline>Tidsaandens Drag mod det Industrielle</firstline>
   <source pages="67"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Tidsaandens Drag mod det Industrielle
-har ogsaa svækket Poesiens Stræben.
+har ogsaa mærket Poesiens Stræben.
 Det friske Greb: »In's volle Menschenleben«
 er blevet Handels-Indhug forat sælge.
 
@@ -1941,14 +1944,14 @@ med Musens Paaskrift til Nationens Ros.
 
 <text id="caspari2026121365">
 <head>
-  <title><num>LXIV.</num>Hvor gaar den Strøm af originale Toner</title>
-  <firstline>Hvor gaar den Strøm af originale Toner</firstline>
+  <title><num>LXIV.</num>Hvor gaar den Strøm af or'ginale Toner</title>
+  <firstline>Hvor gaar den Strøm af or'ginale Toner</firstline>
   <source pages="68"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Hvor gaar den Strøm af originale Toner,
+Hvor gaar den Strøm af or'ginale Toner,
 der ei har Resonantsens Efterklang?
 Hvor gaar den Skald, hvis stærke Digtertrang
 ei kaster Gnister ind i Epigoner?
@@ -1964,7 +1967,7 @@ med Vand af eget Fabrikat fortyndet,
 
 Den lækre Kost, der er saa søgt og yndet
 rundt i de mange blodløs-blege Cirkler,
-der ei fordøje rene Melodier.
+der ei fordøie rene Melodier.
 </poetry>
 </body>
 </text>
@@ -1974,7 +1977,7 @@ der ei fordøje rene Melodier.
   <title><num>LXV.</num>Den Poesiens Aand, der over svundne Phaser</title>
   <firstline>Den Poesiens Aand, der over svundne Phaser</firstline>
   <source pages="69"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2004,7 +2007,7 @@ saa er Vorherre den »eins Bier« med Fanden.
   <title><num>LXVI.</num>Som Ikarus sig Romantiken vover</title>
   <firstline>Som Ikarus sig Romantiken vover</firstline>
   <source pages="70"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2024,7 +2027,7 @@ ud i en kjødfuld Ultrarealisme.
 
 Hvor hin i Skallen ene søger Normen
 præsterer denne tit en skalløs Frugt
-forladt af Spiritus, forladt af Formen.
+forladt af <w>Spiritus</w>, forladt af <w>Formen</w>.
 </poetry>
 </body>
 </text>
@@ -2034,7 +2037,7 @@ forladt af Spiritus, forladt af Formen.
   <title><num>LXVII.</num>I Templets luftig lette Søilerige</title>
   <firstline>I Templets luftig lette Søilerige</firstline>
   <source pages="71"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2064,7 +2067,7 @@ men Et er fælles, sand Classicitet.
   <title><num>LXVIII.</num>Med »rene Farver« prunkende i Flaget</title>
   <firstline>Med »rene Farver« prunkende i Flaget</firstline>
   <source pages="72"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2084,7 +2087,7 @@ naar Jorden dækker Lov og Theorier?
 
 Og disse tusind kjæphøie Genier,
 hvem de antike Normer er for svære,
-hvad Form har deres lurvede Gestalter?
+hvad Form har <w>deres</w> lurvede Gestalter?
 </poetry>
 </body>
 </text>
@@ -2094,7 +2097,7 @@ hvad Form har deres lurvede Gestalter?
   <title><num>LXIX.</num>O dette selvbevidste Jeg, som titter</title>
   <firstline>O dette selvbevidste Jeg, som titter</firstline>
   <source pages="73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2124,7 +2127,7 @@ at der var to som bagte dette Brød!
   <title><num>LXX.</num>Hør Diskos-Hvinet fra Olympens Vidder! —</title>
   <firstline>Hør Diskos-Hvinet fra Olympens Vidder! —</firstline>
   <source pages="74"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2138,8 +2141,8 @@ og Skandsen aabner sig for Adelskorpset;
 et Blik paa hende, hvem han Tro har svoret, —
 Trompeten skingrer, blegnende hun sidder.
 
-Vor Ordensridder rider uden Hesten,
-og ciseleret. smukt i Themaskiner
+<w>Vor</w> Ordensridder rider uden Hesten,
+og ciseleret smukt i Themaskiner
 staar Oljekrandsens Løv paa Embedsfesten.
 
 Naar Præsidenten ringer til Turnering,
@@ -2154,26 +2157,26 @@ forlanger Olsen Navnopraabs-Votering.
   <title><num>LXXI.</num>I denne Tid for gammel til at lege</title>
   <firstline>I denne Tid for gammel til at lege</firstline>
   <source pages="75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 I denne Tid for gammel til at lege
 er endog Verselegen antikveret;
 paa Romantik man skraaler straks blaseret,
-naar ei Tendentsen laå'r sig klart udpege.
+naar ei Tendentsen la'r sig klart udpege.
 
 Som Livet er, skal Digtet sig bevæge,
 men denne Sandhedsjagt, bevidst, forceret,
-er selv tilslut en Leg; mamereret,
+er selv tilslut en Leg, maniereret,
 en Leg, hvis Alvorsskjær kan lidet kvæge.
 
-Ak, der er Alvor nok i dette Skjær
+Ak, der er Alvor nok i dette Skjær,
 og der er Krig og Krigere om Fanen,
 en Hydrakrop af graat Infanteri;
 
 Thi Realismen fylker her sin Hær,
-og »Nummer den og den« gaar her Romanen
+og »Nummer den og den« gaar her <w>Romanen</w>
 paa Mordertog mod Livets Poesi.
 </poetry>
 </body>
@@ -2184,7 +2187,7 @@ paa Mordertog mod Livets Poesi.
   <title><num>LXXII.</num>Har Livsforfinelsen først svækket Tro</title>
   <firstline>Har Livsforfinelsen først svækket Tro</firstline>
   <source pages="76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2204,7 +2207,7 @@ thi her har Galskaben en fin Methode.
 
 Her mærker man paa Snittet og paa Talen
 og paa den componerte Moskusaande,
-at man har for sig selve Generalen.
+at man har for sig selve <w>Generalen</w>.
 </poetry>
 </body>
 </text>
@@ -2214,14 +2217,14 @@ at man har for sig selve Generalen.
   <title><num>LXXIII.</num>Hvad Zola, Cherbouliez og hvad Daudet</title>
   <firstline>Hvad Zola, Cherbouliez og hvad Daudet</firstline>
   <source pages="77"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvad Zola, Cherbouliez og hvad Daudet
 har snuset op i Livets Hospitaler,
 paa Spiritus med slige vredne Kvaler!
-Hvad gaa de Digterspiritusen ved!
+Hvad gaa de <w>Digter</w>spiritusen ved!
 
 Hvad rart der hænder sig i Ny og Næ,
 det læse man i Politianaler!
@@ -2244,7 +2247,7 @@ i Livets friske, varmende Natur!«
   <title><num>LXXIV.</num>En udstudert, phantastisk Amourette</title>
   <firstline>En udstudert, phantastisk Amourette</firstline>
   <source pages="78"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2255,7 +2258,7 @@ det er vor Tids pikante Novellette.
 
 Det gjælder her med Kunst at sammenflette
 af anomale Træk en livsvarm Hebe,
-den indre Usandhed- at overklæbe
+den indre Usandhed at overklæbe
 med realistiskt formskjønt Toilette.
 
 For denne skjønne turgenjewske Hær
@@ -2274,7 +2277,7 @@ i blind Forgabelse paa gyldne Laster.
   <title><num>LXXV.</num>I talløse Colonner sig bevæger</title>
   <firstline>I talløse Colonner sig bevæger</firstline>
   <source pages="79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2292,7 +2295,7 @@ Men Svaledrikken i de stolte Garder
 er Brud paa Ægteskabets Grundprinciper,
 en Vin, som Franskmanden til Middag drikker,
 
-Et øl, som Tyskeren nedi sig hikker,
+Et Øl, som Tyskeren nedi sig hikker,
 en Dram, som Norden stille til sig nipper
 i Form af »Oldemor og Leonarder.«
 </poetry>
@@ -2304,7 +2307,7 @@ i Form af »Oldemor og Leonarder.«
   <title><num>LXXVI.</num>En liden indre Mission af Kvinder</title>
   <firstline>En liden indre Mission af Kvinder</firstline>
   <source pages="80"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2334,7 +2337,7 @@ at styre Tro med Luretepper ud.
   <title><num>LXXVII.</num>Og nu Romanens lette Tirailleurer! —</title>
   <firstline>Og nu Romanens lette Tirailleurer! —</firstline>
   <source pages="81"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2364,7 +2367,7 @@ og straks man reiser Venskabet et Alter.
   <title><num>LXXVIII.</num>I episk Bredde Poesien flyder</title>
   <firstline>I episk Bredde Poesien flyder</firstline>
   <source pages="82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2394,7 +2397,7 @@ den skal ialfald vanskelig beruse.
   <title><num>LXXIX.</num>Hvad der »Naturlighedens« Navn vil bære</title>
   <firstline>Hvad der »Naturlighedens« Navn vil bære</firstline>
   <source pages="83"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2424,7 +2427,7 @@ Man raaber Sommer og man har alt Vinter.
   <title><num>LXXX.</num>Thi Tiden staar i en Mephistopagt</title>
   <firstline>Thi Tiden staar i en Mephistopagt</firstline>
   <source pages="84"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2454,7 +2457,7 @@ at Tallet hersker, ikke mer Personen.
   <title><num>LXXXI.</num>Som Ilden slukkes af det kolde Vand</title>
   <firstline>Som Ilden slukkes af det kolde Vand</firstline>
   <source pages="85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2484,7 +2487,7 @@ Hvor er et Værn mod disse Mitrailleuser?
   <title><num>LXXXII.</num>Frem, frem i sluttet Phalanks, I Sonetter</title>
   <firstline>Frem, frem i sluttet Phalanks, I Sonetter</firstline>
   <source pages="86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2514,7 +2517,7 @@ Her gjælder det at være eller ikke. —
   <title><num>LXXXIII.</num>Saa lød hans Ord, der frem i Veiret skjød</title>
   <firstline>Saa lød hans Ord, der frem i Veiret skjød</firstline>
   <source pages="87"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2544,7 +2547,7 @@ saa jeg ham sprænge over Togets Landser.
   <title><num>LXXXIV.</num>Den sidste Mand var svunden bag en Skrænt</title>
   <firstline>Den sidste Mand var svunden bag en Skrænt</firstline>
   <source pages="88"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2574,7 +2577,7 @@ som han red stille nedad og forsvandt.
   <title><num>LXXXV.</num>Du Dæmringstidens pantserklædte Sanger</title>
   <firstline>Du Dæmringstidens pantserklædte Sanger</firstline>
   <source pages="89"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2584,7 +2587,7 @@ har Tidens Gny kaldt ogsaa dig af Graven
 til nye Slag mod broutende Phalanger?
 
 Ja, Livet lydeligt dit Sværd forlanger;
-thi atter dæmrer det du Helt, Welhaven,
+thi atter dæmrer det du Helt, <w>Welhaven</w>,
 i lovløs Rangel, i bacchantisk Raven,
 gaar Poesien paa Café-chantanter.
 
@@ -2604,7 +2607,7 @@ har man nu veloptrukne Vækkeruhr.
   <title><num>LXXXVI.</num>Klar som Sonettens stærke, Thesis-Række</title>
   <firstline>Klar som Sonettens stærke, Thesis-Række</firstline>
   <source pages="90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2634,7 +2637,7 @@ dit klare Tankeskyts dramatisk spille.
   <title><num>LXXXVII.</num>Og mens du murede din Digtnings Hal</title>
   <firstline>Og mens du murede din Digtnings Hal</firstline>
   <source pages="91"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2646,7 +2649,7 @@ bevogter skarpt den murede Portal.
 »Odi profanum!« lød det fra dit Kald,
 taus lod du Mængden om din Gjerning fræse;
 du vidste jo, at Vind maa altid blæse,
-hvor der er Aand og Sandhed i en Skald:
+hvor der er Aand og Sandhed i en Skald.
 
 Som Formen slutter til i en Sonet,
 saa lagde du omkring Personligheden
@@ -2654,7 +2657,7 @@ din Digtertoga efter strenge Maal.
 
 Og derfor klirred' det som klarest Staal,
 hvorhelst du drog dit slebne Sværd af Skeden
-ti Kamp for Kunstens adelsbaarne Ret.
+til Kamp for Kunstens adelsbaarne Ret.
 </poetry>
 </body>
 </text>
@@ -2664,7 +2667,7 @@ ti Kamp for Kunstens adelsbaarne Ret.
   <title><num>LXXXVIII.</num>Men under Hvirvlerne, som skarpt sig brød</title>
   <firstline>Men under Hvirvlerne, som skarpt sig brød</firstline>
   <source pages="92"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2674,7 +2677,7 @@ med sagte Ekko af Naturens Drømme
 i tusind Stemninger af Fryd og Nød.
 
 Med al Sonettens undertrykte Glød,
-af Formens Marmorvægge holdt i tømme,
+af Formens Marmorvægge holdt itømme,
 saa inderlig, fordi den kun tør flømme
 lig varme Luftninger i korte Stød.
 
@@ -2694,7 +2697,7 @@ og stemte ydmyg i »en Sangerbøn«.
   <title><num>LXXXIX.</num>Men Mængden liker ei et staalblankt Skjold</title>
   <firstline>Men Mængden liker ei et staalblankt Skjold</firstline>
   <source pages="93"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2706,7 +2709,7 @@ faar Digteren det varme Bifalds Sold.
 Men vil han ei betale denne Told
 og ikke lade sig sit Skjold beklatte,
 da faar han altid høre det forhadte:
-»Du er for reflekteret og for kold!
+»Du er for reflekteret og for kold!«
 
 Skriv trygt, at Maanen er et Ostestykke,
 men vogt dig vel for Rundhedens Chimære,
@@ -2721,10 +2724,10 @@ thi hvad er da at dadle og tilgive?
 
 <text id="caspari2026121391">
 <head>
-  <title><num>XC.</num>Ja, Epigoner ere vi fra Dage</title>
+  <title><num>LXXXX.</num>Ja, Epigoner ere vi fra Dage</title>
   <firstline>Ja, Epigoner ere vi fra Dage</firstline>
   <source pages="94"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2742,8 +2745,8 @@ Thi, naar vi se, at de, hvis varme Sange
 sprang ud af Nordens sene Sommertanker
 med al den Glød, den skjære Himmel sender,
 
-At Sværdet glipper selv i deres Hænder,
-at ogsaa deres Stræv er vilde Ranker,
+At Sværdet glipper selv i <w>deres</w> Hænder,
+at ogsaa <w>deres</w> Stræv er vilde Ranker,
 da mærke vi, at Tiderne er trange,
 </poetry>
 </body>
@@ -2751,10 +2754,10 @@ da mærke vi, at Tiderne er trange,
 
 <text id="caspari2026121392">
 <head>
-  <title><num>XCI.</num>Der er en Lov for Aandens Kaar at nævne</title>
+  <title><num>LXXXXI.</num>Der er en Lov for Aandens Kaar at nævne</title>
   <firstline>Der er en Lov for Aandens Kaar at nævne</firstline>
   <source pages="95"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2773,18 +2776,18 @@ for hvad der spreder sig i rastløst Stevne,
 for hvad der aldrig slutter med at gjære,
 
 Som mindst har Kaldet nogen Tid at levne,
-skal denne Storhed lagt paa Sinde være,
-der løfter Folket i det Stille, Jævne,
+skal <w>denne</w> Storhed lagt paa Sinde være,
+der løfter Folket i det Stille, Jævne.
 </poetry>
 </body>
 </text>
 
 <text id="caspari2026121393">
 <head>
-  <title><num>XCII.</num>I, der har skjænket os vort Land, vort Selv</title>
+  <title><num>LXXXXII.</num>I, der har skjænket os vort Land, vort Selv</title>
   <firstline>I, der har skjænket os vort Land, vort Selv</firstline>
   <source pages="96"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2793,8 +2796,8 @@ ved eders Digtnings stemningsfulde Sange,
 lad ikke Snobben fra Kulturens Vrange
 faa øge Landets aandelige Gjæld!
 
-Staar fast paa Vagt paa Kunstens Grændseskjel
-Lær af den Ene, —- ikke af de mange,
+Staar fast paa Vagt paa Kunstens Grændseskjel!
+Lær af den Ene, — ikke af de mange,
 at tage Tanken ved den Tugt tilfange,
 der fører ind mod Sandhedsdybets Væld.
 
