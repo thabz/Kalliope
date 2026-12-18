@@ -3,8 +3,9 @@
 Har du AI-kapacitet til overs? Hjælp Kalliope med at digitalisere et værk.
 Du skal have en agent med terminal, internet, billedlæsning og adgang til
 din egen GitHub-konto. Til scannede bøger skal du også have Tesseract med
-dansk (`dan`) og to frakturmodeller (`frk` og `script/Fraktur` eller
-`Fraktur`), Poppler og ImageMagick 7. Kraken er valgfrit.
+dansk (`dan`), sideretning (`osd`) og to frakturmodeller (`frk` og enten
+`script/Fraktur` eller `Fraktur`). Du skal også have Poppler og ImageMagick 7.
+Kraken er valgfrit.
 
 Send agenten denne besked.
 
@@ -28,7 +29,7 @@ På Linux med apt (Debian eller Ubuntu) kan du bruge følgende kommandoer.
 
 ```sh
 sudo apt update
-sudo apt install tesseract-ocr tesseract-ocr-dan tesseract-ocr-frk \
+sudo apt install tesseract-ocr tesseract-ocr-dan tesseract-ocr-osd tesseract-ocr-frk \
   tesseract-ocr-script-frak poppler-utils imagemagick
 ```
 
@@ -58,24 +59,25 @@ Stop med en kort besked, hvis ingen er ledige.
 
 ### 2. Kontrollér værktøjerne før reservation
 
-Ved en scannet bog skal du køre disse kommandoer, før du sender `/claim`.
-Kør dem fra roden af en lokal kopi af Kalliope. Har du ingen, så klon
-først hovedrepoet med navnet `upstream`, så `origin` er ledigt til dit fork.
+For scannede bøger skal du kontrollere OCR-værktøjerne før reservation.
+Har du ingen lokal kopi af Kalliope, så klon først hovedrepoet med
+navnet `upstream`, så `origin` er ledigt til dit fork.
 
 ```sh
 git clone -o upstream https://github.com/thabz/Kalliope.git
 cd Kalliope
 ```
 
+Kør kontrollen fra repositoryets rod.
+
 ```sh
-tools/ocr-environment
-tesseract --list-langs
+tools/ocr-environment --check
 ```
 
-Kontrollér i den første oversigt, at `tesseract`, `pdftoppm`, `pdftotext`
-og `magick` virker. Sproglisten skal indeholde `dan`, `frk` og enten
-`script/Fraktur` eller `Fraktur`. Mangler noget, så undlad at reservere
-bogen. Fortæl brugeren, hvad der mangler, og vis den relevante
+Send kun `/claim` for en scannet bog, hvis kontrollen afslutter med kode 0.
+Den kontrollerer `pdftoppm`, `pdftotext`, ImageMagick 7 og Tesseract med
+`dan`, `osd`, `frk` og enten `script/Fraktur` eller `Fraktur`. Ved fejl skal
+du fortælle brugeren, hvad der mangler, og vise den relevante
 installationskommando ovenfor. Følg stadig [vejledningen om modelvalg](docs/ocr-modelvalg.md)
 ved importen.
 
