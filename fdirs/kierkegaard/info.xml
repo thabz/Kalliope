@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kierkegaard" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Søren</firstname>
+    <lastname>Kierkegaard</lastname>
+    <fullname>Søren Aabye Kierkegaard</fullname>
+    <pseudonym>Inter et Inter</pseudonym>
+    <pseudonym>Frater Taciturnus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1813-05-05</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1855-11-11</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q6512</wikidata>
+    <wikipedia-da>Søren Kierkegaard</wikipedia-da>
+    <wikipedia-en>Søren Kierkegaard</wikipedia-en>
+    <wikipedia-fr>Søren Kierkegaard</wikipedia-fr>
+    <wikipedia-de>Søren Kierkegaard</wikipedia-de>
+    <viaf>7392250</viaf>
+    <gnd>118562002</gnd>
+  </identifiers>
+</person>

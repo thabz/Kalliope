@@ -21,6 +21,11 @@ filstørrelser, SHA-256-checksummer, antal poster, relationer og genbrugsnoter.
 
 `id`, `poet_id`, `work_id`, `canonical_text_id`, `canonical_url` og `api_url`
 udgør sammen med de dokumenterede posttyper den offentlige v1-kontrakt.
+Tekstposter kan have `debut: true` (litterær debut) og `first_print: true`
+(førstetryk). Begge felter er valgfrie og gælder kun den konkrete forekomst.
+Samme felter findes på `text` og de enkelte poster i `text.variants` i
+tekst-API'et. Fravær af en markering betyder, at den ikke er registreret.
+
 Tekstposter kan have det valgfrie felt `identifiers`, som også findes som
 `text.identifiers` i tekst-API'et. `wikidata` er en streng. `dgf-id` og `dv-id`
 er arrays med objekter, fx
@@ -30,6 +35,11 @@ og `appendix` er valgfrie strenge uden blanktegn og bevarer store og små
 bogstaver. Numrene identificerer fælles katalogtilknytninger og er hverken
 unikke tekst-id'er eller URL-aliaser. Manglende registrering giver ingen
 katalognøgle; tekst-API'et bruger et tomt objekt uden identifikatorer.
+
+`ccf-id` registrerer CCF særskilt fra DgF og DV i samme arrayformat og tillader
+desuden `part`, fx `{"value":"1","part":"II","variant":"Ab"}`. Del og
+recension har forskellige felter; et fælles nummer opretter ingen
+variantrelation og sammenlægger ingen tekstforekomster.
 
 Nye valgfrie felter kan tilføjes kompatibelt. Inkompatible ændringer kræver en
 ny major-version i URL'en.

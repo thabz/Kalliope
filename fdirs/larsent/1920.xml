@@ -79,6 +79,9 @@ det smuldrer der.
     <!-- Kilde: https://kalliope.org/da/text/larsent2002043001 -->
     <note editorial="true">Udtrykket »Heimdals Sønner« optræder også i den første strofe af <xref poem="eddadigte2026112001"/>.</note>
   </notes>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -417,6 +420,9 @@ Jorden i Brand, og der blev kun en stjerneløs Æter tilbage.
 <head>
   <title>Sønderjylland</title>
   <firstline>Bort fra Danmark flængtes</firstline>
+  <places>
+    <place ref="southern-jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -1074,6 +1080,9 @@ og gid din Lykke i Sommerland
   <dates>
     <event>1920-05-26</event>
   </dates>
+  <places>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

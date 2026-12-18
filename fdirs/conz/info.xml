@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="conz" country="de" lang="de" type="poet">
+  <!-- https://www.deutsche-biographie.de/sfz8703.html og https://de.wikisource.org/wiki/Karl_Philipp_Conz -->
+  <name>
+    <firstname>Karl Philipp</firstname>
+    <lastname>Conz</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1762-10-28</date>
+      <place>Lorch</place>
+    </born>
+    <dead>
+      <date>1827-06-20</date>
+      <place>Tübingen</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik,de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q75376</wikidata>
+    <wikipedia-en>Karl Philipp Conz</wikipedia-en>
+    <wikipedia-fr>Karl Philipp Conz</wikipedia-fr>
+    <wikipedia-de>Karl Philipp Conz</wikipedia-de>
+    <viaf>61555727</viaf>
+    <gnd>116668237</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-18">
+    <checked-source id="salmonsen2">Bind 5, registeret ved Conwentz og Conze, s. 201, har intet opslag om Conz.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26, registeret ved Conwentz, s. 217, har intet opslag om Conz.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen, https://runeberg.org/salmonsen/4/0313.html, går fra Convolvulus til Coo uden Conz.</checked-source>
+    <note>Den tyske digter og professor i Tübingen er undersøgt i de danske almenleksika. De danske og nordiske personalhistoriske opslagsværker er fravalgt på grund af deres geografiske afgrænsning.</note>
+  </biography-status>
+</person>

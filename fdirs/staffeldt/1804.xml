@@ -170,6 +170,9 @@ Natur i Lys og Dug stod nye
   </notes>
   <source pages="9-28"/>
   <keywords>romance</keywords>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
 </head>
 <body>
@@ -675,6 +678,9 @@ Moderen som freidigt smilte,
   <title>Et Aar i Padua</title>
   <firstline>Det var den hellige Antons Fest</firstline>
   <source pages="36-42"/>
+  <places>
+    <place ref="padua" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
 </head>
 <body>
@@ -5498,6 +5504,9 @@ Poesie er indskrænket Evighed, <i>Alt</i> i det <i>Eene,</i>
   <title>Paa Toppen af Mont-Cenis</title>
   <firstline>Hvilket Uveir! Storm og Torden döve</firstline>
   <source pages="286-288"/>
+  <places>
+    <place ref="frejus-rail-tunnel" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
   <!--  Dappet efter DSL. -->
 </head>
@@ -6292,6 +6301,9 @@ Gid da ved hver en lindret Plage
   <title>Ganimed</title>
   <firstline>Bortviger du, o söde Sövn</firstline>
   <source pages="325-343"/>
+  <places>
+    <place ref="lethe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

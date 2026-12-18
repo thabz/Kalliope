@@ -1,3 +1,4 @@
+import { renderToStaticMarkup } from 'react-dom/server';
 import React from 'react';
 import {
   kalliopeCrumbs,
@@ -50,6 +51,16 @@ describe('breadcrumb helpers', () => {
     const crumbs = workCrumbs('en', poet, work);
     expect(crumbs[crumbs.length - 1].url).toBe('/en/work/aarestrup/1838');
     expect(React.isValidElement(crumbs[crumbs.length - 1].title)).toBe(true);
+  });
+
+  it.each([
+    ['Aargang 1828', 'Aargang 1828'],
+    ['1828', '1828'],
+    ['Digte', 'Digte (1828)'],
+  ])('shows the year once in the work breadcrumb %s', (breadcrumbtitle, expected) => {
+    const crumbs = workCrumbs('da', poet, { ...work, breadcrumbtitle, year: '1828' });
+    const markup = renderToStaticMarkup(crumbs.at(-1).title);
+    expect(markup.replace(/<[^>]+>/g, '').trim()).toBe(expected);
   });
 
   it('does not link the poet crumb to the current works page', () => {

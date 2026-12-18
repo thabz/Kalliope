@@ -1050,6 +1050,9 @@ med vildsomme Viljer om Bord.
   <title>Øresund</title>
   <firstline>Hvor Strandens Linje buer</firstline>
   <source pages="64-65"/>
+  <places>
+    <place ref="oresund" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1230,6 +1233,9 @@ os give Magt paany!
     <event>1914-05-09</event>
   </dates>
   <source pages="77-94"/>
+  <places>
+    <place ref="heligoland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -1094,6 +1094,9 @@ Jeg faaer kun Brev, naar Brevet ret kan saare.
   <indextitle>Erindringen gjemmer saa mangt et Syn</indextitle>
   <firstline>Erindringen gjemmer saa mangt et Syn</firstline>
   <source pages="411-412"><i>H.C. Andersens Samlede Skrifter</i>, bind XII (1879).</source>
+  <places>
+    <place ref="funen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2075,6 +2078,9 @@ Og sige Tak!
   <title>Med et Landskab fra Italien</title>
   <firstline>Italien, blomstrende Mandelstav!</firstline>
   <source pages="427"><i>H.C. Andersens Samlede Skrifter</i>, bind XII (1879).</source>
+  <places>
+    <place ref="italy" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2204,6 +2210,9 @@ Et lille Lys er jo ogsaa Noget.
   <title>Med et Par Kopper, hvorpaa et Billed af Roeskilde</title>
   <firstline>Tag Koppen med Roeskilde-Byen</firstline>
   <source pages="428"><i>H.C. Andersens Samlede Skrifter</i>, bind XII (1879).</source>
+  <places>
+    <place ref="roskilde" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2394,6 +2403,9 @@ Og bliver - hvor Aarstal er omme.
   <title>Med et Billede af Rosenborg Have</title>
   <firstline>Der sidder en Amme ved Rosenborg Slot</firstline>
   <source pages="430"><i>H.C. Andersens Samlede Skrifter</i>, bind XII (1879).</source>
+  <places>
+    <place ref="rosenborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3248,7 +3260,7 @@ Om det og om Eder vi synger i Sky.
   <indextitle>Til Jonas Collin</indextitle>
   <firstline>Vi er som to Strømme af modsat Løb</firstline>
   <notes>
-    <note editorial="true">Zoologen <i>Jonas Collin</i> (1840-1905), søn af <i>Edvard Collin</i> og sønnesøn af HCAs velgører, embedsmanden <i>Jonas Collin</i>. Zoologen Jonas Collin er i øvrigt fader til forfatterinden <a poet="nalbandian">Inga Nalbandiàn</a>.</note>
+    <note editorial="true">Zoologen <i>Jonas Collin</i> (1840-1905), søn af <i><a poet="collin">Edvard Collin</a></i> og sønnesøn af HCAs velgører, embedsmanden <i>Jonas Collin</i>. Zoologen Jonas Collin er i øvrigt fader til forfatterinden <a poet="nalbandian">Inga Nalbandiàn</a>.</note>
   </notes>
   <source pages="441"><i>H.C. Andersens Samlede Skrifter</i>, bind XII (1879).</source>
   <quality>korrektur1,kilde,side</quality>

@@ -12,9 +12,11 @@
   <title>An Hellas</title>
   <subtitle>Im Frühling des 1821sten Jahres.</subtitle>
   <firstline>In dem Osten fängt es an zu tagen</firstline>
-  <dates><written>1821</written></dates>
   <source pages="1-4"/>
   <keywords>ode</keywords>
+  <places>
+    <place ref="sparta" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -126,7 +128,6 @@ Leucht’ das Kreuz auf Völker, welche frey!
   <title>Zuruf an die Hellenen</title>
   <subtitle>Im Sommer 1822.</subtitle>
   <firstline>Hellenen! kämpft den Kampf des Todes!</firstline>
-  <dates><written>1822</written></dates>
   <source pages="7-8"/>
   <keywords>ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -194,6 +195,9 @@ Der Allgewalt’ge lebet noch.
   <firstline>Dich grüßt zum drittenmal der Frühling wieder</firstline>
   <source pages="12-13"/>
   <keywords>ode</keywords>
+  <places>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -262,6 +266,9 @@ Das Große wird auf Erden nur durch Kampf.
   <firstline>Es traf der Blitz auf Ipsara gerichtet</firstline>
   <source pages="18-20"/>
   <keywords>ode</keywords>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

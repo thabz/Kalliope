@@ -127,6 +127,28 @@ describe('structured bibliographic sources', () => {
     sourceNode: parse(xml), inheritedSource, poets,
   });
 
+  it('pairs issue numbers with publication dates without changing the annual source', () => {
+    const annual = reference('<source><title>Posten</title><year>1827</year></source>');
+    const head = parse(`<head><dates>
+      <published>1827-09-03</published><event>1827-08-31</event><published>1827-09-07</published>
+    </dates><source issue="71 72" pages="281-288"/></head>`);
+    const sourceNode = head.getElementsByTagName('source')[0];
+    const resolve = () => resolveSourceReference({ sourceNode, inheritedSource: annual });
+    const result = resolve();
+    expect(result.source).toBe('<i>Posten</i>, 1827, nr. 71 (3. september), nr. 72 (7. september).');
+    expect(formatSourceBibliography(result.bibliography)).toBe(result.source);
+    expect(annual.bibliography).not.toHaveProperty('issues');
+    sourceNode.setAttribute('issue', '71');
+    expect(resolve).toThrow('én <published> pr. nummer');
+  });
+
+  it('includes the year of an issue if the source has no year', () => {
+    const head = parse(`<head><dates><published>1828-01-21</published></dates>
+      <source issue="6"><title>Posten</title></source></head>`);
+    const sourceNode = head.getElementsByTagName('source')[0];
+    expect(resolveSourceReference({ sourceNode }).source).toBe('<i>Posten</i>, nr. 6 (21. januar 1828).');
+  });
+
   it('formats the issue example centrally and preserves bibliographic names in person links', () => {
     const xml = `<source>
       <author id="heiberg">Peter Andreas Heiberg</author><title>Udvalgte Skrifter</title>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="dupont" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Pierre</firstname>
+    <lastname>Dupont</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q2735843 -->
+  <period>
+    <born>
+      <date>1821-04-23</date>
+      <place>Lyon</place>
+    </born>
+    <dead>
+      <date>1870-07-24</date>
+      <place>Lyon</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q2735843</wikidata>
+    <wikipedia-en>Pierre Dupont</wikipedia-en>
+    <wikipedia-fr>Pierre Dupont (chansonnier)</wikipedia-fr>
+    <wikipedia-de>Pierre Dupont (Schriftsteller)</wikipedia-de>
+    <viaf>107534270</viaf>
+    <gnd>11907902X</gnd>
+    <lex-dk>Pierre_Dupont</lex-dk>
+  </identifiers>
+</person>

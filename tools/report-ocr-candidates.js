@@ -181,6 +181,7 @@ const wordHasAaRingMix = word => /(?:[aA][åÅ]|[åÅ][aAåÅ])/.test(word);
 const wordHasAaCircumflexMix = word => /(?:[aA][âÂ]|[âÂ][aA]|aa[âÂ])/u.test(word);
 
 const wordHasInternalUppercaseCircumflex = word =>
+  /\p{Ll}/u.test(word) === true &&
   new RegExp(`[${wordChars}][ÂÊÎÔÛ][${wordChars}]`, 'u').test(word);
 
 const wordHasInternalUppercase = word =>

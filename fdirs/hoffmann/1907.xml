@@ -190,6 +190,9 @@ dybt i mig alting og alle!
   <title>Blaanende Danmark</title>
   <firstline>Jeg sejled igennem det blaanende Danmark</firstline>
   <source pages="12-13"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

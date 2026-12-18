@@ -22,6 +22,15 @@ describe('kalliopework RELAX NG schema', () => {
 
   const sourceWork = source => `<kalliopework id="1900" author="digter"><workhead><title>Digte</title><year>1900</year>${source}</workhead></kalliopework>`;
 
+  it('accepts only explicit true publication flags on text occurrences', () => {
+    const work = poetryWork('Første linje');
+    const flagged = attributes => work.replace('<text ', `<text ${attributes} `);
+    expect(() => validate(flagged('debut="true" first-print="true"'))).not.toThrow();
+    expect(() => validate(flagged('debut="false"'))).toThrow();
+    expect(() => validate(flagged('first-print="1"'))).toThrow();
+    expect(() => validate(work.replace('<workhead>', '<workhead debut="true">'))).toThrow();
+  });
+
   it('validates all tracked works', () => {
     const files = trackedWorkFilenames();
     expect(files.length).toBeGreaterThan(0);
@@ -77,7 +86,8 @@ describe('kalliopework RELAX NG schema', () => {
     const xml = poetryWork('Vers').replace('<head>', '<head><identifiers>' +
       '<dgf-id variant="B" witness="b">5</dgf-id>' +
       '<dv-id>59</dv-id><dgf-id appendix="c">149</dgf-id>' +
-      '<dgf-id witness="b">8</dgf-id><wikidata>Q123</wikidata></identifiers>');
+      '<dgf-id witness="b">8</dgf-id><ccf-id part="II" variant="Ab">1</ccf-id>' +
+      '<wikidata>Q123</wikidata></identifiers>');
     expect(() => validate(xml)).not.toThrow();
   });
 
@@ -85,7 +95,8 @@ describe('kalliopework RELAX NG schema', () => {
     '<dgf-id>0</dgf-id>', '<dgf-id>01</dgf-id>', '<dv-id>-1</dv-id>',
     '<dv-id>1.5</dv-id>', '<dgf-id>DgF 5</dgf-id>', '<dgf-id> 5</dgf-id>',
     '<dgf-id/>', '<dgf-id variant="">5</dgf-id>', '<dgf-id appendix=" ">5</dgf-id>',
-    '<dgf-id bogus="B">5</dgf-id>', '<isbn>1</isbn>',
+    '<dgf-id bogus="B">5</dgf-id>', '<ccf-id>0</ccf-id>',
+    '<ccf-id part=" " variant="Ab">1</ccf-id>', '<dgf-id part="II">1</dgf-id>', '<isbn>1</isbn>',
   ])('rejects malformed text identifiers: %s', identifier => {
     expect(() => validate(poetryWork('Vers').replace('<head>', `<head><identifiers>${identifier}</identifiers>`))).toThrow();
   });

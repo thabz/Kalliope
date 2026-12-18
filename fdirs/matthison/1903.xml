@@ -593,6 +593,9 @@ O, betydningsfulde Hjerte!
   <title>Der lyser Sol -</title>
   <firstline>Der lyser Sol fra Østen</firstline>
   <source pages="23"/>
+  <places>
+    <place ref="tivoli" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -699,6 +702,9 @@ lader Jordens Taaber larme.
   <source pages="26"/>
   <keywords>balladestrofe</keywords>
   <!-- TODO: Tilføj Drachmanns oversættelse af Don Juan. -->
+  <places>
+    <place ref="greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

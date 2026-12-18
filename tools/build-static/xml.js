@@ -134,7 +134,7 @@ const safeGetInnerXML = element => {
 };
 
 const identifierAllowlist = Object.freeze({
-  text: ['wikidata', 'dgf-id', 'dv-id'],
+  text: ['wikidata', 'dgf-id', 'dv-id', 'ccf-id'],
   workhead: ['wikidata', 'dbc-work', 'openlibrary-work', 'dansklitteraturshistorie-lex-dk', 'runeberg-book'],
   source: ['wikidata', 'kb-alma', 'dbc-pid', 'openlibrary-edition'],
   picture: ['wikidata', 'smk', 'kid'],
@@ -173,7 +173,7 @@ const getIdentifiers = (element, allowedIds = ['wikidata']) => {
       );
     }
     const value = child.textContent.trim();
-    if (child.tagName === 'dgf-id' || child.tagName === 'dv-id') {
+    if (['dgf-id', 'dv-id', 'ccf-id'].includes(child.tagName) === true) {
       if (
         value !== child.textContent ||
         /^[1-9][0-9]*$/.test(value) !== true ||
@@ -184,7 +184,9 @@ const getIdentifiers = (element, allowedIds = ['wikidata']) => {
       const entry = { value };
       for (const attribute of Array.from(child.attributes)) {
         if (
-          ['variant', 'witness', 'appendix'].includes(attribute.name) !== true ||
+          (child.tagName === 'ccf-id'
+            ? ['variant', 'witness', 'appendix', 'part']
+            : ['variant', 'witness', 'appendix']).includes(attribute.name) !== true ||
           attribute.value.length === 0 ||
           /\s/u.test(attribute.value) === true
         ) {
