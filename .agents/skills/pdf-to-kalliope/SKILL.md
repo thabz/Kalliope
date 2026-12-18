@@ -1347,6 +1347,32 @@ format.
 
 A motto is normally a quotation, not a subtitle.
 
+### Mandatory visual review of every `<nonum>` line
+
+Before final proofreading, list every occurrence in the finished XML, for
+example with `rg -n '<nonum\b' WORK.xml`. Check each line and its neighbours
+against the page image, including lines immediately after a `<pb>`. Also look
+for headings and signatures still counted as verse. Record the checks in the
+page inventory's typography disposition, including spacing decisions.
+
+Check alignment, weight, letterspacing and vertical space independently.
+Keep `<nonum>` outermost, alignment inside it and emphasis on the printed words.
+For a bold, letterspaced heading separated from the surrounding verse, use:
+
+```xml
+Sidste vers før overskriften.
+
+<pb n="62" facs="069.jpg"/><nonum><center><b><w>Recitativ.</w></b></center></nonum>
+
+Første vers efter overskriften.
+```
+
+Check both sides of each block. Keep adjacent headings together when the
+print does. Avoid extra blank lines at the edges of `<poetry>` and keep the
+page marker attached to the first content on the page. Do not infer styling
+from a repeated label alone. Recheck verse numbering, stanza boundaries and
+page transitions after editing.
+
 For centered non-verse lines in poems, use `<nonum><center>…</center></nonum>`.
 Compare each line with the facsimile. Inside `<center>`, use `<b>` for bold
 type, `<small>` for smaller type, `<w>` for letterspacing and `<i>` for italics.
@@ -1911,6 +1937,9 @@ For a complete import, all applicable items below must be true:
       is represented in XML; boundaries concealed by a page break were assessed
       as specified in section 9. Editorial spacing before signatures and source
       credits follows section 12.
+- [ ] Every `<nonum>` line and its surroundings were checked against the
+      facsimile for alignment, bold type, letterspacing and blank lines on
+      both sides. The page inventory records the result (section 12).
 - [ ] Every verse line's horizontal position was visually checked; indented
       lines were not converted to stanza breaks or flattened by OCR.
 - [ ] Every relevant page was visually checked for italic, letterspaced and
