@@ -1,5 +1,7 @@
 # Ude og Hjemme, tredje årgang: litterær import
 
+> **Tilføjelse 18. december 2026.** Første import er siden suppleret med John Paulsens »Henrik Ibsen i sit Hjem« (nr. 124), Sophus Schandorphs »Luis de Camões« (nr. 141) og Viktor Rydbergs »Om anden Del af Goethes Faust« i Otto Borchsenius’ oversættelse (nr. 153–155). Nedenstående status og korrekturoplysninger gælder den oprindelige import.
+
 Opgave: #2513. Kildegennemgang afsluttet 5. december 2026.
 
 Selvstændige digte og noveller fra de bevarede sider er

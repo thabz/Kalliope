@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lichtwer" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Magnus Gottfried</firstname>
+    <lastname>Lichtwer</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1719-01-30</date>
+      <place>Wurzen</place>
+    </born>
+    <dead>
+      <date>1783-07-07</date>
+      <place>Halberstadt</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q177427</wikidata>
+    <wikipedia-de>Magnus Gottfried Lichtwer</wikipedia-de>
+    <gnd>118779893</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-14">
+    <checked-source id="salmonsen2">Intet opslag om Magnus Gottfried Lichtwer i det alfabetiske register hos Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen identificeret artikel om digteren i supplementets register.</checked-source>
+    <note>Den tyske forfatter er søgt under efternavnet i Salmonsen.</note>
+  </biography-status>
+</person>

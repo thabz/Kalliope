@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 
 import fs from 'fs';
+import path from 'node:path';
+import { reportName, verifySelection } from '../../../../tools/ocr-selection.js';
 import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { readJsonLines, sha256 } from './audit-utils.js';
@@ -388,11 +390,13 @@ const verifyCheckpoint = ({ root, checkpoint, state = null }) => {
 };
 
 const main = () => {
-  const [command, checkpointFile, findingsFile, inventoryFile, reviewFile, workFile, analysisFile] = process.argv.slice(2);
+  const [command, checkpointFile, findingsFile, inventoryFile, reviewFile, workFile, analysisFile, pdf, scratch] = process.argv.slice(2);
   const root = process.cwd();
   try {
     if (command === 'create') {
-      if (!checkpointFile || !findingsFile || !inventoryFile || !reviewFile || !workFile || !analysisFile) throw new Error('Brug: review-checkpoint.js create CHECKPOINT.json FINDINGS.jsonl INVENTORY.jsonl REVIEW.json WORK.xml ANALYSIS.json');
+      if (!checkpointFile || !findingsFile || !inventoryFile || !reviewFile || !workFile || !analysisFile) throw new Error('Brug: review-checkpoint.js create CHECKPOINT.json FINDINGS.jsonl INVENTORY.jsonl REVIEW.json WORK.xml ANALYSIS.json SOURCE.pdf OCR-SCRATCH');
+      if (pdf == null || scratch == null) throw new Error('Angiv SOURCE.pdf og OCR-SCRATCH efter ANALYSIS.json.');
+      verifySelection(pdf, scratch);
       const review = JSON.parse(fs.readFileSync(reviewFile, 'utf8'));
       const checkpoint = createCheckpoint({
         root,
@@ -411,6 +415,7 @@ const main = () => {
           review: reviewFile,
           work: workFile,
           analysis: analysisFile,
+          ocr: path.resolve(scratch, reportName),
         },
       });
       fs.writeFileSync(checkpointFile, `${JSON.stringify(checkpoint, null, 2)}\n`);
