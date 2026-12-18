@@ -1542,6 +1542,9 @@ Vær bly og beskeden som Martsviol!
   <title>Til Frederikke Bøttger</title>
   <subtitle>(Den 9de Juni 1821.)</subtitle>
   <firstline>Du eiegode Moder!</firstline>
+  <dates>
+    <event>1821-06-09</event>
+  </dates>
   <source pages="49-52"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2112,6 +2115,9 @@ Himlens evigunge Brud.
   <subtitle>1823.</subtitle>
   <firstline>Robinson paa fjerne Ø</firstline>
   <source pages="67-69"/>
+  <places>
+    <place ref="england" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2545,6 +2551,9 @@ Veilede i det Dunkle!
   <title>Til A. W. Brorson</title>
   <subtitle>(d. 10de Nov. 1823).</subtitle>
   <firstline>Af Himlen ingen Børn Du fik</firstline>
+  <dates>
+    <event>1823-11-10</event>
+  </dates>
   <source pages="80-82"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2678,6 +2687,9 @@ Mens Aar oprinde og forgaae!
   <title>Bryllupssang</title>
   <subtitle>(d. 17de Decbr. 1823).</subtitle>
   <firstline>Gyldne Blomst fra Edens Have</firstline>
+  <dates>
+    <event>1823-12-17</event>
+  </dates>
   <source pages="84-85"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2761,6 +2773,9 @@ Tømme vi Bægret med jublende Røst.
 <head>
   <title>Den 28de Januar 1824</title>
   <firstline>I Danmark jeg fødtes, og der vil jeg døe</firstline>
+  <dates>
+    <event>1824-01-28</event>
+  </dates>
   <source pages="87-88"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2965,7 +2980,7 @@ Trøste Muserne vor Aand.
   <toctitle>Studenterforeningens Stiftelsesdag</toctitle>
   <firstline>Paa Jorden hersk! saa Himlen bød</firstline>
   <dates>
-    <event>1824-07-24</event>
+    <event>1824-07-16</event>
   </dates>
   <source pages="93-94"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3367,6 +3382,9 @@ For mange, vi end skulle nyde.
   <subtitle>(1824)</subtitle>
   <firstline>Farvel, Du skjønne, dyrebare Strand!</firstline>
   <source pages="105-106"/>
+  <places>
+    <place ref="zealand" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3426,6 +3444,9 @@ Skal evig kjær Du for mit Hjerte være.
     <event>1824-07-18</event>
   </dates>
   <source pages="107"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4723,6 +4744,9 @@ Paa Glædens Roser trine!
   <subtitle>(1829)</subtitle>
   <firstline>Mainymphens milde Aande</firstline>
   <source pages="168-170"/>
+  <places>
+    <place ref="horsens" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5003,7 +5027,7 @@ Og evig er dens Glands.
   <indextitle>Niels Juel v. Reedtz</indextitle>
   <firstline>Ak! i Borgens lyse, gjestfrie Stue</firstline>
   <dates>
-    <begivenhed>1830-03-03</begivenhed>
+    <event>1830-03-03</event>
   </dates>
   <source pages="177-180"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -5736,7 +5760,7 @@ Der din Sorg til Fryd omvendes skal.
 <text id="zahle20190524102">
 <head>
   <title>Ved H. M. Kongens Nærværelse i Horsens</title>
-  <subtitle>den 24de Juni 1884.</subtitle>
+  <subtitle>den 24de Juni 1834.</subtitle>
   <toctitle>Ved H. M. Kongens Nærværelse i Horsens 1834</toctitle>
   <firstline>Halvhundred Aar ved Danmarks Ror</firstline>
   <dates>
@@ -5744,6 +5768,9 @@ Der din Sorg til Fryd omvendes skal.
   </dates>
   <source pages="201-202"/>
   <keywords>frederik6</keywords>
+  <places>
+    <place ref="horsens" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5792,7 +5819,13 @@ At hilse Dig med Jubellyd!
   <subtitle>den 6te October 1834.</subtitle>
   <toctitle>Sange ved Festen i Roeskilde den 6te October 1834</toctitle>
   <firstline>Saa melder Danmarks Saga</firstline>
+  <dates>
+    <event>1834-10-06</event>
+  </dates>
   <source pages="202-206"/>
+  <places>
+    <place ref="roskilde" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6179,6 +6212,9 @@ Gud vil Lønnens Krands Dig binde.
     <line>(Efter Tvillingbørnenes Død)</line>
   </subtitle>
   <firstline>Det gamle Aar er svundet</firstline>
+  <dates>
+    <event>1836-01-01</event>
+  </dates>
   <source pages="213-214"/>
   <keywords>balladestrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -6288,6 +6324,9 @@ Dig bringe herlig Løn!
   </subtitle>
   <toctitle>Sang ved Provindsialstænderforsamlingen i Roeskilde den 28de Mai 1836</toctitle>
   <firstline>Saa venlig smiler den friske Mai</firstline>
+  <dates>
+    <event>1836-05-28</event>
+  </dates>
   <source pages="216-218"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

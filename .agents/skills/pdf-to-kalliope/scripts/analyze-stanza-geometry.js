@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'fs';
+import { compareReadingOrder, sameFragment, sourceIdentity } from './poetry-fragments.js';
 import { fileURLToPath } from 'url';
 
 const defaultThresholds = {
@@ -76,6 +77,7 @@ const normalizeLine = (line, index) => {
   const text = String(line.text ?? '').trim();
   if (text === '') return null;
   return {
+    ...line,
     inputIndex: index,
     page: finiteNumber(line.page ?? 1, 'page'),
     left: finiteNumber(line.left, 'left'),
@@ -198,6 +200,7 @@ const parseTesseractTsv = tsv => {
         : null;
     const firstWord = words[0];
     return {
+      original_words: words.map(word => ({ ...word })),
       page: group.page,
       left,
       top,
@@ -259,15 +262,17 @@ const analyzeStanzaGeometry = input => {
   const lines = input.lines
     .map(normalizeLine)
     .filter(Boolean)
-    .sort(
-      (left, right) =>
-        left.page - right.page || left.top - right.top || left.left - right.left
-    )
-    .map((line, index) => ({ ...line, verseLine: index + 1 }));
+    .sort(compareReadingOrder)
+    .map((line, index) => ({ ...line, verseLine: sourceIdentity(line, index + 1) }));
+  const identities = lines.map(line => line.verseLine);
+  if (identities.some(id => !Number.isInteger(id) || id < 1) || new Set(identities).size !== identities.length) {
+    throw new TypeError('source_verse_line identities must be unique positive integers.');
+  }
+  const completeIdentitySequence = identities.every((id, index) => id === index + 1);
   const comparesWithXml = input.observed_boundaries != null;
   const observedBoundaries = new Set(input.observed_boundaries ?? []);
   [...observedBoundaries].forEach(boundary => {
-    if (!Number.isInteger(boundary) || boundary < 1 || boundary >= lines.length) {
+    if (!Number.isInteger(boundary) || boundary < 1 || !lines.some(line => line.verseLine === boundary) || !lines.some(line => line.verseLine > boundary)) {
       throw new RangeError(
         'Alle observed_boundaries skal være gyldige verslinjenumre før sidste linje.'
       );
@@ -280,8 +285,9 @@ const analyzeStanzaGeometry = input => {
   );
   const globalDeltas = [...pageLineGroups.values()].flatMap(pageLines =>
     pageLines.slice(0, -1)
-      .map((line, index) =>
-        (pageLines[index + 1].top - line.top) / line.physicalLineSpan
+      .map((line, index) => sameFragment(line, pageLines[index + 1]) &&
+        pageLines[index + 1].verseLine === line.verseLine + 1
+        ? (pageLines[index + 1].top - line.top) / line.physicalLineSpan : null
       )
       .filter(delta => delta > 0)
   );
@@ -303,7 +309,8 @@ const analyzeStanzaGeometry = input => {
       after: line,
       before: levelledLines[index + 1],
       delta: levelledLines[index + 1].levelledY - line.levelledY,
-    })).filter(gap => gap.delta > 0);
+    })).filter(gap => sameFragment(gap.after, gap.before) &&
+      gap.before.verseLine === gap.after.verseLine + 1 && gap.delta > 0);
     const pagePitch = median(rawGaps.map(gap =>
       gap.delta / gap.after.physicalLineSpan
     ));
@@ -348,7 +355,19 @@ const analyzeStanzaGeometry = input => {
   const suggestedBoundaries = allGaps
     .filter(gap => gap.classification === 'boundary')
     .map(gap => gap.after_verse_line);
-  const candidates = [];
+  const unresolvedSeams = lines.slice(0, -1).flatMap((line, index) => {
+    const next = lines[index + 1];
+    return !sameFragment(line, next) || next.verseLine !== line.verseLine + 1 ? [{
+      type: 'unresolved_physical_seam', after_verse_line: line.verseLine,
+      before_verse_line: next.verseLine, from_fragment: line.fragment_id ?? null,
+      to_fragment: next.fragment_id ?? null, observed_boundary: observedBoundaries.has(line.verseLine),
+      reason: 'Different physical fragments/pages or missing source identity; no vertical gap measurement.',
+    }] : [];
+  });
+  const unresolvedAssignments = lines.filter(line => line.fragment_assignment != null &&
+    line.fragment_assignment !== 'assigned').map(line => ({ type: 'unresolved_fragment_assignment',
+      verse_line: line.verseLine, assignment: line.fragment_assignment }));
+  const candidates = [...unresolvedSeams, ...unresolvedAssignments];
   allGaps.forEach(gap => {
     const observed = observedBoundaries.has(gap.after_verse_line);
     if (gap.classification === 'boundary' && !comparesWithXml) {
@@ -411,8 +430,10 @@ const analyzeStanzaGeometry = input => {
       aligned_max_ratio: thresholds.alignedMaxRatio,
       boundary_min_ratio: thresholds.boundaryMinRatio,
     },
+    unresolved_seams: unresolvedSeams,
     suggested_boundaries: suggestedBoundaries,
-    suggested_stanza_lengths: stanzaLengths(lines.length, suggestedBoundaries),
+    suggested_stanza_lengths: completeIdentitySequence ? stanzaLengths(lines.length, suggestedBoundaries) : null,
+    source_identity_complete: completeIdentitySequence,
     pages,
     candidates,
   };

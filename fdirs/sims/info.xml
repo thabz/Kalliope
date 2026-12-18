@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sims" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>George Robert</firstname>
+    <lastname>Sims</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1847-09-02</date>
+      <place>Kennington, London</place>
+    </born>
+    <dead>
+      <date>1922-09-04</date>
+      <place>London</place>
+    </dead>
+  </period>
+  <literary-periods>gb-victoriansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q531150</wikidata>
+    <wikipedia-en>George Robert Sims</wikipedia-en>
+    <wikipedia-fr>George Robert Sims</wikipedia-fr>
+    <wikipedia-de>George Robert Sims</wikipedia-de>
+    <viaf>3811161</viaf>
+    <gnd>1049972074</gnd>
+    <danskforfatterleksikon-dk>u2759</danskforfatterleksikon-dk>
+    <gutenberg-org>7938</gutenberg-org>
+  </identifiers>
+  <!-- Første biografisøgning 2026-12-03. -->
+  <biography-status status="not-found" checked-on="2026-12-16">
+    <checked-source id="salmonsen2">Navneregisteret for bind XXI har en post om James Marion Sims, men ingen om George Robert Sims.</checked-source>
+    <checked-source id="salmonsen-supplement">Navneregisteret søgt efter Sims.</checked-source>
+    <checked-source id="salmonsen4">Sp. 4075–4077 har gynækologen James Marion Sims efterfulgt af simshøvl. https://runeberg.org/salmonsen/4/1507.html</checked-source>
+    <note>Den engelske digter er dokumenteret i University of Exeters Lucerna-register. De danske biografiske opslagsværker er afgrænset til danske og dansk tilknyttede personer.</note>
+  </biography-status>
+</person>

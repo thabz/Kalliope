@@ -62,6 +62,20 @@ describe('text page breadcrumbs', () => {
 
   beforeEach(() => jest.clearAllMocks());
 
+  it('labels only the original printing in the source or other editions', () => {
+    const flags = { debut: true, first_print: true };
+    const render = changes => renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <TextPage {...textData} text={{ ...textData.text, ...changes }} lang="da" />
+      </LangContext.Provider>
+    ).replace(/<[^>]+>/g, '');
+    expect(render(flags)).toContain('KildeLitterær debut · Førstetryk');
+    const reprint = render({ variants: [{ id: 'orig', citation: 'Avisen.', ...flags }] });
+    expect(reprint).toContain('Andre udgaverAvisen.Litterær debut · Førstetryk');
+    expect(reprint).not.toContain('KildeLitterær debut');
+    expect(render({})).not.toContain('Førstetryk');
+  });
+
   it('uses the Chinese block language within a Danish text', () => {
     const data = JSON.parse(JSON.stringify(textData));
     data.text.content_lang = 'da';

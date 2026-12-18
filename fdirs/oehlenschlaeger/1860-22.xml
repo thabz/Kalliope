@@ -322,6 +322,10 @@ Og alle Danskes Glæde.
     <event>1834-03-15</event>
   </dates>
   <source pages="8-9"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -441,7 +445,7 @@ Er, min Sang! din bedste Seier.
   <toctitle>Fuglekonge-Skaal. Juli 1834</toctitle>
   <firstline>I Vinen er en sielden Kraft</firstline>
   <dates>
-    <event>1834-07-11</event>
+    <event>1834-07-31</event>
   </dates>
   <source pages="11-13"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -6834,6 +6838,9 @@ Over Kredsen Kraft og Aand.
   </dates>
   <source pages="179-184"/>
   <keywords>frederik1,christian3,luther,frederik6,kingo</keywords>
+  <places>
+    <place ref="worms" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7715,6 +7722,9 @@ Skummet synker dog tilbage - synlig atter Klippen staaer.
   <linktitle>Den underlige Nattergal</linktitle>
   <firstline>Besynderlige Fugl! hvad kan det være?</firstline>
   <source pages="202-204"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8649,6 +8659,9 @@ Skal sig med Fremtid blande.
   <toctitle>Til Jagtherren paa Frederiksborg Slot. Jan. 1839</toctitle>
   <firstline>Bag mægtige Skove der stander en Borg</firstline>
   <source pages="226-227"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -8901,6 +8914,9 @@ I hellig Tro, i Poesie og Kunst.
   </subtitle>
   <toctitle>Schillers Minde. Mai 1839</toctitle>
   <firstline>Samme Haand, som af den hvide Blok</firstline>
+  <dates>
+    <performed>1839-05-08</performed>
+  </dates>
   <pictures>
     <picture artwork="thorvaldsen/1836-schiller"/>
   </pictures>
@@ -10015,6 +10031,10 @@ Saalidt, som din Daad, kan vor Kiærlighed døe.
   <firstline>Du, som bevæged dig kiæk og stærk i homeriske Velklang</firstline>
   <source pages="262-263"/>
   <keywords>wilster,heksameter</keywords>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

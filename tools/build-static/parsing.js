@@ -358,14 +358,35 @@ const get_pictures = (head, srcPrefix, xmlFilename, collected) => {
   );
 };
 
+export const extractPublicationFlags = element => {
+  for (const name of ['debut', 'first-print']) {
+    if (element.hasAttribute(name) && element.getAttribute(name) !== 'true') {
+      throw new Error(`Tekst ${element.getAttribute('id')}: ${name} skal være "true" eller udelades.`);
+    }
+  }
+  return {
+    ...(element.hasAttribute('debut') ? { debut: true } : {}),
+    ...(element.hasAttribute('first-print') ? { firstPrint: true } : {}),
+  };
+};
+
+export const publicationFlagsForApi = meta => ({
+  ...(meta.debut === true ? { debut: true } : {}),
+  ...(meta.firstPrint === true ? { first_print: true } : {}),
+});
+
 const extractDates = head => {
-  const dates = getElementByTagName(head, 'dates');
+  const dates = getChildByTagName(head, 'dates');
   const result = {};
   if (dates != null) {
-    result.published = safeGetText(dates, 'published');
-    result.event = safeGetText(dates, 'event');
-    result.performed = safeGetText(dates, 'performed');
-    result.written = safeGetText(dates, 'written');
+    for (const type of ['published', 'event', 'performed', 'written']) {
+      const values = [...new Set(getChildrenByTagName(dates, type).map(node => node.textContent.trim()))];
+      result[type] = values[0] ?? null;
+      if (values.length > 1) {
+        result.additional ??= [];
+        result.additional.push(...values.slice(1).map(date => ({ type, date })));
+      }
+    }
   }
   return result;
 };

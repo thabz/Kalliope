@@ -141,7 +141,7 @@ const ResponsivePicture = ({
   onClick,
 }) => {
   const sources = CommonData.availableImageFormats.map(ext => {
-    const srcSet = CommonData.availableImageWidths.map(width => {
+    const srcSet = ImagePaths.imageWidthsForSrc(src).map(width => {
       const filename = ImagePaths.thumbnailSrc(src, width, ext);
       return `${filename} ${width}w`;
     }).join(', ');

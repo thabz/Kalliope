@@ -1283,7 +1283,7 @@ og op til din trones tinde!
   <subtitle>Den 8de September 1865</subtitle>
   <firstline>Herren, han har besøgt sit folk</firstline>
   <dates>
-    <event>1865-11-08</event>
+    <event>1865-09-08</event>
   </dates>
   <source pages="295-297"/>
   <keywords>grundtvig</keywords>
@@ -1878,6 +1878,9 @@ så gid den må huse det jævne ord,
   </subtitle>
   <firstline>Var selv dig for hård den hårde skole?</firstline>
   <source pages="324-325"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2146,6 +2149,9 @@ læg os ordet, som er dåd!
   <subtitle>Sat i musik af P. Heise</subtitle>
   <firstline>Norges fjælde!</firstline>
   <source pages="335-336"/>
+  <places>
+    <place ref="ringerike" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

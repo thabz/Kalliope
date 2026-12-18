@@ -153,6 +153,10 @@ men den kan rumme Mange!
   <subtitle>(1860.)</subtitle>
   <firstline>En Skaal for det blinkende Søernes Baand</firstline>
   <source pages="5-6"/>
+  <places>
+    <place ref="sweden" relation="subject"/>
+    <place ref="norway" relation="subject"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -468,6 +472,9 @@ nej, vort Løsen er: Meer Smør i Grøden!
   <subtitle>(Foraaret 1857.)</subtitle>
   <firstline>O Danmark, i din Kappe blaa</firstline>
   <source pages="13-14"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3304,6 +3311,9 @@ Saa heller Røver paa Fjeldet!
   <subtitle>(Ved Skandinavernes Julefest 1861.)</subtitle>
   <firstline>Den glade Tid kan Ingen af os glemme</firstline>
   <source pages="93-94"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3524,6 +3534,9 @@ men klog af Skade, han betaler.
   <title>Telegrafen over St. Gotthard</title>
   <firstline>Over Alperne</firstline>
   <source pages="99-103"/>
+  <places>
+    <place ref="gotthard-pass" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4311,6 +4324,9 @@ vi Stjernens Fred kan eje!
   <title>Ved en Skolehøjtid</title>
   <subtitle>(Den 10 Septbr. 1864.)</subtitle>
   <firstline>Om rusted' vi vil være</firstline>
+  <dates>
+    <event>1864-09-10</event>
+  </dates>
   <source pages="122-124"/>
   <places>
     <place ref="mount-sinai" relation="mentioned"/>
@@ -4427,6 +4443,10 @@ saa atter det løves om Lande.
   <subtitle>(4 Okt. 1836.- 26 Jan. 1861.)</subtitle>
   <indextitle>Carl Johannes Nissen</indextitle>
   <firstline>Tungt at staa ved Livets Skjel</firstline>
+  <dates>
+    <event>1836-10-04</event>
+    <event>1861-01-26</event>
+  </dates>
   <source pages="125-126"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4482,6 +4502,10 @@ Da voxer Tak af Klage.
   <subtitle>(7 Marts 1845. - 27 August 1864.)</subtitle>
   <indextitle>Marie Brøndsted</indextitle>
   <firstline>Hvor dejligt, naar det bliver lyst!</firstline>
+  <dates>
+    <event>1845-03-07</event>
+    <event>1864-08-27</event>
+  </dates>
   <source pages="126-127"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -5381,6 +5405,9 @@ Taarer af Fryd eller Kummer.
     <event>1861-06-05</event>
   </dates>
   <source pages="151"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5411,6 +5438,9 @@ men Enighed! det Skjold vi trænge til.
   <title>Kongens Skaal</title>
   <subtitle>(Ved Festen til Minde om Stormen paa Kjøbenhavn 10 Febr. 1859.)</subtitle>
   <firstline>Det isned om Danmark, men Gud var os god</firstline>
+  <dates>
+    <event>1859-02-10</event>
+  </dates>
   <source pages="151-152"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -5570,6 +5600,9 @@ om Lykke paa din Fremtids Slot
     <picture artwork="kunst/richardt-frederiksborg-slots-brand-1859"/>
   </pictures>
   <source pages="156"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6185,6 +6218,9 @@ og tænke paa Ro?
   <subtitle>(Maj 1864.)</subtitle>
   <firstline>Stærke Drøn fra Nordhavsbølge</firstline>
   <source pages="172-173"/>
+  <places>
+    <place ref="heligoland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -6222,6 +6258,9 @@ vajer ungt det gamle Flag!
   <title>For Hæren og Flaaden</title>
   <subtitle>(5 Juni 1864.)</subtitle>
   <firstline>Den lyse Vaar sit Anker</firstline>
+  <dates>
+    <event>1864-06-05</event>
+  </dates>
   <source pages="173-175"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -6281,6 +6320,9 @@ i Danmarks Modernavn!
   <subtitle>(Juli 1864.)</subtitle>
   <firstline>Nu blegner fast det sidste Haab</firstline>
   <source pages="175-176"/>
+  <places>
+    <place ref="als" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -9363,6 +9405,9 @@ kan altid Alle samle.
   <title><num>I.</num>Om en Fællesforfatning</title>
   <subtitle>(13. Januar 1861)</subtitle>
   <firstline>Ak Venner vi er kun et Mandfolkething</firstline>
+  <dates>
+    <event>1861-01-13</event>
+  </dates>
   <source pages="267-268"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -9618,6 +9663,9 @@ som inden disse Vægge.
     <line>I Kirken</line>
   </subtitle>
   <firstline>Velsignede Dag, som i Lundenes Skygge</firstline>
+  <dates>
+    <event>1865-05-23</event>
+  </dates>
   <notes>
     <note>Kantate til given Musik.</note>
   </notes>
@@ -9879,7 +9927,7 @@ og i vor Kjærlighed din bedste Magt!
   <subtitle>Sorgenfri den 16de Juli 1865</subtitle>
   <firstline>Disse Klokkers Kimen</firstline>
   <dates>
-    <event>1865-06-16</event>
+    <event>1865-07-16</event>
   </dates>
   <notes>
     <note>Ved en Fest til Minde om Hendes første Indtog paa Sorgenfri.</note>
@@ -10501,6 +10549,9 @@ Slægt efter Slægt har sunget ham til Lov!
   <subtitle>Ved Studenter-Jubilæet 1848-74</subtitle>
   <firstline>Det var et Aar, da Danmark skjalv</firstline>
   <source pages="298-300"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -10925,6 +10976,9 @@ dobbelt Tak iaften!
   <title>Til H. C. Andersen</title>
   <subtitle>Den 6te September 1869.</subtitle>
   <firstline>I Østen, i Aladdins Land</firstline>
+  <dates>
+    <event>1869-09-06</event>
+  </dates>
   <source pages="310-311"/>
   <keywords>andersen</keywords>
   <quality>korrektur1,kilde,side</quality>
@@ -11079,6 +11133,9 @@ men skulde vi dem nævne, saa blev den altfor lang.
     <event>1870-01-13</event>
   </dates>
   <source pages="314-317"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

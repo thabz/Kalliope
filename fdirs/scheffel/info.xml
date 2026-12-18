@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="scheffel" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Joseph Victor von</firstname>
+    <lastname>Scheffel</lastname>
+  </name>
+  <!-- https://www.deutsche-biographie.de/downloadPDF?url=sfz78060.pdf angiver 16. februar mod Salmonsens 26. februar og Wikidatas 16. januar. -->
+  <period>
+    <born>
+      <date>1826-02-16</date>
+      <place>Karlsruhe</place>
+    </born>
+    <dead>
+      <date>1886-04-09</date>
+      <place>Karlsruhe</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q9082</wikidata>
+    <wikipedia-da>Joseph Victor von Scheffel</wikipedia-da>
+    <wikipedia-en>Joseph Victor von Scheffel</wikipedia-en>
+    <wikipedia-fr>Joseph Victor von Scheffel</wikipedia-fr>
+    <wikipedia-de>Joseph Victor von Scheffel</wikipedia-de>
+    <viaf>19761512</viaf>
+    <gnd>118606832</gnd>
+    <danskforfatterleksikon-dk>u2659</danskforfatterleksikon-dk>
+    <gutenberg-org>35144</gutenberg-org>
+  </identifiers>
+</person>

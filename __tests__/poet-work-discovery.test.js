@@ -36,6 +36,15 @@ describe('poet metadata after automatic work discovery', () => {
     loadText.mockImplementation(filename => filename.endsWith('info.xml') ? info : '<kalliopework><poetry>Vers</poetry></kalliopework>');
   });
 
+  it('includes all pseudonyms in the biography metadata', async () => {
+    loadText.mockImplementation(filename => filename.endsWith('info.xml')
+      ? info.replace('</name>', '<pseudonym>Karl Borel</pseudonym><pseudonym>Marcolfus</pseudonym></name>')
+      : '<kalliopework/>');
+    isFileModified.mockReturnValue(true);
+    const poets = await build_poets_first_pass({ workids: new Map([['poet', []]]) });
+    expect(poets.get('poet').name.pseudonym).toBe('Karl Borel, Marcolfus');
+  });
+
   it('recomputes flags for new works without an info.xml edit and preserves the registry', async () => {
     const workids = new Map([['poet', ['new']]]);
     const poets = await build_poets_first_pass({ workids, changedWorkPoetIds: new Set(['poet']) });
@@ -48,6 +57,16 @@ describe('poet metadata after automatic work discovery', () => {
     loadCachedJSON.mockReturnValue([['poet', { id: 'poet', has_poems: true, has_works: true }]]);
     const poets = await build_poets_first_pass({ workids: new Map([['poet', []]]), changedWorkPoetIds: new Set(['poet']) });
     expect(poets.get('poet')).toMatchObject({ has_works: false, has_poems: false, has_texts: false });
+  });
+
+  it('removes deleted people from memory and disk even when remaining files are unchanged', async () => {
+    const current = ['poet', { id: 'poet', has_works: false }];
+    loadCachedJSON.mockReturnValue([current, ['removed', { id: 'removed' }]]);
+
+    const poets = await build_poets_first_pass({ workids: new Map([['poet', []]]) });
+
+    expect(Array.from(poets)).toEqual([current]);
+    expect(writeCachedJSON).toHaveBeenCalledWith('collected.poets', [current]);
   });
 
   it('keeps cached metadata when both files and work membership are unchanged', async () => {

@@ -48,14 +48,17 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   sort-hvid-udgave, når der ikke findes en farveudgave af den valgte kilde.
 - Kør `tools/ocr-environment` som første trin ved OCR- og PDF-opgaver. Kontrollér
   eksisterende værktøjer, før et nyt systemværktøj installeres.
-- Kraken er den foretrukne OCR-motor til historiske tryk og fraktur. Brug den
-  eksisterende installation; geninstallér den ikke, og læg ikke
-  projektdependencies i Krakens pipx-miljø. Brug projektets eget venv/uv-miljø
-  til projektkode.
+- Ved PDF-import skal `tools/select-ocr-model` vælge den primære OCR-model
+  efter `docs/ocr-modelvalg.md`. Kontrollér referenceteksterne direkte mod
+  sidebillederne. Fortsæt først med fuld OCR, når rapporten er valideret
+  mod PDF'ens SHA-256. Vælg aldrig selv ud fra modelnavn, skrift, årstal,
+  confidence eller tidligere erfaring.
+- Genbrug eksisterende OCR-installationer. Geninstallér ikke Kraken, og læg
+  ikke projektdependencies i Krakens pipx-miljø. Brug projektets eget
+  venv/uv-miljø til projektkode.
 - Brug `pdftoppm` til PDF-sider som billeder og `pdftotext` til eksisterende
   PDF-tekst. Brug ImageMagick (`magick`) til billedbehandling. `ocrmypdf` kan
-  bruges til almindelige PDF/OCR-workflows. Tesseract er et hjælpeværktøj og
-  ikke nødvendigvis førstevalg til historisk fraktur.
+  bruges til almindelige PDF/OCR-workflows.
 
 ## Kalliopes dækningsmål
 
@@ -65,6 +68,12 @@ Ved arbejde med personer, værker, kilder og import skal
 Løsninger må ikke optimere for enkelte kendte forfattere på bekostning af
 det langsigtede mål om dokumenterbar dækning af alle relevante danske
 digtere.
+
+Ved søgning efter tekster hos Det Kgl. Bibliotek kan du med fordel bruge
+værdierne i `<identifiers><kb-creator>` i digterens `fdirs/<id>/info.xml`.
+Søg på hver form for sig som præcis ophavssøgning (`creator,exact`), fx
+`Bruun Camillo`. Kontrollér person og ophavsrolle i hver post, da flere
+personer kan dele samme søgeform.
 
 ## Forespørgsler på korpusdata
 
@@ -81,6 +90,12 @@ digtere.
   eller det offentlige datasæt.
 
 ## XML-data
+
+- Brug kun `debut="true"` og `first-print="true"` på den konkrete oprindelige
+  `<text>`. Angiv en verificerbar kilde i en XML-kommentar umiddelbart før
+  teksten, helst med URL. Én kommentar kan dokumentere begge markeringer.
+  Overfør aldrig markeringerne til genoptryk, og udled dem aldrig af den
+  ældste forekomst i Kalliope.
 
 - Agenttilføjede noter må kun indeholde korte, konkrete fakta, som er direkte
   dokumenteret i en verificeret, offentligt tilgængelig internetkilde. Angiv
@@ -152,3 +167,14 @@ digtere.
 - Når brugeren beder dig merge en PR, skal det ske som squash merge.
 - Ved `gh pr create`, `gh issue create`, `gh pr comment` og `gh issue comment` skal brødteksten skrives til en midlertidig fil og sendes med `--body-file`. Skriv ikke markdown direkte i shell-argumenter, fordi backticks og anden shell-syntaks kan blive evalueret som kommandoer.
 - Avoid commands that dump large amounts of text into context. Use grep -l, head, targeted searches, counts, or write large intermediate output to a temporary file and inspect only relevant portions.
+
+## Stop tokenspild
+
+- Når en ekstern bidragyder beder om Stop tokenspild, følg
+  [STOP-TOKENSPILD.md](STOP-TOKENSPILD.md). Reservér kun ét issue ad gangen.
+- Brug `upstream/master` fra `thabz/Kalliope` som grundlag i et fork, hvor
+  `origin` er bidragyderens eget fork. Push kun til en ny gren i eget fork.
+  Brug bidragyderens egen konfigurerede Git-identitet ved commit.
+- Ved denne arbejdsgang har redaktionen allerede publiceret facsimilerne.
+  Kontrollér dem som beskrevet i vejledningen. Kør aldrig serversynkronisering
+  fra et fork. Alle krav til korrektur, validering og PR gælder fortsat.

@@ -16,6 +16,19 @@
       ]
     },
     {
+      "id": "goldsmith-the-traveller",
+      "poetId": "goldsmith",
+      "title": "The Traveller",
+      "status": "open",
+      "source": "Den nye Salmonsen, 4. udgave, 1949, sp. 1638, omtaler Goldsmiths digt fra 1764.",
+      "mentions": [
+        {
+          "file": "fdirs/goldsmith/bio.xml",
+          "text": "The Traveller"
+        }
+      ]
+    },
+    {
       "id": "grundtvig-koeligt-falder-aftenduggen",
       "poetId": "grundtvig",
       "title": "Køligt falder Aftenduggen",
@@ -1196,7 +1209,7 @@
       "id": "hyphoff-aeneide-1-4",
       "poetId": "hyphoff",
       "title": "Æneide, I.–IV. Sang",
-      "source": "Erslew1843 I722 dokumenterer Hyphoffs oversættelse af Æneide I–IV i Minerva1803–1805. Disse årgange er uden for denne PR.",
+      "source": "Erslew 1843 I, s. 722 dokumenterer Hyphoffs oversættelse af Æneide I–IV i Minerva 1803–1805. Tredje og fjerde sang er indsat i tidsskrifterdk/1805-minerva som hyphoff2026121401 og hyphoff2026121402. Ønsket om den samlede oversættelse er fortsat åbent; første og anden sang mangler.",
       "status": "open",
       "mentions": [
         {
@@ -1469,6 +1482,917 @@
         {
           "file": "fdirs/pontoppidanh/bio.xml",
           "text": "Helten Jens Kofod eller Den bornholmske Opstand, udi 5 Sange"
+        }
+      ]
+    },
+    {
+      "id": "smithtfp-dannemark-ved-kong-kristian-den-ottendes-kiste",
+      "poetId": "smithtfp",
+      "title": "Dannemark ved Kong Kristian den Ottendes Kiste",
+      "source": "Dansk Biografisk Leksikon, 3. udgave, opslaget Daniel Smith, identificerer digtet i Troels Frederik Plum Smiths Ungdomsdigte (1884). https://biografiskleksikon.lex.dk/Daniel_Smith",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/smithtfp/bio.xml",
+          "text": "I Kronen var en Revne, — jeg lodded efter Evne"
+        }
+      ]
+    },
+    {
+      "id": "shevchenko-najmicka",
+      "poetId": "shevchenko",
+      "title": "Najmička",
+      "aliases": [
+        "Наймичка",
+        "Naimychka"
+      ],
+      "source": "Salmonsen2XX1926s1083 omtaler digtet som Tjenestekvinden. IEU skelner digt fra senere russisk novelle. Ingen kompositionsdato gjort til udgivelsesdato.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/shevchenko/bio.xml",
+          "text": "Najmička"
+        }
+      ]
+    },
+    {
+      "id": "skallagrimsson-hofudlausn",
+      "poetId": "skallagrimsson",
+      "title": "Höfuðlausn",
+      "source": "Salmonsens Konversationsleksikon,2.udgave,VI1917,s.765–766, https://runeberg.org/salmonsen/2/6/0807.html og0808.html. Opslaget navngiver digtet som et af Egils tre hoveddigte. Ingen tekst er importeret ud fra denne omtale.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/skallagrimsson/bio.xml",
+          "text": "Höfuðlausn"
+        }
+      ]
+    },
+    {
+      "id": "skallagrimsson-arinbjarnarkvida",
+      "poetId": "skallagrimsson",
+      "title": "Arinbjarnarkviða",
+      "source": "Salmonsens Konversationsleksikon,2.udgave,VI1917,s.765–766, https://runeberg.org/salmonsen/2/6/0807.html og0808.html. Opslaget navngiver digtet som et af Egils tre hoveddigte. Ingen tekst er importeret ud fra denne omtale.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/skallagrimsson/bio.xml",
+          "text": "Arinbjarnarkviða"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-supplices",
+      "poetId": "aischylos",
+      "title": "De bønfaldende Kvinder",
+      "aliases": [
+        "ἱκετίδες"
+      ],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "De bønfaldende Kvinder"
+        },
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "ἱκετίδες"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-persae",
+      "poetId": "aischylos",
+      "title": "Perserne",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Perserne"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-septem",
+      "poetId": "aischylos",
+      "title": "De syv mod Theben",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "De syv mod Theben"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-laios",
+      "poetId": "aischylos",
+      "title": "Laios",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope. Omtalen gælder et ikke fuldstændigt overleveret drama; en fremtidig tekstregistrering må afgrænses til dokumenterede fragmenter.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Laios"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-oidipus",
+      "poetId": "aischylos",
+      "title": "Oidipus",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope. Omtalen gælder et ikke fuldstændigt overleveret drama; en fremtidig tekstregistrering må afgrænses til dokumenterede fragmenter.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Oidipus"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-sfinx",
+      "poetId": "aischylos",
+      "title": "Sfinx",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope. Omtalen gælder et ikke fuldstændigt overleveret drama; en fremtidig tekstregistrering må afgrænses til dokumenterede fragmenter.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Sfinx"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-prometheus",
+      "poetId": "aischylos",
+      "title": "Den lænkede Prometheus",
+      "aliases": [
+        "Prometheus"
+      ],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Den lænkede Prometheus"
+        },
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Prometheus"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-agamemnon",
+      "poetId": "aischylos",
+      "title": "Agamemnon",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Agamemnon"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-choeforoi",
+      "poetId": "aischylos",
+      "title": "Choeforoi",
+      "aliases": [
+        "Sonofferbringerinderne"
+      ],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Choeforoi"
+        },
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Sonofferbringerinderne"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-eumenides",
+      "poetId": "aischylos",
+      "title": "Eumeniderne",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope. Uddraget aischylos2026120201 omfatter kun vers 307–396 og opfylder derfor ikke ønsket om hele dramaet.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Eumeniderne"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-oresteia",
+      "poetId": "aischylos",
+      "title": "Oresteia",
+      "aliases": [
+        "Orestien"
+      ],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Oresteia"
+        },
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Orestien"
+        }
+      ]
+    },
+    {
+      "id": "aischylos-proteus",
+      "poetId": "aischylos",
+      "title": "Proteus",
+      "aliases": [],
+      "source": "K. H.: »Aischylos«, Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 347–348. Biografien omtaler hele dramaet eller trilogien; ingen fuldstændig tekstpost findes i Kalliope. Omtalen gælder et ikke fuldstændigt overleveret drama; en fremtidig tekstregistrering må afgrænses til dokumenterede fragmenter.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/aischylos/bio.xml",
+          "text": "Proteus"
+        }
+      ]
+    },
+    {
+      "id": "solon-salamis",
+      "poetId": "solon",
+      "title": "Salamis",
+      "source": "H. H. R.: »Solon«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 927, omtaler digtet om erobringen af Salamis. Ingen selvstændig tekstpost identificeret i korpus; Fragment 22 i 1890-udvalget er et andet digt. Den fremtidige import skal afgrænse de dokumenterede Salamis-fragmenter.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/solon/bio.xml",
+          "text": "et Digt, hvori han opfordrede sine Landsmænd til at gaa i Krig for at erobre Øen Salamis"
+        }
+      ]
+    },
+    {
+      "id": "rumohr-selvmorderen",
+      "poetId": "rumohr",
+      "title": "Selvmorderen",
+      "status": "open",
+      "source": "Sophus Bauditz: Rumohr-biografi i Dansk biografisk Lexikon, 1. udgave, bind XIV (1900), s.421–422. Det nævnte versværk er bibliografisk registreret som blankværk; ingen fuld tekstforekomst findes i Kalliopes korpus. Dansk Forfatterleksikon dokumenterer udgaverne fra henholdsvis1830 og1833.",
+      "mentions": [
+        {
+          "file": "fdirs/rumohr/bio.xml",
+          "text": "Selvmorderen ell. Vandring gjennem Maanen og Jorden i det 33. Aarhundrede"
+        }
+      ]
+    },
+    {
+      "id": "rumohr-regnar-lodbrog",
+      "poetId": "rumohr",
+      "title": "Regnar Lodbrog og hans Sønner",
+      "status": "open",
+      "source": "Sophus Bauditz: Rumohr-biografi i Dansk biografisk Lexikon, 1. udgave, bind XIV (1900), s.421–422. Det nævnte versværk er bibliografisk registreret som blankværk; ingen fuld tekstforekomst findes i Kalliopes korpus. Dansk Forfatterleksikon dokumenterer udgaverne fra henholdsvis1830 og1833.",
+      "mentions": [
+        {
+          "file": "fdirs/rumohr/bio.xml",
+          "text": "Regner Lodbrog og hans Sønner, dramatisk Digt i 5 Akter"
+        }
+      ]
+    },
+    {
+      "id": "voltelen-konferensraad-wegener",
+      "poetId": "voltelen",
+      "title": "Konferensraad Wegener, den brave",
+      "status": "open",
+      "source": "Nic. Bøghs Voltelen-biografi i Dansk biografisk Lexikon, 1. udgave, bind 19, 1905, s. 173–174, nævner visen som skrevet sammen med O. Zinck. Ingen tekst identificeret ved titelsøgning i det genererede Kalliope-korpus 2026-12-08. https://runeberg.org/dbl/19/0263.html",
+      "mentions": [
+        {
+          "file": "fdirs/voltelen/bio.xml",
+          "text": "«Konferensraad Wegener, den brave»"
+        }
+      ]
+    },
+    {
+      "id": "moeller-historisk-anthologi",
+      "poetId": "moeller",
+      "title": "Bidrag til en dansk historisk Anthologi",
+      "source": "L. Koch, Dansk biografisk Lexikon, 1. udgave, bd. XII, 1898, s. 69, angiver digtene i Mnemosyne I. https://runeberg.org/dbl/12/0071.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/moeller/bio.xml",
+          "text": "Bidrag til en dansk historisk Anthologi"
+        }
+      ]
+    },
+    {
+      "id": "bullh-landsfaderens-ros",
+      "poetId": "bullh",
+      "title": "Landsfaderens Ros fremfor Erobrerens",
+      "source": "D. Thrap, Dansk biografisk Lexikon, 1. udgave, bd. III, 1889, s. 249. https://runeberg.org/dbl/3/0251.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/bullh/bio.xml",
+          "text": "Landsfaderens Ros fremfor Erobrerens"
+        }
+      ]
+    },
+    {
+      "id": "bullh-landmandens-lyksalighed",
+      "poetId": "bullh",
+      "title": "Landmandens Lyksalighed ved Frihed og Ejendom",
+      "source": "D. Thrap, Dansk biografisk Lexikon, 1. udgave, bd. III, 1889, s. 249. https://runeberg.org/dbl/3/0251.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/bullh/bio.xml",
+          "text": "Landmandens Lyksalighed ved Frihed og Ejendom"
+        }
+      ]
+    },
+    {
+      "id": "martini-poetiske-markblomster",
+      "poetId": "martini",
+      "title": "Poetiske Markblomster",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Poetiske Markblomster"
+        }
+      ]
+    },
+    {
+      "id": "martini-belinde",
+      "poetId": "martini",
+      "title": "Belinde, eller den røvede Haarlok",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Belinde, eller den røvede Haarlok"
+        }
+      ]
+    },
+    {
+      "id": "martini-olger-danske-1814",
+      "poetId": "martini",
+      "title": "Olger Danske som Ridder uden Dadel",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Olger Danske som Ridder uden Dadel"
+        }
+      ]
+    },
+    {
+      "id": "martini-olger-danske-1844",
+      "poetId": "martini",
+      "title": "Olger Danske med Samtidige",
+      "source": "Th. H. Erslew, Almindeligt Forfatter-Lexicon II, 1847, s. 241–242, og supplement II, 1864, s. 333. https://runeberg.org/almiforf/2/0249.html ; https://runeberg.org/almiforf/sup2/0341.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Olger Danske med Samtidige"
+        }
+      ]
+    },
+    {
+      "id": "martini-pater-noster-coelestis",
+      "poetId": "martini",
+      "title": "Pater noster coelestis",
+      "status": "open",
+      "source": "Erslew, Supplement II (1864), s. 333: Herrens Bøn i fire Sprog, versificeret og med en egen Melodie for Pianoforte. Kbh. (1845). https://runeberg.org/almiforf/sup2/0341.html. Ingen selvstændig tekstpost fundet i det genererede korpus.",
+      "mentions": [
+        {
+          "file": "fdirs/martini/bio.xml",
+          "text": "Pater noster coelestis"
+        }
+      ]
+    },
+    {
+      "id": "muellerof-frode-den-fredegode",
+      "poetId": "muellerof",
+      "title": "Frode den fredegode",
+      "source": "DBL1 XI p.595, https://runeberg.org/dbl/11/0597.html: Danish Hyrdestykke published 1760, revised in Forsøg i de skjønne og nyttige Videnskaber, 6. Stykke, 1767. No author-matching corpus text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/muellerof/bio.xml",
+          "text": "Frode den fredegode"
+        }
+      ]
+    },
+    {
+      "id": "nissennl-aeneidens-foerste-og-anden-bog",
+      "poetId": "nissennl",
+      "title": "Æneidens 1. og 2. Bog",
+      "source": "DBL1 XII p.302, https://runeberg.org/dbl/12/0304.html, attributes the 1799 translation of books 1 and 2 to Niels Lang Nissen. Whole poetic translation requested; this entry does not assert a verse form. Erslew II p.456, https://runeberg.org/almiforf/2/0464.html, lists the first part 1796 and second book 1799. Do not reconcile to J. Z. Hyphoff’s books III–IV in Minerva 1805 or Fogtmann’s sixth song.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/nissennl/bio.xml",
+          "text": "Æneidens 1. og 2. Bog"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-skiaebnen",
+      "poetId": "schmidthj",
+      "title": "Skiæbnen",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Norske Intelligenz-Seddeler 1803, no.5. Existing similarly titled corpus texts have different authors; no matching Schmidt text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "Skiæbnen"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-kirkegaarden",
+      "poetId": "schmidthj",
+      "title": "Kirkegaarden",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Norske Intelligenz-Seddeler 1804, no.19. Existing same-title corpus texts have different authors; no matching Schmidt text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "Kirkegaarden"
+        }
+      ]
+    },
+    {
+      "id": "schmidthj-universitets-oprettelse-i-norge",
+      "poetId": "schmidthj",
+      "title": "I Anledning af et Universitets Oprettelse i Norge",
+      "source": "Ehrencron-Müller VII p.247, https://runeberg.org/hemforf/7/0257.html: poem by Hans Jacob Schmidt in Budstikken III (1812), pp.275–276. No author/title-matching corpus text found.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/schmidthj/bio.xml",
+          "text": "I Anledning af et Universitets Oprettelse i Norge"
+        }
+      ]
+    },
+    {
+      "id": "giusti-il-gingillino",
+      "poetId": "giusti",
+      "title": "Il Gingillino",
+      "aliases": [
+        "Gingillino"
+      ],
+      "source": "Giustis biografi i Salmonsen, 2. udgave, IX (1920), s. 736: https://runeberg.org/salmonsen/2/9/0759.html. Omtales som et hovedværk, en satire over bureaukratiet.",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/giusti/bio.xml",
+          "text": "Il Gingillino"
+        }
+      ]
+    },
+    {
+      "id": "dupont-les-deux-anges",
+      "poetId": "dupont",
+      "title": "Les deux anges",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Les deux anges«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Les deux anges"
+        }
+      ]
+    },
+    {
+      "id": "dupont-la-fete-du-village",
+      "poetId": "dupont",
+      "title": "La fête du village",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »La fête du village«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "La fête du village"
+        }
+      ]
+    },
+    {
+      "id": "dupont-le-chien-du-berger",
+      "poetId": "dupont",
+      "title": "Le chien du berger",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Le chien du berger«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Le chien du berger"
+        }
+      ]
+    },
+    {
+      "id": "dupont-le-dahlia-bleu",
+      "poetId": "dupont",
+      "title": "Le Dahlia bleu",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Le Dahlia bleu«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Le Dahlia bleu"
+        }
+      ]
+    },
+    {
+      "id": "dupont-la-veronique",
+      "poetId": "dupont",
+      "title": "La Véronique",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »La Véronique«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "La Véronique"
+        }
+      ]
+    },
+    {
+      "id": "dupont-ma-vigne",
+      "poetId": "dupont",
+      "title": "Ma vigne",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Ma vigne«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Ma vigne"
+        }
+      ]
+    },
+    {
+      "id": "dupont-la-couturiere",
+      "poetId": "dupont",
+      "title": "La couturière",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »La couturière«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "La couturière"
+        }
+      ]
+    },
+    {
+      "id": "dupont-le-tisserand",
+      "poetId": "dupont",
+      "title": "Le tisserand",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Le tisserand«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Le tisserand"
+        }
+      ]
+    },
+    {
+      "id": "dupont-chant-des-nations",
+      "poetId": "dupont",
+      "title": "Chant des nations",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Chant des nations«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Chant des nations"
+        }
+      ]
+    },
+    {
+      "id": "dupont-chant-des-ouvriers",
+      "poetId": "dupont",
+      "title": "Chant des ouvriers",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Chant des ouvriers«. https://runeberg.org/salmonsen/2/6/0556.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/dupont/bio.xml",
+          "text": "Chant des ouvriers"
+        }
+      ]
+    },
+    {
+      "id": "hamerling-germanenzug",
+      "poetId": "hamerling",
+      "title": "Germanenzug",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Germanenzug«. https://runeberg.org/salmonsen/2/10/0771.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/hamerling/bio.xml",
+          "text": "Germanenzug"
+        }
+      ]
+    },
+    {
+      "id": "hamerling-der-konig-von-sion",
+      "poetId": "hamerling",
+      "title": "Der König von Sion",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Der König von Sion«. https://runeberg.org/salmonsen/2/10/0771.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/hamerling/bio.xml",
+          "text": "Der König von Sion"
+        }
+      ]
+    },
+    {
+      "id": "hamerling-amor-und-psyche",
+      "poetId": "hamerling",
+      "title": "Amor und Psyche",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Amor und Psyche«. https://runeberg.org/salmonsen/2/10/0771.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/hamerling/bio.xml",
+          "text": "Amor und Psyche"
+        }
+      ]
+    },
+    {
+      "id": "hamerling-homunculus",
+      "poetId": "hamerling",
+      "title": "Homunculus",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Homunculus«. https://runeberg.org/salmonsen/2/10/0771.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/hamerling/bio.xml",
+          "text": "Homunculus"
+        }
+      ]
+    },
+    {
+      "id": "strindberg-somngangarnatter",
+      "poetId": "strindberg",
+      "title": "Sömngångarnätter",
+      "source": "Biografien i Salmonsens Konversationsleksikon, 2. udgave, omtaler »Sömngångarnätter«. https://runeberg.org/salmonsen/2/22/0459.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/strindberg/bio.xml",
+          "text": "Sömngångarnätter"
+        }
+      ]
+    },
+    {
+      "id": "boeck-musernes-klage",
+      "poetId": "boeck",
+      "title": "Musernes Klage",
+      "source": "Fred. Nørgaard, Dansk biografisk Leksikon, 2. udgave, bind III, 1934, s. 352, omtaler det satiriske digt fra 1877. https://dis-danmark.dk/bibliotek/911670.pdf#page=356",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/boeck/bio.xml",
+          "text": "Musernes Klage"
+        }
+      ]
+    },
+    {
+      "id": "boeck-berengaria",
+      "poetId": "boeck",
+      "title": "Berengaria",
+      "source": "J. Cl., Salmonsens Konversationsleksikon, 2. udgave, bind III, 1915, s. 528–529, omtaler digtcyklussen fra 1898. https://runeberg.org/salmonsen/2/3/0578.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/boeck/bio.xml",
+          "text": "Berengaria"
+        }
+      ]
+    },
+    {
+      "id": "hansenhcp-tak-for-din-daad",
+      "poetId": "hansenhcp",
+      "title": "Tak for din Daad",
+      "source": "C. St. A. Bille, Dansk biografisk Lexikon, 1. udgave, bind VI, 1892, s. 622, og Salmonsens Konversationsleksikon, 2. udgave, bind X, 1920, s. 844, omtaler »Tak for din Daad« fra 1864. https://runeberg.org/dbl/6/0624.html og https://runeberg.org/salmonsen/2/10/0866.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/hansenhcp/bio.xml",
+          "text": "Tak for din Daad"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-smert-poeta",
+      "poetId": "lermontov",
+      "title": "Смерть поэта",
+      "aliases": [
+        "I Anledning af Puschkin’s Død"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Digt i Anledning af"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-izmail-bej",
+      "poetId": "lermontov",
+      "title": "Измаил-Бей",
+      "aliases": [
+        "Izmail-Bej"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Izmail-Bej"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-chadzi-abrek",
+      "poetId": "lermontov",
+      "title": "Хаджи Абрек",
+      "aliases": [
+        "Chadži-Abrek"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Chadži-Abrek"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-bojarin-orsa",
+      "poetId": "lermontov",
+      "title": "Боярин Орша",
+      "aliases": [
+        "Bojarin-Orša"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Bojarin-Orša"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-borodino",
+      "poetId": "lermontov",
+      "title": "Бородино",
+      "aliases": [
+        "Borodinó"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Borodinó"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-kalaschnikov",
+      "poetId": "lermontov",
+      "title": "Песня про царя Ивана Васильевича, молодого опричника и удалого купца Калашникова",
+      "aliases": [
+        "Sang om Tsar Ivan Vasiljevitsch (ɔ: Ivan den Grusomme), hans Livvagt og den modige Købmand Kalaschnikov"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Sang om Tsar Ivan Vasiljevitsch (ɔ: Ivan den Grusomme), hans Livvagt og den modige Købmand Kalaschnikov"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-mtsyri",
+      "poetId": "lermontov",
+      "title": "Мцыри",
+      "aliases": [
+        "Mtsyri"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Mtsyri"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-demon",
+      "poetId": "lermontov",
+      "title": "Демон",
+      "aliases": [
+        "Dæmonen"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Dæmonen"
+        }
+      ]
+    },
+    {
+      "id": "lermontov-duma",
+      "poetId": "lermontov",
+      "title": "Дума",
+      "aliases": [
+        "Duma"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XV, s. 699–700, https://runeberg.org/salmonsen/2/15/0714.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lermontov/bio.xml",
+          "text": "Duma"
+        }
+      ]
+    },
+    {
+      "id": "tolstoj-gresjnitsa",
+      "poetId": "tolstoj",
+      "title": "Грешница",
+      "aliases": [
+        "Grěšnica"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XXIII, s. 584, https://runeberg.org/salmonsen/2/23/0592.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/tolstoj/bio.xml",
+          "text": "Grěšnica"
+        }
+      ]
+    },
+    {
+      "id": "tolstoj-drakon",
+      "poetId": "tolstoj",
+      "title": "Дракон",
+      "aliases": [
+        "Drakon"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XXIII, s. 584, https://runeberg.org/salmonsen/2/23/0592.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/tolstoj/bio.xml",
+          "text": "Drakon"
+        }
+      ]
+    },
+    {
+      "id": "tolstoj-ioann-damaskin",
+      "poetId": "tolstoj",
+      "title": "Иоанн Дамаскин",
+      "aliases": [
+        "Ioan Damaskin"
+      ],
+      "source": "Salmonsens Konversationsleksikon, 2. udg., bd. XXIII, s. 584, https://runeberg.org/salmonsen/2/23/0592.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/tolstoj/bio.xml",
+          "text": "Ioan Damaskin"
         }
       ]
     }

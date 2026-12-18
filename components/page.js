@@ -1,8 +1,5 @@
-import { useContext, useEffect, useState } from 'react';
-import {
-  getKalliopeIconDate,
-  getKalliopeIconSrc,
-} from '../common/kalliope-icon.js';
+import { useContext } from 'react';
+import KalliopeIconContext from '../common/KalliopeIconContext.js';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
 import Breadcrumbs, { Paging } from './breadcrumbs.js';
@@ -14,13 +11,7 @@ import Tabs from './menu.js';
 
 const Heading = (props) => {
   const { title, poet, iconSrc: customIconSrc } = props;
-  const [kalliopeIconSrc, setKalliopeIconSrc] = useState(
-    '/images/about/poet.jpg'
-  );
-  useEffect(() => {
-    const iconDate = getKalliopeIconDate(window.location.search);
-    setKalliopeIconSrc(getKalliopeIconSrc(iconDate));
-  }, []);
+  const kalliopeIconSrc = useContext(KalliopeIconContext);
   const iconSrc =
     poet == null ? customIconSrc ?? kalliopeIconSrc : poet.square_portrait;
   const iconClassName =

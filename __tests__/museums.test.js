@@ -43,6 +43,19 @@ describe('museum groups', () => {
     ]);
   });
 
+  it.each([
+    ['da', ['albertina', 'aargauer']],
+    ['en', ['aargauer', 'albertina']],
+  ])('uses the page language for museum names (%s)', (lang, expected) => {
+    const museums = [
+      { id: 'aargauer', sortName: 'Aargauer Kunsthaus', country: 'at' },
+      { id: 'albertina', sortName: 'Albertina, Wien', country: 'at' },
+    ];
+
+    expect(museumsByCountry(museums, lang)[0].items.map(item => item.id))
+      .toEqual(expected);
+  });
+
   it('places missing metadata in an explicit group', () => {
     const museums = [{ id: 'x', sortName: 'Ukendt museum', country: null }];
     expect(museumsByCountry(museums, 'en')[0].title).toBe('Unknown country');

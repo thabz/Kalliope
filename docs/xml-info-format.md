@@ -79,7 +79,7 @@ De antikke grupper bruger `nationality` til den moderne kode for flagopslag.
 
 Nationaliteter skal findes i flagopslaget i `common/flags.js`. Det understøtter
 `dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `is`,
-`ch`, `at`, `pt`, `cz` og `tr`. Fx bevarer Runeberg sin gruppering under »andre«:
+`ch`, `at`, `pt`, `cz`, `tr` og `fo`. Fx bevarer Runeberg sin gruppering under »andre«:
 
 ```xml
 <person id="runeberg" country="un" nationality="fi" lang="sv" type="poet">
@@ -101,6 +101,7 @@ Sprogkoder, som buildet accepterer i dag:
 - `es`
 - `nl`
 - `is`
+- `fo`
 - `cs`
 - `un`
 - `it`
@@ -136,7 +137,8 @@ Understøttede felter:
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.
 - `<sortname>`: eksplicit sorteringsnavn.
-- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data.
+- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data; alle navne vises
+  kommasepareret på biografisiden og i API-feltet `name.pseudonym`.
 - `<christened>`: døbenavn/fødenavn.
 - `<realname>`: egentligt navn bag pseudonym.
 
@@ -225,6 +227,12 @@ periodens angivne landeområde. Det redaktionelle katalog ligger i
 `content/literary-periods.json` og valideres under `build-static`; XML-feltet
 refererer kun til id'erne.
 
+Hvis undersøgte kilder ikke dokumenterer en sikker tilknytning til katalogets
+perioder, bruges en eksplicit uafklaret status frem for en placering efter
+leveår: `<literary-periods status="unclassified" checked-on="2026-12-04"
+reason="Ingen sikker periodetilknytning i de undersøgte biografiske kilder."/>`.
+Dato og en konkret begrundelse kræves. Status giver intet periodemedlemskab.
+
 Feltet bruges til `/literary-periods` og til at gruppere digtere efter periode.
 
 ## Automatisk værkregistrering
@@ -265,7 +273,7 @@ bevares. Schemaet og `make test` håndhæver oprydningen.
 
 ## Identifiers
 
-`<identifiers>` samler eksterne id'er:
+`<identifiers>` samler eksterne id'er og søgeformer.
 
 ```xml
 <identifiers>
@@ -304,6 +312,12 @@ Almindelige felter:
 - `<danskforfatterleksikon-dk>`: Dansk Forfatterleksikon-id fra Wikidata-egenskaben P12386.
 - `<runeberg-org>`
 - `<gutenberg-org>`
+- `<kb-creator>` gemmer en søgeform fra Det Kgl. Biblioteks katalog. Brug
+  værdien efter `$$Q` i `pnx.display.creator` frem til næste feltmarkør,
+  fx `<kb-creator>Bruun Camillo</kb-creator>`. Brug værdien i en
+  `creator,exact`-søgning. Registrér hver verificeret form én gang under
+  `<identifiers>`. Kontrollér personen mod fx leveår eller en kendt udgave.
+  Flere personer kan dele søgeform. Feltet er ikke et entydigt person-id.
 
 Wikipedia-felterne indeholder artikeltitler fra Wikidatas sitelinks. Grænsefladen
 vælger feltet for det aktuelle Kalliope-sprog og falder tilbage til

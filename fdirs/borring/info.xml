@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="borring" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Mélanie</firstname>
+    <lastname>Borring</lastname>
+  </name>
+  <!-- Livsdata efter https://slaegtsbibliotek.dk/907581.pdf#page=35 (fødested) og https://www.genealogi.dk/images/pht/1918/1918_7-3-4.pdf#page=83 (dødsdato) -->
+  <period>
+    <born>
+      <date>1834</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1917-08-18</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Den kontrollerede forfatterbibliografi dokumenterer oversættervirksomhed, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BMelanieBorring</danskforfatterleksikon-dk>
+    <kb-creator>Borring Mélanie</kb-creator>
+  </identifiers>
+  <!-- Første biografisøgning 2026-12-04. -->
+  <biography-status status="not-found" checked-on="2026-12-16">
+    <checked-source id="dbl1">Bind II, s. 545–546, har Laurits Stephan Borring, men intet opslag om Mélanie Borring. https://runeberg.org/dbl/2/</checked-source>
+    <checked-source id="dbl2">Bind III, s. 511–512, har Lauritz Stephan Borring, men intet selvstændigt opslag om Mélanie Borring. https://www.rosekamp.dk/DBL_All/DBL_3_text.pdf#page=511</checked-source>
+    <checked-source id="salmonsen2">Bind III, s. 728, har kun Stephan Borring. https://runeberg.org/salmonsen/2/3/</checked-source>
+    <checked-source id="salmonsen-supplement">Intet Borring-opslag. https://runeberg.org/salmonsen/2/26/</checked-source>
+    <checked-source id="salmonsen4">Sp. 520–522 går fra Borri til Borris Landbrugsskole. https://runeberg.org/salmonsen/4/0212.html</checked-source>
+    <checked-source id="erslew">Supplement, bind I, s. 210–211, går fra L. S. Borring til J. A. Borum. https://dis-danmark.dk/bibliotek/900767.pdf#page=215</checked-source>
+    <note>Ingen selvstændig artikel om oversætteren. Ehrencron-Müllers dækning slutter i 1814, før hendes fødsel.</note>
+  </biography-status>
+  <!-- Identitet og årstal: https://danskforfatterleksikon.dk/1850bib/BMelanieBorring.htm dokumenterer De røde Parasollers Historie, UdeogHjemme147, s.439–440, ved MélanieBorring1834–1917. Modstridende fund15oktober/15november gør præcis fødselsdag uafklaret; kun sikkert år registreret. -->
+  <!-- Portrætsøgning2026-12-04: en2025bog gengiver et navngivet billede som figur5.3, men oprindelig billedkilde, ophav og identifikation er ikke sikkert afklaret, og billedtekstens1835 afviger fra personbibliografiens1834. Ingen brugbar isoleret og sikkert proveniensbelagt kandidat indsat; ingen tom portraits.xml. -->
+  <!-- Bibliografisøgning: det centrale skønlitterære oversættelsesværk1884Anstey er registreret efter DFL; ingen egne samlede eller videnskabelige digterudgaver dokumenteret. -->
+</person>

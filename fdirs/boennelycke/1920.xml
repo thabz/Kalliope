@@ -195,6 +195,9 @@ ved Dammen og Dybet og Graven - -.
   <title>Farvel til Hans Hartvig Seedorf</title>
   <subtitle>16. Decbr. 1919.</subtitle>
   <firstline>Jeg lærte, min Ven, af din lyse Landflygtigheds-Glæde</firstline>
+  <dates>
+    <event>1919-12-16</event>
+  </dates>
   <notes>
     <note editorial="true">Hans Hartvig Seedorff (1892-1986), dansk digter.</note>
   </notes>
@@ -769,6 +772,9 @@ Hentende hin Drøm i fjerne Farvers Luft,
   <title>Amalienborg</title>
   <firstline>Mod en kongelig Mur Kolonaden sig tegner</firstline>
   <source pages="42-43"/>
+  <places>
+    <place ref="amalienborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2910,6 +2916,9 @@ Det lyder saa dybt og idyllisk i Klangen.
   <title>Prins Paris</title>
   <firstline>Jeg elsker den larmende Gade</firstline>
   <source pages="140-141"/>
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

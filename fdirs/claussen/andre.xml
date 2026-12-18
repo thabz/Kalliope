@@ -44,6 +44,9 @@ Du sér Barrikader, alt lugter du Krudt -
 <head>
   <title>Det unge Danmark</title>
   <firstline>Man laa i Isen frossen med Sné paa alle Sider</firstline>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

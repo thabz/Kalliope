@@ -35,6 +35,26 @@ The normal deliverables are:
 - a clean, validated repository change
 - a complete GitHub pull request
 
+### Afgrænsede udgaver med lyrik og noveller
+
+Når opgaven afgrænser udgaven til lyrik eller til lyrik og noveller, skal
+hele publikationen stadig registreres i sideoversigten. Markér, hvilke bidrag
+der ligger uden for udvalget. Kravene om at medtage og korrekturlæse relevante
+tekster gælder inden for det aftalte udvalg.
+
+Tilføj en redaktionel værknote i `<workhead><notes>`. Brug
+standardformuleringen fra de eksisterende tidsskriftsimporter og tilpas
+betegnelsen for publikationen efter behov:
+
+```xml
+<note editorial="true">Kun digtene er medtaget fra bindet. Prosaartikler, anmeldelser og andet ikke-poetisk indhold er udeladt.</note>
+```
+
+Når udgaven også indeholder noveller, angiv det i samme note. Brug fx
+»Kun digtene og novellerne er medtaget fra bindet. Øvrige bidrag er udeladt.«
+Hvis udgaven kun medtager nogle af novellerne, skriv »digtene og et udvalg
+af novellerne«.
+
 ## Eksterne kildehenvisninger
 
 Vis eksterne kildehenvisninger med Kalliopes krøllede kildeikon `↬`, aldrig
@@ -459,8 +479,15 @@ replace fresh OCR from the page images or direct visual proofreading.
 Follow `docs/facsimile-korrektur.md` when extracting embedded images or
 rendering PDF pages.
 
+Before full OCR, follow `docs/ocr-modelvalg.md` and run
+`tools/select-ocr-model prepare SOURCE.pdf SCRATCH`. Visually transcribe and
+verify the complete sampled pages from the images independently of any OCR.
+Run `select`, then `recognize` with the same PDF and scratch directory.
+Keep the verified report and its inputs until the review checkpoint.
+Never choose a primary engine by name, font, date, confidence or prior use.
+
 For historical Danish Fraktur, use `$prepare-fraktur-ocr` before transcription
-to create a validated scratch bundle with cleaned image variants, distributed
+to create a separate supplementary scratch bundle with cleaned image variants, distributed
 text-dense benchmark pages and separate Tesseract readings. Consume its TXT and
 TSV files as OCR evidence while retaining the bundle's page IDs and hashes. Do
 not copy its sampling heuristic into this skill, infer layout from its TSV
@@ -696,6 +723,38 @@ As a final segmentation audit, inspect every `<text>` boundary in source order
 and answer both questions from the facsimile: what visibly ends the preceding
 text, and what positively begins the next one? An unsupported answer on either
 side is an open finding; merge or split only from source evidence.
+
+### Føljetoner i indbundne tidsskrifter
+
+Placér hver novelle og hvert føljetonafsnit under det nummer, hvor det er
+trykt, i kildens rækkefølge. Saml ikke afsnittene som et selvstændigt værk
+ved siden af numrene. Kontrollér afsnitsgrænser, nummerplacering og samlet
+antal mod facsimilerne; interne kapitler og indlejrede digte tælles ikke
+som separate føljetonafsnit.
+
+Tilføj en redaktionel note i hvert afsnits `<head><notes>` med
+`editorial="true"`. Brug faktisk antal og direkte interne tekstlinks til
+naboafsnittene. Eksempler for en føljeton med fem afsnit:
+
+- Første: »Der er 5 afsnit i alt. Føljetonen fortsættes i nr. 2.«
+- Mellemliggende: »Der er 5 afsnit i alt. Forrige afsnit: nr. 2. Næste afsnit: nr. 4.«
+- Sidste: »Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: nr. 4.«
+
+Nummerangivelserne er links til de konkrete afsnit, også når der er spring
+mellem numrene. Noveller i ét afsnit får ingen føljetonnote. Bevar kildens
+overskrifter, tekst og noter; tilføj ikke links i brødtekst eller undertitler.
+Kontrollér gensidige nabolinks, antal, rækkefølge og fravær af dubletter.
+
+Ved oversættelser skal den danske tekst knyttes til den dokumenterede
+oversætter, mens originalforfatteren forbindes gennem originalrelationen.
+En oversættelsesrelation alene korrigerer ikke tekstens effektive `author`.
+Ved uafklarede danske bidragydere, herunder oversættere, bruges
+`anonym1800dk`; bevar den trykte navne- eller oversætterangivelse i
+kildemetadata. Opret ikke en ukendt personpost til
+signaturen, og erstat den ikke med en gættet identitet. Tilføj i forlægsnoten
+»Oversættelsen er signeret „A. B.“.« med kildens faktiske signatur, som i
+`anonym1800dk20261101801`. Hvis originalen ikke er identificeret, står
+signaturoplysningen i en selvstændig redaktionel note.
 
 ## 7. Create the complete Kalliope XML
 
@@ -1157,10 +1216,10 @@ For every poem, record in scratch working data at least:
 - the disposition of every candidate against the page image;
 - the reviewer who performed the visual comparison.
 
-Except for the editorial spacing before signatures and source credits in
-section 12, treat each blank line in `<poetry>` as an editorial claim that the
-print has a visible stanza boundary. Verify every stanza-separating XML blank
-line against the page image, and verify conversely that every visible stanza
+Except for spacing around centered non-verse lines and before signatures and
+source credits (section 12), treat each blank line in `<poetry>` as an editorial
+claim that the print has a visible stanza boundary. Verify every stanza-separating
+XML blank line against the page image, and verify conversely that every visible stanza
 boundary is represented in XML. Count the verse lines between boundaries and
 compare those counts with the visual record. Do not infer a boundary from OCR
 whitespace, OCR text blocks, line coordinates, rhyme, metre or a preferred
@@ -1287,6 +1346,50 @@ Represent mottoes and quotations semantically according to the current XML
 format.
 
 A motto is normally a quotation, not a subtitle.
+
+### Mandatory visual review of every `<nonum>` line
+
+Before final proofreading, list every occurrence in the finished XML, for
+example with `rg -n '<nonum\b' WORK.xml`. Check each line and its neighbours
+against the page image, including lines immediately after a `<pb>`. Also look
+for headings and signatures still counted as verse. Record the checks in the
+page inventory's typography disposition, including spacing decisions.
+
+Check alignment, weight, letterspacing and vertical space independently.
+Keep `<nonum>` outermost, alignment inside it and emphasis on the printed words.
+For a bold, letterspaced heading separated from the surrounding verse, use:
+
+```xml
+Sidste vers før overskriften.
+
+<pb n="62" facs="069.jpg"/><nonum><center><b><w>Recitativ.</w></b></center></nonum>
+
+Første vers efter overskriften.
+```
+
+Check both sides of each block. Keep adjacent headings together when the
+print does. Avoid extra blank lines at the edges of `<poetry>` and keep the
+page marker attached to the first content on the page. Do not infer styling
+from a repeated label alone. Recheck verse numbering, stanza boundaries and
+page transitions after editing.
+
+For centered non-verse lines in poems, use `<nonum><center>…</center></nonum>`.
+Compare each line with the facsimile. Inside `<center>`, use `<b>` for bold
+type, `<small>` for smaller type, `<w>` for letterspacing and `<i>` for italics.
+Combine these tags where the print combines styles. Use blank XML lines to
+reproduce visible gaps before, between or after headings, speaker names,
+stage directions and tune indications. Keep closely set lines together.
+This spacing does not mark a stanza boundary.
+
+For example, a bold chapter heading with a smaller subtitle and a gap before
+the first verse looks like this:
+
+```xml
+<nonum><center><b>Første Capitel.</b></center></nonum>
+<nonum><center><small>Min Fødsel.</small></center></nonum>
+
+Hvorfra jeg kom, da jeg blev til,
+```
 
 Always separate a closing author or translator signature (Danish:
 forfattersignatur) or source credit (kildeangivelse) from the poem or prose
@@ -1703,7 +1806,7 @@ Create and verify the checkpoint with:
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js create \
   /tmp/<work>-checkpoint.json /tmp/<work>-findings.jsonl \
   /tmp/<work>-pages.jsonl /tmp/<work>-review.json \
-  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json
+  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json SOURCE.pdf SCRATCH
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js verify \
   /tmp/<work>-checkpoint.json
 ```
@@ -1817,6 +1920,7 @@ For a complete import, all applicable items below must be true:
 - [ ] The findings JSONL register preserves every finding and has no `open` or
       `fixed` status.
 - [ ] The PDF's existing OCR layer was not trusted as the transcription source.
+- [ ] The primary OCR model was selected by verified CER for this PDF.
 - [ ] OCR working images were rendered at 300 DPI.
 - [ ] The generated facsimile was synchronized to the Kalliope server and
       `npm run check-facsimiles` passed against the public `000.jpg`.
@@ -1833,6 +1937,9 @@ For a complete import, all applicable items below must be true:
       is represented in XML; boundaries concealed by a page break were assessed
       as specified in section 9. Editorial spacing before signatures and source
       credits follows section 12.
+- [ ] Every `<nonum>` line and its surroundings were checked against the
+      facsimile for alignment, bold type, letterspacing and blank lines on
+      both sides. The page inventory records the result (section 12).
 - [ ] Every verse line's horizontal position was visually checked; indented
       lines were not converted to stanza breaks or flattened by OCR.
 - [ ] Every relevant page was visually checked for italic, letterspaced and
@@ -1858,6 +1965,10 @@ For a complete import, all applicable items below must be true:
       crosses a page boundary and the work consequently has no `<pb>`.
 - [ ] Every relevant poem was included.
 - [ ] Every relevant prose text was included as its own text entry.
+- [ ] Ved et udvalg af lyrik eller lyrik og noveller beskriver den redaktionelle
+      værknote, hvilke bidrag der er medtaget, og sideoversigten dækker hele
+      publikationen.
+- [ ] Tidsskriftsafsnit står under deres trykte numre med kontrolleret afsnitsantal og gensidige føljetonlinks; oversættelser er knyttet til oversætteren.
 - [ ] Every prose paragraph's boundaries, first-line indentation and
       inter-paragraph spacing were visually checked in both proofreading
       passes; paragraph spacing follows the facsimile, with the signature/source

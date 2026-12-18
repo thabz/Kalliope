@@ -161,7 +161,7 @@ Mænd af Mod og Mænd af Ære!
     <event>1901-04-26</event>
   </dates>
   <source pages="8-13"/>
-  <keywords>lejlighedsdigtning</keywords>
+  <keywords>lejlighedsdigtning,sneedorffhc</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -802,6 +802,9 @@ En anden, større Leir!
   </dates>
   <source pages="36-40"/>
   <keywords>lejlighedsdigtning,andersen</keywords>
+  <places>
+    <place ref="odense" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1210,6 +1213,9 @@ Os som Brødre mindes!
   </dates>
   <source pages="52-56"/>
   <keywords>lejlighedsdigtning,ottave-rime</keywords>
+  <places>
+    <place ref="second-christiansborg-palace" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1393,6 +1399,9 @@ At Danmarks Fremtid er kun I, dets Sønner!
   <firstline>Tre Snekker stevned en Foraarsdag</firstline>
   <source pages="60-62"/>
   <keywords>lejlighedsdigtning,kuplet</keywords>
+  <places>
+    <place ref="jutland" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

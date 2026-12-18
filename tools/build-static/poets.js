@@ -1,3 +1,4 @@
+import { sourceWorkKey } from './work-cache.js';
 import fs from 'fs';
 import { countries } from '../../common/commondata.js';
 import { flagMap } from '../../common/flags.js';
@@ -19,6 +20,7 @@ import {
   safeGetText,
   safeGetAttr,
   getChildByTagName,
+  getChildrenByTagName,
   getElementsByTagName,
 } from './xml.js';
 import { hasExternalIdentifiers } from './external-identifiers.js';
@@ -40,9 +42,11 @@ const knownPoetLanguages = new Set([
   'es',
   'nl',
   'is',
+  'fo',
   'cs',
   'pl',
   'ru',
+  'uk',
   'un',
   'it',
 ]);
@@ -139,9 +143,16 @@ const build_poets_first_pass = async collected => {
   let collected_poets = globalForceReload
     ? new Map()
     : new Map(loadCachedJSON('collected.poets') || []);
-  const force_reload = collected_poets.size === 0;
+  const poetIds = new Set(all_poet_ids());
   let found_changes = false;
-  for (const id of all_poet_ids()) {
+  for (const id of collected_poets.keys()) {
+    if (poetIds.has(id) === false) {
+      collected_poets.delete(id);
+      found_changes = true;
+    }
+  }
+  const force_reload = collected_poets.size === 0;
+  for (const id of poetIds) {
     const infoFilename = `fdirs/${id}/info.xml`;
     if (!fs.existsSync(infoFilename)) {
       throw new Error(`Missing info.xml in fdirs/${id}.`);
@@ -203,7 +214,10 @@ const build_poets_first_pass = async collected => {
     const firstname = safeGetText(nameE, 'firstname');
     const lastname = safeGetText(nameE, 'lastname');
     const fullname = safeGetText(nameE, 'fullname');
-    const pseudonym = safeGetText(nameE, 'pseudonym');
+    const pseudonyms = getChildrenByTagName(nameE, 'pseudonym')
+      .map(element => element.textContent.trim())
+      .filter(name => name.length > 0);
+    const pseudonym = pseudonyms.length > 0 ? pseudonyms.join(', ') : null;
     const christened = safeGetText(nameE, 'christened');
     const realname = safeGetText(nameE, 'realname');
     const sortname = safeGetText(nameE, 'sortname');
@@ -299,9 +313,30 @@ const build_poets_first_pass = async collected => {
   return collected_poets;
 };
 
+export const poetDebuts = (texts, works) => texts
+  .filter(text => text.debut === true)
+  .map(text => {
+    const work = works.get(sourceWorkKey(text));
+    return {
+      id: text.id,
+      title: text.title,
+      date: text.dates?.published ?? work?.published ?? work?.year ?? null,
+    };
+  });
+
 const build_poets_json = collected => {
   const poetMetadataDirty = new Set(collected.changedWorkPoetIds ?? []);
+  const parserModified = isFileModified('tools/build-static/poets.js');
   collected.poets.forEach((poet, id) => {
+    if (parserModified === true) {
+      poetMetadataDirty.add(id);
+    }
+    const debuts = poetDebuts(collected.textsByPoet?.get(id) ?? [], collected.works);
+    if (JSON.stringify(debuts) !== JSON.stringify(poet.debuts ?? [])) {
+      if (debuts.length > 0) poet.debuts = debuts;
+      else delete poet.debuts;
+      poetMetadataDirty.add(id);
+    }
     const mentions = collected.person_or_keyword_refs.get(id);
     const has_mentions =
       (mentions != null &&

@@ -179,6 +179,30 @@ Et citat
     );
   });
 
+  it('removes blank lines between metadata fields', () => {
+    const xml = `<text id="test">
+<head>
+  <title>Titel</title>
+
+  <source pages="1"/>
+
+  <places><place ref="test" relation="subject"/></places>
+</head>
+<body><poetry>Linje</poetry></body>
+</text>
+`;
+    const formatted = formatWorkXml(xml);
+
+    expect(formatted).toContain(
+      '<title>Titel</title>\n' +
+        '  <source pages="1"/>\n' +
+        '  <places>\n' +
+        '    <place ref="test" relation="subject"/>\n' +
+        '  </places>',
+    );
+    expect(formatWorkXml(formatted)).toBe(formatted);
+  });
+
   it('uses the canonical order for every supported text metadata field', () => {
     const order = [
       'suptitle',

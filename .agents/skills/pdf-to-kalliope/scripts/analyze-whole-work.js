@@ -180,6 +180,7 @@ const analyzeWholeWork = (xml, options = {}) => {
     : preparePoetryGeometry({
       xml,
       variantsByFacsimile: options.variantsByFacsimile,
+      fragmentManifest: options.fragmentManifest ?? null,
     });
   const runInPreparation = options.variantsByFacsimile == null ? null : prepareRunInGeometry({
     xml, variantsByFacsimile: options.variantsByFacsimile,
@@ -374,15 +375,17 @@ const analyzeWholeWork = (xml, options = {}) => {
 };
 
 const main = () => {
-  const [xmlFile, tsvDirectory] = process.argv.slice(2);
+  const [xmlFile, tsvDirectory, fragmentManifestFile] = process.argv.slice(2);
   if (!xmlFile) {
-    console.error('Brug: node analyze-whole-work.js WORK.xml [TSV_DIRECTORY]');
+    console.error('Brug: node analyze-whole-work.js WORK.xml [TSV_DIRECTORY] [FRAGMENT_MANIFEST.json]');
     process.exitCode = 2;
     return;
   }
   const options = tsvDirectory == null
     ? {}
-    : { variantsByFacsimile: loadTsvVariants(tsvDirectory) };
+    : { variantsByFacsimile: loadTsvVariants(tsvDirectory),
+      fragmentManifest: fragmentManifestFile == null ? null :
+        JSON.parse(fs.readFileSync(fragmentManifestFile, 'utf8')) };
   console.log(JSON.stringify(
     analyzeWholeWork(fs.readFileSync(xmlFile, 'utf8'), options),
     null,

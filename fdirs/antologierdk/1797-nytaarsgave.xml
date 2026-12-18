@@ -834,6 +834,9 @@ Som svulme i mit Bryst.
 <head>
   <title>Afsked med Viisdommen</title>
   <firstline>Flye, Viisdom, flye! Din kolde Stemme</firstline>
+  <notes>
+    <note editorial="true">Mottoet er vers 29–30 af Properts’ <xref poem="properts2026120204"/>.</note>
+  </notes>
   <source pages="39-41" facsimile-pages="46-48"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1688,6 +1691,11 @@ Da, Fromme, ved mit Hvilested
   <title>Til min Søn</title>
   <subtitle>med Cancellieraad <w>Atkes</w> Portrait.</subtitle>
   <firstline>Min Søn! min ældste, tag den Gave</firstline>
+  <notes>
+    <!-- https://biografiskleksikon.lex.dk/P.A._Castberg og https://runeberg.org/dbl/3/0220.html
+    Jf. første strofe om den ældste søn og navnet Atke. -->
+    <note editorial="true">Digtet er skrevet til <a person="castberg">Peter Atke Castberg</a> (1779–1823), Magdalene Sophie Buchholms søn af første ægteskab.</note>
+  </notes>
   <source pages="77-80" facsimile-pages="84-87"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2146,12 +2154,15 @@ For min unge Sjel saa dyrebar.
 <head>
   <title>Lille Hans,</title>
   <subtitle>
-    <line>en sjælandsk Idyl<footnote>Fortsættelse af <xref poem="anonym1700dk2026110801"/>, see Nytaarsg. 1795. S. 3. ff.</footnote>.</line>
+    <line>en sjælandsk Idyl<footnote>Fortsættelse af »Birthe«, see Nytaarsg. 1795. S. 3. ff.</footnote>.</line>
     <line>min gode Ven, C. H., tilegnet.</line>
   </subtitle>
   <toctitle>Lille Hans</toctitle>
   <linktitle>Lille Hans</linktitle>
   <firstline>Blød, skyefri glimter Morgenrøden frem</firstline>
+  <notes>
+    <note editorial="true">Fortsættelse af <xref poem="anonym1700dk2026110801"/>.</note>
+  </notes>
   <source pages="97-111" facsimile-pages="104-118"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3992,8 +4003,11 @@ Jeg fandt i Livets værste Dage her!
 <text id="baggesen2026110304" author="baggesen" variant="baggesen2002012802">
 <head>
   <title>Til de ni Muser</title>
-  <subtitle>Apollo den Syttende.<footnote>See: <a poem="baggesen2026102206"><w>Til de ni Muser af Apollo den Sextende</w></a> i Nytaarsgave for Damer 1792. S. 214.</footnote></subtitle>
+  <subtitle>Apollo den Syttende.<footnote>See: <w>Til de ni Muser af Apollo den Sextende</w> i Nytaarsgave for Damer 1792. S. 214.</footnote></subtitle>
   <firstline>For fire Sekler siden (fire Aar</firstline>
+  <notes>
+    <note editorial="true">Se <xref poem="baggesen2026102206"/>.</note>
+  </notes>
   <source pages="180-185" facsimile-pages="187-192"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

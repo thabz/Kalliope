@@ -285,6 +285,9 @@ Som Dyd med Skjæbne sone vil.
     <line>Oversat af det Græske</line>
   </subtitle>
   <firstline>Krigsgudens Datter, Kjækhed, var mig hilset</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Melinnos <xref type="translation" poem="melinno2026120201"/>. Trykket tilskriver digtet Erinna.</note>
+  </notes>
   <source pages="14-15"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2021,18 +2024,19 @@ Tilintetgjør det, hvad din Mund befaler.
   <title>Afsked med Viisdommen</title>
   <firstline>Fly, Viisdom, fly! Din høje Stemme</firstline>
   <notes>
-    <note editorial="true">Mottoet lyder i H.E. Butlers oversættelse ,,He errs that seeks to set a term to the frenzy of love; true love hath no bound.''</note>
+    <note editorial="true">Mottoet er vers 29–30 af Properts’ <xref poem="properts2026120204"/>.</note>
     <note editorial="true">Siden 97 er fejlnummeret 79.</note>
   </notes>
   <source pages="97-99"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph lang="la">
+<i>Errat, qui finem vesani quærit amoris:</i>
+<i>Verus amor nullum novit habere modum.</i>
+<right><w>Propertius.</w></right>
+</epigraph>
 <poetry>
-<nonum><right><i>Errat, qui finem vefani quærit amoris:</i></right></nonum>
-<nonum><right><i>Verus amor nullum novit habere modum.</i></right></nonum>
-<nonum><right><w>Propertius.</w></right></nonum>
-
     Fly, Viisdom, fly! Din høje Stemme
 Min elskovdrukne Sjel ej røres ved.
 I Lænker Stormen kast! Bjergfossens Fart du hemme!
@@ -3241,6 +3245,9 @@ Triumph! Det store Sekel kommer.
     <note editorial="true">Gendigtning af Marie-Joseph Chénier: <xref type="translation" poem="chenier2018083101"/>.</note>
   </notes>
   <source pages="157-159" facsimile-pages="169-171" />
+  <places>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3406,6 +3413,9 @@ Nei, <w>Lauras</w> Hjerte du til Elskov smelte,
   <title>Amors Billede</title>
   <subtitle>Efter Propertius</subtitle>
   <firstline>Hvo det end var, der først som Barn os Amor malte</firstline>
+  <notes>
+    <note editorial="true">Fri gendigtning af Properts’ <xref type="translation" poem="properts2026120203"/>.</note>
+  </notes>
   <source pages="166-167" facsimile-pages="178-179" />
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4211,6 +4221,9 @@ vær Konge for den hele Jord!
     <note editorial="true">Travesti over Horats’ <xref type="translation" poem="horats2026111001"/>.</note>
   </notes>
   <source pages="202-204" facsimile-pages="214-216" />
+  <places>
+    <place ref="hungary" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5019,6 +5032,9 @@ Før vi vil bære Troldomsdaand,
   <subtitle>Mel. Den Mand er uværdig til Livet at smage</subtitle>
   <firstline>Den Mand er en Nidding, som kan sig betænke</firstline>
   <source pages="238-241" facsimile-pages="250-253" />
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -15,12 +15,14 @@ export const flagMap = Object.freeze(Object.assign(Object.create(null), {
   fi: '🇫🇮',
   ru: '🇷🇺',
   is: '🇮🇸',
+  fo: '🇫🇴',
   ch: '🇨🇭',
   at: '🇦🇹',
   pt: '🇵🇹',
   pl: '🇵🇱',
   cz: '🇨🇿',
   tr: '🇹🇷',
+  ua: '🇺🇦',
 }));
 
 export const poetFlag = poet => {

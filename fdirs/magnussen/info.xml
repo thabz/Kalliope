@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="magnussen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johannes Julius Claudi</firstname>
+    <lastname>Magnussen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1848-06-11</date>
+      <place>Aalborg</place>
+    </born>
+    <dead>
+      <date>1906-05-23</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De kontrollerede biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q52155374</wikidata>
+    <viaf>1399519</viaf>
+    <gnd>116679255</gnd>
+    <danskforfatterleksikon-dk>MJohannesMagnussenf1848</danskforfatterleksikon-dk>
+    <runeberg-org>magnujoj</runeberg-org>
+    <gutenberg-org>35876</gutenberg-org>
+    <kb-creator>Magnussen Johannes</kb-creator>
+    <kb-creator>Magnussen Johs</kb-creator>
+  </identifiers>
+  <!-- Identitet, fødsel og forfattervirksomhed: https://runeberg.org/dbl/11/0053.html og https://runeberg.org/dbl/11/0054.html; dødsdato: https://danskforfatterleksikon.dk/1850/MJohannesMagnussenf1848.htm -->
+</person>

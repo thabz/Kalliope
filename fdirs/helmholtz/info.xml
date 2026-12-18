@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="helmholtz" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Hermann Ludwig Ferdinand von</firstname>
+    <lastname>Helmholtz</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q60024 -->
+  <period>
+    <born>
+      <date>1821-08-31</date>
+      <place>Potsdam</place>
+    </born>
+    <dead>
+      <date>1894-09-08</date>
+      <place>Charlottenburg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen entydig periodeplacering i den gengivne biografi."/>
+  <identifiers>
+    <wikidata>Q60024</wikidata>
+    <wikipedia-da>Hermann von Helmholtz</wikipedia-da>
+    <wikipedia-en>Hermann von Helmholtz</wikipedia-en>
+    <wikipedia-fr>Hermann von Helmholtz</wikipedia-fr>
+    <wikipedia-de>Hermann von Helmholtz</wikipedia-de>
+    <viaf>51690801</viaf>
+    <gnd>11854893X</gnd>
+    <lex-dk>Hermann_von_Helmholtz</lex-dk>
+    <runeberg-org>helmhher</runeberg-org>
+  </identifiers>
+</person>

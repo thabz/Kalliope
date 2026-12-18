@@ -514,7 +514,7 @@ Den Kjærlighed, du skjænker til din Søn.
   <toctitle><num>III.</num>Tempel og Museum</toctitle>
   <firstline>I Syracusa stod</firstline>
   <dates>
-    <performed>1838-03-27</performed>
+    <performed>1837-03-27</performed>
   </dates>
   <notes>
     <note>Digtet <w>Tempel og Museum</w> blev skrevet og fremsagt paa den Tid, da Ønsket om et offentligt Museum for de Thorvaldsenske Arbejder fra flere Sider var blevet udtalt.</note>
@@ -1558,6 +1558,9 @@ Han segned' for Landet, for Frihed og Ret.
     <line><w>Mel.</w> O. hvor gjerne saae jeg ikke</line>
   </subtitle>
   <firstline>Ak, I lyse Sommerdage!</firstline>
+  <dates>
+    <event>1855-01-03</event>
+  </dates>
   <source pages="62-64"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4464,6 +4467,9 @@ Over din Nakke, Ran, og din Hals!
   <title>Hyrdens Sang paa Samsø</title>
   <firstline>Kong Yngve hedder han, Sverrigs Drot</firstline>
   <source pages="188-190"/>
+  <places>
+    <place ref="samso" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6456,6 +6462,9 @@ For dit Sværd, for Tyrfing du falde!
     <note><w>Embla</w>, Menneskernes Stammemoder.</note>
   </notes>
   <source pages="263-268"/>
+  <places>
+    <place ref="samso" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

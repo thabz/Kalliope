@@ -336,6 +336,13 @@ const htmlToXml = (html, collected, isPoetry, context) => {
       options.displayNum = l.match(/<num>(.*)<\/num>/)[1];
       l = l.replace(/<num>(.*)<\/num>/, '');
     }
+    if (isPoetry === true) {
+      l = l.replace(/<margin\s+side=["']right["']\s*>(.*?)<\/margin>/g,
+        (_, text) => {
+          options.rightMargin = text;
+          return '';
+        });
+    }
     if (isPoetry && l.indexOf('<margin>') > -1) {
       options.margin = l.match(/<margin>(.*)<\/margin>/)[1];
       l = l.replace(/<margin>(.*)<\/margin>/, '');

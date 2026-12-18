@@ -1,17 +1,17 @@
 import { execFileSync } from 'child_process';
 import { loadTrackedWorkFiles } from '../../tools/libs/work-files.js';
-import { parseWorkTextIds } from '../../tools/libs/text-id.js';
+import { hasPublicationPrefix, parseWorkTextIds } from '../../tools/libs/text-id.js';
 import {
   collectTextIdsAtRef,
   newTextIdErrors,
 } from '../../tools/validate-new-text-ids.js';
 
 describe('tracked work corpus text and section ids', () => {
-  it('never uses an anthology id for any text or section', () => {
+  it('never uses an anthology or periodical id for any text or section', () => {
     const issues = loadTrackedWorkFiles().flatMap(({ content, filename }) =>
       parseWorkTextIds(content, filename).texts,
     ).filter(({ id }) =>
-      id.startsWith('antologier') === true,
+      hasPublicationPrefix(id) === true,
     ).map(({ filename, id, poetId }) => `${filename}: ${id} belongs to ${poetId}`);
 
     expect(issues).toEqual([]);

@@ -59,6 +59,9 @@ Jeg har kun at tilføie, at jeg ifjor indsendte Comedien ,,Cromwells Søn'' til 
     <note editorial="true" type="credits">Bidrag fra Sven Sørensen.</note>
   </notes>
   <source pages="81-82"/>
+  <places>
+    <place ref="odense" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1294,6 +1297,9 @@ Under Skyglands og Stjerneskjær!
   <title>Sang ved Guttenbergfesten</title>
   <subtitle>(Afsjungen af Typographerne i <w>Odense</w> den 24 Juni 1840.)</subtitle>
   <firstline>Vift frit paa Nutids Bølge</firstline>
+  <dates>
+    <performed>1840-06-24</performed>
+  </dates>
   <source pages="123-124"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -1419,6 +1425,9 @@ Det sank i de gjennemsigtige Haller.
   <title>Skildt-Tale</title>
   <subtitle>den 26 Juni 1844.</subtitle>
   <firstline>Et Skildt er dog et herligt Tegn</firstline>
+  <dates>
+    <event>1844-06-26</event>
+  </dates>
   <source pages="127-130"/>
   <places>
     <place ref="mount-lebanon" relation="mentioned"/>
@@ -2398,6 +2407,10 @@ Og over de stakkels Smaa!
   <toctitle>Kirstine Marie Thune</toctitle>
   <indextitle>Kirstine Marie Thune</indextitle>
   <firstline>Dengang Flammen greb i Gavl og Tag</firstline>
+  <dates>
+    <event>1818-02-03</event>
+    <event>1843-05-10</event>
+  </dates>
   <source pages="163-164"/>
   <quality>korrektur1,kilde,side</quality>
 </head>

@@ -368,6 +368,22 @@ const findTitleMetadataFindings = ({
       ['title', 'toctitle', 'indextitle', 'linktitle'].includes(child.tagName),
     ).forEach(element => {
       const type = element.tagName;
+      const candidate = extractedTitleCandidate(head, type);
+      const titleText = candidate == null ? '' : titleTextWithoutNotes(candidate);
+      const isNumberOnly = /^(?:[0-9]+|[IVXLCDM]+)[.)]?$/u.test(titleText) === true &&
+        /^[0-9]{4}$/u.test(titleText) === false;
+      const isEmptyNumberedTitle = candidate?.prefix != null && titleText.length === 0;
+      if (owner.tagName === 'text' && candidate != null &&
+        (isNumberOnly === true || isEmptyNumberedTitle === true)) {
+        issues.push(titleIssue({
+          file,
+          context,
+          textId,
+          candidate,
+          rule: 'number-only-title',
+          description: `${type} must not consist only of an Arabic or Roman numeral; use a num prefix with a meaningful title or first line.`,
+        }));
+      }
       const allowsFootnotes = ['title', 'toctitle'].includes(type);
       const allowedFormatting = type === 'toctitle'
         ? ['w', 'i']

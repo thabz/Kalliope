@@ -1459,6 +1459,17 @@ undtagelsesvis hele værket springer kun den aritmetiske sammenligning mellem
 sideinterval og antal `<pb>` over. Den gør ikke et ulovligt interval gyldigt og
 fravælger ikke de øvrige markørkrav.
 
+
+Ved hele paralleltekster på skiftende sider kan `<pagebreaks order="text"/>`
+erklære rækkefølge pr. tekstpost. Hver tekst skal da angive
+`source/@facsimile-sequence`, fx `44 46 48`: en strengt stigende,
+mellemrumsepareret liste af positive enbaserede fysiske facsimilesider.
+Listen angiver hovedtekstens sider, inklusive startsiden; `<pb>` skal svare
+præcis til listens øvrige sider. `facsimile-pages="44-48"` angiver fortsat
+hele det dækkende interval, inklusive noter. Noternes sideskift valideres
+særskilt og ændrer ikke hovedtekstens aktive side. Modsprogets sider kræver
+ingen kunstige markører. Uden `order="text"` gælder den eksisterende model.
+
 ### Bagudkompatibilitet
 
 Eksisterende:
@@ -2364,3 +2375,15 @@ Følgende beslutninger betragtes som låste i version 1.1:
 - Semantiske kildeoplysninger registreres også uden aktuel brugergrænseflade.
 - Usikkerhed må ikke skjules.
 - Eksisterende filer kræver ikke samlet migration.
+
+I den eksplicitte `order="text"`-model kan parallelle verscitater i en note
+bruge særskilte `<poetry facs="156.jpg">`-strømme med egne fremadgående
+`<pb>`. Begge citater kan begynde på samme side og fortsætte på næste;
+notens øvrige tekst og hovedteksten beholder hver deres aktive side.
+
+Kildens bøjningsskemaer og andre egentlige tabeller i noter kan gengives
+med `table/thead/tbody/tr/th/td`. Tabellen bevarer rækker og celler, mens
+`colspan` og `rowspan` beskriver fælles celler. Disse strukturer er tilladt
+inde i `note` og `footnote`, ikke direkte i hovedtekstens vers. Renderingen
+bevarer de semantiske HTML-elementer og kopierer kun de dokumenterede
+celleattributter. Eksempler og detaljer findes i `xml-work-format.md`.

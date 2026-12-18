@@ -2224,6 +2224,9 @@ Jeg dølger taus det andet i mit Hjerte.
   <firstline>Hvor Nemisøen ruller sit blaaliggrønne Vand</firstline>
   <source pages="85-88"/>
   <keywords>kuplet</keywords>
+  <places>
+    <place ref="lake-nemi" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -2309,7 +2312,7 @@ Dem lagde Morgensolen med sine Straaler øde.
   <linktitle>Hun sover kun</linktitle>
   <firstline>Fører mig til Gravens mørke Lund</firstline>
   <dates>
-    <written>1864-05-06</written>
+    <written>1863-05-06</written>
   </dates>
   <notes>
     <note editorial="true">Cf. <xref bible="bibellukas08,52"/>.</note>
@@ -2631,6 +2634,9 @@ Igjen til mit elskede Norden.
   <title>Colosseo</title>
   <firstline>I Aftensolen kaster</firstline>
   <source pages="105-110"/>
+  <places>
+    <place ref="colosseum" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

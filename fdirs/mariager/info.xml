@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="mariager" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peter</firstname>
+    <lastname>Mariager</lastname>
+    <pseudonym>Maria G.</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1827-07-23</date>
+      <place>Nyborg</place>
+    </born>
+    <dead>
+      <date>1894-10-07</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-16" reason="Dansk Forfatterleksikon dokumenterer bidragene i Ude og Hjemme, men giver ikke en entydig litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q5976578</wikidata>
+    <wikipedia-da>Peter Mariager</wikipedia-da>
+    <viaf>14756022</viaf>
+    <gnd>1029372543</gnd>
+    <danskforfatterleksikon-dk>MPMariager</danskforfatterleksikon-dk>
+    <runeberg-org>mariagep</runeberg-org>
+    <kb-creator>Mariager P</kb-creator>
+    <kb-creator>Mariager Peder</kb-creator>
+    <kb-creator>Mariager Peter</kb-creator>
+  </identifiers>
+</person>

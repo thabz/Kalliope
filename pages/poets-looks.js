@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { createURL } from '../common/client.js';
 import CommonData from '../common/commondata.js';
-import * as Strings from '../common/strings.js';
+import { poetListTitle } from '../common/poet-list-title.js';
 import * as Links from '../components/links.js';
 import Page from '../components/page.js';
 import Picture from '../components/picture.js';
@@ -131,17 +131,9 @@ const PoetLooksPage = (props) => {
     );
   });
 
-  let pageTitle = null;
+  const pageTitle = poetListTitle(country, lang);
   const requestPath = `/${lang}/poets/${country}/looks}`;
 
-  if (country !== 'dk') {
-    const cn = CommonData.countries.filter((c) => {
-      return c.code === country;
-    })[0];
-    pageTitle = Strings.toTitleCase(cn.adjective[lang]) + ' ' + ' digtere';
-  } else {
-    pageTitle = 'Digtere';
-  }
   return (
     <Page
       headTitle={'Digtere - Kalliope'}

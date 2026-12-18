@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="brandescec" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Edvard</firstname>
+    <lastname>Brandes</lastname>
+    <fullname>Carl Edvard Cohen Brandes</fullname>
+    <pseudonym>Karl Borel</pseudonym>
+    <pseudonym>Marcolfus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1847-10-21</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1931-12-20</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <wikidata>Q347582</wikidata>
+    <wikipedia-da>Edvard Brandes</wikipedia-da>
+    <wikipedia-en>Edvard Brandes</wikipedia-en>
+    <wikipedia-fr>Edvard Brandes</wikipedia-fr>
+    <wikipedia-de>Edvard Brandes</wikipedia-de>
+    <gravsted-dk>edvardbrandes</gravsted-dk>
+    <viaf>30334407</viaf>
+    <gnd>118856960</gnd>
+    <lex-dk>Edvard_Brandes</lex-dk>
+    <teaterleksikon-lex-dk>Edvard_Brandes</teaterleksikon-lex-dk>
+    <biografisk-leksikon-lex-dk>Edvard_Brandes</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>BEdvardBrandes</danskforfatterleksikon-dk>
+    <runeberg-org>brandcar</runeberg-org>
+    <kb-creator>Brandes Carl Edvard Cohen</kb-creator>
+    <kb-creator>Brandes Edvard</kb-creator>
+  </identifiers>
+  <!-- Identitet og livsdata: https://biografiskleksikon.lex.dk/Edvard_Brandes -->
+  <!-- Pseudonymer: https://prize.litteraturpriser.dk/aut/BEdvardBrandes.htm; Karl Borel desuden i brevvekslingen, bind V, s. 108: https://www.ronlev.dk/bibliotek/3485.pdf#page=163 -->
+</person>

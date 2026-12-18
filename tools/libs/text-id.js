@@ -1,6 +1,8 @@
 import { DOMParser } from '@xmldom/xmldom';
 import { resolveAuthorId } from '../build-static/anthologies.js';
 
+export const hasPublicationPrefix = id => /^(?:antologier|tidsskrifter)/u.test(id);
+
 const dateStampPattern = /^(\d{4})(\d{2})(\d{2})$/;
 
 export const isValidDateStamp = dateStamp => {
@@ -40,8 +42,8 @@ export const normalizeDateStamp = value => {
 };
 
 export const textIdError = ({ id, poetId }) => {
-  if (id.startsWith('antologier') === true || poetId.startsWith('antologier') === true) {
-    return `Tekst-id'et ${id} må ikke bruge antologipræfiks; angiv digterens id eller en anonym*-post ved ukendt forfatter.`;
+  if (hasPublicationPrefix(id) === true || hasPublicationPrefix(poetId) === true) {
+    return `Tekst-id'et ${id} må ikke bruge antologi- eller tidsskriftpræfiks; angiv digterens id eller en anonym*-post ved ukendt forfatter.`;
   }
   if (poetId.length === 0) {
     return `Teksten ${id} har intet effektivt digter-id.`;
@@ -79,8 +81,8 @@ export const textIdParts = ({ id, poetId }) => {
 };
 
 export const nextTextId = ({ poetId, dateStamp, existingIds }) => {
-  if (poetId.startsWith('antologier') === true) {
-    throw new Error('Antologipræfiks er ikke tilladt; angiv --author med digterens id eller en anonym*-post ved ukendt forfatter.');
+  if (hasPublicationPrefix(poetId) === true) {
+    throw new Error('Antologi- eller tidsskriftpræfiks er ikke tilladt; angiv --author med digterens id eller en anonym*-post ved ukendt forfatter.');
   }
   if (poetId.length === 0) {
     throw new Error('Digter-id må ikke være tomt.');

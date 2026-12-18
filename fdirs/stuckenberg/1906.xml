@@ -4433,6 +4433,9 @@ det blev dog dig selv - alene.
   <title>Seinen</title>
   <firstline>Jeg staar hver Morgen ved Pont neuf og ser</firstline>
   <source pages="134-135" facsimile-pages="152-153"/>
+  <places>
+    <place ref="seine" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4480,6 +4483,9 @@ og nynner sine morgenstærke Sange.
   <title>Paris</title>
   <firstline>Jeg gaar og gaar</firstline>
   <source pages="135-136" facsimile-pages="153-154"/>
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

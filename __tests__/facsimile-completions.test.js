@@ -68,3 +68,71 @@ describe('first transition to complete for facsimile works', () => {
     expect(validateFacsimileCompletion({ baseXml, headXml })).toEqual([]);
   });
 });
+
+describe('complete navigation volumes', () => {
+  const navigation = work({ qualities: [] }).replace(
+    '<workbody></workbody>', '<workbody><subwork ref="1901"/></workbody>',
+  );
+  const child = options => work(options).replace('id="1900"', 'id="1901"');
+  const validate = resolveSubwork => validateFacsimileCompletion({
+    headXml: navigation, filename: 'fdirs/test/1900.xml', resolveSubwork,
+  });
+
+  it('accepts a navigation volume only after checking its complete child', () => {
+    const resolver = jest.fn(() => child());
+    expect(validate(resolver)).toEqual([]);
+    expect(resolver).toHaveBeenCalledWith('1901', 'test');
+  });
+
+  it('requires a resolver for navigation references', () => {
+    expect(validate(null)).toEqual([expect.stringContaining('uden en resolver')]);
+  });
+
+  it('rejects a missing child', () => {
+    expect(validate(() => null)).toEqual([expect.stringContaining('findes ikke')]);
+  });
+
+  it('rejects a resolved work with the wrong identity', () => {
+    expect(validate(() => work())).toEqual([expect.stringContaining('forkert identitet')]);
+  });
+
+  it('checks nested navigation through its grandchildren', () => {
+    const nested = child({ qualities: [] }).replace(
+      '<workbody></workbody>', '<workbody><subwork ref="1902"/></workbody>',
+    );
+    const grandchild = work({ qualities: ['korrektur1'] }).replace('id="1900"', 'id="1902"');
+    expect(validate(id => id === '1901' ? nested : grandchild)).toEqual([
+      expect.stringContaining('fdirs/test/1902.xml: test1 mangler kvalitetsmærkerne korrektur2'),
+    ]);
+  });
+
+  it('rejects an incomplete child', () => {
+    expect(validate(() => child({ status: 'incomplete' }))).toEqual([
+      expect.stringContaining('er ikke komplet'),
+    ]);
+  });
+
+  it('requires the child to satisfy text, attestation and errata requirements', () => {
+    const errors = validate(() => child({ qualities: ['korrektur1'], proofreadings: '', errata: '' }));
+    expect(errors).toEqual(expect.arrayContaining([
+      expect.stringContaining('korrektur2'),
+      expect.stringContaining('<proofreadings>'),
+      expect.stringContaining('<errata>'),
+    ]));
+  });
+
+  it('rejects cyclic navigation', () => {
+    const nested = child({ qualities: [] }).replace(
+      '<workbody></workbody>', '<workbody><subwork ref="1900"/></workbody>',
+    );
+    expect(validate(id => id === '1901' ? nested : navigation)).toEqual([
+      expect.stringContaining('cyklisk'),
+    ]);
+  });
+
+  it('still rejects an empty work without text or subworks', () => {
+    expect(validateFacsimileCompletion({ headXml: work({ qualities: [] }) })).toEqual([
+      expect.stringContaining('mindst én tekstpost'),
+    ]);
+  });
+});

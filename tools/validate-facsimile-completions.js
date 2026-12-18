@@ -63,10 +63,16 @@ const validateAttestations = (work, filename) => {
   return errors;
 };
 
-const validateQuality = (work, filename) => {
+const validateQuality = (work, filename, { resolveSubwork = null, ancestors = new Set() } = {}) => {
+  const key = `${work.getAttribute('author')}/${work.getAttribute('id')}`;
+  if (ancestors.has(key) === true) return [`${filename}: cyklisk underværkshenvisning`];
+  const nextAncestors = new Set([...ancestors, key]);
   const entries = textEntries(work);
-  if (entries.length === 0) return [`${filename}: et komplet facsimileværk skal indeholde mindst én tekstpost`];
-  return entries.flatMap((entry, index) => {
+  const subworks = Array.from(work.getElementsByTagName('subwork'));
+  if (entries.length === 0 && subworks.length === 0) {
+    return [`${filename}: et komplet facsimileværk skal indeholde mindst én tekstpost eller et kontrolleret underværk`];
+  }
+  const errors = entries.flatMap((entry, index) => {
     const head = directChild(entry, 'head');
     const quality = directChild(head, 'quality');
     const flags = new Set((quality?.textContent ?? '').split(',').map(value => value.trim()).filter(Boolean));
@@ -75,21 +81,45 @@ const validateQuality = (work, filename) => {
     const id = entry.getAttribute('id') ?? `${entry.nodeName}-${index + 1}`;
     return [`${filename}: ${id} mangler kvalitetsmærkerne ${missing.join(',')}`];
   });
+  subworks.forEach(reference => {
+    const ref = reference.getAttribute('ref');
+    const author = work.getAttribute('author');
+    const childFilename = `fdirs/${author}/${ref}.xml`;
+    if (resolveSubwork == null) {
+      errors.push(`${filename}: underværket ${ref} kan ikke kontrolleres uden en resolver`);
+      return;
+    }
+    const child = parseWork(resolveSubwork(ref, author));
+    if (child == null || child.getAttribute('id') !== ref || child.getAttribute('author') !== author) {
+      errors.push(`${filename}: underværket ${ref} findes ikke eller har forkert identitet`);
+      return;
+    }
+    if (isComplete(child) !== true) {
+      errors.push(`${filename}: underværket ${ref} er ikke komplet`);
+      return;
+    }
+    if (hasFacsimile(child) === true) {
+      errors.push(...validateAttestations(child, childFilename));
+      errors.push(...validateErrata(child, childFilename, { requireDeclaration: true }));
+    }
+    errors.push(...validateQuality(child, childFilename, { resolveSubwork, ancestors: nextAncestors }));
+  });
+  return errors;
 };
 
-const validateFacsimileCompletion = ({ baseXml = null, headXml, filename = 'værk.xml' }) => {
+const validateFacsimileCompletion = ({ baseXml = null, headXml, filename = 'værk.xml', resolveSubwork = null }) => {
   const head = parseWork(headXml);
   if (head == null) return [];
   const base = parseWork(baseXml);
   if (isComplete(head) !== true || hasFacsimile(head) !== true || isComplete(base) === true) return [];
   return [
     ...validateAttestations(head, filename),
-    ...validateQuality(head, filename),
+    ...validateQuality(head, filename, { resolveSubwork }),
     ...validateErrata(head, filename, { requireDeclaration: true }),
   ];
 };
 
-const git = args => execFileSync('git', args, { encoding: 'utf8' });
+const git = args => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
 const gitShow = (revision, filename) => {
   try {
@@ -107,6 +137,7 @@ const validateChangedFacsimileCompletions = ({ baseRef, headRef }) => {
     baseXml: gitShow(baseRef, filename),
     headXml: gitShow(headRef, filename),
     filename,
+    resolveSubwork: (ref, author) => gitShow(headRef, `fdirs/${author}/${ref}.xml`),
   }));
 };
 

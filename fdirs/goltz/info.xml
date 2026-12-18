@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="goltz" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Colmar Freiherr von der</firstname>
+    <lastname>Goltz</lastname>
+    <pseudonym>W. von Dünheim</pseudonym>
+    <fullname>Wilhelm Leopold Colmar Freiherr von der Goltz</fullname>
+  </name>
+  <!-- Navneform efter https://danskforfatterleksikon.dk/1850u/u16993.htm -->
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte biografiske kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- Livsdata kontrolleret 2026-12-04: https://runeberg.org/salmonsen/2/9/0904.html -->
+  <!-- Supplerende livsdata: https://www.deutsche-biographie.de/sfz21654.html -->
+  <period>
+    <born>
+      <date>1843-08-12</date>
+      <place>Bielkenfeld, Østpreussen</place>
+    </born>
+    <dead>
+      <date>1916-04-19</date>
+      <place>Bagdad</place>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q57760</wikidata>
+    <wikipedia-en>Colmar Freiherr von der Goltz</wikipedia-en>
+    <wikipedia-fr>Colmar von der Goltz</wikipedia-fr>
+    <wikipedia-de>Colmar von der Goltz</wikipedia-de>
+    <viaf>39497394</viaf>
+    <gnd>118696319</gnd>
+    <lex-dk>Colmar_von_der_Goltz</lex-dk>
+    <danskforfatterleksikon-dk>u16993</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Identitet og livsdata: https://catalogue.bnf.fr/ark:/12148/cb126096051; https://www.stadtarchiv-bielefeld.de/Portals/0/PDFs/LgB%20digital/JBHV/66JBHV1968-69.pdf#page=113 -->
+</person>

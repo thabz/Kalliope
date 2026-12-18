@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="daponte" country="it" lang="it" type="poet">
+  <name>
+    <firstname>Lorenzo</firstname>
+    <lastname>Da Ponte</lastname>
+    <christened>Emanuele Conegliano</christened>
+  </name>
+  <!-- Livsdata efter https://www.wikidata.org/wiki/Q268166 -->
+  <period>
+    <born>
+      <date>1749-03-10</date>
+      <place>Ceneda</place>
+    </born>
+    <dead>
+      <date>1838-08-17</date>
+      <place>New York</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder i de undersøgte kilder."/>
+  <identifiers>
+    <wikidata>Q268166</wikidata>
+    <wikipedia-da>Lorenzo da Ponte</wikipedia-da>
+    <wikipedia-en>Lorenzo Da Ponte</wikipedia-en>
+    <wikipedia-fr>Lorenzo Da Ponte</wikipedia-fr>
+    <wikipedia-de>Lorenzo Da Ponte</wikipedia-de>
+    <viaf>41838569</viaf>
+    <gnd>118678841</gnd>
+    <lex-dk>Lorenzo_da_Ponte</lex-dk>
+    <danskforfatterleksikon-dk>u2401</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Kilde: https://catalogue.bnf.fr/ark:/12148/cb118983814 (navn, fødenavn og livsdatoer). Se scratchmanifest for dokumenteret uafhængig kildekontrol. -->
+</person>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gongora" country="es" lang="es" type="poet">
+  <name>
+    <firstname>Luis de</firstname>
+    <lastname>Góngora</lastname>
+    <fullname>Luis de Góngora y Argote</fullname>
+  </name>
+  <!-- Navneform efter https://www.wikidata.org/wiki/Q219744 -->
+  <!-- Livsdata kontrolleret 2026-12-04: https://www.cervantesvirtual.com/portales/luis_de_gongora/autor_biografia/ -->
+  <period>
+    <born>
+      <date>1561-07-11</date>
+      <place>Córdoba</place>
+    </born>
+    <dead>
+      <date>1627-05-23</date>
+      <place>Córdoba</place>
+    </dead>
+  </period>
+  <literary-periods>es-guldalder</literary-periods>
+  <identifiers>
+    <wikidata>Q219744</wikidata>
+    <wikipedia-da>Luis de Góngora y Argote</wikipedia-da>
+    <wikipedia-en>Luis de Góngora</wikipedia-en>
+    <wikipedia-fr>Luis de Góngora</wikipedia-fr>
+    <wikipedia-de>Luis de Góngora</wikipedia-de>
+    <viaf>12309145</viaf>
+    <gnd>11854070X</gnd>
+    <lex-dk>Luis_de_Góngora_y_Argote</lex-dk>
+    <danskforfatterleksikon-dk>u16994</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

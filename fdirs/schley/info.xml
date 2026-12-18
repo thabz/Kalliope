@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schley" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Ludolf Gottfried</firstname>
+    <lastname>Schley</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1798-01-05</date>
+      <place>Lübeck</place>
+    </born>
+    <dead>
+      <date>1859-06-04</date>
+      <place>Libau</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-12" reason="ADB og BBLD beskriver Schleys digte og oversættelser fra svensk uden at knytte ham til en bestemt litterær strømning."/>
+  <identifiers>
+    <wikidata>Q11178492</wikidata>
+    <wikipedia-de>Ludolf Gottfried Schley</wikipedia-de>
+    <viaf>37690941</viaf>
+    <gnd>117326917</gnd>
+  </identifiers>
+  <!-- Livsdata og navneformer: https://www.deutsche-biographie.de/sfz78480.html og https://bbld.de/0000000122784449. I Kjøbenhavns-Posten 1827 står Ludolph Schley. -->
+  <biography-status status="not-found" checked-on="2026-12-12">
+    <checked-source id="dbl1">Bind 15, registeret går fra Schletter til Schlichting. https://runeberg.org/dbl/15/</checked-source>
+    <checked-source id="dbl2">Intet opslag om Schley i bind 21, Schack til Siegumfeldt. https://www.rosekamp.dk/DBL_All/DBL_21_text.pdf</checked-source>
+    <checked-source id="salmonsen2">Bind 21 har alene Winfield Scott Schley under efternavnet. https://runeberg.org/salmonsen/2/21/0032.html</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Schley i registeret. https://runeberg.org/salmonsen/2/26/</checked-source>
+    <checked-source id="salmonsen4">Intet opslag om Schley ved Schleyer. https://runeberg.org/salmonsen/4/1475.html</checked-source>
+    <note>Den tyske digter og oversætter virkede især i Libau. De danske forfatterleksika dækker ikke hans tyske forfatterskab.</note>
+  </biography-status>
+</person>

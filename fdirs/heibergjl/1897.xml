@@ -584,6 +584,9 @@ Hvor mit Hjerte har sit rette Hjem!
   </notes>
   <source/>
   <keywords>oehlenschlaeger</keywords>
+  <places>
+    <place ref="soro" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -1072,6 +1075,9 @@ Tør offres Danmarks Haab af Skjalden.
     <line>Fremsagt af Fru Heiberg.</line>
   </subtitle>
   <firstline>Den femte Marts er kommen igjen</firstline>
+  <dates>
+    <performed>1843-03-05</performed>
+  </dates>
   <notes>
     <note editorial="true">Weyse er komponisten <a person="weyse">C. E. F. Weyse</a>.</note>
     <note editorial="true" type="credits">Bidrag fra Svend Andersen.</note>

@@ -489,9 +489,6 @@ Mens Manden bereder til Vandring.
 <head>
   <title>Det døende Barn</title>
   <firstline>Moder, jeg er træt, nu vil jeg sove</firstline>
-  <notes>
-    <note editorial="true">Trykt første gang i <i>Kjøbenhavnsposten,</i> 1827 (BFN.#13)</note>
-  </notes>
   <source pages="17"/>
   <quality>korrektur1</quality>
 </head>
@@ -531,9 +528,6 @@ O, jeg er saa træt! - maa Øiet lukke -
 <head>
   <title>Graat Veir</title>
   <firstline>Den vaade Taage hænger dorsk over Mark og By</firstline>
-  <notes>
-    <note editorial="true">Trykt i Kjøbenhavns-Posten, 1827.</note>
-  </notes>
   <source pages="18"/>
   <quality>korrektur1</quality>
 </head>
@@ -1331,6 +1325,9 @@ Og her - - ja, fik I <w>Noget</w>?
   <title>Klinkekorset paa Møen</title>
   <firstline>Det er en lys, en deilig Sommernat</firstline>
   <source pages="47-51"/>
+  <places>
+    <place ref="moen" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1752,9 +1749,6 @@ For Gud jeg kun kan tolke Ønsket ret:
 <head>
   <title>Moderen med Barnet</title>
   <firstline>Hist, hvor Veien slaaer en Bugt</firstline>
-  <notes>
-    <note editorial="true">Første gang trykt i Kjøbenhavns-Posten, 1829.</note>
-  </notes>
   <source pages="63"/>
   <keywords>biedermeier</keywords>
   <quality>korrektur1</quality>
@@ -2110,9 +2104,6 @@ Thi kommer jeg med Verset her og hænger det i Blæsten.
 <head>
   <title>Snee-Dronningen</title>
   <firstline>Høit ligger paa Marken den hvide Snee</firstline>
-  <notes>
-    <note editorial="true">Første gang trykt i <i>Kjøbenhavns-Posten</i>, 1829.</note>
-  </notes>
   <source pages="76-77"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2548,9 +2539,6 @@ Og vi maae tjene som <w>Herrekort</w>.
 <head>
   <title>Oldtids huuslige Liv</title>
   <firstline>Ak, hvor romantisk smiler dog det Bjælkehuus i Dalen!</firstline>
-  <notes>
-    <note editorial="true">Første gang trykt i <i>Kjøbenhavns-Posten</i>, 1829.</note>
-  </notes>
   <source pages="90"/>
   <quality>korrektur1</quality>
 </head>
@@ -2583,6 +2571,9 @@ Med Øredask, og andet meer, hun holder dem i Tømme.
     <note editorial="true">Mottoet stammer fra Tiecks <xref poem="tieck2018042801,1-3"/>.</note>
   </notes>
   <source pages="91-94"/>
+  <places>
+    <place ref="ostergade-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

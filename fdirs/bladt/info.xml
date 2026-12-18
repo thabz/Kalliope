@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bladt" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>M. C. F. Curtius</firstname>
+    <lastname>Bladt</lastname>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Navneformen i Nytaarsgave 1869 er ikke nok til at bestemme en litterær periode."/>
+  <!-- Nytaarsgave, 1869, s. 44. https://archive.org/details/fremtidens-nytaarsgave-1869 -->
+  <biography-status status="not-found" checked-on="2026-12-13">
+    <checked-source id="dbl1">Intet selvstændigt opslag fundet på Bladt med disse initialer.</checked-source>
+    <checked-source id="dbl2">Intet sikkert match ved søgning i de indekserede registre.</checked-source>
+    <checked-source id="salmonsen2">Ingen identificerbar biografi ved søgning på navnet.</checked-source>
+    <note>Kun navneformen i trykket er lagt til grund. Intet sikkert personopslag fundet i de søgbare leksika. Livsdata uafklarede.</note>
+  </biography-status>
+  <identifiers>
+    <kb-creator>Bladt M C F Curtius</kb-creator>
+  </identifiers>
+</person>

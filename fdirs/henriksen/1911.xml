@@ -625,7 +625,7 @@ fremad mod Sejrens solomstrålte Strand,
   </subtitle>
   <firstline>Fædreland, så høj en Himmel</firstline>
   <dates>
-    <event>1910-05-05</event>
+    <event>1910-06-05</event>
   </dates>
   <source pages="35-36"/>
   <quality>korrektur1,kilde,side</quality>
@@ -1011,6 +1011,9 @@ vi vil vinde den Evigheds Vår i vort Hjærte, der aldrig kan dø.
   <title>Sjælland</title>
   <firstline>Ja, her falder Hjærtet til Hvile</firstline>
   <source pages="54-56"/>
+  <places>
+    <place ref="zealand" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1234,6 +1237,7 @@ til sildig Du blegner om Kind.
   <title>Don Quixote</title>
   <firstline>Du vidtberejste Ridder af la Mancha</firstline>
   <source pages="64-65"/>
+  <keywords>cervantes</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

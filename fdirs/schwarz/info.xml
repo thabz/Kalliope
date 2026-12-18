@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schwarz" country="dk" lang="da" type="poet">
+  <!-- Livsdata: DBL1XV1901,396–402, https://runeberg.org/dbl/15/0398.html og0403.html. GND/VIAF/Wikipedia/DFLidentifikatorer kontrolleret på https://www.wikidata.org/wiki/Q12312704. Wikidataanførsel af København som dødssted følges ikke; DBL1 siger Fredensborg. Minervaformen InstructeurSchwarts matcher Dannerfesten1805 hos DFL. Friderich/Schwartz/Schwarts er navnevarianter, ikke pseudonymer. -->
+  <name>
+    <firstname>Frederik</firstname>
+    <lastname>Schwarz</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1753-06-15</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1838-07-13</date>
+      <place>Fredensborg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="De undersøgte biografiske kilder dokumenterer forfatterskab, men ingen sikker tilknytning til katalogets litteraturperioder."/>
+  <identifiers>
+    <wikidata>Q12312704</wikidata>
+    <wikipedia-da>Frederik Schwarz</wikipedia-da>
+    <wikipedia-en>Frederik Schwarz</wikipedia-en>
+    <viaf>23023835</viaf>
+    <gnd>12245765X</gnd>
+    <biografisk-leksikon-lex-dk>Frederik_Schwarz</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>SFrederikSchwarz</danskforfatterleksikon-dk>
+    <kb-creator>Schwarz Frederik</kb-creator>
+    <kb-creator>Schwarz Frederik (Friderich)</kb-creator>
+  </identifiers>
+</person>

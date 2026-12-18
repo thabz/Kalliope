@@ -1017,6 +1017,9 @@ Min Søn skal lukke mine Øine der!
   <title>Paa Brocken</title>
   <subtitle>(Den 26de Mai 1831.)</subtitle>
   <firstline>Høit over Skyen staaer jeg her</firstline>
+  <dates>
+    <written>1831-05-26</written>
+  </dates>
   <source pages="43"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1693,6 +1696,9 @@ Og synger bag Ruden sin Vise:
   <title>Klintekorset paa Møen</title>
   <firstline>Det er en lys, en deilig Sommernat</firstline>
   <source pages="70-75"/>
+  <places>
+    <place ref="moen" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2778,6 +2784,9 @@ Nu vil han hævne sig med sine Pile.
   <title>Jylland</title>
   <firstline>Da Oldtid kun var nyfødt Skum paa Tidens stolte Vove</firstline>
   <source pages="114-116"/>
+  <places>
+    <place ref="jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3616,6 +3625,9 @@ For Gud jeg kun kan tolke Ønsket ret:
   <title>Studenter-Sang</title>
   <subtitle>(Afsjungen i Studenterforeningen den 14 Februar 1831.)</subtitle>
   <firstline>Herskere i Aandens Rige</firstline>
+  <dates>
+    <performed>1831-02-14</performed>
+  </dates>
   <source pages="155-158"/>
   <keywords>sappho</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3935,6 +3947,9 @@ Hiint store Faderbillede, vor Gud!
     <event>1832-01-28</event>
   </dates>
   <source pages="167-168"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4290,6 +4305,9 @@ Jeg lærte det af hende,
     <line>den 17 Marts 1830.</line>
   </subtitle>
   <firstline>Naar Øiet hæver sig mod Himlens Bue</firstline>
+  <dates>
+    <performed>1830-03-17</performed>
+  </dates>
   <source pages="181-183"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4658,6 +4676,9 @@ Tør jeg vel bringe den — som Svar?
   <subtitle>poetisk betragtet.</subtitle>
   <firstline>Det hele Liv, ret som det staaer</firstline>
   <source pages="197-200"/>
+  <places>
+    <place ref="ostergade-copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
