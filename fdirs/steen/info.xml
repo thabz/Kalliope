@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="steen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Adolph</firstname>
+    <lastname>Steen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1816-10-07</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1886-09-10</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som matematiker og politiker, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <kb-creator>Steen Adolph</kb-creator>
+  </identifiers>
+</person>

@@ -1,4 +1,4 @@
-import { textDateEntries, addTextDates } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
@@ -841,6 +841,11 @@ const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => 
   if (value == null || value.length === 0) {
     return;
   }
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
+  }
   if (textDatePattern.test(value) === false) {
     throw new Error(
       `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has invalid <${tagName}> in <dates>: ${value}. Expected YYYY, YYYY-MM or YYYY-MM-DD.`
@@ -1142,6 +1147,7 @@ const works_first_pass = (collected) => {
         }
         const baseText = {
           id: textId,
+          lang: safeGetAttr(part, 'lang'),
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
           ...(tagName(part) === 'text' ? extractPublicationFlags(part) : {}),

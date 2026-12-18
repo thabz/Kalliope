@@ -3,6 +3,7 @@ import { execFileSync } from 'child_process';
 import { DOMParser } from '@xmldom/xmldom';
 import { flagMap, poetFlag } from '../../common/flags.js';
 import { poetNameString } from '../../components/poetname-helpers.js';
+import { getChildByTagName } from '../../tools/build-static/xml.js';
 
 const infoXmlFiles = () =>
   execFileSync('git', ['ls-files', 'fdirs/*/info.xml'], { encoding: 'utf8' })
@@ -10,6 +11,16 @@ const infoXmlFiles = () =>
     .filter(filename => filename.length > 0);
 
 describe('info.xml RELAX NG schema', () => {
+  it('accepts multiple nonblank KB search names only in identifiers', () => {
+    const validate = (identifiers, names = '') => execFileSync('xmllint', ['--noout', '--relaxng', 'schemas/info-xml.rng', '-'], {
+      input: `<person id="test" country="dk" lang="da" type="poet"><name><lastname>Test</lastname>${names}</name><identifiers>${identifiers}</identifiers></person>`,
+      stdio: 'pipe',
+    });
+    expect(() => validate('<kb-creator>Test Hans</kb-creator><kb-creator>Test H</kb-creator>')).not.toThrow();
+    expect(() => validate('', '<kb-creator>Test Hans</kb-creator>')).toThrow();
+    expect(() => validate('<kb-creator>  </kb-creator>')).toThrow();
+  });
+
   it('rejects works elements in incoming PRs', () => {
     const xml = '<person id="test" country="dk" lang="da" type="poet"><name><lastname>Test</lastname></name><works>1900</works></person>';
     expect(() => execFileSync('xmllint', ['--noout', '--relaxng', 'schemas/info-xml.rng', '-'], {
@@ -33,10 +44,29 @@ describe('info.xml RELAX NG schema', () => {
     return {
       filename,
       id: person.getAttribute('id'),
+      type: person.getAttribute('type'),
+      identifiers: getChildByTagName(person, 'identifiers'),
       country: person.getAttribute('country'),
       nationality: person.hasAttribute('nationality')
         ? person.getAttribute('nationality') : null,
     };
+  });
+
+  it('keeps Wikidata, VIAF and GND identifiers unique across poets', () => {
+    const owners = new Map();
+    for (const { id, type, identifiers } of people()) {
+      if (type !== 'poet' || identifiers == null) continue;
+      for (const tag of ['wikidata', 'viaf', 'gnd']) {
+        const value = getChildByTagName(identifiers, tag)?.textContent.trim() ?? '';
+        if (value.length === 0) continue;
+        const key = `${tag}:${value}`;
+        if (owners.has(key) === false) owners.set(key, []);
+        owners.get(key).push(id);
+      }
+    }
+
+    const duplicates = [...owners].filter(([, ids]) => ids.length > 1);
+    expect(duplicates).toEqual([]);
   });
 
   it('requires a non-empty nationality for every country="un" entry', () => {

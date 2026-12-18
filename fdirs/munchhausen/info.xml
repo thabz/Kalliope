@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="munchhausen" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Karl Ludwig August Heino von</firstname>
+    <lastname>Münchhausen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1759-02-17</date>
+      <place>Hessisch Oldendorf</place>
+    </born>
+    <dead>
+      <date>1836-12-16</date>
+      <place>Lauenau</place>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q1732200</wikidata>
+    <wikipedia-de>Karl Ludwig August Heino von Münchhausen</wikipedia-de>
+    <gnd>118894358</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-14">
+    <checked-source id="salmonsen2">Intet opslag om Karl Ludwig August Heino von Münchhausen i det alfabetiske register hos Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen identificeret artikel om digteren i supplementets register.</checked-source>
+    <note>Den tyske forfatter er søgt under efternavnet i Salmonsen. Artiklerne om Alexander, Börries og Karl Friedrich Hieronymus von Münchhausen gælder andre personer.</note>
+  </biography-status>
+</person>

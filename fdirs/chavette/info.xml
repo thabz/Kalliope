@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="chavette" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Eugène</firstname>
+    <lastname>Chavette</lastname>
+    <realname>Eugène Vachette</realname>
+  </name>
+  <!-- Navneform efter https://www.bnf.fr/sites/default/files/2019-02/fichier_portraits_dept_estampes_lettre_C.pdf#page=154 -->
+  <!-- https://fr.wikipedia.org/wiki/Eugène_Chavette angiver 25. juni mod Wikidatas 28. juni. -->
+  <period>
+    <born>
+      <date>1827-06-25</date>
+      <place>Paris</place>
+    </born>
+    <dead>
+      <date>1902-05-16</date>
+      <place>Montfermeil</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Ingen sikker placering af visen i en litterær periode."/>
+  <identifiers>
+    <wikidata>Q472366</wikidata>
+    <wikipedia-fr>Eugène Chavette</wikipedia-fr>
+    <wikipedia-de>Eugène Chavette</wikipedia-de>
+    <viaf>46758834</viaf>
+    <gnd>116496487</gnd>
+    <danskforfatterleksikon-dk>u3817</danskforfatterleksikon-dk>
+    <gutenberg-org>6936</gutenberg-org>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-13">
+    <checked-source id="salmonsen2">Ingen artikel under Chavette eller Vachette i bind IV eller XXIV.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen af de to navne i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag fundet ved Chatham og vaccine i Den nye Salmonsen.</checked-source>
+    <note>Den franske forfatter Eugène Charlemagne Vachette skrev under navnet Eugène Chavette. De danske forfatterleksika dækker ikke hans forfatterskab.</note>
+  </biography-status>
+</person>

@@ -4,18 +4,33 @@
     <firstname>Taras</firstname>
     <lastname>Shevchenko</lastname>
     <fullname>Taras Sjevtjenko</fullname>
+    <alternative>Taras Hryhorovytj Sjevtjenko</alternative>
   </name>
+  <!-- Navneform efter https://danskforfatterleksikon.dk/1850u/u17221.htm -->
+  <!-- Livsdata efter https://www.wikidata.org/wiki/Q134958 -->
   <period>
     <born>
       <date>1814-03-09</date>
+      <place>Moryntsi</place>
     </born>
     <dead>
       <date>1861-03-10</date>
+      <place>Sankt Petersborg</place>
     </dead>
   </period>
   <literary-periods status="unclassified" checked-on="2026-12-04" reason="Ingen sikker tilknytning til katalogets perioder i de undersøgte kilder."/>
   <identifiers>
     <wikidata>Q134958</wikidata>
+    <wikipedia-da>Taras Sjevtjenko</wikipedia-da>
+    <wikipedia-en>Taras Shevchenko</wikipedia-en>
+    <wikipedia-fr>Taras Chevtchenko</wikipedia-fr>
+    <wikipedia-de>Taras Schewtschenko</wikipedia-de>
+    <viaf>71436235</viaf>
+    <gnd>118642359</gnd>
+    <lex-dk>Taras_Sjevtjenko</lex-dk>
+    <danskforfatterleksikon-dk>u17221</danskforfatterleksikon-dk>
+    <runeberg-org>sjevttar</runeberg-org>
+    <gutenberg-org>54794</gutenberg-org>
   </identifiers>
   <!-- Kilde: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CH%5CShevchenkoTaras.htm (gregorianske livsdatoer og ukrainsk identitet). Se scratchmanifest for dokumenteret uafhængig kildekontrol. -->
 </person>
