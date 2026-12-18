@@ -59,8 +59,13 @@ Stop med en kort besked, hvis ingen er ledige.
 ### 2. Kontrollér værktøjerne før reservation
 
 Ved en scannet bog skal du køre disse kommandoer, før du sender `/claim`.
-Brug en lokal kopi af Kalliope. Har du ingen, kan du hente den med
-`gh repo clone thabz/Kalliope` og gå til mappen med `cd Kalliope`.
+Kør dem fra roden af en lokal kopi af Kalliope. Har du ingen, så klon
+først hovedrepoet med navnet `upstream`, så `origin` er ledigt til dit fork.
+
+```sh
+git clone -o upstream https://github.com/thabz/Kalliope.git
+cd Kalliope
+```
 
 ```sh
 tools/ocr-environment
