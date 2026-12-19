@@ -8,6 +8,7 @@ jest.mock('../tools/libs/caching.js', () => ({
 
 import { markFileDirty } from '../tools/libs/caching.js';
 import {
+  build_textrefs,
   collectTextRefs,
   extractTextRefs,
   markChangedTextRefDestinationsDirty,
@@ -17,6 +18,18 @@ import {
 describe('text refs', () => {
   beforeEach(() => {
     markFileDirty.mockClear();
+  });
+
+  it.each([
+    ['a title footnote', 'bagger', '1836', 'bagger2002121403', 'bagger2002121404'],
+    ['an editorial note', 'boeghmfg', '1887', 'boeghmfg2026121374', 'winther2003041602'],
+  ])('builds backlinks from %s', (_, poetId, workId, source, target) => {
+    const refs = build_textrefs({
+      poets: new Map([[poetId, {}]]),
+      workids: new Map([[poetId, [workId]]]),
+      texts: new Map(),
+    });
+    expect(refs.get(target)).toEqual({ mention: [source], translation: [] });
   });
 
   it('groups ordinary refs and translations from xrefs', () => {
