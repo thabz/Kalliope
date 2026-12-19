@@ -9,10 +9,12 @@
   <period>
     <born>
       <date>1752-09-12</date>
-      <place>Thurebyholm</place>
+      <place inon="on">Thurebyholm</place>
     </born>
+    <!-- Dødsdato og -sted: Dansk Biografisk Leksikon, T.C. Bruun, afsnittet Familie, https://biografiskleksikon.lex.dk/T.C._Bruun (Kbh., Helligg.). -->
     <dead>
-      <date>1830</date>
+      <date>1830-01-26</date>
+      <place>København</place>
     </dead>
   </period>
   <literary-periods>dk-oplysningstid</literary-periods>
