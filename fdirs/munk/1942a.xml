@@ -11,27 +11,12 @@
   </proofreadings>
   <notes>
     <note>Dedikationsblad: »Til vort unge Mandskab af 9. April«</note>
-    <note>Dedikationsblad til Hans Brix:
-<poetry>
-Til Hans Brix
-Med nænsom Haand, med myndig Haand
-du sansed Sprogets Klædebon
-om Folkevisens fjerne Aand,
-og se, i Danmarks Vænge
-vi saa den ung og frigjort staa,
-og vore Hjerter maatte slaa
-saa varmt som ikke længe.
-Men Skjalden, vakt af din Bedrift,
-sprang op og skrev paa Væg den Skrift,
-der er som Slag paa Strenge.
-</poetry>
-    </note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1942a-p1.jpg" primary="true"><transcription>Kaj Munk // Niels Ebbesen // Skuespil i 5 Akter // Kjøbenhavn / Nyt Nordisk Forlag - Arnold Busck / 1942</transcription></picture>
     <picture type="frontpage" src="1942a-p2.jpg">
       <transcription>Kaj Munk // Niels Ebbesen // Nyt Nordisk Forlag. Arnold Busck / Kjøbenhavn MCMXLII</transcription>
-      <!-- Forsiden er det blå trykte omslag i KB-eksemplaret (130013940828). Kunstner og fysiske mål er ikke dokumenteret i kilden. -->
+      <!-- Forsiden er det trykte omslag i KB-eksemplaret (130013940828). Kunstner og fysiske mål er ikke dokumenteret i kilden. -->
       <!-- metadata checked: 2026-12-13 -->
     </picture>
   </pictures>
@@ -48,6 +33,7 @@ der er som Slag paa Strenge.
 
 <text id="munk2026121301" skip-index="true">
 <head>
+  <title>[Forord]</title>
   <firstline>Den danske Kirke er blevet opskræmt ved de sparsomme Tidender om, hvordan det gaar dens norske Søsterkirke</firstline>
   <source pages="3" facsimile-pages="12"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -60,6 +46,30 @@ der er som Slag paa Strenge.
 
 <right>Kaj Munk.</right>
 </prose>
+</body>
+</text>
+
+<text id="munk2026121901">
+<head>
+  <title>[Til Hans Brix]</title>
+  <indextitle>Til Hans Brix</indextitle>
+  <firstline>Med nænsom Haand, med myndig Haand</firstline>
+  <source facsimile-pages="15"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med nænsom Haand, med myndig Haand
+du sansed Sprogets Klædebon
+om Folkevisens fjerne Aand,
+og se, i Danmarks Vænge
+vi saa den ung og frigjort staa,
+og vore Hjerter maatte slaa
+saa varmt som ikke længe.
+Men Skjalden, vakt af din Bedrift,
+sprang op og skrev paa Væg den Skrift,
+der er som Slag paa Strenge.
+</poetry>
 </body>
 </text>
 
