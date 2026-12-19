@@ -43,6 +43,10 @@
     <note editorial="true">Motto på afsnitstitelbladet til I. Landevejens Sange.</note>
   </notes>
   <source pages="5"/>
+  <keywords>epigram</keywords>
+  <places>
+    <place ref="parnassus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -62,6 +66,7 @@ og, Gud bevar's, jeg gaar igen.</i>
   <title>Vandrerende Sanger</title>
   <firstline>Den moderne Troubadur</firstline>
   <source pages="7-8"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -110,6 +115,7 @@ byder ham et glad Godnat.
   <title>Min Landevej</title>
   <firstline>Min Landevej</firstline>
   <source pages="9-10"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -157,6 +163,10 @@ hvor Rosenhæk bag Gærdet staar.
   <title>Vi Svende kom —</title>
   <firstline>Vi Svende kom fra Byens Bur</firstline>
   <source pages="11-12"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -205,6 +215,7 @@ Du skal ha' et Hurra fra din glade Vandringsmand.
   <title>Den gamle Vals</title>
   <firstline>Ranslen snøret og trøstigt Mod</firstline>
   <source pages="13-15"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -282,6 +293,7 @@ i Lyden af Kontrabassen.
   <title>I Mejeriet</title>
   <firstline>Ved Landevejen ligger der et Andelsmejeri</firstline>
   <source pages="16-17"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -338,6 +350,7 @@ men Kys og Kærlighed maa til, om Verden skal bestaa.«
   <title>Spillekanten</title>
   <firstline>Nu skal vi sgu ha' lidt Kommers</firstline>
   <source pages="18-19"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -386,6 +399,7 @@ Fest over det Hele!
   <title>Paa Kroen</title>
   <firstline>Jeg siger bare: han var en Gut</firstline>
   <source pages="20-21"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -458,6 +472,7 @@ at det kan ta' Pippet fra ham?
   <title>Pølsejomfru</title>
   <firstline>Jeg vandrede gennem den fremmede Stad</firstline>
   <source pages="22-23"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -515,6 +530,7 @@ eller tyve Kys pr. kontant.
   <title>Zigøjnersken</title>
   <firstline>Den Herre ager saa stolt og stor</firstline>
   <source pages="24-25"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -554,6 +570,7 @@ men jeg er saa glad, for jeg gaar til min fattige Bejler.
   <title>Vagabonden</title>
   <firstline>Det var omtrent ved Morgenrøde</firstline>
   <source pages="26-27"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -611,6 +628,12 @@ og en syv, otte Snapse til.
   <title>Tiden</title>
   <firstline>I tavse Nætter</firstline>
   <source pages="31-32"/>
+  <keywords>allegori,luther</keywords>
+  <places>
+    <place ref="wagram" relation="mentioned"/>
+    <place ref="jena" relation="mentioned"/>
+    <place ref="saint-helena" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -677,6 +700,7 @@ er Revolutionen.
   <title>Fædrelandssang</title>
   <firstline>Lad os synge i Kor</firstline>
   <source pages="33-34"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -725,6 +749,7 @@ ud til Klitternes Sand.
   <title>Nyt Land</title>
   <firstline>Saa stævner vi frem imod ukendte Kyst</firstline>
   <source pages="35-36"/>
+  <keywords>allegori,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -770,6 +795,7 @@ nyt Land, nyt Land!
   <title>Jeg saa en Taare</title>
   <firstline>Jeg saa en Taare i en Moders Øje</firstline>
   <source pages="37"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -806,6 +832,7 @@ og Barnets Jubel bli'r vor egen Lykke.
   <title>Skønne Vinter</title>
   <firstline>Broder, lad dig ikke skræmme</firstline>
   <source pages="38-39"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -858,6 +885,12 @@ sig som Is om Sjæl og Sind.
   <title>Det store Stævne</title>
   <firstline>Det er forbi, de Socialisters Stævne</firstline>
   <source pages="40-41"/>
+  <keywords>satire,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="stuttgart" relation="subject" primary="true"/>
+    <place ref="the-hague" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -911,6 +944,10 @@ med Flammeskrift et »<i>mene, mene, tekel</i> — —«
   <subtitle>(Den internat. Arbejderkongres 1910.)</subtitle>
   <firstline>Haandslag og Hilsen, vel mødt, Kammerater</firstline>
   <source pages="42-43"/>
+  <keywords>lejlighedsdigtning,omkvaed</keywords>
+  <places>
+    <place ref="nordic-countries" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -962,6 +999,10 @@ Haandslag og Hilsen, vel mødt til Kongres!
     <note editorial="true">Omdigtning af Eugène Pottiers <xref type="translation" poem="pottier2026121901"/>.</note>
   </notes>
   <source pages="44-45"/>
+  <keywords>vise,omkvaed</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1013,6 +1054,7 @@ men ny og bedre spirer frem;
   <title>Der hersked en Gang—</title>
   <firstline>Der hersked' en Gang i Østerland</firstline>
   <source pages="46"/>
+  <keywords>fortaelling,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1052,6 +1094,7 @@ og saa blev der Fred i Landet.
   <title>De Godtfolk i Dalen</title>
   <firstline>Der bor saa meget pæne Folk</firstline>
   <source pages="47-48"/>
+  <keywords>satire,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1118,6 +1161,7 @@ i Dalen.
   <title>Kludesamleren</title>
   <firstline>Kludesamler — det er saad'n</firstline>
   <source pages="49-50"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1175,6 +1219,19 @@ man skal leve af Profiten.
   <title>Misundelse</title>
   <firstline>Mit Land er kun lille, paa Kortet en Prik</firstline>
   <source pages="51-52"/>
+  <keywords>satire,apostrofe</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+    <place ref="silkeborg" relation="mentioned"/>
+    <place ref="svendborg" relation="mentioned"/>
+    <place ref="vejle" relation="mentioned"/>
+    <place ref="roe-bornholm" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="moen" relation="mentioned"/>
+    <place ref="mors" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+    <place ref="harboore" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1223,6 +1280,7 @@ og navnlig — misund dine Venner!
   <title>Kvinden</title>
   <firstline>Kvinden — det er Livets Gaade</firstline>
   <source pages="53-54"/>
+  <keywords>anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1286,6 +1344,7 @@ thi dit Navn er Kærlighed.
   <title>Jeg elsker Sang</title>
   <firstline>Jeg kunde skrive om den bittre Nød</firstline>
   <source pages="57-58"/>
+  <keywords>lyrik,digtekunst</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1325,6 +1384,7 @@ hver, som vil dvæle, byder jeg til Huse.
   <title>Det Største</title>
   <firstline>Det største er at eje</firstline>
   <source pages="59-60"/>
+  <keywords>anafor,laeredigt</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1364,6 +1424,7 @@ sig selv, hvad end vil ske.
   <title>Smedens Frieri</title>
   <firstline>Hør nu, Oda, jeg er ked a'</firstline>
   <source pages="61-62"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1420,6 +1481,10 @@ Kleresiet — ikke, Oda?!
   <title>Skjalden er død</title>
   <firstline>Der kommer en Dag, hvor Kræfterne svigter</firstline>
   <source pages="63-64"/>
+  <keywords>drachmann,elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1463,6 +1528,7 @@ og synger din Vise.
   <title>Julius Schiøtt</title>
   <firstline>Vi segner Alle, selv om Solens Glød</firstline>
   <source pages="65-66"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1503,6 +1569,7 @@ Farvel, vor Ven i Livets travle Færden!
   <title>P. Knudsen</title>
   <firstline>Med nøgne Grene staar Alleens Linde</firstline>
   <source pages="67-68"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1542,6 +1609,7 @@ skal evigt være knyttet til dit Navn.
   <title>Til de Henfarne</title>
   <firstline>Jeg vælter Kruset</firstline>
   <source pages="69"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1579,6 +1647,10 @@ i stille Nat.'
   <title>Kender Du en Plet</title>
   <firstline>Kender Du en Plet paa Jorden</firstline>
   <source pages="70"/>
+  <keywords>anafor,laeredigt</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1617,6 +1689,7 @@ bliv da dér og tjen din Gud.
   <title>Hyben og Rose</title>
   <firstline>En Hybenbusk hen over Gærdet laa</firstline>
   <source pages="71"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1653,6 +1726,7 @@ thi mig velsigned ej Vorherres Himmel.«
   <title>Paaske</title>
   <firstline>Det banker, det bryder</firstline>
   <source pages="72"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1692,6 +1766,7 @@ paa Paaskedagen.
   <title>Ferie</title>
   <firstline>Kom, sagde Solen; jeg maa gløde!</firstline>
   <source pages="73-74"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1734,6 +1809,7 @@ din spæde Fod med Fryd kan træde.
   <title>Ungdom</title>
   <firstline>Ungdom, Brus af stærke Kræfter</firstline>
   <source pages="75-76"/>
+  <keywords>apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1783,6 +1859,7 @@ Ungdom, vi hos dig genfinder.
   <title>Skønjonfru</title>
   <firstline>Marie staar og spejder ved Kammervindvet sit</firstline>
   <source pages="77-78"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1840,6 +1917,7 @@ og Maanen gik bag Skyen — det kan De nok forstaa.
   <title>Ved Havets Bred</title>
   <firstline>Det er Nat. Ved Havets Banker</firstline>
   <source pages="79-82"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1946,6 +2024,10 @@ fik slidt Gælden af sin Gaard,
   <title>Nyboder</title>
   <firstline>Det var i gamle Dage, den Tid er længst forbi</firstline>
   <source pages="83-84"/>
+  <keywords>idyl</keywords>
+  <places>
+    <place ref="nyboder" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1988,6 +2070,12 @@ til den nære Banegaard.
   <subtitle>(Hotel Skagen.)</subtitle>
   <firstline>Hun satte sig ved Flyglet, ung og glad</firstline>
   <source pages="85-87"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="hotel-skagen" relation="setting" primary="true"/>
+    <place ref="skagen" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2060,6 +2148,7 @@ Fred være med de stolte Sømænds Sjæle!«
   <title>Til En</title>
   <firstline>Der er Solblink i dit Øje</firstline>
   <source pages="88"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2090,6 +2179,7 @@ i et Favntag vil jeg dø.
   <title>Sang</title>
   <firstline>Fra Barnsben var hun saa glad for Sang</firstline>
   <source pages="89-90"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2138,6 +2228,7 @@ at tolke i Sang sin Smerte.
   <title>Afsted, afsted</title>
   <firstline>Afsted, afsted, til Fods, til Hest!</firstline>
   <source pages="91-92"/>
+  <keywords>allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2190,6 +2281,7 @@ saa nær du var ved Lykkens Spor.
   <title>Bal i Smøgen</title>
   <firstline>Den gamle Liredrejer</firstline>
   <source pages="93-94"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2238,6 +2330,7 @@ den glade Enkevals.
   <title>Lørdag Aften</title>
   <firstline>Fabriksfløjten skingrer, Maskinerne staar</firstline>
   <source pages="95-96"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2295,6 +2388,7 @@ Du ser nok, Madammen er oppe!«
   <title>Interview</title>
   <firstline>Vær saa god, Hr. Journalist</firstline>
   <source pages="99-100"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2362,6 +2456,7 @@ for jeg er en Folkets Datter.
   <title>Martsvioler</title>
   <firstline>Martsvioler, Martsvioler! —</firstline>
   <source pages="101"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2402,6 +2497,7 @@ Martsvioler.
   <title>Anarkisten</title>
   <firstline>Hvem er jeg? Spørg Alverden ad!</firstline>
   <source pages="102-103"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2459,6 +2555,7 @@ jeg ved kun et: mit Had, mit Had!
   <title>Sov, lille Barn</title>
   <firstline>Sov, lille Barn, i din fattige Vugge</firstline>
   <source pages="104"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2489,6 +2586,12 @@ smiler bag Taarer og bliver hos dig.
   <title>Don Juan i Saksogade</title>
   <firstline>Jeg er Don Johan, den glade</firstline>
   <source pages="105-106"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="saksogade" relation="setting" primary="true"/>
+    <place ref="vesterbro" relation="mentioned"/>
+    <place ref="stroget" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2546,6 +2649,10 @@ jeg er Don Johan den glade.
   <title>Vridsløse</title>
   <firstline>Der ligger et Hus med Teglstenstag</firstline>
   <source pages="107-108"/>
+  <keywords>anafor</keywords>
+  <places>
+    <place ref="vridsloselille" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2594,6 +2701,7 @@ men mød ham med Hjærtevarme.
   <title>Indbrudstyven</title>
   <firstline>Ja, Lyset er slukket og Døren i Laas</firstline>
   <source pages="109-110"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

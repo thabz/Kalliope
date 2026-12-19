@@ -40,6 +40,11 @@
   <title>Midnat</title>
   <firstline>Borgerlig Sengetid, Klokkerne sang</firstline>
   <source pages="5-6"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="gasvaerksvej" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -87,6 +92,7 @@ sig mig en Gang, skal det være os To?“
   <title>Nocturne</title>
   <firstline>Som en Ejdamost vor Jord</firstline>
   <source pages="7"/>
+  <keywords>metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -108,6 +114,10 @@ tusind Glødelamper skinne.
   <title>Natligt Møde</title>
   <firstline>Hva' Sa — nu har jeg set saa galt</firstline>
   <source pages="8-10"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="skydebanen-copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -134,7 +144,8 @@ jeg er en Sut — Etatsraad Du,
 men begge to, hvad er vi nu?
 Jens Slider — vi er fulde!
 
-<pb n="9" facs="013.jpg"/>Jens Slider — undskyld, Hr. Eta'sraad Jensen, jeg kan ane,
+<pb n="9" facs="013.jpg"/>Jens Slider — undskyld, Hr. Eta's-
+raad Jensen, jeg kan ane,
 at Du har været til Kalas
 paa Kongens Skydebane — —
 seks, otte Retter, Maden fin,
@@ -185,6 +196,10 @@ God Nat, Etatsraad Jensen!
   <title>Farvel til Middelhavet</title>
   <firstline>Dig elsker jeg Hav, med din Frihedstrang</firstline>
   <source pages="11-12"/>
+  <keywords>apostrofe,lyrik</keywords>
+  <places>
+    <place ref="mediterranean-sea" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -238,6 +253,19 @@ imellem Menneskehjærter.
   <title>Hov, Vægter —</title>
   <firstline>Jeg er Vægter, som De véd</firstline>
   <source pages="13-15"/>
+  <keywords>vise,omkvaed</keywords>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="norreport-copenhagen" relation="mentioned"/>
+    <place ref="kongens-nytorv" relation="mentioned"/>
+    <place ref="hovedvagten-copenhagen" relation="mentioned"/>
+    <place ref="gammeltorv" relation="mentioned"/>
+    <place ref="vimmelskaftet" relation="mentioned"/>
+    <place ref="hojbro-plads" relation="mentioned"/>
+    <place ref="halmtorvet-old" relation="mentioned"/>
+    <place ref="city-hall-square-copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -340,6 +368,7 @@ hvad er det? Nu klemter Klokken — —
   <title>Bagersvenden synger</title>
   <firstline>Kirkeuret har meldt to</firstline>
   <source pages="16-17"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -404,6 +433,7 @@ Natten har saa sære Tegn!
   <title>Halloh, Du Tyveknægt</title>
   <firstline>Halloh, halloh, Du Tyveknægt</firstline>
   <source pages="18-19"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -452,6 +482,7 @@ jeg til min Hjærtenskær.
   <title>Gudinde er Du</title>
   <firstline>Jeg ser Dig fra dit Kammer træde</firstline>
   <source pages="20"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -491,6 +522,7 @@ i Kærlighedens store Bud.
   <title>Ved hendes Leje</title>
   <firstline>Hun hviler paa sit Sygeleje</firstline>
   <source pages="21"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -530,6 +562,7 @@ Gud glæde Dig, min tro Veninde!
   <title>Politibetjentens Vise</title>
   <firstline>Nu lukker Gæstgiver Jensen op</firstline>
   <source pages="22-23"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -591,6 +624,7 @@ jo god Morgen!
   <title>Vær Dig selv</title>
   <firstline>Mester, Mester, vil Du lære</firstline>
   <source pages="27-29"/>
+  <keywords>laeredigt</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -691,6 +725,7 @@ end et Liv foruden Ære.“
   <title>Fattigt Barn</title>
   <firstline>Kender Du noget saa hjærtevarmt</firstline>
   <source pages="30-31"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -736,6 +771,23 @@ skal rummes i Ordet: <w>Giv</w>!
   <title>Barndom</title>
   <firstline>Det kære, gamle Nørrebro</firstline>
   <source pages="32-40"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="norrebro" relation="setting" primary="true"/>
+    <place ref="lake-peblinge" relation="mentioned"/>
+    <place ref="norre-alle" relation="mentioned"/>
+    <place ref="blegdamsvej" relation="mentioned"/>
+    <place ref="bispebjerg" relation="mentioned"/>
+    <place ref="frederikssund" relation="mentioned"/>
+    <place ref="assistens-cemetery" relation="mentioned"/>
+    <place ref="norre-faelled" relation="mentioned"/>
+    <place ref="dybbol" relation="mentioned"/>
+    <place ref="eider" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="lammeparken" relation="mentioned"/>
+    <place ref="mollegade" relation="mentioned"/>
+    <place ref="dyrehavsbakken" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1038,6 +1090,7 @@ min Sang — <span lang="it">Il Trovatore!</span>
   <title>Læredrenge</title>
   <firstline>Bælgen pruster, Kulbaal flammer</firstline>
   <source pages="41-45"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1206,6 +1259,10 @@ trækker som en Sky forbi.
   <title>Finland</title>
   <firstline>Der knalded' et Skud, der faldt en Mand</firstline>
   <source pages="46-47"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="finland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1248,6 +1305,7 @@ saaledes maatte det ske!
   <title>Murervise</title>
   <firstline>Murer, — ja vel, det er just mit Fag</firstline>
   <source pages="48-49"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1296,6 +1354,7 @@ det var lige en Tøs for en Murer!
   <title>Hun venter</title>
   <firstline>O, kendte Du den Lyst</firstline>
   <source pages="50-51"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1341,6 +1400,10 @@ for nu er Du min, og nu er det Vaar.
   <title>De Unges Sang</title>
   <firstline>Vi er raske, danske Drenge</firstline>
   <source pages="52"/>
+  <keywords>vise,anafor</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1380,6 +1443,7 @@ bringer vi i Kampen med.
   <title>Skovhugst</title>
   <firstline>I Skovens stille Kammer</firstline>
   <source pages="53-54"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1422,6 +1486,7 @@ til Slut den blev kørt bort.
   <title>Der var en lille Pige</title>
   <firstline>Hun kaldtes „lille Pige“</firstline>
   <source pages="55-56"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1469,6 +1534,11 @@ at alt er graat i graat.
   <title>Port Arthur</title>
   <firstline>Saa endtes en Akt af den grusomm : Krig</firstline>
   <source pages="57-58"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="port-arthur" relation="subject" primary="true"/>
+    <place ref="russia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1521,6 +1591,16 @@ for Konger eller for Czarer.
   <title>Møen</title>
   <firstline>Hvide Klint, Du dejlige Mø</firstline>
   <source pages="59"/>
+  <keywords>apostrofe,lyrik</keywords>
+  <places>
+    <place ref="moen" relation="subject" primary="true"/>
+    <place ref="mons-klint" relation="mentioned"/>
+    <place ref="baltic-sea" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="sommerspiret" relation="mentioned"/>
+    <place ref="liselund" relation="mentioned"/>
+    <place ref="hunosogaard" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1557,6 +1637,12 @@ de særeste Bugter til Hunosøgaard.
   <title>Skive</title>
   <firstline>I den stærke Limfjords Arm</firstline>
   <source pages="60"/>
+  <keywords>apostrofe,omkvaed</keywords>
+  <places>
+    <place ref="skive" relation="subject" primary="true"/>
+    <place ref="limfjord" relation="mentioned"/>
+    <place ref="krabbesholm-skive" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1590,6 +1676,13 @@ for al Fremtid, Skive By.
   <title>Viborg</title>
   <firstline>Nu sænker sig Solen med brandrødt Skær</firstline>
   <source pages="61-62"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="viborg" relation="subject" primary="true"/>
+    <place ref="borgvold" relation="mentioned"/>
+    <place ref="finderup-lade" relation="mentioned"/>
+    <place ref="asmild-kloster" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1658,6 +1751,10 @@ stolt staar din Kirke ved Borgevold.
   <title>Paa Vagt</title>
   <firstline>Foran Guvernørens Bolig</firstline>
   <source pages="63-65"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="russia" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1757,6 +1854,7 @@ imod Marmortrappens Stene.
   <title>I vores Sogn</title>
   <firstline>I vores Sogn der var en Præst</firstline>
   <source pages="66"/>
+  <keywords>satire,vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1794,18 +1892,19 @@ der otte <w>ægte</w> Børn ham gav.
   <title>Aarstiderne</title>
   <firstline>Vintren viger, Solen smiler</firstline>
   <source pages="67-68"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Vintren viger, Solen smiler
-gennem Graad i Barneøje,
-Skyen over Himlen iler,
-Blæsten rusker Port og Fløje,
-Regnen pisker mod Facaden,
-det er Vaar!
-Du kan høre det fra Gaden,
-vejrbidt Pranger Triller slaar:
+    Vintren viger, Solen smiler
+    gennem Graad i Barneøje,
+    Skyen over Himlen iler,
+    Blæsten rusker Port og Fløje,
+    Regnen pisker mod Facaden,
+    det er Vaar!
+    Du kan høre det fra Gaden,
+    vejrbidt Pranger Triller slaar:
 <w>Sild er godt, ferske Sild er godt!</w>
 
     Det er Sommer, Solen sender
@@ -1849,6 +1948,7 @@ vejrbidt Pranger Triller slaar:
   <title>Majsang</title>
   <firstline>Drag ud, Du stolte Kor</firstline>
   <source pages="69-70"/>
+  <keywords>vise,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1896,6 +1996,7 @@ og Livet selv er Præst.
   <title>Det store Bud</title>
   <firstline>Aa, lad mig synge og juble det ud</firstline>
   <source pages="71-72"/>
+  <keywords>lyrik,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1947,6 +2048,7 @@ Kærlighed!
   <title>Solens Ægteskab</title>
   <firstline>Den Sommer, Solens Bryllup skulde staa</firstline>
   <source pages="73-74"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2003,6 +2105,7 @@ det er glædeligt!
   <title>Hvis Du døde</title>
   <firstline>Hvis Du døde, — hvis Du døde</firstline>
   <source pages="75"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2036,6 +2139,7 @@ i den klare Morgenrøde.
   <title>Lad mig leve</title>
   <firstline>Lad mig leve, lad mig lide</firstline>
   <source pages="76"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2067,6 +2171,12 @@ til dit skønne Himmerige!“
   <title>Sporvognskonduktøren</title>
   <firstline>Nu maa De skam skynde Dem, hvis De vil med</firstline>
   <source pages="77-78"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="sankt-annae-plads" relation="mentioned"/>
+    <place ref="niels-ebbesens-vej" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2133,6 +2243,10 @@ i Pudsen, til Skoven — — — De kører vel frit?
   <title>Til Holger Drachmann</title>
   <firstline>Du danske Skjald, sid i vort Lag</firstline>
   <source pages="79-80"/>
+  <keywords>drachmann,lejlighedsdigtning,apostrofe</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2190,6 +2304,7 @@ og synger dine Sange.
   <title>Jeg — —</title>
   <firstline>Jeg ynder ikke Stueliv</firstline>
   <source pages="81"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2223,6 +2338,7 @@ og evigglad for Resten.
   <title>Jordarbejdsmænd</title>
   <firstline>Det gamle maa falde. Selv Mindernes Skat</firstline>
   <source pages="82"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2259,6 +2375,7 @@ og Grunden til Huset er gravet.
   <title>Fred paa Jord</title>
   <firstline>Røsten sagde: Fred paa Jord</firstline>
   <source pages="83-84"/>
+  <keywords>satire,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2332,6 +2449,10 @@ atter lyder:
   <title>Fyraften</title>
   <firstline>Nu piber den, min Gut</firstline>
   <source pages="85-86"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="brocken" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2384,6 +2505,7 @@ naar Orgelfløjten lyder.
   <title>Løvfald</title>
   <firstline>Skoven brænder, Skoven brænder</firstline>
   <source pages="87"/>
+  <keywords>metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2414,6 +2536,7 @@ Skoven brændte!
   <title>Du dejlige</title>
   <firstline>Jeg gjorde Kur</firstline>
   <source pages="88-89"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2466,6 +2589,15 @@ saa blev Du aldrig, aldrig min!
   <title>Hellas</title>
   <firstline>Jomfrueligt blidt, men med skarp Kontur</firstline>
   <source pages="90-93"/>
+  <keywords>lyrik,fortaelling</keywords>
+  <places>
+    <place ref="greece" relation="subject" primary="true"/>
+    <place ref="salamis" relation="mentioned"/>
+    <place ref="parthenon" relation="mentioned"/>
+    <place ref="elis" relation="setting"/>
+    <place ref="olympia" relation="setting"/>
+    <place ref="rhodes" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2594,6 +2726,7 @@ hans Hjærte brast af Jubel i samme skønne Stund.
   <title>Skuden gynger</title>
   <firstline>Nu gynger den, Skuden, der kommer et Skvæt</firstline>
   <source pages="94-95"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2637,6 +2770,7 @@ til vi begge har Landet i Sigte.
   <title>Murerarbejdsmænd</title>
   <firstline>Ser I, alle Mand parat er</firstline>
   <source pages="96-97"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2684,6 +2818,7 @@ er Parolen for din Stand.
   <title>Hvorfor jeg skriver Digte</title>
   <firstline>Hvorfor jeg skriver Digte? — Kære</firstline>
   <source pages="98-99"/>
+  <keywords>digtekunst,lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2731,6 +2866,7 @@ selv om jeg naar til Støvets Aar.
   <title>Aah, denne Alvor</title>
   <firstline>Aah, denne Alvor, kære Venner</firstline>
   <source pages="100-101"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2797,6 +2933,11 @@ for Kærlighed til Gud og Næsten.
   <title>Gamle Far</title>
   <firstline>Min Søn — lad os sagtne vor Gang</firstline>
   <source pages="102-103"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+    <place ref="oresund" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2854,6 +2995,7 @@ fra vor Elskovs blomstrende Hæk.
   <title>Bryggervise</title>
   <firstline>I Fabrikken er der Bal</firstline>
   <source pages="104-105"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2902,6 +3044,7 @@ Bryggerknægten gaar til Ro.
   <title>Bondemand</title>
   <firstline>Sogneraadets Formand staar</firstline>
   <source pages="106-107"/>
+  <keywords>satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
