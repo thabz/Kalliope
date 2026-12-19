@@ -62,6 +62,25 @@ describe('text page breadcrumbs', () => {
 
   beforeEach(() => jest.clearAllMocks());
 
+  it('shows continuation before other metadata with only the available neighbours', () => {
+    const render = series => renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <TextPage {...textData} text={{ ...textData.text, first_print: true, series }} lang="da" />
+      </LangContext.Provider>
+    );
+    const prev = { id: 'a', issue: '209' };
+    const next = { id: 'c', issue: '211' };
+    const html = render({ part: 2, total: 3, prev, next });
+    expect(html).toContain('href="/da/text/a"');
+    expect(html).toContain('href="/da/text/c"');
+    expect(html.replace(/<[^>]+>/g, '')).toContain(
+      'FortsættelseAfsnit 2 af 3. Fortsættelse fra nr. 209. Fortsættes i nr. 211.Kilde'
+    );
+    expect(render({ part: 1, total: 3, next })).not.toContain('Fortsættelse fra');
+    expect(render({ part: 3, total: 3, prev })).not.toContain('Fortsættes i');
+    expect(render(null)).not.toContain('Fortsættelse');
+  });
+
   it('labels only the original printing in the source or other editions', () => {
     const flags = { debut: true, first_print: true };
     const render = changes => renderToStaticMarkup(

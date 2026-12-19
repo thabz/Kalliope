@@ -145,6 +145,8 @@
       <optional><attribute name="first-print"><value type="string">true</value></attribute></optional>
       <optional><attribute name="id"><text/></attribute></optional>
       <optional><attribute name="author"><text/></attribute></optional>
+      <optional><attribute name="series-prev"><data type="string"><param name="pattern">\S+</param></data></attribute></optional>
+      <optional><attribute name="series-next"><data type="string"><param name="pattern">\S+</param></data></attribute></optional>
       <optional><attribute name="variant"><text/></attribute></optional>
       <optional><attribute name="aliases"><text/></attribute></optional>
       <optional><attribute name="skip-index"><text/></attribute></optional>

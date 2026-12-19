@@ -112,9 +112,6 @@ som Norriges Fjorde bevare.«
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius.</subtitle>
   <toctitle>Et Spørgsmaal, 1</toctitle>
   <dates><published>1880-10-03</published></dates>
-  <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Føljetonen fortsættes i <a poem="borchsenius2026121640174">nr. 158</a>.</note>
-  </notes>
   <source pages="3-8" facsimile-pages="9-14"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -223,9 +220,6 @@ som Norriges Fjorde bevare.«
   <subtitle>Fortælling af Holger Drachmann. Med Tegning af H. Tegner.</subtitle>
   <toctitle>Fjorten Dage!, 1</toctitle>
   <dates><published>1880-10-10</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026121640274">nr. 159</a>.</note>
-  </notes>
   <source pages="13-15" facsimile-pages="19-21"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -395,15 +389,12 @@ og den har høje Ordrer.
 </body>
 </text>
 
-<text id="borchsenius2026121640174" author="borchsenius" lang="da">
+<text id="borchsenius2026121640174" author="borchsenius" lang="da" series-prev="borchsenius2026121640034">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 2</toctitle>
   <dates><published>1880-10-10</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640034">nr. 157</a>. Næste afsnit: <a poem="borchsenius2026121640254">nr. 159</a>.</note>
-  </notes>
   <source pages="17-21" facsimile-pages="23-27"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -515,15 +506,12 @@ men Farven staar som Isblomst paa Pigens blege Kind.
 </body>
 </text>
 
-<text id="borchsenius2026121640254" author="borchsenius" lang="da">
+<text id="borchsenius2026121640254" author="borchsenius" lang="da" series-prev="borchsenius2026121640174">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 3</toctitle>
   <dates><published>1880-10-17</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640174">nr. 158</a>. Næste afsnit: <a poem="borchsenius2026121640374">nr. 160</a>.</note>
-  </notes>
   <source pages="25-27" facsimile-pages="31-33"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -597,15 +585,12 @@ men Farven staar som Isblomst paa Pigens blege Kind.
 </body>
 </text>
 
-<text id="drachmann2026121640274" author="drachmann" lang="da">
+<text id="drachmann2026121640274" author="drachmann" lang="da" series-prev="drachmann2026121640134">
 <head>
   <title>Fjorten Dage!</title>
   <subtitle>Fortælling af Holger Drachmann. (Fortsat.)</subtitle>
   <toctitle>Fjorten Dage!, 2</toctitle>
   <dates><published>1880-10-17</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="drachmann2026121640134">nr. 158</a>. Næste afsnit: <a poem="drachmann2026121640354">nr. 160</a>.</note>
-  </notes>
   <source pages="27-31" facsimile-pages="33-37"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -989,15 +974,12 @@ bøjende Knæ ved Navn skal ham kalde:
 </body>
 </text>
 
-<text id="drachmann2026121640354" author="drachmann" lang="da">
+<text id="drachmann2026121640354" author="drachmann" lang="da" series-prev="drachmann2026121640274">
 <head>
   <title>Fjorten Dage!</title>
   <subtitle>Fortælling af Holger Drachmann. (Fortsat.)</subtitle>
   <toctitle>Fjorten Dage!, 3</toctitle>
   <dates><published>1880-10-24</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="drachmann2026121640274">nr. 159</a>. Næste afsnit: <a poem="drachmann2026121640454">nr. 161</a>.</note>
-  </notes>
   <source pages="35-37" facsimile-pages="41-43"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1086,15 +1068,12 @@ dig og mig, og saa er Visen ude med vor Død.
 </body>
 </text>
 
-<text id="borchsenius2026121640374" author="borchsenius" lang="da" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text">
+<text id="borchsenius2026121640374" author="borchsenius" lang="da" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text" series-prev="borchsenius2026121640254">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 4</toctitle>
   <dates><published>1880-10-24</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640254">nr. 159</a>. Næste afsnit: <a poem="borchsenius2026121640564">nr. 162</a>.</note>
-  </notes>
   <source pages="37-41" facsimile-pages="43-47"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -1223,15 +1202,12 @@ dig og mig, og saa er Visen ude med vor Død.
   <dates><published>1880-10-31</published></dates>
 </head>
 <content>
-<text id="drachmann2026121640454" author="drachmann" lang="da">
+<text id="drachmann2026121640454" author="drachmann" lang="da" series-prev="drachmann2026121640354">
 <head>
   <title>Fjorten Dage!</title>
   <subtitle>Fortælling af Holger Drachmann. (Sluttet.)</subtitle>
   <toctitle>Fjorten Dage!, 4</toctitle>
   <dates><published>1880-10-31</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026121640354">nr. 160</a>.</note>
-  </notes>
   <source pages="45-50" facsimile-pages="51-56"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1551,15 +1527,12 @@ Derpaa
 </body>
 </text>
 
-<text id="borchsenius2026121640564" author="borchsenius" lang="da">
+<text id="borchsenius2026121640564" author="borchsenius" lang="da" series-prev="borchsenius2026121640374">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 5</toctitle>
   <dates><published>1880-11-07</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640374">nr. 160</a>. Næste afsnit: <a poem="borchsenius2026121640724">nr. 163</a>.</note>
-  </notes>
   <source pages="56-59" facsimile-pages="62-65"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -2048,15 +2021,12 @@ i Moderens Blik og leet.
 </body>
 </text>
 
-<text id="borchsenius2026121640724" author="borchsenius" lang="da">
+<text id="borchsenius2026121640724" author="borchsenius" lang="da" series-prev="borchsenius2026121640564">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 6</toctitle>
   <dates><published>1880-11-14</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640564">nr. 162</a>. Næste afsnit: <a poem="borchsenius2026121640824">nr. 164</a>.</note>
-  </notes>
   <source pages="72" facsimile-pages="78"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -2319,15 +2289,12 @@ da skjælver Verden og vakler i sin dybeste Grund.
 </body>
 </text>
 
-<text id="borchsenius2026121640824" author="borchsenius" lang="da">
+<text id="borchsenius2026121640824" author="borchsenius" lang="da" series-prev="borchsenius2026121640724">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Fortsat.)</subtitle>
   <toctitle>Et Spørgsmaal, 7</toctitle>
   <dates><published>1880-11-21</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="borchsenius2026121640724">nr. 163</a>. Næste afsnit: <a poem="borchsenius2026121640854">nr. 165</a>.</note>
-  </notes>
   <source pages="82-83" facsimile-pages="88-89"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -2395,15 +2362,12 @@ da skjælver Verden og vakler i sin dybeste Grund.
   <dates><published>1880-11-28</published></dates>
 </head>
 <content>
-<text id="borchsenius2026121640854" author="borchsenius" lang="da">
+<text id="borchsenius2026121640854" author="borchsenius" lang="da" series-prev="borchsenius2026121640824">
 <head>
   <title>Et Spørgsmaal</title>
   <subtitle>En Idyl af Georg Ebers. Oversat efter Forfatterens Manuskript af Otto Borchsenius. (Sluttet.)</subtitle>
   <toctitle>Et Spørgsmaal, 8</toctitle>
   <dates><published>1880-11-28</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="borchsenius2026121640824">nr. 164</a>.</note>
-  </notes>
   <source pages="85-90" facsimile-pages="91-96"/>
   <places>
     <place ref="sicily" relation="setting" primary="true"/>
@@ -2567,9 +2531,6 @@ da skjælver Verden og vakler i sin dybeste Grund.
   <subtitle>Et Indledningsforedrag, holdt ved Universitetet i Kjøbenhavn den 3. November 1879 af Georg Brandes.</subtitle>
   <toctitle>Slægten fra 1830, 1</toctitle>
   <dates><performed>1879-11-03</performed><published>1880-12-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Næste afsnit: <a poem="brandes202612181064">nr. 167</a>.</note>
-  </notes>
   <source pages="93-97" facsimile-pages="99-103"/>
   <keywords>heine,hugo,lamartine,scott,musset,goethe,shakespeare,byron,gautier</keywords>
   <quality>kilde,side</quality>
@@ -2788,15 +2749,12 @@ saa rider vi bort i Galop!«
 </body>
 </text>
 
-<text id="brandes202612181064" author="brandes" lang="da">
+<text id="brandes202612181064" author="brandes" lang="da" series-prev="brandes20261218934">
 <head>
   <title>Slægten fra 1830</title>
   <subtitle>Et Indledningsforedrag, holdt ved Universitetet i Kjøbenhavn den 3. November 1879 af Georg Brandes. (Sluttet.)</subtitle>
   <toctitle>Slægten fra 1830, 2</toctitle>
   <dates><performed>1879-11-03</performed><published>1880-12-12</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes20261218934">nr. 166</a>.</note>
-  </notes>
   <source pages="106-109" facsimile-pages="112-115"/>
   <keywords>hugo,vigny,lamartine,goethe,schiller,shakespeare,gautier</keywords>
   <quality>kilde,side</quality>
@@ -2922,9 +2880,6 @@ til Hoffets Fruer paa Fransk!«
   <subtitle>Julefortælling af G. R. Sims. Oversat af Alfred Ipsen.</subtitle>
   <toctitle>Jo Powels Pilgrimsvandring, 1</toctitle>
   <dates><published>1880-12-19</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="ipsen2026121641364">nr. 169</a>.</note>
-  </notes>
   <source pages="117-127" facsimile-pages="123-133"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -3631,15 +3586,12 @@ bygged med paa den Verden, der skal komme!
 </body>
 </text>
 
-<text id="ipsen2026121641364" author="ipsen" lang="da">
+<text id="ipsen2026121641364" author="ipsen" lang="da" series-prev="ipsen2026121641174">
 <head>
   <title>Jo Powels Pilgrimsvandring</title>
   <subtitle>Julefortælling af G. R. Sims. Oversat af Alfred Ipsen. (Sluttet.)</subtitle>
   <toctitle>Jo Powels Pilgrimsvandring, 2</toctitle>
   <dates><published>1880-12-26</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="ipsen2026121641174">nr. 168</a>.</note>
-  </notes>
   <source pages="136-141" facsimile-pages="142-147"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -4557,9 +4509,6 @@ Som tilforn man satte for ham.
   <subtitle>Af Ignota.</subtitle>
   <toctitle>II. Skjult Komedie, 1</toctitle>
   <dates><published>1881-01-23</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="arnesen-kall2026121641864">nr. 174</a>.</note>
-  </notes>
   <source pages="180-182" facsimile-pages="190-192"/>
   <keywords>holberg</keywords>
   <places>
@@ -4759,16 +4708,13 @@ ich sehe nur, wie sich die Menschen plagen;
 </body>
 </text>
 
-<text id="arnesen-kall2026121641864" author="arnesen-kall" lang="da">
+<text id="arnesen-kall2026121641864" author="arnesen-kall" lang="da" series-prev="arnesen-kall2026121641804">
 <head>
   <suptitle>Den gamle Frøkens Fortællinger.</suptitle>
   <title>II. Skjult Komedie</title>
   <subtitle>Af Ignota. (Fortsat.)</subtitle>
   <toctitle>II. Skjult Komedie, 2</toctitle>
   <dates><published>1881-01-30</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="arnesen-kall2026121641804">nr. 173</a>.</note>
-  </notes>
   <source pages="186-188" facsimile-pages="196-198"/>
   <keywords>holberg</keywords>
   <places>
@@ -5658,9 +5604,6 @@ for dig og dine Skibe brat at sænke!
   <subtitle>Emile Zola’s nyeste Novelle.</subtitle>
   <toctitle>Kaptejn Burle, 1</toctitle>
   <dates><published>1881-02-27</published></dates>
-  <notes>
-    <note editorial="true">Der er 6 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121642394">nr. 179</a>.</note>
-  </notes>
   <source pages="228-229" facsimile-pages="238-239"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -5888,15 +5831,12 @@ men frygted for den Hugtand, hun har i sin Mund.
 </body>
 </text>
 
-<text id="anonym1800dk2026121642394" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121642394" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121642284">
 <head>
   <title>Kaptejn Burle</title>
   <subtitle>Emile Zola’s nyeste Novelle.</subtitle>
   <toctitle>Kaptejn Burle, 2</toctitle>
   <dates><published>1881-03-06</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="anonym1800dk2026121642284">nr. 178</a>. Næste afsnit: <a poem="anonym1800dk2026121642454">nr. 180</a>.</note>
-  </notes>
   <source pages="239-240" facsimile-pages="249-250"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -5940,9 +5880,6 @@ men frygted for den Hugtand, hun har i sin Mund.
   <title>Goethe og Danmark</title>
   <toctitle>Goethe og Danmark, 1</toctitle>
   <dates><published>1881-03-13</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Artiklen fortsættes i <a poem="brandes2026121642544">nr. 181</a>.</note>
-  </notes>
   <source pages="241-245" facsimile-pages="251-255"/>
   <keywords>goethe,baggesen,oehlenschlaeger,steffens,grundtvig,oersted,arentzen,borchsenius,klopstock,lessing,novalis,pram,rahbek,schiller,schlegelaw,tieck,voltaire,voss,wessel,wieland</keywords>
   <places>
@@ -6025,15 +5962,12 @@ bør kysse med Besked!
 </body>
 </text>
 
-<text id="anonym1800dk2026121642454" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121642454" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121642394">
 <head>
   <title>Kaptejn Burle</title>
   <subtitle>Emile Zola’s nyeste Novelle.</subtitle>
   <toctitle>Kaptejn Burle, 3</toctitle>
   <dates><published>1881-03-13</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="anonym1800dk2026121642394">nr. 179</a>. Næste afsnit: <a poem="anonym1800dk2026121642584">nr. 181</a>.</note>
-  </notes>
   <source pages="245-248" facsimile-pages="255-258"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -6417,14 +6351,11 @@ længst dog, hvor Kjærlighed bor!
 </body>
 </text>
 
-<text id="brandes2026121642544" author="brandes" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="brandes2026121642544" author="brandes" lang="da" ignore-tests="repeated-adjacent-word" series-prev="brandes2026121642414">
 <head>
   <title>Goethe og Danmark</title>
   <toctitle>Goethe og Danmark, 2</toctitle>
   <dates><published>1881-03-20</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes2026121642414">nr. 180</a>. Næste afsnit: <a poem="brandes2026121642614">nr. 182</a>.</note>
-  </notes>
   <source pages="254-258" facsimile-pages="264-268"/>
   <keywords>goethe,oehlenschlaeger,baggesen,steffens,grundtvig,mynster,schiller,arentzen,bredahl,cervantes,ewald,ingemann,klopstock,mueller,sibbern,soetoft,staffeldt,tasso,tegner,tieck,voltaire</keywords>
   <places>
@@ -6474,15 +6405,12 @@ Ganz.
 </body>
 </text>
 
-<text id="anonym1800dk2026121642584" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121642584" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121642454">
 <head>
   <title>Kaptejn Burle</title>
   <subtitle>Emile Zola’s nyeste Novelle.</subtitle>
   <toctitle>Kaptejn Burle, 4</toctitle>
   <dates><published>1881-03-20</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="anonym1800dk2026121642454">nr. 180</a>. Næste afsnit: <a poem="anonym1800dk2026121642664">nr. 182</a>.</note>
-  </notes>
   <source pages="258-259" facsimile-pages="268-269"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -6533,14 +6461,11 @@ Ganz.
 </head>
 <content>
 
-<text id="brandes2026121642614" author="brandes" lang="da">
+<text id="brandes2026121642614" author="brandes" lang="da" series-prev="brandes2026121642544">
 <head>
   <title>Goethe og Danmark</title>
   <toctitle>Goethe og Danmark, 3</toctitle>
   <dates><published>1881-03-27</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes2026121642544">nr. 181</a>. Næste afsnit: <a poem="brandes2026121642724">nr. 183</a>.</note>
-  </notes>
   <source pages="261-263" facsimile-pages="271-273"/>
   <keywords>goethe,steffens,oersted,hauch,sibbern,oehlenschlaeger,mynster,schiller,baggesen,novalis,tieck</keywords>
   <places>
@@ -6666,15 +6591,12 @@ vor kjære Vært i et Glas Likør.
 </body>
 </text>
 
-<text id="anonym1800dk2026121642664" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="anonym1800dk2026121642664" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word" series-prev="anonym1800dk2026121642584">
 <head>
   <title>Kaptejn Burle</title>
   <subtitle>Emile Zola’s nyeste Novelle. (Fortsat.)</subtitle>
   <toctitle>Kaptejn Burle, 5</toctitle>
   <dates><published>1881-03-27</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="anonym1800dk2026121642584">nr. 181</a>. Næste afsnit: <a poem="anonym1800dk2026121642774">nr. 183</a>.</note>
-  </notes>
   <source pages="266-267" facsimile-pages="276-277"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -6754,14 +6676,11 @@ vor kjære Vært i et Glas Likør.
 </body>
 </text>
 
-<text id="brandes2026121642724" author="brandes" lang="da">
+<text id="brandes2026121642724" author="brandes" lang="da" series-prev="brandes2026121642614">
 <head>
   <title>Goethe og Danmark</title>
   <toctitle>Goethe og Danmark, 4</toctitle>
   <dates><published>1881-04-03</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes2026121642614">nr. 182</a>. Næste afsnit: <a poem="brandes2026121642864">nr. 184</a>.</note>
-  </notes>
   <source pages="272-277" facsimile-pages="286-291"/>
   <keywords>goethe,heibergjl,hertzh,mueller,gyllembourg,winther,holst,moellerpm,aarestrup,heine,schiller,byron,goldschmidt,grundtvig,hebbel,herder,hoelderlin,klopstock,lessing</keywords>
   <places>
@@ -6801,15 +6720,12 @@ vor kjære Vært i et Glas Likør.
 </body>
 </text>
 
-<text id="anonym1800dk2026121642774" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121642774" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121642664">
 <head>
   <title>Kaptejn Burle</title>
   <subtitle>Emile Zola’s nyeste Novelle. (Sluttet.)</subtitle>
   <toctitle>Kaptejn Burle, 6</toctitle>
   <dates><published>1881-04-03</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121642664">nr. 182</a>.</note>
-  </notes>
   <source pages="277-278" facsimile-pages="291-292"/>
   <places>
     <place ref="france" relation="setting" primary="true"/>
@@ -7000,14 +6916,11 @@ vor kjære Vært i et Glas Likør.
 </body>
 </text>
 
-<text id="brandes2026121642864" author="brandes" lang="da">
+<text id="brandes2026121642864" author="brandes" lang="da" series-prev="brandes2026121642724">
 <head>
   <title>Goethe og Danmark</title>
   <toctitle>Goethe og Danmark, 5</toctitle>
   <dates><published>1881-04-10</published></dates>
-  <notes>
-    <note editorial="true">Artiklens sidste afsnit. Forrige afsnit: <a poem="brandes2026121642724">nr. 183</a>.</note>
-  </notes>
   <source pages="286-287" facsimile-pages="300-301"/>
   <keywords>goethe,bjoernson,ibsen,rydberg,heibergjl,hertzh,oehlenschlaeger,drachmann,schandorph,jacobsen,skram,heine</keywords>
   <places>
@@ -7747,9 +7660,6 @@ ved Arbejdsbordet i sin egen Bod.
   <subtitle>Legende af Gottfried Keller. Ved Johannes Magnussen<footnote>Ovenstaaende Fortælling støtter sig til den samme Munkelegende, som H. V. Kaalund i Efterskriften til »Fulvia« siger har afgivet Stoffet til hans lyriske Drama.</footnote>.</subtitle>
   <toctitle>Evgenia, 1</toctitle>
   <dates><published>1881-04-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen2026121643094">nr. 187</a>.</note>
-  </notes>
   <source pages="306-308" facsimile-pages="320-322"/>
   <places>
     <place ref="egypt" relation="setting" primary="true"/>
@@ -7807,15 +7717,12 @@ Der skal intet Mands-Tøj være paa en Kvinde, og en Mand skal ikke føre sig i 
   <dates><published>1881-05-01</published></dates>
 </head>
 <content>
-<text id="magnussen2026121643094" author="magnussen" lang="da">
+<text id="magnussen2026121643094" author="magnussen" lang="da" series-prev="magnussen2026121643064">
 <head>
   <title>Evgenia</title>
   <subtitle>Legende af Gottfried Keller. Ved Johannes Magnussen. (Sluttet.)</subtitle>
   <toctitle>Evgenia, 2</toctitle>
   <dates><published>1881-05-01</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen2026121643064">nr. 186</a>.</note>
-  </notes>
   <source pages="309-311" facsimile-pages="323-325"/>
   <places>
     <place ref="egypt" relation="setting" primary="true"/>
@@ -7994,9 +7901,6 @@ de Læber, som af dette bitre Liv
   <subtitle>Fortælling af Rudolf Schmidt.</subtitle>
   <toctitle>Nørlund &amp; Søn, 1</toctitle>
   <dates><published>1881-05-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="schmidt2026121643344">nr. 189</a>.</note>
-  </notes>
   <source pages="324-326" facsimile-pages="338-340"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -8065,9 +7969,6 @@ de Læber, som af dette bitre Liv
   <subtitle>Af Pierre Berton<footnote>Forfatteren af nærværende Fortælling, med hvem det kjøbenhavnske Publikum vil faa Lejlighed til at blive bekjendt ved hans Deltagelse i de franske Skuespil i Begyndelsen af Juni, indtager i Paris en smuk Stilling som en talentfuld og intelligent Fremstiller af Elskerroller. Han er tillige oftere med Held optraadt som Forfatter af flere dramatiske Arbejder, blandt hvilke kan nævnes Proverbet »<i>Les jurons de Cadillac</i>«, der er opført paa Kasino under Titlen »Kaptejnen bander«, og Treakts-Skuespillet »Didier«, der ogsaa udenfor Frankrig er blevet hyppig opført og navnlig har givet den bekjendte Skuespiller Josef Lewinsky Lejlighed til en mesterlig Fremstilling af Titelrollen.</footnote>. Ved Lauritz Eckardt. Med 2 Tegninger efter A. Brun.</subtitle>
   <toctitle>En Soldater-Historie, 1</toctitle>
   <dates><published>1881-05-15</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="eckardt2026121643384">nr. 190</a>.</note>
-  </notes>
   <source pages="329-332" facsimile-pages="343-346"/>
   <places>
     <place ref="lombardy" relation="setting" primary="true"/>
@@ -8192,15 +8093,12 @@ i dine milde Øjne i det milde Maaneskin.
 </body>
 </text>
 
-<text id="schmidt2026121643344" author="schmidt" lang="da">
+<text id="schmidt2026121643344" author="schmidt" lang="da" series-prev="schmidt2026121643244">
 <head>
   <title>Nørlund &amp; Søn</title>
   <subtitle>Fortælling af Rudolf Schmidt. (Fortsat.)</subtitle>
   <toctitle>Nørlund &amp; Søn, 2</toctitle>
   <dates><published>1881-05-15</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="schmidt2026121643244">nr. 188</a>. Næste afsnit: <a poem="schmidt2026121643414">nr. 190</a>.</note>
-  </notes>
   <source pages="334-336" facsimile-pages="348-350"/>
   <places>
     <place ref="copenhagen" relation="setting" primary="true"/>
@@ -8416,15 +8314,12 @@ til Spanien, begges skjønne Fødeland.
 </body>
 </text>
 
-<text id="eckardt2026121643384" author="eckardt" lang="da">
+<text id="eckardt2026121643384" author="eckardt" lang="da" series-prev="eckardt2026121643294">
 <head>
   <title>En Soldater-Historie</title>
   <subtitle>Af Pierre Berton. Ved Lauritz Eckardt. Med Tegning efter A. Brun. (Fortsat.)</subtitle>
   <toctitle>En Soldater-Historie, 2</toctitle>
   <dates><published>1881-05-22</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="eckardt2026121643294">nr. 189</a>. Næste afsnit: <a poem="eckardt2026121643514">nr. 191</a>.</note>
-  </notes>
   <source pages="338-341" facsimile-pages="352-355"/>
   <places>
     <place ref="italy" relation="setting" primary="true"/>
@@ -8537,15 +8432,12 @@ til Spanien, begges skjønne Fødeland.
 </body>
 </text>
 
-<text id="schmidt2026121643414" author="schmidt" lang="da">
+<text id="schmidt2026121643414" author="schmidt" lang="da" series-prev="schmidt2026121643344">
 <head>
   <title>Nørlund &amp; Søn</title>
   <subtitle>Fortælling af Rudolf Schmidt. (Sluttet.)</subtitle>
   <toctitle>Nørlund &amp; Søn, 3</toctitle>
   <dates><published>1881-05-22</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="schmidt2026121643344">nr. 189</a>.</note>
-  </notes>
   <source pages="341-344" facsimile-pages="355-358"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -8698,15 +8590,12 @@ Poeter er allevegne!
 </body>
 </text>
 
-<text id="eckardt2026121643514" author="eckardt" lang="da">
+<text id="eckardt2026121643514" author="eckardt" lang="da" series-prev="eckardt2026121643384">
 <head>
   <title>En Soldater-Historie</title>
   <subtitle>Af Pierre Berton. Ved Lauritz Eckardt. (Sluttet.) Med Tegning af A. Brun.</subtitle>
   <toctitle>En Soldater-Historie, 3</toctitle>
   <dates><published>1881-05-29</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="eckardt2026121643384">nr. 190</a>.</note>
-  </notes>
   <source pages="351-355" facsimile-pages="365-369"/>
   <places>
     <place ref="italy" relation="setting" primary="true"/>
@@ -9212,9 +9101,6 @@ Hilsen og Tak til din Aand og din Id!
   <subtitle>Af Jean Richepin ved S. S.</subtitle>
   <toctitle>Mordermesterstykket, 1</toctitle>
   <dates><published>1881-06-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121643984">nr. 196</a>.</note>
-  </notes>
   <source pages="385-387" facsimile-pages="399-401"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>
@@ -9477,15 +9363,12 @@ Mais à présent j’ai quatrevingt—dix.
 </body>
 </text>
 
-<text id="anonym1800dk2026121643984" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121643984" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121643854">
 <head>
   <title>Mordermesterstykket</title>
   <subtitle>Af Jean Richepin ved S. S. (Sluttet.)</subtitle>
   <toctitle>Mordermesterstykket, 2</toctitle>
   <dates><published>1881-07-03</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121643854">nr. 195</a>.</note>
-  </notes>
   <source pages="398-402" facsimile-pages="416-420"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>
@@ -9575,9 +9458,6 @@ Mais à présent j’ai quatrevingt—dix.
   <subtitle>En antik Fortælling af P. Mariager.</subtitle>
   <toctitle>Sykofanten, 1</toctitle>
   <dates><published>1881-07-10</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="mariager2026121644144">nr. 198</a>.</note>
-  </notes>
   <source pages="405-407" facsimile-pages="423-425"/>
   <places>
     <place ref="athens" relation="setting" primary="true"/>
@@ -9674,9 +9554,6 @@ rolig og støt har taget ham paa Nakken.
   <subtitle>Uddrag af en Dagbog fra Grønland. Af Signe Rink.</subtitle>
   <toctitle>Tre Dage i Paasken, 1</toctitle>
   <dates><published>1881-07-10</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="rink2026121644164">nr. 198</a>.</note>
-  </notes>
   <source pages="410-411" facsimile-pages="428-429"/>
   <places>
     <place ref="greenland" relation="setting" primary="true"/>
@@ -9787,15 +9664,12 @@ rolig og støt har taget ham paa Nakken.
   <dates><published>1881-07-17</published></dates>
 </head>
 <content>
-<text id="mariager2026121644144" author="mariager" lang="da">
+<text id="mariager2026121644144" author="mariager" lang="da" series-prev="mariager2026121644054">
 <head>
   <title>Sykofanten</title>
   <subtitle>En antik Fortælling af P. Mariager. (Sluttet.)</subtitle>
   <toctitle>Sykofanten, 2</toctitle>
   <dates><published>1881-07-17</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="mariager2026121644054">nr. 197</a>.</note>
-  </notes>
   <source pages="414-416" facsimile-pages="432-434"/>
   <places>
     <place ref="athens" relation="setting" primary="true"/>
@@ -9913,15 +9787,12 @@ rolig og støt har taget ham paa Nakken.
 </body>
 </text>
 
-<text id="rink2026121644164" author="rink" lang="da">
+<text id="rink2026121644164" author="rink" lang="da" series-prev="rink2026121644104">
 <head>
   <title>Tre Dage i Paasken</title>
   <subtitle>Uddrag af en Dagbog fra Grønland. Af Signe Rink. (Sluttet.)</subtitle>
   <toctitle>Tre Dage i Paasken, 2</toctitle>
   <dates><published>1881-07-17</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="rink2026121644104">nr. 197</a>.</note>
-  </notes>
   <source pages="416-421" facsimile-pages="434-439"/>
   <places>
     <place ref="greenland" relation="setting" primary="true"/>
@@ -10068,9 +9939,6 @@ sin Hilsen med paa Vejen til det ubekjendte Land,
   <subtitle>Novelle af Guy de Maupassant. Oversat af K. M.</subtitle>
   <toctitle>Familieliv, 1</toctitle>
   <dates><published>1881-07-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="michelsenca2026121644404">nr. 200</a>.</note>
-  </notes>
   <source pages="426-427" facsimile-pages="444-445"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>
@@ -10178,15 +10046,12 @@ sin Hilsen med paa Vejen til det ubekjendte Land,
 </body>
 </text>
 
-<text id="michelsenca2026121644404" author="michelsenca" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="michelsenca2026121644404" author="michelsenca" lang="da" ignore-tests="repeated-adjacent-word" series-prev="michelsenca2026121644264">
 <head>
   <title>Familieliv</title>
   <subtitle>Novelle af Guy de Maupassant. Oversat af K. M. (Fortsat.)</subtitle>
   <toctitle>Familieliv, 2</toctitle>
   <dates><published>1881-07-31</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="michelsenca2026121644264">nr. 199</a>. Næste afsnit: <a poem="michelsenca2026121644514">nr. 201</a>.</note>
-  </notes>
   <source pages="440-443" facsimile-pages="458-461"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>
@@ -10294,15 +10159,12 @@ Holdt a’ Macaroni . . .«
   <dates><published>1881-08-07</published></dates>
 </head>
 <content>
-<text id="michelsenca2026121644514" author="michelsenca" lang="da">
+<text id="michelsenca2026121644514" author="michelsenca" lang="da" series-prev="michelsenca2026121644404">
 <head>
   <title>Familieliv</title>
   <subtitle>Novelle af Guy de Maupassant. Oversat af K. M. (Fortsat.)</subtitle>
   <toctitle>Familieliv, 3</toctitle>
   <dates><published>1881-08-07</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="michelsenca2026121644404">nr. 200</a>. Næste afsnit: <a poem="michelsenca2026121644604">nr. 202</a>.</note>
-  </notes>
   <source pages="451-452" facsimile-pages="469-470"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>
@@ -10366,15 +10228,12 @@ Holdt a’ Macaroni . . .«
   <dates><published>1881-08-14</published></dates>
 </head>
 <content>
-<text id="michelsenca2026121644604" author="michelsenca" lang="da">
+<text id="michelsenca2026121644604" author="michelsenca" lang="da" series-prev="michelsenca2026121644514">
 <head>
   <title>Familieliv</title>
   <subtitle>Novelle af Guy de Maupassant. Oversat af K. M. (Sluttet.)</subtitle>
   <toctitle>Familieliv, 4</toctitle>
   <dates><published>1881-08-14</published></dates>
-  <notes>
-    <note editorial="true">Føljetonens sidste afsnit. Forrige afsnit: <a poem="michelsenca2026121644514">nr. 201</a>.</note>
-  </notes>
   <source pages="460" facsimile-pages="478"/>
   <places>
     <place ref="paris" relation="setting" primary="true"/>

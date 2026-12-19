@@ -82,6 +82,16 @@ describe('other edition citations', () => {
     );
   });
 
+  it('cites the issue date and pages instead of the annual volume', () => {
+    const work = { type: 'periodical', parent: { title: 'Ude og Hjemme' } };
+    const ref = buildEditionReference({
+      ...meta, sectionIssue: { number: '190', date: '1881-05-22' },
+      editionSource: { pages: '337-338', bibliography: { title: 'Årgang' } },
+    }, { ...collected, works: new Map([['oehlenschlaeger/bd24', work]]) });
+    expect(ref.work).toBe('Ude og Hjemme, Nr. 190, 22. maj 1881');
+    expect(ref.citation).toContain('<i>Ude og Hjemme</i>, Nr. 190, 22. maj 1881, s. 337–338.');
+  });
+
   it.each(['anthology', 'periodical', 'newspaper'])('cites a %s through its actual publication', type => {
     const publication = { id: '1845', poet_id: 'samler', type, title: 'Udgivelsen', linktitle: 'Udgivelsen', year: '1845' };
     const data = { ...collected, works: new Map([['samler/1845', publication]]) };

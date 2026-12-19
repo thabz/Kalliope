@@ -548,12 +548,34 @@ Attributter paa `<text>`:
 - `debut="true"`: forfatterens litterære debut.
 - `first-print="true"`: tekstens førstetryk.
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
+- `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
 - `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
   `pagebreak-count` springer kun sammenligningen mellem `source/@pages` og antal
   `<pb>` over for teksten.
+
+#### Fortsættelser
+
+Forbind afsnit i udgivelsesrækkefølge, også på tværs af værkfiler. Brug
+én henvisning pr. forbindelse, fx `<text id="b" series-prev="a">` og
+`<text id="c" series-prev="b">`. Henvisningen fra a til b kan også stå
+som `series-next="b"` på a. Buildet supplerer den modsatte retning og
+accepterer samstemmende henvisninger. Brug kanoniske tekst-id’er.
+Ukendte mål, forgreninger og cirkler giver buildfejl.
+
+Tekstsiden viser »Fortsættelse« før øvrige noter med afsnittets placering
+i den registrerede kæde og links til naboerne. Nummeret hentes fra naboens
+`source/@issue` eller en omgivende sektions titel af formen »Nr. 209, …«.
+Ellers bruges tekstens linktitel. Bevar trykte fortsættelsesangivelser,
+men undlad redaktionelle navigationsnoter. Værkets bladring er uafhængig
+af kæden.
+
+Ved omtaler og henvisninger til andre udgaver bruges samme nummer sammen
+med tidsskriftets titel og udgivelsesdato, fx »Ude og Hjemme, Nr. 190,
+22. maj 1881«. Et eksplicit `issue` med tekstens udgivelsesdato har
+forrang for nummer og dato fra en omgivende sektion.
 
 #### Litterær debut og førstetryk
 
