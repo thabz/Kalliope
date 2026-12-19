@@ -29,6 +29,8 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   bruger den til den fælles billedregistrering; titelbladsbehandling og dagsikoner
   følger fortsat deres særlige arbejdsgange.
 
+- Brug `$kalliope-drama` ved indsættelse og korrektur af skuespil, versdramaer
+  og dramatiske samtaler, også i tidsskrifter.
 - Brug `$add-kalliope-work`, når et nyt værk skal indsættes og afleveres som
   en pull request.
 - Brug også `$pdf-to-kalliope`, når kilden er en komplet scannet PDF, der skal
