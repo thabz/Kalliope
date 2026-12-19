@@ -4,6 +4,8 @@ import * as Sorting from '../common/sorting.js';
 
 describe('locale lookup', () => {
   it('returns known locales and falls back to Danish', () => {
+    expect(Sorting.localeForLang('ar')).toBe('ar');
+    expect(Sorting.localeForLang('he')).toBe('he');
     expect(Sorting.localeForLang('fr')).toBe('fr-FR');
     expect(Sorting.localeForLang('unknown')).toBe('da-DK');
     expect(Sorting.localeForCountry('us')).toBe('en-US');
