@@ -611,10 +611,14 @@ const TextPage = (props) => {
         highlight: highlightInterval,
         ...options,
       };
-      const previousType = text.blocks[i - 1]?.type;
+      const previousBlock = text.blocks[i - 1];
+      const previousLines = previousBlock?.lines;
+      const endsWithSpacedRule = previousLines?.at(-1)?.[0] === '' &&
+        previousLines.at(-2)?.[1]?.hr === true;
       const needsSeparation =
         ['poetry', 'prose'].includes(type) &&
-        ['poetry', 'prose'].includes(previousType);
+        ['poetry', 'prose'].includes(previousBlock?.type) &&
+        endsWithSpacedRule === false;
       return (
         <div key={type + i} id={block.anchor != null ? `embedded-${block.anchor}` : undefined}
           style={needsSeparation === true ? { marginTop: '1.5em' } : undefined}>

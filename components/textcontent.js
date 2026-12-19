@@ -603,7 +603,9 @@ const TextContent = (props) => {
     } else {
       rendered = replaceHyphens(l[0]);
       if (rendered.trim().length === 0) {
-        if (type === 'prose') {
+        const besideRule = contentHtml[i - 1]?.[1]?.hr === true ||
+          contentHtml[i + 1]?.[1]?.hr === true;
+        if (type === 'prose' && besideRule === false) {
           className += ' half-height-blank';
         }
         rendered = <br />;
@@ -657,6 +659,9 @@ const TextContent = (props) => {
       );
     } else if (lineOptions.hr) {
       className += ' poem-line poem-hr';
+      if (contentHtml[i - 1]?.[0] === '' && contentHtml[i + 1]?.[0] === '') {
+        className += ' spaced-rule';
+      }
       return (
         <div className={className} key={keyPrefix + i}>
           {rendered}
@@ -835,6 +840,15 @@ const TextContent = (props) => {
           line-height: 4px !important;
           padding-bottom: 3px;
           margin-left: 0 !important;
+        }
+        :global(.poem-hr.spaced-rule) {
+          padding-bottom: 0;
+        }
+        :global(.poem-hr.spaced-rule::before) {
+          display: none;
+        }
+        :global(.poem-hr.spaced-rule hr) {
+          margin-block: 0;
         }
         :global(.last-highlighted-line) {
           border-bottom: 1px solid rgb(238, 232, 213);
