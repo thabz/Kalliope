@@ -13,13 +13,20 @@ const PoetName = (props) => {
         {p[0]}
       </span>
     ) : null;
-  // nowrap herunder, da det ser bedst ud i overskrifter, at parentesen
-  // med leveår ikke knækker over.
+  // Hold leveårene samlet, medmindre de fylder mere end en hel linje.
   const p1 =
     p[1] != null ? (
-      <span key={1} className="lighter" style={{ whiteSpace: 'nowrap' }}>
+      <span key={1} className="lighter">
         {' '}
-        {p[1]}
+        <span
+          style={{
+            display: 'inline-block',
+            maxWidth: '100%',
+            textWrap: 'balance',
+          }}
+        >
+          {p[1]}
+        </span>
       </span>
     ) : null;
   if (p0 && p1) {
