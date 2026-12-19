@@ -6,12 +6,12 @@ const requiredTitleLanguages = ['da', 'en', 'fr', 'de'];
 const knownCountries = new Set(countries.map(({ code }) => code));
 const knownTraditions = new Set([
   'dk', 'se', 'no', 'gb', 'de', 'fr', 'us', 'it',
-  'es', 'fa', 'grc', 'la', 'nl', 'is', 'sv-fi', 'ru',
+  'es', 'fa', 'grc', 'la', 'nl', 'is', 'sv-fi', 'ru', 'pl',
 ]);
 const traditionCountries = {
   dk: ['dk'], se: ['se'], no: ['no'], gb: ['gb'], de: ['de', 'un'],
   fr: ['fr'], us: ['us'], it: ['it'], es: ['es', 'un'], fa: ['un'],
-  grc: ['ancgr'], la: ['ancrom', 'un'], nl: ['un'], is: ['is'], 'sv-fi': ['un'], ru: ['un'],
+  grc: ['ancgr'], la: ['ancrom', 'un'], nl: ['un'], is: ['is', 'un'], 'sv-fi': ['un'], ru: ['un'], pl: ['un'],
 };
 
 const validateLiteraryPeriods = catalog => {

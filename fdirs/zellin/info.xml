@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="zellin" country="un" nationality="se" lang="sv" type="poet">
+  <name>
+    <firstname>Fritz von</firstname>
+    <lastname>Zellin</lastname>
+    <alternative>Fr. von Zellin</alternative>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>sv-fi-realisme-og-nittitalisme</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>u18468</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-11-29">
+    <checked-source id="salmonsen2">Salmonsens 2. udgave, bind XXV (Werth–Øyslebø), registeropsagene under Z er gennemgået; der er opslag på Zell am See, Zeller og Zellit/Zellon, men ikke på Fritz von Zellin.</checked-source>
+    <checked-source id="salmonsen-supplement">Salmonsens 2. udgaves supplement, bind XXVI, er søgt efter navnet uden et personopslag.</checked-source>
+    <checked-source id="salmonsen4">Den digitale udgave af Salmonsens 4. udgave er søgt efter navnet uden et personopslag.</checked-source>
+    <note>DFL-navneformen er »Fritz von Zellin« (sprog: svensk), mens trykket i Ny Jord 1888 har »Fr. von Zellin«. Dansk Forfatterleksikon kender kun bidraget »Två Dikter« (s. 320) og angiver ingen leveår. Wikidata, svensk og dansk Wikipedia samt VIAF har ingen matching personpost; dødsdato er derfor registreret som ukendt. DBL 1.–2. udgave er dansk biografisk og blev ikke søgt for denne svenske forfatter uden dokumenteret dansk tilknytning; Erslew og Ehrencron-Müller dækker kun indtil 1814.</note>
+  </biography-status>
+</person>
