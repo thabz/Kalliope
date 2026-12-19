@@ -60,7 +60,7 @@ Wohin die Quellen alle streben.
 </head>
 <content>
 
-<text id="drachmann2026102634" skip-index="true">
+<text id="drachmann2026102634" variant="drachmann2018051001" skip-index="true">
 <head>
   <title>Nu, kom du gode Gige</title>
   <firstline>Nu, kom du gode Gige</firstline>
@@ -164,6 +164,9 @@ Pas paa, I vil brænde Jer Haand paa den Brand!
 <head>
   <title>Sakuntala</title>
   <firstline>Jeg kunde for Længsel ej sove</firstline>
+  <notes>
+    <note editorial="true"><i>Shakuntala</i> er et skuespil af den indiske digter Kalidasa. <a href="https://lex.dk/Shakuntala">↬</a></note>
+  </notes>
   <source pages="9"/>
   <places>
     <place ref="himalayas" relation="mentioned"/>
@@ -348,7 +351,7 @@ Som spørger, om nogen er hjemme? —
 </head>
 <content>
 
-<text id="drachmann2026102635" skip-index="true">
+<text id="drachmann2026102635" variant="drachmann2018051050" skip-index="true">
 <head>
   <title>Frejdig flyver den unge Fugl</title>
   <firstline>Frejdig flyver den unge Fugl</firstline>
@@ -375,7 +378,7 @@ gav for den graasprængte Tinding
 </body>
 </text>
 
-<text id="drachmann2026102605">
+<text id="drachmann2026102605" variant="drachmann1999050804">
 <head>
   <title>Den farende Svend</title>
   <firstline>Baretten i Haand</firstline>
@@ -1101,10 +1104,13 @@ Nu har Druerne gæret!
 </head>
 <content>
 
-<text id="drachmann2026102636" skip-index="true">
+<text id="drachmann2026102636" variant="drachmann1999050826" skip-index="true">
 <head>
   <title>Walther von der Vogelweide</title>
   <firstline>Walther von der Vogelweide</firstline>
+  <notes>
+    <note editorial="true"><a person="vogelweide">Walther von der Vogelweide</a> var en tysk minnesanger. <a href="https://lex.dk/Walther_von_der_Vogelweide">↬</a></note>
+  </notes>
   <source pages="24"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1841,7 +1847,7 @@ Fy, hvilke stygge Tanker.
 </head>
 <content>
 
-<text id="drachmann2026102637" skip-index="true">
+<text id="drachmann2026102637" variant="drachmann2018051030" skip-index="true">
 <head>
   <title>Fagre Nat med Blomsterstrømme</title>
   <firstline>Fagre Nat med Blomsterstrømme</firstline>
@@ -2444,7 +2450,7 @@ Jeg var kun med blandt de unge „Fanter“;
 Vi saa’ Dig som Konge, Profet, Minister,
 Som Gud véd hvad, paa din Dovrestol; —
 Da aabned jeg Rækken paa min Reol
-Med de „Engelske Socialister“.
+Med de „Engelske Socialister“.<note editorial="true">Se <xref poem="drachmann2026121512617"/>.</note>
 
 De futtede af, og man raabte „Sluk!“
 Ved Sprøjten stod dine gamle Venner,
@@ -2592,7 +2598,7 @@ Der er Kræfter endnu i Norden!
 </head>
 <content>
 
-<text id="drachmann2026102674" ignore-tests="repeated-adjacent-word">
+<text id="drachmann2026102674" variant="drachmann201902232" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Ungdom</title>
   <subtitle>Den gamle Mesters Syn.</subtitle>
@@ -3803,7 +3809,7 @@ I brune Knopper paa Grenen.
   <subtitle>Paris, Januar 1877.</subtitle>
   <firstline>Nu rørte det danske Folk sig derhjemme</firstline>
   <source pages="152-157"/>
-  <keywords>winther</keywords>
+  <keywords>winther,mueller</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4008,7 +4014,7 @@ Den lader lidt længe paa sig vente.
 
 ---
 
-Dog: — „Adam Homo“ om jer blev skrevet,
+Dog: — „Adam Homo“ om jer blev skrevet,<note editorial="true">Se »<a work="mueller/1842">Adam Homo</a>«.</note>
 Saadan som I digted og tragted og leved.
 Det glemte I; det er saa længe siden.
 Men Adam skifted blot Frakke med Tiden;
@@ -4070,6 +4076,7 @@ Os naadig for saadan en Poesi!
   <subtitle>September 1877.</subtitle>
   <firstline>De drog sig tilbage: en sluttet Trop</firstline>
   <source pages="157-159"/>
+  <keywords>kuplet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4425,6 +4432,7 @@ Jeg tænker at høre et Ekko derhjemme.
   <title>Rimbrev til Esrom Sø</title>
   <firstline>Fjernt fra din Strand, i Verdensbyens Gader</firstline>
   <source pages="165-172"/>
+  <keywords>winther</keywords>
   <places>
     <place ref="lake-esrum" relation="subject" primary="true"/>
     <place ref="elysium" relation="mentioned"/>
@@ -4891,7 +4899,7 @@ Ilden og Døden.
   </subtitle>
   <firstline>Lang er den Herre af Lemmer</firstline>
   <source pages="175-183"/>
-  <keywords>byron,dante,ewald,holberg,horats,michelangelo,shakespeare</keywords>
+  <keywords>byron,dante,ewald,holberg,horats,michelangelo,shakespeare,luther,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5308,6 +5316,7 @@ Fred med Huset, Fred paa Jord!
   <title>Circus maximus</title>
   <firstline>Tys! — det var Tubaens Lyd. —</firstline>
   <source pages="183-186"/>
+  <keywords>rom</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6328,6 +6337,9 @@ Jeg har Lodskud; Grunden er pejlet!
 <head>
   <title>Tohundredaarsdagen for Slaget i Køgebugt</title>
   <firstline>Smykt som til Fest — og rustet til Slag</firstline>
+  <notes>
+    <note editorial="true">Mottoet stammer fra Winthers <xref poem="winther1999070607"/>.</note>
+  </notes>
   <source pages="206-209"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -7353,6 +7365,9 @@ I <i>Toppen</i> af Træet!
 <head>
   <title>Da de slettede Paragraffen ud</title>
   <firstline>Der sidder et Folk ved Bælt og ved Sund</firstline>
+  <notes>
+    <note editorial="true">Pragfredens § 5 fra 1866 bestemte, at Nordslesvig skulle afstås til Danmark, hvis befolkningen ønskede det ved en fri afstemning. Paragraffen blev ophævet i 1878. <a href="https://graenseforeningen.dk/leksikon/paragraf-5">↬</a></note>
+  </notes>
   <source pages="226-227"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9451,6 +9466,9 @@ Og synge paa hver en erobret Plet
 <head>
   <title>Paatag bedre Klæder</title>
   <firstline>Paatag bedre Klæder</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Mottoet citerer i dansk oversættelse Cordelias replik <xref poem="shakespeare202612159002"/> fra Shakespeares <i>King Lear</i>, IV, 7.</note>
+  </notes>
   <source pages="267"/>
   <keywords>shakespeare</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -9833,6 +9851,7 @@ Den plukked jeg paa Eders egne Grave.
   <title><num>8.</num>Min Kraft er brudt. Hvem bygger atter op</title>
   <firstline>Min Kraft er brudt. Hvem bygger atter op?</firstline>
   <source pages="272"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10716,7 +10735,7 @@ Ja, jeg har elsket. Hav, det skal Du vide:
    Som de Bølger vide,
    Der mod Polen gaar.
 
-Ja, jeg har elsket. „Herfra disse Taarer,“
+Ja, jeg har elsket. „Herfra disse Taarer,“<note editorial="true">„Hinc illae lacrimae“, citat fra Terents’ <i>Andria</i>, vers 126. <a href="https://en.wikipedia.org/wiki/Hinc_illae_lacrimae">↬</a></note>
    Salte som Skummet, ak men ej saa lette.
    Vil Du mig dømme, huske Du dog dette:
    Saltet forvitrer,

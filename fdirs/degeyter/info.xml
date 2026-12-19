@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="degeyter" country="un" nationality="be" lang="nl" type="poet">
+  <name>
+    <firstname>Julius</firstname>
+    <lastname>de Geyter</lastname>
+    <realname>Jan de Geyter</realname>
+  </name>
+  <!-- Navn og datoer efter Max Rooses i Werken I og https://www.dbnl.org/auteurs/auteur.php?id=geyt001. Wikidata har 25. april i stedet for 25. maj. Se også https://encyclopedievlaamsebeweging.be/nl/de-geyter-julius. -->
+  <period>
+    <born>
+      <date>1830-05-25</date>
+      <place>Lede</place>
+    </born>
+    <dead>
+      <date>1905-02-18</date>
+      <place>Antwerpen</place>
+    </dead>
+  </period>
+  <!-- https://encyclopedievlaamsebeweging.be/nl/de-geyter-julius -->
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De Geyter tilhørte den flamske bevægelse, som ikke har en særskilt periode i kataloget. Der er ikke belæg for at henregne ham til De Tachtigers."/>
+  <identifiers>
+    <wikidata>Q2166509</wikidata>
+    <wikipedia-en>Julius de Geyter</wikipedia-en>
+    <viaf>17069466</viaf>
+    <gnd>141911417</gnd>
+  </identifiers>
+</person>

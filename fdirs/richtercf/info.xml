@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="richtercf" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Christian Friedrich</firstname>
+    <lastname>Richter</lastname>
+  </name>
+  <!-- https://www.deutsche-biographie.de/sfz76425.html og https://digital.francke-halle.de/name/view/304489 -->
+  <period>
+    <born>
+      <date>1676-10-05</date>
+      <place>Sorau</place>
+    </born>
+    <dead>
+      <date>1711-10-05</date>
+      <place>Halle</place>
+    </dead>
+  </period>
+  <!-- Halles pietistiske salmedigtning i den tyske senbarok. Se Eckhard Altmann, Christian Friedrich Richter (1676-1711). Arzt, Apotheker und Liederdichter des Halleschen Pietismus, https://digital.francke-halle.de/mod6/content/titleinfo/191788 -->
+  <literary-periods>de-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q95288</wikidata>
+    <wikipedia-de>Christian Friedrich Richter (Mediziner, 1676)</wikipedia-de>
+    <viaf>32799794</viaf>
+    <gnd>119127652</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-15">
+    <checked-source id="salmonsen2">https://runeberg.org/salmonsen/2/20/ har flere Richter-opslag, men ingen af dem gælder salmedigteren Christian Friedrich Richter.</checked-source>
+    <checked-source id="salmonsen-supplement">https://runeberg.org/salmonsen/2/26/ har Julius Richter.</checked-source>
+    <note>Tysk læge og salmedigter i Halle. Ingen kendt dansk tilknytning til brug for DBL eller de danske forfatterleksika. Ingen tilgængelig artikel fundet ved søgning efter navnet i Den nye Salmonsen.</note>
+  </biography-status>
+</person>

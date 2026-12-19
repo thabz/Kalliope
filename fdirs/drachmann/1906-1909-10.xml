@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1906-1909-10" author="drachmann" status="incomplete" type="poetry" parent="1906-1909">
+<kalliopework id="1906-1909-10" author="drachmann" status="complete" type="poetry" parent="1906-1909">
 <workhead>
   <title>Samlede poetiske Skrifter</title>
   <subtitle>Tiende Bind</subtitle>
@@ -1002,6 +1002,7 @@ For øvrigt i Torneroses Borg
   <subtitle>(„Sov i Ro!“)</subtitle>
   <firstline>Forfatningskampen — hvem taler derom?</firstline>
   <source pages="249"/>
+  <keywords>balladestrofe</keywords>
   <places>
     <place ref="denmark" relation="mentioned"/>
   </places>
@@ -1068,6 +1069,7 @@ Saa skriver vi Kaperbreve
   <title>Rejsepas</title>
   <firstline>Vinden — den ler ad Rygter</firstline>
   <source pages="250"/>
+  <keywords>balladestrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1667,6 +1669,7 @@ Jeg blev Dig en Moder og Fader!
   <title>Nej, synge vil jeg, mens jeg kan —</title>
   <firstline>Nej, synge vil jeg, mens jeg kan</firstline>
   <source pages="260"/>
+  <keywords>balladestrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1699,6 +1702,7 @@ Saa standser et Sekund hans Værk,
   <title>Graver, kom op!</title>
   <firstline>Hej, Graver, Graver kom herop</firstline>
   <source pages="260-261"/>
+  <keywords>balladestrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2147,6 +2151,7 @@ Du er mig som den kære Sol
   <title>Spadseretur</title>
   <firstline>Den Morgendug, den flygted bly</firstline>
   <source pages="268-271"/>
+  <keywords>blicher</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2666,6 +2671,7 @@ Nu kan jeg perse Druens Saft
   <title>Præster</title>
   <firstline>De Præster tror, de har forpagtet Jorden</firstline>
   <source pages="276-277"/>
+  <keywords>grundtvig</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2877,6 +2883,9 @@ Jeg kan <i>dø</i>, men mens jeg lever
 <head>
   <title>O Morten, Morten Luther!</title>
   <firstline>O Morten, Morten Luther</firstline>
+  <notes>
+    <note editorial="true">Det tyske ordsprog tilskrives <a person="luther">Martin Luther</a>. Det kendes på tryk fra 1775. <a href="https://www.lieder.net/lieder/get_text.html?SettingId=12269&amp;TextId=10462">↬</a></note>
+  </notes>
   <source pages="279-280"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
