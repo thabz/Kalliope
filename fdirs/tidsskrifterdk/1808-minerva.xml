@@ -56,6 +56,9 @@
   </suptitle>
   <title>Andet Brev til Lollius</title>
   <firstline>Mens du, min Lollius! erhverver Hæder</firstline>
+  <notes>
+    <note>Gendigtning af Horats’ <xref type="translation" poem="horats2026121901"/>.</note>
+  </notes>
   <source in="bd91" pages="75-79" facsimile-pages="78-82"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -177,6 +180,9 @@ I sidste, ikke synde paa.
 <head>
   <title>Syvende Brev til Mæcenas</title>
   <firstline>Jeg loved', inden fem ser Dage</firstline>
+  <notes>
+    <note>Gendigtning af Horats’ <xref type="translation" poem="horats2026121902"/>.</note>
+  </notes>
   <source in="bd91" pages="79-85" facsimile-pages="82-88"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -350,7 +356,7 @@ Med egen Men bedst sig maaler Mennesket.
 <head>
   <title>Vinter-Angst</title>
   <firstline>Maanen skinte bleg paa Snee</firstline>
-  <source in="bd91" pages="127" facsimile-pages="125"/>
+  <source in="bd91" pages="127" facsimile-pages="126"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -375,7 +381,7 @@ Hvo vil giennem Natten see?
 <head>
   <title>Sommer-Trøst</title>
   <firstline>Solen skinte varm og skøn</firstline>
-  <source in="bd91" pages="127" facsimile-pages="125"/>
+  <source in="bd91" pages="127" facsimile-pages="126"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1185,16 +1191,19 @@ tone den i Engles Kor!
 <text id="martini2026121201" author="martini">
 <head>
   <title>Det menneskelige Liv</title>
-  <subtitle>
-    <line>Et lyrisk Læredigt.</line>
-    <line>Fierde Sang.</line>
-  </subtitle>
+  <subtitle>Et lyrisk Læredigt.</subtitle>
+  <linktitle>Det menneskelige Liv, Fierde Sang</linktitle>
   <firstline>Fornuften sætter Maal og Grændse</firstline>
+  <notes>
+    <note editorial="true"><a poem="martini2026121303">Forrige sang</a></note>
+  </notes>
   <source in="bd91" pages="189-202" facsimile-pages="188-201"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center>Fierde Sang.</center></nonum>
+
 Fornuften sætter Maal og Grændse
 For sandselig Begiærlighed;
 Men Lidenskaber ei dem øndse,
