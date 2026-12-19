@@ -145,6 +145,23 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
   );
 };
 
+const Continuation = ({ series, lang }) => {
+  const link = target => (
+    <Link href={Links.textURL(lang, target.id)}>
+      {target.issue == null ? target.title : _('nr. {number}', lang, { number: target.issue })}
+    </Link>
+  );
+  return (
+    <MetadataGroup title={_('Fortsættelse', lang)}>
+      <div>
+        {_('Afsnit {part} af {total}.', lang, { part: series.part, total: series.total })}
+        {series.prev != null ? <> {_('Fortsættelse fra', lang)} {link(series.prev)}.</> : null}
+        {series.next != null ? <> {_('Fortsættes i', lang)} {link(series.next)}.</> : null}
+      </div>
+    </MetadataGroup>
+  );
+};
+
 const MetadataGroup = ({ title, children, printHidden = false }) => {
   if (children == null) {
     return null;
@@ -549,6 +566,7 @@ const TextPage = (props) => {
 
   let sidebar = null;
   if (
+    text.series != null ||
     hasAboutText ||
     text.pictures.length > 0 ||
     text.keywords.length > 0 ||
@@ -557,6 +575,7 @@ const TextPage = (props) => {
   ) {
     sidebar = (
       <Stack spacing="20px">
+        {text.series != null ? <Continuation series={text.series} lang={lang} /> : null}
         {renderedNotes}
         {renderedTextMetadata}
         <RelatedDateTexts texts={text.related_date_texts || []} lang={lang} />

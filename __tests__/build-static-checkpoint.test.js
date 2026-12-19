@@ -11,7 +11,7 @@ const mainSource = source.slice(source.indexOf('const main = async () => {'), so
 
 const runBuild = async (failure) => {
   const events = [];
-  const collected = { corpusTextRecords: new Map(), poetFilesCache: { version: 1, files: {} } };
+  const collected = { series: new Map(), corpusTextRecords: new Map(), poetFilesCache: { version: 1, files: {} } };
   const context = {
     collected,
     skipImageThumbnails: false,
@@ -40,6 +40,7 @@ const runBuild = async (failure) => {
 
 it('checkpoints the completed text build before thumbnails can be interrupted', async () => {
   const events = await runBuild('build_image_thumbnails');
+  expect(events.indexOf('collected.series')).toBeGreaterThan(events.indexOf('works_second_pass'));
   expect(events.indexOf('poet-files')).toBeGreaterThan(events.indexOf('build_anniversaries_ical'));
   expect(events.indexOf('image-sizes')).toBeLessThan(events.indexOf('file-hashes'));
   expect(events.indexOf('poet-files')).toBeLessThan(events.indexOf('file-hashes'));
@@ -48,6 +49,7 @@ it('checkpoints the completed text build before thumbnails can be interrupted', 
 
 it('does not publish discovery or input hashes when text output is incomplete', async () => {
   const events = await runBuild('works_second_pass');
+  expect(events).not.toContain('collected.series');
   expect(events).not.toContain('poet-files');
   expect(events).not.toContain('file-hashes');
   expect(events).not.toContain('build_image_thumbnails');

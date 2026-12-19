@@ -32,6 +32,12 @@ describe('text refs', () => {
     expect(refs.get(target)).toEqual({ mention: [source], translation: [] });
   });
 
+  it('keeps continuation links out of mentions while retaining editorial references', () => {
+    expect(extractTextRefs(`<text id="b" series-prev="a" series-next="c">
+      <head><notes><note><a poem="d">Se også</a></note></notes></head>
+    </text>`)).toEqual([{ toId: 'd', type: 'mention' }]);
+  });
+
   it('groups ordinary refs and translations from xrefs', () => {
     expect(
       extractTextRefs(`
