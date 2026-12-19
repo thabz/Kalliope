@@ -43,6 +43,9 @@
   <title>Tyrtaios: 4 Krigssange</title>
   <subtitle>Fra det syvende Aarhundrede før Krigeren fra Nazareth.</subtitle>
   <firstline>Spartas Sønner, gaa frem! gaa frem!</firstline>
+  <notes>
+    <note editorial="true">Fire frie gendigtninger efter Tyrtaios: nr. 1 efter <xref type="translation" poem="tyrtaios2026120204"/>, nr. 2 efter <xref type="translation" poem="tyrtaios2026120202"/>, nr. 3 efter <xref type="translation" poem="tyrtaios2026120201"/> og nr. 4 efter <xref type="translation" poem="tyrtaios2026120203"/>.</note>
+  </notes>
   <source pages="7-12"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -246,6 +249,9 @@ gaa frem, gaa frem, gaa frem, gaa frem!
   <title>Danmark, vort Liv</title>
   <firstline>Danmark, besudlet og bundet!</firstline>
   <source pages="13"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -370,6 +376,9 @@ vi er af Vikingæt!
   <firstline>Danmark, Land af Hav og Himmel</firstline>
   <!-- Ikke en variant af munk2020011928: Forskellige lejlighedsdigte med fælles indledning. -->
   <source pages="17-18"/>
+  <places>
+    <place ref="nordic-countries" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -493,6 +502,9 @@ naas den Dag, det atter vajer over Folket højt og frit.
   <title>Jylland</title>
   <firstline>Fjorde og Skoves</firstline>
   <source pages="21"/>
+  <places>
+    <place ref="jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1449,6 +1461,9 @@ med Gengældelsernes hvasse Lyn.
   <title>Hyldest til Norge</title>
   <firstline>Ja, vi elsker dette Landet</firstline>
   <source pages="48"/>
+  <places>
+    <place ref="norway" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

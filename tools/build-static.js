@@ -1,4 +1,4 @@
-import { textDateEntries, addTextDates } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
@@ -71,6 +71,8 @@ import {
   effectiveTextTitles,
   countHeadingFootnotes,
   extractDates,
+  extractPublicationFlags,
+  publicationFlagsForApi,
   extractTitle,
   extractSubtitles,
   get_notes,
@@ -415,7 +417,13 @@ const handle_text = async (
       // Skip self
       return id !== sourceTextId;
     })
-    .map(id => buildEditionReference(collected.texts.get(id), collected));
+    .map(id => {
+      const variant = collected.texts.get(id);
+      return {
+        ...buildEditionReference(variant, collected),
+        ...publicationFlagsForApi(variant),
+      };
+    });
   const relatedDateTexts = relatedTextsForDates(
     sourceTextId,
     textDates,
@@ -562,6 +570,7 @@ const handle_text = async (
     section_titles,
     text: {
       id: textId,
+      ...publicationFlagsForApi(textMeta),
       identifiers: textMeta.identifiers ?? {},
       title: replaceDashes(titleText(title)),
       ...(title.title.indexOf('<') > -1 ?
@@ -831,6 +840,11 @@ const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => 
   const value = date == null ? null : date.trim();
   if (value == null || value.length === 0) {
     return;
+  }
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
   }
   if (textDatePattern.test(value) === false) {
     throw new Error(
@@ -1133,8 +1147,10 @@ const works_first_pass = (collected) => {
         }
         const baseText = {
           id: textId,
+          lang: safeGetAttr(part, 'lang'),
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
+          ...(tagName(part) === 'text' ? extractPublicationFlags(part) : {}),
           identifiers: getIdentifiers(head, identifierAllowlist.text),
           editionSource: resolveEditionSource({
             sourceNode: getChildByTagName(head, 'source'),

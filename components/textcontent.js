@@ -1,7 +1,7 @@
 import { CastList, CastGroup } from './cast-list.js';
 import Link from 'next/link';
 import SourceIcon from './source-icon.js';
-import { useContext } from 'react';
+import { createElement, useContext } from 'react';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
 import { Footnote } from './footnotes.js';
@@ -211,7 +211,7 @@ const renderXmlString = (inputString) => {
         );
       case 'span':
         return (
-          <span key={keySeq++} lang={node.getAttribute('lang') || undefined}>
+          <span key={keySeq++} id={node.hasAttribute('id') ? node.getAttribute('id') : undefined} lang={node.getAttribute('lang') || undefined}>
             {handle_nodes(node.childNodes)}
           </span>
         );
@@ -402,6 +402,24 @@ const renderXmlString = (inputString) => {
             }}
           />
         );
+      case 'table':
+      case 'thead':
+      case 'tbody':
+      case 'tr':
+      case 'th':
+      case 'td': {
+        const properties = { key: keySeq++ };
+        if (['th', 'td'].includes(node.nodeName)) {
+          for (const [attribute, property] of [['colspan', 'colSpan'], ['rowspan', 'rowSpan']]) {
+            const value = node.getAttribute(attribute);
+            if (/^[1-9]\d*$/.test(value ?? '')) properties[property] = Number(value);
+          }
+          if (node.nodeName === 'th' && ['row', 'col'].includes(node.getAttribute('scope'))) {
+            properties.scope = node.getAttribute('scope');
+          }
+        }
+        return createElement(node.nodeName, properties, handle_nodes(node.childNodes));
+      }
       case 'column':
         return (
           <div style={{ textAlign: 'left' }} key={keySeq++}>
@@ -585,7 +603,9 @@ const TextContent = (props) => {
     } else {
       rendered = replaceHyphens(l[0]);
       if (rendered.trim().length === 0) {
-        if (type === 'prose') {
+        const besideRule = contentHtml[i - 1]?.[1]?.hr === true ||
+          contentHtml[i + 1]?.[1]?.hr === true;
+        if (type === 'prose' && besideRule === false) {
           className += ' half-height-blank';
         }
         rendered = <br />;
@@ -617,7 +637,10 @@ const TextContent = (props) => {
     }
 
     if ((type === 'poetry' || type === 'epigraph') && !lineOptions.wrap && !lineOptions.hr) {
-      lineInnerClass += ' inner-poem-line';
+      // The verse hanging indent would also indent every line after a motto's <br/>.
+      if (type === 'poetry') {
+        lineInnerClass += ' inner-poem-line';
+      }
       className += ' poem-line';
       return (
         <div
@@ -636,6 +659,9 @@ const TextContent = (props) => {
       );
     } else if (lineOptions.hr) {
       className += ' poem-line poem-hr';
+      if (contentHtml[i - 1]?.[0] === '' && contentHtml[i + 1]?.[0] === '') {
+        className += ' spaced-rule';
+      }
       return (
         <div className={className} key={keyPrefix + i}>
           {rendered}
@@ -814,6 +840,15 @@ const TextContent = (props) => {
           line-height: 4px !important;
           padding-bottom: 3px;
           margin-left: 0 !important;
+        }
+        :global(.poem-hr.spaced-rule) {
+          padding-bottom: 0;
+        }
+        :global(.poem-hr.spaced-rule::before) {
+          display: none;
+        }
+        :global(.poem-hr.spaced-rule hr) {
+          margin-block: 0;
         }
         :global(.last-highlighted-line) {
           border-bottom: 1px solid rgb(238, 232, 213);

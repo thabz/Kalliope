@@ -66,6 +66,11 @@ const Bladrer = (props) => {
   );
 };
 
+const publicationLabel = (text, lang) => [
+  ...(text.debut === true ? [_('Litterær debut', lang)] : []),
+  ...(text.first_print === true ? [_('Førstetryk', lang)] : []),
+].join(' · ');
+
 const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = false }) => {
   const lang = useContext(LangContext);
   const renderedRefs = refs.map((ref, i) => {
@@ -77,6 +82,8 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
       );
     }
 
+    const label = publicationLabel(ref, lang);
+    const flags = label.length > 0 ? <div className="reference-metadata">{label}</div> : null;
     const poetPrefix = showPoet === true && ref.poet != null && ref.poet.trim().length > 0
       ? `${ref.poet}: `
       : null;
@@ -85,6 +92,7 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         <div className="reference" key={ref.id}>
           {poetPrefix}
           <TextInline contentHtml={[[removeSourcePoetLinks(ref.citation, currentPoetId), { html: true }]]} />
+          {flags}
         </div>
       );
     }
@@ -108,6 +116,7 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         {metadata.length > 0 ? (
           <div className="reference-metadata">{metadata.join(' · ')}</div>
         ) : null}
+        {flags}
       </div>
     );
   });
@@ -474,7 +483,9 @@ const TextPage = (props) => {
     ),
     lang
   );
+  const publication = publicationLabel(text, lang);
   const hasAboutText =
+    publication.length > 0 ||
     translationSourceNotes.length > 0 ||
     renderedSource != null ||
     notes.length > 0 ||
@@ -496,8 +507,9 @@ const TextPage = (props) => {
           {translationSourceNotes}
         </MetadataGroup>
       ) : null}
-      {renderedSource != null ? (
+      {renderedSource != null || publication.length > 0 ? (
         <MetadataGroup title={_('Kilde', lang)}>
+          {publication.length > 0 ? <div><em>{publication}</em></div> : null}
           {renderedSource}
         </MetadataGroup>
       ) : null}
@@ -599,10 +611,14 @@ const TextPage = (props) => {
         highlight: highlightInterval,
         ...options,
       };
-      const previousType = text.blocks[i - 1]?.type;
+      const previousBlock = text.blocks[i - 1];
+      const previousLines = previousBlock?.lines;
+      const endsWithSpacedRule = previousLines?.at(-1)?.[0] === '' &&
+        previousLines.at(-2)?.[1]?.hr === true;
       const needsSeparation =
         ['poetry', 'prose'].includes(type) &&
-        ['poetry', 'prose'].includes(previousType);
+        ['poetry', 'prose'].includes(previousBlock?.type) &&
+        endsWithSpacedRule === false;
       return (
         <div key={type + i} id={block.anchor != null ? `embedded-${block.anchor}` : undefined}
           style={needsSeparation === true ? { marginTop: '1.5em' } : undefined}>

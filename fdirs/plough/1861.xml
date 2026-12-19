@@ -262,6 +262,9 @@ Hil Nordens Haab, dets Kongers Broderpagt!
   <subtitle>(Juni 1856)</subtitle>
   <firstline>Mindernes Høisal, Fremtidens Vugge!</firstline>
   <source pages="10-11"/>
+  <places>
+    <place ref="uppsala" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -675,6 +678,9 @@ Med Ære til sit Maal!
   <toctitle><num>4.</num>Danmark, Du Perle, der svømmer paa Vove</toctitle>
   <firstline>Danmark, Du Perle, der svømmer paa Vove</firstline>
   <source pages="24"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -899,6 +905,9 @@ Hinsides Vestervov!
   <title>Stormen paa Kjøbenhavn</title>
   <firstline>Det var en Februari-Qveld</firstline>
   <source pages="30-32"/>
+  <places>
+    <place ref="copenhagen" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3806,6 +3815,9 @@ Skælver for sit Sebastopols Fald.
   <title>Dannevirke</title>
   <firstline>Der sad en Dronning paa Jellinggaard</firstline>
   <source pages="128-135"/>
+  <places>
+    <place ref="dannevirke" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

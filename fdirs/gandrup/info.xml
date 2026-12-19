@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gandrup" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Charles Emil</firstname>
+    <lastname>Gandrup</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1847-07-28</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1911-08-07</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <wikidata>Q85526164</wikidata>
+    <gravsted-dk>charlesgandrup</gravsted-dk>
+    <lex-dk>Charles_Gandrup</lex-dk>
+    <runeberg-org>gandrcha</runeberg-org>
+  </identifiers>
+</person>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schroeter" country="un" nationality="fo" lang="fo" type="poet">
+  <name>
+    <firstname>Johan Henrik</firstname>
+    <lastname>Schrøter</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1771-02-25</date>
+      <place>Thorshavn</place>
+    </born>
+    <dead>
+      <date>1851-11-14</date>
+      <place>Thorshavn</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-10" reason="De kontrollerede biografier dokumenterer udgiver-, oversætter- og forskningsarbejde, men ingen sikker placering i katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q1691990</wikidata>
+    <viaf>94833073</viaf>
+    <gnd>1324508345</gnd>
+    <biografisk-leksikon-lex-dk>Johan_Henrik_Schröter</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

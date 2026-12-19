@@ -1166,6 +1166,9 @@ Er Folkets Kiærlighed.
     <event>1823-10-28</event>
   </dates>
   <source pages="29-30"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1582,6 +1585,12 @@ Gid enigt og længe vort Samfund bestaae!
   </dates>
   <source pages="39-41"/>
   <keywords>steffens,thorvaldsen,balladestrofe</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="gimle" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1701,6 +1710,10 @@ Aarhundreder den smykke med Vaarens friske Green!
   </dates>
   <source pages="42-43"/>
   <keywords>frederik6,balladestrofe</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7201,6 +7214,9 @@ Sin Fakkel ved jer Død.
   <linktitle>Til Studenter-Foreningen. Med Trillingbrødrene fra Damask</linktitle>
   <firstline>Halvhundred Aar alt af sin Livets Bane</firstline>
   <source pages="186-187"/>
+  <places>
+    <place ref="copenhagen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -11248,6 +11264,9 @@ Nidkiær taagede Dunst Skiønheden hyller i Slør.
   <title>Farvel til Norge</title>
   <firstline>Farvel, du skiønne Norges Land!</firstline>
   <source pages="293-295"/>
+  <places>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

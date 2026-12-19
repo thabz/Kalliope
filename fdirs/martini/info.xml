@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="martini" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Anton</firstname>
+    <lastname>Martini</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1773-01-04</date>
+      <place>Seeth i Tønder-Amt</place>
+    </born>
+    <dead>
+      <date>1847-11-01</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="De kontrollerede biografiske kilder dokumenterer ikke en sikker litteraturperiodetilknytning."/>
+  <!-- Livsdata: Erslew II, 1847, s. 241–242 og supplement II, 1864, s. 333; https://runeberg.org/almiforf/2/0249.html og https://runeberg.org/almiforf/sup2/0341.html. Fødsels- og dødsdato støttes af Dansk Forfatterleksikon: https://danskforfatterleksikon.dk/1850/MAntonMartini.htm -->
+  <!-- Portrætsøgning 2026-12-13: navnesøgning efter forfatteren Anton Martini (1773–1847) gav ingen sikkert identificeret brugbar gengivelse; nutidige navnefæller og Karl Anton Martini er fravalgt. -->
+  <identifiers>
+    <kb-creator>Martini Anton</kb-creator>
+  </identifiers>
+</person>

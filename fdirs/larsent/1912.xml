@@ -368,6 +368,9 @@ med den salte Jord.
   <title>Aaret i Danmark</title>
   <firstline>Paa Danmarks Mulde</firstline>
   <source pages="24-26"/>
+  <places>
+    <place ref="denmark" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -914,6 +917,9 @@ med de usalige Storme.
   <firstline>O Jylland, mod dine Sande</firstline>
   <source pages="49-50"/>
   <keywords>balladestrofe</keywords>
+  <places>
+    <place ref="jutland" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

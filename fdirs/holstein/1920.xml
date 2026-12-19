@@ -235,6 +235,9 @@ Liv, der groer. -
   <title>Aks</title>
   <firstline>Nær Sjælands Strand min Vugge gik</firstline>
   <source pages="19-25"/>
+  <places>
+    <place ref="bethlehem" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1159,6 +1162,9 @@ Hav Tillid, Barn, jeg bærer dig.
   <toctitle><num>1</num>Randrim, 1</toctitle>
   <firstline>Til Danmark kom en Vaar</firstline>
   <source pages="67-68"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

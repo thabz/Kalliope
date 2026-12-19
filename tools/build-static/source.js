@@ -1,5 +1,6 @@
 import {
   getChildByTagName,
+  getChildrenByTagName,
   getChildren,
   safeGetAttr,
   safeGetInnerXMLWithout,
@@ -207,6 +208,27 @@ export const parseSourceBibliography = sourceNode => {
   return bibliography;
 };
 
+const issueDate = new Intl.DateTimeFormat('da-DK', {
+  day: 'numeric', month: 'long', timeZone: 'UTC',
+});
+
+const sourceIssues = (sourceNode, issue) => {
+  const numbers = issue.trim().split(/\s+/);
+  const dates = getChildByTagName(sourceNode.parentNode, 'dates');
+  const published = getChildrenByTagName(dates, 'published') ?? [];
+  if (numbers.length !== published.length) {
+    throw new Error('source/@issue kræver én <published> pr. nummer.');
+  }
+  return numbers.map((number, index) => {
+    const date = published[index].textContent.trim();
+    if (!/^[1-9]\d*$/.test(number) || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+      !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+      throw new Error(`Ugyldigt nummer eller udgivelsesdato: ${number}, ${date}.`);
+    }
+    return { number, date };
+  });
+};
+
 // Return the same inline XML consumed by TextInline for legacy references.
 export const formatSourceBibliography = (bibliography, poets = new Map(), {
   workId = null,
@@ -263,11 +285,25 @@ export const formatSourceBibliography = (bibliography, poets = new Map(), {
   } else if (year != null) {
     parts.push(escapeXml(year));
   }
+  for (const { number, date } of bibliography.issues ?? []) {
+    const dateYear = date.slice(0, 4);
+    const suffix = dateYear === (publicationYear ?? year) ? '' : ` ${dateYear}`;
+    parts.push(`nr. ${number} (${issueDate.format(new Date(date))}${suffix})`);
+  }
   return `${parts.join(', ').replace(/\.$/, '')}.`;
 };
 
 export const resolveSourceReference = ({ sourceNode, inheritedSource, poets }) => {
   const bibliography = parseSourceBibliography(sourceNode);
+  const issue = safeGetAttr(sourceNode, 'issue');
+  if (issue != null) {
+    const base = bibliography ?? inheritedSource?.bibliography;
+    if (base == null || (bibliography == null && safeGetInnerXMLWithout(sourceNode, ['identifiers'])?.trim())) {
+      throw new Error('source/@issue kræver en struktureret kilde.');
+    }
+    const resolved = { ...base, issues: sourceIssues(sourceNode, issue) };
+    return { source: formatSourceBibliography(resolved, poets), bibliography: resolved };
+  }
   if (bibliography != null) {
     return { source: formatSourceBibliography(bibliography, poets), bibliography };
   }

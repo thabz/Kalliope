@@ -1458,6 +1458,9 @@ Der Nachtwind pfeift die Melodei.
   <toctitle><num>IX</num>Don Ramiro</toctitle>
   <firstline>Donna Clara! Donna Clara!</firstline>
   <keywords>romance</keywords>
+  <places>
+    <place ref="toledo" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -2901,6 +2904,9 @@ Vor Liebe und Liebesweh.
   <title>Im Rhein, im schönen Strome</title>
   <toctitle><num>XI</num>Im Rhein, im schönen Strome</toctitle>
   <firstline>Im Rhein, im schönen Strome</firstline>
+  <places>
+    <place ref="rhine" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

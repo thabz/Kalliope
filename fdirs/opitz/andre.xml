@@ -46,6 +46,13 @@ Vnd Venus mich begräbt wo jhr Adonis liegt.
 <head>
   <title>Zlatna Oder Getichte von Ruhe dem Geküthes</title>
   <firstline>Wie wann die Nachtigal, vom Keficht außgerissen</firstline>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="spain" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="asia" relation="mentioned"/>
+  </places>
 </head>
 <body>
 <poetry>
@@ -582,7 +589,7 @@ Bezeugen meine Treu, wann nichts von uns wird seyn.
 <head>
   <firstline>Das Alter kräncket mich, die jungen Jahr ingleichen</firstline>
   <notes>
-    <note editorial="true">Epigrammets græske ophavsmand er Theognis; Opitz er mellemleddets oversætter.</note>
+    <note editorial="true">Gendigtning af Theognis’ <xref type="translation" poem="theognis2026120201"/>.</note>
   </notes>
   <source href="https://archive.org/details/11341927bsb/page/n434/mode/1up" pages="781">
     <author id="opitz">Martin Opitz von Boberfeld</author>

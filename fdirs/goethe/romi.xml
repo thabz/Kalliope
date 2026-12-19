@@ -310,6 +310,9 @@ Aber sie reinigt sich schnell, verjagt die trübenden Dämpfe,
   <title>O wie fühl ich in Rom mich so froh, gedenk ich der Zeiten</title>
   <toctitle><num>IX</num>O wie fühl ich in Rom mich so froh, gedenk ich der Zeiten</toctitle>
   <firstline>O wie fühl ich in Rom mich so froh, gedenk ich der Zeiten</firstline>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -627,6 +630,9 @@ O! so gebet mir stets, sobald ich dem Schelmen vertraue,
   <title>Cäsarn wär ich wohl nie zum fernen Britannien gefolget</title>
   <toctitle><num>XVIII</num>Cäsarn wär ich wohl nie zum fernen Britannien gefolget</toctitle>
   <firstline>Cäsarn wär ich wohl nie zum fernen Britannien gefolget</firstline>
+  <places>
+    <place ref="great-britain" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

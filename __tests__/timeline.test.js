@@ -30,6 +30,25 @@ describe('timeline helpers', () => {
     get_picture.mockReset();
   });
 
+  it('includes even a single dated debut and omits undated entries', async () => {
+    const debut = { id: 'a', title: 'Sang', date: '1831-03-08' };
+    const poet = { id: 'writer', debuts: [debut, { id: 'b', date: null }] };
+    const items = await buildPoetTimelineJson(poet, { workids: new Map([[poet.id, []]]) });
+    expect(items).toEqual([expect.objectContaining({ type: 'debut', date: debut.date, debut })]);
+  });
+
+  it('keeps a linked editorial debut on the same date without repeating it', async () => {
+    const debut = { id: 'a', title: 'Sang', date: '1831-03-08' };
+    const poet = { id: 'writer', debuts: [debut] };
+    loadXMLDoc.mockReturnValue(parseXMLFragment(
+      '<events><entry date="1831-03-08" type="text"><html>Debut med <a poem="a">Sang</a>.</html></entry>' +
+      '<entry date="1832" type="text"><html>En anden begivenhed.</html></entry></events>'
+    ));
+    const items = await buildPoetTimelineJson(poet, { workids: new Map([[poet.id, []]]) });
+    expect(items.map(item => item.type)).toEqual(['text', 'text']);
+    expect(items[0].content_html[0][0]).toContain('Debut med');
+  });
+
   it('retains artist and museum metadata for artwork in historical events', async () => {
     loadXMLDoc.mockReturnValue(parseXMLFragment(
       '<events><entry date="1801-04-02" type="image">' +

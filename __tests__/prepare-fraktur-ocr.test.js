@@ -10,6 +10,7 @@ import {
   comparisonNormalize,
   errorRate,
   estimateSkew,
+  frakturLanguage,
   parseOrientation,
   parseTsvMetrics,
   preparePageImage,
@@ -99,7 +100,8 @@ const tesseractLanguages = (() => {
   const result = spawnSync('tesseract', ['--list-langs'], { encoding: 'utf8' });
   return result.error == null ? new Set(`${result.stdout}\n${result.stderr}`.split(/\r?\n/u)) : new Set();
 })();
-const hasFrakturIntegration = ['dan', 'frk', 'osd', 'script/Fraktur']
+const hasFrakturIntegration = frakturLanguage(tesseractLanguages) != null
+  && ['dan', 'frk', 'osd']
   .every(language => tesseractLanguages.has(language));
 
 (hasFrakturIntegration ? it : it.skip)('runs the complete real cleaning and Tesseract pipeline when models exist', async () => {
@@ -123,6 +125,7 @@ const hasFrakturIntegration = ['dan', 'frk', 'osd', 'script/Fraktur']
 
     expect(result.status).toBe('valid');
     expect(runs).toHaveLength(8);
+    expect(runs.map(line => JSON.parse(line).language)).toContain(frakturLanguage(tesseractLanguages));
     const cleanedPage = path.join(bundle, 'images', 'cleaned', 'page-0006.png');
     expect(fs.existsSync(cleanedPage)).toBe(true);
 
@@ -165,6 +168,21 @@ describe('prepare-fraktur-ocr sampling and OCR contract', () => {
     expect(sample.status).toBe('insufficient_sample');
     expect(sample.selected).toHaveLength(3);
     expect(sample.selected.every(page => page.density_status === 'low_density')).toBe(true);
+  });
+
+  it.each([
+    [['Fraktur'], 'Fraktur'],
+    [['script/Fraktur'], 'script/Fraktur'],
+    [['Fraktur', 'script/Fraktur'], 'script/Fraktur'],
+  ])('uses one installed Fraktur name from %j', (models, expected) => {
+    const fraktur = frakturLanguage(new Set(models));
+    expect(fraktur).toBe(expected);
+    const passes = balancedConfigurations({ fraktur }).filter(pass => pass.language.includes('Fraktur'));
+    expect(passes.map(pass => pass.language)).toEqual([expected]);
+  });
+
+  it('requires a separate Fraktur model in addition to frk', () => {
+    expect(frakturLanguage(new Set(['dan', 'frk', 'osd']))).toBeUndefined();
   });
 
   it('defines eight balanced default recognition passes', () => {

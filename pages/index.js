@@ -124,6 +124,12 @@ const News = ({ news }) => {
             div.news-body {
               line-height: 1.6;
             }
+            div.news-body :global(p) {
+              margin: 0;
+            }
+            div.news-body :global(.prose-paragraph + .prose-paragraph) {
+              margin-top: 0.3em;
+            }
             div.news-date {
               margin-top: 5px;
               font-size: 0.9em;

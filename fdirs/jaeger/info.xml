@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jaeger" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Henrik</firstname>
+    <lastname>Jæger</lastname>
+    <fullname>Henrik Bernhard Jæger</fullname>
+  </name>
+  <literary-periods>no-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q5716376</wikidata>
+    <viaf>20052771</viaf>
+    <gnd>172174031</gnd>
+  </identifiers>
+  <!-- Livsdata og periode: https://snl.no/Henrik_J%C3%A6ger og https://runeberg.org/salmonsen/2/13/0300.html
+       Begge angiver 18. december. https://commons.wikimedia.org/wiki/Category:Henrik_J%C3%A6ger angiver 17. december 1895. -->
+  <period>
+    <born>
+      <date>1854-01-04</date>
+      <place>Bergen</place>
+    </born>
+    <dead>
+      <date>1895-12-18</date>
+      <place>Kristiania</place>
+    </dead>
+  </period>
+</person>

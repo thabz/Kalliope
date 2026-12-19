@@ -21,6 +21,9 @@
 <head>
   <title>Rigi Kulm</title>
   <firstline>Bløde Taager hviler stille</firstline>
+  <places>
+    <place ref="rigi" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -158,6 +161,9 @@ Oktbr. 1925.
 <head>
   <title>Morgen i Napoli</title>
   <firstline>Stille Morgen paa Altanen</firstline>
+  <places>
+    <place ref="naples" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -734,6 +740,9 @@ til Danmarks bladløse Lunde.
 <head>
   <title>Mola</title>
   <firstline>Som Ørnereden paa Klippens Tind</firstline>
+  <places>
+    <place ref="formia" relation="setting"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -782,6 +791,9 @@ Taormina, Jan. 1926.
   <dates>
     <written>1926-01-21</written>
   </dates>
+  <places>
+    <place ref="sicily" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

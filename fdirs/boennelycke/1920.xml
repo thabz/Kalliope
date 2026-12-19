@@ -772,6 +772,9 @@ Hentende hin Drøm i fjerne Farvers Luft,
   <title>Amalienborg</title>
   <firstline>Mod en kongelig Mur Kolonaden sig tegner</firstline>
   <source pages="42-43"/>
+  <places>
+    <place ref="amalienborg" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2913,6 +2916,9 @@ Det lyder saa dybt og idyllisk i Klangen.
   <title>Prins Paris</title>
   <firstline>Jeg elsker den larmende Gade</firstline>
   <source pages="140-141"/>
+  <places>
+    <place ref="paris" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

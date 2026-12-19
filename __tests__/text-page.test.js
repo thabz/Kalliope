@@ -62,6 +62,38 @@ describe('text page breadcrumbs', () => {
 
   beforeEach(() => jest.clearAllMocks());
 
+  it('labels only the original printing in the source or other editions', () => {
+    const flags = { debut: true, first_print: true };
+    const render = changes => renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <TextPage {...textData} text={{ ...textData.text, ...changes }} lang="da" />
+      </LangContext.Provider>
+    ).replace(/<[^>]+>/g, '');
+    expect(render(flags)).toContain('KildeLitterær debut · Førstetryk');
+    const reprint = render({ variants: [{ id: 'orig', citation: 'Avisen.', ...flags }] });
+    expect(reprint).toContain('Andre udgaverAvisen.Litterær debut · Førstetryk');
+    expect(reprint).not.toContain('KildeLitterær debut');
+    expect(render({})).not.toContain('Førstetryk');
+  });
+
+  it('keeps one full blank line around a rule at a block boundary', () => {
+    const data = JSON.parse(JSON.stringify(textData));
+    data.text.blocks = [
+      { type: 'prose', lines: [
+        ['A'], [''], ['B'], [''], ['<hr/>', { html: true, hr: true }], [''],
+      ], options: {} },
+      { type: 'poetry', lines: [['C']], options: {} },
+      { type: 'prose', lines: [['D']], options: {} },
+    ];
+    const html = renderToStaticMarkup(
+      <LangContext.Provider value="da"><TextPage {...data} lang="da" /></LangContext.Provider>
+    );
+    expect(html.match(/class="[^"]*half-height-blank/g)).toHaveLength(1);
+    expect(html).toMatch(/class="[^"]*poem-hr spaced-rule/);
+    expect(html.match(/style="margin-top:1.5em"/g)).toHaveLength(1);
+    expect(html).toMatch(/>C<.*style="margin-top:1.5em".*>D</s);
+  });
+
   it('uses the Chinese block language within a Danish text', () => {
     const data = JSON.parse(JSON.stringify(textData));
     data.text.content_lang = 'da';

@@ -137,7 +137,12 @@ const addSectionSpacing = xml =>
     );
 
 const splitAdjacentMetadataFields = xml =>
-  xml.replace(adjacentMetadataFieldsPattern, '$1\n');
+  xml
+    .replace(adjacentMetadataFieldsPattern, '$1\n')
+    .replace(
+      new RegExp(`\\r?\\n(?:[ \\t]*\\r?\\n)+(?=[ \\t]*<(?:${metadataFieldPattern})\\b)`, 'g'),
+      '\n',
+    );
 
 const splitAnalysisMetadata = xml => xml
   .replace(
