@@ -4,6 +4,9 @@ Disallow: /images/*/t/
 Disallow: /kunst/*/t/
 Disallow: /gfx/
 
+User-agent: Googlebot
+Allow: /
+
 User-agent: SemrushBot
 Disallow: /
 
