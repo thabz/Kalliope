@@ -2676,7 +2676,8 @@ Krones med Aldrens sølvlokkede Krands!
 </body>
 </text>
 
-<text id="wulff2026122031">
+<!-- Trykket s. 101 (109.jpg) har »der hvor han han har saaet«. -->
+<text id="wulff2026122031" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Tale i Frimurerlogen</title>
   <subtitle>ved Fredrik den Siettes Fødselsfest.</subtitle>
