@@ -1,7 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1809" author="bruunnt" status="incomplete" type="poetry">
+<kalliopework id="1809" author="bruunnt" status="complete" type="poetry">
 <workhead>
   <title>Frygt og Mod</title>
+  <subtitle>Cantate</subtitle>
   <year>1809</year>
+  <pictures>
+    <picture type="titlepage" src="1809-p1.jpg"><transcription>Frygt og Mod. // Cantate / af / N. T. Bruun. // Med Musik af Hr. Concertmester Schall. // Kiøbenhavn. / Trykt hos E. A. H. Møller, / Hof- og Universitetsbogtrykker.</transcription></picture>
+  </pictures>
+  <notes>
+    <note editorial="true">Trykket er udateret. Året 1809 følger <i>Bibliotheca Danica</i> og en håndskreven påskrift på titelbladet i Det Kgl. Biblioteks eksemplar.</note>
+    <note type="credits">Bidrag fra Thomas Baun</note>
+  </notes>
+  <pagebreaks/>
+  <errata status="none"/>
+  <source facsimile="1809" facsimile-pages-num="4" facsimile-pages-offset="0" href="https://digitalesamlinger.kb.dk/manus/musman/2010/dec/viser/object800431/da/">
+    <author id="bruunnt">N. T. Bruun</author>
+    <title>Frygt og Mod</title>
+    <place>Kiøbenhavn</place>
+    <printer>E. A. H. Møller</printer>
+    <year>1809</year>
+  </source>
+  <proofreadings>
+    <proofreading model="Claude Opus 5.5" datetime="2026-12-20T21:43:45+01:00"/>
+  </proofreadings>
 </workhead>
+<workbody>
+
+<text id="bruunnt2026122012">
+<head>
+  <title>Frygt og Mod</title>
+  <subtitle>
+    <line>Cantate</line>
+    <line>Med Musik af Hr. Concertmester <w>Schall</w>.</line>
+  </subtitle>
+  <firstline>Kun Jammer Frygten seer</firstline>
+  <source facsimile-pages="2-4"/>
+  <keywords>frederik6</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+     Kun Jammer Frygten seer;
+     selv der, hvor Haabet leer,
+     blot Graad og Sorg den skuer;
+     med Angst dens Hierte slaaer;
+     til den ei Glæden naaer;
+     med Skræk og Død den truer!
+
+Men, <w>Mod!</w> Du Haab og Tilliid vækker;
+fra Dannerfolket aldrig viig!
+den Svage selv Din Haand Du rækker;
+Du giør ham stærk og seierrig!
+
+<pb facs="002.jpg"/>     Vel saae vi mangen Grav!
+     vel røved vilden Hav
+     os mangen elsket Broder!
+     Hver, som i Kampen faldt,
+     har sønlig Gield betalt
+     til Dannemark, vor Moder!
+
+Hil ham! ei ved hans Liig vi klage;
+han faldt som Helt for Fædreland!
+til Mønster vi ham skulle tage!
+hans Død attraaer hver Dannemand!
+
+     Din Slummer være sød
+     i Jordens Moderskiød,
+     Du Danmarks faldne Kriger!
+     Vi yde Veemods Graad
+     til Heltens Død og Daad!
+     vor Tak til ham opstiger!
+
+Han følde Mod i kraftfuldt Hierte;
+han kiendte ei den feige Frygt;
+af <w>Modet</w> han at kiæmpe lærte;
+ham <w>Tilliid</w> bød at haabe trygt.
+
+<pb facs="003.jpg"/>     Din Vilje, Herre, skee!
+     send Glæde eller Vee,
+     vi ville ei forsage;
+     thi Danmarks Sag er god!
+     Din Varetægt, og Mod
+     skal os i Kamp ledsage.
+
+Hver Undersaat med <w>Fredrik</w> strider
+for Dannemarks og Norges Glands!
+og freidigt med sin Konge lider
+det Folk, der trofast er som hans!
+</poetry>
+</body>
+</text>
+
+</workbody>
 </kalliopework>
