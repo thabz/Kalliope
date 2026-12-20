@@ -274,6 +274,21 @@ const collectSubtitleLinkIssues = (filename, document) => {
   return issues;
 };
 
+const collectSingleLineTitleBlockIssues = (filename, document) => {
+  const issues = [];
+  for (const block of Array.from(document.getElementsByTagName('titleblock'))) {
+    const parts = directChildren(block, 'part');
+    if (parts.length === 1 && directChildren(parts[0], 'line').length === 1) {
+      const head = block.parentNode;
+      const ownerId = head.parentNode.getAttribute('id') ?? '(missing id)';
+      issues.push(
+        `${filename}: ${head.nodeName} ${ownerId} has a single-line <titleblock>. Use ordinary title fields.`,
+      );
+    }
+  }
+  return issues;
+};
+
 const collectSingleLineSubtitleIssues = (filename, document) => {
   const issues = [];
 
@@ -823,6 +838,7 @@ export {
   collectAnthologySourceIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSingleLineTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,

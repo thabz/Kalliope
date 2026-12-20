@@ -10,6 +10,7 @@ import {
   collectStandaloneFootnoteIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectSingleLineTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
@@ -129,6 +130,29 @@ describe('work corpus support', () => {
     `;
 
     expect(collectTextStructureIssues('work.xml', parseWorkXml(xml))).toEqual([]);
+  });
+
+  it('rejects single-line title blocks even with inline markup or footnotes', () => {
+    const xml = `<kalliopework id="work">
+      <workhead><titleblock><part type="main"><line><w>Titel</w></line></part></titleblock></workhead>
+      <workbody><text id="poem"><head>
+        <titleblock><part type="main"><line>Digt<footnote>Note</footnote></line></part></titleblock>
+      </head></text></workbody>
+    </kalliopework>`;
+
+    expect(collectSingleLineTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([
+      'work.xml: workhead work has a single-line <titleblock>. Use ordinary title fields.',
+      'work.xml: head poem has a single-line <titleblock>. Use ordinary title fields.',
+    ]);
+  });
+
+  it.each([
+    '<part type="main"><line>A</line><line>B</line></part>',
+    '<part type="main"><line>A</line></part><part type="sub"><line>B</line></part>',
+    '<part type="main"><line>A</line></part><part type="sub"><p>B</p></part>',
+  ])('allows title blocks with multiple lines or parts: %s', parts => {
+    const xml = `<kalliopework><workhead><titleblock>${parts}</titleblock></workhead></kalliopework>`;
+    expect(collectSingleLineTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([]);
   });
 
   it('rejects single line wrappers in work and text subtitles', () => {

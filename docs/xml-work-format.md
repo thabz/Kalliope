@@ -1855,6 +1855,8 @@ Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
 flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
 titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
 Brug de almindelige titelfelter til øvrige overskrifter.
+Korpustesten afviser en `<titleblock>` med kun én `<part>` med én `<line>`,
+også når linjen indeholder typografi eller en fodnote.
 
 Et valgfrit `<titleblock>` efter `<title>` i `<head>` eller `<workhead>`
 erstatter visningen af titel, overtitel og undertitel på læsesiden.
