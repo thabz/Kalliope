@@ -455,10 +455,13 @@ The published attestation contains only `model` and an ISO 8601 `datetime`
 with timezone. Do not add a hash, sidecar reference or automatic invalidation
 metadata to it. Preserve older attestations when a later model adds another.
 
-When preparing a proofreading attestation, read
+Before starting the independent review, read
 [Modeloplysninger ved korrekturattestation](references/model-attestation.md)
-to resolve the reviewer's exact model and record its provenance. Follow that
-lookup before declaring the model unavailable.
+and ask the reviewer to report the model and completion time with timezone.
+Use the exact model if available, otherwise the documented model family.
+Use `model="unknown"` if the name is unavailable or cannot be published.
+Missing model details alone must never block attestation or completion.
+Still verify the independent review, its scope, outcome and completion time.
 
 ## 4. Ignore the PDF's existing OCR layer
 

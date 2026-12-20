@@ -1,8 +1,36 @@
 # Modeloplysninger ved korrekturattestation
 
-Før et præcist modelnavn meldes utilgængeligt, skal agenten undersøge den
-konkrete sessions metadata. En generel beskrivelse som »baseret på GPT-6«
-eller listen over tilgængelige modeller identificerer ikke den valgte variant.
+Registrér den beståede, uafhængige anden korrektur, også når det præcise
+modelnavn mangler. Kalliope bruger `model` som metadata om korrekturen.
+Feltet må indgå i Git og har ingen betydning for Git-forfatteren.
+
+Bed ved starten af anden korrektur revieweren oplyse model og sluttidspunkt
+med tidszone i sin afsluttende rapport. Kontrollér, at rapporten dokumenterer
+den fulde gennemgang og eventuel genkontrol af rettelser.
+
+## Vælg værdien af `model`
+
+1. Brug det præcise modelnavn, når det fremgår af reviewerens session.
+2. Kendes kun modelfamilien, så brug den, fx `Claude` eller `GPT-6`.
+3. Hvis modellen er ukendt eller dens navn ikke må offentliggøres, brug
+   `model="unknown"`. Angiv kort årsagen i korrekturrapporten.
+
+Gæt aldrig varianten ud fra klientnavnet, standardindstillinger eller en
+liste over mulige modeller. Et manglende modelnavn kræver hverken en ny
+korrektur eller udsættelse af færdigstatus. Kravene til uafhængighed,
+omfang, resultat og tidspunkt gælder stadig. Brug aldrig `unknown` som
+erstatning for manglende dokumentation af selve korrekturen.
+
+## Claude Code og andre miljøer
+
+Brug reviewerens egne sessionsoplysninger eller afsluttende rapport.
+I Claude Code kan en tilgængelig sessionslog for revieweren vise
+`message.model` på den relevante assistentbesked. Ved en underagent
+skal opslaget gælde underagentens egen log. Hvis miljøet ikke giver
+adgang til loggen, brug den bedst dokumenterede værdi ovenfor.
+Kopiér aldrig sessionslogs eller interne id'er til XML eller PR.
+
+## Codex
 
 - Find sessions-id'et i `CODEX_THREAD_ID`, alternativt `CODEX_SESSION_ID`.
   Søg efter id'et i filnavnene under `$CODEX_HOME/sessions` og
@@ -34,8 +62,7 @@ eller listen over tilgængelige modeller identificerer ikke den valgte variant.
   Afslutningen kan dokumenteres med tidsstemplet på en `event_msg` med
   `payload.type == "task_complete"`; kontrollér, at afslutningsrapporten
   faktisk vedrører den færdige korrektur eller genkontrol.
-- Hvis oplysningerne stadig ikke kan findes, beskriv hvilke konkrete kilder
-  der er undersøgt, og hvad der faktisk vides. Gæt ikke et modelnavn.
+- Hvis det præcise navn mangler, følg rækkefølgen ovenfor.
 
 Eksempel på afgrænset opslag; begge kommandoer læser kun lokale data:
 
