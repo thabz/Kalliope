@@ -258,9 +258,7 @@ case "$*" in
   *--version*) echo test ;;
   *"--psm 0"*) printf 'Orientation confidence: 0\\nRotate: 0\\n' ;;
   *tsv*)
-    page=$(basename "$1" .png | cut -d- -f2)
-    page=$((10#$page))
-    words=$(( (page % 40) + 180 ))
+    words=200
     printf 'level\\tpage_num\\tblock_num\\tpar_num\\tline_num\\tword_num\\tleft\\ttop\\twidth\\theight\\tconf\\ttext\\n'
     i=1
     while [ $i -le $words ]; do printf '5\\t1\\t1\\t1\\t1\\t%s\\t0\\t0\\t10\\t10\\t90\\tord\\n' "$i"; i=$((i+1)); done
