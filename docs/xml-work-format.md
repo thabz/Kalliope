@@ -312,8 +312,13 @@ beholder med én eller flere attester:
 </proofreadings>
 ```
 
-Hver attest indeholder kun det præcise modelnavn og tidspunktet i ISO 8601 med
-tidszone. Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
+Hver attest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
+med tidszone. Brug det præcise modelnavn, hvis det kendes, ellers den
+dokumenterede modelfamilie, fx `Claude`. Brug `model="unknown"`, hvis navnet
+er ukendt eller ikke må offentliggøres. Manglende modelnavn alene forhindrer
+ikke attestation af en dokumenteret, bestået anden korrektur.
+
+Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
 bedre model kan tilføje en ny `<proofreading>`; tidligere attester bevares, og
 Git dokumenterer den attesterede version og efterfølgende ændringer.
 
