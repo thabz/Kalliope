@@ -414,25 +414,100 @@ const preparePageImage = async (input, root, pageId, options = {}) => {
 
 const numericSuffix = filename => Number(/(\d+)(?=\.[^.]+$)/u.exec(filename)?.[1] ?? 0);
 
-const sourceImages = (source, root, dpi) => {
+const pdfPageCount = source => {
+  let result;
+  try {
+    result = runCommand('pdfinfo', [source]);
+  } catch (error) {
+    if (error.code === 'ENOENT') {
+      throw new Error(`Mangler kommandoen pdfinfo til at tælle sider i ${path.basename(source)}.`);
+    }
+    throw error;
+  }
+  const match = /^Pages:\s+(\d+)\s*$/mu.exec(result.stdout ?? '');
+  if (match == null) throw new Error(`Kunne ikke læse sidetal fra pdfinfo for ${path.basename(source)}.`);
+  const count = Number(match[1]);
+  if (Number.isInteger(count) === false || count < 1) {
+    throw new Error(`Ugyldigt sidetal fra pdfinfo for ${path.basename(source)}.`);
+  }
+  return count;
+};
+
+const normalizePdfPages = (pdfPages, pageCount) => {
+  const pages = [...new Set(pdfPages)].sort((left, right) => left - right);
+  for (const page of pages) {
+    if (Number.isInteger(page) === false || page < 1 || page > pageCount) {
+      throw new Error(`PDF-side ${page} ligger uden for 1-${pageCount}.`);
+    }
+  }
+  return pages;
+};
+
+const contiguousRanges = pages => {
+  const ranges = [];
+  for (const page of pages) {
+    const last = ranges[ranges.length - 1];
+    if (last != null && page === last.to + 1) {
+      last.to = page;
+    } else {
+      ranges.push({ from: page, to: page });
+    }
+  }
+  return ranges;
+};
+
+const renderPdfRange = (source, root, dpi, from, to) => {
+  const renderDirectory = path.join(root, '.render');
+  ensureDirectory(renderDirectory);
+  const prefixName = `page-${from}-${to}`;
+  const prefix = path.join(renderDirectory, prefixName);
+  for (const filename of fs.readdirSync(renderDirectory)) {
+    if (filename.startsWith(`${prefixName}-`) === true && filename.endsWith('.png') === true) {
+      fs.rmSync(path.join(renderDirectory, filename), { force: true });
+    }
+  }
+  runCommand('pdftoppm', ['-r', String(dpi), '-png', '-f', String(from), '-l', String(to), source, prefix]);
+  const rendered = fs.readdirSync(renderDirectory)
+    .filter(filename => filename.startsWith(`${prefixName}-`) === true && filename.endsWith('.png') === true)
+    .sort((left, right) => numericSuffix(left) - numericSuffix(right));
+  if (rendered.length !== to - from + 1) {
+    throw new Error(`pdftoppm gengav ${rendered.length} af ${to - from + 1} sider (${from}-${to}).`);
+  }
+  return rendered.map((filename, index) => ({
+    filename: path.join(renderDirectory, filename),
+    pdf_page: from + index,
+  }));
+};
+
+const sourceImages = (source, root, dpi, pdfPages = null) => {
   const stat = fs.statSync(source);
   if (stat.isDirectory() === true) {
-    return fs.readdirSync(source)
+    const filenames = fs.readdirSync(source)
       .filter(filename => supportedImageExtensions.has(path.extname(filename).toLowerCase()))
       .sort((left, right) => left.localeCompare(right, undefined, { numeric: true }))
       .map(filename => path.join(source, filename));
+    if (pdfPages == null) {
+      return filenames.map((filename, index) => ({ filename, pdf_page: index + 1 }));
+    }
+    return normalizePdfPages(pdfPages, filenames.length)
+      .map(pdfPage => ({ filename: filenames[pdfPage - 1], pdf_page: pdfPage }));
   }
   if (path.extname(source).toLowerCase() !== '.pdf') {
     throw new Error('SOURCE skal være en PDF eller en mappe med billeder.');
   }
   const renderDirectory = path.join(root, '.render');
   ensureDirectory(renderDirectory);
+  if (pdfPages != null) {
+    const pages = normalizePdfPages(pdfPages, pdfPageCount(source));
+    return contiguousRanges(pages)
+      .flatMap(range => renderPdfRange(source, root, dpi, range.from, range.to));
+  }
   const prefix = path.join(renderDirectory, 'page');
   runCommand('pdftoppm', ['-r', String(dpi), '-png', source, prefix]);
   return fs.readdirSync(renderDirectory)
     .filter(filename => /^page-\d+\.png$/u.test(filename))
     .sort((left, right) => numericSuffix(left) - numericSuffix(right))
-    .map(filename => path.join(renderDirectory, filename));
+    .map((filename, index) => ({ filename: path.join(renderDirectory, filename), pdf_page: index + 1 }));
 };
 
 const sourceIdentity = (source, inputs) => {
@@ -448,6 +523,49 @@ const sourceIdentity = (source, inputs) => {
   };
 };
 
+const preparePages = async (source, root, pdfPages = null, options = {}) => {
+  const resolvedSource = path.resolve(source);
+  const resolvedRoot = path.resolve(root);
+  if (fs.existsSync(resolvedSource) === false) throw new Error(`Kilden findes ikke: ${resolvedSource}`);
+  const isPdf = fs.statSync(resolvedSource).isFile() === true
+    && path.extname(resolvedSource).toLowerCase() === '.pdf';
+  checkDependencies({ pdf: isPdf, recognition: options.recognition ?? true });
+  ensureDirectory(resolvedRoot);
+  const dpi = options.dpi ?? defaultDpi;
+  const inputs = sourceImages(resolvedSource, resolvedRoot, dpi, pdfPages);
+  if (inputs.length === 0) throw new Error('Kilden indeholder ingen understøttede sidebilleder.');
+
+  const pages = [];
+  for (const input of inputs) {
+    const pageId = `page-${String(input.pdf_page).padStart(4, '0')}`;
+    pages.push({
+      ...(await preparePageImage(input.filename, resolvedRoot, pageId, { dpi })),
+      pdf_page: input.pdf_page,
+    });
+  }
+  return {
+    pages,
+    source: sourceIdentity(resolvedSource, inputs.map(input => input.filename)),
+    inputs,
+  };
+};
+
+const createBundleRecord = (source, pageCount, preparedPageCount, dpi, isPdf) => ({
+  contract_version: contractVersion,
+  created_at: new Date().toISOString(),
+  source,
+  page_count: pageCount,
+  prepared_page_count: preparedPageCount,
+  dpi,
+  tools: {
+    node: process.version,
+    sharp: sharp.versions.sharp,
+    tesseract: commandVersion('tesseract'),
+    pdftoppm: isPdf ? commandVersion('pdftoppm') : null,
+  },
+  stages: { compare: 'pending', prepare: 'complete', recognize: 'pending', sample: 'pending', verify: 'pending' },
+});
+
 const prepareBundle = async (source, root, options = {}) => {
   const resolvedSource = path.resolve(source);
   const resolvedRoot = path.resolve(root);
@@ -457,35 +575,13 @@ const prepareBundle = async (source, root, options = {}) => {
   }
   const isPdf = fs.statSync(resolvedSource).isFile() === true
     && path.extname(resolvedSource).toLowerCase() === '.pdf';
-  checkDependencies({ pdf: isPdf, recognition: options.recognition ?? true });
-  ensureDirectory(resolvedRoot);
   const dpi = options.dpi ?? defaultDpi;
-  const inputs = sourceImages(resolvedSource, resolvedRoot, dpi);
-  if (inputs.length === 0) throw new Error('Kilden indeholder ingen understøttede sidebilleder.');
-
-  const pages = [];
-  for (let index = 0; index < inputs.length; index += 1) {
-    const pageId = `page-${String(index + 1).padStart(4, '0')}`;
-    pages.push({
-      ...(await preparePageImage(inputs[index], resolvedRoot, pageId, { dpi })),
-      pdf_page: index + 1,
-    });
-  }
-  writeJsonLines(path.join(resolvedRoot, 'pages.jsonl'), pages);
-  const bundle = {
-    contract_version: contractVersion,
-    created_at: new Date().toISOString(),
-    source: sourceIdentity(resolvedSource, inputs),
-    page_count: pages.length,
+  const { pages, source: sourceRecord } = await preparePages(resolvedSource, resolvedRoot, options.pdfPages ?? null, {
     dpi,
-    tools: {
-      node: process.version,
-      sharp: sharp.versions.sharp,
-      tesseract: commandVersion('tesseract'),
-      pdftoppm: isPdf ? commandVersion('pdftoppm') : null,
-    },
-    stages: { compare: 'pending', prepare: 'complete', recognize: 'pending', sample: 'pending', verify: 'pending' },
-  };
+    recognition: options.recognition ?? true,
+  });
+  writeJsonLines(path.join(resolvedRoot, 'pages.jsonl'), pages);
+  const bundle = createBundleRecord(sourceRecord, options.pageCount ?? pages.length, pages.length, dpi, isPdf);
   writeJson(path.join(resolvedRoot, 'bundle.json'), bundle);
   return { bundle, pages };
 };
@@ -852,6 +948,9 @@ const main = async () => {
 export {
   frakturLanguage,
   commandVersion,
+  createBundleRecord,
+  pdfPageCount,
+  preparePages,
   levenshtein,
   readJson,
   readJsonLines,

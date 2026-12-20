@@ -33,7 +33,12 @@ tesseract --list-langs
 ```
 
 For PDF imports, select the primary model with `tools/select-ocr-model`
-as described in `docs/ocr-modelvalg.md`. This skill supplies supplementary
+as described in `docs/ocr-modelvalg.md`. Its `prepare` reads the PDF page
+count and SHA-256 first, then renders, prepares and scouts only a seeded
+sample — initially five pages from each fifth of the relevant interval, with
+five-page expansions for groups without a satisfactory text page — and records
+the draws in `sample-plan.json`. `recognize` prepares the remaining pages
+after the selection is verified. This skill supplies supplementary
 Tesseract evidence in a separate directory. Its recommendations apply only
 to the diagnostic profile. Do not substitute them for the PDF selection.
 

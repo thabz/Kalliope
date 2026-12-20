@@ -6,7 +6,11 @@ the JSON files are an external interface.
 ## Files
 
 - `bundle.json`: source identity, dependency versions and stage status.
-- `pages.jsonl`: one record per source page and all image variants.
+  `page_count` is the source's total page count; `prepared_page_count` is the
+  number of pages actually prepared in `pages.jsonl`.
+- `pages.jsonl`: one record per prepared source page and all image variants.
+- `sample-plan.json` (PDF model selection only): seeded candidate pages,
+  groups, rounds and expansion reasons; see Sampling.
 - `runs.jsonl`: one record per OCR configuration and page.
 - `comparison.json`: aggregate measurements and an optional recommendation.
 - `candidates.jsonl`: pairwise OCR disagreements for visual review.
@@ -29,6 +33,16 @@ to five contiguous ranges. The page with the largest recognized non-whitespace
 character count is selected from each range. A selected page below 500
 characters is marked `low_density`. Fewer than five eligible pages makes the
 sample status `insufficient_sample`.
+
+`tools/select-ocr-model prepare` uses the same five ranges differently: it
+draws five seeded pages (PDF SHA-256 as seed) from each range before rendering
+or scouting any page, draws five more from a range without a satisfactory
+page (at least 500 recognized characters), supplements a still-missing range
+from the other ranges, and only then expands stepwise — finally including
+pages 1-5 if the relevant interval yields too few text pages. Every round and
+its reason are recorded in `sample-plan.json`, and verification replays the
+plan from the PDF hash, page count and stored scout counts. The remaining
+pages are prepared by `recognize` after the model selection is verified.
 
 ## Comparison
 
