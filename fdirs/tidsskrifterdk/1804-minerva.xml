@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1804-minerva" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1785-1807-minerva">
+<kalliopework id="1804-minerva" author="tidsskrifterdk" status="complete" type="periodical" parent="1785-1807-minerva">
 <workhead>
   <title>Minerva</title>
   <breadcrumbtitle>1804</breadcrumbtitle>
@@ -58,6 +58,7 @@
   </source>
   <proofreadings>
     <proofreading model="gpt-6.1-sol" datetime="2026-11-28T09:03:55+00:00"/>
+    <proofreading model="gpt-6" datetime="2026-12-20T05:20:11+01:00"/>
   </proofreadings>
 </workhead>
 <workbody>
@@ -73,18 +74,18 @@
   <indextitle>Nej, Förtröstan! jag din röst ej hör</indextitle>
   <firstline>Nej, Förtröstan! jag din röst ej hör</firstline>
   <source in="bd75" pages="27-28" facsimile-pages="35-36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Nej, Förtröstan! jag din röst ej hör:
-Den har segrat halft, som manligt strider:
+Den har segrat halft, som manligt strider;
 Också Dåren vågar — Dåren dör:
 Men den vise vågar mer — Han lider.
 
-Räds en röfvad Frelsning lifvets last!
+Räds en röfvad Frelsning lifvets slaf!
 Fege, hvad är modets sanna ära?
-<pb n="28" facs="035.jpg"/>Ei den kraft att kasta bördan af,
+<pb n="28" facs="035.jpg"/>Ei den kraft att kaste bördan af,
 Men den högre kraft att henne bära.
 </poetry>
 </body>
@@ -96,14 +97,14 @@ Men den högre kraft att henne bära.
   <indextitle>Stoftets son! din styrka Gudars är</indextitle>
   <firstline>Stoftets son! din styrka Gudars är</firstline>
   <source in="bd75" pages="28" facsimile-pages="36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Stoftets son! din styrka Gudars är,
 Om du ädelt hennes syftning rigtar:
 Pelarn, lodrätt, dömens tyngder bär:
-Lutande han för sin egen svigtar.<footnote>En Oversættelse af dette skiønne Digt fra Brevets Forfatter vil findes i danske Tilskuer.</footnote>
+Lutande han for sin egen svigtar.<footnote>En Oversættelse af dette skiønne Digt fra Brevets Forfatter vil findes i danske Tilskuer.</footnote>
 </poetry>
 </body>
 </text>
@@ -117,7 +118,7 @@ Lutande han för sin egen svigtar.<footnote>En Oversættelse af dette skiønne D
     <note unknown-original-by="ovid"/>
   </notes>
   <source in="bd75" pages="29-30" facsimile-pages="37-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -125,20 +126,20 @@ Den blida jord likväl, der hon af hafvet var
 Omgifven rundt omkring med källor der och hvar,
 Som undangömt sig djupt i modrens inre sköte
 Hof upp sin digra blick, torr intill halsens möte.
-Med handen för sin syn och darrning, hvilken skred
+Med handen för sin syn och darrning, hvilken spred
 Sig skakande till alt, hon sat sig litet ned,
-Och söndt till låge höjd, än man ser vanligt henne.
+Och sönk till lägre högd, än man ser vanligt henne.
 Till slut är hennes bön och helga klagan denne:
 ”Är detta min förtienst, är detta ditt behag,
-Hvi dröjer, högste Gud, du med din åskeslag?
+Hvi dröjer, högste Gud, du med din åskaslag?
 Om jag skall dö af eld, så döda med din låga,
 Och blifve Straffarns hand en tröst i straffets plåga!
-Knapt öppnat sig min mund, knapt är han mäktig jord,
+Knapt öppnar sig min mund, knapt är han mäktig gjord,
 (Så starkt var ångans qualm) att säga dessa ord
 Se mina svedda hår; Se röken i mitt öga!
 Och dessa Askors mängd som kring mitt hufvud snöga?
 <pb n="30" facs="037.jpg"/>Är detta då den frukt, den hederslön jag bär
-För all min bördighet, min tjenst och mitt besvär.
+För all min bördighet, min tjenst och mitt besvär
 Att af den krökta plog fördraga tåligt såret,
 Af harfvar rifvas upp och mödas hela året,
 Att jag åt fåren löf, åt menniskorna ger
@@ -148,12 +149,12 @@ Men hvad ha böljorne, hvad har din bror fortjenat?
 Hvi minskas hafven nu, som ödet honom gaf?
 Hvi stå de nu så långt från himlen, dessa haf?
 Om af din broders sak, af min du icke röres,
-Haf dock ett misskund med din himmel: som förstöres!
+Haf dock ett misskund med din himmel, som förstöres!
 O skåda dig omkring på alla håll och se!
 De begge poler stå af hetta rysande.
 Inträffar deras fall, än edra salars nära.
 Se Atlas våndas sjelf, och knapt förmår han bära
-På sina skuldrors höjd den heta axeln mer.
+På sina skuldrors högd den heta axeln mer.
 Om haf och jord förgås, om sjelfva himlen ser
 Sitt fästes undergång, så är ju deraf slutet,
 Att allting blir på nytt i fordna Kaos gjutet.
@@ -172,14 +173,14 @@ Den vilda lågans våld, och fräls en stor Natur!”
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd75" pages="37-39" facsimile-pages="45-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 Varus har kiøbt sig et Landgods ved Byen Tibur: Horats raader ham, fremfor Alt at forplante Vinen did, og omtaler de gode Følger af dens rette Brug og de skadelige af dens Virkning.
 </prose>
 <poetry>
-<nonum>– ⏑̲ – ⏑ ⏑ – – ⏑ ⏑ – – ⏑ ⏑ – ⏑ ⏑̲<footnote>Dette Versemaal anseer jeg rigtig nok for et af dem, der mindst er skikket til at antages som brugbart i vort Sprog. Naar jeg ikke havde giort mig det til en fast Regel, allevegne at bruge Horats’s Metrum, hvorfra jeg dog undtager 3. B. 12. Ode, saa havde jeg gierne her fritaget mig, da jeg ligesaa lidt finder det kiønt at høre, som let at komponere. Horats har selv kun brugt dette Metrum i 3 smaa Oder. 1. B. 11, 18 og 4. B. 10.</footnote></nonum>
+<nonum>– ⏑̲ – ⏑ ⏑ – – ⏑ ⏑ – – ⏑ ⏑ – ⏑ ⏑̲<footnote>Dette Versemaal anseer jeg rigtig nok for et af dem, der mindst er skikket til at antages som <pb n="38" facs="045.jpg"/>brugbart i vort Sprog. Naar jeg ikke havde giort mig det til en fast Regel, allevegne at bruge Horats’s Metrum, hvorfra jeg dog undtager 3. B. 12. Ode, saa havde jeg gierne her fritaget mig, da jeg ligesaa lidt finder det kiønt at høre, som let at komponere. Horats har selv kun brugt dette Metrum i 3 smaa Oder. 1. B. 11, 18 og 4. B. 10.</footnote></nonum>
 
 <pb n="38" facs="045.jpg"/>Vinens hellige Stok, Varus, du bør plante før noget Træ
 trindt om Catilus, hvor mildnende Soel skinner paa Tiburs Muur’!
@@ -190,7 +191,7 @@ Nei, langt hellere dig, Evan, og dig, yndige Cypria!
 Libers Gaver enhver vaersom dog bør bruge med Maadehold:
 saa os lærer hiin Strid, ildnet af Viin, hvilken Centaurer stred
 mod Lapither, og saa lærer hiin Straf, Evius bruger vred
-<pb n="39" facs="046.jpg"/>mod Sithonias Børn, naar, gridske paa Ruus, Ret og Uret, de
+<pb n="39" facs="046.jpg"/>mod Sithonias’ Børn, naar, gridske paa Ruus, Ret og Uret, de
 ei at skielne formaae. Aldrig jeg dig, skinnende Bassarevs!<footnote><w>Bassareus</w> er et Navn, <w>Bachus</w> skal have faaet af et Thracisk Gevant, der naaede til Knæerne, og kaldtes <w>Bassara</w>, eller af Ulveskind, hos Thracierne kaldet <w>Bassares</w>, hvori han svøbte sig, saavelsom i Skindet af Hiorte og Panthere: Bachantinderne, der bare samme Klædning, fik derfor undertiden Navn af <w>Bassarider</w>. vid. v. Eschen.</footnote>
 fræk fornærmer, og hvad, hellige Lys skiuler, for Dagens Lys
 ikke stiller jeg frem: fiernet behold vildnende Tromme, samt
@@ -210,7 +211,7 @@ og Letsindet, der kaad, klarer’ end Glas, røber betroet Ord.
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd75" pages="40-41" facsimile-pages="48-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -220,31 +221,31 @@ Opmuntring til at nyde Livet.
 I Modgangs Storme du stedse bevare fast
 et roligt Sind: saaledes ved Lykkens Smiil
     for overmodig Fryd du vogte
-    Hiertet, o Dellius! Døden venter
+      Hiertet, o Dellius! Døden venter
 Dig, enten fuldt af Kummer dit Liv hensvandt,
 hvad eller du paa yndig afsides Eng
     hver festlig Dag i stille Roe dig
-    qvæger med dyreste Sort Falerner.
+      qvæger med dyreste Sort Falerner.
 Hvor høie Gran, med Grenen indflettet i
 det hvide Poppeltræ, os til Skyggens Ly
     indbyder, hvor langs krumme Bredde
-    Kilden med ilende Larm sig slynger:
+      Kilden med ilende Larm sig slynger:
 Didhen lad bringe Salver og Vine, samt
 de alt for snart henvisnende Rosers Krands,
     mens Tid og Alder, mens de trende
-    Søstres usynlige Traad tillader.
+      Søstres usynlige Traad tillader.
 Du skal forlade samlede Skov og Huus,
 din Gaard, som Tibrens Bølger omskylle, du
     forlader: og din Arving fro skal
-    nyde den Skat, du har sammendynget.
+      nyde den Skat, du har sammendynget.
 Hvad skielner dig, om riig og udspiret fra
 den gamle Inachus, eller arm og født
-<pb n="41" facs="048.jpg"/>af ringest’ Æt i frie Luft du
-    lever, et Offer for strenge Orkus.
+<pb n="41" facs="048.jpg"/>    af ringest’ Æt i frie Luft du
+      lever, et Offer for strenge Orkus.
 Eet Sted os alle venter; og alles Lod,
 i Urnen rystet, seent eller snart fra den
     skal springe frem og føre os paa
-    Baaden til evige Landsforviisning.
+      Baaden til evige Landsforviisning.
 </poetry>
 </body>
 </text>
@@ -258,7 +259,7 @@ i Urnen rystet, seent eller snart fra den
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd75" pages="41-42" facsimile-pages="49-50"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -302,7 +303,7 @@ mig, der alt for snart har tilbagelagt mit
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026092703"/>.</note>
   </notes>
   <source in="bd75" pages="42-45" facsimile-pages="50-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -312,59 +313,59 @@ I Roms Aar 699 blev Crassus, der havde angrebet Partherne af Vindesyge (Plin. ma
 I Himlene hersker tordnende Jupiter,
 saa troede vi: nærværende Guddom liig
     August skal dyrkes; thi hans Vælde
-    lyde Britanner og grumme Perser.
+      lyde Britanner og grumme Perser.
 Har romersk Kriger, gift med barbarisk Brud,
 ei levet dybt vanæret? og troløs glemt,
     (o Fædre, o forvendte Sæder!)
-    medens hans Aar hos besvogret Fiende
+      medens hans Aar hos besvogret Fiende
 svandt under medisk Konge, har Marser samt
 Appuler glemt det hellige Skiold, sit Navn,
     sin Toga, den trofaste Vesta,
-    mens Capitolet og Rom end stode?
+      mens Capitolet og Rom end stode?
 Sligt forudsaae omhyggelig Regulus,
 <pb n="44" facs="051.jpg"/>da høit imod vanærende Fredsfordrag
     han talde, samt imod Exemplet
-    stærkt til Fordærv for de fierne Slægter,
+      stærkt til Fordærv for de fierne Slægter,
 hvis ei den fangne Ungdom foruden Ynk
 man lod opofre. ”Faner ophængte paa
     Karthagos Templer — lød hans Ord — og
-    Vaaben, fratagne usaaret Kriger,
+      Vaaben, fratagne usaaret Kriger,
 jeg hist har seet; ja seet, at paa Borgers Ryg
 man bandt med Slaverebet hans frie Arm,
     hiin By med aaben Port og hærjet
-    Ager at dyrkes af vore Krigsfolk.
+      Ager at dyrkes af vore Krigsfolk.
 Ja kiøbt med Guld Soldaten vel vender hid
 med større Mod! Vor Skam I forøge med
     Forliis. Som falmet Uld ei meer ved
-    Konsten modtager den rette Farve:
+      Konsten modtager den rette Farve:
 saa ægte mandigt Sind, er det eengang tabt,
 ei tager Plads igien i fordærvet Bryst.
     Hvis Hinden, viklet ud af Snaren,
-    vover at stride, skal han og kiæmpe
+      vover at stride, skal han og kiæmpe
 med Mod, som troløs Fiende sig overgav.
 Med større Kraft mod Puner han løfter Sværd,
     som lad fornam sin Arm tilbage
-    bøiet af Strikken, og skialv for Døden!
+      bøiet af Strikken, og skialv for Døden!
 Ukyndig om det Middel, som frelser Liv,
 forblandte hine Krigen med Fred: o Skam!
     O Held Karthago, stolt den spotter
-    faldne Italiens tabte Hæder. — ”
+      faldne Italiens tabte Hæder. — ”
 <pb n="45" facs="052.jpg"/>Fra elsket Kones Kys og fra spæde Børn,
 man veed, som den, der tabte sin Borgerret,
     han bort sig vendte, mens formørket,
-    mandige Øie kun saae til Jorden;
+      mandige Øie kun saae til Jorden;
 indtil han fik bestyrket de Fædres Sind
 ved Raad, hvis Lige aldrig man før har hørt,
     og bort fra sorrigfulde Venner
-    iilte til hæderlig Landsforviisning.
+      iilte til hæderlig Landsforviisning.
 Endskiøndt han ganske kiendte de Qvaler, som
 Barbarens Haand beredte, han trængte sig
     fra Frænders Favnetag, og giennem
-    Folket, der standsde Tilbagereisen,
+      Folket, der standsde Tilbagereisen,
 som drog han bort fra endte Forretninger,
 da om Klienters Trætte han havde dømt,
     og gik til Venafranisk Landgods
-    eller til lacedæmonsk Tarentum.
+      eller til lacedæmonsk Tarentum.
 </poetry>
 </body>
 </text>
@@ -378,11 +379,11 @@ da om Klienters Trætte han havde dømt,
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd75" pages="45-48" facsimile-pages="53-56"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Horats besynger de Underværker, Merkur har udrettet, og paakalder hans Hielp, til at røre Lydas Hierte. Til at vise, hvor forhadt Følesløshed er for Guderne, fremstiller han Exemplet af Kong Danaus’s Døttre: Danaus, Søn af den ægyp <pb n="46" facs="053.jpg"/>tiske Konge Belus, havde 50 Døttre, dem han af Frygt lod formæle med 50 Sønner af sin Broder Ægyptus. Da der var spaaet Danaus, at een af hans Dattersønner skulde støde ham fra Thronen, maatte hans Døttre høitideligen love ham, hver den første Nat at dræbe sin Brudgom. Alle udførte denne Misgierning, den eneste Hypermnestra undtagen, som af Medlidenhed opdagede sin Brudgom Lynceus Faren, og var ham behielpelig til at flye. De øvrige Danaider, eller efter deres Bedstefader, Belider, bleve i Underverdenen straffede dermed, at de stedse maatte øse Vand i hullede Fade eller Urner, hvoraf det løb ud igien. Fra Hypermnestra til Lynceus er Ovids 14de Heroide.
+Horats besynger de Underværker, Merkur har udrettet, og paakalder hans Hielp, til at røre Lydas Hierte. Til at vise, hvor forhadt Følesløshed er for Guderne, fremstiller han Exemplet af Kong Danaus’s Døttre: Danaus, Søn af den ægyp<pb n="46" facs="053.jpg"/>tiske Konge Belus, havde 50 Døttre, dem han af Frygt lod formæle med 50 Sønner af sin Broder Ægyptus. Da der var spaaet Danaus, at een af hans Dattersønner skulde støde ham fra Thronen, maatte hans Døttre høitideligen love ham, hver den første Nat at dræbe sin Brudgom. Alle udførte denne Misgierning, den eneste Hypermnestra undtagen, som af Medlidenhed opdagede sin Brudgom Lynceus Faren, og var ham behielpelig til at flye. De øvrige Danaider, eller efter deres Bedstefader, Belider, bleve i Underverdenen straffede dermed, at de stedse maatte øse Vand i hullede Fade eller Urner, hvoraf det løb ud igien. Fra Hypermnestra til Lynceus er Ovids 14de Heroide.
 </prose>
 <poetry>
 O Mercurius, paa din Lærdom agtsom,
@@ -450,7 +451,7 @@ Varetægt: mit Minde din Klageskrift paa
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd75" pages="48-50" facsimile-pages="56-58"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -502,7 +503,7 @@ med Mygdoniers Land. Har du til meget Lyst
 meget mangler dig. Held hver, som en Guddom med
     sparsom Haand har tildeelt nok.
 
-<right>I. S. <w>Smidth</w>.</right>
+<right>I. S. <w>Smidth</w>,</right>
 </poetry>
 </body>
 </text>
@@ -513,7 +514,7 @@ meget mangler dig. Held hver, som en Guddom med
   <indextitle>Es wagte sich einst in den Rhein</indextitle>
   <firstline>Es wagte sich einst in den Rhein</firstline>
   <source in="bd75" pages="57" facsimile-pages="65"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -524,7 +525,7 @@ meget mangler dig. Held hver, som en Guddom med
 ”Und ward, auf sein Geschrey, von Fischern aufgenommen.
 ”Die brachten ihn ans Land; der Dienst war ungemein.
 ”Er dankt dafür, und spricht: da schwimm’ ein andrer hin:
-”Ich will, das schwör ich euch, nicht eh’r ins Wasser kommen,
+”Ich will, das schwör’ ich euch, nicht eh’r ins Wasser kommen,
 ”Als bis ich ganz und gar im Schwimmen Meister bin!
 </poetry>
 </body>
@@ -535,7 +536,7 @@ meget mangler dig. Held hver, som en Guddom med
   <title>Prinds Benedit</title>
   <firstline>De Jyder forfølge Kong Knud af al Magt</firstline>
   <source in="bd75" pages="66-68" facsimile-pages="74-76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -574,8 +575,8 @@ Men Benedit raaber et tordnende: Nei!
 Vor Broder er myrdet; jeg falder med ham.
 At leve ham over, mig tykkes, er Skam.
 
-  I Riddersmænd, hid nu med Glavind og [ulæseligt]
-Herr Aamund, og Thorgøt, og Aage saa bold!<footnote>I Hamsfords Krønike ere disse serten Ridderes Navne opbevarede. De faldt alle med Prinds Bendt. Sammesteds siges ogsaa, at Erik (siden kaldet Erik Eiegod) slog sig igiennem, og at Blakke omkom i Striden.</footnote>
+  I Riddersmænd, hid nu med Glavind og [Skiold!]<!-- Ordets øverste del mangler i facsimilet. -->
+Herr Asmund, og Thorgøt, og Aage saa bold!<footnote>I Hamsfords Krønike ere disse sexten Ridderes Navne opbevarede. De faldt alle med Prinds Bendt. Sammesteds siges ogsaa, at Erik (siden kaldet Erik Eiegod) slog sig igiennem, og at Blakke omkom i Striden.</footnote>
 <pb n="68" facs="075.jpg"/>Og Bernhard, og Gudmar, og Eskild, og Svend,
 Og Tokke, og Atle, I daadfulde Mænd!
 
@@ -584,10 +585,10 @@ Og Miler, og Rudolf, saa kiekke i Feldt!
 Og Aldeg og Villerup stander mig nær!
 Vor Konge at hævne, nu Løsenet er!
 
-  De serten Udvalgte de stimle flux til,
+  De sexten Udvalgte de stimle flux til,
 Og alle hos Benedit kæmpe de vil;
 Men forrest i Spidsen Helt Benedit staaer;
-Han agter ei Kølleslag, agter ei Saar.
+Han agter ei Kølveslag, agter ei Saar.
 
   Forrædderen Blakke han seer disse Faa,
 Saa lettelig tænker han Seiren at naae.
@@ -622,7 +623,7 @@ Dit Navn ihukommes, mens Danmark har Mænd.
   <title>Den 28de og 29de Januar</title>
   <firstline>Hør Vinter-Orkanerne bruse</firstline>
   <source in="bd75" pages="205-206" facsimile-pages="213-214"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -633,7 +634,7 @@ Selv Eegen, som svageste Stav! —
 Dog høiere toner vor Glæde
 I Axels og Kongernes Sæde!
 Thi mandigen føler vor jublende Siel
-Vor Christians, vor Frederiks, vort Fædrelands Held!
+Vor Christians, vor Fredriks, vort Fædrelands Held!
 
 Hør Fossens nedstyrtende Vælde,
 Liig Kæmpernes hamrende Slag!
@@ -673,11 +674,11 @@ Og længe dem fryde vort Fædrelands Held!
   <subtitle>(fordum Byfoged i Kristiania.)</subtitle>
   <firstline>Naar den kiøbte Smigers Røst ei høres mere</firstline>
   <source in="bd75" pages="215-217" facsimile-pages="223-225"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Denne Ædles Menneskeværd var ikke øiebliklig eller bundet til Tid; og skulde da dens Minde, eller Gienkaldelsen af dette Minde, være det? At disse Linier først nu fremtræde, behøver da ingen Undskyldning, endskiondt man kunde opgive en meget fyldestgiørende.
+Denne Ædles Menneskeværd var ikke øiebliklig eller bundet til Tid; og skulde da dens Minde, eller Gienkaldelsen af dette Minde, være det? At disse Linier først nu fremtræde, behøver da ingen Undskyldning, endskiøndt man kunde opgive en meget fyldestgiørende.
   Det være her et Ønske til Menneskehedens Ære, som til dens Gavn, at den maatte opvise mange hans <pb n="216" facs="223.jpg"/>Lige i det Sande, der udgiør Menneskeadel og Menneskeværd. Disse skulle da blive, hvad de bør være; men da skal og Mindet om den, de prydede, som denne Afdødes, leve og hædres, naar den blot verdslige Storheds alt længe er lønnet med Glemsel og Ringeagt.
 </prose>
 <poetry>
@@ -688,19 +689,19 @@ Da, og længe end, skal Sandheds Stemme
 Om en stille Dydigs Askes Giemme
 Lyde høi og hæderfuld.
 
-»Han« — saa skal den miskiendt Værd da hylde —
-»Gav af Hiertets hele ædle Fylde;
-»Men ei for at sige, at han gav;
-»For at følge denne Drivt, der lønner,
-»Om end Uerkiendtlighed ei skiønner
-»Velgiørts Værd og Giengields Krav.
+”Han” — saa skal den miskiendt Værd da hylde —
+”Gav af Hiertets hele ædle Fylde;
+”Men ei for at sige, at han gav;
+”For at følge denne Drivt, der lønner,
+”Om end Uerkiendtlighed ei skiønner
+”Velgiørts Værd og Giengields Krav.
 
-»Hvad han og tillige var for Sine,
-»Vidner Kummeren af disse, som af hine
-»Over al Lovtales Aand.
-»Ofte denne svagt udtrykker,
-»Det, der ene Minde-Urnen smykker:
-»Præget paa den af min Haand.«
+”Hvad han og tillige var for Sine,
+”Vidner Kummeren af disse, som af hine
+”Over al Lovtales Aand.
+”Ofte denne svagt udtrykker,
+”Det, der ene Minde-Urnen smykker:
+”Præget paa den af min Haand.”
 
 <pb n="217" facs="224.jpg"/>Ja! af næsten halve Seklets Dage,
 Som du lagde i dit Kald tilbage<footnote>Den Afdøde var i nogle og fyrgetyve Aar Byfoged i Kristiania. Hvad han i denne lange Tid giorde tillige for andre end de oven tilsigtede, ogsaa derom tør man frimodigen henholde sig til enhver Vedkommendes Bevidsthed og til mangfoldige Andres Kundskab.
@@ -723,7 +724,7 @@ Dens, der aldrig dig skal glemme,
 Og som fordum var dig kiær.
 Ogsaa han, ved Enden af de Dage,
 Som han fik at lægge her tilbage,
-Glad dig skal gienfavne der.
+Glad dig skal gienfavne der,
 </poetry>
 </body>
 </text>
@@ -742,7 +743,7 @@ Glad dig skal gienfavne der.
   <indextitle>Ja, vort Selskab, som Athene</indextitle>
   <firstline>Ja, vort Selskab, som Athene</firstline>
   <source in="bd75" pages="285-287" facsimile-pages="293-295"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -755,12 +756,16 @@ Kundskab, Fred og Frihed finde
 I vort Nord et Fædreland.
 Takket være Christian!
 
-<pb n="286" facs="293.jpg"/>Her, hvor Kundskabs-Eegen groer,
+<pb n="286" facs="293.jpg"/><nonum><center>* * *</center></nonum>
+
+Her, hvor Kundskabs-Eegen groer,
 Her i Videnskabers Skygge
 Pierider fro og trygge
-Stemme i med glade Ord:
+Stemme i med glade Nord:
 Længe leve Christian!
 Videnskaber yndte han!
+
+<nonum><center>* * *</center></nonum>
 
 Viisdom her med sikkre Skridt
 Efter Sandheds Fakkel iler.
@@ -769,12 +774,16 @@ Ham, som bød den lyse frit.
 Evig frit den lyse her!
 Herligt straale om hans Værd!
 
+<nonum><center>* * *</center></nonum>
+
 Himlens vidtudstrakte Favn
 Skal Urania randsage,
 Der en Stierne at opdage,
 Værd at bære Christians Navn.
 Men, o Konge! kan det der
 Straale skiønnere, end her?
+
+<nonum><center>* * *</center></nonum>
 
 Alles, Alles Tak og Bøn
 I det glade Tvillingrige
@@ -783,7 +792,9 @@ For vor Konge og hans Søn,
 Men, o Konge! for Dig her
 Hvert et Bryst et Tempel er!
 
-<pb n="287" facs="294.jpg"/>Gid Oplysning, Viisdom, Fred
+<pb n="287" facs="294.jpg"/><nonum><center>* * *</center></nonum>
+
+Gid Oplysning, Viisdom, Fred
 Evig her et Fristed finde!
 Evigt, Konge! er Dit Minde!
 Evig vor Lyksalighed!
@@ -803,7 +814,7 @@ Videnskaber hædrer han!
       <note editorial="true">Oversættelse af Friedrich Leopold Stolbergs <xref type="translation" poem="stolbergf2026111306"/>.</note>
     </notes>
     <source in="bd75" pages="287-291" facsimile-pages="295-299"/>
-    <quality>korrektur1,kilde,side</quality>
+    <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -897,7 +908,7 @@ Som laaner dig hans Dolk og feige Arm.
 Tilfals var deres Liv, o det kom ud paa et.
 Om for Dukater eller Statens Sikkerhed!
 Du skiælver for den Prøve? skiælv kun ei,
-Det Forsæt fat: Giør hver Mand Ret og Skial!
+Det Forsæt fat: Giør hver Mand Ret og Skiæl!
 Den største Roes i vore Fædres Tid
 Var kort: den Mand er en retfærdig Mand.
 Den største Roes i vore Mødres Tid
@@ -941,7 +952,7 @@ Den Brændemærke slog med sikker Arm.
   </subtitle>
   <firstline>Til Vaaben! see Fienderne komme!</firstline>
   <source in="bd76" pages="95-96" facsimile-pages="103-104"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -984,7 +995,7 @@ For Konge, for Arne, for Fædreneland!
   <firstline>Forsamles til Jubel og Glæde</firstline>
   <dates><performed>1804-04-02</performed></dates>
   <source in="bd76" pages="96-97" facsimile-pages="104-105"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -994,7 +1005,7 @@ Hver tage om Bordet sit Sæde,
 Og drikke sin Medborger til!
 Pokalen af Hiertet du fylde,
 Og Landets Selvstændighed hylde;
-Thi Nordboen kæmper endnu som en Mand
+Thi Nordboen kiæmper endnu som en Mand
 Naar Overmod truer hans Arne og Land.
 
 Ei søger han Navn eller Ære
@@ -1012,7 +1023,7 @@ Tro lyde ei blot fra hans Læbe,
 Men opflamme stadig hans Siel!
 O Dag! dit velsignede Minde
 Skal aldrig af Hierterne svinde!
-Høit lyde vor Jubel fra Dal og fra Field;
+Høit lyde vor Jubel fra Dal og fra Field:
 Om Danmark og Norge evindelig Held!
 
 <right><w>Frankenau</w>.</right>
@@ -1029,7 +1040,7 @@ Om Danmark og Norge evindelig Held!
 </head>
 <content>
 <!-- Trykt gentagelse »et et«, bind 76, s. 208. -->
-<text id="foersom2026112801" author="foersom" ignore-tests="repeated-adjacent-word">
+<text id="foersom2026112801" author="foersom">
 <head>
   <title>Scener af Shakspeares Sørgespil: Julius Cæsar</title>
   <firstline>Antonius! nu er mit Haab stadfæstet</firstline>
@@ -1037,7 +1048,7 @@ Om Danmark og Norge evindelig Held!
     <note unknown-original-by="shakespeare"/>
   </notes>
   <source in="bd76" pages="192-212" facsimile-pages="200-220"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1102,7 +1113,7 @@ Træd frem, Hærførerne vil tale med os.
 Hold, til vi give Tegn!
 
 <nonum><center>Brutus.</center></nonum>
-        Først Ord, saa Slag;
+        Først Ord, saa Slag:
 Medborgere! er det og Eders Mening?
 
 <nonum><center>Octavius.</center></nonum>
@@ -1142,12 +1153,12 @@ I Cæsars Nakke. O, I Smigrere!
 
 <nonum><center>Cassius.</center></nonum>
 Hvad! Smigrere! — Nu, Brutus! tak Jer selv;
-Ei denne Tunge rasede saa i Dag
+Ei denne Tunge raste saa i Dag
 Hvis Cassius da maatte have raadet.
 
 <nonum><center>Octavius.</center></nonum>
 Velan, til Sagen: koster Ordstrid Sveed,
-Saa vil Beviset koste røde Draaber. —
+Saa vil Beviset koste røde Draaber.
 Seer:
 Jeg drager her et Sværd mod Sammensvorne;
 Naar troe I, at det atter gaaer i Balgen? —
@@ -1246,7 +1257,7 @@ I Kraft af hiin Philosophie, hvorefter
 Jeg dadled’ Cato for den Død, han gav sig; —
 Jeg veed ei selv hvorfor; men feigt og uselt
 Det synes mig, af Frygt for, hvad kan skee,
-Saaledes at afslippe Livets Traad: —
+Saaledes at afklippe Livets Traad: —
 Vil jeg med Taalmod ruste mig, og vente
 Paa hine høie Magters Villie,
 Som styre os hernede.
@@ -1254,7 +1265,7 @@ Som styre os hernede.
 <nonum><center>Cassius.</center></nonum>
         Altsaa, dersom
 Vi tabe Slaget, vil I taalig gaae
-Igiennem Roms Gader i Triumphtog?
+Igiennem Romæ Gader i Triumphtog?
 
 <nonum><center>Brutus.</center></nonum>
 Nei, Cassius! tænk ei, du gieve Romer,
@@ -1271,7 +1282,7 @@ Saa skilles vi, som Mænd og Brødre egner.
 <nonum><center>Cassius.</center></nonum>
 Farvel, farvel for evig, evig, Brutus!
 Sees vi igien, da smile vi; hvis ei,
-Da skiltes vi, som Mænd og Brødre egner.
+Da skildtes vi, som Mænd og Brødre egner.
 <pb n="199" facs="206.jpg"/><nonum><center>Brutus.</center></nonum>
 Nu da, ryk frem! — O, at vi kunde vide
 Vort Dagværks Ende, før den viser sig!
@@ -1367,7 +1378,7 @@ At fanges for dit Ansigt.
 I Partherlandet greb jeg dig til Fange,
 Og lod dig sværge, da jeg gav dig Livet,
 At giøre, hvadsomhelst jeg nogentid
-Befaled dig. Kom nu, og hold din Eed!
+Befaled’ dig. Kom nu, og hold din Eed!
 Vær frie! og hiemsøg dette Bryst med dette
 Mit gode Sværd, som rendte giennem Cæsar.
 Tøv ei, at svare mig: Her, grib du Fæstet,
@@ -1449,7 +1460,7 @@ Traf jeg ei dine Venner? satte de
 Og bød mig give dig den? Hørte du
 Ei deres Jubelraab? Ak, alting, alting
 Du misfortolket har. — Men tys: modtag
-Omkring din Pande denne Seierskrands; —
+Omkring din Pande denne Seierskrands;
 Din Brutus bød mig, dig at give den,
 Og jeg opfylder det. — Kom, Brutus! see,
 Hvor høit jeg hædred’ Cajus Cassius. — Guder,
@@ -1477,8 +1488,8 @@ Imod vort eget Bryst.
 <nonum><right><small>(Høit Vaabengny.)</small></right></nonum>
 
 <nonum><center>Cato.</center></nonum>
-        Vakkre Titinius!
-Seer, hvor den faldne Helt han kierkrandsed’!
+        Vakre Titinius!
+Seer, hvor den faldne Helt han seierkrandsed’!
 <pb n="205" facs="212.jpg"/><nonum><center>Brutus.</center></nonum>
 Hvor leve tvende Romere endnu,
 Som disse? — O Farvel, du sidste Romer!
@@ -1584,7 +1595,7 @@ Og Dagens Skik. — Kom, Clitus! hør et Ord.
 Hvad! Jeg? — Nei, ei for alle Verdens Riger.
 
 <nonum><center>Brutus.</center></nonum>
-Tys! et et Ord.
+Tys! ei et Ord.
 
 <nonum><center>Clitus.</center></nonum>
         Før dræber jeg mig selv.
@@ -1742,7 +1753,7 @@ Og sige Verden: dette var en Mand!
 Thi yder Helten den Høiagtelse
 Og Jordefærd, som slig en Død tilkommer.
 Hans Been i Nat skal ligge i mit Telt,
-Paa faldne Krigeres Viis, med Pragt omsluttne. —
+Paa faldne Krigers Viis, med Pragt omgivne. —
 Saa kald nu Hæren hiem fra vundet Slag,
 Og deler Æren for vor Seier i Dag.
 <nonum><right><small>(De gaae.)</small></right></nonum>
@@ -1771,7 +1782,7 @@ Og deler Æren for vor Seier i Dag.
     <note unknown-original-by="vergil"/>
   </notes>
   <source in="bd76" pages="302-341" facsimile-pages="310-349"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1799,14 +1810,14 @@ Ovenfor Byen man Tenedos skuer, en fordum berømt Øe,
 Riig og blomstrende, medens Priamus’s Rige ved Magt stod,
 Nu kun en Viig og en troeløs Rhede for Skibe til Ankers;
 Herhid styrede de, og paa øde Kyster sig skiulte.
-Vi og troe, at de flygted’ og seilede hiem til Mycena;
+Vi og troe, at de flygted’ og seilede hiem til Mycenæ;
 Derfor af lange Kummer sig hele Teukria løser:
 Portene aabnes; ud man strømmer, de Doriske Leire
 Og de forladte Steder at see, og den eensomme Strandbred:
-Her var Dolopernes Telte; her den grumme Achilleüs’s,
+Her var Dolopernes Telte; her den grumme Achilles’s,
 Her laae Flaaden, og her de pleied’ at kæmpe i Feldtslag.
 Over den kydske Pallas’s usalige Gave man studser,
-Og den uhyre Hest man beundrer. Først den Thymœtes
+Og den uhyre Hest man beundrer. Først den Thymætes
 Inden for Muren at bringe, og sætte paa Fæstningen raader;
 Enten af Svig, eller Trojas Skiebne saaledes det vilde:
 Derimod Capys og de, som bedre forstode at dømme,
@@ -1818,7 +1829,7 @@ Først for alle i den medstrømmende talrige Skare
 <pb n="304" facs="311.jpg"/>Løber Laocoon, ivrig i Hu, fra Borgen herned og
 Raaber langt fra: Elendige! hvilken Afsindighed; Landsmænd!
 Troer I, at Fienden er seilet bort? eller mene I, nogen
-Gave fra Danaer er uden Svig? er saadan Ulysses kiendt?
+Gave fra Danaer er uden Svig? er saadan Ulys kiendt?
 Enten i dette Træ er Achiver hemmeligt skiulte,
 Eller denne Maskine er rettet imod vore Mure,
 For at nedskue paa Husene, og komme ned over Byen,
@@ -1827,11 +1838,12 @@ Hvad det end er, saa frygter jeg Danaer, selv naar de give.
 Saa han talte: med vældige Kræfter den mægtige Landse
 I Uhyrets Side og den krumt hvælvede Bug han
 Støder. Gungrende stod den, og udi dens rystede Indre
-Gave de dybe Huler et Suk og drønnende Gienlyd.
+Gave de dybe Huler et Suk og drønende Gienlyd.
 Havde det været beskikket og Hierterne ei saa bedaared’,
 Skulde han skyndet dem til det Argoliske Skiul at mishandle,
 Og end, Troja, du stod, end var du, Priamus’s Fieldborg!
-See! en Yngling imens, med Hænderne bundne paa Ryggen,
+
+  See! en Yngling imens, med Hænderne bundne paa Ryggen,
 Slæbe Dardanske Hyrder herfrem til Kongen med høit Skrig;
 <pb n="305" facs="312.jpg"/>Denne sig selv, ubekiendt for de kommende, paa det han kunde
 Naae sit listige Meed, og aabne Argiverne Troja,
@@ -1844,7 +1856,7 @@ Alle nu lær.
 Thi som han i betragtende Kreds forvirret uvæbnet
 Staaer, og med Øinene Phrygier-Skarerne rundt omskuer;
 Hvad for et Land, ak! raaber han, vil mig, og hvad for et Hav nu
-Skiule? eller hvad blir nu for mig Elendig at haabe?
+Skiule? eller hvad blier nu for mig Elendig at haabe?
 Mig, som Danaer-Folket forjog, og som nu desuden
 Dardaniderne fiendtlige slæbe til blodige Hævn hen!
 Dette Suk strax Hierterne vendte og dæmped’ den hele
@@ -1858,7 +1870,7 @@ Dette først: om Skiebnen end Sinon ulykkelig giorde,
 Dersom ved Sagn maaskee for dine Ører er kommet
 Belus’s Søn, Palamedes’s Navn og ved Rygtet berømte
 Hæder: hvilken Pelasgerne, under Skin af Forræder,
-Skyldfri, nedrig besært, fordi han fraraadede Krigen,
+Skyldfri, nedrig beført, fordi han fraraadede Krigen,
 Sendte til Orcus: nu de den Myrdede bittert begræde.
 Ham til Vaabenbroder, som Blodsforvandte, mig sendte
 Hid i Krigen de første Aar min fattige Fader.
@@ -1877,13 +1889,13 @@ Mislige Rygter blandt Mængden og søger lumskelig Vaaben.
 Ikke heller han hvilte, førend udvirket ved Calchas —
 Dog, hvi skal jeg forgiæves dette forhadte oprippe?
 <pb n="307" facs="314.jpg"/>Hvorfor nøle? om lige I ansee alle Achiver,
-Og I, ved dette at høre, har nok; slur Hævn I da tage!
+Og I, ved dette at høre, har nok; flux Hævn I da tage!
 Dette Ithaceren ønsker, Atriderne dyrt vilde kiøbe.”
 Vi nu brænde af Lyst til Grunden at forske og spørge,
 Ubekiendte med saadan en Svig og pelasgiske Rænker.
 Skielvende bliver han ved og taler af hykkelske Hierte.
 
-Ofte Flugten at prøve og Troja reent at forlade
+  Ofte Flugten at prøve og Troja reent at forlade
 Ønskede Danaerne, som den lange Krig havde trættet,
 O gid de havde det giort! men ofte dem Havets vilde
 Storme formeente, og Søndenvinden dem skrækte fra Bortgang.
@@ -1896,7 +1908,7 @@ Da I Danaer først drog hen til de Iliske Kyster;
 Blod Eder Hiemfart skaffe og offre I maa en Argolisk
 Siel til Forsoning! — da nu for Folkets Øre det Svar kom,
 Alle bestyrtedes, og giennem Marv og Been da en iiskold
-Gysen løb; hvem Skiebnen vel meente, hvem Phœbus forlangte?
+Gysen løb; hvem Skiebnen vel meente, hvem Phæbus forlangte?
 Nu Ithaceren Calchas, den Seer, i støiende Opløb
 Støder her frem blandt Mængden: hvem Gudernes Villie gielder,
 <pb n="308" facs="315.jpg"/>Fordrer han. Alt da mange mig spaa’de den Listiges grumme
@@ -1908,41 +1920,41 @@ Aabner han, efter Aftale, sin Mund, mig for Altret bestemmer.
 Bifald alle ham gave, og hvad enhver selv befrygted’
 Gierne de saae afvæltet paa een Ulykkeligs Hoved.
 Alt den usalige Dag var kommen: mig Offret beredtes
-Og det saltede Meel, og om Tindingen hellige Baandsel.
+Og det saltede Meel, og om Tindingen hellige Bændsel.
 Men (jeg tilstaaer det) mig Døden jeg undveg, Lænkerne sprængte
 Og i en sumpig Mose om Natten i Sivene skiult jeg
-Laae, indtil Seil de heised’, om disse ellers de vilde.
+Laae, indtil Seil de hidsed’, om hidse ellers de vilde.
 Aldrig nu meer jeg haaber at skue min forrige Hiemstavn,
 Aldrig de kiere Smaae, og min inderlig elskede Fader;
-Hvilke hiins maaskee for min Undvigelse ville
+Hvilke hins maaskee for min Undvigelse ville
 Kræve til Straf, med de Armes Blod denne Brøde udsone.
 Derfor jeg ved de Himmelske, Sandheds alvidende Vidner,
 Ved, om nogen endnu etsteds blandt Mennesker findes,
 Ved den usmittede Troskab besværger! forbarme dig over
 Saadan en Jammer! forbarme dig over en Lidendes Uskyld.
-<pb n="309" facs="316.jpg"/>Ved disse Taarer vi Livet ham skiænke og villigt forbarmes:
+<pb n="309" facs="316.jpg"/>  Ved disse Taarer vi Livet ham skiænke og villigt forbarmes:
 Priamus selv først byder, paa Manden at løse de trange
 Lænker og Baand, og med venlige Ord ham tiltaler saaledes:
 Hvo du end er, saa de tabte Grajer fra nu du forglemme;
 Os du tilhører. — Men svar mig oprigtigt paa dette mit Spørgsmaal:
-Hvorfor optaarned’ de denne uhyre Hest? hvo opsandt den?
+Hvorfor optaarned’ de denne uhyre Hest? hvo opfandt den?
 Hvad er dens Hensigt? er den et Løfte eller et Krigspuds?
 Tael! Men hiin, med Svig og pelasgiske Rænker udrustet,
 Løfted’ mod Stiernerne op de fra Lænker befriede Hænder:
 I, o evige Lys, med aldrig fornærmelig Guddom,
 Vidner, siger han, og I Altre og gru’lige Dolke,
-Hvilke jeg fly’de, og hellige Baand, jeg bar, som et Offer:
+Hvilke jeg fly’de, og hellige Baand, jeg bar, som et Offer.
 Ret jeg har, fra den Eed, jeg Grajerne svoer, mig at løse,
 Ret at hade det Folk, og alting at føre for Lyset
 Hvad de skiule: mig binder ei nogen Fædrenelands Lov,
 Du kuns holde dit Ord, og, bevarede Troja, bevar du
 Troe og Love, hvis Sandhed jeg bringer og rigelig Giengield.
 
-Hele de Danaers Haab og Fortrøstning i Krigen, de førte,
+  Hele de Danaers Haab og Fortrøstning i Krigen, de førte,
 Hvilede stedse paa Pallas’s Hielp, men nu, siden den frække
 <pb n="310" facs="317.jpg"/>Tydeus’s Søn og alle Forbrydelsers Ophav, Ulysses,
 Fra det indviede Tempel at rane Palladium voved,
-Trojas Værtegn, efterat Vagten paa Borgen var myrdet,
+Trojas’s Værtegn, efterat Vagten paa Borgen var myrdet,
 Grebe det hellige Billede, og med blodige Hænder
 Sig formasted’ at røre Gudindens jomfru’lige Haarbaand,
 Siden den Tid vakled’ og trued’ at styrte tilbage
@@ -1953,11 +1965,11 @@ Brændte i stirrende Øie, og ned af Lemmerne strømte
 Salte Sveed, og hun selv tre Gange fra Jorden (o Under!)
 Sprang i Veiret, med Skioldet bevæbnet og zittrende Landse.
 Hurtig i Flugt at forsøge Havet, nu Calchas forkynder:
-At den Argoliske Vaaben Pergamus ikke kan fældes;
-Hvis de Varsler ei første i Argos paa ny, og tilbage
+At ved Argoliske Vaaben Pergamus ikke kan fældes;
+Hvis de Varsler ei forske i Argos paa ny, og tilbage
 Billedet bringe, som de paa Kielene krumme bortførte.
 Nu i det de ved Medbør fore til Fædre-Mycenæ,
-Vaaben de hente og Gudernes Ynde; men snart over Havet
+Vaaben de hente og Gudernes Leide; men snart over Havet
 Atter de pludselig komme. Saa Calchas Varslerne ordner.
 Her for Palladium og den fortørnede Guddom de reiste
 Dette Billed, advarte; at sone den syndige Udaad.
@@ -1973,10 +1985,10 @@ Skulde Asia selv til pelopiske Mure med Krigsmagt
 Komme; vore Sønnesønner vented’ den Skiebne.
 Ved saa rænkefuld Troløshed blev meeneedige Sinon
 Troet, og fangne ved Svig og ved hykkelske Taarer nu vare
-De, som hverken Tydides eller Achil den Larissær,
-Ti Aar ikke har kuet, og ikke tusinde Kiele.
+De, som hverken Tydides eller Achil den Larisser,
+Ti Aar ikke har kuet, og ikke tusinde Kiøle.
 
-Her nu et større og rædselfuldere Under at skue
+  Her nu et større og rædselfuldere Under at skue
 Møder os Arme, og vore forbavsede Hierter forvirrer:
 Valgt Laocoon var til Præst for Neptunus ved Loddet,
 Og den vældige Tyr han nu offred’ ved festlige Alter.
@@ -1985,7 +1997,7 @@ Slanger (med Gru jeg fortæller) sig snoe i maalløse Bugter,
 Strække sig ud over Havet og ile sammen til Stranden,
 Hvis over Bølgerne kneisende Bryst og blodige Manke
 Rage op over Søen; den øvrige Krop hen ad Dybet
-Bagved glider, de maalløse Rygge sig slænge i Bugter.
+Bagved glider, de maalløse Rygge sig slynge i Bugter.
 Havet bruser og skummer; nu de Landet har naaet,
 Og, de brændende Øine med Blod og med Ild underløbne,
 Slikke de hvislende Munde med vævert omspillende Tunge.
@@ -2006,16 +2018,16 @@ Men til det høie Tempel nu begge Drager sig snoede
 Bugtende, og til den vrede Tritonis’s Borg de opile,
 Mellem Gudindens Fødder og under Skioldet sig skiule.
 
-Nu en fornyet Rædsel igiennem hvert skiælvende Hierte
+  Nu en fornyet Rædsel igiennem hvert skiælvende Hierte
 Farer, og at Laocoon ved sin Misgierning forskyldte
 Straffen, raaber man, da han med Staalet det hellige Kunstværk
-Stiændede og indstødte i Siden den syndige Landse.
+Skiændede og indstødte i Siden den syndige Landse.
 Billedet føre til Templet, Gudindens Magt at anraabe,
 Fordre de alle med Skrig.
 Flux vi Murene aabne og Stadens Bygninger blotte,
-<pb n="313" facs="320.jpg"/>Alle sig stille til Arbeidet, under Fødderne lægges
+<pb n="313" facs="320.jpg"/>Alle sig kilte til Arbeidet, under Fødderne lægges
 Rullende Hiul og Hampe-Touge uden om Halsen
-Snøred’. Den usalige Bygning nu stiger paa Muren,
+Snøres. Den usalige Bygning nu stiger paa Muren,
 Svanger med Vaaben. Trindt om Drenge og ugifte Piger
 Festligen siunge og frydes at røre Touget med Haanden,
 Frem den stræber, og glider truende midt ind i Byen.
@@ -2028,11 +2040,11 @@ Ogsaa da Cassandra med varslende Tunge forkynder
 Skiebnen, paa Gudens Befaling aldrig af Teucrerne troet.
 Gudernes Templer vi Arme, for hvilken denne var sidste
 Dag, rundt om i Byen behænge med festlige Krandse.
-Midlertid Himmelen sig vælter og op fra Oceanet steg Nat,
+Midlertid Himlen sig vælter og op fra Oceanet fløi Nat,
 Hyllende i sin store Skygge Jorden og Himlen
 Og Myrmidonernes Svig. I Byen Teucrerne rundt om
 Tause hvilte: de trætte Lemmer omfavnede Søvnen.
-Alt den Argoliske Hær med tilstedte Skibe udløb fra
+Alt den Argoliske Hær med rustede Skibe udløb fra
 Tenedos, under den tause Maanes beskyttende Stille
 Styrende hen mod bekiendte Strand; mens Kongen paa Stavnen
 Blus havde tændt, og, af Gudernes fiendtlige Domme beskyttet,
@@ -2047,20 +2059,20 @@ Den i Søvn og Viin begravede Stad de anfalde:
 Vogterne myrdes, og giennem de aabnede Porte tilstædes
 Alle Venner, og slutte sig sammen i enige Skarer.
 
-Det var Tiden, da første Slummer neddysser den usles
+  Det var Tiden, da første Slummer neddysser den Usles
 Smerte, og sig, som Gudernes Gave velkommen, paalister.
 See! da syntes i Søvne for Øine bedrøvede Hector
 Mig at staae, og udgyde en Strøm af de bittreste Taarer.
-Saadan, som forhen af Vognen slæbt og besmittet med blodig
+Saadan, som forhen af Vognen slæbt og besudlet med blodig
 Støv og med Remmer dragne igiennem de hovnede Fødder.
 Vee mig, hvor saae han ud, hvor meget forandret fra hiin Helt
 Hector, som vendte hiem i Achilles’s tilkæmpede Rustning
 Eller som slyngede phrygiske Luer paa Danaer-Flaaden!
-Skægget skiendt og stygt, og Haaret med Blod sammenklæbet,
+Skiæget skident og stygt, og Haaret med Blod sammenklæbet,
 Med de utallige Saar bedækket, han fik omkring sine
 Fædrene Mure. Selv jeg nu syntes mig først at tiltale
 Helten med Taarer, og at bringe de klagende Ord frem:
-<pb n="315" facs="322.jpg"/>O! Dardanias Lys! o Teukrernes troeste Støtte!
+<pb n="315" facs="322.jpg"/>O! Dardania’s Lys! o Teukrernes troeste Støtte!
 Hvad har dig sinket saa længe? fra hvilke Egne, o Hector,
 Kommer du Savnede? Hvordan, efter saa mange af Dines
 Fald, og efter utallige Folkets og Stadens Ulykker,
@@ -2073,12 +2085,12 @@ Fienden har Muren inde — i Støvet nedstyrter nu Troja.
 Nok er for Hiemmet og Priamus giort. Hvis Troja med Arme
 Kunde forsvares, ogsaa med denne var den forsvaret.
 Helligdom og Penater antvorder dig Ilium: disse
-Vælg til din Skiebne Deeltagere; disse du søge de stolte
+Vælg til din Skiebnes Deeltagere; disse du søge de stolte
 Mure, du, efter Omflakken paa Havet, omsider skal grunde.
 Saa han talte, og Bindselet bar og den mægtige Vesta
 Og den evige Ild udaf de hellige Kamre.
 
-Tusindfold Jammer imidlertid giennemrasede Byen.
+  Tusindfold Jammer imidlertid giennemrasede Byen.
 Mere og mere alt, i hvor fiernt min Fader Anchises’s
 Huus end afsondret tilbage sig trak i Træernes Skygge,
 <pb n="316" facs="323.jpg"/>Lyden klares, og nærmere kunder Vaabnenes Bragen.
@@ -2086,20 +2098,20 @@ Op af Søvne jeg farer, til Tagets øverste Tinding
 Stigende vinder og standser deroppe med lyttende Øre:
 Som naar Luen paa Sædemarken for rasende Vinde
 Falder ind, eller naar fra Bierget nedstyrtende Vandstrøm
-Nedslaaer Agre og frodige Sæd og Øxernes Arbeid,
+Nedslaaer Agre og frodige Sæd og Øxnenes Arbeid,
 Og de styrtende Skove bortriver: uvidende studser
-Hyrden, hørende Buldert fra Biergets øverste Spidse.
+Hyrden, hørende Buldret fra Biergets øverste Spidse.
 Ak, nu havde jeg Vished, nu de Danaers Rænker
-Laae mig for Øie. Alt nedstyrted’ Deïphobus’s store
-Huus for Vulcanus’s Vælde i Aske; Ukalegon næstved
+Laae mig for Øie. Alt nedstyrted’ Deiphobus’s store
+Huus for Vulkanus’s Vælde i Aske; Ukalegon næstved
 Brænder; Sygæiske Sund gienlyser saa vide af Luen.
-Rundt om lyder Mændenes Raab og Trompeternes Skrælden.
+Rundt om lyder Mændenes Raab og Trompeternes Skralden.
 Vaaben jeg griber afsindig, og veed ei, hvi Vaaben jeg griber.
 Dog, at samle en Trop til Kampen og storme til Slottet
 Med Undsætning, stunder min Hu. En rasende Harme
 Sindet ansporer; saa skiønt det mig synes at falde i Vaaben.
 
-See! da kommer nu Panthus, undsluppet Achæernes Pile
+  See! da kommer nu Panthus, undsluppet Achivernes Pile
 Othryaden Panthus, Slottets Præst og Apollos;
 Hellig Kar med sin Haand, overvundne Guder og liden
 Sønnesøn slæber han selv og iler afsindig til Døren.
@@ -2109,7 +2121,7 @@ Kommen er sidste Dag og uundgaa’lige Time
 For Dardania. Troer vi vare, Ilium var, og
 Teucrernes skinnende Hæder. Zeus den grumme har ført alt
 Over til Argos! I brændende Bye de Danaer herske.
-Kneisende midt udi Staden staaer, og høivæbnede Helte
+Kneisende midt udi Staden staaer, og bevæbnede Helte
 Udøser Hesten, og seirende Sinon raser med Mordbrand,
 Trodsende. Ind ad vidt aabnede Porte strømme saa mange
 Tusinde, som ere komne herhid fra det store Mycenæ;
@@ -2118,7 +2130,7 @@ Spærrende Veien; skarpe Klinge med blinkende Od staaer
 Dragen, rede til Drab: knap Kampen vove de første
 Portenes Vogtere og med blinde Hug sig modsætte.
 
-Ved Othryadens Ord, og ved Gudernes Villie drevet,
+  Ved Othryadens Ord, og ved Gudernes Villie drevet,
 Ind i Luer og Vaaben jeg styrter, hvor mørke Erinnys,
 Hvor mig Tummelen kalder, og Skriget opløftet til Skyen.
 Til mig slaae sig som Venner Ripheus og vaabenberømte
@@ -2129,42 +2141,43 @@ Kommen, af en usalig Elskov optændt til Cassandra;
 <pb n="318" facs="325.jpg"/>Ulyksalige, som, hvad hans sværmende Brud ham befalte,
 Ikke adlød;
 Da jeg nu denne Skare, bestemt til at vove en Kamp, saae,
-Jeg dem opmuntret saaledes: Ynglinge, Hierter forvovne!
+Jeg dem opmuntrer saaledes: Ynglinge, Hierter forgiæves
 Modige! hvis I af Lyst til at vove det yderste med mig
 Brænde (hvad for en Lykke vi have at vente os, see I;
 Flygtede ere fra Templer og tomme Altarer de Guder
-Alle, som dette Rige beskytted’); en brændende Bye I
+Alle, som dette Rige beskytted’; en brændende Bye I
 Ile til Hielp! lad os døe og midt ind i Vaaben os styrte!
 Kuns een Frelse er for Overvundne; ei Frelse at haabe.
-Saa de Ynglingers Harme opflammedes; og derpaa som Ulve,
+Saa de Ynglingers Harme opflammes; og derpaa som Ulve,
 Ude paa Rov i den mørke Taage, naar glubende Hunger
 Driver dem blindt afsted, og forladte Unger i Leiet
 Vente med tørre Struber; igiennem Pile og Fiender
 Gaae vi Døden med Vished imøde, og holde os midt i
-Byen. Den sorte Nat os med hule Skygge omsvæver.
+Byen. Den sorte Nat os med hule Skygge omflagrer.
 Hvo formaaer hiin Nats Ødelæggelse, hvo alle Mandfald
 At beskrive, og hvo kan med Taarer opveie den Jammer?
 Grus er den gamle Stad, som saa mange Aar haver hersket.
 Rundt om paa Gaderne ligge ukrigerske Kroppe i Dynger,
 Rundt om i Husene og i Gudernes ærefrygtsfulde
-<pb n="319" facs="326.jpg"/>Boeliger. Men ei Teukrerne ene maae Bløde for Hævnen:
+<pb n="319" facs="326.jpg"/>Boeliger. Men ei Teukrerne ene maae bløde for Hævnen:
 Tidt og Modet igien de Betvungnes Hierter opmander,
 Da de seirende Danaer falde. — Rundtom er grusom
 Jammer og rundtom Angst og Døden i tusind Gestalter.
-Først sig, omgivet af følgende Danaers talrige Skare,
+
+  Først sig, omgivet af følgende Danaers talrige Skare,
 Byder Androgeus frem, os troende Venner og Landsmænd;
 Og uvidende selv han med venlige Ord os tiltaler:
 Hurtig herfrem, I Mænd — hvad nølende Dorskhed opholder
 Eder saa længe? andre alt plyndre og røve det tændte
-Pergamos; først I komme nu fra heistavende Snekker!
+Pergamos; først I komme nu fra høistavnede Snekker!
 Talt; og strax han (thi Svaret, som gaves, ei syntes ham noksom
 Sikkert) mærkede, at han var falden i Fiendernes Hænder.
 Pludselig studsende, Foden og Stemmen han standser paa eengang,
 Ligesom den, der blandt stikkende Torne uventet Slange
-Traadde med Foden og skiælvende pludselig flygted’ tilbage,
+Traadde med Foden og skielvende pludselig flygted’ tilbage,
 Da den sig truende reiste med blaalige svulmende Nakke:
 Saa Androgeus foer, ved Synet forfærdet, tilbage.
-Frem vi styrte, ind i de tæt omstrømmende Vaaben;
+Frem vi styrte ind i de tæt omstrømmende Vaaben;
 <pb n="320" facs="327.jpg"/>De, med Stedet ukiendte, af Rædsel betagne, vi rundtom
 Fælde. Saa den første Anstrængelse Lykken tilsmiler.
 Her nu med fyrigt Mod af vort Held hovener Coroebus:
@@ -2172,7 +2185,7 @@ Hvor os først, mine Venner, saa raaber han, Lykken til Redning
 Veien viser, og hvor den gunstig sig teer, vi følge!
 Skiolde lader os bytte, i disse Danaers Rustning
 Føre os. List eller Magt, hvo spørger om det hos en Fiende?
-Vaaben de give os selv! — Saa talt; Androgeus’s Hielm med
+Vaaben de give os selv! — Saa talt; Androgeus’s Hiem med
 Vaiende Busk, og Skioldets udmærkende Smykke han derpaa
 Fører sig i, og spænder argiviske Klinge ved Siden.
 Dette Ripheus, dette selv Dymas og samtlige Ungdom
@@ -2184,7 +2197,7 @@ Nogle flygte til Skibene ned og løbe til Strandens
 Sikre Bred, ja nogle af skammelig Feighed den store
 Hest bestige igien, i dens kiendte Mave sig skiule.
 Ak! at fortrøste sig paa de uvillige Guder, ei baader!
-See! der slæbtes Priamus’s Datter Cassandra med løste
+  See! der slæbtes Priamus’s Datter Cassandra med løste
 Haar nu ned fra Minervas’s Tempel og hellige Boelig;
 <pb n="321" facs="328.jpg"/>Op mod Himlen de brændende Øine hun vendte forgiæves;
 Hine kun; thi de spæde Hænder Lænkerne binde.
@@ -2217,18 +2230,18 @@ Vidner, at ved eders Fald jeg hverken Spyd eller nogen
 Kamp med de Danaer veeg, og havde det været beskikket,
 Ved min Arm jeg fortiente at falde. Nu rives vi herfra,
 Iphitus med mig og Pelias; skiøndt dog Iphitus alt gik
-Tung af Alder, og Pelias, seen af det Saar, ham Ulysses gav.
+Tung af Alder, og Pelias, seen af det Saar, ham Ulys gav.
 Flux til Priamus’s Borg, hvor Skriget os kalder, vi ile.
 Her, ak! hvilken en rædsom Kamp, som om ingensteds ellers
 Krigen raste, som ingen i hele Byen blev myrdet!
-Saa utrømmelig Mars og mod Huset styrtende Grajer
+Saa utæmmelig Mars og mod Huset styrtende Grajer
 See vi, og Døren rundt om besat med stormende Skiold-Tag.
 Stigerne hænge paa Muren, og under Posterne selv de
 Stræbe ad Trinene op, og afbødende Skiolde i Venstre
 Holde de for sig mod Pilene, Gavlen de gribe med Høire.
 Men Dardaniderne Taarne og Husenes øverste Tage
 Bryde op, og med disse, da Enden de see er forhaanden,
-Søge de sig, som mod Styrt, i Dødens Time at værge;
+Søge de sig, som med Skyts, i Dødens Time at værge;
 Ogsaa forgyldte Bielker, Fædrenes prægtige Minder,
 Vælte de ned. Men andre de nederste Dørre med dragne
 Klinger besætte; disse de vogte i sluttede Skarer.
@@ -2242,9 +2255,9 @@ Gik uden Følge, og Drengen Astyanax drog til sin Farfar.
 Op jeg stiger til Tagets øverste Mønning, hvorfra de
 Ulyksalige Teucrer unyttige Pile nedsende.
 Paa en Udkant stod der et Taarn, paa Ryggen af Taget
-Ført mod Stiernerne op, hvorfra overalt man kunde
-Troja, de Danaers Skibe og de achæiske Leire:
-Dette med Staalet anfalde vi rundt om, hvor øverste Stokværk
+Ført mod Stiernerne op, hvorfra overskue man kunde
+Troja, de Danaers Skibe og de achaiske Leire:
+Dette med Staalet anfalde vi rundt om, hvor øverste Stokverk
 Viser os vaklende Fuger, bryde det løs fra sit høie
 Sæde og støde det ned; løsrevet med bragende Fald det
 Brat nedtumler, og over Grajernes Skarer saa vidt ud
@@ -2267,7 +2280,8 @@ Eege-Dørre og skaffer en viid og gabende Aabning.
 Klart staaer Huset derinde og aabne de lange Gemakker,
 Klart staae Priamus’s og de gamle Herskeres Sale,
 Og Bevæbnede seer man opstilt’ i den forreste Indgang.
-Men det indvendige Huus af Klager og hylende Jammer
+
+  Men det indvendige Huus af Klager og hylende Jammer
 Fyldes; og dybt i de hvælvede Kamre gienlydte saa rædsomt
 Qvindernes Hyl. Til de gyldne Stierner Skriget optrænger.
 Mødre i skiælvende Angst giennemvanke de vide Gemakker,
@@ -2288,21 +2302,21 @@ Femti Brude-Gemakker, et Pant paa talrige Afkom,
 Med barbarisk Guld og med Krigsrov brammende Poster
 Segnede. Danaer holde besat, hvad Ilden har levnet.
 
-Ogsaa Priamus’s Skiebne maaskee du ønsker at høre:
+  Ogsaa Priamus’s Skiebne maaskee du ønsker at høre:
 Da den erobrede Byes Fald, og sin Boeligs nedrevne
 Dørre han seer, og Fienden indtrængt i de inderste Kamre;
 Længe afvante Rustning forgiæves Oldingen fæster
 Om de af Alder skiælvende Skuldre, med kraftløse Staal sig
 <pb n="326" facs="333.jpg"/>Giorder, og styrter fortvivlet midt iblandt Fiendernes Skarer.
 
-Midt i Paladset og under Himmelens hvælvede Bue
+  Midt i Paladset og under Himmelens hvælvede Bue
 Stod der et mægtigt Altar, derhos en ældgammel Laurbær,
 Som, imod Alteret bøiet, med Skygge Penaterne favned’.
 Hecuba her og Døttre forgiæves trindt omkring Altret,
 Som i sorte Orcan med Angest nedstyrtende Duer,
 Tæt sammenslyngede, sadde og favnede Gudernes Støtter.
 Men da hun Priamus selv, med Ungdoms Vaaben udrustet,
-Saae: Hvad rasende Tanke har dig, ulyksalige Mage,
+Saae: Hvad rasende Tanke har dig, ynkværdige Mage,
 Denne Rustning iført? hvorhen vil du styrte dig? skreeg hun.
 Ikke saadan en Hielp, og ikke en saadan Forsvarer
 Tiden nu fordrer; — end ei, om min Hector var selv her tilstæde.
@@ -2310,7 +2324,7 @@ Hid du dog tye! see, Alteret her skal beskierme os alle;
 Eller du døer med os alle! — saaledes hun talte, og drog ham
 Til sig, og satte Oldingen ned paa det hellige Sæde.
 
-Men ak, see! undsluppen fra Pyrrhus’s Myrden Polites,
+  Men ak, see! undsluppen fra Pyrrhus’s Myrden Polites,
 En af Priamus’s Sønner, igiennem Spyde og Fiender
 Langs ad Gangene flygter og rundt i de øde Gemakker,
 <pb n="327" facs="334.jpg"/>Blødende. Ham med truende Saar den ophidsede Pyrrhus
@@ -2327,24 +2341,24 @@ Lod mig see, og med Mord besmittede Faderens Aasyn.
 Nei, ikke hiin, af hvilken du lyver dig avlet, Achilles,
 Saa mod sin Fiende Priamus var, men holdt udi Ære
 Den Bønfaldendes Tillid og Ret, og gav mig til Graven
-Hectors affsielede Legem, og sendte mig hiem til min Throne.
+Hectors afsielede Legem, og sendte mig hiem til min Throne.
 Saadant Oldingen talte, og kastede, uden at saare,
-Sin afmægtige Landse, som kun fra det skrattende Kobber
+Sin afmægtige Landse, som flux fra det skrattende Kobber
 <pb n="328" facs="335.jpg"/>Prelled’ og hængte unyttig i Skioldets fremragende Bule.
-Derpaa Pyrrhus: saa meld da dette, og vordre som Budskab
+Derpaa Pyrrhus: saa meld da dette, og vandre som Budskab
 Hen til Peliden, min Fader! Ham om min grusomme Gierning,
 Og sin vanslægtede Neoptolemus husk at fortælle!
 Døe nu! Saaledes han talte, og slæbte til Alteret selv den
 Skiælvende Gamle, som snublende gleed i sin myrdede Søns Blod,
 Vikled’ hans Haar om sin Venstre, og med den Høire det blanke
-Sværd opløfted’, og skiulte det lige til Hialtet i Siden.
+Sværd opløfted’, og skiulte det lige til Hieltet i Siden.
 Dette var Enden paa Priamus’s Skiebne — saadan en Udgang
 Lodden gav ham, som Troja opbrændt og Pergamus styrtet
 Saae; som engang saa utallige Asiens Lande, og Folk med
 Vælde beherskede: udstrakt Bullen nu ligger paa Stranden,
 Hovedet revet fra Skuldren, en Krop uden Navn, uden Mærke.
 
-Nu først gruelig Rædsel og Skræk omsvævede mit Hierte,
+  Nu først gruelig Rædsel og Skræk omspændte mit Hierte,
 Stivnende stod jeg, jeg syntes at see min elskede Fader,
 <pb n="329" facs="336.jpg"/>Da ved det grusomme Saar jeg saae den jævnaldrende Konge
 Livet udaande; jeg syntes at see min forladte Creusa,
@@ -2353,11 +2367,11 @@ Om jeg mig vender at see, hvor mange der endnu omgav mig;
 Alle mig have forladt udmattede, deels de til Jorden
 Styrted’ sig ned, og deels de fortvivlede sprang ind i Ilden.
 
-Ene saaledes tilbage jeg var; da at vogte paa Vestas
-Tærskel, og taus paa det lønlige Sted sig at skiule
+  Ene saaledes tilbage jeg var; da at vogte paa Vestas
+Tærskel, og taus paa det lønlige Sted sig at skiule jeg øiner
 Tyndarus’s Datter; Lys mig give de straalende Luer,
 Medens jeg vanked’ om, og Øinene rundt omkring vendte.
-Hiin, som for det omstyrtede Pergamus Teucrernes Harme
+Hun, som for det omstyrtede Pergamus Teucrernes Harme
 Og de Danaers Straf og sin forladte Gemals Hævn
 Frygtede, Trojas og Fædrenelandets fælles Erinnys,
 Havde sig skiult, og sad der for Gudernes Altre en Afskye.
@@ -2367,14 +2381,14 @@ Skulde da hun saa ustraffet Sparta og Hiemmet Mycenæ
 Skue, og i den vundne Triumph fremtrine som Dronning?
 <pb n="330" facs="337.jpg"/>Skulde hun see sin Gemahl, sit Huus og Forældre og Sønner,
 Fulgt af en Sværm iliaciske Koner og phrygiske Trælle?
-Fældet være Priamus? Troja opgangen i Luer?
+Faldet være Priamus? Troja opgangen i Luer?
 Dampet have af Blod saa tidt den Dardaniske Strandbred?
 Nei, ikke saa! thi endskiøndt ei noget berømmeligt Rygte
 Vindes ved qvindelig Straf, og Seiren er fattig paa Hæder;
 Dog, for at have udslettet et Afskum, og taget fortient Straf
 Roses jeg skal, og min Lyst det skal være at have mit Hiertes
 Brændende Lue mættet, og Mines Aske forsonet:
-Saadant kogte mit Blod, og i rasende Iver jeg styrted’;
+Saadant kogte mit Blod, og i rasende Iver jeg styrted;
 Da saa klar, som aldrig tilforn jeg saae, sig tilsyne
 Stilte og straalte i reneste Lys giennem Natten min hulde
 Moder, som en Gudinde, saa skiøn, som hun pleier at skues
@@ -2388,7 +2402,7 @@ Og den unge Ascanius? hvilke alle omringes
 Rundt af Grajernes Vrimmel; og, dersom mit Øie ei vogted’,
 Luen alt havde fortæret, og fiendtlige Sværd dem bortrykket.
 Ikke den dig forhadte Lacænske Tyndaris’s Skiønhed,
-Ikke den slettede Paris; nei, Guders Vrede, kun Guders,
+Ikke den skieldede Paris; nei, Guders Vrede, kun Guders,
 Styrtede denne Magt, og nedkastede Troja fra Høiden.
 Skue omkring; thi den hele Skye, som nu, trukket for Øiet,
 Sløver dit jordiske Syn og med dunstende Taage dig rundt om
@@ -2409,10 +2423,11 @@ Grib du Flugten, min Søn, og giør en Ende paa Kampen.
 Med dig jeg er, og sikker dig leder til Fædrene-Boelig.
 Saa hun talte, og svandt i Nattens indhyllende Skygger.
 Rædsomme Skikkelser sees, og Himmelens vældige Magter,
-Fiendtske det troiske Folk.
-Nu mig syntes, med eet at synke i Ilden det hele
+Fiendske det troiske Folk.
+
+  Nu mig syntes, med eet at synke i Ilden det hele
 Ilium, og at omstyrtes fra Grunden Neptuniske Troja!
-Ligesom naar paa Biergenes Top en aldrende Lundsøg
+Ligesom naar paa Biergenes Top en aldrende Lundbøg
 Bønderne rundt med Staalet omhugge og hyppige Øxer,
 Og at løsrive fra Roden kappes; stedse den truer,
 Gynger med skiælvende Top, og nikker med rystede Hoved;
@@ -2420,11 +2435,11 @@ Indtil lidt efter lidt, overvunden af Saar, den omsider
 Knager, og, revet fra Fieldet, nedtumler med bragende Bulder.
 Ned jeg stiger, og, ført af Gudinden, blandt Luer og Fiender
 Undflyer. Plads mig Pilene give og Luerne vige.
-<pb n="333" facs="340.jpg"/>Men da jeg nu til min Fædreneboeligs Tærskel var kommen
+<pb n="333" facs="340.jpg"/>  Men da jeg nu til min Fædreneboeligs Tærskel var kommen
 Og til det gamle Pallads; min Fader, som op paa de høie
 Bierge jeg ønskede først at redde, som først jeg opsøgte,
 Nægtede Livet at friste, da Troja var gangen til Grunde,
-Og Elændighed taale. I, i hvis Aarer end syder
+Og Elendighed taale. I, i hvis Aarer end syder
 Ungdoms Blod, saa han raabte, hvis Kraft er usvækket og fyrig,
 I Eder skynde paa Flugt. — — —
 Hvis de Himmelske mig et længere Liv havde undet,
@@ -2433,7 +2448,7 @@ Een Ødelæggelse saae, og overlevede Staden.
 Saa, o saa I mig lægge til Hvile, Farvel I mig sige!
 Selv med Haanden jeg Døden skal finde. En Fiende vil ynkes,
 Vil efter Bytte søge — mig smerter ei Savnet af Graven.
-Alt for længst af Guderne hadet, jeg unyttelig Livet
+Alt for længst af Guderne hadet, jeg kummerlig Livet
 Frister, siden Gudernes Fader og Menneskens Konge
 Mig beaanded’ med Lynildens Pust, og med sin Lue berørte.
 Saa han talte bestemt, og vedblev fast sin Beslutning.
@@ -2458,20 +2473,20 @@ Vaaben, I Mænd, mine Vaaben! til Undergang Døden os vinker.
 Fort afsted til de Danaer; lader mig see de forny’de
 Kampe. Dog ikke vi alle i Dag skal uhævnede falde!
 
-Flux jeg atter omgiordes med Staal, og, grebet med Venstre,
+  Flux jeg atter omgiordes med Staal, og, grebet med Venstre,
 Skioldet mig hænger paa Armen, og udaf Huset jeg styrter.
 <pb n="335" facs="342.jpg"/>See, da kaster min Kone sig for mine Fødder i Døren,
 Klynger sig fast, og rækker imod mig den lille Julus:
 Dersom du gaaer for at døe, da riv os med dig i Døden;
-Dersom, Forfarne, noget paa disse Vaaben du lider,
-Da beskyt dette Huus først, hvor din lille Iulus,
+Dersom, Forfarnere, noget paa disse Vaaben du lider,
+Da beskyt dette Huus først, hvor din lille Julus,
 Hvor din Fader, og den, du engang kaldte Hustrue, forlades!
 
-Saa hun jamred’, og hele Huset opfyldte med Klager;
-Da sig pludselig viiste et sælsomt lydende Under:
+  Saa hun jamred’, og hele Huset opfyldte med Klager;
+Da sig pludselig viste et sælsomt lydende Under:
 Mellem Hænderne og nedslagne Forældre for hine
 Sees fra Julus’s Isse en gøglende Flamme, hvis Spidse
-Lysende Straaler udsiød, og, let berørende, Luen
+Lysende Straaler udskiød, og, let berørende, Luen
 Slikker Haaret uskadt, og rundt om Tindingen flagrer.
 Vi forskrækkede skiælve af Angst, og de brændende Lokker
 Ryste, og stræbe med Strømme at slukke den hellige Lue.
@@ -2498,20 +2513,20 @@ Giennem Byen, og nærmere Branden væltede Heden.
 Saa velan, min elskede Fader, dig sæt paa min Nakke!
 Selv jeg dig bærer paa Skuldren, ei denne Byrde mig tynger!
 Hvorhen det sig end vender, een og fælles skal Faren,
-Fælles skal Frelsen være for begge! Min lille Iulus
+Fælles skal Frelsen være for begge! Min lille Julus
 Gaaer ved min Side, og fiernt min Hustrue følger mit Fodspor!
 I, mit Tyende, hører med agtende Hu hvad jeg siger:
-<pb n="337" facs="344.jpg"/>Udenfor Byen der er en Høi med et gammelt og øde
+<pb n="337" facs="344.jpg"/>  Udenfor Byen der er en Høi med et gammelt og øde
 Ceres’s Tempel, og tæt derved et bedaget Cypres-Træe,
 Fredet i mange Aar, ved Fædres ærbødige Gudsfrygt.
 Der paa forskiellige Veie vi alle ville forsamles!
 Tag du i Haanden, min Fader, de hellige Kar og Penater;
 Mig, som fra blodige Krig og nylige Myrden er kommen,
 Er det forbudt dem at røre, indtil jeg i levende Kilde
-Toer mig aftoet. — — —
+Faaer mig aftoet. — — —
 Talt: og derpaa om mægtige Skuldre og bøiede Nakke
 Klæder jeg bredede, og en Hud af den gule Løvinde.
-Under Byrden jeg træder. Ved Haanden den lille Iulus
+Under Byrden jeg træder. Ved Haanden den lille Julus
 Klynger sig fast, og følger sin Fader med kortere Fodtrin.
 Bagved følger min Hustrue; ad mørke Veie vi vandre.
 Og nu mig, som nyligen ingen nedhvirvlende Pile
@@ -2519,7 +2534,7 @@ Og nu mig, som nyligen ingen nedhvirvlende Pile
 Mig nu skrækker hver Vind, mig vækker den ringeste Lyd op,
 Saa at jeg studser, og skiælver, saavel for Følge, som Byrde.
 
-Allerede jeg nærmed’ mig Porten, og syntes nu alle
+  Allerede jeg nærmed’ mig Porten, og syntes nu alle
 Farer at være undsluppen, da pludselig for mine Øren
 Kom en Lyd som af ilende Fødder; og skuende ud i
 Mulmet, raabte min Fader, o Søn, flye, Søn, de sig nærme,
@@ -2544,7 +2559,7 @@ Troja at vende, og atter mit Hoved udsætte for Farer.
 Først til Muren og Portens i Mørke indhyllede Tærskel,
 Iler jeg, hvor jeg var kommen igiennem, og følger tilbage
 Hvert i Natten bemærkede Fied med forskende Øie.
-<pb n="339" facs="346.jpg"/>Gysen ryster min Siel, og Tausheden selv er mig rædsom.
+<pb n="339" facs="346.jpg"/>Gysen ryster min Siel, og Tavsheden selv er mig rædsom.
 Derpaa hiem, om maaskee der, ak! om maaskee hun var kommen!
 Vandrer jeg; Danaer vare indbrudte, og stimlede rundt om.
 Flux den graadige Ild til Tagets Mønning for Vinden
@@ -2553,7 +2568,7 @@ Fremad gaaer jeg, og Priamus’s Borg og Sæde jeg skuer.
 Alt i de hellige Gange i Junos Helligdom vare
 Stillede hen som Bevogtere Phoenix og grumme Ulysses,
 For at bevare Byttet. Herhid troiske Skatte
-Jævne fra brændende Templer, og Gudernes Borde,
+Revne fra brændende Templer, og Gudernes Borde,
 Skaaler, hele af Guld, og erobrede prægtige Klæder
 Dynges tilsammen. Drenge og skiælvende Mødre i lang Rad
 Staae trindt om. — —
@@ -2585,7 +2600,7 @@ Tre Gange stræbte jeg om hendes Hals mine Arme at slynge,
 Tre Gange Billedet veeg de forgiæves aabnede Arme,
 Let som de svævende Vinde og liig den vingede Slummer.
 Derpaa, da Natten var svunden, tilbage til Mine jeg vender.
-Her en umaadelig Mængde af nye Fæller jeg finder,
+  Her en umaadelig Mængde af nye Fæller jeg finder,
 Med Forundring, strømmet tilsammen, Mødre og Fædre,
 <pb n="341" facs="348.jpg"/>Ynglinge samled’ til Flugt; en Medynk vækkende Skare.
 Rundt de strømmede til; og Mod og Midler tilbøde;
@@ -2605,7 +2620,7 @@ Efter jeg gav, opløfted’ og bar min Fader til Bierget.
   <title>Ved min Faders Grav</title>
   <firstline>Han er død, hvem vi maa takke Livet</firstline>
   <source in="bd76" pages="343-345" facsimile-pages="351-353"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2622,17 +2637,17 @@ Tro’de, at han sov, han Aande drog.
 Men det sidste Glimt af Haab forsvinder,
 Faderløse vi om Leiet staae,
 Vemods Taare fra vort Øie rinder,
-Han, som elsked’ os, afsiellet laae. —
+Han, som elsked’ os, afsielet laae. —
 
-»Ak! hvi har vort Liv saa megen Kummer!
-»Hvi groe Torne under vores Fied!
-»Hvi saa kort er stedse Glædens Slummer,
-»Medens Sorgen længe varer ved!« —
+”Ak! hvi har vort Liv saa megen Kummer!
+”Hvi groe Torne under vores Fied!
+”Hvi saa kort er stedse Glædens Slummer,
+”Medens Sorgen længe varer ved!” —
 
 Saa jeg sukked’, voldsomt slog mit Hierte,
 Alt var mørkt og skummelt rundt om mig;
-<pb n="344" facs="351.jpg"/>Fremmede mig spurgde om min Smerte.
-»Jeg har tabt en Ven, som elsked’ mig!«
+<pb n="344" facs="351.jpg"/>Fremmede mig spurgde om min Smerte:
+”Jeg har tabt en Ven, som elsked’ mig!”
 
 Men der atter Lys i Mørket straaler,
 Langsom spredes ad den sorte Skye;
@@ -2645,7 +2660,7 @@ Trøstens Balsom nu mit Hierte læger,
 Rolig jeg nu atter føler mig.
 
 Og et Haab paa ny mit Bryst udvider:
-»Aanden gik til Gud, som skabte den!«
+”Aanden gik til Gud, som skabte den!”
 Vel ham, at han ikke mere lider,
 Engang see vi dog vor Ven igien!
 
@@ -2670,7 +2685,7 @@ Med det Haab jeg Banen vil betræde;
 Jeg med det skal eengang døe i Fred!
 
 Saa farvel da! ædle, gode Fader!
-Eengang hist jeg atter favner Dig,
+Engang hist jeg atter favner Dig,
 Og naar jeg min Hytte her forlader,
 Ogsaa Venner skal begræde mig.
 
@@ -2693,24 +2708,24 @@ Ogsaa Venner skal begræde mig.
   <indextitle>Om Gustafs ädelmod den sista verlden talar</indextitle>
   <firstline>Om Gustafs ädelmod den sista verlden talar</firstline>
   <notes>
-    <note>Han besang Svenska Friheten i 4 Sange<footnote>See Qvartalsskriftet for Sandhed 1801 1ste Hefte.</footnote>; man kalder det i Almindelighed et Heltedigt, men mon Leopold ei har Ret, naar han siger, det er en Blanding af Helte- og Læredigt? det handler om Constitutionens Forandring, som havde Sted efter Karl den Tolvtes Død. Dette er det største Digt, der udflød af hans Pen. Man forekaster det mere end een Feil i Planen: Stilen, siger man, er langt fra at være den, der burde være i et episk Digt. Lad saa være, men har Dalin dog ei viist en Lethed til at udtrykke sig i sit Sprog, som ingen af hans Forgiængere havde, er Skiønhed i Detailerne? Rimet var ham let. See hvorledes han beskriver Gustav den Første.</note>
+    <note>Han besang Svendska Friheten i 4 Sange<footnote>See Qvartalsskriftet for Sandhed 1801 1ste Hefte.</footnote>, man kalder det i Almindelighed et Heltedigt, men mon Leopold ei har Ret, naar han siger, det er en Blanding af Helte- og Læredigt? det handler om Constitutionens Forandring, som havde Sted efter Karl den Tolvtes Død. Dette er det største Digt, der udflød af hans Pen. Man forekaster det mere end een Feil i Planen: Stilen, siger man, er langt fra at være den, der burde være i et episk Digt. Lad saa være, men har Dalin dog ei viist en Lethed til at udtrykke sig i sit Sprog, som ingen af hans Forgiængere havde, en Skiønhed i Detailerne? Rimet var ham let. See hvorledes han beskriver Gustav den Første.</note>
   </notes>
   <source in="bd77" pages="71-72" facsimile-pages="79-80"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Om Gustafs ädelmod den sista verlden talar:
 Den gömda Sverges Dygd han drog ur berg och dalar
-Ur bojor [ulæseligt] släkt; men mildt i faran fri,
-Han slet sitt Fosterland ur Christierns tyranni.
+Ur bojor flyktig sjelf; men mildt i faran fri,
+Han slet sitt Fosterland ur Christierns tyranni
 En värdig Faders död hans ädla hierta sårer,
 Till sina Fränders blod han blandar sina tårar,
 Han saknar Sverges Råd, dess kraft och bästa blod,
 Men fast han saknar alt, han saknar ei sitt mod.
 Den tysta källan trögt ur djupets fängsel skrider:
 Ved minsta steg hon gör, hon största motstånd lider:
-Men, sen hon samlat hielp af ådar här och der,
+Men, sen hon samlat hielp af bäckar här och der,
 Så vattnar hon sitt Land, och stora flodar bär.
 Så trängde Gustaf sig till Höghet från det låga:
 En handfull väpnad dygd i fält sig torde våga:
@@ -2719,7 +2734,7 @@ Han växte mer och mer, tills ur sitt fosterland
 Liksom, när regn och moln, och mörker kring det höga,
 Har alt i döda svept, det klara verldens öga,
 Som genomstrålar skyn och ner på jorden ser,
-Uppväcker och nytt lif det matta tysta ger.
+Uppväcker och nytt lif det matta tysta ger:
 Så steg det hiertat upp, när allas lågo döde:
 Han skilde mörkren åt, som Svenska möder födde:
 Det väcktes af hans röst, det kände sig igen;
@@ -2728,12 +2743,12 @@ På sådan glädjedag ei annat kunde följa,
 Än att det slughets djup, som tusen konster dölja,
 Der falskhets andan bor i Gudlighetens borg,
 Jeg menar, att nu Rom blef sänkt i dödlig sorg.
-Du trodde Medicis, som då på Petri säte
-Med trefald krona satt: till dig ett vinkligt läte
+Du brydde Medicis, som då på Petri säte
+Med trefallt krona satt: till dig ett ömligt läte
 Liksom en Nordanvind från dina foster kom,
 När hela deras magt i Sverge hvälfdes om.
-Ur Wälskt nästen drefs Prelat och Munk och Nunna,
-Att dig sin helse far, med vredes gråt förkunna.
+Ur Wällust nästen drefs Prelat och Munk och Nunna,
+Att dig sin helge far, med vredes gråt förkunna
 Hur till en evig eld fördömlig Gustaf var,
 Som djerfdes ta Guds ord och Sanning i försvar,
 Men arghets tadelrop föröker dygdens ära:
@@ -2757,7 +2772,7 @@ Med mig var Kungen stor: ty Folket lefde sällt.
     <note>Clio rev ham Lyren af Haanden, han maatte undertiden blive Terpsichore utroe, i støvede Folianter maatte Materien søges til hans Historie. Gyllenborg siger:</note>
   </notes>
   <source in="bd77" pages="73-73" facsimile-pages="81-81"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2775,10 +2790,10 @@ Skaldeyran bortgömd låg.
   <indextitle>Man har med könets rätt så enevåldigt handlat</indextitle>
   <firstline>Man har med könets rätt så enevåldigt handlat</firstline>
   <notes>
-    <note>Man berømmer med Rette meest Fruentimmerets Forsvar imod J. J. Rousseau. Hvor billig er ei Beskrivelsen om, at man ei har havt Tiltro nok til Kiønnet:</note>
+    <note>Man berømmer med Rette meest Fruentimmerets Forsvar imod J. J. Rousseau. Hvor heldig er ei Beskrivelsen om, at man ei har havt Tiltro nok til Kiønnet:</note>
   </notes>
   <source in="bd77" pages="75-75" facsimile-pages="83-83"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2802,10 +2817,10 @@ Hvar tankan rinner opp, hur siälens kräfter verka?
   <indextitle>En klok Semiramis, i verldens barndom prålar</indextitle>
   <firstline>En klok Semiramis, i verldens barndom prålar</firstline>
   <notes>
-    <note>Hvor skiøn er ikke Sammenligningen med Semiramis’s og Margarethes Tapperhed:</note>
+    <note>Hvor skiøn er ikke Sammenligningen med Semiramis’s og Margarethas Tapperhed:</note>
   </notes>
   <source in="bd77" pages="75-76" facsimile-pages="83-84"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2841,12 +2856,12 @@ Att hvad hon vant med makt, hon genom vett behöll.
     <note>Hvor skiønne, hvor poetiske disse Vers til Stiernhielm:</note>
   </notes>
   <source in="bd77" pages="77-78" facsimile-pages="85-86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
     När Stiernhielm på sin luta slår,
-    De gamla här af nöjen tryna,
+    De gamla här af nöjen tystna,
     Homerus och Horatius lyssna,
     Om rösten lik med deras går;
 Hans sång är hög, hans ämne fyllt af vigt,
@@ -2866,7 +2881,7 @@ Han Milton öfvergått, han Tasso hade hunnit
     <note>Til Spegel siger han:</note>
   </notes>
   <source in="bd77" pages="78-78" facsimile-pages="86-86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2903,7 +2918,7 @@ Henne tröst och glädje ge.
     <note>Og til Sophie Brenner:</note>
   </notes>
   <source in="bd77" pages="78-79" facsimile-pages="86-87"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2918,7 +2933,7 @@ Skruden dock broderad är,
 Med Crepiner och galoner.
 Från Germanien, Rom, Paris,
 Bland de Nordiska Matroner,
-Var hon grannest på sitt vis.
+Var hon granner på sitt vis.
 </poetry>
 </body>
 </text>
@@ -2942,7 +2957,7 @@ Var hon grannest på sitt vis.
       <note>I trykket angives Th. Day som forfatter. <a href="https://books.google.dk/books?id=q183AAAAMAAJ&amp;pg=PA140">↬</a></note>
     </notes>
     <source in="bd77" pages="149-160" facsimile-pages="157-168"/>
-    <quality>korrektur1,kilde,side</quality>
+    <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2971,7 +2986,7 @@ Kan Kierlighed maaskee — saa drømte jeg —
 Endnu bortrykke Tornen fra din Vei!
 Jeg Daare, som hver bitter Kalk udtømte,
 Jeg haabende endnu om Glæder drømte.
-Men Haabet skuffed’ med forræderske Smiil,
+Men Haabet skuffed’ med forrædersk Smiil,
 Af Elskov dobbelt æddres Dødens Piil.
 Dog snart jeg slumrer sødt i Jordens Arme,
 Og over dig sig Guderne forbarme!
@@ -3035,7 +3050,7 @@ De hørte mig, de kom liig raske Vind.
 I deres Aasyn tindred’ Kampens Lue,
 De trinde Arme spændte stærke Bue.
 Da kom en fremmed Hær paa vores Strand,
-Og foran dem en guldbrodert Mand,
+Og foran dem en guldbroderet Mand,
 Om røde Ansigt gyldne Lokker svæved’,
 Forrædersk smilende han Haanden hæved’:
 ”Du stærke Folk!” saa lød hans Stemme blid —
@@ -3079,7 +3094,7 @@ Jeg Lænker saae omkring min Fod og Haand,
 Og mine Brødre rundt omkring i Baand;
 Paa vilden Hav en lænket Arm vi hæved’,
 Mod Fædrekyst, som fra vor Øie svæved’.<footnote>Da vi seilede langs Kysten, laae vi meget ofte udenfor en Bye, og løsnede en Kanon efter Indbyggerne, at de skulde komme ud; men ingen kom os nær. Til Slutning fik vi at vide af nogle Skibe, der handlede paa Kysten, at de Indfødte sielden kom ombord paa engelske Skibe, af Frygt for at anholdes og føres bort; dog vovede tilsidst nogle sig ombord, men dersom de traf til at blive noget Slags Vaaben vaer, ilede de alle umiddelbart til deres Kanoer, og skyndte dem hiem det bedste, de kunde. (Smiths Reise til Guinea.)
-Det er bekiendt nok, at mange af de europæiske Nationer have meget uretfærdigen og umenneskeligen uden nogen Opfordring Tid efter anden bortranet en Mængde Mennesker, ikke blot herfra Kysten, men næsten overalt i Guinea, der i Uskyldighed og Godtroenhed ere komne ombord paa deres Skibe; disse have de i stor Mængde bortført og solgt paa Plantagerne. (J. Barbots Beskrivelse af Guinea.) <right>Forf. Anm.</right></footnote>
+Det er bekiendt nok, at mange af de europæiske Nationer have meget uretfærdigen og umenneskeligen uden nogen Opfordring Tid efter anden bortranet en Mængde Mennesker, ikke blot herfra Kysten, men næsten overalt i Guinea, der i Uskyldighed og Godtroenhed ere komne ombord paa de<pb n="155" facs="162.jpg"/>res Skibe; disse have de i stor Mængde bortført og solgt paa Plantagerne. (J. Barbots Beskrivelse af Guinea.) <right>Forf. Anm.</right></footnote>
 <pb n="155" facs="162.jpg"/>I Guder! o hvi saae I dette Syn,
 Og slyngede ei Eders Straffelyn?
 Hvi hørte I ei vores Graad og Bønner?
@@ -3090,7 +3105,7 @@ Skue naadig til mig her i denne Møde,
 Jeg ligger, som i Graven blandt de Døde!
 
   Jeg slængtes endelig paa fremmed Kyst.
-Dig, Pige; saae jeg først — og i mit Bryst
+Dig, Pige, saae jeg først — og i mit Bryst
 Din Ynde atter Haab og Glæde vakte;
 Du Haanden mig saa kier og venlig rakte;
 Din hvide Arm om mine Skuldre hang,
@@ -3181,7 +3196,7 @@ Naar du staaer hos, og smiler, hulde Pige!
 Skal Døden selv med sine Piinsler vige;
 Min Qval, mit Had til Mennesker skal flye;
 Jeg skulde ønske Livet selv paa ny.
-Dog — kom ei hid! du skulde blot fortryde,
+Dog — kom ei hid! du skulde blot bortrive,
 Min Dolk, som ene Frihed mig kan give.
 Farvel, min elskte Pige! o jeg maa
 Fra Alt, fra dig til bedre Egne gaae!
@@ -3191,7 +3206,7 @@ Og mod din Himmel hæved’ trøstig Øiet;
 Hielp, bad jeg tidt, hielp med din Guddomsmagt
 En — ak, som dine Kristne har undsagt.
 O, Kristnes Gud! da du paa Korset døde,
-O, smilede du os Alle ei imøde?
+O, smiled’ du os Alle ei imøde?
 Vil du, at denne Siel, som du mig gav,
 Skal synke ned med Lænken i min Grav?
 Jeg dine blide Viisdoms Love hørte,
@@ -3262,8 +3277,6 @@ Hvor Brødre ei en Broder lænke kan!
 </body>
 </text>
 
-<!-- Et Ønske, versuddrag 1, s. 173–175, manuelt læst mod 181–183.jpg.
-     Essayets omgivende prosa og andet versuddrag kræver integration. -->
 <text id="rahbek2026112802" author="rahbek">
 <head>
   <title>[O Dronning! dig bad Jupiter anlægge]</title>
@@ -3273,7 +3286,7 @@ Hvor Brødre ei en Broder lænke kan!
     <note>Uddrag af Vergils <xref type="translation" poem="vergil2026112601"/>, vers 520–560.</note>
   </notes>
   <source in="bd77" pages="173-175" facsimile-pages="181-183"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3283,38 +3296,38 @@ Ny Stad, og stolte Folk med Retfærd tæmme,
 Da Vinden os paa Havene har tumlet,
 Afvend fra Skibene den grumme Lue!
 Skaan fromme Slægt, og kiend vor Skiebne nøie!
-Ei for ved Sværd at plyndre Libyes Guder
+Ei for ved Sværd at plyndre Libys Guder
 Vi kom, og ei for ranet Gods at bierge.
 Det Mod, den Stolthed har ei Overvundne.
 Der er et Sted, af Grækerne det kaldes
-Hesperien, et Land berømt af Ælde,
-Med Vaaben og ved Jordens Fedme mægtig,
+Hesperien, et Land bekiendt af Ælde,
+Ved Vaaben og ved Jordens Fedme mægtig,
 Oenotrers Hiem; nu skal den yngre Slægt
 Italien det have kaldt, og Folket
 Opnævnet efter dets Anførers Navn.
-Did stræb’d vi.
+Did styred’ vi.
     Da pludslig skyfuld Orion sig reiste,
 Os drev paa Revler, og ved Vindens Frækhed
 Paa Bølgerne paa vildsom Skiær med Søgang
-Adskilte! — hid vi saa til Kysten svømmed.
+Adsplitted! — hid vi saa til Kysten svømmed.
 Hvad Slægt, hvad Land tillader grusom Skik?
 Paa nøgen Strandbred selv os nægtes Ly.
-De yppe Krig; fra yderst Kyst os drive.
+De yppe Krig; fra yderst Kyst os drive:
 Hvis Mennesker og disses Kraft I haane,
 Vent Guders Hævn; den mindes Ret og Uret.
 Vor Konge var Æneas! han i Retfærd,
 I Dyd og Krig og Vaaben ingen veeg.
 Hvis Skiebnen skaante ham; hvis han end aander,
-Og ikke alt blandt grumme Skygger sværver,
+Og ikke alt blandt grumme Skygger svæver,
 Da frygt ei! da lad det dig ei fortryde,
 Os først at have rakt en hielpsom Haand!
 Der er og i sicilske Lande Byer,
 <pb n="175" facs="182.jpg"/>Og Vaaben, ja Acest af teukrisk Byrd.
 Tilladt det være med forstødte Flaade
-At lægge ind, og fælde, hugge Træer,
+At lægge ind, og fælde, hugge Træer;
 Hvis det forundes os igien at finde
 Vor Konge, og vor Selskab, og at styre
-Til Latium, og før vi hid vil tye.
+Til Latium, og fro vi hid vil tye.
 Men er ei Redning; er du, Teucrers Fader!
 En Bølges Rov, og haabfuld Julus død,
 Vi i det mindste til sicilske Strande
@@ -3333,26 +3346,26 @@ Og Kong Acest, hvorfra vi kom, vil tye.
     <note unknown-original-by="vergil"/>
   </notes>
   <source in="bd77" pages="175-177" facsimile-pages="183-185"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum>Saa lød Ilionei Svar:</nonum>
 O Konge! Faunus ypperlige Afkom!
-Os ei uvilligt Hav og trætfuldt Uveir
+Os ei uroligt Hav og rædsomt Uveir
 Fordrev til Eders Land, os ingen Stierne,
 Ei fremmed Kyst har ført af rette Vei,
 Med Forsæt og Beraad vi lande her,
 Til denne By foriagne fra et Rige,
 Det største, Solen fordum i sin Gang
-Fra Himlens Ydregn bestraalet har.
+Fra Himlens Yderegn bestraalet har.
 Fra Jupiter vi stamme; Jupiter
 Dardanske Ungdoms Ophav er, og selv
 Vor Konge, som sin Stammes Udspring har
 Fra Jupiter, Trojaneren Æneas
 Har sendt os hid til dig.
                   Hvor stort et Uveir
-Alt fra det fiendske Mycene foer
+Ud fra det rasende Mycene foer
 Igiennem Idas Marker; ved hvad Uheld
 <pb n="176" facs="183.jpg"/>To Verdensdele, Asia og Europa,
 Kom til at støde sammen, dette veed
@@ -3374,7 +3387,7 @@ Jeg sværger ved Æneas Skiebne, ved
 Hans høire Haand, som kraftig er, hvad enten
 Man den i Løvter eller Krig har prøvet,
 At mange Folk (foragt os ei, fordi
-At af os selv med Fredens Tegn og Bønner
+Vi af os selv med Fredens Tegn og Bønner
 Her komme frem) at mange Nationer
 Os til sig, og med os Forening ønsked’,
 Men Gudernes Beslutning tvang os til
@@ -3390,7 +3403,7 @@ Og Levning fra trojanske Brand, dig byder.
 Af dette gyldne Bæger har hans Fader
 Anchises offret. Dette Priam bar,
 Naar som sædvanlig han uddeelte Ret
-Til sammenkaldte Folk. Her Sceptret et,
+Til sammenkaldte Folk. Her Sceptret er,
 Den hellige Tiar, og her hans Klæde,
 Trojanske Qvinders Arbeid.”
 </poetry>
@@ -3406,7 +3419,7 @@ Trojanske Qvinders Arbeid.”
     <note unknown-original-by="vergil"/>
   </notes>
   <source in="bd77" pages="177-178" facsimile-pages="185-186"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3420,11 +3433,11 @@ Solen skänkte förut sin blik från den liusa Olympen.
 Jupiter stiftat vår ätt: från sjelfva Jupiter leda
 Dardani män sin börd. Æneas af Troja, vår Konung,
 Stammad sjelf af Jupiter, sändt oss hit till din Boning.
-Hvilken förfärlig storm vårt opp från det grymma Mycene
-Öfver Dardaniens fält; och hvad rysliga öden i vapen
+Hvilken förfärlig storm växt opp från det grymma Mycene
+Öfver Dardaniens fält, och hvad rysliga öden i vapen
 Rest Europas och Asiens verld, at trossa hvarannan,
 Ingen är dolt, fast gömdes han ock, der hafvet begränsar
-Jordens yttersta rand, ja der, från besolkade Zoner,
+Jordens yttersta rand, ja der, från befolkade Zoner,
 <pb n="178" facs="185.jpg"/>Mellerst en öde bygd af den brännande solen är söndrad.
 Flytande undan lågar och svärd, kring vidden af hafven,
 Endast et enskränkt hem vi önska för ärftliga Gudar,
@@ -3439,7 +3452,7 @@ Eder med bedjande röst och med fredens grenar i handen)
 Manade blifvit af mäktiga folk, som sökt vår förening.
 Men oss ödet och Gudarnes bud uttryckeligt ålagt
 Söka ert land. Derifrån er Dardanus bördig; dit vill han
-Vändas tillbaka. Med hög och myndig befallning Apollo
+Vända tillbaka. Med hög och myndig befallning Apollo
 Styr oss til Tiberns strand, och Numici heliga källa.
 Ringa föräringers gärd vi biude, vår flyktande lyckas
 Lemningar, hvilka vi ryckt med möda ur Pergami lågor.
@@ -3460,7 +3473,7 @@ Kläderna äro ett verk af Iliska mödrar. — — —
   </subtitle>
   <firstline>Selv ung, du for den yngre var</firstline>
   <source in="bd77" pages="183-188" facsimile-pages="191-196"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3474,8 +3487,8 @@ Har seene Tak ei større Værd
 End rørte Hiertes første Hede?
 Om Glemsels Held min Harpe lød;
 Selv dig den Trøstens Kalk skiænkte,
-Og Honning i den Malurt gjød,
-Du uforbederlig dig tænkte;
+Og Honning i den Malurt giød,
+Du uforsødelig dig tænkte;
 Kun Veldaads Minde trodse den!
 Forgiæves man paa Glemsel skylder;
 Ei var den værd Veldæder eller Ven,
@@ -3575,7 +3588,7 @@ End de en Datter har tilbage,
 Af hvem de haabe blide Dage.
 
   Engang, saa drømte begge to,
-Hun gaaer ved brave Oldings Side;
+Hun gaaer ved brave Odlings Side;
 O let er da vor Ungdoms Qvide,
 Og vis vor Oldes Fryd og Ro;
 Thi vakker er hun, flink og færdig,
@@ -3595,7 +3608,7 @@ Og i dets Fremtid øined’ de kun Smerte.
 Nu med forenet Bøn de daglig Døden kaldte;
 Men ikke end var deres Timer talte.
 
-  Saa tung faldt deres Sørgelod,
+Saa tung faldt deres Sørgelod,
 Saa svunde Livets bedste Dage
 I frydløs Stræben, spildte Klage
 Mod Skiebnens aldrig sløve Braad.
@@ -3627,7 +3640,7 @@ For den, som Sine her saae trøstesløse græde!
 Skal jeg end skue Mines ømme Smerte,
 O der, der overseer jeg Rum og Tid,
 Der Begges Intet jeg at kiende lærte.
-Der giennem Smerten yndes mig at kiende
+Der giennem Smerten undes mig at kiende
 Den Fryd, der forestaaer ved Banens Ende.
 
   O tidt jeg vil til Mine skue ned,
@@ -3666,7 +3679,7 @@ Og iil til dem, som ved min Bortgang sukked’.
     <note editorial="true">Oversættelse af Horats’ <xref type="translation" poem="horats2026102601"/>.</note>
   </notes>
   <source in="bd78" pages="33" facsimile-pages="41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3693,7 +3706,7 @@ Vækker til Glæde, og ei altid spænder
 Truer dig Modgang — gaae den kiækt imøde,
 Ven! og du huske viiseligt at minke
 Seilet, som svulmer ved en alt for heftig
-      iilende Medbør.
+      kulende Medbør.
 </poetry>
 </body>
 </text>
@@ -3707,7 +3720,7 @@ Seilet, som svulmer ved en alt for heftig
     <note editorial="true">Oversættelse af Horats’ <xref type="translation" poem="horats2026010404"/>.</note>
   </notes>
   <source in="bd78" pages="34-35" facsimile-pages="42-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3751,7 +3764,7 @@ Bittreste Malurt; hvor paa Jorden blomstrer
   <indextitle>Harmoni! du tone</indextitle>
   <firstline>Harmoni! du tone</firstline>
   <source in="bd78" pages="61" facsimile-pages="69"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3783,7 +3796,7 @@ Bittreste Malurt; hvor paa Jorden blomstrer
       <note unknown-original-by="schiller"/>
     </notes>
     <source in="bd78" pages="73-96" facsimile-pages="81-104"/>
-    <quality>korrektur1,kilde,side</quality>
+    <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3876,11 +3889,11 @@ Hvo er det? Givet Ordet!
 
 <nonum><center>Alle.</center></nonum>
 Velkommen!
-<nonum><center><wrap><small>(Og det de Øvrige blive i Fondet, og hilse hinanden, kommer Melchtal frem med Stauffacher.)</small></wrap></center></nonum>
+<nonum><center><wrap><small>(I det de Øvrige blive i Dybet, og hilse hinanden, kommer Melchtal frem med Stauffacher.)</small></wrap></center></nonum>
 
 <nonum><center>Melchtal.</center></nonum>
         O Hr. Stauffacher! jeg har
-Seet ham, det kunde ei hielpe mig.
+Seet ham, der kunde ei igien see mig.
 Min Haand jeg har lagt paa hans Øine, og
 Inddrukket brændende Hævnfølelse
 Af Solen, som var udslukt i hans Blik.
@@ -3889,7 +3902,7 @@ Af Solen, som var udslukt i hans Blik.
 Tael ei om Hævn; vi intet skeet vil hævne;
 Men truet Onde vil vi forebygge.
 — Nu siger, hvad i Unterwaldens Land
-Er giort og hvervet før den fælles Sag?
+Er giort og hvervet for den fælles Sag?
 Hvordan Landfolket tænker, hvor I selv
 Undgaaet er Forræderiets Snarer?
 
@@ -3899,29 +3912,29 @@ Paa vidt udbredte øde Isemarker,
 Hvor kun den hæse Lammeglente skriger,
 Jeg kom til Alpegræsgangen, hvor Hyrder
 Fra Uri og fra Engelberg tilraabe
-Hinanden Hilsen, og i Fællig græsse
+Hinanden Hilsen, og i Fællig græsse.
 Min Tørst jeg stillede med Jøklers Melk,
-Som skummende i Riser vælder ned.
+Som skummende i Risler vælder ned.
 I eenlig Sæterhytte tog jeg ind,
 Min egen Vært og Giæst, indtil jeg kom,
 Hvor der boe Folk, der levede i Samfund.
 — Alt var i disse Dale Rygtet hørt
 Om denne nye Udaad, der var skeet.
-Og trindt Skrækbilleder tildrog mit Vanheld
+Og from Ærbødighed tildrog mit Vanheld
 Mig ved hver Port, hvor vandrende jeg banked’.
 Forbittred fandt jeg disse sanddru Siele
 Ved dette voldsom nye Regiment.
-Thi ret som deres Alper uophørligt
+Thi ret som deres Alper uophørlig
 Frembringe samme Blomster, deres Vande
-Eensformig syde, Søer selv og Vinde
-Bestølge uforandret samme Strøg,
+Eensformig flyde, Skyer selv og Vinde
+Befølge uforandret samme Strøg,
 Saa har den gamle Viis her uforandret
 <pb n="77" facs="084.jpg"/>Bestaaet fra Stammefæer til Sønnesøn;
 Ei taale de forvovne Nyheder
 I Livets gammelvante lige Gang.
-— De haarde Hyrder rækkede de mig,
+— De haarde Hænder rækkede de mig,
 Fra Væggene nedtog de rustne Sværde,
-Og udaf Øiet lyste frydefuld
+Og udaf Øiet lynte frydefuld
 Modfølelse, da jeg de Navne nævnte,
 Der ere Biergets Landbo hellige,
 Jert Navn og Walther Fürsts. — Hvad vilde synes
@@ -3944,14 +3957,14 @@ Udøste jeg den hele Smertes Kraft,
 I dybe Bryst jeg som en kostbar Skat
 Forvarte den, og tænkte kun paa Daad.
 Jeg krøb igiennem hver en Biergets Krumning,
-Saa skiult var ingen da, jeg jo udspeidt den,
+Saa skiult var ingen da, jeg jo udfandt den,
 Ja indtil Jøklens iisbedækte Fod
 Jeg vankede og fandt bebo’de Hytter,
 Og overalt, hvorhen min Fod mig bar,
-<pb n="78" facs="085.jpg"/>Fandt jeg det samme Had til Tyrannet,
+<pb n="78" facs="085.jpg"/>Fandt jeg det samme Had til Tyranni,
 Thi lige til den sidste Grændse af
 Oplivet Skabning, hvor den stive Jordbund
-Holdt op at give, øver Fogdens Gridskhed.
+Holdt op at give, røver Fogdens Gridskhed.
 Det brave Folkes Hierter alle jeg
 Opvækkede med Lyden af mit Ord,
 Og Alle vores er med Mund og Hierte.
@@ -3968,7 +3981,7 @@ Med egne Øine vilde jeg dem speide,
 Jeg var i Sarnen, og besaae dens Borg.
 
 <nonum><center>Stauffacher.</center></nonum>
-I voved Eder ind i Tigerens Hule.
+I voved Eder ind i Tigrens Hule.
 
 <nonum><center>Melchtal.</center></nonum>
 Forklædt i Pilgrimsklæder var jeg der,
@@ -4008,13 +4021,13 @@ De elske Landet, har og ærligt Rygte.
 <nonum><center>Stauffacher.</center></nonum>
 Giv mig Jer Haand! Sig prise lykkelig,
 Hvo Ingen er livegen her paa Jorden,
-Men Redelighed hyttes i hver Stand.
+Men Redelighed lykkes i hver Stand.
 
 <nonum><center>Conrad Hunn.</center></nonum>
 Det er Hr. Reding, vores Altlandamman
 
 <nonum><center>Meier.</center></nonum>
-Jeg kiender ham, han er min Vedervart,
+Jeg kiender ham, han er min Vederpart,
 Der strider med mig om en gammel Arvlod.
 Herr Reding! vi er Fiender for Retten;
 Her er vi eenig. <small>(Ryster hans Haand.)</small>
@@ -4027,7 +4040,7 @@ Hør I; de kommer. Hører Uris Horn!
 <nonum><center><wrap><small>(Paa Høire og Venstre seer man Væbnede med Vindlys gaae ned af Klipperne.)</small></wrap></center></nonum>
 
 <nonum><center>Aufdermaur.</center></nonum>
-See, stiger ei selv Herreds fromme Tiener,
+See, stiger ei selv Herrens fromme Tiener,
 Den værdig Sognepræst ned med? Ei skyer
 Han Veiens Møie eller Nattens Gysen,
 En trofast Hyrde for sit Folk at sørge.
@@ -4043,12 +4056,12 @@ Og faderlige Grund os stiæle til
 At samles hemmelig som Mørdere,
 Ved Natten, som ikkun sin sorte Kaabe
 Udlaaner til Forbrydelsen, og til
-Det dagskye Sammenrottelse, og have
+Den dagskye Sammenrottelse, og have
 Vor gode Ret, der dog er klar og reen,
-Som selve Dagen glandsfuld aabne Skiød.
+Som selve Dagens glandsfuld aabne Skiød.
 
 <nonum><center>Melchtal.</center></nonum>
-Hvad da! Hvad spinder Væv i Nattens dunkle Ro,
+Hvad da! Hvad spundet blev i Nattens dunkle Ro,
 For Solens Lys skal komme frit og fro.
 
 <nonum><center>Rösselmann.</center></nonum>
@@ -4057,7 +4070,7 @@ Vi staae ei for en Landalmue her,
 <pb n="81" facs="088.jpg"/>Og vi kan gielde for et samfuldt Folk,
 Lad os da tinge her paa gammel Viis
 I Landet, som i rolig Tid vi pleie.
-Hvad der alvorligt er i vor Forsamling,
+Hvad der ulovligt er i vor Forsamling,
 Undskylde Tidens Nød; dog overalt,
 Hvor Retten pleies, der er Gud tilstæde,
 Og her vi under Herrens Himmel staae.
@@ -4091,7 +4104,7 @@ Om denne Ære stride Schwyz med Uri!
 Vi Unterwaldner træde frit tilbage!
 
 <nonum><center>Melchtal.</center></nonum>
-Tilbage træde vi, som Tiglere,
+Tilbage træde vi, som Tryglere,
 Der æske Hielp af velberige Venner.
 
 <pb n="82" facs="089.jpg"/><nonum><center>Stauffacher.</center></nonum>
@@ -4135,7 +4148,7 @@ At jeg fra Retten ingentid vil vige!
 <pb n="83" facs="090.jpg"/><nonum><center><wrap><small>(Man retter to Sværd op for ham, Kredsen danner sig om ham, Schwyz i Midten, Uri paa Høire, Unterwalden paa Venstre. Han støtter paa sit Slagsværd.)</small></wrap></center></nonum>
 Hvad er det, som de trende Biergets Folk
 Har her ved Søens ugiestmilde Bredde
-Tilsammenført i denne Landets Time?
+Tilsammenført i denne Aanders Time?
 Hvad Indhold være skal af nye Pagt,
 Som her vi under Stiernehimlen stifte?
 
@@ -4146,7 +4159,7 @@ Som vi fornye! Vider det, Eedsvorne!
 Om os end Søen, om os Bierge skille,
 Og sig hvert Folk regierer for sig selv,
 Saa er vi af een Stamme, og eet Blod,
-Og det et samme Hiem, hvorfra vi droge.
+Og det er samme Hiem, hvorfra vi droge.
 
 <nonum><center>Vinkelried.</center></nonum>
 Saa er det sandt, som det i Sange lyder,
@@ -4185,12 +4198,12 @@ For Folkets Tal, da droge de henover
 Til sorte Bierg, ja indtil Weissland hen,
 Hvor bag en evig Iisevold forborgen
 Et andet Folk med andre Tunger taler.
-Ved Trænwald byggede de Flækken Stanz,
-Og Flækken Altdorf udi Reusses Dal.
+Ved Kernwald byggede de Flækken Stanz,
+Og Flækken Altdorf udi Reuses Dal
 Dog stedse de der Herkomst kom ihu.
 Af alle trende Stammer, der har siden
 I Midien af Landet nedsat sig,
-Udsinde Schwyzes Mænd altid hiinanden,
+Udfinde Schwyzes Mænd altid hinanden,
 Og Hiertet, Blodet giver sig tilkiende.
 <nonum><center><wrap><small>(Rækker Haand til Høire og Venstre.)</small></wrap></center></nonum>
 
@@ -4231,9 +4244,9 @@ At skiærme Riget, som beskiermer dem.
 Hvad der er over, det er Trællens Mærke.
 
 <pb n="86" facs="093.jpg"/><nonum><center>Stauffacher.</center></nonum>
-Naar Hærban udgik fulgte vore Fædre
+Naar Hærbann udgik fulgte vore Fædre
 Med Rigets Banner, kiæmpede dets Strid,
-Til Vælskland vexlende de droge med,
+Til Vælskland væbnede de droge med,
 At sætte Romerkronen paa hans Hoved.
 Regierte hiemme gladelig sig selv,
 Alt efter gammel Brug og egne Love.
@@ -4241,7 +4254,7 @@ Men høiest Blodbann var kun Keiserens,
 Og dertil var udnævnt en mægtig Greve,
 Han havde ei sit Sæde her i Landet,
 Naar Blodskyld kom, saa kaldte man ham ind,
-Og under aaben Himmel jævnt og reent
+Og under aaben Himmel jevnt og reent
 Han pleied’ Retten uden Mandefrygt.
 Hvor er her Spor af, at vi ere Trælle?
 Er nogen, som her bedre veed, han tale!
@@ -4252,21 +4265,21 @@ Magtherredom blev aldrig taalt hos os.
 
 <nonum><center>Stauffacher.</center></nonum>
 Selv Keiseren vi nægted’ Lydighed,
-Da han til Klerkenes Bedste Retten bøied’.
+Da han til Klerkens Bedste Retten bøied’.
 Thi da de Folk fra Herrens Huus, Einsiedeln,
 Os giorde Fordring paa den Alp, som vi
 Har græsset paa fra vore Fædres Tid,
 Da fremdrog Abbeden et gammelt Brev,
-Der tilkiended’ ham den Udørk uden Herre,
+Der skiænked’ ham den Udørk uden Herre,
 Thi at vi vare til, man havde dulgt. —
-Da sagde vi: Tilsluget er det Brev,
+Da sagde vi: Tilsneget er det Brev,
 Hvad vort er, ingen Keiser kan bortskiænke.
 Og nægter Riget os vor Ret, vi kunne
 <pb n="87" facs="094.jpg"/>I vore Bierge, og undvære Riget.
 — Saa talte vore Fædre! skulde vi
 Det nye Aags Uværdighed da taale,
 Hvad i sin Vælde ingen Keiser torde
-Os byde, taale det af fremmeds Træl? —
+Os byde, taale det af fremmed Træl? —
 Vi have skabt os selve denne Grund;
 Ved vore Hænders Flid den gamle Skov,
 Der fordum var de vilde Biørnes Bolig,
@@ -4278,7 +4291,7 @@ Der evig graa om denne Udørk hang,
 Har sprængt det haarde Field, har over Afgrund
 Ledsaget Vandreren den sikre Sti.
 Vor er ved tusind Aars Besiddelse
-Hiin Grund — og fremmed Herretræl skal vove
+Hiin Grund — og fremmed Herretræl skal torde
 Her komme, torde smedde Lænker til os,
 Os giøre Skiændsel paa vor egen Jord.
 Er ingen Hielp imod en saadan Trængsel?
@@ -4287,10 +4300,10 @@ Nei, nei! een Grændse har Tyranners Magt,
 Naar ingensteds Fortrængte Ret kan finde,
 Naar Byrden bliver uudholdelig,
 Med trøstigt Mod han griber op i Himlen,
-Evindelige Ret han hente ned,
-Som hænger hist uafhændelig,
+Evindelige Ret han henter ned,
+Som hænger hisset uafhændelig,
 Som selve Stiernerne ubrødelig —
-Naturens gamle Odistand kommer da
+Naturens gamle Oldstand kommer da
 Tilbage, hvor da Mand mod Manden staaer.
 <pb n="88" facs="095.jpg"/>Til sidste Middel, naar ei noget andet
 Vil hielpe meer, er ham Sværdet givet.
@@ -4335,12 +4348,12 @@ Vi Trælle, og var værd at være det!
 <pb n="89" facs="096.jpg"/><nonum><center>Aufdermaur.</center></nonum>
 Den være udstødt fra en Schweizers Ret,
 Der nævner Overgivelse til Østerrig.
-Landamman! jeg begiærer derpaa! det være
+— Landamman! jeg bestaaer derpaa! det være
 Den første Landslov, som vi give her.
 
 <nonum><center>Melchtal.</center></nonum>
 Det skee! hvo nævner Overgivelse
-Til Østrig, være fædreløs, æreløs,
+Til Østrig, være fredløs, æreløs,
 Ham tage ingen Landboe ved sin Ild.
 <nonum><center><wrap><small>(Alle hæve den høire Haand.)</small></wrap></center></nonum>
 Vi ville det! det være Lov!
@@ -4465,7 +4478,7 @@ Før man i de tre Lande løfter Sværd.
 
 <nonum><center>Stauffacher.</center></nonum>
 Hvis derpaa dvæles, bliver Fienden varslet,
-For mange have Deel i denne Landdom.
+For mange have Deel i denne Løndom.
 
 <nonum><center>Meier.</center></nonum>
 Valdstæderne er ei Forræders Hiem.
@@ -4474,7 +4487,7 @@ Valdstæderne er ei Forræders Hiem.
 Selv Nidkierhed den gode kan forraade.
 
 <nonum><center>Walther Fürst.</center></nonum>
-Opsættes det, saa bliver Tvinguen færdig
+Opsættes det, saa bliver Tvingen færdig
 I Altdorf, og sig Fogeden befæster.
 
 <pb n="93" facs="100.jpg"/><nonum><center>Meier.</center></nonum>
@@ -4516,7 +4529,7 @@ Saa bliver Slottet vort med liden Møie.
 <pb n="94" facs="101.jpg"/><nonum><center>Melchtal.</center></nonum>
 Rosberg paatager jeg mig at bestige.
 En Terne der paa Slottet er mig huld,
-Og let jeg daarer hende, mig at træffe
+Og let jeg daarer hende, mig at række
 Til natteligt Besøg den svaie Stige.
 Er jeg først oppe, med jeg trækker Venner.
 
@@ -4530,7 +4543,7 @@ Her er et Meer af tyve imod tolv.
 <nonum><center>Walther Fürst.</center></nonum>
 Naar paa bestemte Dag de Borge falde,
 Saa give vi et Tegn fra Bierg til Bierg.
-Med Neg, da bliver Landeværnet opslaaet
+Med Røg, da bliver Landeværnet opkaldt
 I Hast, i Hovedstaden af hvert Land. Naar da
 Landfogderne see vore Vaabens Alvor,
 Troe mig! de lade gierne Striden fare,
@@ -4560,13 +4573,13 @@ Før Dagens Lys her overrasker os.
 
 <nonum><center>Walther Fürst.</center></nonum>
 Frygt ei! seent viger Natten ud af Dale.
-<nonum><center><wrap><small>(Alle have uvilkaarlig rakt Hattene af, og beskue Morgenrøden med stille Samling.)</small></wrap></center></nonum>
+<nonum><center><wrap><small>(Alle have uvilkaarlig taget Hattene af, og beskue Morgenrøden med stille Samling.)</small></wrap></center></nonum>
 
 <nonum><center>Rösselmann.</center></nonum>
 Ved dette Lys, der først har hilset os
 Af alle Folkeslag, som dybt under os
 Langtvandrende i Stæders Dvalme boe.
-Lad os den nye Pagtes Eed nu sværge.
+Lad os den nye Pagts Eed nu sværge.
 — Eet eenigt Folk af Brødre vil vi være,
 I ingen Nød, og ingen Fare skilles!
 <nonum><center><wrap><small>(Alle, gientage det med oprakte Fingre.)</small></wrap></center></nonum>
@@ -4580,17 +4593,17 @@ Og ikke frygte Menneskenes Magt!
 <nonum><center>Stauffacher.</center></nonum>
 Nu gaae i Stilhed hver sin egen Vei,
 Til sine Venner, sine Medforbundne.
-Hvo Hyrde er, sin Hiord han røgte rolig,
+Hvo Hyrde er, sin Hiord han vintre rolig,
 Og hverve Venner til vor Pagt i Stilhed! —
 <pb n="96" facs="103.jpg"/>— Hvad endnu indtil den Tid taales maa,
 Det taaler! Lad de Tyranners Regning
 Kun voxe til; een Dag paa eengang den
-Almenes og Fordeels Gield betales.
+Almene og særdeles Gield betaler.
 Hver undertvinge den retvise Harm,
 Og for det Hele spare han sin Hævn.
-Thi Ran begaaer den Mand paa Almenevel,
+Thi Ran begaaer den Mand paa Almeenvel,
 Der selv sig hielper i sin egen Sag.
-<nonum><center><wrap><small>(I det de paa tre forskiellige Sider afgaae i stærkeste Rolighed, falder Orchester ind med et pragtfuldt Sving; den samme Scene bliver endnu en Tid aaben, og viser Skuespillet af Solen, der gaaer op over Iisbiergene.)</small></wrap></center></nonum>
+<nonum><center><wrap><small>(I det de paa tre forskiellige Sider afgaae i største Rolighed, falder Orchester ind med et pragtfuldt Sving; den samme Scene bliver endnu en Tid aaben, og viser Skuespillet af Solen, der gaaer op over Iisbiergene.)</small></wrap></center></nonum>
 </poetry>
 </body>
 </text>
@@ -4618,28 +4631,28 @@ Der selv sig hielper i sin egen Sag.
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="151-154" facsimile-pages="159-162"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 <w>Anmærkning.</w>
 
-I det jeg paa ny forelægger Publikum en Prøve af mine oversatte Horatses Oder, skylder jeg min Læser Regnskab for, hvi jeg har ledsaget disse Oder, fremfor de første, med en længere Indledning eller Forerindring. — Iblandt de saare faa Kritiker, som man har fundet det værdt, at meddele mig angaaende dette Foretagende, er det den vigtigste: at man, uagtet Horats læses paa Dansk, dog ikke forstaaer ham, formedelst hans mange Allusioner til den Romerske Mythologi og hans Tids Tildragelser. For tilfulde at forstaae en Digter, maa man kiende den Tid, han har levet i, den Stilling, han har befundet sig i, det Forhold, han har staaet i til de Personer, iblandt, om, og til hvilke han har skrevet; kort sagt: man maa om mueligt stille sig paa hans Standpunkt, for paa samme Maade som han at kunne betragte Tingene om ham. Denne Fordring gielder i Særdeleshed om Horatses Digte; men den er det umuligt at efterkomme for dem, der ikke ere indviede i Digterens Sprog og hans Tids Meninger og Tildragelser; <pb n="152" facs="159.jpg"/>og dog er det paa disse Personer, man, vel ei ganske allene, men dog fornemmeligen bør have Hensyn i sin Oversættelse. Med Øiet heftet paa denne Trang hos Danske Læsere, har jeg skrevet mine Indledninger til hver Ode, hvori jeg med den mig mueligste Korthed har søgt at vise Digterens Stilling, og hans Forhold til dem, til hvilke han skrev. Jeg har saaledes søgt at opnaae, hvad min Ven Guldberg har opnaaet ved sine Indledninger til Tibulls Elegier.
+I det jeg paa ny forelægger Publikum en Prøve af mine oversatte Horatses Oder, skylder jeg min Læser Regnskab for, hvi jeg har ledsaget disse Oder, fremfor de første, med en længere Indledning eller Forerindring. — Iblandt de saare faa Kritiker, som man har fundet det værdt, at meddele mig angaaende dette Foretagende, er det den vigtigste: at man, uagtet Horats læses paa Dansk, dog ikke forstaaer ham, formedelst hans mange Allusioner til den Romerske Mythologi og hans Tids Tildragelser. For tilfulde at forstaae en Digter, maa man kiende den Tid, han har levet i, den Stilling, han har befundet sig i, det Forhold, han har staaet i til de Personer, iblandt, om, og til hvilke han har skrevet; kort sagt: man maa om muligt stille sig paa hans Standpunkt, for paa samme Maade som han at kunne betragte Tingene om ham. Denne Fordring gielder i Særdeleshed om Horatses Digte; men den er det umuligt at efterkomme for dem, der ikke ere indviede i Digterens Sprog og hans Tids Meninger og Tildragelser; <pb n="152" facs="159.jpg"/>og dog er det paa disse Personer, man, vel ei ganske allene, men dog fornemmeligen bør have Hensyn i sin Oversættelse. Med Øiet heftet paa denne Trang hos Danske Læsere, har jeg skrevet mine Indledninger til hver Ode, hvori jeg med den mig muligste Korthed har søgt at vise Digterens Stilling, og hans Forhold til dem, til hvilke han skrev. Jeg har saaledes søgt at opnaae, hvad min Ven Guldberg har opnaaet ved sine Indledninger til Tibulls Elegier.
 
-Allerslev, Novbr. 1804.
+Allesøe, Novbr. 1804.
 <right>Jens Smidth.</right>
 </prose>
 <prose>
-Det er rimeligt, at Mæcenas paa en Reise til Apulien har ladet Horats vide, at han vilde besøge ham paa den Sabinske Gaard; og i denne Anledning har Horats sendt dette Svar, der ved første Øiekast synes saa ubetydeligt, men indeholder den fineste og meest smagfulde Smiger, som sielden findes uden hos Horats og Voltaire. — ”Du faaer, siger Digteren, kun ringe Sabinsk Viin at drikke hos mig; men denne Viin har alligevel en Mærkværdighed: jeg selv har tilspunset den paa et Græskt Kar, (disse Kar vare af Leer, og havde forhen indeholdt af de ædleste Vine; siden tyllede man derpaa af rin<pb n="153" facs="160.jpg"/>gere Sort, som derved forædledes), just paa den Tid, da du paa Theatret blev modtaget med larmende Kierligheds og Agtelses Tegn. (Dette er formodentligen skeet, efterat Mæcenas engang havde overstaaet en haard Sygdom eller nogen anden Fare. cf. II. 17, 22, 26). Denne Folkets Lykønskning havde Mæcenas modtaget paa det Pompeiske Theater, der laae nær ved Vaticaner-Bierget, een af Roms syv Høie, og ved Tiberfloden, der havde sit Udspring i Etrurien, fra hvis gamle Konger Mæcenas nedstammede. Ridder var den kiereste Tiltale, Mæcenas hørte sig nævne med, da han aldrig vilde, uagtet han saa let havde kunnet, modtage de høieste Æresposter. At Horats tilsidst opregner de bedre Vine, hvoraf Mæcenas som riig Mand havde Forraad, for at faae ham til at tage noget af disse med sig, er ikke usandsynligt, efter den fortrolige Tone, der herskede mellem dem.
+Det er rimeligt, at Mæcenas paa en Reise til Apulien har ladet Horats vide, at han vilde besøge ham paa den Sabinske Gaard; og i denne Anledning har Horats sendt dette Svar, der ved første Øiekast synes saa ubetydeligt, men indeholder den fineste og meest smagfulde Smiger, som sielden findes uden hos Horats og Voltaire. — ”Du faaer, siger Digteren, kun ringe Sabinsk Viin at drikke hos mig; men denne Viin har alligevel en Mærkværdighed: jeg selv har tilsponset den paa et Græskt Kar, (disse Kar vare af Leer, og havde forhen indeholdt af de ædleste Vine; siden tyllede man derpaa af rin<pb n="153" facs="160.jpg"/>gere Sort, som derved forædledes), just paa den Tid, da du paa Theatret blev modtaget med larmende Kierligheds og Agtelses Tegn. (Dette er formodentligen skeet, efterat Mæcenas engang havde overstaaet en haard Sygdom eller nogen anden Fare. cf. II. 17, 22, 26). Denne Folkets Lykønskning havde Mæcenas modtaget paa det Pompeiske Theater, der laae nær ved Vaticaner-Bierget, een af Roms syv Høie, og ved Tiberfloden, der havde sit Udspring i Etrurien, fra hvis gamle Konger Mæcenas nedstammede. Ridder var den kiereste Tiltale, Mæcenas hørte sig nævne med, da han aldrig vilde, uagtet han saa let havde kunnet, modtage de høieste Æresposter. At Horats tilsidst opregner de bedre Vine, hvoraf Mæcenas som rig Mand havde Forraad, for at faae ham til at tage noget af disse med sig, er ikke usandsynligt, efter den fortrolige Tone, der herskede mellem dem.
 </prose>
 <poetry>
 Du kun ringe Viin fra Sabium faaer i
 Lave Kruus, men selv jeg paa Græske Kar den
-Har tilspunset giemt, da Theatret Bifald
-      Høit dig tilraabte;
-Ælte Riddermand, saa din Roes, Mæcenas!
+Har tilsponset giemt, da Theatret Bifald
+      Høit dig tilraabde,
+Elskte Riddermand, saa din Roes, Mæcenas!
 Klang for dig fra Bredden omkring din Fædre-
-Strøm, og Echos Svar fra de Vaticanske
+Strøm, og Echos Spøg fra de Vatikanske
       Høie den gientog.
 <pb n="154" facs="161.jpg"/>Du Cæcuber Viin og Calenisk Drues
 Saft kan drikke: mig har Falernisk Ranke,
@@ -4658,11 +4671,11 @@ Formianer-Høienes Frugt mig aldrig
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010403"/>.</note>
   </notes>
   <source in="bd78" pages="154-155" facsimile-pages="162-163"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Qvinctilius, veed man, iblandt andet af Brevet til Pisonerne, v. 438, var en streng og skarpsindig Konstdommer; da han havde staaet i nøie og venskabelig Forbindelse med Horats og Virgil, saa trøster han her denne over hans Død. Efterat Horats ved den inderligste Deeltagelse har (v. 1-12) dannet sig en Vei til den dybt sørgende Virgils Hierte, raader han ham, at holde Maade med en Sorg, som er forgieves, og at taalmodig bære et Tab, som ikke kan erstattes. Ikke den meest fortryllende Klagesang formaaer igien at oplive det tomme Skyggebillede, (V. 13-15), som Mercur engang førte bort til Larvernes Hiem (16;18). Taalmodighed er den eneste Trøst, hvor Skiebnen er uforanderlig (19,20).
+Qvinctilius, veed man, iblandt andet af Brevet til Pisonerne, v. 438, var en streng og skarpsindig Konstdommer; da han havde staaet i nøie og venskabelig Forbindelse med Horats og Virgil, saa trøster han her denne over hans Død. Efterat Horats ved den inderligste Deeltagelse har (v. 1-12) dannet sig en Vei til den dybtsørgende Virgils Hierte, raader han ham, at holde Maade med en Sorg, som er forgieves, og at taalmodig bære et Tab, som ikke kan erstattes. Ikke den meest fortryllende Klagesang formaaer igien at oplive det tomme Skyggebillede, (V. 13-15), som Mercur engang førte bort til Larvernes Hiem (16;18). Taalmodighed er den eneste Trøst, hvor Skiebnen er uforanderlig (19, 20).
 </prose>
 <poetry>
 Hvo kan skamme sig ved Sorg, ubegrændset Sorg
@@ -4671,17 +4684,17 @@ For saa elsket en Mand? Ordne, Melpomene,
       Yndig Stemme til Lyrens Klang!
 Ja Qvinctilius nu fængsles i Dødens Søvn!
 Naar skal Sædelighed, hellige Sandhed og
-Retsfærds Søster, den tro Ærlighed, nogentid
+Retfærds Søster, den tro Ærlighed, nogentid
       Atter finde hans Ligemand?
 Alle Gode til Sorg faldt han for Dødens Slag!
 Fremfor alle, Virgil, dig til den største Sorg!
 Ak, forgieves du from fordrer af Guder ham,
       Ei for stedse betroet dig!
 Om i Ynde dit Qvad Sangerens overgaaer,
-Der for Thraciske Skov lyttende Træer lød:
+Der for Thraciske Skovs lyttende Træer lød:
 Tomme Billed du dog aldrig opliver meer,
       Naar Mercur med sin Tryllestav
-Jog det hen i blandt Skyggers den sorte Flok;
+Jog det heden iblandt Skyggers den sorte Flok;
 Aldrig rørt han ved Bøn ændrer i Skiebnens Bud!
 Sørgeligt! men vor Trøst findes i taaligt Mod,
       Der, hvor Guder forbyde Haab.
@@ -4698,16 +4711,16 @@ Sørgeligt! men vor Trøst findes i taaligt Mod,
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="155-157" facsimile-pages="163-165"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-— Kielling du blev, og dog
-Vil med Skionhed os trylle,
-Kaad endnu ved vor Drik og Spøg:
+  — Kielling du blev, og dog
+Vil med Skiønhed os trylle,
+  Kaad endnu ved vor Drik og Spøg:
 </poetry>
 <prose>
-hedder det IV. 13, 2-4; og dette er en Fordømmelse, som vor Digter her og flere Steder angriber med Sa<pb n="156" facs="163.jpg"/>tirens bitterste Snert. Hiin Tids Ynglinger indfandt sig om Natten ved deres Skionnes Dørre; her klagede de over deres Haardhed; blandede Klager undertiden med Skieldsord, og brød sommetider ind med Magt. (See III. 26,7. cf. Tibul. I.1 Elegie i Guldbergs Overs.) ”For al denne Uleilighed, siger den bittre Digter, har du nu Ro. Du kan sove, din Dør rører sig ikke: du hører ingen Elskers Klage (1-8). Men denne Ro er hende ikke til nogen Glæde; thi hun plages af en anden Uro. Selv søger hun nu — forældet — paa Gaden — udsat for Stormen — og for Vindespots — Lysten men forgieves Elskere (9-16), der foragte hende, og tyer hen til de yngre (17-20).
+hedder det IV. 13, 2-4; og dette er en Forbrydelse, som vor Digter her og flere Steder angriber med Sa<pb n="156" facs="163.jpg"/>tirens bitterste Snert. Hiin Tids Ynglinger indfandt sig om Natten ved deres Skiønnes Dørre; her klagede de over deres Haardhed; blandede Klager undertiden med Skieldsord, og brød sommetider ind med Magt. (See III. 26, 7. cf. Tibul. I. 1 Elegie i Guldbergs Overs.) ”For al denne Uleilighed, siger den bittre Digter, har du nu Ro. Du kan sove, din Dør rører sig ikke: du hører ingen Elskers Klage (1-8). Men denne Ro er hende ikke til nogen Glæde; thi hun plages af en anden Uro. Selv søger hun nu — forældet — paa Gaden — udsat for Stormen — og for Qvindespot — lysten men forgiæves Elskere (9-16), der foragte hende, og tyer hen til de yngre (17-20).
 Jeg troer med vor Baden, at Horats ikke her har sigtet til nogen vis Person, skiøndt det derfor vel er muligt, at han har rammet; men at denne Ode er et Forsøg i Grækeren Archilochs Maneer.
 </prose>
 <poetry>
@@ -4723,12 +4736,12 @@ Om sin Hængsel. Sieldnere alt du hører:
 Skal den stolte Bolers Foragt begræde,
 Mens med Thracisk Vildhed en Storm før Nyet
       Suser omkring dig:
-Af Medsødres slængrende Haan ledsaget,
-Al din Volekonst er forgiæves, mens du
+Af Medsøstres skingrende Haan ledsaget,
+Al din Bolekonst er forgiæves, mens du
 Piint af Vellysts Ild maa forsmaaet sukke,
       Klagende over:
 At de Unge helst til sin Glæde søge
-Friske Vedbøs Blad og den brune Myrte,
+Friske Efevs Blad og den brune Myrte,
 Men det tørre Løv til de kolde Vintrens
       Storme hengive.
 </poetry>
@@ -4744,25 +4757,25 @@ Men det tørre Løv til de kolde Vintrens
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010313"/>.</note>
   </notes>
   <source in="bd78" pages="157-158" facsimile-pages="165-166"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Til hvem og III. 17 er stilet. Han var af en berømt gammel Familie, hvis Roes han end mere forøgede ved sin Lærdom, sine Bedrifter i den Cantabriske Krig, og ved sit Venskab med Horats og slige Mænd. Oden menes skreven Aar 730. Tiridates havde forjaget Phraates fra Parthernes Throne, men var just paa den Tid i stor Angst, da Phraates ved Scythernes Hielp igien vilde fordrive ham: hvilket ogsaa virkeligen gik for sig. (cf. II.2, 17;20. Just. E. II,5. Dio C. III.33.) Som Ven af Muserne, siger Digteren sig fri for al den Sorg og <pb n="158" facs="165.jpg"/>Frygt, som forurolige andre; iblandt hvilke Tiridates anføres som et Exempel, dengang almindeligt bekiendt. Digterens hele Tanke er kun hæftet paa, værdigen at besynge Vennen Lamia.
+Til hvem og III. 17 er stilet. Han var af en berømt gammel Familie, hvis Roes han end mere forøgede ved sin Lærdom, sine Bedrifter i den Cantabriske Krig, og ved sit Venskab med Horats og slige Mænd. Oden menes skreven Aar 730. Tiridates havde forjaget Phraates fra Parthernes Throne, men var just paa den Tid i stor Angst, da Phraates ved Scythernes Hielp igien vilde fordrive ham: hvilket ogsaa virkeligen gik for sig. (cf. II. 2, 17-20. Just. E. 11, 5. Dio C. III, 33.) Som Ven af Muserne, siger Digteren sig fri for al den Sorg og <pb n="158" facs="165.jpg"/>Frygt, som forurolige andre; iblandt hvilke Tiridates anføres som et Exempel, dengang almindeligt bekiendt. Digterens hele Tanke er kun hæftet paa, værdigen at besynge Vennen Lamia.
 </prose>
 <poetry>
 Som Ven af Muser giver jeg Sorg og Frygt
 Til kaade Storm, at bringe dem hastig bort,
-      Til Cretisk Hav. Jeg ganske rolig
+    Til Cretisk Hav. Jeg ganske rolig
       Hører, hvad Konge der frygtet hersker
 I Nordens kolde Hiem, og hvad Tiridat
-Sig ængster ved. O tryllende Pimpleas! —
-      Hvis Fryd er klare Kilder, flet min
+Sig ængster ved. O tryllende Pimpleas!
+    Hvis Fryd er klare Kilder, flet min
       Lamia Krandse! af friske Blomster
-Og flette dem! Foruden din Hielp formaaer
+Du flette dem! Foruden din Hielp formaaer
 Min Lovsang Intet: dig og dit Søster-Chor
-      Det bør at prise ham med nye
-      Sange til Lesbiske Lyres Strænge.
+    Det bør at prise ham med nye
+      Sange til Lesbiske Lyres Strenge.
 </poetry>
 </body>
 </text>
@@ -4777,36 +4790,36 @@ Min Lovsang Intet: dig og dit Søster-Chor
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="158-161" facsimile-pages="166-169"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Vi faae her Beskrivelsen af et Giesebud. Giesterne ere i Skiænderi, der er ifærd med at udarte til Haandgribeligheder; man søger at stille dem tilfreds, men forgieves; og Horats tager til Ords: Han bebreider dem deres Klammeri ved Vinen som en Udaad, der blot kunde ventes iblandt Thracer, et drikfærdigt og vildt Folk (V.1;2). Sligt fortørner ogsaa <pb n="159" facs="166.jpg"/>Bacchus, der slet ingen Ven var af umaadelig Drik og dens ofte blodige Følger. (3;8. cf. I.18). Horats vil ved et Indfald bringe Tvisten af deres Tanker. ”Skal jeg, hedder det, tage Deel i Drikkelaget, saa lad hver nævne sin Donna: den Opuntiske Megillas Broder begynde!” Megilla fra Opus i Lokrien har enten ved sin Skiønhed eller ved Talent i nogen Konst, som Musik, Dands, Sang, o. desi., saaledes udmærket sig, at Navnet af hendes Broder var Skielnetegn nok. Da hun, som Grækerinde, ventelig var frigiven, saa har hendes Broder ogsaa maaskee blot for hendes Skyld faaet Adgang til Selskabet: maaskee tient det til Gienstand for alle Slags Vittigheder og Spøg. Hvis jeg turde, vilde jeg med Ramler antage: at Broder staaer istedet for Elsker: Megilla har da været bortreist, og Broderen naturligviis været betænkt paa, snart at faae sig en ny Søster igien; det er dennes Navn, han skal nævne. (9;12). Ynglingen tier undseelig, men Horats afslaaer i saa Fald at tage mindste Deel i Lystigheden (13); han opmuntrer ham (14;16), og lover ham Taushed (17;18). Nu gaaer Ynglingen til Bekiendelse, og Horats udbryder i en spøgefuld Medynk over ham; Elskerinden, der maaskee var gierrig eller drikfældig, sammenlignes med det bekiendte Siciliske Svælg Charybdis (18;20), og ingen Trold, ja ingen Gud kan befri den arme Forhexede fra denne <pb n="160" facs="167.jpg"/>Chimæra (21;24). Ved denne Vending er Selskabet kommet til at lee; Tvisten er bleven glemt: og det vilde Horats opnaae. Chimæra var, efter Sagnet, et Uhyre i Lycien, af vidunderlig Skikkelse, af hvis Gab udgik Ild, der fortærede Alt omkring det. Ridende paa Pegasus, som Minerva havde laant ham, overvandt og dræbte Bellerophon dette Uhyre, som af flere Digtere er blevet brugt som et Billede paa en farlig Skiøge.
+Vi faae her Beskrivelsen af et Giestebud. Giesterne ere i Skiænderi, der er ifærd med at udarte til Haandgribeligheder; man søger at stille dem tilfreds, men forgiæves; og Horats tager til Ords: Han bebreider dem deres Klammeri ved Vinen som en Udaad, der blot kunde ventes iblandt Thracer, et drikfærdigt og vildt Folk (V. 1-2). Sligt fortørner ogsaa <pb n="159" facs="166.jpg"/>Bacchus, der slet ingen Ven var af umaadelig Drik og dens ofte blodige Følger. (3-8. cf. I. 18). Horats vil ved et Indfald bringe Tvisten af deres Tanker. ”Skal jeg, hedder det, tage Deel i Drikkelaget, saa lad hver nævne sin Donna: den Opuntiske Megillas Broder begynde!” Megilla fra Opus i Lakrien har enten ved sin Skiønhed eller ved Talent i nogen Konst, som Musik, Dands, Sang, o. desl., saaledes udmærket sig, at Navnet af hendes Broder var Skielnetegn nok. Da hun, som Grækerinde, ventelig var frigiven, saa har hendes Broder ogsaa maaskee blot for hendes Skyld faaet Adgang til Selskabet: maaskee tient det til Gienstand for alle Slags Vittigheder og Spøg. Hvis jeg turde, vilde jeg med Ramler antage: at Broder staaer istedet for Elsker: Megilla har da været bortreist, og Broderen naturligviis været betænkt paa, snart at faae sig en ny Søster igien; det er dennes Navn, han skal nævne. (9-12). Ynglingen tier undseelig, men Horats afslaaer i saa Fald at tage mindste Deel i Lystigheden (13); han opmuntrer ham (14-16), og lover ham Taushed (17, 18). Nu gaaer Ynglingen til Bekiendelse, og Horats udbryder i en spøgefuld Medynk over ham; Elskerinden, der maaskee var gierrig eller drikfældig, sammenlignes med det bekiendte Siciliske Svælg Charybdis (18-20), og ingen Trold, ja ingen Gud kan befri den arme Forhexede fra denne <pb n="160" facs="167.jpg"/>Chimæra (21-24). Ved denne Vending er Selskabet kommet til at lee; Tvisten er bleven glemt: og det vilde Horats opnaae. Chimæra var, efter Sagnet, et Uhyre i Lycien, af vidunderlig Skikkelse, af hvis Gab udgik Ild, der fortærede Alt omkring det. Ridende paa Pegasus, som Minerva havde laant ham, overvandt og dræbte Bellerophon dette Uhyre, som af flere Digtere er blevet brugt som et Billede paa en farlig Skiøge.
 </prose>
 <poetry>
 At slaaes med Bæger, viet til Glædens Brug,
 Er Thracisk Udaad: fierner fra Eder slig
-      Barbarisk Skik, og skaaner Evans’s
+    Barbarisk Skik, og skaaner Evans
       Hellige Blyhed for blodig Trætte!
-Hvor stygt en Misklang giver ei Mediske Sværd
+Hvor styg en Misklang giver ei Medisk Sværd
 Blandt Festens Viin og Lamper! O standser dog
-      De ryggesløse Skrig! I Venner!
+    De ryggesløse Skrig! I Venner!
       Bliver i Stilhed enhver paa Stædet!
-I vil’, at jeg af hede Falernerviin
+I vill’, at jeg af hede Falernerviin
 Min Deel skal tage? — Lad da Opuntiske
-      Megillas Broder sige os, hvad
-      Elskov ham syder, for hvem han sukker! —
+    Megillas Broder sige os, hvad
+      Elskov ham fryder, for hvem han sukker! —
 — Du nøler taus? — Dog ellers jeg tømmer ei
 Et Bæger. Hvilken Skiønhed end tryller dig,
-      Du vist nok ved din Flamme bør ei
+    Du vist nok ved din Flamme bør ei
       Rødmes, og stedse en ædel Gienstand
 Din Attraa hylder. — Rolig du Alting kan
 Betroe til mine Øren. — — O, arme Knøs!
-<pb n="161" facs="168.jpg"/>      I hvilket dybt Charybdis sank du,
+<pb n="161" facs="168.jpg"/>    I hvilket dybt Charybdis sank du,
       Værdig som Yngling en bedre Flamme!
 Hvad Hær, hvad Trold formaaer dig at løse ved
 Thessalske Konster? Mægter det nogen Gud?
-      Ja neppe Pegasus kan frelse
+    Ja neppe Pegasus kan frelse
       Dig af den stærke Chimæras Snarer.
 </poetry>
 </body>
@@ -4816,24 +4829,24 @@ Thessalske Konster? Mægter det nogen Gud?
 <head>
   <suptitle>30te Ode.</suptitle>
   <title>Til Venus</title>
-  <firstline>Du, o Venus, Gnidos’s og Paphos’s Dronning!</firstline>
+  <firstline>Du, o Venus, Gnido’s og Papho’s Dronning!</firstline>
   <notes>
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010303"/>.</note>
   </notes>
   <source in="bd78" pages="161-161" facsimile-pages="169-169"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Det Slags Digte, hvortil denne lille Ode henregnes, kaldtes af Grækerne [ulæseligt]. Sandsynligviis har Glycere opsat en ny Venusstøtte i sit Huus, og ved denne Leilighed har Vennen Horats skrevet dette lille Digt, der maaskee og kun er en Efterligning af Græken.
+Det Slags Digte, hvortil denne lille Ode henregnes, kaldtes af Grækerne Manesange. Sandsynligviis har Glycere opsat en ny Venusstøtte i sit Huus, og ved denne Leilighed har Vennen Horats skrevet dette lille Digt, der maaskee og kun er en Efterligning af Græken.
 </prose>
 <poetry>
-Du, o Venus, Gnidos’s og Paphos’s Dronning!
+Du, o Venus, Gnido’s og Papho’s Dronning!
 Elskte Cypren glem, og hensvæv til skiønne
-Bolig, hvor Glycere med flittig Offers
+Bolig, hvor Glycere med liflig Offers
       Damp dig indbyder.
-Dig den vilde Dreng og med løste Belter
-Gratierne følge og snare Nympher!
+Dig den vilde Dreng og med løse Belter
+Gratierne følge og snare Nympher:
 Samt Mercur og Hebe, ved dig allene
       Prydet med Ynde.
 </poetry>
@@ -4849,32 +4862,32 @@ Samt Mercur og Hebe, ved dig allene
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="162-163" facsimile-pages="170-171"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-August indviede Aar 726 et Tempel paa det Palatinske Bierg til Apollo. (cf. I.8.) Enhver havde i den Anledning sine særdeles Ønsker at henvende til Guden. Hvad bør Digteren derimod ønske sig? (1;3). Intet af al den Pragt, Romerne i den Tid især higede efter: ei — Sardiniens frugtbare Landgodser — Calabriens fede Qvæghiorder — Indiske Skatte — de rige Marker om Floden Liris — Campaniske Viinbierge — Overflod, erhvervet ved Handel paa Syrien og Afrika (4;14). Tilsidst fremsætter Horats, i den gamle Hymnes Tone, sit eget Ønske, værdigt en Digter, værdigt at bønhøres af Apollo.
+August indviede Aar 726 et Tempel paa det Palatinske Bierg til Apollo. (cf. I. 8.) Enhver havde i den Anledning sine særdeles Ønsker at henvende til Guden. Hvad bør Digteren derimod ønske sig? (1-3). Intet af al den Pragt, Romerne i den Tid især higede efter: ei — Sardiniens frugtbare Landgodser — Calabriens fede Qvæghiorder — Indiske Skatte — de rige Marker om Floden Liris — Campaniske Viinbierge — Overflod, erhvervet ved Handel paa Syrien og Afrika (4-14). Tilsidst fremsætter Horats, i den gamle Hymnes Tone, sit eget Ønske, værdigt en Digter, værdigt at bønhøres af Apollo.
 </prose>
 <poetry>
 Hvad Ønske sender Barden til helliget
 Apollo? Hvilken Bøn, naar den nye Viin
-      Af Bægeret han udgyder? Ei om
+    Af Bægeret han udgyder? Ei om
       Fede Sardiniens fede Grøde,
 Og skiønne Qvæg fra varme Kalabrien;
-Om Guldet ei, og Indiske Elfenbein,
-      Og Jorden, som det stille Vand af
-      Liris, den rolige Bæk, beskyller.
+Om Guldet ei, og Indiske Elfenbeen,
+    Og Jorden, som det stille Vand af
+      Liris, den rolige Bæk, befugter.
 Hvem Lykken føier, maa med Kalenisk Kniv
 Beskiære Ranken! Lad i den gyldne Skaal
-<pb n="163" facs="170.jpg"/>      En heldig Kiøbmand stolt fremsætte
+<pb n="163" facs="170.jpg"/>    En heldig Kiøbmand stolt fremsætte
       Vine; fortiente ved Syrisk Handel,
 Da han af Guder yndet hvert Aar uskadt
 Tre, fire Gange vestlige Ocean
-      Besøger. Mig, ernære lette
+    Besøger. Mig, ernære lette
       Malver, Endivier, samt Oliven.
 Latonas Søn, tillad, at jeg sund og med
 Usvækket Aand maa nyde, hvad Skiebnen gav;
-      Min Alderdom, jeg beder, svinde
+    Min Alderdom, jeg beder, svinde
       Hædret og altid af Muser yndet.
 </poetry>
 </body>
@@ -4889,11 +4902,11 @@ Usvækket Aand maa nyde, hvad Skiebnen gav;
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="163-164" facsimile-pages="171-172"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Nogle have troet, at Horats sang denne Ode, da det af Mæcenas eller af selve Augustus var paalagt ham, at forfatte en Sang til de Latinske eller Apollinariske Høitideligheder: andre, dengang man opfordrede ham, til offentligen at bekiendtgiøre sine poetiske Værker: nogle ansee Oden som et Præludium til Sæcularsangen: andre igien som en Undskyldning, da man forlangte, at han skulde besynge Cæsars Bedrifter, og han, efter sin Sædvane, foregiver, at hans Lyre kun er stemt for Libers og Dianes Priis. — ”I alle disse Giætninger, siger Mitscherlich, finder man mere af Fortolkernes, end af Digterens Aand.” — Denne lille Sang er et hædigt <pb n="164" facs="171.jpg"/>Foster af en glad Sindsstemning, hvori Horats tænkte paa, at han var Romernes første Lyriker. Grækeren Alcæus fremstiller han som sin Lærer og sit Mønster (5;12), og Slutningen er atter i den gamle Hymnes simple, men høitidelige Tone.
+Nogle have troet, at Horats sang denne Ode, da det af Mæcenas eller af selve Augustus var paalagt ham, at forfatte en Sang til de Latinske eller Apollinariske Høitideligheder: andre, dengang man opfordrede ham, til offentligen at bekiendtgiøre sine poetiske Værker: nogle ansee Oden som et Præludium til Sæcularsangen: andre igien som en Undskyldning, da man forlangte, at han skulde besynge Cæsars Bedrifter, og han, efter sin Sædvane, foregiver, at hans Lyre kun er stemt for Libers og Dianes Priis. — ”I alle disse Giætninger, siger Mitscherlich, finder man mere af Fortolkernes, end af Digterens Aand.” — Denne lille Sang er et heldigt <pb n="164" facs="171.jpg"/>Foster af en glad Sindsstemning, hvori Horats tænkte paa, at han var Romernes første Lyriker. Grækeren Alcaeus fremstiller han som sin Lærer og sit Mønster (5-12), og Slutningen er atter i den gamle Hymnes simple, men høitidelige Tone.
 </prose>
 <poetry>
 Jeg opfordres. Hvis ved din Hielp i Skyggens
@@ -4902,13 +4915,13 @@ Og for flere Aar, da begynd latinske
       Sang, du o Lyra!
 Stemt den første Gang af hiin Lesbos Borger,
 Der i Krigen kiæk dog imellem Vaaben
-Og hver Gang han vandt sit forstødte Skib paa
+Og hver Gang han bandt sit forstødte Skib paa
       Brusende Havbred,
 Musers Chor og Liber besang, samt Venus
 Med den Knøs, af hvem hun ledsages stedse;
-Og, ved sorte Haar og de sorte Øine
-      Yndige Laïs.
-Phæb’s Smykke, Cithar, hvis Klang behager
+Og ved sorte Haar og de sorte Øine
+      Yndige Lais.
+Phaebo’s Smykke, Cithar, hvis Klang behager
 Selv almægtige Zevs ved hans Bord, du Sorgens
 Milde Trøster, gunstig mig hør, saa tidt min
       Bøn dig anraaber.
@@ -4925,11 +4938,11 @@ Milde Trøster, gunstig mig hør, saa tidt min
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="164-166" facsimile-pages="172-174"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Under August’s Herredømme var der stedse en venskabelig Forbindelse mellem de største Mænd og de <pb n="165" facs="172.jpg"/>ypperste Digtere. Naar Horats taler om Misundere og Bagtalere, saa fandtes disse ikke blandt Mænd som Virgil, Varius, Platius, Tibul o. d.; men iblandt den Sværm, der havde megen Lyst, men desmindre Evne, til at opnaae disses Roes og Agtelse hos Magthaverne og enhver dannet Romer. Horats regnede alle Nævnte blandt sine bedste og fortroligste Venner. I Brevene I.4 har han efterladt os et Beviis paa sin inderligste Høiagtelse for Elegiedigteren Tibul, til hvem ogsaa denne Ode er; uagtet nogle vilde benægte det, paa Grund af 3die og 4de Vers; thi da Tibul var kun omtrent 31 Aar, da han døde, saa kunde det ikke med Rimelighed siges, at en Yngre blev ham foretrukket; denne Paastands Ugrund er saa tydelig, at man maa forundre sig over, at den nogensinde er paastaaet. Andre har angivet den Grund: at der i Tibuls Elegier ikke findes noget om eller til en Glycere: men deels har vi ikke Alt, hvad Tibul har skrevet, og det, vi har, synes undertiden kun at være Fragmenter: deels er det og mueligt, at Digteren Horats har kaldet den Skiønne Glycere, som Digteren Tibul kaldte Delia, Nemesis eller Neæra. Odens Indhold skildrer Kierligheds-Gudindens grusomme Spøg og Luner.
+Under August’s Herredømme var der stedse en venskabelig Forbindelse mellem de største Mænd og de <pb n="165" facs="172.jpg"/>ypperste Digtere. Naar Horats taler om Misundere og Bagtalere, saa fandtes disse ikke blandt Mænd som Virgil, Varius, Platius, Tibul o. d.; men iblandt den Sværm, der havde megen Lyst, men desmindre Evne, til at opnaae disses Roes og Agtelse hos Magthaverne og enhver dannet Romer. Horats regnede alle Nævnte blandt sine bedste og fortroligste Venner. I Brevene I. 4. har han efterladt os et Beviis paa sin inderligste Høiagtelse for Elegiedigteren Tibul, til hvem ogsaa denne Ode er; uagtet nogle vilde benægte det, paa Grund af 3die og 4de Vers; thi da Tibul var kun omtrent 31 Aar, da han døde, saa kunde det ikke med Rimelighed siges, at en Yngre blev ham foretrukket; denne Paastands Ugrund er saa tydelig, at man maa forundre sig over, at den nogensinde er paastaaet. Andre har angivet den Grund: at der i Tibuls Elegier ikke findes noget om eller til en Glycere: men deels har vi ikke Alt, hvad Tibul har skrevet, og det, vi har, synes undertiden kun at være Fragmenter: deels er det og muligt, at Digteren Horats har kaldet den Skiønne Glycere, som Digteren Tibul kaldte Delia, Nemesis eller Neæra. Odens Indhold skildrer Kierligheds-Gudindens grusomme Spøg og Luner.
 </prose>
 <poetry>
 Ei, Tibullus, for slemt ængste Glycere dig
@@ -4962,29 +4975,29 @@ Den Frigivne, hvis Sind bruser som vrede Hav
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026102702"/>.</note>
   </notes>
   <source in="bd78" pages="166-168" facsimile-pages="174-176"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Det havde tordnet ved skyfri Himmel: dette er Anledningen til denne Ode. Dette Phænomen blev af Romerne anseet for et umiddelbart Varsel fra Guderne, der forudsagde undertiden Held, men som oftest stort Uheld. (Virg. Georg. I.487. AEn. IX.630). De Naturkyndige af Epicurs Skole nægtede ganske Muligheden af dette Phænomen. (Lucr. VI.245.358), og Horats henhørte jo til denne Skole; man har derfor paastaaet, at denne Ode var Ironi, <pb n="167" facs="174.jpg"/>stilet mod Stoikerne. Men denne Mening finder intet Medhold i Odens høie Sving; og jo mindre Horats’s Mening lod ham vente slig en Tildragelse, desto større Indtryk maatte den frembringe hos ham. Han har, sige derfor andre, her høitideligt afsagt Epicurs Tro, og er gaaet over til Stoikernes: kort, han er nu omvendt; men saa maatte dette være det sidste Stykke, han havde skrevet, thi i hans øvrige Værker findes aldeles intet Spor af denne Omvendelse. Horats hørte egentligen til ingen Skole eller Sekt, men anvendte hvad Godt, der fandtes hos enhver, naar hans joviske Luner fordrede eller tillode det; undertiden har han benyttet den almindelige Overtro i en Anledning eller Hensigt, som er os ubekiendt.
+Det havde tordnet ved skyfri Himmel: dette er Anledningen til denne Ode. Dette Phænomen blev af Romerne anseet for et umiddelbart Varsel fra Guderne, der forudsagde undertiden Held, men som oftest stort Uheld. (Virg. Georg. I. 487. AEn. IX. 630). De Naturkyndige af Epicurs Skole nægtede ganske Muligheden af dette Phænomen. (Lucr. VI. 245. 358), og Horats henhørte jo til denne Skole; man har derfor paastaaet, at denne Ode var Ironi, <pb n="167" facs="174.jpg"/>stilet mod Stoikerne. Men denne Mening finder intet Medhold i Odens høie Sving; og jo mindre Horats’s Mening lod ham vente slig en Tildragelse, desto større Indtryk maatte den frembringe hos ham. Han har, sige derfor andre, her høitideligt afsagt Epicurs Tro, og er gaaet over til Stoikernes: kort, han er nu omvendt; men saa maatte dette være det sidste Stykke, han havde skrevet, thi i hans øvrige Værker findes aldeeles intet Spor af denne Omvendelse. Horats hørte egentligen til ingen Skole eller Sekt, men anvendte hvad Godt, der fandtes hos enhver, naar hans jordiske Emner fordrede eller tillod det; udentvivl har han benyttet den almindelige Overtro i en Anledning eller Hensigt, som er os ubekiendt.
 </prose>
 <poetry>
 Jeg sielden viste Guder min Ærefrygt,
 Imens forført ved viselig Daarlighed
-      Jeg løbte vild’, nødsaget nu jeg
+    Jeg ledtes vild; nødsaget nu jeg
       Vender mit Skib og igien befarer
 Forladte Veie. Zevs, der fra mørke Sky
 Nedsender ellers blinkende Lyn, har nys
-      Igiennem klare Himmel ført de
+    Igiennem klare Himmel ført de
       Dundrende Heste og Torden-Vognen,
-Saa døde Jord, hemmelige Strømmes Løb,
+Saa døde Jord, henilende Strømmes Løb,
 Saa Styx og Tænarus, den Usynliges
-      Forhadte Hiem, og fierne Atlas
+    Forhadte Hiem, og fierne Atlas
       Rystedes. Stærk han omskifter Høihed
 <pb n="168" facs="175.jpg"/>Til Ringhed; Vælder styrtes af Gud og frem
 Det Skiulte drages: snare Fortuna hist
-      Bortrevne Diadem paa fremmed
-      Hoved i larmende Flugt hensætter.
+    Bortrevne Diadem paa fremmed
+      Hoved i larmende Flugt hensætter,
 </poetry>
 </body>
 </text>
@@ -4998,54 +5011,54 @@ Det Skiulte drages: snare Fortuna hist
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="168-171" facsimile-pages="176-179"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Dersom jeg vilde anføre de forskiellige Meninger om denne hele Ode og om enkelte Steder af den, saa vilde denne Indledning gaae langt over sin tilladelige Størrelse; og vilde jeg end ydermere tilføie de Grunde, hvormed hver enkelt Fortolker har søgt at forsvare sin særdeles Mening, saa vilde det udgiøre en kiøn lille Bog paa lidt over et Alphabet. Jeg indskrænker mig til, at fremstille Odens og dens Deles Betydning, saaledes som den forekommer mig rimeligst. Jeg anseer ikke Grunde, der kunne fremføres mod den af mig fremsatte Betydning, som forkastelige, især ved V.13,14,17;20; men jeg har antaget, hvad der syntes mig bedst, til at forene Alt i et overskueligt Heelt.
-Aar 727 rustede August sig til et Tog mod Britannerne, og gav Statholderen i Ægypten Befaling, at falde ind i det lykkelige Arabien. Oden er en Bøn til Fortuna om Held paa disse Tog; denne Gudinde havde i Staden Antium et meget skiønt <pb n="169" facs="176.jpg"/>Tempel, hvor hun især dyrkedes. (V.1). Hendes Magt skildres ved den Virkning, som Tanken derom frembringer paa Menneskenes Hierter (2;16); dernæst med Billeder, som ere skikkede til at giøre Indtryk paa Romernes haarde Sind. (17;28). Hende frygte endog de østerlandske Despoter, at hun i sin Vrede skulde omstyrte den uindskrænkede Statsforfatning, (betegnet ved det i alle Sprog og til alle Tider giængse Billede af en opreist Støtte), ved at bringe Folket i Oprør. (1;16). I Fortunas Følge er Nødvendigheden, den ubøielige Skiebne, hvis symboliske Attributer (cf. III.24,5;7), tagne af de Ting, hvormed man i sin Tid søgte at give Bygningerne Varighed og Styrke, skulde betegne dens Uforanderlighed (17;20); hende ledsage Haabet og Troskaben, om hun endog omskifter sit glimrende Klædebon (20;24); naar derimod da Boleren, Pøbelen og Bordvenner forlade den Mægtige, hun er flygtet fra. (25;28). Da Digteren, efter de gamle Hymners Maade, har skildret Gudindens Magt, begynder han sin Bøn: Bevar Cæsar, der selv vil drage imod de fierne Britanner (29,30), og bevar de unge Romere, som ruste sig mod vore Fiender i Østen (30;32). Ak, hvilke blodige Grusomheder have vi ikke begaaet i Borgerkrigene; Gudernes Helligdomme have vi dumdristige fornærmet (33;38); men giv du det Sværd, <pb n="170" facs="177.jpg"/>som Borger har brugt mod Borger, ny Styrke mod Araber og Scyther. (38;40, cf. I.2,21;24).
+Dersom jeg vilde anføre de forskiellige Meninger om denne hele Ode og om enkelte Steder af den, saa vilde denne Indledning gaae langt over sin tilladelige Størrelse; og vilde jeg end ydermere tilføie de Grunde, hvormed hver enkelt Fortolker har søgt at forsvare sin særdeles Mening, saa vilde det udgiøre en kiøn lille Bog paa lidt over et Alphabet. Jeg indskrænker mig til, at fremstille Odens og dens Deles Betydning, saaledes som den forekommer mig rimeligst. Jeg anseer ikke Grunde, der kunne fremføres mod den af mig fremsatte Betydning, som forkastelige, især ved V. 13, 14, 17-20; men jeg har antaget, hvad der syntes mig bedst, til at forene Alt i et overskueligt Heelt.
+Aar 727 rustede August sig til et Tog mod Britannerne, og gav Statholderen i Ægypten Befaling, at falde ind i det lykkelige Arabien. Oden er en Bøn til Fortuna om Held paa disse Tog; denne Gudinde havde i Staden Antium et meget skiønt <pb n="169" facs="176.jpg"/>Tempel, hvor hun især dyrkedes. (V. 1). Hendes Magt skildres ved den Virkning, som Tanken derom frembringer paa Menneskenes Hierter (2-16); dernæst med Billeder, som ere skikkede til at giøre Indtryk paa Romernes haarde Sind. (17-28). Hende frygte endog de østerlandske Despoter, at hun i sin Vrede skulde omstyrte den indførte Statsforfatning, (betegnet ved det i alle Sprog og til alle Tider giængse Billede af en opreist Støtte), ved at bringe Folket i Oprør. (1-16). I Fortunas Følge er Nødvendigheden, den ubøielige Skiebne, hvis symboliske Attributer (cf. III. 24, 5-7), tagne af de Ting, hvormed man i sin Tid søgte at give Bygningerne Varighed og Styrke, skulde betegne dens Uforanderlighed (17-20); hende ledsage Haabet og Troskaben, om hun endog omskifter sit glimrende Klædebon (20-24); naar derimod da Bolersken, Pøbelen og Bordvenner forlade den Mægtige, hun er flygtet fra. (25-28). Da Digteren, efter de gamle Hymners Maade, har skildret Gudindens Magt, begynder han sin Bøn: Bevar Cæsar, der selv vil drage imod de fierne Britanner (29, 30), og bevar de unge Romere, som ruste sig mod vore Fiender i Østen (30-32). Ak, hvilke blodige Grusomheder have vi ikke begaaet i Borgerkrigene; Gudernes Helligdomme have vi dumdristige fornærmet (33-38); men giv du det Sværd, <pb n="170" facs="177.jpg"/>som Borger har brugt mod Borger, ny Styrke mod Araber og Scyther. (38-40, cf. I. 2, 21-24).
 </prose>
 <poetry>
 Gudinde, hist i yndige Antium,
 Hvis Magt formaaer at hæve fra laveste Trin
-      En Dødelig, og Seirens stolte
+    En Dødelig, og Seirens stolte
       Tog at omskifte til Dødens Jammer:
 Dig fattig Landmand stedse med ængstlig Bøn
 Anraaber; dig, der styrer det vilde Hav,
-      Enhver, som paa Bithynisk Snekke
+    Enhver, som paa Bithynisk Snekke
       Dristig Carpathiske Vover frister.
 Dig haarde Dacer, Scythiske Horder dig,
 Og Byer, Folk, og vældige Latium,
-      Barbariske Kongers Mødre, samt de
-      Purpurklædte Tyranner frygte:
+    Barbariske Kongers Mødre, samt de
+      Purpurbeklædte Tyranner frygte:
 At du den reiste Støtte med voldsom Fod
-Skal fælde ned, naar Folket i stimlet Hob
-      Med Vaabenskrig hver sindig Borger
+Skal kaste ned, naar Folket i stimlet Hob
+    Med Vaabenskrig hver sindig Borger
       Kalder til Vaaben, og styrter Riget.
 Foran dig gaaer den grumme Nødvendighed
 Og bærer stedse Nagler og Kiler i
-      Sin Kobberhaand; tillige sees det
+    Sin Kobberhaand; tillige sees det
       Flydende Bly og de strænge Kroge.
 Dig hædrer Haabet, samt i sin hvide Dragt
 Den sieldne Troskab; dig de ledsage tro’
-      Endskiøndt du med forandret Klædning
-      Fiendtlig fra Stores Paladser styrter;
+    Endskiøndt du med forandret Klædning
+      Fiendtlig fra Stores Paladser flygter;
 <pb n="171" facs="178.jpg"/>Men bort sig drager Bolersken, trods sin Eed,
 Og troløs Pøbel; tømtes den sidste Viin
-      Tilbunds, adspredte Venner flye og
+    Tilbunds, adspredte Venner flye og
       Lumske unddrage sig Uhelds Byrde. —
 Bevar paa Toget Cæsar mod Britters Folk,
 Paa fiernest Verdens Kant, og den nye Hær
-      Af unge Mænd, hvis Sværd er Skræk for
+    Af unge Mænd, hvis Sværd er Skræk for
       Østlige Kyster og røde Storhav.
 Ak skamfuld seer jeg Stammer og egen Slægts
 Misgierning! Hvad har vor den forvovne Tid
-      Undseet sig for, og hvad har Frækhed
+    Undseet sig for, og hvad har Frækhed
       Skaanet? Hvorfra har de Unges Hænder
 Af Frygt for Guder holdt sig? ei skaanet blev
 Selv Helligdommen. — O at du vilde paa
-      Ny Ambolt smede om det sløve
-      Sværdet mod Araber og Massageter!
+    Ny Ambolt smede om det sløve
+      Sværd mod Araber og Massageter!
 </poetry>
 </body>
 </text>
@@ -5059,33 +5072,33 @@ Selv Helligdommen. — O at du vilde paa
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026092709"/>.</note>
   </notes>
   <source in="bd78" pages="171-172" facsimile-pages="179-180"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Digterens Ven har været bortreist: enten er han i Triumviratets Tider bleven landsflygt, har flygtet, og nu ved Lamias Mægling hos August faaet Lov til, uhindret og tryg at komme tilbage: eller han har været i August’s Følge, da denne bekrigede Kantabrerne, og efter fuldendt Tog nu kom hiem igien: det sidste antages af de fleste. Denne sin Vens Tilbage<pb n="172" facs="179.jpg"/>komst høitideligholder Digteren ved et lystigt Giestebud, hvor der paa Romersk Viis først giøres Libationer til Guderne, dernæst dandses, drikkes og kysses. (Lignende Skildringer findes II.7. III.14. Catull. IX. Juven. XII.)
+Digterens Ven har været bortreist: enten er han i Triumviratets Tider bleven bandlyst, har flygtet, og nu ved Lamias Mægling hos August faaet Lov til, uhindret og tryg at komme tilbage: eller han har været i August’s Følge, da denne bekrigede Kantabrerne, og efter fuldendt Tog nu kom hiem igien: det sidste antages af de fleste. Denne sin Vens Tilbage<pb n="172" facs="179.jpg"/>komst høitideligholder Digteren ved et lystigt Giestebud, hvor der paa Romersk Viis først giøres Libationer til Guderne, dernæst dandses, drikkes og kysses. (Lignende Skildringer findes II. 7. III. 14. Catull. IX. Juven. XII.)
 </prose>
 <poetry>
 Fro med Røgelse, Fløiters Klang
-      Og med Blod af en Kalv bør os til Numidas
+  Og med Blod af en Kalv bør os til Numidas
 Guder ofre tilbørlig Tak:
-      Fra Hesperiske Lands fierneste Kyst han frelst
+  Fra Hesperiske Lands fierneste Kyst han frelst
 Nu i elskede Venners Kreds
-      Kys uddeler; men flest kiereste Lamia
+  Kys uddeler; men flest kiereste Lamia
 Dog modtager, ved Tanken om:
-      Fælleds Lære opdrog begge, og mandlig Dragt
+  Fælleds Lærer opdrog begge, og mandlig Dragt
 De modtoge paa samme Dag.
-      Ei det Kretiske Tegn fælle saa kiøn en Dag!
+  Ei det Kretiske Tegn feile saa skiøn en Dag!
 Ei der spares paa Vinens Maal!
-      Ei forundes vor Fod Hvile fra Salisk Dands,
+  Ei forundes vor Fod Hvile fra Salisk Dands,
 Og ei tørstige Damalis
-      Ved en Thracisk Pocal trodse vor Bassus selv!
+  Ved en Thracisk Pocal trodse vor Bassus selv!
 Bordet krandses med Roser, med
-      Frisk Vedbende og kort blomstrende Lilier!
-Hen paa Damalis hæfter sig
-      Alles tindrende Blik; dog som det frodige
+  Frisk Vedbende og kort blomstrende Lilier!
+Hen paa Damalis fæster sig
+  Alles tindrende Blik; dog som det frodige
 Efeu Damalis snoer sig fast
-      Om hans Hals og fra ny’ Elsker ei rives bort.
+  Om hans Hals og fra ny’ Elsker ei rives bort.
 </poetry>
 </body>
 </text>
@@ -5099,46 +5112,46 @@ Efeu Damalis snoer sig fast
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="173-176" facsimile-pages="181-184"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Roms frygtelige Borgerkrig er endt. Den ængstelige Frygt, hvoraf hver Italieners Hierte plagedes, at Landslysninger, Mord og Ran, der fornyedes ved ethvert nyt Parties Seier, atter skulde fornyes, er nu forbi. I Slaget ved Actium, hvor, efter Properts (IV.6,19): ”Verdens Hære mødtes,” har Octavian seiret; Antonius og Cleopatra, med deres hele Magt, bleve tilintetgiorte; de Tabende proklameres, som Skik er, for Statens Fiender, over hvis Fordærv man skal glæde sig. Digteren havde virkelig Anledning til at glæde sig; deels var hans Ven Mæcenas paa den Seirendes Parti: deels kunde man, uden at træde Sandheden for nær, ønske Rom og enhver Stat til Lykke med, at den i en fordærvet Tid udmærket fordærvede Antonius og den løse Cleopatra ikke bleve dens Styrere.
-For at forstærke Indtrykket, forestiller Horats Slaget selv, de Flygtendes Forfølgelse, Alexandriens Beleiring og Indtagelse, samt Cleopatras Død, i en uafbrudt Følge, uagtet dertil medgik omtrent eet Aar (72¾). De nærmere Omstændigheder ved disse Tildragelser kunne her kun nævnes, for saavidt de berøres i Oden. Cleopatra var omgiven af slette Raadgivere, blandt hvilke Gildingen Mardion og <pb n="174" facs="181.jpg"/>Pyntersken Iras udmærkede sig; oplivet af Antonius’s Løfter, beruset af sin Lykke og disse Nedriges Hykleri, brugte hun meget ofte den Eed: ”Saasandt som jeg skal befale paa Capitolet!” Disse Mønestres Feighed, og vist nok ogsaa Falskhed, maa man tilskrive det: at hun, eftersom Faren nærmede sig, betoges af bange og overtroiske Annelser, hvortil sigtes (V.14) med Udtrykket ”virkelig” d. e. mere betegnende ”Skræk”; deels at hun strax i Slagets Begyndelse flygtede bort, troløs imod sin Elsker og Hæder, med 60 Skibe, hvorved der opstod en Forvirring, som meget lettede Seieren for Octavian. Efter Slaget havde Dronningen isinde at lade sine Skibe bringe over Jordtungen ved Suez, giennem det røde Hav at seile bort til Indien, og saaledes redde sine Rigdomme og sin Frihed. Men hun opgav igien dette Forsæt, som der siges, fordi de første Skibe, der bragtes over Landet, bleve brændte af Araberne. Den Kiækhed, hun nu viiste, da alt Haab var tabt, forsoner os igien med hendes Karakteer. Aldrig hørte man hendes Klage, aldrig saae man hende glemme sin Stands Værdighed. Med Nød fik Octavianus Augustus’s Udsendinge vriste hende det Sværd af Haanden, hvormed hun vilde aflive sig selv; men, uagtet den nøieste Bevogtning, fandt hun dog Leilighed, i en Figenkurv at lade sig tilbringe en Slange, hvis dræbende Bid hun efter Sagnet anbragte paa <pb n="175" facs="182.jpg"/>sin Arm; og saaledes skilte August ved den Hæder, at hun levende skulde forherlige hans Triumftog. De Romerske Liburner, d. e. Krigsskibe, bragte derfor til Rom, istædet for hende selv, hendes Støtte med Armen omvunden af en Slange.
+Roms frygtelige Borgerkrig er endt. Den ængstelige Frygt, hvoraf hver Italieners Hierte plagedes, at Landlysninger, Mord og Ran, der forfleredes ved ethvert nyt Parties Seier, atter skulde fornyes, er nu forbi. I Slaget ved Actium, hvor, efter Properts (IV. 6, 19): ”Verdens Hære mødtes,” har Octavian seiret; Antonius og Cleopatra, med deres hele Magt, bleve tilintetgiorte; de Tabende proclameres, som Skik er, for Statens Fiender, over hvis Fordærv man skal glæde sig. Digteren havde virkelig Anledning til at glæde sig; deels var hans Ven Mæcenas paa den Seirendes Parti: deels kunde man, uden at træde Sandheden for nær, ønske Rom og enhver Stat til Lykke med, at den i en fordærvet Tid udmærket fordærvede Antonius og den ødsle Cleopatra ikke bleve dens Styrere.
+For at forstærke Indtrykket, forestiller Horats Slaget selv, de Flygtendes Forfølgelse, Alexandriens Beleiring og Indtagelse, samt Cleopatras Død, i en uafbrudt Følge, uagtet dertil medgik omtrent eet Aar (72¾). De nærmere Omstændigheder ved disse Tildragelser kunne her kun nævnes, for saavidt de berøres i Oden. Cleopatra var omgiven af slette Raadgivere, blandt hvilke Gildingen Mardion og <pb n="174" facs="181.jpg"/>Pyntersken Iras udmærkede sig; oplivet af Antonius’s Løfter, beruset af sin Lykke og disse Nedriges Hykleri, brugte hun meget ofte den Eed: ”Saasandt som jeg skal befale paa Capitolet!” Disse Menneskers Feighed, og vist nok ogsaa Falskhed, maa man tilskrive det: at hun, eftersom Faren nærmede sig, betoges af bange og overtroiske Ahnelser, hvortil sigtes (V.14) med Udtrykket ”virkelig” d. e. mere velgrundet ”Skræk”; deels at hun strax i Slagets Begyndelse flygtede bort, troløs imod sin Elsker og Hæder, med 60 Skibe, hvorved der opstod en Forvirring, som meget lettede Seieren for Octavian. Efter Slaget havde Dronningen isinde at lade sine Skibe bringe over Jordtungen ved Suez, giennem det røde Hav at seile bort til Indien, og saaledes redde sine Rigdomme og sin Frihed. Men hun opgav igien dette Forsæt, som der siges, fordi de første Skibe, der bragtes over Landet, bleve brændte af Araberne. Den Kiækhed, hun nu viste, da alt Haab var tabt, forsoner os igien med hendes Karakter. Aldrig hørte man hendes Klage, aldrig saae man hende glemme sin Stands Værdighed. Med Nød fik Octavianus Augustus’s Udsendinge vriste hende det Sværd af Haanden, hvormed hun vilde aflive sig selv; men, uagtet den nøieste Bevogtning, fandt hun dog Leilighed, i en Figenkurv at lade sig tilbringe en Slange, hvis dræbende Bid hun efter Sagnet anbragte paa <pb n="175" facs="182.jpg"/>sin Arm; og saaledes skilte August ved den Hæder, at hun levende skulde forherlige hans Triumftog. De Romerske Liburner, d. e. Krigsskibe, bragte derfor til Rom, istædet for hende selv, hendes Støtte med Armen omvunden af en Slange.
 Antonius nævnes ligesaalidt i denne Ode, som her ved August’s Ægyptiske Triumf saaes det allerringeste, der kunde hentydes paa ham eller nogen Romer. August havde aldrig erklæret ham, men Cleopatra Krig, og det var ikke Skik, at triumfere over Romere. Desuden kunde og burde Horats ikke nævne ham i slig Anledning; thi Antonius efterlod sig en Enke, Octavia, August’s Søster, samt en Søn ved Fulvia, som Seierherren overøste med Belønninger.
 </prose>
 <poetry>
 Nu bør vi drikke, nu ved vor glade Dands
 Bør Jorden dundre! Venner, det nu er Tid
-      Med Saliersk Pragt at smykke
+    Med Saliarisk Pragt at smykke
       Gudernes Borde til festligt Maaltid!
 Det før var Synd, at hente Cæcuberen
 Fra Fædres Kielder, medens hiin Dronnings Sind
-      Vort Capitol en brad Omstyrtning,
-      Riget en dræbende Død beredte;
+    Vort Capitol en brad Omstyrtning,
+      Riget et dræbende Stød beredte;
 Thi blandt en Flok vanærede Mænd, belagt
 Med skiændig Svaghed, Alt i forvovent Haab
-      Hun saae, beruset af sin Lykkes
+    Hun saae, beruset af sin Lykkes
       Venlige Smiil. Men med Nød fra Ilden
 <pb n="176" facs="183.jpg"/>Eet Skib blev frelst; — da mindskedes vilde Mod,
 Og Cæsar slog med virkelig Skræk det Sind,
-      Som Mareotisk Viin beruste:
+    Som Mareotisk Viin beruste:
       Da fra Italien jaget, hende
 Hans Skib forfulgte, ilende — liig en Høg
-De feige Duer, liig paa Haimonias
-      Sneeklædte Mark den snelle Jæger
+De feige Duer, liig paa Hæmonias
+    Sneklædte Mark den snelle Jæger
       Haren — for Lænker at snoe omkring det
 Forhadte Udyr, der i en villig Død
 Nu søgte Hæder, ikke paa Qvinde-Viis
-      For Sværdet skiælv, ei ilte bort med
+    For Sværdet skialv, ei ilte bort med
       Flygtende Flaade til skiulte Kyster:
 Men modig saae hun sørgende Kongestad
 Med roligt Blik, og dristig hun tog imod
-      De vrede Slangers Bid, for Blodets
+    De vrede Slangers Bid, for Blodets
       Aarer med sorte Forgift at blande.
 I valgte Død hun viiste det dierve Mod.
 Berøvet Thronen grimme Liburner ei
-      Forundte hun den Roes, at ædel
+    Forundte hun den Roes, at ædel
       Qvinde de førte til stolt Triumftog.
 </poetry>
 </body>
@@ -5148,19 +5161,19 @@ Berøvet Thronen grimme Liburner ei
 <head>
   <suptitle>38te Ode.</suptitle>
   <title>Til en ung Slave, der er Opvarter</title>
-  <firstline>Persiske Bram, min Dreng, med Foragt jeg skuer</firstline>
+  <firstline>Persisk Bram, min Dreng, med Foragt jeg skuer</firstline>
   <notes>
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="176-177" facsimile-pages="184-185"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-”Vi kunne, siger Ramler, forestille os, at Horats har faaet denne Dreng af en riig Ven; og da Drengen var vant til, hos denne at foranstalte Alt paa det prægtigste, saa siger Digteren ham fri for <pb n="177" facs="184.jpg"/>denne travle Omsorg. Men for at vise Vennen, hvor høit han agter hans Gave, skal Drengen smykke sig med samme Krands, som Horats selv.” Maaskee er det kun en kort Skildring af en frugal Efteraarsfest paa Landet; ofte seer man andetsteds, at Horats er Tarvelighedens Talsmand. (cf. I.31,15;20. II.15 og16. III.2.)
+”Vi kunne, siger Ramler, forestille os, at Horats har faaet denne Dreng af en riig Ven; og da Drengen var vant til, hos denne at foranstalte Alt paa det prægtigste, saa siger Digteren ham fri for <pb n="177" facs="184.jpg"/>denne travle Omsorg. Men for at vise Vennen, hvor høit han agter hans Gave, skal Drengen smykke sig med samme Krands, som Horats selv.” Maaskee er det kun en kort Skildring af en frugal Efteraarsfest paa Landet; ofte seer man andetsteds, at Horats er Tarvelighedens Talsmand. (cf. I. 31, 15-20. II. 15 og 16. III. 2.)
 </prose>
 <poetry>
-Persiske Bram, min Dreng, med Foragt jeg skuer;
+Persisk Bram, min Dreng, med Foragt jeg skuer;
 Kostbar Sløife mig i min Krands mishager.
 Spar din travle Gang, for at see, hvor sildig
       Rose der blomstrer.
@@ -5192,53 +5205,53 @@ Myrten, og mig, mens jeg drikker under
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="225-228" facsimile-pages="233-236"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-I Aaret 713 var Pollio Consul. Næste Aar blev det første Triumvirat dannet af Jul. Cæsar, Cor. Pompeius og M. Crassus. Da Octavianus, Antonius og Lepidus dannede det andet, tiente han som Hærfører under Antonius, og spillede en for Republikaneren værdig Rolle, i det han mæglede et Forliig mellem dem og Octavian; da han siden saae, at Octavians Magt ikke kunde dæmpes, og der intet Godt kunde ventes af Cleopatras Boler til Republikens Gienfødelse, trak han sig i Stilhed tilbage, og indviede sig til Videnskaberne. Han kunde altsaa som Øienvidne beskrive Borgerkrigen, der begyndte Aar 714, da Metellus var Consul, fremsætte alle de Feil, Hovedpersonerne havde begaaet, Lykkens Omskiftelser og de udøvede Grusomheder. (V. 1:5). Han har virkeligen fuldendt et saadant Værk i 17 Bøger, der <pb n="226" facs="233.jpg"/>er tabt for os, men omtales med megen Roes af de Næsttidige. Der hørte megen Forsigtighed til at iværksætte sligt, uden at støde an mod Sandheden eller fornærme Magthaverne, (skiøndt August ikke saa meget brød sig om, hvad man sagde om det, han havde giort, som han søgte at vinde Hierterne ved det, han nu giorde), og da desuden Partiaanden og de indbyrdes tilføiede Fornærmelser endnu ulmede i mangen en Romers Sind. (6:8). Pollio havde desuden giort sig bekiendt som Tragedieskriver, var i stor Anseelse som Taler og Medlem af Senatet (9:14), havde Aar 715 holdt et Triumftog efter Seieren over Parthinerne i Dalmatien. (15. 16.) Digteren skildrer de store Forventninger, han giør sig om en Historie fra Pollios Haand (17:22), og vover at omtale Cato med Roes (23. 24.); hvilket han uden Frygt kunde for en Mand, der i sin Historie skal have kaldet Brutus og Cassius de sidste Romere, (s. Tacit. Aarb. VI. 34.) Her som flere Steder giver Horats sin Sorg tilkiende over det meget Blod, som er udøst i Borgerkrigen (25:36). Disse Ulykker tilskrives Junos Vrede, da hun stedse forestilles som Afrikas, og altsaa det ødelagte Carthagos, den dræbte Jugurthas Skytsgudinde. (25:28). — Men pludselig besinder Horats sig, at disse Æmner, værdige Simonides fra Cea og hans alvorlige Sange, ikke <pb n="227" facs="234.jpg"/>passe sig for hans Muse, der er indviet til Venus eller Diones kiælne Spøg. (37:40.)
+I Aaret 713 var Pollio Consul. Næste Aar blev det første Triumvirat dannet af Jul. Cæsar, Cor. Pompeius og M. Crassus. Da Octavianus, Antonius og Lepidus dannede det andet, tiente han som Hærfører under Antonius, og spillede en for Republikaneren værdig Rolle, i det han mæglede et Forliig mellem dem og Octavian; da han siden saae, at Octavians Magt ikke kunde dæmpes, og der intet Godt kunde ventes af Cleopatras Boler til Republikens Gienfødelse, trak han sig i Stilhed tilbage, og indviede sig til Videnskaberne. Han kunde altsaa som Øienvidne beskrive Borgerkrigen, der begyndte Aar 714, da Metellus var Consul, fremsætte alle de Feil, Hovedpersonerne havde begaaet, Lykkens Omskiftelser og de udøvede Grusomheder. (V. 1-5). Han har virkeligen fuldendt et saadant Værk i 17 Bøger, der <pb n="226" facs="233.jpg"/>er tabt for os, men omtales med megen Roes af de Næsttidige. Der hørte megen Forsigtighed til at iværksætte sligt. uden at støde an mod Sandheden eller fornærme Magthaverne, (skiøndt August ikke saa meget brød sig om, hvad man sagde om det, han havde giort, som han søgte at vinde Hierterne ved det, han nu giorde), og da desuden Partiaanden og de indbyrdes tilføiede Fornærmelser endnu ulmede i mangen en Romers Sind. (6-8). Pollio havde desuden giort sig bekiendt som Tragedieskriver, var i stor Anseelse som Taler og Medlem af Senatet (9-14), havde Aar 715 holdt et Triumftog efter Seieren over Parthinerne i Dalmatien. (15. 16.) Digteren skildrer de store Forventninger, han giør sig om en Historie fra Pollios Haand (17-22), og vover at omtale Cato med Roes (23. 24.), hvilket han uden Frygt kunde for en Mand, der i sin Historie skal have kaldet Brutus og Cassius de sidste Romere, (s. Tacit. Aarb. VI. 34.) Her som flere Steder giver Horats sin Sorg tilkiende over det meget Blod, som er udøst i Borgerkrigen (25-36). Disse Ulykker tilskrives Junos Vrede, da hun stedse forestilles som Afrikas, og altsaa det ødelagte Carthagos, den dræbte Jugurthas Skytsgudinde. (25-28). — Men pludselig besinder Horats sig, at disse Æmner, værdige Simonides fra Cea og hans alvorlige Sange, ikke <pb n="227" facs="234.jpg"/>passe sig for hans Muse, der er indviet til Venus eller Diones kiælne Spøg. (37-40.)
 </prose>
 <poetry>
 Hiin Borgerkrig, begyndt i Metellus’ Aar,
 Dens Aarsag, hver dens Feil og Omskiftelser,
     Fortunas Leeg, de store Heltes
-    Farlige Forbund og Vaaben, over
+      Farlige Forbund og Vaaben, over
 Hvis Od endnu man seer uforsonet Blod:
 Et Værk, hvorved du vover et farligt Spil,
     Behandler du, og træder frem paa
-    Ild, der sig skiuler i svigfuld Aske.
+      Ild, der sig skiuler i svigfuld Aske.
 En føie Tid din tragiske Muses Qvad
 Theatret svigte! Har du i Orden bragt
     Vor Stats Aarbøger, strax igien du
-    Vandre Cecropisk Cothurnes Bane,
-Du trygge Værn for ængstet beskyldt Klient,
+      Vandre Cecropisk Cothurnes Bane,
+Du trygge Værn for ængstet beskyldt Klient;
 Og tvivlsomt Raads Beskytter, o Pollio!
     Du, hvem med evig Roes din Laurbær-
-    Krands i Dalmatisk Triumf har kronet.
+      Krands i Dalmatisk Triumf har kronet.
 Alt nu vort Øre skrækket bedøves af
 Stridshornets Klang; alt skingre Trompeterne;
     Og alt ved deres Vaabenglands de sky
-    Heste og Rytternes Blik forfærdes.
+      Heste og Rytternes Blik forfærdes.
 Jeg hører alt Krigshærenes første Mænd,
 Og seer dem skiult’ i hædrende Skye af Støv,
     Seer hele Jorden underkuet,
-    Catos den trodsige Aand undtagen.
+      Catos den trodsige Aand undtagen.
 Ved Junos Vink, ved hver en Olympens Magt,
 <pb n="228" facs="235.jpg"/>Der Afrer huld, men svag, et uheldigt Land
     Forlod, nu Seierherrens Afkom
-    Styrter, opofret Jugurthas Skygge.
+      Styrter, opofret Jugurthas Skygge.
 Hvad Mark er ikke giødet med Romerblod,
 Og lydt ved Grave vidner om blodig Færd
     Vor Skiændsel, samt Hesperisk Riges
-    Bragende Fald, der blev hørt blandt Meder?
+      Bragende Fald, der blev hørt blandt Meder?
 Hvad Havbugt eller Flod er der ubekiendt
 Med Krigens Rædsler? Hvad for en Strøm er ei
     Med Romerskt Mandefald blodfarvet?
-    Hvad for en Kyst har vort Liig ei dækket? —
+      Hvad for en Kyst har vort Liig ei dækket? —
 Men du, min Muse! kaad ei forlad din Spøg,
 Og atter syng os Ceiske Klagesang:
     Men lad os i Diones Grotte
-    Lyren til lettere Plecter stemme.
+      Lyren til lettere Plecter stemme.
 </poetry>
 </body>
 </text>
@@ -5252,7 +5265,7 @@ Og atter syng os Ceiske Klagesang:
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010402"/>.</note>
   </notes>
   <source in="bd78" pages="228-229" facsimile-pages="236-237"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5262,27 +5275,27 @@ Spørgsmaalene, hvo denne Septimius har været? I hvilken Anledning, og naar den
 Fro du vil, Septim! mig til Gades følge,
 Til Cantabrers Folk, som vort Aag ei taaler,
 Og til Maurisk Kyst, i hvis Hvirvler Voven
-    Fraadende bruser.
+      Fraadende bruser.
 O gid Tiburs Egn, hiin Argivers Nybyg,
 Mig som Olding maa til et Fristed vorde!
 Der jeg, træt af Faren til Lands og Vands, af
-    Krigen mig hvile!
+      Krigen mig hvile!
 Nægter Parcers Vrede mig sligt, da tyer jeg
 Til Galesus hen, ved hvis Strømme trives
 Uldrig Faarehiord, hvor Spartansk Phalanthus
-    Egnen har styret.
+      Egnen har styret.
 Fremfor hvert et Land mig tilsmiler venlig
 Denne Plet, hvor Honningens Duft gienkalder
 Os Hymettus, samt hvis Oliven kappes
-    Selv med Venafrums:
+      Selv med Venafrums:
 Hvor langvarig Vaar og formildet Vinter
 Zevs tildeler os, og det skiønne Aulon,
 Rigt paa Viin, Falerniske Bierg dets Druer
-    Ikke misunder.
+      Ikke misunder.
 Disse Høies tryllende Held indbyde
 Dig med mig: o der da den hede Aske
 Af din Vens og Sangerens Liig med Savnets
-    Taarer du væde.
+      Taarer du væde.
 </poetry>
 </body>
 </text>
@@ -5296,7 +5309,7 @@ Af din Vens og Sangerens Liig med Savnets
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="230-231" facsimile-pages="238-239"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5306,31 +5319,31 @@ Efter Slaget ved Philippi i Aar 713, kom Horats tilbage til Rom; men Pompejus bl
 O du, som tidt Livsfarer i Vaabenbrag
 Tro under Brutus’ Fahne har deelt med mig,
     Hvo gav os fredsæl dig til Romas
-    Guder og Fædrenehiem tilbage,
+      Guder og Fædrenehiem tilbage,
 Pompejus, første blandt mine Venners Tal!
 Hos hvem jeg tidt forkortede lange Dag
     Med Viin, bekrandset om min Tindings
-    Lokker, der glindsed’ af Syrisk Salve.
+      Lokker, der glindsed’ af Syrisk Salve.
 Med dig jeg ved Philippi den snare Flugt
 Fornam, hvor jeg uheldig mit Skiold forlod,
     Da Modet brast, og frygtet Kriger
-    Styrted’ mod Jorden med Blod bestænket.
+      Styrted’ mod Jorden med Blod bestænket.
 <pb n="231" facs="238.jpg"/>Men mig i Angsten snare Mercurius
 Igiennem Fienden førte paa taaget Sky.
     Dig førte Bølgen atter bort ad
-    Brusende Strøm til Krigens Farer.
+      Brusende Strøm til Krigens Farer.
 Med festligt Maaltid Løvtet betal til Zevs,
 Og hviil igien dig under mit Laurbærtræ
     Af lange Krig udmattet: skaan ei
-    Heller de Fade, der dig bestemtes!
+      Heller de Fade, der dig bestemtes!
 De blanke Skaaler fyld os med Massiker,
 Der dræber Sorgen: Salver udgyde man
     Af store Kummer!: Hvo vil hastig
-    Sørge for Krandse af Myrter eller
+      Sørge for Krandse af Myrter eller
 Det friske Efev? Hvo skal, af Venus valgt,
 Vor Fest bestyre? Jeg som Edoner vil
     Beruset støie: fro jeg raser,
-    Nu jeg har faaet min Ven tilbage.
+      Nu jeg har faaet min Ven tilbage.
 </poetry>
 </body>
 </text>
@@ -5344,7 +5357,7 @@ Vor Fest bestyre? Jeg som Edoner vil
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010305"/>.</note>
   </notes>
   <source in="bd78" pages="231-232" facsimile-pages="239-240"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5354,27 +5367,27 @@ Om Odens Indhold behøves der intet at siges: hvo der behøver den forklaret, vi
 Dersom nogentid, o Barine, Straffen
 For din Meeneed kiendelig traf dig; dersom
 <pb n="232" facs="239.jpg"/>Du ved sortnet Tand eller Negl blev engang
-    Skiæmmet, jeg vilde
+      Skiæmmet, jeg vilde
 Troe dig! men saasnart ved dit Hoved troløs
 Du dit Løvte svoer, os din Skiønhed tryller
 Med forhøiet Glands, og med Længsels Suk hver
-    Yngling dig skuer.
+      Yngling dig skuer.
 Du din Moders Støv i dets Ro med Held kan
 Byde Haan, og Himmelens Kreds med Nattens
 Tause Tegn, og Guders, hvis Kraft ei Dødens
-    Kulde kan svække.
+      Kulde kan svække.
 Venus selv det smilende seer, med Smilen
 Lette Nymfers Chor, og den vilde Amor,
 Mens paa blodig Steen han bestandig sliber
-    Glødende Pile.
+      Glødende Pile.
 Dig fremdeles Ynglingers Hær opvoxer;
-Nye Slaver vore, og ei de første
+Nye Slaver voxe, og ei de første
 Troløs Piges Huus, har de tidt end truet,
-    Frie forlade.
+      Frie forlade.
 Dig en Moder seer, for sin Søn bekymret,
 Saa den gridske Olding, og dig med Bæven
 Frygter unge Brud, at din Yndes Troldom
-    Manden skal hilde.
+      Manden skal hilde.
 </poetry>
 </body>
 </text>
@@ -5388,7 +5401,7 @@ Frygter unge Brud, at din Yndes Troldom
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="232-234" facsimile-pages="240-242"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5398,33 +5411,33 @@ Denne Valgius Rufus var en berømt Episk Digter, og af den ubekiendte Forfatter 
     fremfor enhver sig nærmer den store Homerus.
 </poetry>
 <prose>
-Tiden har intet levnet os af hans Værker, hvoriblandt ogsaa var Elegier. Valgius er nedsænket i dyb Sorg over Tabet af sin Myndling Mystes, og Horats siger ham, at denne Sorg omsider dog bør omskiftes (1:12). Der fremsættes Exempler paa andre, der have liidt samme eller større Tab, og dog giort Ende paa Sorgen (13:17); han bør endog glemme den i Statens Glæde over Augusts Seire. (17:24.) August var i Aaret 734 i Asien, og vandt rigtig nok ingen Seire, men Partherne sendte ham de fra Crassus erobrede Fahner tilbage; han indsatte Tigranes til Konge i Armenien, hvorigiennem Biergstrækningen Niphates gaaer; Gelonerne, et Sarmatisk Folk, og Inder og Saxer sendte Gesandtere, for at bede om hans Venskab; Mederne eller Scytherne lovede, ikke mere at streife over Eufrates og forurolige de Romerske Provindser. Disse Ting fik August udrettet ved Ærefrygten for sit Navn; og en Digter kunde derfor tilregne ham det som Seiervindinger, uden just at fortiene Navn af Hykler: et Skieldsord, man de fleste Tider har ved slig Leilighed været alt for ødsel med.
+Tiden har intet levnet os af hans Værker, hvoriblandt ogsaa var Elegier. Valgius er nedsænket i dyb Sorg over Tabet af sin Myndling Mystes, og Horats siger ham, at denne Sorg omsider dog bør omskiftes (1-12). Der fremsættes Exempler paa andre, der have liidt samme eller større Tab, og dog giort Ende paa Sorgen (13-17); han bør endog glemme den i Statens Glæde over Augusts Seire. (17-24.) August var i Aaret 734 i Asien, og vandt rigtig nok ingen Seire, men Partherne sendte ham de fra Crassus erobrede Fahner tilbage; han indsatte Tigranes til Konge i Armenien, hvorigiennem Biergstrækningen Niphates gaaer; Gelonerne, et Sarmatisk Folk, og Inder og Saxer sendte Gesandtere, for at bede om hans Venskab; Mederne eller Scytherne lovede, ikke mere at streife over Eufrates og forurolige de Romerske Provindser. Disse Ting fik August udrettet ved Ærefrygten for sit Navn; og en Digter kunde derfor tilregne ham det som Seiervindinger, uden just at fortiene Navn af Hykler: et Skieldsord, man de fleste Tider har ved slig Leilighed været alt for ødsel med.
 </prose>
 <poetry>
 <pb n="234" facs="241.jpg"/>Ei altid skyller Regnen fra Bygen ned
 Paa skaldet Ager; Caspiske Bølger ei
     For stedse bruse, rørt’ af vrede
-    Storme: Armeniske Kyster staae ei,
+      Storme: Armeniske Kyster staae ei,
 Min Valgius, indhylled’ i haarde Iis
 Det hele Aar; ei rystes af nordlig Storm
     Garganer-Biergets Eger, eller
-    Bøgen sit raslende Løv berøves.
+      Bøgen sit raslende Løv berøves.
 Med Klagens Toner stedse du kalder paa
 Den tabte Mystes; stigende Vesper seer
     Dit vemodsfulde Savn, og seer det,
-    Naar den for ilende Sol maa flygte.
+      Naar den for ilende Sol maa flygte.
 Ei saa begræd hiin Olding, hvis Alder steg
 Tre Slægters Aar, elskværdig Antilochus,
     Sin hele Tid; Forældre, samt de
-    Phrygiske Søstre med Sorg ei stedse
+      Phrygiske Søstre med Sorg ei stedse
 Har mindet unge Troilos. Sæt et Maal
 Tilsidst for feige Klager, og heller lad
     Vor Sang om Cæsars nye Seiers
-    Tegn og det kolde Niphates tone,
+      Tegn og det kolde Niphates tone,
 Om Meders Flod blandt kuede Folkeslag
 Henlagt, hvis Bølger mindske sit stolte Fald,
     Og om Gelonen, som i snævre
-    Grændser indskrænket sin Ganger tumler.
+      Grændser indskrænket sin Ganger tumler.
 </poetry>
 </body>
 </text>
@@ -5438,7 +5451,7 @@ Henlagt, hvis Bølger mindske sit stolte Fald,
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026102601"/>.</note>
   </notes>
   <source in="bd78" pages="235-236" facsimile-pages="243-244"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5448,27 +5461,27 @@ Denne Ode er et Beviis paa, at Horatses Venner undertiden trængte til de Forskr
 <pb n="236" facs="243.jpg"/>Bedst, Licin! du lever, ifald ei stedse
 Du paa Dybet vover dig ud, og ikke
 Feig, af Stormen skrækket, for nær dig holder
-    Farlige Kyster.
+      Farlige Kyster.
 Gyldne Maadehold til sin troe Dyrker
 Giver sikker Ro for den usle Hyttes
 Trange Dør og nøisomme Ro for misundt
-    Glimrende Hofpragt.
+      Glimrende Hofpragt.
 Med en større Kraft paa den stolte Gran gaaer
 Stormen frem; i haardere Fald nedstyrtes
 Høie Taarn; og Biergenes Top af Lynet
-    Knittrende træffes.
+      Knittrende træffes.
 En veldannet Aand i sin Modgang haaber,
 Og i Medgang frygter ustadig Lykkes
 Vexling: Fader Zevs den ublide Vinter
-    Fører tilbage,
+      Fører tilbage,
 Han den jager bort. Er det ondt nu, Haabet
 Lover bedre Tid: med sin Lyre Phœbus
 Vækker tause Muse til Sang; ei stedse
-    Spænder han Buen.
+      Spænder han Buen.
 I hver farlig Stilling med Mod og Kiækhed
 Du bør vise dig; og med lige Klogskab,
 Naar af altfor føielig Bør det bugner,
-    Mindske du Seilet.
+      Mindske du Seilet.
 </poetry>
 </body>
 </text>
@@ -5482,7 +5495,7 @@ Naar af altfor føielig Bør det bugner,
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="237-238" facsimile-pages="245-246"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5492,27 +5505,27 @@ Denne Mand, til hvem og 16de Epistel i første Bog er stilet, synes at have vær
 Hvad krigbevant Cantabrer og Scythers Folk,
 Adskilt fra os ved Hadriske Bølger, har
     I Sinde, Qvinctius, dig aldrig
-    Ængste, og ei du med Sorg for Livet
+      Ængste, og ei du med Sorg for Livet
 Der fordrer lidt, dig plage: tilbage flyer
 <pb n="238" facs="245.jpg"/>Den favre Ungdoms Glæde; din Alderdoms
     De tunge Aar Amorers muntre
-    Flok og den villige Søvn forjage.
+      Flok og den villige Søvn forjage.
 For stedse dog beholder ei Vaarens Blomst
 Sin Pragt, ei straaler Luna med samme Glands:
     Hvorfor udmatter du det svage
-    Hierte med Planer mod Skiebnens Vælde?
+      Hierte med Planer mod Skiebnens Vælde?
 Langt heller under høie Platan, og her
 I Granens Ly, med duftende Roser om
     De hvide Lokker, lad os uden
-    Sorger, indsalved’ i Syrisk Nardus,
+      Sorger, indsalved’ i Syrisk Nardus,
 Mens Tid er, drikke! Evius jager bort
 Den bittre Kummer. Hvo kan i største Hast
     Falerner-Vinens hede Brand i
-    Kilden, som risler forbi os, kiølne?
+      Kilden, som risler forbi os, kiølne?
 Hvo henter Tøsen Lyda fra fierne Hiem
 Herhen? Og siig, med Lyren af Elfenbeen
     Hun iler hid, med Haaret kunstløst
-    Bundet ihast i Laconisk Fletning.
+      Bundet ihast i Laconisk Fletning.
 </poetry>
 </body>
 </text>
@@ -5527,7 +5540,7 @@ Herhen? Og siig, med Lyren af Elfenbeen
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="238-240" facsimile-pages="246-248"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -5537,43 +5550,43 @@ Paa den Sabinske Gaard var et Træ faldet om, og havde nær knuset Horats. Han b
 Paa ulyksalig Dag har han, hvo det var,
 Dig plantet først, o Træ; og med bandlyst Haand
     Opelsket dig til Efterslægtens
-    Visse Fordærv, og til Egnens Skiændsel.
+      Visse Fordærv, og til Egnens Skiændsel.
 Han vist nok har, formoder jeg, sønderbrudt
 Sin Faders Hals, og vædet med Giæstens Blod
     I Nattens Stilhed afsides
-    Kammer. Han Colchisk Forgift har blandet,
+      Kammer. Han Colchisk Forgift har blandet,
 Har prøvet hver Misgierning, som tænkes kan;
 Den Mand, som paa min Ager har dig hensat,
-    Unyttelige Træ, der styrter
-    Ned paa uskyldige Herres Hoved.
+    Ulykkelige Træ, der styrter
+      Ned paa uskyldige Herres Hoved.
 Hvad han skal flye, ei Mennesket veed bestemt
 Til nogen Stund: af Frygten for Bosporus
     En Søemand gyser; ei fra anden
-    Kant for uventede Død han ængstes:
+      Kant for uventede Død han ængstes:
 Soldaten frygter Parthernes Pileregn
 <pb n="240" facs="247.jpg"/>Og Flugt, en Parther Lænker og Romas Magt;
     Men uformodet Dødens Vold har
-    Revet, og Slægterne bort skal rive.
+      Revet, og Slægterne bort skal rive.
 Hvor nær har jeg ei skuet Proserpinas
 Den skiulte Borg, og dømmende Æacus,
     Afsides Hiem for fromme Aander;
-    Samt med Æoliske Lyre Sappho,
+      Samt med Æoliske Lyre Sappho,
 Der klager over Lesbiske Søstres Nid;
 Og dig, Alcæus, stemmende gyldne Streng
     Til høie Sang om Søens Farer,
-    Farer paa Flugt og i Krig udstandne.
-Til Begges Sang med værdig og stille Lyst
+      Farer paa Flugt og i Krig udstandne.
+Til Begges Sang med værdig og stille Lyst —
 Henrykte Skygger lytte: men sammentrængt
     Den større Hob med Vellyst hører
-    Qvadet om Krig og fordrevne Voldsmænd.
+      Qvadet om Krig og fordrevne Voldsmænd.
 Hvad Under, naar bedøvet af slig en Sang,
 De sorte Øren Dyret med hundred Gab
     Nedsænker, ja naar vrede Slanger,
-    Fletted’ i Furiers Haar, sig hvile?
+      Fletted’ i Furiers Haar, sig hvile?
 Ja selv en Pelops’ Fader, Promethevs selv,
 Forglemme Smerten, trylled’ af søde Sang:
     Og Orion ei mere jager
-    Løver, og ængster de feige Losser.
+      Løver, og ængster de feige Losser.
 </poetry>
 </body>
 </text>
@@ -5588,42 +5601,42 @@ Forglemme Smerten, trylled’ af søde Sang:
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="240-242" facsimile-pages="248-250"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 Ved de borgerlige Krige vare enkelte Romere komne i Besiddelse af en overvættes Rigdom; denne <pb n="241" facs="248.jpg"/>misbrugte de til en Yppighed, hvorpaa ingen Nations Rigmænd i vore Dage endnu, som vel er, give os Exempler. Det er ikke overdrevent, naar Digteren siger, at Palladserne borttog Agerjorden fra Plovene; Tacitus vidner det samme (Aar. III. 53.) om disse Pragtbygninger, der optog Byers-Rum. — Deels allene til Pragt, da den ene Rige jo efter alle Tiders Brug skal kappes med den anden, deels for til Vinters og Uveirs Tid uafbrudt at kunne have alle Slags Fisk — at deres Ganer, som Seneca siger, ikke skulde komme i Fare ved Uveiret — grov de overalt Fiskedamme saa store som Lucrinersøen, der laae i Nærheden af Baja, og var berømt af sine Østers. — Ham — siger Guldbergs Tibul om den Rige —
 </prose>
 <poetry>
-    bringes, ved Larm af
+      bringes, ved Larm af
 Tusinde vældige Spænd, Støtter til nye Pallads,
 Og om utæmmede Hav han kaster en Vold, saa at Fisken
-    Glemmer, betrygget der, Vinterens truende Blik.
+  Glemmer, betrygget der, Vinterens truende Blik.
 </poetry>
 <prose>
-Elmetræerne, om hvilke Viinrankerne før snoede sig, bleve fortrængte af den Østerlandske Platan, der vel var skiøn, og ved sine brede Blade skyggefuld, men for Resten et unyttigt Træ. De frugtbare Olivenhauger maatte giøre Plads for Blomsteranlæg, og tætte Laurbærbusker berøvede Jorden Solens befrugtende Straaler. Cf. Qvintil. inst. VIII. 3.) For at forstærke disse Billeders Energi, sættes denne Pragt mod den gamle Simpelhed og Tarvelighed. Alt Cato <pb n="242" facs="249.jpg"/>den ældre havde ved Love indskrænket den begyndende Yppighed, og i hans Tid byggede ingen Privatmand sig Buegange, der ved at vende mod Norden gav Kiølighed for Sommerens Hede. Hvor findes der et mere udtryksfuldt Billede paa den Romerske Fristats første glimrende Dage, end i denne Odes Slutning?
+Elmetræerne, om hvilke Viinrankerne før snoede sig, bleve fortrængte af den Østerlandske Platan, der vel var skiøn, og ved sine brede Blade skyggefuld, men for Resten et unyttigt Træ. De frugtbare Olivenhauger maatte giøre Plads for Blomsteranlæg, og tætte Laurbærhækker berøvede Jorden Solens befrugtende Straaler. (cf. Qvintil. inst. VIII. 3.) For at forstærke disse Billeders Energi, sættes denne Pragt mod den gamle Simpelhed og Tarvelighed. Alt Cato <pb n="242" facs="249.jpg"/>den ældre havde ved Love indskrænket den begyndende Yppighed, og i hans Tid byggede ingen Privatmand sig Buegange, der ved at vende mod Norden gav Kiølighed for Sommerens Hede. Hvor findes der et mere udtryksfuldt Billede paa den Romerske Fristats første glimrende Dage, end i denne Odes Slutning?
 </prose>
 <poetry>
 Alt mindre Jord af Fyrstepaladser nu
 Til Ploven levnes; Dammene overalt
     Udbredte kappes med Lucriner
-    Søen i Vidde, og uomslynget
+      Søen i Vidde, og uomslynget
 Platan fortrænger Elmen: Violers Beed
 Og Myrter, Alt, som Lugten kan kildres ved,
     Nu dufter, hvor Olivenhauger
-    Bragde sin forrige Eier Frugter.
+      Bragde sin forrige Eier Frugter.
 Nu tætte Laurbærlund for den varme Soel
 Al Tilgang spærrer. Aldrig har Romulus
     Og ei langskægget Cato saadant
-    Lært os og aldrig Gamles Sæder.
+      Lært os og aldrig Gamles Sæder.
 Hos dem hver Enkelts Rigdom var lille, men
 Den fælles stor: ei hvælvede Buegang
     Imod det kolde Norden stolt sig
-    Reiste til Ly for en enkelt Borger.
+      Reiste til Ly for en enkelt Borger.
 Al Ringeagt da Lovene strængt forbød
 For simple Væg af Leer, men af fælles Skat
     Befoel de, Stæder, samt hver Guddoms
-    Tempel at prydes med sieldne Marmor.
+      Tempel at prydes med sieldne Marmor.
 </poetry>
 </body>
 </text>
@@ -5637,53 +5650,53 @@ For simple Væg af Leer, men af fælles Skat
     <note>Oversættelse af Horats’ <xref type="translation" poem="horats2026010404"/>.</note>
   </notes>
   <source in="bd78" pages="243-245" facsimile-pages="251-253"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Alle Mennesker ønske sig Ro; man maa ikke ved dette Ord allene tænke sig Magelighed, Tryghed for Møie og Besværlighed, men tillige og egentligst: den Sindets Stemning, hvori man er tilfreds med sine Kaar, og nyder dem uden Bekymring. Til denne Ro sigte alle Menneskenes Bestræbelser. (V. 1:6.) Men de stræbe ikke efter den paa den rette Maade; de fortæres af Begierlighed efter Høihed og Rigdom, dem de ansee for de rette Midler (7:12). Den sande Ro findes kun hos den, som er tilfreds med sin Stilling (13:16), og som veed at trøste sig med, at ingensteds og hos ingen her paa Jorden er der nogen ganske fuldkommen Lykke at finde. (17:28.) Til Exempel anføres Achilleus (cf. IV. 6, 3:24.), der, for tidlig for sin Roes, sin Ungdom og sin Vælde, maatte døe, uagtet han ønskede at leve: og Tithonus, hvis Kone Aurora havde ved sin Bøn hos Jupiter skaffet ham Udødelighed, men ikke evig Ungdom; hvorfor han maatte leve i en kraftløs og besværlig Alderdom, uagtet han ønskede at døe. (cf. I. 28, 8.) Tilsidst fremstilles Vennens og Digterens forskiellige Lykke. (31:40.)
+Alle Mennesker ønske sig Ro; man maa ikke ved dette Ord allene tænke sig Magelighed, Tryghed for Møie og Besværlighed, men tillige og egentligst: den Sindets Stemning, hvori man er tilfreds med sine Kaar, og nyder dem uden Bekymring. Til denne Ro sigte alle Menneskenes Bestræbelser. (V. 1-6.) Men de stræbe ikke efter den paa den rette Maade; de fortæres af Begierlighed efter Høihed og Rigdom, dem de ansee for de rette Midler (7-12). Den sande Ro findes kun hos den, som er tilfreds med sin Stilling (13-16), og som veed at trøste sig med, at ingensteds og hos ingen her paa Jorden er der nogen ganske fuldkommen Lykke at finde. (17-28.) Til Exempel anføres Achilleus (cf. IV. 6, 3-24.), der, for tidlig for sin Roes, sin Ungdom og sin Vælde, maatte døe, uagtet han ønskede at leve: og Tithonus, hvis Kone Aurora havde ved sin Bøn hos Jupiter skaffet ham Udødelighed, men ikke evig Ungdom; hvorfor han maatte leve i en kraftløs og besværlig Alderdom, uagtet han ønskede at døe. (cf. I. 28, 8.) Tilsidst fremstilles Vennens og Digterens forskiellige Lykke. (31-40.)
 </prose>
 <poetry>
 Ro er Mandens Bøn, naar paa vilden Hav ham
 Stormen overfaldt, naar de mørke Byger
 <pb n="244" facs="251.jpg"/>Skiule Maanens Lys, og bekiendte Stierners
-    Lys ham ei blinker.
+      Lys ham ei blinker.
 Ro sig ønsker Thraciens vilde Kriger,
 Ro hiin Meders Helt med sit Kogger prydet;
 Ei for Ædelsteen eller Guld og Purpur,
-    Grosphus, der kiøbes:
+      Grosphus, der kiøbes:
 Thi ei Rigdoms Skat eller Consularisk
 Garde jager bort fra min Siel Bekymrings
 Plager, samt den Sorg, der omflagrer Vældens
-    Glimrende Høiloft.
+      Glimrende Høiloft.
 Vel med lidt han lever, hvis Blik med Glæde
 Seer paa simpelt Bord et tilarvet Saltkar;
 Hvem ei Frygt, ei skiændigt Begier den lette
-    Slummer forjager.
+      Slummer forjager.
 Ei det korte Liv til de vidtudstrakte
 Planer naaer: hvi tye vi til Land af fremmed
 Soel opvarmet? Flye vi vort Hiem, os selv dog
-    Aldrig vi undflye.
+      Aldrig vi undflye.
 Lastens bange Sorg paa den stolte Snekke
 Stiger; frem med Rytternes Trop den iler,
 Snar som Hinden, snar som en østlig Storm, naar
-    Bygen den jager.
+      Bygen den jager.
 Glade Aand ved Dagenes Fryd bør skye al
 Angst for fierne Tid og sin Sorg formilde
 Med et roligt Smiil. Der er ingen Lykke
-    Ganske fuldkommen.
+      Ganske fuldkommen.
 Tidlig Død bortrev fra hans Roes Achilles;
 Svag af langsom Alder hensank Tithonus;
 <pb n="245" facs="252.jpg"/>Og maaskee til mig, hvad den dig har nægtet,
-    Hora skal bringe.
+      Hora skal bringe.
 Talrig Faarehiord og Siculske Qvier
-Brøle trindt om dig; i din Stald Circensiske
+Brøle trindt om dig; i din Stald Circensisk
 Hoppe vrinsker høit; og i Uld, som Lybisk
-    Snekke har farvet,
+      Snekke har farvet,
 Du dig klæder: jeg af almægtig Parce
 Fik en lille Gaard, og en ringe Deel af
 Græsk Camoenes Aand, og den Kraft at lee ad
-    Pøbelens Ondskab.
+      Pøbelens Ondskab.
 </poetry>
 </body>
 </text>
@@ -5697,47 +5710,47 @@ Græsk Camoenes Aand, og den Kraft at lee ad
     <note unknown-original-by="horats"/>
   </notes>
   <source in="bd78" pages="245-247" facsimile-pages="253-255"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Mæcenas var især i de sidste Aar af hans meget yppige Liv meget sygelig og tillige bange for Døden. Horats, der ikke blot var hans Klient eller Protegé, men ved sin Opførsel, sine Kundskaber og sit Genie besad hans fulde Høiagtelse og inderligste Venskab, har hørt hans Klager, og byder ham denne Ode, der skal afdrage ham fra disse ængstelige Tanker ved Haabet om et forlænget Liv. Begyndelsen (V. 1:16) viser Digterens taknemmelige og hengivne Hierte. For at forstaae V. 17:24, maa man være bevandret i Romernes Astrologi, hvortil, som det lader, Mæcen saavel som August har sat stor Tillid. Jeg maa derom henvise til vor Badens Noter, da <pb n="246" facs="253.jpg"/>enhver Forklaring vilde blive for lang for denne Indledning. (V. 25, 26. cf. I. 20, 4:8.) Faunus var Træernes Gud, og som Ven af Mercurius tog han sig af dennes Klienter, snilde og kloge Mænd, og derfor ogsaa af Digteren. (27:30.) Ham kunde Horats for sin Redning bringe et Lam, men Mæcenas’s beskyttende Jupiter (V. 22) forlangte et større Offer. (30:32.)
+Mæcenas var især i de sidste Aar af hans meget yppige Liv meget sygelig og tillige bange for Døden. Horats, der ikke blot var hans Klient eller Protegé, men ved sin Opførsel, sine Kundskaber og sit Genie besad hans fulde Høiagtelse og inderligste Venskab, har hørt hans Klager, og sender ham denne Ode, der skal afdrage ham fra disse ængstelige Tanker ved Haabet om et forlænget Liv. Begyndelsen (V. 1-16) viser Digterens taknemmelige og hengivne Hierte. For at forstaae V. 17-24, maa man være bevandret i Romernes Astrologi, hvortil, som det lader, Mæcen saavel som August har sat stor Tillid. Jeg maa derom henvise til vor Badens Noter, da <pb n="246" facs="253.jpg"/>enhver Forklaring vilde blive for lang for denne Indledning. (V. 25, 26. cf. I. 20, 4-8.) Faunus var Træernes Gud, og som Ven af Mercurius tog han sig af dennes Klienter, snilde og kloge Mænd, og derfor ogsaa af Digteren. (27-30.) Ham kunde Horats for sin Redning bringe et Lam, men Mæcenas’s beskyttende Jupiter (V. 22) forlangte et større Offer. (30-32.)
 </prose>
 <poetry>
 Hvi ængster du med sørgelig Klage mig?
 Ei min, ei Guders Villie taaler, du
     Skal døe før jeg, Mæcenas, al min
-    Hæder og hele mit Vels Beskytter.
+      Hæder og hele mit Vels Beskytter.
 Ak, hvis for tidlig Død skal henrive dig,
 Mit Hiertes Halvdeel, hvi skal jeg tøve da,
     Ei meer saa kier, kun halv tilbage?
-    Skiebnens afgiørende Slag os begge
+      Skiebnens afgiørende Slag os begge
 Een Dag skal fælde; stedse skal fast bestaae
 Den Eed, jeg svoer: jeg følger, jeg følger dig,
     Hvorhen foran du gaaer: beredt til
-    Dig at ledsage paa sidste Reise.
+      Dig at ledsage paa sidste Reise.
 Ei mig Chimæras flammende Aandedræt,
 Og, stod han op, ei vældige Gyges selv
     Fra dig skal skille: thi retfærdigt
-    Parcers det mægtige Raad saa bød det.
+      Parcers det mægtige Raad saa bød det.
 Om Vægten, ja om rædsomme Scorpion,
 Vor Fødselstimes farlige Himmeltegn,
     Om over mig Steenbukkens Lys, der
-    Kruser Hesperiske Hav, har blinket;
+      Kruser Hesperiske Hav, har blinket;
 <pb n="247" facs="254.jpg"/>Dog begges Stierner spaae os, utrolig Viis,
 Eens Lykke: dig har Jupiters Varetægt,
     Modsat den farlige Saturnus,
-    Straalende frelst og har standset Dødens
-Den snare Flugt, hvorved Theatret lød
+      Straalende frelst og har standset Ødets
+Den snare Flugt, hvorover Theatret lød
 Af samlet Mængdes larmende Bifaldsbrag:
     Mig skulde Træets Fald paa Issen
-    Dræbt, om ei Faunus, der tro beskytter
+      Dræbt, om ei Faunus, der tro beskytter
 Mercurs Klienter, havde med venlig Haand
 Afværget Stødet. Lovede Tempel du
     Erindre dig og Hecatomber:
-    Jeg kun beskeden et Lam kan ofre.
+      Jeg kun beskeden et Lam kan ofre.
 
-<right>I. S. Smidth.</right>
+<right>J. H. Smidth.</right>
 </poetry>
 </body>
 </text>
@@ -5747,7 +5760,7 @@ Afværget Stødet. Lovede Tempel du
   <title>Vahl</title>
   <firstline>Dækker Graven, grønne Urter smaae!</firstline>
   <source in="bd78" pages="320-322" facsimile-pages="328-330"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5782,7 +5795,7 @@ Flora! du, som hist i Østens Hiem
 Har din rigelige Blomsterbolig,
 Drag fra Østen, gak for Graven frem,
 Hvor din Ven i Norden slumrer rolig,
-I dit Fyldehorn tag Urter med
+I dit Foldehorn tag Urter med
 Rundt fra alle Jordens grønne Skove,
 Strøe dem yppigt paa hans Hvilested
 Smiil og græd og ønsk ham sødt at sove.
@@ -5815,7 +5828,7 @@ Hundredtusind Blomster favne dig.
   <title>Vahls Død</title>
   <firstline>Sover trygt, I spæde Blomsterspirer</firstline>
   <source in="bd78" pages="322-323" facsimile-pages="330-331"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5837,7 +5850,7 @@ Fader Sol! hvor er vor ømme Ven?
 Urter, Blomster, Buske, Træer sørge,
 Alle mod hans Gravhøi helde hen.
 
-Skjulte Blomst, du Mø, som uopdaget
+Skiulte Blomst, du Mø, som uopdaget
 Ødet krydrer med dit Aandedrag,
 Og i Navnløshedens Skiød opdraget,
 <pb n="323" facs="330.jpg"/>Rødmer for en africanisk Dag:
@@ -5874,7 +5887,7 @@ Skiftes til at vaage Dag og Nat!
   <title>Elegie</title>
   <firstline>O elskte Harpe, du, som alt var længe</firstline>
   <source in="bd78" pages="323-324" facsimile-pages="331-332"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5892,12 +5905,12 @@ Men dog var Jorden Dig en Edens Lund.
 Naturens Grandskning var Din høie Glæde;
 Fryd signede Din Daad og Ro Din Blund.
 Ved favre Blomst, hvis Ynde Dig henrykte,
-Du glemte Mennesker, som glemte Dig.
+Du glemte Mennesker, som glemte Dig,
 Naturen til sin Moderbarm Dig trykte,
 O, du var under Modgang lykkelig!
 
   Naturens Fader bød dig huld forlade
-En Jord, som tidt mod Retsfærds Krav er døv,
+En Jord, som tidt mod Retfærds Krav er døv,
 En Jord, hvor Blod bestænker Liliens Blade,
 Og Graad bedugget Rosens Purpurløv.
 Høit løftet over Jordens Seiersthroner
@@ -5925,7 +5938,7 @@ Saa er til Kundskabs Dyrkere dit Ord:
   <subtitle>sul Sepolcre di <i>Vahl</i>.</subtitle>
   <firstline>Qual di lugubre cinto orrido ammanto</firstline>
   <source in="bd78" pages="324-325" facsimile-pages="332-333"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5957,7 +5970,7 @@ Chino la fronta, tacque e dipartisse.
   <firstline>Roligen vendte</firstline>
   <dates><event>1804-12-31</event></dates>
   <source in="bd78" pages="325-326" facsimile-pages="333-334"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5965,7 +5978,7 @@ Chino la fronta, tacque e dipartisse.
 <center>Paa Dagens lyse Bane</center>
 <center>Morgenens Herskerinde</center>
 <center>Og</center>
-<center>Styred’ til savnende Syden.</center>
+<center>Styred’ til favnende Syden.</center>
 <center>Venligen smiilte</center>
 <center>Mod Nattens mørke Vinter</center>
 <center>Daniens Flora</center>
@@ -5973,7 +5986,7 @@ Chino la fronta, tacque e dipartisse.
 <center>Hengik til styrkende Hvile.</center>
 <center>Men</center>
 <center>Sukkende iilte</center>
-<center>Med Sorgens høie Teppe</center>
+<center>Med Sorgens hvide Teppe</center>
 <center>Almoder Naturen</center>
 <center>Og</center>
 <center>Bredte paa Hvilendes Leie.</center>
@@ -5990,7 +6003,7 @@ Chino la fronta, tacque e dipartisse.
 <center>Til sørgende Norden.</center>
 <center>Seent og vaandende</center>
 <center>Skal Flora vaagne</center>
-<center>Til trøstesløse Kummer!</center>
+<center>Til trøstløse Kummer!</center>
 <center>Ømt og klagende</center>
 <center>Skal Naturen søge</center>
 <center>Den trofaste Ven!</center>
@@ -6013,7 +6026,7 @@ Chino la fronta, tacque e dipartisse.
   <indextitle>Ergo etiam</indextitle>
   <firstline>Ergo etiam</firstline>
   <source in="bd78" pages="326-330" facsimile-pages="334-338"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
