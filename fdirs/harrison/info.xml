@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="harrison" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>William</firstname>
+    <lastname>Harrison</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1685</date>
+    </born>
+    <dead>
+      <date>1713</date>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q8010942</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind X, registeret ved billedside 934: bl.a. William Henry Harrison, ikke digteren.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, registeret ved billedside 494, ingen William Harrison.</checked-source>
+    <checked-source id="salmonsen4">Billedside 690 går fra Harrisburg til Harristweed.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>

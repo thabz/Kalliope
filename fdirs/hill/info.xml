@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hill" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>Aaron</firstname>
+    <lastname>Hill</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1685-02-10</date>
+    </born>
+    <dead>
+      <date>1750-02-08</date>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q1647198</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind XI, s. 456 og registeret under Hill. Første fornavn er Ambrose Powell.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, s. 487 har Archibald Vivian og Carl Fredrik Hill.</checked-source>
+    <checked-source id="salmonsen4">Sp. 1888–1890 har Archibald Vivian, Carl Fredrik og Rowland Hill.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>
