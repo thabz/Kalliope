@@ -10,7 +10,7 @@ import {
   collectStandaloneFootnoteIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
-  collectSingleLineTitleBlockIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
@@ -140,9 +140,9 @@ describe('work corpus support', () => {
       </head></text></workbody>
     </kalliopework>`;
 
-    expect(collectSingleLineTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([
-      'work.xml: workhead work has a single-line <titleblock>. Use ordinary title fields.',
-      'work.xml: head poem has a single-line <titleblock>. Use ordinary title fields.',
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([
+      'work.xml: workhead work has a <titleblock> with fewer than three lines. Use ordinary title fields.',
+      'work.xml: head poem has a <titleblock> with fewer than three lines. Use ordinary title fields.',
     ]);
   });
 
@@ -150,9 +150,17 @@ describe('work corpus support', () => {
     '<part type="main"><line>A</line><line>B</line></part>',
     '<part type="main"><line>A</line></part><part type="sub"><line>B</line></part>',
     '<part type="main"><line>A</line></part><part type="sub"><p>B</p></part>',
-  ])('allows title blocks with multiple lines or parts: %s', parts => {
+  ])('rejects two lines across a title block: %s', parts => {
     const xml = `<kalliopework><workhead><titleblock>${parts}</titleblock></workhead></kalliopework>`;
-    expect(collectSingleLineTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([]);
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toHaveLength(1);
+  });
+
+  it.each([
+    '<part type="main"><line>A</line><line>B</line><line>C</line></part>',
+    '<part type="main"><line>A</line><line>B</line></part><part type="sub"><p>C</p></part>',
+  ])('allows three lines across a title block: %s', parts => {
+    const xml = `<kalliopework><workhead><titleblock>${parts}</titleblock></workhead></kalliopework>`;
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([]);
   });
 
   it('rejects single line wrappers in work and text subtitles', () => {

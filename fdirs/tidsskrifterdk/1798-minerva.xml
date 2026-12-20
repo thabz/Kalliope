@@ -303,18 +303,15 @@ For Reidar flød Taarer paa fiendtlige Kind.
 </body>
 </text>
 
-<text id="liebenbergmf2026112901" author="liebenbergmf">
+<text id="liebenbergmf2026112901" author="liebenbergmf" ignore-tests="pagebreak-count">
 <head>
-  <suptitle>
-    <line>Peter Fredrik Suhms Minde.</line>
-    <line>En Tale, holden i det foreenede Selskab, hvis Formand han var.</line>
-  </suptitle>
-  <title>For Talen</title>
+  <title>Peter Fredrik Suhms Minde</title>
+  <subtitle>En Tale, holden i det foreenede Selskab, hvis Formand han var.</subtitle>
   <firstline>Græder, Nordens Sønner! græder</firstline>
   <notes>
     <note editorial="true">Nyerups register fører »Cantate over Suhm« på s. 200 og 218 under Michael Friderich Liebenberg. Den trykte tale på s. 201–217 er prosa og er ikke transskriberet.</note>
   </notes>
-  <source in="bd54" pages="200-201" facsimile-pages="208-209"/>
+  <source in="bd54" pages="200-219" facsimile-pages="208-227"/>
   <places>
     <place ref="denmark" relation="mentioned"/>
   </places>
@@ -322,6 +319,8 @@ For Reidar flød Taarer paa fiendtlige Kind.
 </head>
 <body>
 <poetry>
+<nonum><center>For Talen</center></nonum>
+
 Græder, Nordens Sønner! græder
 I, som have Viisdom kiær!
 Han — vort Danmarks bedste Hæder —
@@ -349,18 +348,9 @@ Du vorde ædel, god; og viis!
 Da værdigen du sene Slægt skal lære
 Vor Suhms, vor Skytsaands Priis!
 </poetry>
-</body>
-</text>
-
-<text id="liebenbergmf2026112902" author="liebenbergmf">
-<head>
-  <title>Efter Talen</title>
-  <firstline>Til Nordens Tvillingfolk</firstline>
-  <source in="bd54" pages="218-219" facsimile-pages="226-227"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
 <poetry>
+<pb n="218" facs="225.jpg"/><nonum><center>Efter Talen</center></nonum>
+
 Til Nordens Tvillingfolk
 Athene sørgende sit Blik henvender,
 En bitter Taare hendes Øie blænder. —
