@@ -1,7 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kalliopework id="1820a" author="bruunnt" status="incomplete" type="poetry">
 <workhead>
-  <title>Sang til Thorvaldsen</title>
+  <title>Sang til Etatsraad og Ridder Thorvaldsen den 28de Juni 1820</title>
   <year>1820</year>
+  <pictures>
+    <picture type="titlepage" src="1820a-p1.jpg"><transcription>Sang / til / Etatsraad og Ridder / Thorvaldsen / den 28de Juni 1820. // Af / N. T. Bruun. // Kjøbenhavn. / Trykt hos Andreas Seidelin, / Hof- og Universitets-Bogtrykker.</transcription></picture>
+  </pictures>
+  <pagebreaks/>
+  <errata status="none"/>
+  <source href="https://arkivet.thorvaldsensmuseum.dk/dokumenter/M18%2C8">
+    <author id="bruunnt">N. T. Bruun</author>
+    <title>Sang til Etatsraad og Ridder Thorvaldsen den 28de Juni 1820</title>
+    <place>Kjøbenhavn</place>
+    <printer>Andreas Seidelin</printer>
+    <year>1820</year>
+  </source>
+  <notes>
+    <note type="credits">Bidrag fra Thomas Baun</note>
+  </notes>
 </workhead>
+<workbody>
+
+<!-- Digtets to upaginerede sider er skannet som ét opslag (001.jpg); sideskiftet ligger derfor inde i samme billede. -->
+<text id="bruunnt2026122001" ignore-tests="pagebreak-count">
+<head>
+  <title>Sang til Etatsraad og Ridder Thorvaldsen</title>
+  <subtitle>
+    <line>den 28de Juni 1820.</line>
+    <line>Melodie: Vil Du være stærk og fri.</line>
+  </subtitle>
+  <firstline>Store, sieldne Thorvaldsen</firstline>
+  <dates>
+    <performed>1820-06-28</performed>
+  </dates>
+  <source facsimile-pages="2"/>
+  <keywords>thorvaldsen</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Store, sieldne <w>Thorvaldsen</w>,
+Fædrelandets Hæder!
+Tak, at Du vil dele, Ven,
+Broderskabets Glæder!
+Som et hædret, elsket Led
+af vor Troskabs-Kiæde,
+fryd det hele Samfund, ved
+her at tage Sæde!
+
+Agtelse og Kierlighed
+skal <w>vor Broder</w> følge,
+medens om hans Kunstnerfied
+Ærens Krandse bølge.
+Op af <w>Heclas</w> Snee og Iis
+skiød en herlig Stamme,
+og udbredte til sin Priis
+Kunstens Himmelflamme.
+
+<pb facs="001.jpg"/>Smiger kiender ei vor Barm;
+Sandheds Stemme tone!
+Danmark rækker modervarm
+Dig sin Borgerkrone!
+Laurbærløv paa fremmed Kyst
+selv i den Du binde;
+men i sønligt nordiskt Bryst
+præg vort Danmarks Minde!
+
+<w>Kunstner! Broder! Ven!</w> Farvel!
+Dig Din Muse vinker.
+Paa den store Kunstners Held
+Danske Brødre klinker!
+Rygtet om hans Daad, hans Værd
+vil til Norden svæve;
+og Europas Ekko er:
+<w>Thorvaldsen! han leve!!!</w>
+</poetry>
+</body>
+</text>
+
+</workbody>
 </kalliopework>
