@@ -27,6 +27,22 @@ Og visner.</poetry></body></text>
 const lines = blocks => blocks.flatMap(block => block.lines.map(([line]) => line)).join('\n');
 
 describe('contiguous embedded poems', () => {
+  it('keeps signatures and headings aligned when the surrounding verse is indented', () => {
+    const doc = parse(`<text><body><text id="poem" context-indent="6"><body><poetry>
+<nonum><center>Overskrift</center></nonum>
+Et vers
+<nonum><right><w>Underskrift.</w></right></nonum>
+</poetry></body></text></body></text>`);
+    const [parent, poem] = Array.from(doc.getElementsByTagName('text'));
+    const embedded = buildTextBlocks(parent, collected)[0].lines;
+    const standalone = buildTextBlocks(poem, collected)[0].lines;
+    expect(embedded[0][1].center).toBe(true);
+    expect(embedded[1][0]).toMatch(/^\s+Et vers$/);
+    expect(standalone[1][0]).toBe('Et vers');
+    expect(embedded[2]).toEqual(standalone[2]);
+    expect(embedded[2][1].right).toBe(true);
+  });
+
   it.each(['   ', '\n<!-- source note -->\n   '])('rejects a page marker without following block content: %j', empty => {
     const doc = parse(`<text><head><title>Digt</title></head><body><pb facs="002.jpg"/><poetry>${empty}</poetry></body></text>`);
     expect(() => buildTextBlocks(doc.documentElement, collected)).toThrow('must precede content');

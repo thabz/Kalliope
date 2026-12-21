@@ -75,5 +75,10 @@ export const contextPoetry = (xml, text) => {
     });
   }
   const indent = ' '.repeat(Number(safeGetAttr(text, 'context-indent') ?? 0));
-  return lines.map(line => line.trim().length > 0 ? indent + line : line).join('\n');
+  // Keep alignment tags at the start of the line so htmlToXml recognises them.
+  const aligned = /^(?:<pb\b[^>]*\/>\s*)*(?:<nonum>)?<(?:right|center)>/;
+  return lines.map(line => {
+    if (line.trim().length === 0 || aligned.test(line)) return line;
+    return indent + line;
+  }).join('\n');
 };
