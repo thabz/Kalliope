@@ -40,7 +40,8 @@ for brugerens bestilling. Ved ønske om et udkast leveres teksten og labelvalget
    PDF-sider inkl. omslag, blanke sider og biblioteksblade pr. fil. Angiv
    trykt paginering separat. Ved en delt fil oplyses både filens fulde
    sidetal og det relevante PDF-interval. Tæl en fælles fil én gang i en sum.
-3. Render alle sider med `pdftoppm`. Brug eventuelt `pdftotext -layout` til
+3. Brug [sidetalskontrollen](#sidetalskontrol) til at finde spring tidligt.
+   Ved fuld validering skal du stadig gengive alle sider med `pdftoppm`. Brug eventuelt `pdftotext -layout` til
    sidetal og tekstkontinuitet. Kontrollér visuelt bindets og delværkernes
    titelblade, udgave, første og sidste tekstside, indhold, fortaler,
    romertal, bilag, illustrationer, rettelsesblade og upaginerede afsnit.
@@ -52,6 +53,38 @@ for brugerens bestilling. Ved ønske om et udkast leveres teksten og labelvalget
    PDF-sider, og link til eventuelle erstatningssider. Angiv hvad der stadig
    mangler. En nyere udgave, læsetekst eller indledning kan være et supplement.
    En CAPTCHA eller afbrudt download dokumenterer kun en adgangshindring.
+
+## Sidetalskontrol
+
+Ved stikprøver eller genkontrol kan du nøjes med nedslag, indtil du finder
+en afvigelse. Ved fuld validering bruges samme metode på hele sidetalsrækken.
+
+- Del filen op ved nye bind, selvstændige pagineringer og skift mellem romertal
+  og arabertal. Brug PDF-sidens placering i filen talt fra 1, også når
+  fremviseren viser bogens egne sidetal. Aflæs det trykte tal på billedet.
+- Vælg første og sidste læselige sidetal og fordel nedslag over hvert forløb.
+  Tag også nedslag på begge sider af indskud og ved delværkernes grænser.
+  Brug fx `pdftoppm -f 13 -l 14 -scale-to 1200 -png bog.pdf /tmp/opslag`.
+  Saml eventuelt top- eller bundudsnit med PDF-siden angivet ved hvert billede.
+  Kontrollér utydelige tal på hele siden i højere opløsning.
+- Notér for hvert nedslag PDF-side, trykt side og forskellen
+  **PDF-side minus trykt side**. Et fald på to kan betyde to manglende sider.
+  En stigning kan skyldes dubletter eller unummererede blade. I #2821 giver
+  PDF-side 13 med trykt s. 13 forskellen 0 og PDF-side 14 med trykt s. 16
+  forskellen −2. De manglende sider er trykt s. 14–15.
+- Ved ændret forskel skal du indsnævre intervallet med nye nedslag og læse
+  siderne omkring hvert spring i rækkefølge. Kontrollér også resten af det
+  mistænkelige interval for flere spring. Sammenhold tekstovergange, kustoder
+  og eventuelt et andet eksemplar. Skeln mellem fejl i trykkets nummerering,
+  manglende tekst, gentagelser, blanke sider, billedblade og nye pagineringer.
+  Registrér unummererede sider særskilt uden at gætte et aflæst tal.
+- Angiv kontroldækning og konkrete sidepar i resultatet. Ens forskel ved
+  nedslag kan skjule en udeladelse og en dublet, der udligner hinanden.
+  I #2748 gentages trykt s. 14–15 på PDF-side 26–27, mens PDF-side 91–92
+  springer fra trykt s. 79 til 82. Forskellen går fra 10 til 12 og tilbage til 10.
+  Stikprøver alene giver aldrig grundlag for `valideret`. Ved en ny vurdering
+  af en bekræftet PDF med uafklaret fuldstændighed bruges `fundet`, ved en
+  dokumenteret mangel `mangelfuld`.
 
 ## Skriv på dansk
 
