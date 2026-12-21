@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="langejh" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Julius</firstname>
+    <lastname>Lange</lastname>
+    <fullname>Julius Henrik Lange</fullname>
+  </name>
+  <!-- Julius Henrik Lange. DBL, 1. udgave, X, s. 33 og 36, og https://biografiskleksikon.lex.dk/Julius_Lange angiver 20. august, mens Wikidata angiver 19. august. -->
+  <period>
+    <born>
+      <date>1838-06-19</date>
+      <place>Vordingborg</place>
+    </born>
+    <dead>
+      <date>1896-08-20</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-21" reason="DBL beskriver især det kunsthistoriske forfatterskab og placerer ikke versene i en bestemt litterær periode."/>
+  <identifiers>
+    <wikidata>Q321516</wikidata>
+    <wikipedia-en>Julius Lange (art historian)</wikipedia-en>
+    <viaf>42618974</viaf>
+  </identifiers>
+</person>

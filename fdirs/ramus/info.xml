@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ramus" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Jacob</firstname>
+    <lastname>Ramus</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1716-02-06</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1785-12-24</date>
+      <place>Odense</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-21" reason="Dansk Biografisk Leksikon beskriver salmernes teologiske præg uden at fastslå en litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q6062919</wikidata>
+    <biografisk-leksikon-lex-dk>Jacob_Ramus</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>
