@@ -13,24 +13,23 @@ tools/select-ocr-model prepare "$pdf" "$scratch"
 
 `prepare` aflæser først sidetallet med `pdfinfo` og beregner PDF'ens SHA-256,
 før nogen sider gengives. De første fem sider udelades, medmindre bogen har
-højst fem sider. Det relevante interval deles i fem omtrent lige store grupper.
-Med SHA-256 som seed blandes hver gruppe deterministisk, og der udtrækkes fem
-sider uden tilbagelægning fra hver gruppe — i alt højst 25 sider i første
-omgang. I bøger med højst 25 relevante sider bruges alle relevante sider.
-Kun de udtrukne sider gengives ved 300 DPI, forberedes (herunder
-orienteringskontrol) og indledende OCR-læses med Tesseract. Blandt de
-udtrukne sider vælges den mest teksttætte side i hver gruppe; sider uden
-genkendte tegn kan ikke vælges.
+højst fem sider. Det relevante interval deles i så mange omtrent lige
+store grupper, som `sample_size` angiver (som standard fem). Med PDF'ens
+SHA-256 som seed blandes hver gruppe deterministisk. Første runde trækker
+op til fem sider uden tilbagelægning fra hver gruppe. Kun de udtrukne sider
+gengives ved 300 DPI, orienteringskontrolleres og læses med Tesseract.
 
-En tekstside er tilfredsstillende, når den har mindst 500 genkendte tegn uden
-mellemrum. Hvis en gruppe ikke indeholder en tilfredsstillende tekstside,
-udtrækkes yderligere fem sider fra gruppen. En gruppe, der stadig mangler en
-tilfredsstillende side, suppleres derefter fra de øvrige gruppers udtrukne
-tekstsider. Mangler der stadig tekstsider til stikprøven, udvides udtrækningen
-trinvis med fem sider ad gangen, og til sidst inddrages de første fem sider,
-hvis det relevante interval er udtømt uden nok tekstsider. Ved færre end fem
-tekstsider bruges alle, der findes. I en teksttung bog er det derfor kun de
-indledende 25 sider, der billedbehandles og OCR-læses før modelvalget.
+En referenceside skal have mindst 500 genkendte tegn uden mellemrum.
+Hver gruppe uden en brugbar side får op til fem nye sider ad gangen, indtil
+den har en brugbar side eller er udtømt. I en teksttung bog med fem grupper
+kræver første runde højst 25 OCR-læsninger.
+
+Fra hver gruppe vælges den brugbare side med flest genkendte tegn.
+For udtømte grupper uden brugbare sider suppleres med de mest teksttætte
+ubrugte referencesider fra andre grupper. Om nødvendigt trækkes flere sider
+fra de resterende grupper og til sidst fra de første fem sider. Er der stadig
+for få brugbare sider, bruges alle, der findes. Er der ingen, stopper `prepare`
+med en fejl.
 
 De udtrukne sidetal, grupperne, seedet (PDF'ens SHA-256) og hver udvidelses
 runde med årsag gemmes i `sample-plan.json` i arbejdsområdet. Samme PDF,
@@ -70,10 +69,10 @@ for en flersproget bog med en ekstra lokalt installeret model følger her.
 Alle felter kan udelades. Listen udvider de automatiske kandidater.
 Kør `tools/select-ocr-model sample "$pdf" "$scratch"` efter ændringer og
 kontrollér alle viste sider. Ved blandet sats eller delt førsteplads kan
-`sample_size` hæves; der vælges da yderligere tekstsider fra den gemte
-stikprøve, fordelt på grupperne. Hvis stikprøven ikke indeholder nok
-tekstsider til den hævede størrelse, skal der oprettes en ny arbejdsmappe med
-`sample_size` i `models.json` før `prepare`, så udvidelserne følger den.
+`sample_size` hæves. Kommandoen `sample` supplerer da fra den gemte
+stikprøve med uændret gruppeinddeling. Ønskes flere grupper, eller mangler
+der brugbare sider, så angiv den nye størrelse i `models.json` i en ny
+arbejdsmappe før `prepare`.
 Hvis ingen flere sider findes og resultatet står lige, skal uklarheden
 rapporteres. En manglende eller fejlende kandidat skal undersøges.
 

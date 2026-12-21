@@ -12,7 +12,6 @@ import {
 export const reportName = 'ocr-selection.json';
 export const samplePlanName = 'sample-plan.json';
 
-const samplePartitionsCount = 5;
 const initialCandidatesPerPartition = 5;
 const expansionCandidatesPerPartition = 5;
 const satisfactoryCharacterCount = 500;
@@ -106,16 +105,16 @@ const seededShuffle = (values, seedText) => {
   return shuffled;
 };
 
-export const samplePartitions = pageCount => {
+export const samplePartitions = (pageCount, size = 5) => {
   if (Number.isInteger(pageCount) === false || pageCount < 1) {
     throw new Error('PDF-sidetallet skal være et positivt heltal.');
   }
   const relevantFromPdfPage = pageCount > firstPagesToSkip ? firstPagesToSkip + 1 : 1;
   const relevantCount = pageCount - relevantFromPdfPage + 1;
   const partitions = [];
-  for (let interval = 0; interval < samplePartitionsCount; interval += 1) {
-    const fromPdfPage = relevantFromPdfPage + Math.floor(interval * relevantCount / samplePartitionsCount);
-    const toPdfPage = relevantFromPdfPage + Math.floor((interval + 1) * relevantCount / samplePartitionsCount) - 1;
+  for (let interval = 0; interval < size; interval += 1) {
+    const fromPdfPage = relevantFromPdfPage + Math.floor(interval * relevantCount / size);
+    const toPdfPage = relevantFromPdfPage + Math.floor((interval + 1) * relevantCount / size) - 1;
     const pdfPages = [];
     for (let pdfPage = fromPdfPage; pdfPage <= toPdfPage; pdfPage += 1) pdfPages.push(pdfPage);
     partitions.push({ interval: interval + 1, fromPdfPage, toPdfPage, pdfPages });
@@ -127,22 +126,21 @@ export const createSamplePlanner = (pageCount, pdfSha256, sampleSize = 5) => {
   if (typeof pdfSha256 !== 'string' || pdfSha256.length === 0) {
     throw new Error('PDF’ens SHA-256 mangler til stikprøveseedet.');
   }
-  const partitions = samplePartitions(pageCount);
+  validateSampleSize(sampleSize);
+  const partitions = samplePartitions(pageCount, sampleSize);
   return {
     pageCount,
     pdfSha256,
-    sampleSize: validateSampleSize(sampleSize),
+    sampleSize,
     relevantFromPdfPage: partitions[0].fromPdfPage,
     partitions: partitions.map(partition => ({
       ...partition,
       permutation: seededShuffle(partition.pdfPages, `${pdfSha256}|interval|${partition.interval}`),
       drawnCount: 0,
-      expansionBatches: 0,
     })),
     rounds: [],
     drawnPdfPages: new Set(),
     characterCounts: new Map(),
-    frontPagesDrawn: false,
   };
 };
 
@@ -181,101 +179,34 @@ export const recordCharacterCounts = (planner, characterCounts) => {
 
 const sortedPdfPages = pdfPages => [...pdfPages].sort((left, right) => left - right);
 
-const partitionHasSatisfactoryPage = (planner, partition) => partition.pdfPages.some(pdfPage => planner.drawnPdfPages.has(pdfPage) === true
-  && (planner.characterCounts.get(pdfPage) ?? 0) >= satisfactoryCharacterCount);
-
-const hasUndrawnPdfPages = partition => partition.drawnCount < partition.permutation.length;
-
-const plannerEntries = planner => [...planner.drawnPdfPages].map(pdfPage => ({
-  pdfPage,
-  characterCount: planner.characterCounts.get(pdfPage) ?? 0,
-}));
-
-const drawForPartition = (planner, partition, count) => {
-  const raw = partition.permutation.slice(partition.drawnCount, partition.drawnCount + count);
-  partition.drawnCount += raw.length;
-  return {
-    partition,
-    interval: partition.interval,
-    pdfPages: sortedPdfPages(raw.filter(pdfPage => planner.drawnPdfPages.has(pdfPage) === false)),
-  };
-};
-
 export const nextSampleBatch = planner => {
-  const recordBatch = batch => {
-    for (const pdfPage of batch.pdfPages) planner.drawnPdfPages.add(pdfPage);
-    planner.rounds.push(batch);
-    return batch;
-  };
-  const makeBatch = (reason, draws) => {
-    const included = draws.filter(draw => draw.pdfPages.length > 0);
-    if (included.length === 0) return null;
-    for (const draw of included) {
-      if (reason !== 'initial_sample') draw.partition.expansionBatches += 1;
-    }
-    return recordBatch({
-      round: planner.rounds.length + 1,
-      reason,
-      partitions: included.map(draw => ({ interval: draw.interval, pdfPages: draw.pdfPages })),
-      pdfPages: sortedPdfPages(included.flatMap(draw => draw.pdfPages)),
-    });
-  };
-  if (planner.rounds.length === 0) {
-    return makeBatch(
-      'initial_sample',
-      planner.partitions.map(partition => drawForPartition(planner, partition, initialCandidatesPerPartition)),
-    );
+  const { partitions, drawnPdfPages, characterCounts, rounds } = planner;
+  const initial = rounds.length === 0;
+  const usable = pdfPage => (characterCounts.get(pdfPage) ?? 0) >= satisfactoryCharacterCount;
+  const available = partitions.filter(group => group.drawnCount < group.permutation.length);
+  let groups = available.filter(group => group.permutation.slice(0, group.drawnCount).some(usable) === false);
+  if (groups.length === 0) {
+    if ([...drawnPdfPages].filter(usable).length >= planner.sampleSize) return null;
+    groups = available;
   }
-  const deficient = planner.partitions.filter(partition => partitionHasSatisfactoryPage(planner, partition) === false);
-  const firstExpansion = deficient.filter(partition => partition.expansionBatches === 0
-    && hasUndrawnPdfPages(partition) === true);
-  if (firstExpansion.length > 0) {
-    const batch = makeBatch(
-      'missing_text_pages',
-      firstExpansion.map(partition => drawForPartition(planner, partition, expansionCandidatesPerPartition)),
-    );
-    if (batch != null) return batch;
-  }
-  if (selectEntries(plannerEntries(planner), planner.partitions, planner.sampleSize).length < planner.sampleSize) {
-    const deficientWithUndrawn = deficient.filter(hasUndrawnPdfPages);
-    const tierPartitions = deficientWithUndrawn.length > 0
-      ? deficientWithUndrawn
-      : planner.partitions.filter(hasUndrawnPdfPages);
-    const batch = makeBatch(
-      'missing_text_pages',
-      tierPartitions.map(partition => drawForPartition(planner, partition, expansionCandidatesPerPartition)),
-    );
-    if (batch != null) return batch;
-    if (planner.relevantFromPdfPage > 1 && planner.frontPagesDrawn === false) {
-      const pdfPages = [];
-      for (let pdfPage = 1; pdfPage < planner.relevantFromPdfPage; pdfPage += 1) {
-        if (planner.drawnPdfPages.has(pdfPage) === false) pdfPages.push(pdfPage);
-      }
-      if (pdfPages.length > 0) {
-        planner.frontPagesDrawn = true;
-        return recordBatch({
-          round: planner.rounds.length + 1,
-          reason: 'first_pages_needed_for_text_pages',
-          partitions: [],
-          pdfPages,
-        });
-      }
-    }
-  }
-  return null;
-};
 
-const hasNextSampleBatch = planner => {
-  if (planner.rounds.length === 0) return planner.partitions.some(hasUndrawnPdfPages);
-  const deficient = planner.partitions.filter(partition => partitionHasSatisfactoryPage(planner, partition) === false);
-  const hasFirstExpansion = deficient.some(partition => partition.expansionBatches === 0
-    && hasUndrawnPdfPages(partition) === true);
-  if (hasFirstExpansion === true) return true;
-  if (selectEntries(plannerEntries(planner), planner.partitions, planner.sampleSize).length >= planner.sampleSize) {
-    return false;
+  const count = initial === true ? initialCandidatesPerPartition : expansionCandidatesPerPartition;
+  const draws = groups.map(group => {
+    const pdfPages = group.permutation.slice(group.drawnCount, group.drawnCount + count);
+    group.drawnCount += pdfPages.length;
+    return { interval: group.interval, pdfPages: sortedPdfPages(pdfPages) };
+  });
+  let reason = initial === true ? 'initial_sample' : 'missing_text_pages';
+  const pdfPages = sortedPdfPages(draws.flatMap(draw => draw.pdfPages));
+  if (pdfPages.length === 0) {
+    if (planner.relevantFromPdfPage === 1 || drawnPdfPages.has(1)) return null;
+    reason = 'first_pages_needed_for_text_pages';
+    for (let page = 1; page < planner.relevantFromPdfPage; page += 1) pdfPages.push(page);
   }
-  if (planner.partitions.some(hasUndrawnPdfPages)) return true;
-  return planner.relevantFromPdfPage > 1 && planner.frontPagesDrawn === false;
+  for (const page of pdfPages) drawnPdfPages.add(page);
+  const batch = { round: rounds.length + 1, reason, partitions: draws, pdfPages };
+  rounds.push(batch);
+  return batch;
 };
 
 const compareEntries = (left, right) => {
@@ -284,41 +215,25 @@ const compareEntries = (left, right) => {
 };
 
 const selectEntries = (entries, partitions, size) => {
-  const eligible = entries.filter(entry => entry.characterCount > 0);
-  const selected = [];
-  const selectedPdfPages = new Set();
-  const pickBest = candidates => {
-    const remaining = candidates.filter(entry => selectedPdfPages.has(entry.pdfPage) === false);
-    if (remaining.length === 0) return false;
-    const winner = [...remaining].sort(compareEntries)[0];
-    selected.push(winner);
-    selectedPdfPages.add(winner.pdfPage);
-    return true;
-  };
-  const inPartition = partition => entry => entry.pdfPage >= partition.fromPdfPage
-    && entry.pdfPage <= partition.toPdfPage;
-  for (const partition of partitions) pickBest(eligible.filter(inPartition(partition)));
-  while (selected.length < size) {
-    let progress = false;
-    for (const partition of partitions) {
-      if (selected.length >= size) break;
-      if (pickBest(eligible.filter(inPartition(partition))) === true) progress = true;
-    }
-    if (progress === false) break;
+  const eligible = entries.filter(entry => entry.characterCount >= satisfactoryCharacterCount).sort(compareEntries);
+  const selected = new Set();
+  for (const partition of partitions) {
+    const winner = eligible.find(entry => entry.pdfPage >= partition.fromPdfPage && entry.pdfPage <= partition.toPdfPage);
+    if (winner != null) selected.add(winner);
+    if (selected.size === size) break;
   }
-  while (selected.length < size) {
-    if (pickBest(eligible) === false) break;
+  for (const entry of eligible) {
+    if (selected.size === size) break;
+    selected.add(entry);
   }
-  return selected.sort((left, right) => left.pdfPage - right.pdfPage);
+  return [...selected].sort((left, right) => left.pdfPage - right.pdfPage);
 };
-
-export const isSamplePlannerComplete = planner => hasNextSampleBatch(planner) === false;
 
 export const replaySamplePlan = (plan, characterCounts) => {
   const planner = createSamplePlanner(plan.page_count, plan.pdf_sha256, plan.sample_size);
   recordCharacterCounts(planner, characterCounts);
-  while (isSamplePlannerComplete(planner) === false) {
-    if (nextSampleBatch(planner) == null) break;
+  while (nextSampleBatch(planner) != null) {
+    // Replay uses only counts from pages drawn so far.
   }
   return samplePlanFromPlanner(planner);
 };
@@ -335,7 +250,7 @@ export const selectSamplePages = (pages, size = 5, plan) => {
     toPdfPage: partition.to_pdf_page,
   }));
   const selected = selectEntries(entries, partitions, size);
-  if (selected.length === 0) throw new Error('Ingen tekstsider fundet.');
+  if (selected.length === 0) throw new Error(`Ingen sider med mindst ${satisfactoryCharacterCount} genkendte tegn.`);
   const byPdfPage = new Map(pages.map(page => [page.pdf_page, page]));
   return selected.map(entry => byPdfPage.get(entry.pdfPage));
 };
@@ -522,7 +437,7 @@ const prepareSample = async (pdf, root) => {
   if (scout.length === 0) throw new Error('Mangler Tesseract-model til sideudvælgelse.');
   let pages = [];
   let bundle = null;
-  while (isSamplePlannerComplete(planner) === false) {
+  while (true) {
     const batch = nextSampleBatch(planner);
     if (batch == null) break;
     const prepared = await preparePages(pdf, root, batch.pdfPages, { recognition: false });

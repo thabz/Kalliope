@@ -4,7 +4,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import sharp from 'sharp';
 import {
-  createSamplePlanner, discoverModels, isSamplePlannerComplete, nextSampleBatch,
+  createSamplePlanner, discoverModels, nextSampleBatch,
   recordCharacterCounts, replaySamplePlan, samplePages, samplePlanFromPlanner,
   samplePartitions, score, selectSamplePages,
 } from '../tools/ocr-selection.js';
@@ -66,7 +66,7 @@ describe('OCR model selection', () => {
     const batch = nextSampleBatch(planner);
     expect(batch.pdfPages).toEqual(Array.from({ length: 25 }, (_, index) => index + 6));
     recordCharacterCounts(planner, new Map(batch.pdfPages.map(pdfPage => [pdfPage, 600])));
-    expect(isSamplePlannerComplete(planner)).toBe(true);
+    expect(nextSampleBatch(planner)).toBeNull();
     expect(samplePlanFromPlanner(planner).candidate_pdf_pages).toEqual(batch.pdfPages);
   });
 
@@ -75,7 +75,7 @@ describe('OCR model selection', () => {
     const batch = nextSampleBatch(planner);
     expect(batch.pdfPages).toEqual([1, 2, 3, 4]);
     recordCharacterCounts(planner, new Map(batch.pdfPages.map(pdfPage => [pdfPage, 600])));
-    expect(isSamplePlannerComplete(planner)).toBe(true);
+    expect(nextSampleBatch(planner)).toBeNull();
     const plan = samplePlanFromPlanner(planner);
     expect(plan.page_count).toBe(4);
     expect(plan.relevant_from_pdf_page).toBe(1);
@@ -92,7 +92,6 @@ describe('OCR model selection', () => {
       pdfPage,
       blankInterval.pdfPages.includes(pdfPage) ? 0 : 600,
     ])));
-    expect(isSamplePlannerComplete(planner)).toBe(false);
     const expansion = nextSampleBatch(planner);
     expect(expansion.reason).toBe('missing_text_pages');
     expect(expansion.partitions).toHaveLength(1);
@@ -100,20 +99,34 @@ describe('OCR model selection', () => {
     expect(expansion.pdfPages).toHaveLength(5);
     expect(expansion.pdfPages.every(pdfPage => blankInterval.pdfPages.includes(pdfPage))).toBe(true);
     expect(expansion.pdfPages.some(pdfPage => initial.pdfPages.includes(pdfPage))).toBe(false);
-    recordCharacterCounts(planner, new Map(expansion.pdfPages.map(pdfPage => [pdfPage, 0])));
-    expect(isSamplePlannerComplete(planner)).toBe(true);
-    expect(nextSampleBatch(planner)).toBe(null);
+    recordCharacterCounts(planner, expansion.pdfPages.map(page => [page, 500]));
+    expect(nextSampleBatch(planner)).toBeNull();
+    expect(planner.drawnPdfPages.size).toBe(30);
   });
 
-  it('accepts the densest sparse pages after one stepwise expansion per group', () => {
+  it('keeps drawing only from the deficient group until its third draw succeeds', () => {
     const planner = createSamplePlanner(546, 'a'.repeat(64));
-    const initial = nextSampleBatch(planner);
-    recordCharacterCounts(planner, new Map(initial.pdfPages.map(pdfPage => [pdfPage, 300])));
-    const expansion = nextSampleBatch(planner);
-    expect(expansion.pdfPages).toHaveLength(25);
-    recordCharacterCounts(planner, new Map(expansion.pdfPages.map(pdfPage => [pdfPage, 300])));
-    expect(isSamplePlannerComplete(planner)).toBe(true);
-    expect(samplePlanFromPlanner(planner).candidate_pdf_pages).toHaveLength(50);
+    for (let round = 1; round <= 3; round += 1) {
+      const batch = nextSampleBatch(planner);
+      if (round > 1) expect(batch.partitions.map(group => group.interval)).toEqual([3]);
+      recordCharacterCounts(planner, batch.pdfPages.map(page => [
+        page, round < 3 && planner.partitions[2].pdfPages.includes(page) ? 499 : 500,
+      ]));
+    }
+    expect(nextSampleBatch(planner)).toBeNull();
+    expect(planner.drawnPdfPages.size).toBe(35);
+    const plan = samplePlanFromPlanner(planner);
+    expect(replaySamplePlan(plan, planner.characterCounts)).toEqual(plan);
+  });
+
+  it('selects one reference from each of seven groups', () => {
+    const planner = createSamplePlanner(546, 'a'.repeat(64), 7);
+    const batch = nextSampleBatch(planner);
+    expect(batch.pdfPages).toHaveLength(35);
+    const pages = batch.pdfPages.map(page => ({ pdf_page: page, scout: { character_count: 600 } }));
+    const selected = selectSamplePages(pages, 7, samplePlanFromPlanner(planner));
+    expect(selected.map(page => page.pdf_page)).toEqual(batch.partitions.map(group => group.pdfPages[0]));
+    expect(selected).toHaveLength(7);
   });
 
   it('falls back to the first five pages when the relevant interval has no text', () => {
@@ -123,7 +136,7 @@ describe('OCR model selection', () => {
     const front = nextSampleBatch(planner);
     expect(front).toMatchObject({ reason: 'first_pages_needed_for_text_pages', pdfPages: [1, 2, 3, 4, 5], partitions: [] });
     recordCharacterCounts(planner, new Map(front.pdfPages.map(pdfPage => [pdfPage, 600])));
-    expect(isSamplePlannerComplete(planner)).toBe(true);
+    expect(nextSampleBatch(planner)).toBeNull();
   });
 
   it('supplements a missing group from the other groups and replays the saved plan', () => {
@@ -133,7 +146,7 @@ describe('OCR model selection', () => {
       { from_pdf_page: 41, to_pdf_page: 50 },
     ];
     const counts = new Map([
-      [5, 600], [6, 550], [15, 650], [35, 700], [45, 800],
+      [5, 600], [6, 500], [15, 650], [25, 499], [35, 700], [45, 800],
     ]);
     const pages = Array.from({ length: 50 }, (_, index) => ({
       pdf_page: index + 1,
@@ -148,7 +161,7 @@ describe('OCR model selection', () => {
 
     const planner = createSamplePlanner(546, 'a'.repeat(64));
     const characterCounts = new Map();
-    while (isSamplePlannerComplete(planner) === false) {
+    while (true) {
       const batch = nextSampleBatch(planner);
       if (batch == null) break;
       for (const pdfPage of batch.pdfPages) {
@@ -158,6 +171,7 @@ describe('OCR model selection', () => {
       recordCharacterCounts(planner, characterCounts);
     }
     const savedPlan = samplePlanFromPlanner(planner);
+    expect(planner.partitions[2].drawnCount).toBe(planner.partitions[2].pdfPages.length);
     expect(replaySamplePlan(savedPlan, characterCounts)).toEqual(savedPlan);
   });
 

@@ -28,18 +28,19 @@ is absent, a hash differs, a stage is incomplete or an OCR run failed.
 
 ## Sampling
 
-Pages 1-5 are never benchmark samples. The remaining pages are divided into up
+In the diagnostic benchmark, pages 1-5 are never samples. The remaining pages are divided into up
 to five contiguous ranges. The page with the largest recognized non-whitespace
 character count is selected from each range. A selected page below 500
 characters is marked `low_density`. Fewer than five eligible pages makes the
 sample status `insufficient_sample`.
 
-`tools/select-ocr-model prepare` uses the same five ranges differently: it
-draws five seeded pages (PDF SHA-256 as seed) from each range before rendering
-or scouting any page, draws five more from a range without a satisfactory
-page (at least 500 recognized characters), supplements a still-missing range
-from the other ranges, and only then expands stepwise — finally including
-pages 1-5 if the relevant interval yields too few text pages. Every round and
+`tools/select-ocr-model prepare` divides the relevant interval into
+`sample_size` ranges (default five). It draws up to five pages per range
+using the PDF SHA-256 as seed, then repeats only in ranges without a page
+of at least 500 recognized non-whitespace characters until successful or
+exhausted. Only pages meeting this threshold can fill gaps from other
+ranges. If needed, further draws use the remaining ranges before pages
+1-5. Books of at most five pages include all pages immediately. Every round and
 its reason are recorded in `sample-plan.json`, and verification replays the
 plan from the PDF hash, page count and stored scout counts. The remaining
 pages are prepared by `recognize` after the model selection is verified.
