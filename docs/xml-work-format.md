@@ -147,8 +147,13 @@ dramaet, lagres ikke i digtteksten.
 
 Digtet indekseres normalt og vises under sin akt i værkets indholdsfortegnelse.
 Det bliver i samme udgivelse og flyttes ikke til et virtuelt udvalg eller
-*Andre digte*. Metadata fra digtets `<head>` vises kun på dets egen side;
-inline-noter i versene vises også i sammenhængen. Angiv kilde og sidetal på
+*Andre digte*. Metadata fra digtets `<head>` vises som udgangspunkt kun på
+dets egen side. Brug `context-heading="true"` på den indlejrede `<text>`,
+når titel og eventuel undertitel er trykt over versene i den omgivende tekst.
+Visningen genbruger `<title>` og `<subtitle>` som centrerede, unummererede
+linjer med én blank linje efter en eventuel undertitel. Gentag dem ikke
+i `<poetry>`. Inline-noter i versene vises også i
+sammenhængen. Angiv kilde og sidetal på
 samme måde som for andre tekster i udgivelsen. Ved flytning af en tidligere
 kopi bevares dens ID på den indlejrede tekst.
 
@@ -170,7 +175,10 @@ For indlejrede digte dannes oprindelsesnoten automatisk i sidepanelet og
 slutter med »Læs i sammenhæng«. Registrér ikke en gentagelse af denne note
 som en XML-note. Det valgfrie `text.parent_context` i tekst-JSON indeholder
 `title` og `parts`, der enten har `number` og `unit` (`akt`, `scene`, `optog`
-eller `optrin`) eller en scenetitel i `title`. Metadata udledes af værkets
+eller `optrin`) eller en scene- eller afsnitstitel i `title`. I prosaværker
+bruges bogens titel og den omgivende teksts overskrift. Noten viser også
+bogens forfatter, bind, udgivelsesår og digtets trykte sidetal, når de er
+angivet. For drama udledes metadata af værkets
 og sektionernes titler, den omgivende tekst og den seneste genkendelige
 sceneoverskrift før digtet. Et navngivet underværk som *Freyas Altar*
 foretrækkes frem for samlingens titel. Placering og linktekst gengives på
@@ -1432,6 +1440,11 @@ Noter paa vaerk- og tekstniveau:
 Paa vaerk- og tekstniveau skal `<note>` altid ligge i en `<notes>`-wrapper.
 En direkte `<note>` under `<workhead>` eller `<head>` er ugyldig. Noter og
 fodnoter i selve brødteksten kan fortsat staa direkte i tekstblokkene.
+
+Når en trykt fodnote har en anden, kendt ophavsmand end tekstens forfatter,
+angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote>`.
+Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
+`author` og `editorial="true"` udelukker hinanden.
 
 Attributter paa `<note>`:
 
