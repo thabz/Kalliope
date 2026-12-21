@@ -14,6 +14,7 @@ const contextHeading = text => {
       const content = safeGetInnerXML(part).trim().replace(/\r?\n\s*/g, ' ');
       lines.push(`<nonum><center><${style}>${content}</${style}></center></nonum>\n`);
     }
+    if (tag === 'subtitle') lines.push('\n');
   }
   return lines.join('');
 };
