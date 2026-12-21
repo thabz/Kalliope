@@ -27,6 +27,29 @@ Og visner.</poetry></body></text>
 const lines = blocks => blocks.flatMap(block => block.lines.map(([line]) => line)).join('\n');
 
 describe('contiguous embedded poems', () => {
+  it('shows the printed heading of Hyacintherne only once and keeps the first verse numbered 1', () => {
+    const doc = parse(`<text><body><pb n="160" facs="159.jpg"/><text id="poem" context-heading="true" context-indent="6">
+<head><title>Hyacintherne</title><subtitle>(Til Prof. Heiberg, hans Kone og Moder.)</subtitle></head>
+<body><poetry>Naar Vaaren atter paa Mark og Eng</poetry></body></text></body></text>`);
+    const [parent, poem] = Array.from(doc.getElementsByTagName('text'));
+    const block = buildTextBlocks(parent, collected).find(item => item.anchor === poem.getAttribute('id'));
+    const [title, subtitle, first] = block.lines;
+    expect(title[0]).toContain('<pb n="160" facs="159.jpg"/>');
+    expect(title[1].center).toBe(true);
+    expect(subtitle[1].center).toBe(true);
+    expect(title[1].num).toBeUndefined();
+    expect(subtitle[1].num).toBeUndefined();
+    expect(first[0].trim()).toBe('Naar Vaaren atter paa Mark og Eng');
+    expect(first[1].num).toBe(1);
+    const html = renderToStaticMarkup(<TextContent type="poetry" options={block.options} contentHtml={block.lines}/>);
+    expect(html.match(/Hyacintherne/g)).toHaveLength(1);
+    expect(html.match(/\(Til Prof\. Heiberg, hans Kone og Moder\.\)/g)).toHaveLength(1);
+    expect(lines(buildTextBlocks(poem, collected))).not.toMatch(/Hyacintherne|Til Prof\. Heiberg/);
+    poem.removeAttribute('context-heading');
+    const withoutHeading = buildTextBlocks(parent, collected).find(item => item.anchor === block.anchor);
+    expect(withoutHeading.lines[0][0]).toContain('Naar Vaaren');
+  });
+
   it('keeps signatures and headings aligned when the surrounding verse is indented', () => {
     const doc = parse(`<text><body><text id="poem" context-indent="6"><body><poetry>
 <nonum><center>Overskrift</center></nonum>

@@ -154,6 +154,7 @@
       <optional><attribute name="ignore-tests"><text/></attribute></optional>
       <optional><attribute name="context-font-size"><value>small</value></attribute></optional>
       <optional><attribute name="context-indent"><data type="nonNegativeInteger"/></attribute></optional>
+      <optional><attribute name="context-heading"><value>true</value></attribute></optional>
       <optional><attribute name="context-quotes"><value>stanzas</value></attribute></optional>
       <ref name="mixed"/>
     </element>

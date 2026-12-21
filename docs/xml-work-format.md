@@ -147,8 +147,12 @@ dramaet, lagres ikke i digtteksten.
 
 Digtet indekseres normalt og vises under sin akt i værkets indholdsfortegnelse.
 Det bliver i samme udgivelse og flyttes ikke til et virtuelt udvalg eller
-*Andre digte*. Metadata fra digtets `<head>` vises kun på dets egen side;
-inline-noter i versene vises også i sammenhængen. Angiv kilde og sidetal på
+*Andre digte*. Metadata fra digtets `<head>` vises som udgangspunkt kun på
+dets egen side. Brug `context-heading="true"` på den indlejrede `<text>`,
+når titel og eventuel undertitel er trykt over versene i den omgivende tekst.
+Visningen genbruger `<title>` og `<subtitle>` som centrerede, unummererede
+linjer. Gentag dem ikke i `<poetry>`. Inline-noter i versene vises også i
+sammenhængen. Angiv kilde og sidetal på
 samme måde som for andre tekster i udgivelsen. Ved flytning af en tidligere
 kopi bevares dens ID på den indlejrede tekst.
 
