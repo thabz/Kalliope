@@ -454,14 +454,18 @@ const renderXmlString = (inputString) => {
         const note = node.cloneNode(true);
         const first = note.firstChild;
         const editorial = node.getAttribute('editorial') === 'true';
-        const authorMarker = editorial === false && first?.nodeType === 3
+        const author = node.hasAttribute('author_name') ? {
+          name: node.getAttribute('author_name'),
+          label: node.getAttribute('author_label'),
+        } : null;
+        const authorMarker = author == null && editorial === false && first?.nodeType === 3
           ? first.textContent.match(/^\s*(\*+(?:\))?)\s*/)?.[1] ?? null
           : null;
         if (authorMarker != null) {
           first.textContent = first.textContent.replace(/^\s*\*+(?:\))?\s*/, '');
         }
         const noteContent = handle_nodes(note.childNodes);
-        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} editorial={editorial} />;
+        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} author={author} editorial={editorial} />;
       }
       case 'sc':
         return (

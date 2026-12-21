@@ -145,6 +145,20 @@ describe('text page breadcrumbs', () => {
     expect(html.split(`>${label}</a>`)).toHaveLength(2);
   });
 
+  it('identifies the prose volume, its author and the printed pages of a guest poem', () => {
+    const data = JSON.parse(JSON.stringify(textData));
+    const bibliography = { authors: [{ name: 'Johanne Luise Heiberg' }], volume: '1', year: '1913' };
+    data.work = { ...data.work, type: 'prose', title: 'Et Liv gjenoplevet i Erindringen', sources: { default: { bibliography } } };
+    data.text.parent_text_id = 'chapter';
+    data.text.parent_context = { title: 'I. 1812—1842', parts: [{ title: 'Johan Ludvig Heiberg' }] };
+    data.text.source = { pages: '125' };
+    const html = renderToStaticMarkup(<LangContext.Provider value="da"><TextPage {...data} lang="da" /></LangContext.Provider>);
+    expect(html.replace(/<[^>]+>/g, '')).toContain(
+      'Fra afsnittet »Johan Ludvig Heiberg« i Johanne Luise Heiberg: Et Liv gjenoplevet i Erindringen, bind 1 (1913), s. 125. Læs i sammenhæng'
+    );
+    expect(html).toContain(`/da/text/chapter#embedded-${data.text.id}`);
+  });
+
   it('uses the work title for existing parent links without freshly built context metadata', () => {
     const data = JSON.parse(JSON.stringify(textData));
     data.text.parent_text_id = 'act';
