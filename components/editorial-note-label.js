@@ -3,13 +3,15 @@ import LangContext from '../common/LangContext.js';
 import _ from '../common/translations.js';
 import Tooltip from './tooltip.js';
 
-const EditorialNoteLabel = () => {
+const EditorialNoteLabel = ({ author }) => {
   const lang = useContext(LangContext);
-  const explanation = _('Kalliopes redaktionelle note', lang);
+  const explanation = author == null
+    ? _('Kalliopes redaktionelle note', lang)
+    : _('Note af {name}', lang, { name: author.name });
   return (
     <span className="editorial-note-label">
       <Tooltip text={explanation} ariaLabel={explanation} focusable>
-        Kalliope
+        {author?.label ?? 'Kalliope'}
       </Tooltip>
       <style jsx>{`
         .editorial-note-label {

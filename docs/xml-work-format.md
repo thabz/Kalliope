@@ -1441,6 +1441,11 @@ Paa vaerk- og tekstniveau skal `<note>` altid ligge i en `<notes>`-wrapper.
 En direkte `<note>` under `<workhead>` eller `<head>` er ugyldig. Noter og
 fodnoter i selve brødteksten kan fortsat staa direkte i tekstblokkene.
 
+Når en trykt fodnote har en anden, kendt ophavsmand end tekstens forfatter,
+angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote>`.
+Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
+`author` og `editorial="true"` udelukker hinanden.
+
 Attributter paa `<note>`:
 
 - `type`: bruges fx til `credits` og `source`.

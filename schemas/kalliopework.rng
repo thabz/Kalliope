@@ -788,7 +788,18 @@
     <ref name="inlineWithoutLineMarkers"/>
   </define>
 
-  <define name="footnote"><element name="footnote"><optional><attribute name="editorial"><value>true</value></attribute></optional><optional><attribute name="type"><value>errata</value></attribute></optional><ref name="noteContent"/></element></define>
+  <define name="footnote">
+    <element name="footnote">
+      <optional>
+        <choice>
+          <attribute name="editorial"><value>true</value></attribute>
+          <attribute name="author"><data type="NCName"/></attribute>
+        </choice>
+      </optional>
+      <optional><attribute name="type"><value>errata</value></attribute></optional>
+      <ref name="noteContent"/>
+    </element>
+  </define>
   <define name="biblio"><element name="biblio"><ref name="simpleElement"/></element></define>
   <define name="asterism"><element name="asterism"><ref name="simpleElement"/></element></define>
   <define name="blockquote">
