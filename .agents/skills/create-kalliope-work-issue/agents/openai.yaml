@@ -1,0 +1,4 @@
+interface:
+  display_name: "Opret et værkissue på Kalliope"
+  short_description: "Undersøg kilder, tjek PDF’er og opret et værkissue"
+  default_prompt: "Brug $create-kalliope-work-issue til at oprette et issue for dette værk med kildekontrol, sidetal og labels."
