@@ -1,4 +1,13 @@
 const translations = {
+  'en*Fra afsnittet »{section}« i': 'From the section “{section}” in',
+  'de*Fra afsnittet »{section}« i': 'Aus dem Abschnitt „{section}“ in',
+  'fr*Fra afsnittet »{section}« i': 'Extrait de la section « {section} » de',
+  'en*bind {volume}': 'vol. {volume}',
+  'de*bind {volume}': 'Bd. {volume}',
+  'fr*bind {volume}': 't. {volume}',
+  'en*s. {pages}': 'p. {pages}',
+  'de*s. {pages}': 'S. {pages}',
+  'fr*s. {pages}': 'p. {pages}',
   'en*Fra': 'From',
   'de*Fra': 'Aus',
   'fr*Fra': 'Extrait de l’œuvre',
