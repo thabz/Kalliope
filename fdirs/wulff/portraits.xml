@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pictures>
-  <picture src="p1.jpg" primary="true" square-src="p1-square.jpg">
-    <i>Peter Frederik Wulff</i>, 1800-tallet.
+  <picture src="p1.jpg" primary="true" square-src="p1-square.jpg" year="1840">
+    Em. Bærentzen: <i>Peter Frederik Wulff</i>, 1840, maleri. Privateje.
     <!-- https://commons.wikimedia.org/wiki/File:Peter_Frederik_Wulff_(1774-1842).jpg
     Wikimedia Commons (PD-Art, PD-old-70) efter Geni, profil 6000000001305243921.
-    Kunstner, teknik, præcis datering, mål, samling og inventarnummer er ikke dokumenteret.
-    DBL omtaler både Bærentzens maleri fra 1840 og kopier af det. Det konkrete forlæg er uafklaret. -->
-    <!-- metadata checked: 2026-12-20 -->
+    Udstillingskataloget gengiver portrættet og angiver kunstner, år og privateje på PDF-s. 8:
+    https://www.visithcandersen.dk/hca_vingaardstraede.pdf#page=8
+    DBL omtaler også kopier. Det konkrete eksemplar på Commons er ikke identificeret.
+    https://biografiskleksikon.lex.dk/Peter_Wulff_-_f%C3%B8dt_1774
+    Materialer, mål og inventarnummer er ikke dokumenteret. -->
+    <!-- metadata checked: 2026-12-21 -->
+  </picture>
+  <picture src="p2.jpg" year="1844">
+    <i>Peter Frederik Wulff</i>, litografi fra Em. Bærentzen &amp; Co.s litografiske Institut,
+    <i>Ny Portefeuille</i>, 1844, bd. 2, mellem sp. 52 og 53.
+    <!-- https://archive.org/details/ny-portefeuille-1844-bind-2/page/n36/mode/1up
+    Internet Archive (Public Domain Mark 1.0). Bladets margener er beskåret.
+    Trykket angiver »Em. Bærentzen &amp; Co lith. Inst.«. Den enkelte litograf,
+    fysiske mål, samling og inventarnummer er ikke dokumenteret på bladet. -->
+    <!-- metadata checked: 2026-12-21 -->
   </picture>
 </pictures>
