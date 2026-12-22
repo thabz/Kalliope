@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1915" author="langsted" status="incomplete" type="poetry">
+<kalliopework id="1915" author="langsted" status="complete" type="poetry">
 <workhead>
   <title>Asters</title>
   <subtitle>Nye Digte (1905–1915)</subtitle>
@@ -9,6 +9,9 @@
   <pictures>
     <picture type="titlepage" src="1915-p1.jpg" primary="true"><transcription>Asters / Nye Digte / (1905–1915) / af / Adolf Langsted // København / A/S J. H. Schultz’ Forlagsboghandel / Trykt hos J. H. Schultz A/S / MCMXV</transcription></picture>
   </pictures>
+  <notes>
+    <note editorial="true" type="credits">Bidrag fra Thomas Baun.</note>
+  </notes>
   <source facsimile="130001749316-color" facsimile-pages-num="93" facsimile-pages-offset="7" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763">
     <title>Asters. Nye Digte (1905–1915)</title>
     <place>København</place>
@@ -16,6 +19,10 @@
     <printer>J. H. Schultz A/S</printer>
     <year>1915</year>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 18ea49173. -->
+  <proofreadings>
+    <proofreading model="Claude Opus" datetime="2026-12-22T09:58:25+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -26,7 +33,7 @@
     <note>Uden overskrift i bogen; noten er trykt i kursiv på et blad foran digtene.</note>
   </notes>
   <source facsimile-pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -44,7 +51,7 @@ Paris, den 27. August 1914.
   <title>Den første Flyver</title>
   <firstline>Ikaros, du, som fløj paa glitrende Rovfuglevinger</firstline>
   <source pages="7-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -92,7 +99,7 @@ Mangen en Laurbærkrans besprængtes med Vinderens Blod!
   <subtitle>[En Episode fra Aaret 490 f. Kr. Afstanden fra Marathon til Athen: 6 Mil. Nu den fastsatte Norm for et saakaldet „Marathonløb“.]</subtitle>
   <firstline>Endt er Slaget. Men paa Valen</firstline>
   <source pages="9-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -199,7 +206,7 @@ men for Sejr i Livets Vaar!
     <event>1910-09-27</event>
   </dates>
   <source pages="13-15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -273,7 +280,7 @@ Med Ikaros du fløj — til Ærens Tind.
   <title>Det traadte Spor</title>
   <firstline>Det var sig den unge Gartner</firstline>
   <source pages="16-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -398,7 +405,7 @@ det skal vi glatte tilsidst“. —
   <subtitle>En Ridehoppes Saga</subtitle>
   <firstline>Stella hed en prægtig Skimmel</firstline>
   <source pages="20-24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -548,7 +555,7 @@ fejres i — et Feeri!
   <subtitle>[JOSEPH MICHAELSEN, „Verdenspost-Unionens“ Stifter, hvis Navn ikke kom paa Berner-Monumentet.]</subtitle>
   <firstline>Joseph Michélsen! — Ej dit Navn med luegylden Skrift</firstline>
   <source pages="25-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -605,7 +612,7 @@ vil tænke paa det „glemte“ Navn, der aldrig blev bekendt.
   <title>Den blinde Pige ved Vejen</title>
   <firstline>Den blinde Pige vælger sin Plads ved Vejens Bred</firstline>
   <source pages="27-28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -648,7 +655,7 @@ til Varsko for den blinde, af Gud i Naade tændt.
   <subtitle>Et Nytaarsdigt</subtitle>
   <firstline>Vi sidder alle i Ventesalen</firstline>
   <source pages="29-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -711,7 +718,7 @@ den bedste, Mennesket end har kendt.
   <title>Uden for Staden</title>
   <firstline>Et Mørke skummelt og nattesort</firstline>
   <source pages="31-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -762,7 +769,7 @@ naar Jesus gaar ind i Staden.
   <title>Paaske-Sol</title>
   <firstline>Bag Kirkepillen jeg stod — en fremmed</firstline>
   <source pages="33-34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -815,7 +822,7 @@ er Livets Siesta paa denne Jord.
   <title>De to Haver</title>
   <firstline>Der laa en dejlig Have i Paradisets Dal</firstline>
   <source pages="35-36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -886,7 +893,7 @@ thi — Paradis, det ligger bag om Jerusalem.
   <title>Er du ej en Træl?</title>
   <firstline>Er du ej en Træl og bygger med paa Pyramiden</firstline>
   <source pages="37-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -923,7 +930,7 @@ der er Tanker tænkte for den, der synes glemt.
   <title>Under Korset</title>
   <firstline>De var mange, som slog Følge</firstline>
   <source pages="39-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1016,7 +1023,7 @@ og — <i>her</i> lodes hun med Fred!
   <title>Et Jule-Motiv</title>
   <firstline>Du kan sidde trygt i Læ</firstline>
   <source pages="42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1034,7 +1041,7 @@ men du selv skal ned paa Knæ!
   <title>Hjem til Jul</title>
   <firstline>Fjernt fra Hjemmet — ingen Jul</firstline>
   <source pages="43-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1093,7 +1100,7 @@ under Livets evigt grønne Grene.
   <title>Udsigt til Jul</title>
   <firstline>Har du et Vindu aabent imod Jerusalem</firstline>
   <source pages="45-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph>
@@ -1152,7 +1159,7 @@ og — selv i Løvekulen — bevare frelst din Sjæl!
   </subtitle>
   <firstline>Vær mig hilset, I Minder fra Ungdommens Aar</firstline>
   <source pages="47-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1242,7 +1249,7 @@ i et Skær som af Perlemorsglans.
   <subtitle>Père Lachaise. Paris.</subtitle>
   <firstline>Allehelgens Aften rinder ind</firstline>
   <source pages="50-51"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1310,7 +1317,7 @@ hist maa knyttes for al Evighed.
   <title>Et Monument</title>
   <firstline>Lydløst Allehelgensdagen dør</firstline>
   <source pages="52-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1368,7 +1375,7 @@ skønt forklarer Dødens Ørkenvej.
   <title>Den Fremmede</title>
   <firstline>Han kommer ellers ikke paa nogen Kirkegaard</firstline>
   <source pages="53-54"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1411,7 +1418,7 @@ sin egen stille Messe for een, hans Sjæl fik kær.
   <title>De Helliges Samfund</title>
   <firstline>Ak! Allesjæle! — Det er, som klinger</firstline>
   <source pages="55-58"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1542,7 +1549,7 @@ Det er, som kalder de paa vort Navn.
   </subtitle>
   <firstline>Danmarks Svanerede</firstline>
   <source pages="59-60"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1611,7 +1618,7 @@ over Svanetrækket!
   <subtitle>En Hilsen fra det Fjerne</subtitle>
   <firstline>Vel mødt vor Ungdoms Minder</firstline>
   <source pages="61-62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1685,7 +1692,7 @@ saa vidt, saa langt vi kan.
     <note>Mottoet står i bogen under afdelingens titel »Mo’rs Dreng« og gælder hele digtkredsen.</note>
   </notes>
   <source pages="63-64"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph>
@@ -1750,7 +1757,7 @@ Jeg glemmer Dødens Haand og Gravens Tue,
   </subtitle>
   <firstline>Kære Dreng! Tro ikke, at din Moder</firstline>
   <source pages="65-66"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1819,7 +1826,7 @@ der, hvor Længslen bygger. — Tro <i>din Mo’r</i>.
   <subtitle><i>Til Fru Hanne Villadsen, Varde.</i></subtitle>
   <firstline>Min egen kære, lille Mor</firstline>
   <source pages="67-69"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1929,7 +1936,7 @@ og — Kysset, som jeg plejer.
   <indextitle>Bedstes Død</indextitle>
   <firstline>Min egen Dreng! Dit Julebrev det skal i Dag du faa</firstline>
   <source pages="70-71"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1984,7 +1991,7 @@ Ja, styr imod det gode Haab og far saa Gud i Vold.
   <subtitle><i>Til Fru Hanne Villadsen. Varde.</i></subtitle>
   <firstline>Ak! — Bedste død og borte</firstline>
   <source pages="71-73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2085,7 +2092,7 @@ snart mod din Rude slaar!
   </subtitle>
   <firstline>Det er Jul nu igen. — Ak, hvor Aarene rinde</firstline>
   <source pages="74-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2143,7 +2150,7 @@ fattes ind i min store, guldbladede Bog.
   </subtitle>
   <firstline>Kære! Jeg sidder her og ser mig blind paa dit Billed</firstline>
   <source pages="75-76"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2213,7 +2220,7 @@ og jeg holder usvigeligt Barnebilledet fast.
   <subtitle><i>Til Fru Hanne Villadsen, Varde.</i></subtitle>
   <firstline>Min egen kære, lille Mo’r</firstline>
   <source pages="77-78"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2284,7 +2291,7 @@ et Kys og — <i>begge</i> Hænder.
   <subtitle>[Knud Villadsen i sin Moders Hjem — samme Nat efter Læsningen af „De gamle Breve“.]</subtitle>
   <firstline>Nu er det dig, der drog paa Langfart ud</firstline>
   <source pages="78-79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
