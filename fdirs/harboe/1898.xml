@@ -32,6 +32,7 @@
   <title>Mod Høst</title>
   <firstline>Saa svandt da Foraars</firstline>
   <source pages="5-10" facsimile-pages="12-17"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -184,6 +185,7 @@ sig Vej gennem Tjørn.
   <title>Fugletræk</title>
   <firstline>Naar ude bag Bakkernes mørknende Rand</firstline>
   <source pages="11" facsimile-pages="18"/>
+  <keywords>lyrik,allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -215,6 +217,15 @@ og trætte de synke mod Jord under Himmelens Stjærne.
   <subtitle>(Belgien)</subtitle>
   <firstline>Igennem Bjærgets Indre frem vi skred</firstline>
   <source pages="12-17" facsimile-pages="19-24"/>
+  <keywords>fortaelling,lyrik</keywords>
+  <places>
+    <place ref="caves-of-han" relation="setting" primary="true"/>
+    <place ref="han-sur-lesse" relation="mentioned"/>
+    <place ref="belgium" relation="mentioned"/>
+    <place ref="lethe" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -346,6 +357,10 @@ jeg ved, hvad Rigdom <i>Livet</i> har i Eje.
   <title>Holger Drachmann</title>
   <firstline>Havets lysende Bølger</firstline>
   <source pages="18-22" facsimile-pages="25-29"/>
+  <keywords>drachmann,enkomion,apostrofe</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -457,6 +472,7 @@ med Tak om Mesterens Billed.
   <title>Gylden Aften</title>
   <firstline>Det er en Stund saa underfuld</firstline>
   <source pages="23-24" facsimile-pages="30-31"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -494,6 +510,7 @@ i Aftensolens Glød.
   <title>Nat</title>
   <firstline>Glid ud, min Baad, for Nattens Vind</firstline>
   <source pages="25-26" facsimile-pages="32-33"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -536,6 +553,7 @@ til Himlens Kyst du rækker.
   <title>Dagen havde tusinde Strenge</title>
   <firstline>Dagen havde tusinde Strenge</firstline>
   <source pages="27-28" facsimile-pages="34-35"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -583,6 +601,7 @@ til den svinger sig træt og døer.
   <title>Havfruen</title>
   <firstline>Havet ligger saa silkeblødt</firstline>
   <source pages="29-32" facsimile-pages="36-39"/>
+  <keywords>ballade</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -672,6 +691,7 @@ dødbleg mod Bunden glider.
   <title>Igennem Himmelrummet</title>
   <firstline>Igennem Himmelrummet Jorden drager</firstline>
   <source pages="33-34" facsimile-pages="40-41"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -713,6 +733,13 @@ sig mere træt i Evighedens Have.
   </subtitle>
   <firstline>Nu blive Aftnerne lange</firstline>
   <source pages="35-38" facsimile-pages="42-45"/>
+  <keywords>lejlighedsdigtning,drikkevise</keywords>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="florence-cathedral" relation="mentioned"/>
+    <place ref="florence" relation="mentioned"/>
+    <place ref="tuscany" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -806,6 +833,10 @@ med Tak for dit Solskinsbud.
   <title>Paradisets Have</title>
   <firstline>De Lærde gransked fordum for at finde</firstline>
   <source pages="39-41" facsimile-pages="46-48"/>
+  <keywords>allegori</keywords>
+  <places>
+    <place ref="eden" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -872,6 +903,7 @@ vort tabte Paradis paany er skabt.
   <title>Brand ombord</title>
   <firstline>Fyr under Kedlen og Dampen op!</firstline>
   <source pages="42-46" facsimile-pages="49-53"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -964,6 +996,7 @@ Saa sprang han fraborde, og Baadene roed fra Vraget.
   <title>Niels Bøje</title>
   <firstline>Ved Morgengry var det roligt Vejr</firstline>
   <source pages="47-59" facsimile-pages="54-66"/>
+  <keywords>ballade</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1228,6 +1261,7 @@ gennem den fygende Klit.
   <title>Aften og Nat</title>
   <firstline>Jeg sad ved mit Vindu alene</firstline>
   <source pages="60-62" facsimile-pages="67-69"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1295,6 +1329,7 @@ ad Himmelvejene skride.
   <title>Nøgne Grene</title>
   <firstline>Paa Bakkeskrænten staa de store Linde</firstline>
   <source pages="63-64" facsimile-pages="70-71"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1342,6 +1377,7 @@ Kæmp for dit Liv og hjælp og støt de svage.
   <title>Hvem ved — ?</title>
   <firstline>Hvem ved, hvad Døden gemmer</firstline>
   <source pages="65-66" facsimile-pages="72-73"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1394,6 +1430,10 @@ og frygtløs møde min Død.
   <title>Stormklokken ved Rhinen</title>
   <firstline>Der hænger i Kirkens Rødstens Taarn</firstline>
   <source pages="67-71" facsimile-pages="74-78"/>
+  <keywords>ballade</keywords>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1505,6 +1545,7 @@ og venter, hans Tegn skulde lyde.
   <title>Maaneskin</title>
   <firstline>Nej ikke Klaveret i Aften!</firstline>
   <source pages="72-73" facsimile-pages="79-80"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1557,6 +1598,7 @@ blaahvide Perlemor.
   <title>Foraar</title>
   <firstline>Hun er i sin pureste Ungdom</firstline>
   <source pages="74-76" facsimile-pages="81-83"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1624,7 +1666,7 @@ før Knoppen folded det ud.
 </body>
 </text>
 
-<section id="harboe2026122220">
+<section>
 <head>
   <title>Smaa Vers</title>
 </head>
@@ -1635,6 +1677,7 @@ før Knoppen folded det ud.
   <title>Fattig Spillemand</title>
   <firstline>Han har kun én Streng paa Fiolen</firstline>
   <source pages="77" facsimile-pages="84"/>
+  <keywords>lyrik,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1656,6 +1699,7 @@ en stakkels skælvende Streng.
   <title>Aften</title>
   <firstline>Nu ganger den Dag mod den stille Kvæld</firstline>
   <source pages="77" facsimile-pages="84"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1673,6 +1717,7 @@ der længes et taareblankt Blik i hver eneste Rude.
   <title>Efter Solnedgang</title>
   <firstline>Solen gik ned i Purpur og Guld</firstline>
   <source pages="78" facsimile-pages="85"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1693,6 +1738,15 @@ perleklare Vinger over skumrende Muld.
   <title>Vin</title>
   <firstline>Morgengry er som Vin fra Kap</firstline>
   <source pages="78" facsimile-pages="85"/>
+  <keywords>lyrik,metafor</keywords>
+  <places>
+    <place ref="cape-colony" relation="mentioned"/>
+    <place ref="tagus" relation="mentioned"/>
+    <place ref="lisbon" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="moselle" relation="mentioned"/>
+    <place ref="rhine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1716,6 +1770,7 @@ og drikkes af grønligt Krystal.
   <title>Vinter-Maaneskin</title>
   <firstline>En Himmel kølig og klar som Glas</firstline>
   <source pages="79" facsimile-pages="86"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1744,6 +1799,10 @@ der hvid gennem Glashavet drager.
   <subtitle>(1896)</subtitle>
   <firstline>Der strømmer et Bud ad den dirrende Traad</firstline>
   <source pages="80-82" facsimile-pages="87-89"/>
+  <keywords>lejlighedsdigtning,enkomion</keywords>
+  <places>
+    <place ref="north-pole" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1795,6 +1854,7 @@ Derfor Hatten i Haand for de kække.
   <firstline>Saa lagde han sin Vandringsstav</firstline>
   <dates><event>1897-03-01</event></dates>
   <source pages="83-86" facsimile-pages="90-93"/>
+  <keywords>lejlighedsdigtning,elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1884,6 +1944,10 @@ tør for sin Herre træde.
   <title>Adam og Eva</title>
   <firstline>I Dalen laa Hytten af Ler og af Grene</firstline>
   <source pages="87-95" facsimile-pages="94-102"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2050,6 +2114,14 @@ Som Storm over Sletten Ordene drage:
   <title>Golgatha</title>
   <firstline>Jeg maner for mit indre Øje frem</firstline>
   <source pages="96-104" facsimile-pages="103-111"/>
+  <keywords>fortaelling,apostrofe</keywords>
+  <places>
+    <place ref="golgotha" relation="setting" primary="true"/>
+    <place ref="jerusalem" relation="setting"/>
+    <place ref="judea" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2249,6 +2321,11 @@ Sang og Vin skal sprede Nattens Drømme.
   <title>Kirken</title>
   <firstline>Han sejred, den fattige Jesus</firstline>
   <source pages="105-109" facsimile-pages="112-116"/>
+  <keywords>laeredigt</keywords>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="judea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2365,6 +2442,12 @@ naar Jærntid og Blodtid har Ende.
   <title>Barndommens By</title>
   <firstline>Der ligger i Skjul bag Bakkerne nede</firstline>
   <source pages="110-113" facsimile-pages="117-120"/>
+  <keywords>idyl,apostrofe</keywords>
+  <places>
+    <place ref="skaelskoer" relation="subject" primary="true"/>
+    <place ref="skaelskoer-fjord" relation="setting"/>
+    <place ref="skaelskoer-nor" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2455,6 +2538,7 @@ du lille By med de lyse Minder.
   <title>Mit Hjem</title>
   <firstline>Der er Solskin om mit Hus</firstline>
   <source pages="114-115" facsimile-pages="121-122"/>
+  <keywords>idyl,anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2502,6 +2586,13 @@ maa jeg vel dig vide.
   <title>Ude</title>
   <firstline>Jeg sidder og ser mod en snavset Mur</firstline>
   <source pages="116-120" facsimile-pages="123-127"/>
+  <keywords>lyrik,apostrofe</keywords>
+  <places>
+    <place ref="helgenaes" relation="setting"/>
+    <place ref="djursland" relation="mentioned"/>
+    <place ref="mols" relation="setting"/>
+    <place ref="sletterhage-lighthouse" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -420,6 +420,11 @@
     <alias>Bayerland</alias>
     <parent ref="germany"/>
   </place>
+  <place id="belgium">
+    <name>Belgien</name>
+    <wikidata>Q31</wikidata>
+    <type>country</type>
+  </place>
   <place id="bellevue-schierensee">
     <name>Bellevue ved Schierensee</name>
     <type>summerhouse</type>
@@ -724,6 +729,13 @@
     <type>cape</type>
     <!-- Ude og Hjemme, s. 278-282. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="cape-colony">
+    <name>Kaplandet</name>
+    <wikidata>Q370736</wikidata>
+    <type>historical region</type>
+    <alias>Kap</alias>
+    <parent ref="africa"/>
+  </place>
   <place id="capitoline-hill">
     <name>Kapitol</name>
     <canonical-name>Capitoline Hill</canonical-name>
@@ -787,6 +799,13 @@
     <name>Catalonien</name>
     <type>region</type>
     <parent ref="spain"/>
+  </place>
+  <place id="caves-of-han">
+    <name>Grotterne ved Han</name>
+    <wikidata>Q571145</wikidata>
+    <type>cave</type>
+    <alias>Grottes de Han</alias>
+    <parent ref="han-sur-lesse"/>
   </place>
   <place id="cayster">
     <name>Kaystros</name>
@@ -1075,6 +1094,12 @@
     <type>island/urban district</type>
     <alias>Diurgaarden</alias>
     <parent ref="stockholm"/>
+  </place>
+  <place id="djursland">
+    <name>Djursland</name>
+    <wikidata>Q906866</wikidata>
+    <type>peninsula</type>
+    <parent ref="jutland"/>
   </place>
   <place id="dover">
     <name>Dover</name>
@@ -2017,6 +2042,13 @@
     <wikidata>Q4062</wikidata>
     <type>city</type>
   </place>
+  <place id="han-sur-lesse">
+    <name>Han-sur-Lesse</name>
+    <wikidata>Q1026218</wikidata>
+    <type>village</type>
+    <alias>Han</alias>
+    <parent ref="belgium"/>
+  </place>
   <place id="handegg-falls">
     <name>Handeckfaldet</name>
     <canonical-name>Handek</canonical-name>
@@ -2107,6 +2139,12 @@
     <alias>St. Helenes Kilde</alias>
     <alias>Helene Kilde</alias>
     <parent ref="tisvilde"/>
+  </place>
+  <place id="helgenaes">
+    <name>Helgenæs</name>
+    <wikidata>Q117357</wikidata>
+    <type>peninsula</type>
+    <parent ref="djursland"/>
   </place>
   <place id="helheim">
     <name>Helheim</name>
@@ -2967,6 +3005,13 @@
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
+  <place id="lisbon">
+    <name>Lissabon</name>
+    <wikidata>Q597</wikidata>
+    <type>city</type>
+    <alias>Lisboa</alias>
+    <parent ref="portugal"/>
+  </place>
   <place id="liselund">
     <name>Liselund</name>
     <type>manor</type>
@@ -3293,6 +3338,13 @@
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
     <!-- https://dengang.dk/noerrebro-et-kvarter-i-byen/ -->
   </place>
+  <place id="mols">
+    <name>Mols</name>
+    <wikidata>Q659704</wikidata>
+    <type>peninsula</type>
+    <alias>Molsland</alias>
+    <parent ref="djursland"/>
+  </place>
   <place id="mons-klint">
     <name>Møns Klint</name>
     <wikidata>Q1517331</wikidata>
@@ -3357,6 +3409,12 @@
     <type>city</type>
     <alias>Moskwa</alias>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="moselle">
+    <name>Mosel</name>
+    <wikidata>Q1667</wikidata>
+    <type>river</type>
+    <alias>Moselle</alias>
   </place>
   <place id="mosken">
     <name>Mosken</name>
@@ -4756,6 +4814,25 @@
     <parent ref="vatican-city"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="skaelskoer">
+    <name>Skælskør</name>
+    <wikidata>Q1668279</wikidata>
+    <type>town</type>
+    <alias>Skelskør</alias>
+    <parent ref="zealand"/>
+  </place>
+  <place id="skaelskoer-fjord">
+    <name>Skælskør Fjord</name>
+    <type>fjord</type>
+    <parent ref="zealand"/>
+    <!-- https://www.bykontoret.dk/om-skaelskoer/ -->
+  </place>
+  <place id="skaelskoer-nor">
+    <name>Skælskør Nor</name>
+    <wikidata>Q31193475</wikidata>
+    <type>lake</type>
+    <parent ref="zealand"/>
+  </place>
   <place id="skagen">
     <name>Skagen</name>
     <type>town</type>
@@ -4824,6 +4901,12 @@
     <name>Slagelse</name>
     <wikidata>Q3414556</wikidata>
     <type>city</type>
+  </place>
+  <place id="sletterhage-lighthouse">
+    <name>Sletterhage Fyr</name>
+    <wikidata>Q2294118</wikidata>
+    <type>lighthouse</type>
+    <parent ref="helgenaes"/>
   </place>
   <place id="snolderod">
     <name>Snolderød</name>
@@ -5186,6 +5269,12 @@
     <type>island</type>
     <alias>Thorsing</alias>
   </place>
+  <place id="tagus">
+    <name>Tajo</name>
+    <wikidata>Q14294</wikidata>
+    <type>river</type>
+    <alias>Tejo</alias>
+  </place>
   <place id="tahiti">
     <name>Tahiti</name>
     <type>island</type>
@@ -5447,6 +5536,13 @@
     <name>Tyrkiet</name>
     <wikidata>Q43</wikidata>
     <type>country</type>
+  </place>
+  <place id="tuscany">
+    <name>Toscana</name>
+    <wikidata>Q1273</wikidata>
+    <type>region</type>
+    <alias>Toskana</alias>
+    <parent ref="italy"/>
   </place>
   <place id="tusculum">
     <name>Tusculum</name>
