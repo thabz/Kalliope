@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<person id="hansenc" country="dk" lang="da" type="artist">
+<person id="hansenc" country="dk" lang="da" type="poet">
   <name>
     <firstname>Constantin</firstname>
     <lastname>Hansen</lastname>
@@ -15,6 +15,7 @@
       <place inon="on">Frederiksberg</place>
     </dead>
   </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
   <identifiers>
     <wikidata>Q539474</wikidata>
     <wikipedia-da>Constantin Hansen</wikipedia-da>
