@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1848" author="heibergjohanne" status="incomplete" type="prose">
+<kalliopework id="1848" author="heibergjohanne" status="complete" type="prose">
 <workhead>
   <title>En Søndag paa Amager</title>
   <subtitle>Vaudeville i een Act</subtitle>
@@ -20,14 +20,18 @@
     <printer>Bianco Luno</printer>
     <year>1848</year>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 5c6cd01ea. -->
+  <proofreadings>
+    <proofreading model="Claude Opus" datetime="2026-12-22T02:10:41+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
-<text id="heibergjohanne2026122130" skip-index="true">
+<text id="heibergjohanne2026122201" skip-index="true">
 <head>
   <title>Personerne</title>
   <source pages="4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <front>
 <castList>
@@ -56,12 +60,13 @@
 </front>
 </text>
 
-<text id="heibergjohanne2026122131">
+<!-- Hans siger »høre paa paa« i trykket, s. 71 (075.jpg). -->
+<text id="heibergjohanne2026122202" ignore-tests="repeated-adjacent-word">
 <head>
   <title>En Søndag paa Amager</title>
   <subtitle>Vaudeville i een Act</subtitle>
   <source pages="5-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -79,12 +84,12 @@
 <center><w>Jepsen.</w></center>
     Hvorledes er det, De taler, min unge Herre! Forbød Bønderne? Jo pyt, nu løber vi om! Bønderne ere ikke Gjæs, fordi de ere graae, siger Ordsproget.
 </prose>
-<text id="heibergjohanne2026122132">
+<text id="heibergjohanne2026122203">
 <head>
   <firstline>Nei Bonden, min Faer, er en Magt i vor Stat</firstline>
   <source pages="7-8"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -190,12 +195,12 @@ Ja det kan være det Samme.
 <center>Fjerde Scene.</center>
 <center><b>Inger.</b> <b>Lisbet</b> kommer fra Markerne.</center>
 </prose>
-<text id="heibergjohanne2026122133">
+<text id="heibergjohanne2026122204">
 <head>
   <firstline>Min kjære lille Søster</firstline>
   <source pages="14-16"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -348,12 +353,12 @@ Hos Guds Engle smaa.
 <center><w>Rasmus.</w></center>
     Aa Du mener det ikke, det er bare Poliskerie.
 </prose>
-<text id="heibergjohanne2026122134">
+<text id="heibergjohanne2026122205">
 <head>
   <firstline>Kom, min Skat! hør Dandsen kalder os</firstline>
   <source pages="22-24"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -454,12 +459,12 @@ Dandse med Dig vil jeg ei! nei!
 <pb n="27" facs="031.jpg"/><center><w>Lisbet.</w></center>
     Ja det er kjedeligt, Jokum, at Du aldrig siger noget rigtigt.
 </prose>
-<text id="heibergjohanne2026122135">
+<text id="heibergjohanne2026122206">
 <head>
   <firstline>Lisbet! Lisbet! O hvor er Du sød og net</firstline>
   <source pages="27-28"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -575,12 +580,12 @@ Som jeg var i Himmerig!
     Hør, nu begynder den nye Dands derinde. Hvor bliver ogsaa Inger af! Kommer hun ikke snart, løber jeg alene.
     (Hun falder ind i den Musik, som spilles fra Kroen.)
 </prose>
-<text id="heibergjohanne2026122136">
+<text id="heibergjohanne2026122207">
 <head>
   <firstline>Jokum altsaa elsker mig</firstline>
   <source pages="32-36"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -935,12 +940,12 @@ Hopper Hjertet i mit Bryst.
 <pb n="51" facs="055.jpg"/><center>Sextende Scene.</center>
     Scenen staaer et Øieblik tom. <b>Fire Amagerpiger</b> komme langsomt med hinanden under Armen i en Række. De komme fra venstre Side for Tilskuerne og gaa tversover Scenen syngende.
 </prose>
-<text id="heibergjohanne2026122137">
+<text id="heibergjohanne2026122208">
 <head>
   <firstline>Vi gaae her og synge i Maaneskin</firstline>
   <source pages="51-52"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1003,12 +1008,12 @@ Mens Harerne smutte i Kornet ind
 <center>Syttende Scene.</center>
     <b>Peer</b>, Søren, Lars og flere <b>Amagere</b> komme ud fra Kroen.
 </prose>
-<text id="heibergjohanne2026122138">
+<text id="heibergjohanne2026122209">
 <head>
   <firstline>Dandse hvo som dandse vil</firstline>
   <source pages="53-54"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1128,12 +1133,12 @@ Halsen er tør etc.
 <center><w>Mikkelsen</w> (reiser sig).</center>
     Jeg! Jeg har intet med Øvrigheden at skaffe. Naar jeg sidder i min Baad og gjør min Pligt, saa blæser jeg ad Øvrigheden.
 </prose>
-<text id="heibergjohanne2026122139">
+<text id="heibergjohanne2026122210">
 <head>
   <firstline>Paa Søen, naar den skummer vred</firstline>
   <source pages="59-60"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1176,12 +1181,12 @@ Og hævder Danmarks Ære.
     Kongens Skaal! Hurra!
     (Man hører udenfor Pigerne og Karlene synge.)
 </prose>
-<text id="heibergjohanne2026122140">
+<text id="heibergjohanne2026122211">
 <head>
   <firstline>Her er saa deiligt i Maaneskin</firstline>
   <source pages="60"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1420,12 +1425,12 @@ Der rører sig ei den mindste Vind
     (Musikanterne paa Scenen falde her strax ind med Slutnings-Nummeret. Medens de spille det engang igiennem, ryddes Scenen. Borde og Bænke blive satte tilhøire for Tilskuerne. Alle, som ikke synge og dandse, sætte sig der. Der bliver budt dem Punsch at drikke. Tilvenstre for Tilskuerne stille de Dandsende sig, To og To, bagved hinanden, i den Orden som Versene falde. Hermansen stiller sig forrest med Lisbet. Naar han har sunget sit Vers, dandser han ene rundt med Lisbet; det Samme gjentager sig efter hvert af de andre Vers, idet nemlig de To, som staae forrest, dandse ene rundt, efter at have sunget Couplettet. Naar Hermansen har dandset rundt med Lisbet, overlader han hende til Jokum, og tager selv en Amagerpige, med hvilken han dandser tilsidst, hvor hele Kredsen dandser rundt, indtil Teppet falder. Naar Sangen begynder, falder Orchsteret ind og vedbliver under hele Nummeret.)
 <center>Slutningssang.</center>
 </prose>
-<text id="heibergjohanne2026122141">
+<text id="heibergjohanne2026122212">
 <head>
   <firstline>I Kongelunden skal Bryllppet staae</firstline>
   <source pages="73-75"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
