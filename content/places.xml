@@ -62,6 +62,11 @@
     <type>settlement</type>
     <!-- Ude og Hjemme, s. 385-389. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="aigues-mortes">
+    <name>Aigues-Mortes</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
   <place id="albano-laziale">
     <name>Albano Laziale</name>
     <wikidata>Q191115</wikidata>
@@ -122,6 +127,11 @@
     <alias>Kongens Palais</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="amboise">
+    <name>Amboise</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
   <place id="america">
     <name>Amerika</name>
     <canonical-name>Americas</canonical-name>
@@ -151,6 +161,11 @@
     <parent ref="spain"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12892 -->
+  <place id="anduze">
+    <name>Anduze</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
   <place id="anklam">
     <name>Anklam</name>
     <type>city</type>
@@ -315,6 +330,11 @@
     <alias>Østerrige</alias>
     <parent ref="europe"/>
   </place>
+  <place id="auvergne">
+    <name>Auvergne</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
   <place id="avalon">
     <name>Avalon</name>
     <type>mythical island</type>
@@ -325,6 +345,11 @@
     <wikidata>Q19279</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="avignon">
+    <name>Avignon</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="babylon">
     <name>Babylon</name>
@@ -523,6 +548,11 @@
     <type>street</type>
     <parent ref="copenhagen"/>
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="blois">
+    <name>Blois</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="bohemia">
     <name>Bøhmen</name>
@@ -724,6 +754,11 @@
     <wikidata>Q163329</wikidata>
     <type>historical region</type>
   </place>
+  <place id="canton-neuchatel">
+    <name>Neuchâtel</name>
+    <type>canton</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="cap-frehel">
     <name>Cap Fréhel</name>
     <type>cape</type>
@@ -825,11 +860,26 @@
     <parent ref="jutland"/>
     <!-- Det centrale Jylland som geografisk område. Kilde: https://dcapub.au.dk/djfpublikation/djfpdf/DCArapport135.pdf -->
   </place>
+  <place id="cevennes">
+    <name>Cevennerne</name>
+    <type>mountain range</type>
+    <parent ref="france"/>
+  </place>
+  <place id="chambord">
+    <name>Château de Chambord</name>
+    <type>castle</type>
+    <parent ref="france"/>
+  </place>
   <place id="champs-elysees">
     <name>Champs-Élysées</name>
     <type>street</type>
     <parent ref="paris"/>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="chapelle-royale-dreux">
+    <name>Chapelle royale de Dreux</name>
+    <type>chapel</type>
+    <parent ref="dreux"/>
   </place>
   <place id="charlottenborg-exhibition-building">
     <name>Charlottenborg Udstillingsbygning</name>
@@ -857,6 +907,21 @@
     <type>palace</type>
     <alias>Charlottenlund</alias>
     <parent ref="denmark"/>
+  </place>
+  <place id="chateau-amboise">
+    <name>Château d’Amboise</name>
+    <type>castle</type>
+    <parent ref="amboise"/>
+  </place>
+  <place id="chateau-de-blois">
+    <name>Château de Blois</name>
+    <type>castle</type>
+    <parent ref="blois"/>
+  </place>
+  <place id="chenonceau">
+    <name>Château de Chenonceau</name>
+    <type>castle</type>
+    <parent ref="france"/>
   </place>
   <place id="chiese">
     <name>Chiese</name>
@@ -975,6 +1040,12 @@
     <alias>Colosseo</alias>
     <parent ref="rome"/>
   </place>
+  <place id="conciergerie">
+    <name>Conciergerie</name>
+    <type>building</type>
+    <alias>Conciergeriet</alias>
+    <parent ref="paris"/>
+  </place>
   <place id="constantinople">
     <name>Konstantinopel</name>
     <type>city</type>
@@ -1068,6 +1139,11 @@
     <wikidata>Q2973</wikidata>
     <type>city</type>
   </place>
+  <place id="dauphine">
+    <name>Dauphiné</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
   <place id="delphi">
     <name>Delfi</name>
     <canonical-name>Delphi</canonical-name>
@@ -1129,6 +1205,11 @@
     <type>city</type>
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 126-128. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="dreux">
+    <name>Dreux</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="dronninggaard">
     <name>Dronninggård</name>
@@ -1681,6 +1762,12 @@
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 63. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="geel">
+    <name>Geel</name>
+    <type>town</type>
+    <alias>Gheel</alias>
+    <parent ref="belgium"/>
+  </place>
   <place id="geneva">
     <name>Genève</name>
     <canonical-name>Geneva</canonical-name>
@@ -1853,6 +1940,11 @@
     <wikidata>Q8810</wikidata>
     <type>city</type>
     <parent ref="spain"/>
+  </place>
+  <place id="grande-chartreuse">
+    <name>Grande Chartreuse</name>
+    <type>monastery</type>
+    <parent ref="france"/>
   </place>
   <place id="grathe-heath">
     <name>Grathe Hede</name>
@@ -2956,12 +3048,22 @@
     <type>manor</type>
     <parent ref="funen"/>
   </place>
+  <place id="languedoc">
+    <name>Languedoc</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
   <place id="laufen-castle">
     <name>Schloss Laufen</name>
     <type>castle</type>
     <alias>Laufen</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="le-locle">
+    <name>Le Locle</name>
+    <type>town</type>
+    <parent ref="canton-neuchatel"/>
   </place>
   <place id="leipzig">
     <name>Leipzig</name>
@@ -3265,6 +3367,12 @@
     <type>ancient city</type>
     <parent ref="egypt"/>
   </place>
+  <place id="menton">
+    <name>Menton</name>
+    <type>town</type>
+    <alias>Mentona</alias>
+    <parent ref="france"/>
+  </place>
   <place id="mettenberg">
     <name>Mettenberg</name>
     <wikidata>Q670293</wikidata>
@@ -3381,6 +3489,11 @@
     <type>city</type>
     <parent ref="california"/>
     <!-- Ude og Hjemme, s. 529-534. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="montpellier">
+    <name>Montpellier</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="moriah">
     <name>Moria</name>
@@ -3651,6 +3764,11 @@
     <type>river</type>
     <parent ref="africa"/>
   </place>
+  <place id="nimes">
+    <name>Nîmes</name>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="nogent-sur-marne">
     <name>Nogent-sur-Marne</name>
     <type>town</type>
@@ -3786,6 +3904,11 @@
     <alias>Holmgård</alias>
     <parent ref="russia"/>
   </place>
+  <place id="ny-carlsberg-glyptotek">
+    <name>Ny Carlsberg Glyptotek</name>
+    <type>museum</type>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="nyboder">
     <name>Nyboder</name>
     <type>district</type>
@@ -3845,6 +3968,11 @@
     <name>Øresund</name>
     <wikidata>Q104662</wikidata>
     <type>strait</type>
+  </place>
+  <place id="orleans">
+    <name>Orléans</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="oscarshall">
     <name>Oscarshall</name>
@@ -3922,6 +4050,11 @@
     <type>palace</type>
     <alias>Houses of Parliament</alias>
     <parent ref="london"/>
+  </place>
+  <place id="palais-de-industrie">
+    <name>Palais de l’Industrie</name>
+    <type>building</type>
+    <parent ref="paris"/>
   </place>
   <place id="palatine-hill">
     <name>Palatinerhøjen</name>
@@ -4058,6 +4191,11 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 101-106. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="pont-neuf">
+    <name>Pont Neuf</name>
+    <type>bridge</type>
+    <parent ref="paris"/>
+  </place>
   <place id="ponte-milvio">
     <name>Ponte Milvio</name>
     <wikidata>Q1127325</wikidata>
@@ -4121,6 +4259,11 @@
   <place id="pyrenees">
     <name>Pyrenæerne</name>
     <type>mountain range</type>
+  </place>
+  <place id="quartier-latin">
+    <name>Quartier Latin</name>
+    <type>quarter</type>
+    <parent ref="paris"/>
   </place>
   <place id="randbol">
     <name>Randbøl</name>
@@ -4455,6 +4598,17 @@
     <parent ref="france"/>
     <!-- Ude og Hjemme, s. 104–105. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="saint-denis">
+    <name>Saint-Denis</name>
+    <type>city</type>
+    <alias>St. Dénis</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="saint-germain-des-pres">
+    <name>Saint-Germain-des-Prés</name>
+    <type>church</type>
+    <parent ref="paris"/>
+  </place>
   <place id="saint-helena">
     <name>Sankt Helena</name>
     <type>island</type>
@@ -4466,6 +4620,11 @@
     <type>cliffs</type>
     <alias>St. Jean</alias>
     <parent ref="geneva"/>
+  </place>
+  <place id="saint-laurent-du-pont">
+    <name>Saint-Laurent-du-Pont</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="saint-malo">
     <name>Saint-Malo</name>
@@ -5456,6 +5615,22 @@
     <type>tower</type>
     <parent ref="seville"/>
   </place>
+  <place id="tour-de-constance">
+    <name>Tour de Constance</name>
+    <type>tower</type>
+    <alias>Constancetaarnet</alias>
+    <parent ref="aigues-mortes"/>
+  </place>
+  <place id="touraine">
+    <name>Touraine</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
+  <place id="tours">
+    <name>Tours</name>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="tower-of-arnolfo">
     <name>Arnolfos Tårn</name>
     <canonical-name>Torre di Arnolfo</canonical-name>
@@ -5864,6 +6039,11 @@
     <wikidata>Q678313</wikidata>
     <type>park</type>
     <parent ref="rome"/>
+  </place>
+  <place id="villeneuve-les-avignon">
+    <name>Villeneuve-lès-Avignon</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="vimmelskaftet">
     <name>Vimmelskaftet</name>
