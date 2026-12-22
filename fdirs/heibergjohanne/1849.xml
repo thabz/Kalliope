@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1849" author="heibergjohanne" status="incomplete" type="prose">
+<kalliopework id="1849" author="heibergjohanne" status="complete" type="prose">
 <workhead>
   <title>Abekatten</title>
   <subtitle>Vaudeville i een Act</subtitle>
@@ -20,14 +20,18 @@
     <printer>Græbes Bogtrykkeri</printer>
     <year>1849</year>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 7465266e0. -->
+  <proofreadings>
+    <proofreading model="Claude Opus" datetime="2026-12-21T22:28:53+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
-<text id="heibergjohanne2026122101" skip-index="true">
+<text id="heibergjohanne202612213028" skip-index="true">
 <head>
   <title>Forerindring</title>
   <source facsimile-pages="4-5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -38,11 +42,11 @@
 </body>
 </text>
 
-<text id="heibergjohanne2026122102" skip-index="true">
+<text id="heibergjohanne202612213029" skip-index="true">
 <head>
   <title>Personerne</title>
   <source pages="2"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <front>
 <castList>
@@ -59,12 +63,12 @@
 </text>
 
 <!-- ignore-tests comma-period: „dernede er Haven,.... og der det Plankeværk“ står med komma og fire punktummer i trykket (s. 15). -->
-<text id="heibergjohanne2026122103" ignore-tests="comma-period">
+<text id="heibergjohanne202612213030" ignore-tests="comma-period">
 <head>
   <title>Abekatten</title>
   <subtitle>Vaudeville i een Act</subtitle>
   <source pages="3-85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -74,12 +78,12 @@
     <b>Frøken Sørensen</b> og <b>Margrete</b> sidde tilvenstre, Begge spindende, Hver paa sin Rok. Ved Bordet tilhøire sidder <b>Iversen</b>, og betragter nogle Insecter gjennem et Forstørrelsesglas.
 <center><w>Frøkenen.</w></center>
 </prose>
-<text id="heibergjohanne2026122104">
+<text id="heibergjohanne202612213031">
 <head>
   <firstline>Jeg var engang en deilig, deilig, deilig Sukkermø</firstline>
   <source pages="3-4"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -191,12 +195,12 @@ Min Rok &amp;c.
 <center>2 Scene.</center>
 <center><b>De Forrige.</b> <b>Ole</b>, bærende mange Pakker.</center>
 </prose>
-<text id="heibergjohanne2026122105">
+<text id="heibergjohanne202612213032">
 <head>
   <firstline>Her kommer jeg som en rigtig Elephant</firstline>
   <source pages="9-11"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -342,12 +346,12 @@ Nu ikke et Muk!
 <center><w>Ole.</w></center>
     O! det er en kostelig Historie.
 </prose>
-<text id="heibergjohanne2026122106">
+<text id="heibergjohanne202612213033">
 <head>
   <firstline>En Morgen kommer jeg til Frøkenen ind</firstline>
   <source pages="17-18"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -434,12 +438,12 @@ Saa nu med hende har en Haand i Hanke jeg.
     Hvad er det for en Tid?
 <center><w>Margrete.</w></center>
 </prose>
-<text id="heibergjohanne2026122107">
+<text id="heibergjohanne202612213034">
 <head>
   <firstline>Naar alle Andre sove, da tænker jeg paa ham</firstline>
   <source pages="21-22"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -526,12 +530,12 @@ Men Ole! nei, du veed ei, hvor jeg elsker ham!
 <center><w>Ole.</w></center>
     Ja ja, kanskee naar man slaaer dem sammen.
 </prose>
-<text id="heibergjohanne2026122108">
+<text id="heibergjohanne202612213035">
 <head>
   <firstline>Drik kun! drik kun</firstline>
   <source pages="25-27"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -634,12 +638,12 @@ Os hjelpe kan igjen paa Gled.
 <center><w>Margrete.</w></center>
     Hvad er Det?
 </prose>
-<text id="heibergjohanne2026122109">
+<text id="heibergjohanne202612213036">
 <head>
   <firstline>Jeg kan ei lære jer fine Manerer</firstline>
   <source pages="30-33"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -880,12 +884,12 @@ Giv Agt!....
 <center><w>Iversen.</w></center>
     Ogsaa jeg har havt en Bisam-Abe! Den var min Glæde og min Stolthed. Ja, min Herre! mellem Dyrene fandt jeg, hvad jeg forgjæves har søgt mellem Menneskene: En, som tog Deel i mine Glæder og Sorger.
 </prose>
-<text id="heibergjohanne2026122110">
+<text id="heibergjohanne202612213037">
 <head>
   <firstline>Naar jeg af Sengen om Morgenen sprang</firstline>
   <source pages="41-42"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1010,12 +1014,12 @@ En Ven, som jeg har i min Lomme?
 <center><w>Iversen.</w></center>
     Ja, det skulde jeg mene! Saa vil jeg examinere dig lidt i Fiskene. Svar nu ordenligt! Jeg veed, du kan.
 </prose>
-<text id="heibergjohanne2026122111">
+<text id="heibergjohanne202612213038">
 <head>
   <firstline>Siig, hvorved at Fisken kan</firstline>
   <source pages="48-50"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1197,12 +1201,12 @@ Oddere, Sælhunde, Nilheste, Hvalfiske, Marsviin, Delphiner, dem regner man fra.
 <center><w>Ole.</w></center>
     Ak ja! ogsaa jeg!
 </prose>
-<text id="heibergjohanne2026122112">
+<text id="heibergjohanne202612213039">
 <head>
   <firstline>Dengang jeg var i Deres Aar</firstline>
   <source pages="57-59"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1253,12 +1257,12 @@ Nu? gjorde det da det?
     Stakkels Ole! Mon jeg skal blive lykkeligere end han? — Altsaa Klokken ni, naar de Andre ere i Seng. Gud veed, hvor jeg faaer det Mod fra, men jeg veed ikke, hvordan det er, nu synes mig, at jeg har Mod til Alt. (Seer paa Taffeluhret). Den er snart ni. Bare det ikke var saa lyst! Jeg kunde bedre tale med ham, hvis det var mørkere. (Lytter). Der gaaer Nogen paa Gangen. Det er vist Frøkenen! Hurtig til Rokken, og lade som Ingenting!.... Nei, det var ikke hende. — Han elsker altsaa mig! Er det dog ikke forunderligt? Han, som kjender saa mange andre Piger, der staae saa høit over mig! O, men Ingen af dem vilde holde saa meget af ham, som jeg! nei Ingen!... Stille! nu hører jeg dem gaae ned af Trapperne. Mon han kommer her ind, forend han gaaer? (Man hører Linddal og Iversen udenfor Døren at sige: Farvel! farvel!). Han kommer ikke herind! Det er ogsaa bedre. Farvel, til vi sees! — Nu vil jeg sætte mig til at spinde flittigt, thi Frøkenen vil nok strax være her. (Gaaer hen og sætter sig ved Rokken). Kom, du <pb n="60" facs="064.jpg"/>gamle, stygge Rok! Jeg haaber, at vi snart skal tage Afsked med hinanden for evig.
 <center><w>Margrete,</w> (medens hun spinder).</center>
 </prose>
-<text id="heibergjohanne2026122113">
+<text id="heibergjohanne202612213040">
 <head>
   <firstline>Nu skynd dig blot</firstline>
   <source pages="60"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1326,12 +1330,12 @@ Snur rundt &amp;c.
 <center><w>Margrete.</w></center>
     Væk er hun! Gud skee Lov! (Seer paa Taffeluhret). Klokken er ni. Hvor mit Hjerte banker! Nu vil jeg aabne Vinduet, til Tegn paa, at jeg er ene. See Maa<pb n="63" facs="067.jpg"/>nen, hvor deilig den staaer der og lyser lige herind! Lys dog ikke for stærkt, du, min Fortrolige! du kunde røbe ham. — Bare Frøkenen ikke kommer tilbage!... Hun har dog vel lukket Døren ilaas? (Gaaer hen og tager i Døren). Jo, den er lukket. (Her begynder Forspillet til den følgende Sang.) Tys! der rører sig Noget dernede! (Seer ud af Vinduet.) Nei, Alt er stille. Det er kun en Lyd af Fugle langt borte. (Tager sig til Hjertet.) O bank dog ikke saa stærkt! derfor kommer han dog ikke før. Der staaer den Stjerne, som han i Sommer kaldte <w>sin</w> Stjerne. Til den har jeg hver Aften sagt Godnat; og naar Himlen var fuld af Skyer, saa jeg ikke kunde see den, sov jeg daarligt hele Natten. Det skal jeg fortælle ham, naar vi ere blevne... O! gid de dog nu kom! men der er Intet at see. Alt er tyst og stille. Hør, en lille Fugl der i Æbletræet! Dens Hjerte banker vist ikke saa stærkt som mit.
 </prose>
-<text id="heibergjohanne2026122114">
+<text id="heibergjohanne202612213041">
 <head>
   <firstline>Du lille Fugl, som qviddrer der</firstline>
   <source pages="63-64"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1438,12 +1442,12 @@ Røb ei vor Hemmelighed!
 <pb n="69" facs="073.jpg"/><center>26 Scene.</center>
     <b>Margrete</b>, som gaaer hen og aabner Døren for <b>Linddal</b>, der træder ud.
 </prose>
-<text id="heibergjohanne2026122115">
+<text id="heibergjohanne202612213042">
 <head>
   <firstline>Jeg er ene, ganske ene</firstline>
   <source pages="69-71"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1516,12 +1520,12 @@ Skal hun staae for Verden som min Brud.
 <center>27 Scene.</center>
     <b>De Forrige.</b> <b>Frøkenen</b> kommer med et Lys i Haanden, og farer sammen ved at see <b>Linddal</b>.
 </prose>
-<text id="heibergjohanne2026122116">
+<text id="heibergjohanne202612213043">
 <head>
   <firstline>Gud bevares! Seer jeg ret</firstline>
   <source pages="71-72"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1574,12 +1578,12 @@ Det er rigtig en nedrig List!
 <center>28 Scene.</center>
     <b>De Forrige.</b> <b>Ole</b> kryber, ubemærket af de Andre, ind ad Vinduet, lister sig til Udgangen af Værelset, og lader, som han kommer derfra. Strax efter: <b>Iversen</b> i Nat-Habit og med Lys i Haanden.
 </prose>
-<text id="heibergjohanne2026122117">
+<text id="heibergjohanne202612213044">
 <head>
   <firstline>Hvad er det for farlig Støi</firstline>
   <source pages="72-74"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1782,12 +1786,12 @@ Man kan miste Gehør og Forstand.
     De skylder mig kun ni Mark. (Sagte.) Dem har jeg betalt paa Veterinairskolen. Det er godt Kjøb at faae en Kone for!
 <center>Slutnings-Sang.</center>
 </prose>
-<text id="heibergjohanne2026122118">
+<text id="heibergjohanne202612213045">
 <head>
   <firstline>En lille Abekat</firstline>
   <source pages="83-85"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
