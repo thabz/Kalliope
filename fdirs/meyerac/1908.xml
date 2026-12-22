@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1908" author="meyerac" status="incomplete" type="poetry">
+<kalliopework id="1908" author="meyerac" status="complete" type="poetry">
 <workhead>
   <title>Digte</title>
   <year>1908</year>
@@ -22,6 +22,10 @@
   </source>
   <errata status="none"/>
   <pagebreaks/>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 3607ff219. -->
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-21T21:18:01+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -30,7 +34,7 @@
   <title>Skuden gynger</title>
   <firstline>Nu gynger den, Skuden, der kommer et Skvæt</firstline>
   <source pages="3-4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -73,7 +77,7 @@ til vi begge har Landet i Sigte.
   <subtitle>(Tilegnet de Store.)</subtitle>
   <firstline>Ja, vi er kun smaa, saa besynderligt smaa</firstline>
   <source pages="4-5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -139,7 +143,7 @@ naar de samles om Enigheds Fane.
   <title>Fanetog</title>
   <firstline>Skjul Jer ej bag Vindvets Piller</firstline>
   <source pages="5-6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -187,7 +191,7 @@ slaar i Dag hos Folket Lejr.
   <title>Hundene bider</title>
   <firstline>En Svend, en fattig forsulten en</firstline>
   <source pages="7-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -261,7 +265,7 @@ Nu vidste han, at Hundene bider.
   <firstline>Sov sødt, mit lille Elskovspant</firstline>
   <source pages="8-9"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -310,7 +314,7 @@ har lagt din Fa'r i Mulde.
   <title>Iltog</title>
   <firstline>Iltoget venter. Hør, Klokken klang</firstline>
   <source pages="9-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -375,7 +379,7 @@ for Tusinder Menneskesjæle!
   <title>Eventyret</title>
   <firstline>Røgen løfter sig mod Skyen</firstline>
   <source pages="11-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -426,7 +430,7 @@ hvilket sælsomt Eventyr.
   <title>Den sidste Gratulant</title>
   <firstline>Det er Nytaarsdag; der er Uro paa Trappen</firstline>
   <source pages="12-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -491,7 +495,7 @@ klinge vemodigt i mine Øren.
   <firstline>Drag ud, Du stolte Kor</firstline>
   <source pages="14-15"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -538,7 +542,7 @@ og Livet selv er Præst.
   <title>Vær Dig selv!</title>
   <firstline>Mester, Mester, vil Du lære</firstline>
   <source pages="15-17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -639,7 +643,7 @@ end et Liv foruden Ære.“
   <firstline>Murer, — ja vel, det er just mit Fag!</firstline>
   <source pages="17-18"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -688,7 +692,7 @@ det var lige en Tøs for en Murer!
   <firstline>Kirkeuret har meldt to</firstline>
   <source pages="19-20"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -752,7 +756,7 @@ Natten har saa sære Tegn!
   <title>Jordarbejdsmænd</title>
   <firstline>Det gamle maa falde. Selv Mindernes Skat</firstline>
   <source pages="20-21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -789,7 +793,7 @@ og Grunden til Huset er gravet.
   <firstline>Har Du ikke Ild, saa tænd</firstline>
   <source pages="21-22"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -843,7 +847,7 @@ jeg maa bakke — ser Du Røg'n?!
   <title>Ud i det Fri</title>
   <firstline>Vi har Masser af Bøger med Tænkningens Skat</firstline>
   <source pages="22-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -888,7 +892,7 @@ skal det leves i Frihed, i Ungdom og Sport.
   <title>Hov, Vægter —!</title>
   <firstline>Jeg er Vægter, som De véd</firstline>
   <source pages="23-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -990,7 +994,7 @@ hvad er det? Nu klemter Klokken — —
   <title>Spil for mig, Du!</title>
   <firstline>Spil for mig, Du, jeg er en gammel Mand</firstline>
   <source pages="26-27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1047,7 +1051,7 @@ Du skænked for mig Mindets søde Vin.
   <title>Skjalden er død</title>
   <firstline>Der kommer en Dag, hvor Kræfterne svigter</firstline>
   <source pages="27-28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1092,7 +1096,7 @@ og synger din Vise.
   <title>Stærke Jens</title>
   <firstline>Se, nu skal jeg fortælle Jer</firstline>
   <source pages="28-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1256,7 +1260,7 @@ jeg drikker paa hans Minde.
   <title>Sol</title>
   <firstline>Jeg knæler for Dig, Sol</firstline>
   <source pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1298,7 +1302,7 @@ thi jeg er Soltilbeder.
   <title>Martsvioler</title>
   <firstline>Martsvioler, Martsvioler! —</firstline>
   <source pages="33-34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1338,7 +1342,7 @@ Martsvioler.
   <title>Esbjerg</title>
   <firstline>Nybygger Esbjerg, Du Arbejdets Ridder</firstline>
   <source pages="34-35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1377,7 +1381,7 @@ udad og fremad — det er din Parole.
   <title>Landflygtig</title>
   <firstline>Markens Guldhøst, Steppens Øde</firstline>
   <source pages="35-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1447,7 +1451,7 @@ rummes nu hans Liv: <w>landflygtig</w>!
   <firstline>Jeg priser ej dem, som har levet en Gang</firstline>
   <source pages="37-38"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1522,7 +1526,7 @@ og Vikingemoderens Hæder.
   <title>Til de henfarne</title>
   <firstline>Jeg vælter Kruset</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
