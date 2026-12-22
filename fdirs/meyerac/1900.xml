@@ -21,6 +21,11 @@
   </source>
   <errata status="none"/>
   <pagebreaks/>
+  <!-- Korrekturen omfatter de 11 medtagne viser. S. 14–15 mangler i skanningen. -->
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit eb37689dd. -->
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-21T21:53:54+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -30,7 +35,7 @@
   <firstline>At Klæder skaber Folk og Kødet Heste</firstline>
   <source pages="3"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -79,7 +84,7 @@ Hatten i Nakken — saa skær'en!
   <firstline>Her staar jeg i mit Kælderhul</firstline>
   <source pages="4-5"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -155,7 +160,7 @@ en Klejnsmed kender Taget!
   <firstline>Matroser blaa paa aabent Hav</firstline>
   <source pages="6-7"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -223,7 +228,7 @@ og maatte slippe Styret.
   <firstline>Man siger nok „Skomager, bliv ved din Læst“</firstline>
   <source pages="8-9"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -276,7 +281,7 @@ den Filosofi gi'r det gamle sit Knæk.
   <firstline>Jeg har kastet min Frakke, men Skjorten er ren</firstline>
   <source pages="10-11"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -325,7 +330,7 @@ kære Tøs til sin Fyraftens Tid.
   <firstline>            Jeg er sgu en ældre Svend</firstline>
   <source pages="12-13"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -378,7 +383,7 @@ kan De stole sikkert paa, at jeg var vældig med paa den,
   <firstline>Jeg er Guttenbergs Søn, ja og Trykkerens Bror</firstline>
   <source pages="16-17" facsimile-pages="14-15"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -427,7 +432,7 @@ ser De, jeg er jo Sætter.
   <firstline>Se Murersvend det er nu jeg</firstline>
   <source pages="18-19" facsimile-pages="16-17"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -506,7 +511,7 @@ man drikker for en afdød Svend.
   <firstline>En Tømmersvend, siger jeg, han er saa skam</firstline>
   <source pages="20-21" facsimile-pages="18-19"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -563,7 +568,7 @@ hører med iblandt de røde Demokrater.
   <firstline>At Folk bli'r ked' af Livet, — hvor mon det ligger i?</firstline>
   <source pages="22-23" facsimile-pages="20-21"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -607,7 +612,7 @@ de mig til Faget bandt.
   <firstline>Vort Arbejde gaar her paa Pladsen sin Gang</firstline>
   <source pages="24-25" facsimile-pages="22-23"/>
   <keywords>vise</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
