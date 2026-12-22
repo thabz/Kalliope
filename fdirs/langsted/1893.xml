@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1893" author="langsted" status="incomplete" type="prose">
+<kalliopework id="1893" author="langsted" status="complete" type="prose">
 <workhead>
   <title>Vingaardsbilleder</title>
   <subtitle>Kristelige Rejseindtryk i Prosa og Vers</subtitle>
@@ -19,6 +19,10 @@
     <printer>Milo’ske Bogtrykkeri</printer>
     <year>1893</year>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 57475f157. -->
+  <proofreadings>
+    <proofreading model="Claude Opus" datetime="2026-12-22T09:14:46+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -26,7 +30,7 @@
 <head>
   <firstline>Der er en stille Vingaardshave</firstline>
   <source facsimile-pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -57,7 +61,7 @@ Og vil med Tak det tolke nu.
 <head>
   <title>Forord</title>
   <source facsimile-pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -72,7 +76,7 @@ Hr. Ad. Langsteds »Vingaardsbilleder« indeholde smaa interessante Rejsebillede
 <head>
   <title>Religiøse Forhold i Frankrig</title>
   <source pages="1-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -197,7 +201,7 @@ Og Andagt bygger i dit Livs Ruin.
 <head>
   <title>De smaa Savoyarder</title>
   <source pages="12-16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -225,7 +229,7 @@ I den Pension, hvor jeg boede i Montpellier, kom en Gang om Ugen en lille Savoya
 <head>
   <title>Constancetaarnet i Aigues-Mortes</title>
   <source pages="17-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -246,7 +250,7 @@ I sydvestlig Retning for Montpellier ligger det gamle, ærværdige Aigues-Mortes
 <head>
   <title>Ved Trubadurernes Arne</title>
   <source pages="23-28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -380,7 +384,7 @@ Ja, kunde Kjedsomhed midt i Vor Herres Glæde
 <head>
   <title>Et Besøg paa La grande Chartreuse</title>
   <source pages="29-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -427,11 +431,12 @@ Did, hvor ingen Hvile kjendes uden den i Jesu Favn.
 </body>
 </text>
 
-<text id="langsted2026122208">
+<!-- Som trykt, »Châteaux-forts«, s. 43. -->
+<text id="langsted2026122208" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Ved Loires Bredder</title>
   <source pages="38-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -463,7 +468,7 @@ I Nadveren sin Mindefest.
 <head>
   <title>Mausoleet i Dreux</title>
   <source pages="45-51"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -504,7 +509,7 @@ Wenden das Auge zum seligen Ziel.
   <title>Et Møde</title>
   <firstline>Jeg vandred fremmed i en fremmed By</firstline>
   <source pages="52-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -569,7 +574,7 @@ Af Julelyd i mine Hjærtestrænge.
 <head>
   <title>Lægedomsskyggen</title>
   <source pages="54-61"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph>
@@ -608,7 +613,7 @@ Jeg blev strax opmærksom paa Mme. Chagrin ved den første Middag i Pensionen i 
   <title>„Dødens Forgemak“</title>
   <indextitle>Dødens Forgemak</indextitle>
   <source pages="62-68"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -635,11 +640,12 @@ Vajer over vort Fædreneland.
 </body>
 </text>
 
-<text id="langsted2026122213">
+<!-- Som trykt, »enBonde«, s. 70. -->
+<text id="langsted2026122213" ignore-tests="internal-uppercase">
 <head>
   <title>Sindssygekolonien Gheel</title>
   <source pages="69-71"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -684,12 +690,13 @@ Hun sidder rede og venter end.
 </body>
 </text>
 
-<text id="langsted2026122214">
+<!-- Som trykt, »Châtelard«, s. 72. -->
+<text id="langsted2026122214" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Den sidste Tunnel</title>
   <firstline>Paa et Besøg i Canton Neuchatel</firstline>
   <source pages="72-73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -736,7 +743,7 @@ Hvor Livets Aande Himmelglæden tænder.
   <title>Solopgang paa Righi</title>
   <firstline>Jeg stod en Morgenstund paa Righis Tind</firstline>
   <source pages="74-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
