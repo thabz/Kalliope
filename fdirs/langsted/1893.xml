@@ -30,6 +30,7 @@
 <head>
   <firstline>Der er en stille Vingaardshave</firstline>
   <source facsimile-pages="7"/>
+  <keywords>lyrik,allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -61,6 +62,11 @@ Og vil med Tak det tolke nu.
 <head>
   <title>Forord</title>
   <source facsimile-pages="8"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="copenhagen" relation="writtenAt"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -76,12 +82,32 @@ Hr. Ad. Langsteds »Vingaardsbilleder« indeholde smaa interessante Rejsebillede
 <head>
   <title>Religiøse Forhold i Frankrig</title>
   <source pages="1-11"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="france" relation="subject" primary="true"/>
+    <place ref="cevennes" relation="setting"/>
+    <place ref="nimes" relation="setting"/>
+    <place ref="savoy" relation="setting"/>
+    <place ref="paris" relation="setting"/>
+    <place ref="auvergne" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
 De fleste ville vel antage, at Nordfrankrig var overvejende protestantisk, Sydfrankrig overvejende katholsk, medens i Virkeligheden det modsatte er Tilfældet. Dette søger sin naturlige Begrundelse i, at Sydfrankrig fra gammel Tid har været et af den europæiske Reaktions Hovedcentrer. Det sollyse Land, som skulde blive Marseillaisens Vugge, havde fostret den religiøse Protest, den Protest, som i Historien har sat sig saa blodige Spor som Albigenserkrigene, Dragonaderne og Guerrillakrigene i Cevennerne. Det er det uskyldigt udøste Blod, Fædrenes Blod, der endnu den Dag i Dag hidser Børnene til fornyet Protest og fortsat Kamp; derfor tæller Protestantismen sine nidkjæreste og mest glødende Tilhængere blandt de sydfranske Huguenotter. Det maa derhos erindres, at disse endnu ikke have haft Tid til at henfalde i Sløvhed og Indifferents; det er næppe 40 Aar siden, de hjemsøgtes af den sidste For<pb n="2" facs="010.jpg"/>følgelse under det andet Kejserdømme. Kirkedørene bleve lukkede, Præsterne afskedigede og Menighederne splittedes med Vaabenmagt. Da var det, at de efter Fædrenes Skik samledes i Dalene om det gamle, mægtige Løsen: »Haab imod Haab«. Denne Gang bares det frem af den højtbegavede Præst Frédéric Ambrésin, der her i Trængselens Dage digtede og componerede Huguenotternes Opsang, de franske Protestanters »Marseillaise«. Jeg har oversat denne saa stort tænkte og begejstret skrevne Sang, og ihvorvel Gjengivelsen er adskillig mattere end Originalen, hidsætter jeg den som en Prøve paa huguenottisk Fynd.
 </prose>
+<text id="langsted2026122216">
+<head>
+  <firstline>Haab imod Haab, det vort Løsen skal være</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Oversættelse af Frédéric Ambrésins huguenotsang. <a href="https://kalliope.org/facsimiles/langsted/112808023310-color/010.jpg">↬</a></note>
+  </notes>
+  <source pages="2-3"/>
+  <keywords>lyrik</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Haab imod Haab, det vort Løsen skal være,
 Verdens og Tidernes Ugunst til Trods;
@@ -108,6 +134,8 @@ Trods vore Fald kan vi sejre tilsidst;
 Burde det selv ikke Kristus at lide
 Og at gaa ind til sin Herlighed hist?
 </poetry>
+</body>
+</text>
 <prose>
    Intet Under, at Sindene ikke strax faldt til Ro efter saadanne Storme! — I Nîmes, hvor Protestantismen vinder fler og fler Proselytter, vare Forholdene for et Par Aar siden saa precaire, at Regjeringen maatte nedlægge Forbud mod Opførelsen af Meyerbeers berømte Opera »Huguenotterne« af Frygt for den mægtige Virkning, som dette imposante Digterværk kunde øve paa de oprørte Sind. Følgen var, at det omrejsende Selskab opførte Operaen i det nærliggende Montpellier, hvor Protestantismen ogsaa synes at skulle tage Magten fra Katholicismen, og hvor den, naturligvis ikke mindst paa Grund af Forbudet, hilsedes med et næsten demonstrativt Bifald. Det var med besynderlige Følelser, jeg overværede en af disse Forestillinger. Og dog var der noget løftende, noget sært elektriserende ved at se den Interesse, hvormed disse varmhjærtede Sydboere fulgte denne Handling, ikke som noget forbigangent, men som et brændende Dagens Spørgsmaal, at høre den Ovation, hvormed de hilsede den vidunderlige Scene fra Bartholomæusnatten, hvor den gamle Marcel Arm i Arm med sin unge Herre Raoul og hans Brud Valentine frimodigt marscherer frem imod de indad Klosterporten rettede Bøsseløb, idet han istemmer Luthers: »Vor Gud han er saa fast en Borg«. Der var over dette Publikums Stemning meget af en Kirkegangs Andagt og af en hellig Handlings Betagethed.
    Det skal i det hele indrømmes, at disse Egnes <pb n="4" facs="012.jpg"/>Troende ikke ere lunkne; den standende Strid holder dem bestandig i Aande, de vænnes til Aarvaagenhed og Nidkjærhed fra Barnsben af. Det kjendes grant paa det vakte Liv og den spirende Rigdom, at der er en Foraarsfriskhed til Stede, som kun den Menighed faar, der er fylket under Forfølgelser, og som bygger paa en Tro, den ikke har faaet overleveret, men har tilkæmpet sig selv.
@@ -127,8 +155,21 @@ at han Søndag efter Søndag vendte tilbage for at høre det sunget og selv syng
    Men som Protestant anser jeg det for min Pligt at vise mindre Partiskhed og større Tolerance end Katholikerne have for Skik. Jeg vil ærligt indrømme, at jeg paa mine Rejser i Frankrig er stødt paa mange alvorlige og nidkjære Katholiker — Mennesker, som med Hæder bar Kristennavn. I en Pension i Paris var jeg saaledes en Ugestid sammen med en Prior for et Trappist-Kloster ved Akbés i Syrien. Han hed Louis de Gonzague, og det maa sagtens formodes, at han var af gammel spansk Adel. Han var høj og havde et elskeligt Udtryk i sit forunderlig klare Ansigt; at dømme efter hans ungdommelige Smil, og det Liv, der spillede i hans Øjne, var han næppe 40 Aar. Han var paa en Embedsrejse i Paris, og da han følgelig ved Dispensation fra Paven var løst fra sit Tavshedsløfte, fortalte han mig adskilligt af Interesse, Trappisternes ejendommelige Mission betræffende. For otte Aar siden var han med en Del Brødre udsendt fra Moderklostret Notre Dame du Sacré Coeur i Auvergne for at grunde en ny Virksomhed i Ørkenen ved Akbés, nær ved Alexandrette. Det var en mægtig, næsten overmenneskelig Opgave at gjøre sig denne Ørk underdanig, og i deres Ansigts Sved havde de slidt og slæbt for at berede den gjenstridige Jord. Gud havde lagt Velsignelse i deres Arbejd, saa det var lykkedes over Forventning; de vare nu komne saa vidt, at Markerne <pb n="8" facs="016.jpg"/>nærmest om Klostret kunde frembringe ikke blot Grøntsager, men ogsaa Vin — en fyldig hed Vin, der
    mindede om Oporto. Klostrets væsentligste Indtægtskilde var en stor Faareavl. De Brødre, der paatoge <pb n="9" facs="017.jpg"/>sig Tjeneste som Faarehyrder, maatte være prøvede Skytter; thi Pantheren var Hjordens farligste Fjende, og satte den i Spring over Hegnet ind i Folden, maatte den nedlægges paa Stedet, ellers kunde den paa en Nat bide et Par Hundrede Faar ihjæl. Trappisternes Tavshedsløfte var evigt og ubrødeligt; Ordensbrødrene maatte ikke oplade deres Mund uden for at minde hverandre om Døden med det manende Ord, Ordenens Løsen: »<w>Memento mori</w>« (ɔ: Husk paa Døden). De arbejdede daglig saa at sige 8 Timer i Træk, kun naar Klokkerne, hvis Røst hørtes ud over alle Klostrets Marker og Vingaarde, kimede, kastede de Hakke og Spade for at bede en stille Bøn. Medens jeg lyttede til hans Fortællinger, maatte jeg uvilkaarlig spørge mig selv, om disse Trappisters tavse Vidnesbyrd dog ikke i Grunden vare mere veltalende end mange Prædikener. Og det er ikke den eneste Gang, jeg paa mine Rejser har studset ved Katholikers tavse Vidnesbyrd. Jeg skal til Exempel anføre en Erindring, som jeg har nedskrevet i Vers og kaldet:
 </prose>
+<text id="langsted2026122217" context-heading="true">
+<head>
+  <title>Klosterruinen</title>
+  <firstline>Nær ved Mentona paa en Klippetinde</firstline>
+  <source pages="9-11"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="menton" relation="setting" primary="true"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
-<nonum><center>Klosterruinen.</center></nonum>
 Nær ved <w>Mentona</w> paa en Klippetinde
 Klosterruinen<footnote>L’Annonciade.</footnote> laa bag vilde Hegn;
 En Munk dog bo’de endnu tryg derinde
@@ -136,7 +177,6 @@ Skjønt uden Læ for Vinterslud og Regn.
 
 Ved Jordskjælv Klosteret var styrtet sammen,
 Og Brødrene var flygtet bort i Hast,
-
 <pb n="10" facs="018.jpg"/>Han vented’ paa, at Herren med sit Amen
 Besegled dette Lunets Tærningkast.
 
@@ -196,11 +236,18 @@ Og Andagt bygger i dit Livs Ruin.
 </poetry>
 </body>
 </text>
+</body>
+</text>
 
 <text id="langsted2026122204">
 <head>
   <title>De smaa Savoyarder</title>
   <source pages="12-16"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="montpellier" relation="setting" primary="true"/>
+    <place ref="savoy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -229,6 +276,14 @@ I den Pension, hvor jeg boede i Montpellier, kom en Gang om Ugen en lille Savoya
 <head>
   <title>Constancetaarnet i Aigues-Mortes</title>
   <source pages="17-22"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="tour-de-constance" relation="subject" primary="true"/>
+    <place ref="aigues-mortes" relation="setting"/>
+    <place ref="montpellier" relation="mentioned"/>
+    <place ref="anduze" relation="mentioned"/>
+    <place ref="languedoc" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -250,6 +305,13 @@ I sydvestlig Retning for Montpellier ligger det gamle, ærværdige Aigues-Mortes
 <head>
   <title>Ved Trubadurernes Arne</title>
   <source pages="23-28"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="provence" relation="subject" primary="true"/>
+    <place ref="avignon" relation="setting"/>
+    <place ref="villeneuve-les-avignon" relation="setting"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -262,8 +324,22 @@ Jeg tror næsten, man kunde blive Trubadur ved blot at se det skjønne Provence,
 <pb n="25" facs="033.jpg"/>   Om Formiddagen var han saa elskværdig at gjøre nogle Udflugter med mig, blandt andre een til Villeneuve, og overalt aabnedes ærbødigt alle Porte for den gamle Sanger-Patriark som for en Konge.
    Ved Afskeden forærede han mig et Exemplar af »Li Nuovè« med Tilladelse til at oversætte paa dansk hvilke Sange, jeg maatte finde egnede dertil. Som Prøve paa hans ejendommelige, fantasifulde religiøse Digtning, hidsætter jeg hans Yndlingssang, hans populæreste Juledigt: »Den blinde Pige« og det fortællende Digt: »En Engels Mismod«, begge i fri Oversættelse.
 </prose>
+<text id="langsted2026122218" context-heading="true">
+<head>
+  <title>Den blinde Pige</title>
+  <firstline>Det var hin Nat, vor Frelser spæd og lille</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Fri oversættelse efter José Roumanilles <i>Li Nuovè</i>. <a href="https://kalliope.org/facsimiles/langsted/112808023310-color/032.jpg">↬</a></note>
+  </notes>
+  <source pages="25-26"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="bethlehem" relation="setting" primary="true"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
-<nonum><center>Den blinde Pige.</center></nonum>
 Det var hin Nat, vor Frelser spæd og lille
     I Krybben laa;
 Paa Barnet hviled Moder-Øjne milde,
@@ -309,11 +385,24 @@ Bly træder hun i Stalden ind; — i Drømme
 Hun nejer sig og kysser Klædets Sømme.
     O, Fryd! — hun <w>ser!</w>
 </poetry>
+</body>
+</text>
 <prose>
 ---
 </prose>
+<pb n="27" facs="035.jpg"/><text id="langsted2026122219" context-heading="true">
+<head>
+  <title>En Engels Mismod</title>
+  <firstline>Hist det favre Paradis</firstline>
+  <notes>
+    <note editorial="true" type="translation-source">Fri oversættelse efter José Roumanilles <i>Li Nuovè</i>. <a href="https://kalliope.org/facsimiles/langsted/112808023310-color/032.jpg">↬</a></note>
+  </notes>
+  <source pages="27-28"/>
+  <keywords>lyrik</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
-<pb n="27" facs="035.jpg"/><nonum><center>En Engels Mismod.</center></nonum>
     Hist det favre Paradis
     Hvor evigt til Gud Faders Pris
 Engle Guldharpen slaa og hellige Hymner synge,
@@ -379,11 +468,23 @@ Ja, kunde Kjedsomhed midt i Vor Herres Glæde
 </poetry>
 </body>
 </text>
+</body>
+</text>
 
 <text id="langsted2026122207">
 <head>
   <title>Et Besøg paa La grande Chartreuse</title>
   <source pages="29-37"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="grande-chartreuse" relation="subject" primary="true"/>
+    <place ref="alps" relation="setting"/>
+    <place ref="dauphine" relation="setting"/>
+    <place ref="saint-laurent-du-pont" relation="setting"/>
+    <place ref="belgium" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -395,8 +496,19 @@ I Dauphinés Alper, lige paa Grændsen af Sneregionen, ligger »la Grande Chartr
    Paa en dejlig, varm Junidag besøgte jeg Klostret, og skjønt Heden næsten havde været kvælende i den gamle Diligence, der befordrer Touristen fra Banegaarden i Béron til Sct. Laurent-du-Pont, laa der endnu Rester af Snedriver trindt om i Klostergaardene. Jeg kom sydfra, fra Rivieraen, og kunde som Nordbo ikke nok som fryde mit Hjærte ved Vandringen op ad Bjærgstien, hvis skovbevoxede Skrænter tilsmilede mig med de nysudsprugne, lysegrønne Bøge, der schatterede ypperligt imod de dystre Graner. Efterat have forevist mine Papirer, blev jeg indladt i Klosteret, hvor jeg paa Gange og Trapper færdedes blandt disse tavse, hvidklædte Brødre, der vanke saa besynderlig ensomt midt <pb n="33" facs="041.jpg"/><pb n="34" facs="042.jpg"/>i Vrimlen. Det er overdraget to Værter, saakaldte »hotelliers», at modtage Rejsende og sørge for deres Beværtning. Den ældste af dem mindede livagtigt om Carl Blochs gemytlige Munke, den yngre, en fuldstændig modsat Type, med et smukt, asketisk Ansigt, blev adjungeret mig. Han viste mig rundt i Klosteret, forklarede mig omstændelig alt af Interesse og førte mig slutteligen ud paa den lille Kirkegaard. Det var en venlig, grøn Plet med snorlige Rader af simple, hvidmalede Trækors uden Navn. Unge, tjenende Brødre stedtes til Hvile her Side om Side med alderstegne Priorer; deres Grave kjendes ikke fra hinanden; — kun <w>det</w> Ene kjendes: at de vare Korsdragere alle tilhobe. Efter endt Forevisning vilde han paanøde mig et omfangsrigt Værk om »den katholske Religions Principer« under Paaskud af at jeg kun kjendte dem, <w>sete med Luthers Briller;</w> da jeg imidlertid bestemt vægrede mig, kom han frem med nogle Exemplarer af Klostrets Historie, endel Rosenkranse, Krucifixer, og hvad der særlig viser Munkenes baade praktiske og merkantile Sans — Chartreuse-Likør, aftappet paa smaa, tiltalende Touristflasker. Jeg bad ham reservere mig et Par af disse Souvenirs, og omsider lykkedes det mig at blive denne Burre kvit. Medens Munkene indtoge deres frugale Dinér paa deres Celler, fortærede jeg samme Fastekost, der iøvrigt var godt og velsmagende tillavet, oppe i det store Refektorium, siddende alene ved et udtrukket Bord til ca. 40 Personer. Idet jeg rejste mig fra Bordet, blev det mig meldt, at en Pater ønskede at hilse paa mig og ventede mig nede i Talestuen. Jeg skyndte mig derned og stod snart Ansigt til Ansigt med en høj, <pb n="35" facs="043.jpg"/>bydende Skikkelse, som i sin næsten uhyggelige, ranglede Magerhed havde noget imponerende ved sig; det skaldede Hoved med det udtærede, skarpt skaarne Ansigt, tog sig paa Afstand ud som et Cranium. Jeg var nærmest forberedt paa at skulle afparere et nyt Udfald af Katholikernes nidkjære Propaganda, og blev glad overrasket, da han strax indledede et behageligt Causeri. Han havde af Fremmedbogen set, at jeg var Kjøbenhavner, vilde gjerne hilse paa mig, fordi han var født i Kjøbenhavn og havde henlevet sin Barndom dér. Han havde da ofte leget med den lille Prins Christian af Glücksburg, hvem han under et senere Ophold i Kjøbenhavn havde besøgt og — gjenset som Konge. Han raadede mig til at gaa en smuk Spadseretur i Omegnen og bad mig slutteligen med et forbindtligt Smil om at hilse hans kjære Fødeby. Da jeg desaarsag udbad mig hans Navn, rettede han sig i sin fulde Højde og sagde med Eftertryk: »<w>Le Prince de Nicolaï</w>«; — dermed var Avdientsen forbi. Jeg erindrede nu godt, at Hotellieren under Forevisningen af Klosteret havde gjort Holdt ved en Celle og med en vis Stolthed sagt: »Her boer en russisk Fyrste.« Jeg undersøgte Sagen, da jeg kom hjem til Danmark, og det viste sig da, at Navnet Nicolaï er godt kjendt herhjemme, eftersom først hans Fader og senere hans Broder havde været russiske Gesandter ved det danske Hof.
    Paa Chartreuse er det allerede Sengetid Kl. 8. Jeg fik en Celle anvist til Nattelogis og bad Hotellieren vække mig Kl. 12, da jeg ønskede at overvære <w>Midnatsmessen,</w> som afholdes hver Nat fra Kl. 12—2. Der indtraf netop ved dette Klokkeslet et heftigt Uvejr, <pb n="36" facs="044.jpg"/>og ejendommeligt var det at se de lange Korridorer gjennemkrydsede af Lyn, alt medens de hvidklædte Brødre, hver med sin Kjerte, begave sig til Kapellet, hvor de selv i de koldeste Vinternætter synge Litanier uden Orgelakkompagnement i to stive Klokketimer. Det Indtryk, jeg iøvrigt har bevaret af denne Nat, har jeg nedlagt i et Digt, betitlet:
 </prose>
+<text id="langsted2026122220" context-heading="true">
+<head>
+  <title>En Nat paa Chartreuse</title>
+  <firstline>Paa Chartreuse en Nat jeg slumred i en Celles skumle Vraa</firstline>
+  <source pages="36-37"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="grande-chartreuse" relation="setting" primary="true"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
-<nonum><center>En Nat paa Chartreuse.</center></nonum>
 Paa Chartreuse en Nat jeg slumred i en Celles skumle Vraa,
 Hvor blandt fire nøgne Vægge jeg paa Lejet ensom laa,
 Tryg jeg sov som englevugget, indtil Midnatsklokken lød,
@@ -414,7 +526,6 @@ Hvor et evigt Hossianna stiger fra de tavses Mund.
 
 Did, hvor ingen Tale føres uden den om Herrens Ord,
 Did, hvor ingen Nadver holdes uden den ved Herrens Bord,
-
 <pb n="37" facs="045.jpg"/>Did, hvor ingen Gjærning øves uden den i Jesu Navn,
 Did, hvor ingen Hvile kjendes uden den i Jesu Favn.
 
@@ -430,12 +541,29 @@ Did, hvor ingen Hvile kjendes uden den i Jesu Favn.
 </poetry>
 </body>
 </text>
+</body>
+</text>
 
 <!-- Som trykt, »Châteaux-forts«, s. 43. -->
 <text id="langsted2026122208" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Ved Loires Bredder</title>
   <source pages="38-44"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="loire" relation="subject" primary="true"/>
+    <place ref="touraine" relation="setting"/>
+    <place ref="orleans" relation="setting"/>
+    <place ref="chambord" relation="setting"/>
+    <place ref="blois" relation="setting"/>
+    <place ref="chateau-de-blois" relation="setting"/>
+    <place ref="chenonceau" relation="setting"/>
+    <place ref="amboise" relation="setting"/>
+    <place ref="chateau-amboise" relation="setting"/>
+    <place ref="tours" relation="setting"/>
+    <place ref="milan" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -468,6 +596,14 @@ I Nadveren sin Mindefest.
 <head>
   <title>Mausoleet i Dreux</title>
   <source pages="45-51"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="chapelle-royale-dreux" relation="subject" primary="true"/>
+    <place ref="dreux" relation="setting"/>
+    <place ref="ny-carlsberg-glyptotek" relation="mentioned"/>
+    <place ref="orleans" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -509,6 +645,11 @@ Wenden das Auge zum seligen Ziel.
   <title>Et Møde</title>
   <firstline>Jeg vandred fremmed i en fremmed By</firstline>
   <source pages="52-53"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="saint-denis" relation="setting" primary="true"/>
+    <place ref="saint-denis" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -574,6 +715,14 @@ Af Julelyd i mine Hjærtestrænge.
 <head>
   <title>Lægedomsskyggen</title>
   <source pages="54-61"/>
+  <keywords>prosa,hugo</keywords>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+    <place ref="quartier-latin" relation="setting"/>
+    <place ref="palais-de-industrie" relation="setting"/>
+    <place ref="saint-germain-des-pres" relation="setting"/>
+    <place ref="seine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -613,6 +762,13 @@ Jeg blev strax opmærksom paa Mme. Chagrin ved den første Middag i Pensionen i 
   <title>„Dødens Forgemak“</title>
   <indextitle>Dødens Forgemak</indextitle>
   <source pages="62-68"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="conciergerie" relation="subject" primary="true"/>
+    <place ref="paris" relation="setting"/>
+    <place ref="pont-neuf" relation="setting"/>
+    <place ref="versailles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -645,6 +801,11 @@ Vajer over vort Fædreneland.
 <head>
   <title>Sindssygekolonien Gheel</title>
   <source pages="69-71"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="geel" relation="subject" primary="true"/>
+    <place ref="antwerp" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -655,8 +816,19 @@ I Antwerpens Omegn, nogle Mil inde i Landet, ligger Landsbyen Gheel. Denne Flæk
    »Herren er nok kommen herud forat recreere sig?« — sagde en Pige til mig i en saa ynkende Tone, at det øjeblikkelig faldt mig ind, jeg blev antaget for sindssyg. Jeg forstod strax, at det naturligvis var Vedtægt her paa Egnen at dække Patienterne med Recreationens Maske.
    Fra de incurables Lejr fortjener et ejendommeligt Træk at bevares, jeg har optegnet det i Vers og meddeler det her:
 </prose>
+<pb n="71" facs="079.jpg"/><text id="langsted2026122221" context-heading="true">
+<head>
+  <title>Bruden</title>
+  <firstline>For hvert et Skridt jeg en sindssyg mødte</firstline>
+  <source pages="71"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="geel" relation="setting" primary="true"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
-<pb n="71" facs="079.jpg"/><nonum><center>Bruden.</center></nonum>
 For hvert et Skridt jeg en sindssyg mødte,
 I Gheel de Stakler fandt Barnekaar,
 Som denne Verden med Haan forstødte
@@ -689,6 +861,8 @@ Hun sidder rede og venter end.
 </poetry>
 </body>
 </text>
+</body>
+</text>
 
 <!-- Som trykt, »Châtelard«, s. 72. -->
 <text id="langsted2026122214" ignore-tests="single-circumflex-a-in-text">
@@ -696,6 +870,12 @@ Hun sidder rede og venter end.
   <title>Den sidste Tunnel</title>
   <firstline>Paa et Besøg i Canton Neuchatel</firstline>
   <source pages="72-73"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="canton-neuchatel" relation="setting" primary="true"/>
+    <place ref="le-locle" relation="setting"/>
+    <place ref="jura-mountains" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -743,6 +923,10 @@ Hvor Livets Aande Himmelglæden tænder.
   <title>Solopgang paa Righi</title>
   <firstline>Jeg stod en Morgenstund paa Righis Tind</firstline>
   <source pages="74-75"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="rigi" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
