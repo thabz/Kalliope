@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1820" author="bruunnt" status="incomplete" type="poetry">
+<kalliopework id="1820" author="bruunnt" status="complete" type="poetry">
 <workhead>
   <title>Biekuben</title>
   <subtitle>Nytaarsgave for 1820</subtitle>
@@ -20,6 +20,10 @@
     <publisher>Dorothea sal. Schultz</publisher>
     <printer>Det Schultziske Officin</printer>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 7ed060ba8. -->
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-21T04:59:19+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -28,7 +32,7 @@
   <title>Dødninghovedet oppløiet paa en Valplads</title>
   <firstline>Maa Du ei finde Ro i Moderjorden?</firstline>
   <source pages="1-5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -121,7 +125,7 @@ Gaae, arme Hierneskal, igien til Ro!
   <title>Villars Afsked til Ludvig den Fiortende</title>
   <firstline>Sire! jeg gaaer bort, men fuld af Frygt</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -139,7 +143,7 @@ men i Kampen er mit Hierte trygt:
   <subtitle>†</subtitle>
   <firstline>Hvis er den Gravhøi, som sig hisset hæver?</firstline>
   <source pages="6-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -194,7 +198,7 @@ der ved sin Daad foreviger Dit Minde!
   <subtitle>(Til Musik af <w>Righini</w>.)</subtitle>
   <firstline>Aar fremstraale, Aar forsvinde</firstline>
   <source pages="9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -225,7 +229,7 @@ kun Dit Minde er igien!
   <subtitle>(Efter <w>Steigentesch</w>.)</subtitle>
   <firstline>Os Timerne modtage ved vor Vugge</firstline>
   <source pages="10-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -273,7 +277,7 @@ hvor de begravne ere ingen veed!
   <subtitle>(Oversatte til Musik af <w>Righini</w>.)<footnote>Musikken til disse Bagateller, hvis største Værd er deres Naivetet og Righinis skiønne Melodier, faaes tilkiøbs hos Hr. Musikhandler Loose.</footnote></subtitle>
   <firstline>Du, ved hvem mit Hierte hænger</firstline>
   <source pages="12-13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -325,7 +329,7 @@ kan selv det mindste Barn!”
   <subtitle>(Vise efter det Svenske.)</subtitle>
   <firstline>Rosen Guders Øie fryder</firstline>
   <source pages="14-15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -364,7 +368,7 @@ og den dufted dobbelt skiøn.
   <title>Amors Flugt</title>
   <firstline>Naar Tiden Amor med sig fra os fører</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -380,7 +384,7 @@ da bliver Venskab og vor Graad aftørrer.
   <subtitle>(Vise efter <w>Müchler</w>.)</subtitle>
   <firstline>Tag Jer i Agt!</firstline>
   <source pages="16-18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -434,7 +438,7 @@ naar Hiertets Længsel er opvakt:
   <title>Ravnekrogsk Dom</title>
   <firstline>Du slemme Tyv! hvis Synd er aabenbar</firstline>
   <source pages="18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -454,7 +458,7 @@ tag fire Daler hen i Reisepenge;
   <subtitle>(Oversat til Musik.)</subtitle>
   <firstline>Kunstner! min Pige Du male! —</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -482,7 +486,7 @@ naar jeg omfavner min Viv!
   <subtitle>(Oversættelse af den engelske Drikkevise: <i>the Hobbies</i>.)</subtitle>
   <firstline>Faer Dryden paastod (og vi veed han var klog!)</firstline>
   <source pages="20-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -545,7 +549,7 @@ klink! Bring mig en Flaske! thi denne er tom!
   <subtitle>(Efter <w>Vadé</w>.)</subtitle>
   <firstline>Jeg kunde ei Tobak fordrage</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -564,7 +568,7 @@ forbuden Frugt just frister os.
   <title>Molboeren til Skibs</title>
   <firstline>Stig ned i Rummet! bød en Officier</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -582,7 +586,7 @@ I seile bort, og lade mig tilbage.
   <subtitle>paa den danske Skueplads.<footnote>Disse vare Hædersmandens sidste Ord paa den Skueplads, hvis Prydelse han i mange Aar havde været. Den dybe Veemodsfølelse, hvormed han, trods sin Afmagt, fremsagde dem efter sin Benefice-Forestilling af <w>Herman von Unna</w> syntes at bebude, at han aldrig mere skulde virke enten for Musers Glæde eller Nødlidendes Gavn.</footnote></subtitle>
   <firstline>Min Livets Lampe var i Dag et Aar</firstline>
   <source pages="24-25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -624,7 +628,7 @@ er Levebalsom for et saaret Bryst!
   <title>Jeannot og Colin</title>
   <subtitle>(Fortælling af Voltaire.)</subtitle>
   <source pages="26-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -686,7 +690,7 @@ Jeannot var som ude af sig selv, og følte sit Hierte deelt imellem Sorg og Glæ
   </subtitle>
   <firstline>Tør frygtsom Læbe fra erkiendtlig Siel</firstline>
   <source pages="47-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -744,7 +748,7 @@ vil fylde tro sin Plads i Musers Krands.
   <subtitle>†</subtitle>
   <firstline>Kunstens unge Datter! Veemodstaaren</firstline>
   <source pages="50-51"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -788,7 +792,7 @@ som i Sieleadel ligned Dig!
     <event>1816-11-18</event>
   </dates>
   <source pages="52-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -839,7 +843,7 @@ gienstraale i Tiden forvandlet til Guld!
   </subtitle>
   <firstline>Snellere end Vind og Bølge</firstline>
   <source pages="54-55"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -882,7 +886,7 @@ og forjætter Vintren Trøst!
   </subtitle>
   <firstline>Han, Thalia til sin Glæde skabde</firstline>
   <source pages="56-61"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -994,7 +998,7 @@ end ved Omhu for hans Elsktes Tarv? —
   <subtitle>(Oversat af Tydsk.)</subtitle>
   <firstline>Eensom dvæler jeg i Aftenstunden</firstline>
   <source pages="62-63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1042,7 +1046,7 @@ Sielen styrkes af Din Guddomsrøst!
   <subtitle>Afsiungen af dem selv i Concerten paa Skuepladsen.</subtitle>
   <firstline>Fader! som høit over Stiernerne boer</firstline>
   <source pages="64-65"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1090,7 +1094,7 @@ aabner Døden os en Faders Favn.
   <subtitle>(Efter <w>Steigentesch</w>.)</subtitle>
   <firstline>Dybt i Jordens Skiød, blandt Blomsters Rødder</firstline>
   <source pages="66-68"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1158,7 +1162,7 @@ Din Fornuft som Leder svarer ei.
   <subtitle>(Oversat til Musik.)</subtitle>
   <firstline>Navne nævne Dig ei</firstline>
   <source pages="69"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1198,7 +1202,7 @@ ene skal høres af Gud!
     <event>1817-02-15</event>
   </dates>
   <source pages="70-71"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1236,7 +1240,7 @@ de jeg var kier, forglemme mig dog ei!
   <subtitle>Melodie af <w>Fanchon</w>: Vor Verden her er et Orchester.</subtitle>
   <firstline>En Bolle Punsch — det er min Glæde!</firstline>
   <source pages="72-73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1279,7 +1283,7 @@ saa er det gammel nordisk Skik!
   </subtitle>
   <firstline>Jeg snart de firsindstyve naaer</firstline>
   <source pages="74-75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1312,7 +1316,7 @@ jeg mig recommanderer!
   <title>Skrivtemaalet</title>
   <firstline>Jeg har min Nabo spilt en lumpen Streg</firstline>
   <source pages="75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1333,7 +1337,7 @@ i denne Nat den sidste Snees at stiele.
   <title>Delias Stillids</title>
   <subtitle>Idyl af Madame <w>Petigny</w>.</subtitle>
   <source pages="76-79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -1366,7 +1370,7 @@ Græder, Gratier! græder, Elskovsguder! Egnens Nympher og Hyrdinder, begræder 
   <subtitle>(Efter <w>Castelli</w>.)</subtitle>
   <firstline>Moder! hos Doctoren var jeg nys henne</firstline>
   <source pages="80-82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1423,7 +1427,7 @@ er <b>Mikkel selv og en <w>Fæstenskiænksring</w></b>!
   <title>Den Sandsesløse</title>
   <firstline>Siig mig: er Hr. Craste hiemme? —</firstline>
   <source pages="82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1444,7 +1448,7 @@ Godt! saa jeg komme vil igien.
     <event>1818-09-12</event>
   </dates>
   <source pages="83"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1469,7 +1473,7 @@ som Du er elsket, sund og lykkelig!
   <title>Drikkevise</title>
   <firstline>See, Aftensolen hilser Dig</firstline>
   <source pages="84-86"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1546,7 +1550,7 @@ og Ærlighed paa Ranken groer.
   <subtitle>†</subtitle>
   <firstline>Til det Hiem Dit Liv Dig har beredet</firstline>
   <source pages="87-89"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1604,7 +1608,7 @@ straale Trøst i knuuste Hierter ind!
   <subtitle>(Efter <w>Florian</w>, til Musik af <w>Himmel</w>.)</subtitle>
   <firstline>O, Kierligheds og Hymens Pagt</firstline>
   <source pages="90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1631,7 +1635,7 @@ og Lønnen hun i Pligten finder.
   <title>Den blodhiertede Souffleur</title>
   <firstline>Da Sørgespil i vore Dage</firstline>
   <source pages="91"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1657,7 +1661,7 @@ eet Par til sine Øines Tørren.
   <title>Sommeraftenen</title>
   <firstline>Velkommen, Du venlige Mørke</firstline>
   <source pages="92-93"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1700,7 +1704,7 @@ og aabner os Slummerens Havn.
   <subtitle>(Efter <w>Schiller</w>, til Melodie af <w>Grosheim</w>.)</subtitle>
   <firstline>I Dalen under Bøgens Kroner</firstline>
   <source pages="94-95"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1750,7 +1754,7 @@ den skiønneste blandt Blomsterne.
   </subtitle>
   <firstline>Fra første Stund, da jeg med Ynglingsild</firstline>
   <source pages="96-97"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1793,7 +1797,7 @@ ved Fremtiids Daad at takke Danmarks Folk!
   <title><num>2.</num>I denne Time jeg formoder —</title>
   <firstline>I denne Time jeg formoder —</firstline>
   <source pages="98-100"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1859,7 +1863,7 @@ den er hans Siels Medicament!
   <subtitle>(Oversat.)</subtitle>
   <firstline>Over Bierg og Dal og Sø og Bakke</firstline>
   <source pages="101"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1890,7 +1894,7 @@ Kierlighed er Lønnen jeg attraaer!
   <subtitle><w>Melodie</w>: Livets Stationer.</subtitle>
   <firstline>I Vennelag svandt vor lyksalige Aften</firstline>
   <source pages="102-103"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1926,7 +1930,7 @@ og glade vi ønske hinanden: ”<b>Godnat!</b>”
     <event>1818-11-02</event>
   </dates>
   <source pages="103"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1947,7 +1951,7 @@ vi tolke Dig vor Siels Erkiendtlighed!
   <title>Tidens Priis</title>
   <firstline>Skiøndt Tiden stedse dadles skal</firstline>
   <source pages="104-105"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1986,7 +1990,7 @@ og holde ud til Reisens Ende.
   <title>Den døende Kriger</title>
   <firstline>Naar kommer Du, o Død? naar vil Du smile</firstline>
   <source pages="106-108"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2043,7 +2047,7 @@ Dig, Frelser! være Tak! — flyv, Siel, til Gud!
   <title>Vanens Magt</title>
   <firstline>Faer Jespers Kone fik et Barn hvert Aar</firstline>
   <source pages="108"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2063,7 +2067,7 @@ hun aarlig har et Barn til Verden bragt.
   <subtitle>(Med <w>Fanchons</w> Portrait.)</subtitle>
   <firstline>Azemia, Perrette og Anine</firstline>
   <source pages="109"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2090,7 +2094,7 @@ og vind forøget Kunstnerindehæder!
   </subtitle>
   <firstline>Omsider har da Grethe Lov at snakke</firstline>
   <source pages="110-111"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2135,7 +2139,7 @@ og jeg velsigner hvert et Aar her svandt!
   <title>Sov vel!</title>
   <firstline>Ven! til Søvnens Arme overgivet</firstline>
   <source pages="112-113"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2175,7 +2179,7 @@ og vi vaagne op til evigt Held;
   <title>Tankesprog</title>
   <subtitle>(Af <w>Jean Pauls</w> Livsbilleder.)</subtitle>
   <source pages="114-118"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2307,7 +2311,7 @@ Et eneste godt Forsæt reder og lufter et sønderslidt Livs skarpe Sotteseng og 
   <title>Tankesprog</title>
   <subtitle>(Af <w>Benzel Sternaus</w> Verdensanskuelser.)</subtitle>
   <source pages="119-132"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
@@ -2607,7 +2611,7 @@ Taarer ere det menneskelige Livs Præludium og Final.
   <title>Gudfrygtigt Ønske</title>
   <firstline>O Vee! hvor den Colik mig plager!</firstline>
   <source pages="133"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2636,7 +2640,7 @@ Ham trefold give den igien!
   </subtitle>
   <firstline>Beskiærm, o Fader i det Høie</firstline>
   <source pages="134-138"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2745,7 +2749,7 @@ selv ældes ubekiendt med Sorg!
   <subtitle>†</subtitle>
   <firstline>Vor elskte Foersom! i Din Sommer</firstline>
   <source pages="139-140"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2793,7 +2797,7 @@ mens Sandhed vidner ved Din Grav:
   <subtitle>(Fremsagt af Skuespiller <w>Liebe</w> ved Skuespiller <w>Haacks</w> Declamatorium.)</subtitle>
   <firstline>Alt et Aar, vor Foersom! er forsvundet</firstline>
   <source pages="141-144"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2881,7 +2885,7 @@ have de dog Vennemindets Værd.”
   </subtitle>
   <firstline>Jeg mine Faderløses Sag skal tale</firstline>
   <source pages="145-146"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2919,7 +2923,7 @@ thi Ædles Yndest han os efterlod.
   <subtitle>(Efter Fransk.)</subtitle>
   <firstline>Hil Venskabs Fryd og Elskovs Lyst!</firstline>
   <source pages="146"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2939,7 +2943,7 @@ vil <b>Venskab</b> Graaden huldt aftørre.
   <subtitle>i det venskabelige Selskab 1819.</subtitle>
   <firstline>I Harmoniens Tempel Venskabs Glæde</firstline>
   <source pages="147-149"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3013,7 +3017,7 @@ hvis Smiil er Mandens Lyst og Løn!
     <event>1819-12-05</event>
   </dates>
   <source pages="150-151"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3061,7 +3065,7 @@ han stige til <b>Charlottes</b> Favn!!!
   <subtitle>(Fremsagt af Skuespiller <w>Stage</w>.)</subtitle>
   <firstline>Hvor Ynglingen i Livets Morgenrøde</firstline>
   <source pages="152-153"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3100,7 +3104,7 @@ min Pligt at blive tro paa dette Sted!
   <title>Rosenmunden</title>
   <firstline>Gioconda nød i Haugen Søvnens Fred</firstline>
   <source pages="153"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3118,7 +3122,7 @@ og sig tilsidst paa <b>hendes Læber</b> satte.
   <subtitle>(Oversat af Tydsk.)</subtitle>
   <firstline>Forglem mig ei, Du Elskte, som jeg mener!</firstline>
   <source pages="154-155"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3164,7 +3168,7 @@ ved Almagtsthronens Fod jeg Dig bønfalder:
   </subtitle>
   <firstline>Let gynger Matrosen paa vildene Sø</firstline>
   <source pages="156-157"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3203,7 +3207,7 @@ Gud signe dem alle paa Jorden!
   <title>Gravsang over to Ulykkelige</title>
   <firstline>I, som foragted Dødens Smerter</firstline>
   <source pages="158-160"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3257,7 +3261,7 @@ er <b>Du</b> den Ven, som hielper først!
   <title>Til en ung Sørgespil-Digter</title>
   <firstline>Dig i Din Ungdoms Morgenglands</firstline>
   <source pages="160"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3279,7 +3283,7 @@ hans Sprog vi fatte: Held os, Broder! Held!
   <subtitle>Melodie af <w>Fanchon</w>.</subtitle>
   <firstline>Med det fulde Glas i Haand</firstline>
   <source pages="161-162"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3318,7 +3322,7 @@ Viin og Kys og Kierlighed!
   <title>Den Bestiaalne</title>
   <firstline>Det Lystspil, som den arme Meffert skrev</firstline>
   <source pages="162"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3341,7 +3345,7 @@ men en Spækhøker eller Urtekræmmer!
   </subtitle>
   <firstline>Naar fra det Maal, hvor i min Høst jeg staaer</firstline>
   <source pages="163-164"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3379,7 +3383,7 @@ taknemmelig skal dette Hierte fryde!
   <subtitle>(Til Musik af <w>Du Puy</w>.)</subtitle>
   <firstline>Den sidste Midnatstime lød</firstline>
   <source pages="165-167"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3440,7 +3444,7 @@ for elsket Fædreland!
   </subtitle>
   <firstline>I Livets Vaar det blev mit skiønne Kald</firstline>
   <source pages="168-169"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3476,7 +3480,7 @@ skal engang give Vintren Kraft og Trøst.
   <title>Smaastykker efter Pannard</title>
   <firstline>En sikker Regel for Velgierningen</firstline>
   <source pages="170-178"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3710,7 +3714,7 @@ maa Hiertets Adel gielde for Geniet!
   <subtitle><w>Melodie af Alma og Elfride</w>.</subtitle>
   <firstline>Vor Fader, Leder, Kunstexempel!</firstline>
   <source pages="179-180"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3758,7 +3762,7 @@ vor Lærer, Fader længe vær!!!
   <subtitle><w>Melodie</w>: Hvor var det skiønt, ifald vi kunde med hverandre.</subtitle>
   <firstline>Et helligt Øiemeed vort Samfund er indviet</firstline>
   <source pages="181-182"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3812,7 +3816,7 @@ Hør, Sandheds Stemme, medens Venskab Bægret tømmer:
   </subtitle>
   <firstline>Du, som var af Gud saa riigt udrustet</firstline>
   <source pages="183-186"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3891,7 +3895,7 @@ er sød som Barnets første Blund.
   </subtitle>
   <firstline>Jeg ved Livet morer mig</firstline>
   <source pages="187-188"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -3934,7 +3938,7 @@ Livets Blomst afmeier.
   </subtitle>
   <firstline>Hvis man tillader mig et lille Ord</firstline>
   <source pages="189-192"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4024,7 +4028,7 @@ vor Evne svag — med disse tag til Takke!
   </subtitle>
   <firstline>Kunstens Ynder, den skaansomme Dommer</firstline>
   <source pages="193"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4055,7 +4059,7 @@ om hvert Smiil i Erkiendtligheds Bryst!
   <subtitle><w>Melodie</w>: af Ludlams Hule.</subtitle>
   <firstline>Ven! tag Flasken i Din Haand!</firstline>
   <source pages="194-195"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4107,7 +4111,7 @@ som blandt os i Aften!
   </subtitle>
   <firstline>Den Herlige, som stod i Norden</firstline>
   <source pages="196-198"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4169,7 +4173,7 @@ fremstraaler her Din Hæderskrands.
   <subtitle><w>Melodie</w>: Det hedder en Acquisition.</subtitle>
   <firstline>Frisk! skynd Dig! grib det fulde Glas</firstline>
   <source pages="199-200"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4216,7 +4220,7 @@ kan visne før i Morgen!
   <title>Til G. B. Cetti</title>
   <firstline>Min Ven Jeannot! Tak for det rundne Aar!</firstline>
   <source pages="201"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4243,7 +4247,7 @@ saa tænk paa disse Ord og paa Din Ven.
   <title>Nytaarsang</title>
   <firstline>Gamle Aar! Du brat forsvinder</firstline>
   <source pages="202-203"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4283,7 +4287,7 @@ Hiertets Tak i vort Farvel!
   <subtitle>(Romance.)</subtitle>
   <firstline>I skyggedækket Mose</firstline>
   <source pages="204-205"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4334,7 +4338,7 @@ den synes huldt at klage:
   </subtitle>
   <firstline>Langt fra sit moderlige Fødested</firstline>
   <source pages="206-207"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4384,7 +4388,7 @@ at torde kalde mig Din Landsmandinde!
   <subtitle><w>Melodie</w>: Seilladsen af <w>Hurka</w>.</subtitle>
   <firstline>Nu bort af vort Hierte med Sorgen!</firstline>
   <source pages="208-209"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4424,7 +4428,7 @@ føl: al denne Lykke er <b>Din</b>!
   <title>Ved en Grav</title>
   <firstline>Nyder Du omsider Dødens Slummer</firstline>
   <source pages="210-211"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4467,7 +4471,7 @@ thi det samler ham med Dig igien!
   <subtitle><w>Melodie</w>: <i>God save the King</i>.</subtitle>
   <firstline>Alt fra vor Barndoms Favn</firstline>
   <source pages="212-213"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4520,7 +4524,7 @@ elskede <w>Fædreland</w>,
   <subtitle>†</subtitle>
   <firstline>Elskte Holstein! Du, hvis aabne Hierte</firstline>
   <source pages="214-216"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4581,7 +4585,7 @@ hvidsker veemodsfuld: <b>vi sees igien!</b>
   </subtitle>
   <firstline>Kom! giv Glasset bredfuldt Maal!</firstline>
   <source pages="217-218"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4621,7 +4625,7 @@ fortsæt Livets Reise!
   <subtitle>(Foran i et Exemplar af Syngestykket: <w>de to Ord</w>.)</subtitle>
   <firstline>I Frankrig var det nok til Stykkets Lykke</firstline>
   <source pages="218"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4638,7 +4642,7 @@ og Danmark seer sin <w>Saint-Aubin</w> i Dig!
   <title>Sang til Haabet</title>
   <firstline>Lyse Haab! fra Himlens Kloder</firstline>
   <source pages="219-220"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4681,7 +4685,7 @@ leder Du fribundne Siel.
   </subtitle>
   <firstline>Vær, Dannemark, stolt af en Søn</firstline>
   <source pages="220"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4702,7 +4706,7 @@ og elsk og beundre Geniet!
   </subtitle>
   <firstline>Hvor alting aander Munterhed</firstline>
   <source pages="221-223"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4770,7 +4774,7 @@ Priis, gamle Danmark, barnligglad
   <subtitle>(Efter <w>Christiane Reinhold</w>.)</subtitle>
   <firstline>Eensom dvæler jeg i Aftenstunden</firstline>
   <source pages="224-225"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4811,7 +4815,7 @@ Hiertets Ekko svarer: ”<w>Sees igien!</w>”
   <subtitle>(Til Melodie af <w>Righini</w>.)</subtitle>
   <firstline>Vi Fiskere leve</firstline>
   <source pages="226-227"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4851,7 +4855,7 @@ vi haste paa ny!
   <subtitle>(Til italiensk Melodie.)</subtitle>
   <firstline>Mig som Rolling en Rangle henrykked</firstline>
   <source pages="228-229"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4894,7 +4898,7 @@ det er barnlig Hengivenheds Held!
   </subtitle>
   <firstline>Din Fødselsdag, Ven! vi modtage med Fryd</firstline>
   <source pages="230-232"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4949,7 +4953,7 @@ Vi ofte istemme med bredfulde Maal:
   <subtitle>(Efterlignet.)</subtitle>
   <firstline>Den Ild Du eier, gyldne Viin</firstline>
   <source pages="233"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -4992,7 +4996,7 @@ fyld tomme Glas — tøm fulde Fad
     <event>1819-06-04</event>
   </dates>
   <source pages="234"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5026,7 +5030,7 @@ hans Støv har Hædersmandens Ro!”
   <subtitle><w>Melodie</w>: Vil Du være stærk og fri.</subtitle>
   <firstline>Stolt af elsket Krigernavn</firstline>
   <source pages="235-237"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5093,7 +5097,7 @@ Mod og Krigerære!!!
   <subtitle>(Efter <w>Mahlmann</w>.)</subtitle>
   <firstline>Mig fryded Verdens Smiil</firstline>
   <source pages="238-240"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5158,7 +5162,7 @@ mig drager op med rastløs Trængsel!
   </subtitle>
   <firstline>See, Timeglasset rinder</firstline>
   <source pages="241-248"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5350,7 +5354,7 @@ den jubler: ”Støv forgaaer!
   <title>Folkesang</title>
   <firstline>Leve Konge, Fødeland!”</firstline>
   <source pages="249-251"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5407,7 +5411,7 @@ Dannerkongen leve!
   <title>Til Kunstnerinden Astrup</title>
   <firstline>Vor elskte Astrup! af Dit skiønne Liv</firstline>
   <source pages="251"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5428,7 +5432,7 @@ som den Du i <b>Atilia</b><footnote>I <w>Collins Regulus</w>.</footnote> Dig ban
   <title>Thalias og Melpomenes Kunstreise</title>
   <firstline>Vaagn, Ravnekrog, op af Din dorske Slummer!</firstline>
   <source pages="252-265"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5720,7 +5724,7 @@ snoer Roser mellem Egens Borgerbaand.
   <subtitle>(Efter <w>Steigentesch</w>.)</subtitle>
   <firstline>I evig Glemsel sunket ned</firstline>
   <source pages="266-267"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5769,7 +5773,7 @@ berøve Dig den sidste Trøst,
   <subtitle>(Efter <w>Theodor Körner</w>.)</subtitle>
   <firstline>Nu god Nat!</firstline>
   <source pages="268-269"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -5810,7 +5814,7 @@ Gud Dig skiærmer! glem hvert Nag!
   <subtitle>(Efter <w>Fr. Laun</w>.)</subtitle>
   <firstline>Dagfærslen forstummed i travle By</firstline>
   <source pages="270-276"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
