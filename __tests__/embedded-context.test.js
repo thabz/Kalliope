@@ -7,6 +7,7 @@ const named = (doc, id) => Array.from(doc.getElementsByTagName('text')).find(tex
 
 describe('automatic embedded poem context', () => {
   it.each([
+    ['heibergjohanne/1913-1', 'heibergjl202612215125', 'Et Liv gjenoplevet i Erindringen', [{ title: 'Johan Ludvig Heiberg' }]],
     ['molbech/1877', 'molbech2005042801', 'Ambrosius', [{ number: 3, unit: 'akt' }, { number: 3, unit: 'scene' }]],
     ['molbech/1877', 'molbech2005042802', 'Ambrosius', [{ number: 4, unit: 'akt' }, { number: 2, unit: 'scene' }]],
     ['oehlenschlaeger/1805', 'oehlenschlaeger2026110901', 'Freyas Altar', [{ number: 1, unit: 'akt' }, { title: 'En Lund' }]],
