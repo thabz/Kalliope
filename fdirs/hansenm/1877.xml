@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1877" author="hansenm" status="incomplete" type="poetry">
+<kalliopework id="1877" author="hansenm" status="complete" type="poetry">
 <workhead>
   <title>Sange, 2. Samling</title>
   <subtitle>Anden Udgave</subtitle>
@@ -9,6 +9,9 @@
   <pictures>
     <picture type="titlepage" src="1877-p1.jpg" primary="true"><transcription>Sange / af / Mads Hansen. // Anden Samling. // Anden Udgave. // Kjøbenhavn. / Th. Michaelsens Boghandel. / 1877.</transcription></picture>
   </pictures>
+  <notes>
+    <note editorial="true" type="credits">Bidrag fra Thomas Baun.</note>
+  </notes>
   <source facsimile="115308059495-color" facsimile-pages-num="101" facsimile-pages-offset="7" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122793721405763">
     <title>Sange. Anden Samling. Anden Udgave</title>
     <place>Kjøbenhavn</place>
@@ -16,6 +19,10 @@
     <printer>S. Oettinger</printer>
     <year>1877</year>
   </source>
+  <!-- Korrekturtidspunktet er tilnærmet med tidspunktet for Thomas Bauns afleveringscommit 39826b76d. -->
+  <proofreadings>
+    <proofreading model="Claude Opus" datetime="2026-12-22T09:35:09+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -24,7 +31,7 @@
   <title>Danmark</title>
   <firstline>Jeg elsker Danmarks Bøgelunde</firstline>
   <source pages="1-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -265,7 +272,7 @@ og haaber paa Frelse og stoler paa Gud.
   <title>Sønderjylland</title>
   <firstline>Herlige Land med de tusindaars Minder</firstline>
   <source pages="11-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -307,7 +314,7 @@ Folkenes Sag over Uret og List
   <title>Til Kongen</title>
   <firstline>Kom, vor Konge, vi bringe Dig</firstline>
   <source pages="13-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -362,7 +369,7 @@ der skal aldrig briste.
     <event>1869-07-28</event>
   </dates>
   <source pages="15-16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -406,7 +413,7 @@ til Maalet for Nordens Tanke!
   <title>De nye Krigsartikler</title>
   <firstline>Hvo som har Lyst at være med</firstline>
   <source pages="17-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -472,7 +479,7 @@ Det er en Lov for danske Mænd.
   <title>Til de unge Skytter</title>
   <firstline>Vi hilse Dig, Du kjække lille Skare</firstline>
   <source pages="20-21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -520,7 +527,7 @@ da skal engang I bringe Sejren hjem.
   <title>Et Par</title>
   <firstline>Jeg kjender en lang, opløben Knøs</firstline>
   <source pages="22-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -568,7 +575,7 @@ maa Kraften vies til Nordens Aand.
   <title>Mindesmærket over faldne Krigere</title>
   <firstline>Det er ej blot en Sten, som andre Stene</firstline>
   <source pages="24-25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -614,7 +621,7 @@ hvad Kampen gjaldt, det gjælder den endnu.
   <title>Hans Tjellesen Schmidt</title>
   <firstline>Han var ikke Andet end Menigmand</firstline>
   <source pages="26-27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -666,7 +673,7 @@ For Danmark sit Liv han gav.
   <title>Vort Haab</title>
   <firstline>Vi har et Haab, der ej er bygt</firstline>
   <source pages="28-29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -713,7 +720,7 @@ som Grændse for et enigt Nord.
     <note>Overskriften er trykt »Til den dauske Bonde.«; rettet efter indholdsfortegnelsens »Til den danske Bonde«.</note>
   </notes>
   <source pages="30-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -780,7 +787,7 @@ da skal Du vorde Danmarks Hæder.
   <title>Adel og Bonde</title>
   <firstline>Prinds Frederik kaldte de bedste Mænd</firstline>
   <source pages="33-34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -828,7 +835,7 @@ lad os kun begynde straks og heller idag end imorgen.
   <title>Ved en Skoleindvielse</title>
   <firstline>Vi er et Lem, et lille Led</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -860,7 +867,7 @@ til Maalet for vor Stræben naa.!
   <title>Liv og Lys</title>
   <firstline>Hvad er Lys uden Liv? Kun et Kornmod i Næ</firstline>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -912,7 +919,7 @@ saa det gjalder i Dal og i Skov og i Vang.
   <title>Ydun</title>
   <firstline>Hvor er den Aand fra</firstline>
   <source pages="38-40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -988,7 +995,7 @@ Mørkets Jætter.
   <title>Paa Vesterskjerninge-Hundstrup Sangforenings Tiaarsdag</title>
   <firstline>Vi bære ei Staal ved vor Side</firstline>
   <source pages="41-42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1027,7 +1034,7 @@ om Freden og Glæden, der fylder vort Bryst!
   <title>Ved en Sangfest</title>
   <firstline>De gamle Daners Harpe hang</firstline>
   <source pages="43-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1072,7 +1079,7 @@ og frem til Aandens stolte Sejr!
   <subtitle><w>Prolog</w>, fremsagt ved en Aftenunderholdning.</subtitle>
   <firstline>Vi bringe en Hilsen fra Tonernes Land</firstline>
   <source pages="45-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1132,7 +1139,7 @@ at Sjælen maa fyldes med Himmelens Fred.
   <title>Sonnetter</title>
   <firstline>Man tvistes ofte om, hvorved en Kvinde</firstline>
   <source pages="48-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1258,7 +1265,7 @@ indtil Du hviler ved min Banetue.
   <title>En Stemning</title>
   <firstline>Hvi fik jeg dog en saadan rastløs Aand</firstline>
   <source pages="54-55"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1311,7 +1318,7 @@ nu vil jeg heller aldrig spørge mere.
   <title>Livet</title>
   <firstline>Vort Liv er ej en øde</firstline>
   <source pages="56-57"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1362,7 +1369,7 @@ i Himmel og paa Jord.
     <note>Overskriften er trykt »Hosten.«; rettet efter indholdsfortegnelsens »Høsten«.</note>
   </notes>
   <source pages="58-62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1480,12 +1487,13 @@ en dejlig Høst forvist der kommer.
 </body>
 </text>
 
-<text id="hansenm2026122223">
+<!-- Som trykt, »vi vi«, s. 63 og 64. -->
+<text id="hansenm2026122223" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Hvad Fuglen sang</title>
   <firstline>Jeg gik mig hen ad ensom Sti</firstline>
   <source pages="63-66"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1578,7 +1586,7 @@ det kan jeg først nu ret forstaa.
   <subtitle>(Børnevise.)</subtitle>
   <firstline>Jeg veed, hvor der findes en Have saa skjøn</firstline>
   <source pages="67-68"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1620,7 +1628,7 @@ og Haven er Danmark vort Fædreneland.
   <title>Lærken og Haren</title>
   <firstline>Lærken flagred mod højen Sky</firstline>
   <source pages="69-70"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1667,7 +1675,7 @@ jeg kan ikke heller synge.«
   <title>Irisken og Sommerfuglen</title>
   <firstline>En liden Irisk i Busken sad</firstline>
   <source pages="71-72"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1719,7 +1727,8 @@ saa faar han, hvad bedst ham tjener.
 </body>
 </text>
 
-<text id="hansenm2026122227">
+<!-- Som trykt, »harDu«, s. 73. -->
+<text id="hansenm2026122227" ignore-tests="internal-uppercase">
 <head>
   <title>Tabt og vundet</title>
   <firstline>Men, kjære Eng! hvordan kan det dog være</firstline>
@@ -1727,7 +1736,7 @@ saa faar han, hvad bedst ham tjener.
     <note>Nederst på s. 73: Tvisme: de yderste, fine Grene af Træer og Buske</note>
   </notes>
   <source pages="73-74"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1766,7 +1775,7 @@ tror Du? Paa mig vil da vel Ingen træde.“
   <title>Blomsterpigen</title>
   <firstline>Kjæreste Barn; Hvi kan Du dog nænne at bryde</firstline>
   <source pages="75"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1798,7 +1807,7 @@ end at dø for at fryde et Menneskehjerte,
   <title>Liremanden</title>
   <firstline>Der fødtes et Barn i den store By</firstline>
   <source pages="76-79"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1905,7 +1914,7 @@ ej evig ham fra sig støde.
     <note>Nederst på s. 80: Skrivemaaden er her noget forskjellig fra første Udgave. For at gjøre Sangene mere læselige for alle, har jeg nærmet mig det almindelige Skriftsprog saa meget som muligt, uden at træde den fyenske Mundarts Ejendommelighed for nær.</note>
   </notes>
   <source pages="80-81"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1951,7 +1960,7 @@ de Hele er fora’ret eller og at de er mej.
   <title>Di Kjærlighed</title>
   <firstline>Di Kjærlighed er mej mere værd</firstline>
   <source pages="82"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1988,7 +1997,7 @@ jo de, der kroner de Hele.
     <note>Nederst på s. 85: Øj’re: Yngre</note>
   </notes>
   <source pages="83-85"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2072,7 +2081,7 @@ maa Boni vær Bone, de ka je da forstaa.
     <note>Nederst på s. 87: øjres: vaagnes.</note>
   </notes>
   <source pages="86-87"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2129,7 +2138,7 @@ og hvad saa ajle anjre er, de ve du jo nok saa.
     <note>Nederst på s. 89: vette: vil ikke. maaske: maa ikke.</note>
   </notes>
   <source pages="88-90"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
