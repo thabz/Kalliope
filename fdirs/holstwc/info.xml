@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="holstwc" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Wilhelm Conrad</firstname>
+    <lastname>Holst</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1807-01-02</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1898-03-04</date>
+      <place inon="on">Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q3432339</wikidata>
+    <wikipedia-da>Wilhelm Holst</wikipedia-da>
+    <viaf>107240383</viaf>
+    <gnd>140556605</gnd>
+    <danskforfatterleksikon-dk>HWilhelmHolst</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
