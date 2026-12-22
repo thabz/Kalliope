@@ -377,7 +377,7 @@ const TextPage = (props) => {
   );
 
   if (text.parent_text_id != null) {
-    notes.unshift(<EmbeddedContextNote key="embedded-context" text={text} workTitle={work.title} lang={lang} />);
+    notes.unshift(<EmbeddedContextNote key="embedded-context" text={text} work={work} lang={lang} />);
   }
 
   text.notes

@@ -59,6 +59,10 @@ export const embeddedContext = text => {
   }
   if (node == null) return null;
   let title = safeGetText(getChildByTagName(getChildByTagName(node, 'workhead'), 'title'))?.trim();
+  if (node.getAttribute('type') === 'prose') {
+    const section = titleOf(parent);
+    return { title, parts: section == null ? [] : [{ title: section }] };
+  }
   let parts = [];
   for (const ancestor of ancestors) {
     if (['text', 'section'].includes(ancestor.nodeName) === false) continue;
