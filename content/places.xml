@@ -457,6 +457,11 @@
     <parent ref="herschberg-schierensee"/>
     <note>Lysthuset i Schmidts »Paa en Pille af Bellevue«, Nytaarsgave for Damer 1795, s. 164. Undertitlen stedfæster det på Herschberg i Schirensee i Holsten.</note>
   </place>
+  <place id="bengal">
+    <name>Bengalen</name>
+    <type>region</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="benitses">
     <name>Benitses</name>
     <type>village</type>
@@ -770,6 +775,13 @@
     <type>historical region</type>
     <alias>Kap</alias>
     <parent ref="africa"/>
+  </place>
+  <place id="cape-farewell">
+    <name>Kap Farvel</name>
+    <type>cape</type>
+    <alias>Cap Farvel</alias>
+    <parent ref="greenland"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="capitoline-hill">
     <name>Kapitol</name>
@@ -1177,6 +1189,12 @@
     <type>peninsula</type>
     <parent ref="jutland"/>
   </place>
+  <place id="domodossola">
+    <name>Domodossola</name>
+    <type>town</type>
+    <parent ref="italy"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="dover">
     <name>Dover</name>
     <wikidata>Q179224</wikidata>
@@ -1383,6 +1401,13 @@
     <wikidata>Q490445</wikidata>
     <type>town</type>
     <parent ref="holstein"/>
+  </place>
+  <place id="evian-les-bains">
+    <name>Évian-les-Bains</name>
+    <type>town</type>
+    <alias>Evian</alias>
+    <parent ref="haute-savoie"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="extremadura">
     <name>Extremadura</name>
@@ -1732,6 +1757,13 @@
     <parent ref="denmark"/>
     <!-- Kilde: https://garderhojfort.dk/historien/fortets-historie/ -->
   </place>
+  <place id="gare-de-lyon">
+    <name>Gare de Lyon</name>
+    <type>railway station</type>
+    <alias>Lyonerbanegaarden</alias>
+    <parent ref="paris"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="garigliano-river">
     <name>Garigliano</name>
     <wikidata>Q287568</wikidata>
@@ -1819,6 +1851,11 @@
     <wikidata>Q202451</wikidata>
     <type>commune</type>
     <alias>Gens</alias>
+  </place>
+  <place id="gibraltar">
+    <name>Gibraltar</name>
+    <type>territory</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="gimle">
     <name>Gimle</name>
@@ -2204,6 +2241,13 @@
     <type>valley</type>
     <alias>Hasli</alias>
   </place>
+  <place id="haute-savoie">
+    <name>Haute-Savoie</name>
+    <type>department</type>
+    <alias>Haute Savoie</alias>
+    <parent ref="france"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="heidelberg">
     <name>Heidelberg</name>
     <wikidata>Q2966</wikidata>
@@ -2402,6 +2446,13 @@
     <parent ref="kongens-nytorv"/>
     <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="hull">
+    <name>Hull</name>
+    <type>city</type>
+    <alias>Kingston upon Hull</alias>
+    <parent ref="england"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="hungary">
     <name>Ungarn</name>
     <wikidata>Q28</wikidata>
@@ -2454,6 +2505,11 @@
     <wikidata>Q1735</wikidata>
     <type>city</type>
     <parent ref="tyrol"/>
+  </place>
+  <place id="ionia">
+    <name>Ionien</name>
+    <type>region</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="ireland">
     <name>Irland</name>
@@ -3303,6 +3359,12 @@
     <type>city</type>
     <alias>Manheim</alias>
   </place>
+  <place id="marathon">
+    <name>Marathon</name>
+    <type>town</type>
+    <parent ref="greece"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="marienlyst-helsingor">
     <name>Marienlyst</name>
     <type>locality</type>
@@ -3372,6 +3434,12 @@
     <type>town</type>
     <alias>Mentona</alias>
     <parent ref="france"/>
+  </place>
+  <place id="messina">
+    <name>Messina</name>
+    <type>city</type>
+    <parent ref="sicily"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="mettenberg">
     <name>Mettenberg</name>
@@ -3655,6 +3723,12 @@
     <type>manor</type>
     <alias>Ræsbyholm</alias>
     <note>Teksten har Næsbyholm; titelvarianten er registreret som alias.</note>
+  </place>
+  <place id="naestved">
+    <name>Næstved</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="nagasaki">
     <name>Nagasaki</name>
@@ -4108,6 +4182,13 @@
     <wikidata>Q6259</wikidata>
     <type>city</type>
     <parent ref="italy"/>
+  </place>
+  <place id="pere-lachaise">
+    <name>Père Lachaise</name>
+    <type>cemetery</type>
+    <alias>Père-Lachaise</alias>
+    <parent ref="paris"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="persia">
     <name>Persien</name>
@@ -4642,6 +4723,12 @@
     <type>city</type>
     <alias>Petersborg</alias>
     <!-- Ude og Hjemme, s. 241-243. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="saint-thomas">
+    <name>Sankt Thomas</name>
+    <type>island</type>
+    <alias>St. Thomas</alias>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="saksogade">
     <name>Saxogade</name>
