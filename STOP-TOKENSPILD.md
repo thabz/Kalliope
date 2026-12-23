@@ -111,6 +111,9 @@ du stoppe og oplyse issue-linket, så du ikke får to reservationer.
   Læs filerne direkte, også hvis din agent ikke understøtter skills.
   Hent om nødvendigt korpusfilerne fra [manifestet](https://kalliope.org/api/manifest.json)
   efter [datasætvejledningen](docs/corpus-dataset.md), og kontrollér checksummene.
+- Ved avisårgange og rækker af avis- eller ugebladsnumre skal du også følge
+  [årgangsvejledningen](.agents/skills/add-kalliope-newspaper-year/SKILL.md).
+  Saml som standard numrene i én årgangsfil, også ved separate scanninger.
 - Brug issuets udgave og id'er. Kontrollér den offentlige
   `https://kalliope.org/facsimiles/<digterid>/<værkid>/000.jpg` mod kilden
   og brug den faktiske sti fra `source/@facsimile`. Ved afvigelser kontakt
