@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="wulff" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>P.F.</firstname>
+    <lastname>Wulff</lastname>
+    <fullname>Peter Frederik Wulff</fullname>
+  </name>
+  <!-- DBL 1, XIX, s. 243 angiver Petersgaard. København (Holmens) følger
+       https://biografiskleksikon.lex.dk/Peter_Wulff,_f._1774 og
+       https://www.androkles.dk/Koch/Bog%202%20pdf.pdf#page=12 -->
+  <period>
+    <born>
+      <date>1774-11-26</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1842-02-02</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-20" reason="DBL 1, XIX, s. 243–245 omtaler lejlighedsdigte og oversættelser uden sikker litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q12331762</wikidata>
+    <wikipedia-da>Peter Wulff (1774-1842)</wikipedia-da>
+    <wikipedia-en>Peter Frederik Wulff</wikipedia-en>
+    <viaf>305456909</viaf>
+    <biografisk-leksikon-lex-dk>Peter_Wulff,_f._1774</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>WPeterWulfff1774</danskforfatterleksikon-dk>
+    <runeberg-org>wulffpet</runeberg-org>
+    <kb-creator>Wulff P</kb-creator>
+    <!-- Himmelen og Jorden, 1827: https://soeg.kb.dk/permalink/45KBDK_KGL/1pioq0f/alma99122641453105763 -->
+    <kb-creator>Wulff P F</kb-creator>
+    <kb-creator>Wulff Pet Frid</kb-creator>
+    <kb-creator>Wulff Peter Fred</kb-creator>
+    <kb-creator>Wulff Peter Fredrik</kb-creator>
+  </identifiers>
+</person>
