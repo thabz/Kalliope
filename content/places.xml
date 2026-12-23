@@ -714,10 +714,15 @@
     <type>town</type>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
   <place id="bruges">
     <name>Brugge</name>
+    <canonical-name>Bruges</canonical-name>
+    <wikidata>Q12994</wikidata>
     <type>city</type>
     <alias>Brügge</alias>
+    <alias>Brygge</alias>
+    <parent ref="flanders"/>
     <!-- Ude og Hjemme, s. 38. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
   <place id="bruttium">
