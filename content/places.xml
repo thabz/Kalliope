@@ -139,6 +139,12 @@
     <type>continental region</type>
     <alias>America</alias>
   </place>
+  <place id="amiens">
+    <name>Amiens</name>
+    <wikidata>Q41604</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="amsterdam">
     <name>Amsterdam</name>
     <type>city</type>
@@ -753,6 +759,12 @@
     <parent ref="italy"/>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
   </place>
+  <place id="cana">
+    <name>Kana</name>
+    <wikidata>Q431382</wikidata>
+    <type>biblical settlement</type>
+    <parent ref="galilee"/>
+  </place>
   <place id="canaan">
     <name>Kanaan</name>
     <canonical-name>Canaan</canonical-name>
@@ -761,7 +773,9 @@
   </place>
   <place id="canton-neuchatel">
     <name>Neuchâtel</name>
+    <wikidata>Q12738</wikidata>
     <type>canton</type>
+    <alias>Kanton Neuchâtel</alias>
     <parent ref="switzerland"/>
   </place>
   <place id="cap-frehel">
@@ -1273,6 +1287,13 @@
   <place id="ebro">
     <name>Ebro</name>
     <type>river</type>
+  </place>
+  <place id="eckernfoerde-bay">
+    <name>Eckernförde Fjord</name>
+    <wikidata>Q524958</wikidata>
+    <type>fjord</type>
+    <alias>Egernførde Fjord</alias>
+    <parent ref="germany"/>
   </place>
   <place id="eden">
     <name>Eden</name>
@@ -1796,6 +1817,7 @@
   </place>
   <place id="geel">
     <name>Geel</name>
+    <wikidata>Q464454</wikidata>
     <type>town</type>
     <alias>Gheel</alias>
     <parent ref="belgium"/>
@@ -1980,7 +2002,9 @@
   </place>
   <place id="grande-chartreuse">
     <name>Grande Chartreuse</name>
+    <wikidata>Q180709</wikidata>
     <type>monastery</type>
+    <alias>Chartreuse</alias>
     <parent ref="france"/>
   </place>
   <place id="grathe-heath">
@@ -3078,6 +3102,13 @@
     <type>lake</type>
     <alias>Thunersee</alias>
   </place>
+  <place id="lake-vanern">
+    <name>Vänern</name>
+    <wikidata>Q173596</wikidata>
+    <type>lake</type>
+    <alias>Venern</alias>
+    <parent ref="sweden"/>
+  </place>
   <place id="lake-zurich">
     <name>Zürichsøen</name>
     <canonical-name>Lake Zurich</canonical-name>
@@ -3118,7 +3149,9 @@
   </place>
   <place id="le-locle">
     <name>Le Locle</name>
+    <wikidata>Q64093</wikidata>
     <type>town</type>
+    <alias>Locle</alias>
     <parent ref="canton-neuchatel"/>
   </place>
   <place id="leipzig">
@@ -3323,6 +3356,12 @@
     <type>city</type>
     <parent ref="spain"/>
   </place>
+  <place id="magdeburg">
+    <name>Magdeburg</name>
+    <wikidata>Q1733</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="main-river">
     <name>Main</name>
     <wikidata>Q1670</wikidata>
@@ -3431,6 +3470,7 @@
   </place>
   <place id="menton">
     <name>Menton</name>
+    <wikidata>Q180083</wikidata>
     <type>town</type>
     <alias>Mentona</alias>
     <parent ref="france"/>
@@ -4436,6 +4476,12 @@
     <type>city</type>
     <parent ref="jutland"/>
   </place>
+  <place id="ribe-cathedral">
+    <name>Ribe Domkirke</name>
+    <wikidata>Q700070</wikidata>
+    <type>cathedral</type>
+    <parent ref="ribe"/>
+  </place>
   <place id="riberhus">
     <name>Riberhus</name>
     <type>castle ruin</type>
@@ -4970,6 +5016,12 @@
     <name>Seldwyla</name>
     <type>fictional</type>
     <!-- Ude og Hjemme, s. 406-411. https://archive.org/details/ude-og-hjemme-aarg-5 -->
+  </place>
+  <place id="sempach">
+    <name>Sempach</name>
+    <wikidata>Q7151</wikidata>
+    <type>town</type>
+    <parent ref="switzerland"/>
   </place>
   <place id="senegal">
     <name>Senegal</name>
@@ -6065,6 +6117,12 @@
     <parent ref="switzerland"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="via-appia">
+    <name>Via Appia</name>
+    <wikidata>Q189417</wikidata>
+    <type>road</type>
+    <parent ref="italy"/>
+  </place>
   <place id="via-aurora-rome">
     <name>Via Aurora i Rom</name>
     <canonical-name>Via Aurora</canonical-name>
@@ -6252,6 +6310,12 @@
     <name>Waterloo</name>
     <type>town</type>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="weimar">
+    <name>Weimar</name>
+    <wikidata>Q3955</wikidata>
+    <type>city</type>
+    <parent ref="thuringia"/>
   </place>
   <place id="wendland-baltic">
     <name>Venden</name>
