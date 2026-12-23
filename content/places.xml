@@ -73,6 +73,12 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="alban-hills">
+    <name>Albanerbjergene</name>
+    <type>hill range</type>
+    <parent ref="italy"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Beatrice Cenci (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="albano-laziale">
     <name>Albano Laziale</name>
     <wikidata>Q191115</wikidata>
@@ -661,6 +667,12 @@
     <wikidata>Q3432537</wikidata>
     <type>street</type>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="bregentved">
+    <name>Bregentved</name>
+    <type>estate</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Bregentved (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="brenner-pass">
     <name>Brennerpasset</name>
@@ -4636,6 +4648,12 @@
     <parent ref="bornholm"/>
     <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
+  <place id="roervig-kirke">
+    <name>Rørvig Kirke</name>
+    <type>church</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, Bruden i Rørvig Kirke (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="roman-forum">
     <name>Forum Romanum</name>
     <canonical-name>Roman Forum</canonical-name>
@@ -5318,6 +5336,12 @@
     <name>Søbækshuse</name>
     <type>locality</type>
     <parent ref="zealand"/>
+  </place>
+  <place id="soelleroed">
+    <name>Søllerød</name>
+    <type>settlement</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Grethes Glæde over Sommeren (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="sofiero-palace">
     <name>Sofiero</name>
