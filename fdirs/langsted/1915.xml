@@ -51,6 +51,12 @@ Paris, den 27. August 1914.
   <title>Den første Flyver</title>
   <firstline>Ikaros, du, som fløj paa glitrende Rovfuglevinger</firstline>
   <source pages="7-8"/>
+  <keywords>apostrofe,myte</keywords>
+  <places>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="ionia" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -99,6 +105,14 @@ Mangen en Laurbærkrans besprængtes med Vinderens Blod!
   <subtitle>[En Episode fra Aaret 490 f. Kr. Afstanden fra Marathon til Athen: 6 Mil. Nu den fastsatte Norm for et saakaldet „Marathonløb“.]</subtitle>
   <firstline>Endt er Slaget. Men paa Valen</firstline>
   <source pages="9-12"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="marathon" relation="setting" primary="true"/>
+    <place ref="athens" relation="setting"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="persia" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -206,6 +220,15 @@ men for Sejr i Livets Vaar!
     <event>1910-09-27</event>
   </dates>
   <source pages="13-15"/>
+  <keywords>elegi,apostrofe</keywords>
+  <places>
+    <place ref="domodossola" relation="setting" primary="true"/>
+    <place ref="alps" relation="setting"/>
+    <place ref="switzerland" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="marathon" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -280,6 +303,10 @@ Med Ikaros du fløj — til Ærens Tind.
   <title>Det traadte Spor</title>
   <firstline>Det var sig den unge Gartner</firstline>
   <source pages="16-19"/>
+  <keywords>parabel</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -405,6 +432,11 @@ det skal vi glatte tilsidst“. —
   <subtitle>En Ridehoppes Saga</subtitle>
   <firstline>Stella hed en prægtig Skimmel</firstline>
   <source pages="20-24"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="france" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -555,6 +587,12 @@ fejres i — et Feeri!
   <subtitle>[JOSEPH MICHAELSEN, „Verdenspost-Unionens“ Stifter, hvis Navn ikke kom paa Berner-Monumentet.]</subtitle>
   <firstline>Joseph Michélsen! — Ej dit Navn med luegylden Skrift</firstline>
   <source pages="25-26"/>
+  <keywords>apostrofe</keywords>
+  <places>
+    <place ref="bern" relation="mentioned" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -612,6 +650,10 @@ vil tænke paa det „glemte“ Navn, der aldrig blev bekendt.
   <title>Den blinde Pige ved Vejen</title>
   <firstline>Den blinde Pige vælger sin Plads ved Vejens Bred</firstline>
   <source pages="27-28"/>
+  <keywords>alexandriner</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -655,6 +697,11 @@ til Varsko for den blinde, af Gud i Naade tændt.
   <subtitle>Et Nytaarsdigt</subtitle>
   <firstline>Vi sidder alle i Ventesalen</firstline>
   <source pages="29-30"/>
+  <keywords>allegori</keywords>
+  <places>
+    <place ref="gare-de-lyon" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -718,6 +765,12 @@ den bedste, Mennesket end har kendt.
   <title>Uden for Staden</title>
   <firstline>Et Mørke skummelt og nattesort</firstline>
   <source pages="31-32"/>
+  <keywords>omkvaed</keywords>
+  <places>
+    <place ref="jerusalem" relation="setting" primary="true"/>
+    <place ref="babylon" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -769,6 +822,11 @@ naar Jesus gaar ind i Staden.
   <title>Paaske-Sol</title>
   <firstline>Bag Kirkepillen jeg stod — en fremmed</firstline>
   <source pages="33-34"/>
+  <keywords>anafor</keywords>
+  <places>
+    <place ref="notre-dame-paris" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -822,6 +880,14 @@ er Livets Siesta paa denne Jord.
   <title>De to Haver</title>
   <firstline>Der laa en dejlig Have i Paradisets Dal</firstline>
   <source pages="35-36"/>
+  <keywords>alexandriner</keywords>
+  <places>
+    <place ref="eden" relation="subject" primary="true"/>
+    <place ref="gethsemane" relation="subject"/>
+    <place ref="mount-of-olives" relation="mentioned"/>
+    <place ref="jerusalem" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -893,6 +959,10 @@ thi — Paradis, det ligger bag om Jerusalem.
   <title>Er du ej en Træl?</title>
   <firstline>Er du ej en Træl og bygger med paa Pyramiden</firstline>
   <source pages="37-38"/>
+  <keywords>allegori</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -930,6 +1000,11 @@ der er Tanker tænkte for den, der synes glemt.
   <title>Under Korset</title>
   <firstline>De var mange, som slog Følge</firstline>
   <source pages="39-41"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="golgotha" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1023,6 +1098,10 @@ og — <i>her</i> lodes hun med Fred!
   <title>Et Jule-Motiv</title>
   <firstline>Du kan sidde trygt i Læ</firstline>
   <source pages="42"/>
+  <keywords>epigram</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1041,6 +1120,11 @@ men du selv skal ned paa Knæ!
   <title>Hjem til Jul</title>
   <firstline>Fjernt fra Hjemmet — ingen Jul</firstline>
   <source pages="43-44"/>
+  <keywords>anafor</keywords>
+  <places>
+    <place ref="bethlehem" relation="subject" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1100,6 +1184,14 @@ under Livets evigt grønne Grene.
   <title>Udsigt til Jul</title>
   <firstline>Har du et Vindu aabent imod Jerusalem</firstline>
   <source pages="45-46"/>
+  <keywords>anafor</keywords>
+  <places>
+    <place ref="jerusalem" relation="mentioned" primary="true"/>
+    <place ref="babylon" relation="mentioned"/>
+    <place ref="bethlehem" relation="mentioned"/>
+    <place ref="lethe" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1159,6 +1251,13 @@ og — selv i Løvekulen — bevare frelst din Sjæl!
   </subtitle>
   <firstline>Vær mig hilset, I Minder fra Ungdommens Aar</firstline>
   <source pages="47-49"/>
+  <keywords>apostrofe,elegi</keywords>
+  <places>
+    <place ref="evian-les-bains" relation="subject" primary="true"/>
+    <place ref="haute-savoie" relation="mentioned"/>
+    <place ref="lake-geneva" relation="setting"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1249,6 +1348,13 @@ i et Skær som af Perlemorsglans.
   <subtitle>Père Lachaise. Paris.</subtitle>
   <firstline>Allehelgens Aften rinder ind</firstline>
   <source pages="50-51"/>
+  <keywords>elegi</keywords>
+  <places>
+    <place ref="pere-lachaise" relation="setting" primary="true"/>
+    <place ref="savoy" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1317,6 +1423,11 @@ hist maa knyttes for al Evighed.
   <title>Et Monument</title>
   <firstline>Lydløst Allehelgensdagen dør</firstline>
   <source pages="52-53"/>
+  <keywords>elegi</keywords>
+  <places>
+    <place ref="pere-lachaise" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1375,6 +1486,11 @@ skønt forklarer Dødens Ørkenvej.
   <title>Den Fremmede</title>
   <firstline>Han kommer ellers ikke paa nogen Kirkegaard</firstline>
   <source pages="53-54"/>
+  <keywords>alexandriner</keywords>
+  <places>
+    <place ref="pere-lachaise" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1418,6 +1534,11 @@ sin egen stille Messe for een, hans Sjæl fik kær.
   <title>De Helliges Samfund</title>
   <firstline>Ak! Allesjæle! — Det er, som klinger</firstline>
   <source pages="55-58"/>
+  <keywords>apostrofe</keywords>
+  <places>
+    <place ref="pere-lachaise" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1549,6 +1670,12 @@ Det er, som kalder de paa vort Navn.
   </subtitle>
   <firstline>Danmarks Svanerede</firstline>
   <source pages="59-60"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="naestved" relation="mentioned" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1618,6 +1745,10 @@ over Svanetrækket!
   <subtitle>En Hilsen fra det Fjerne</subtitle>
   <firstline>Vel mødt vor Ungdoms Minder</firstline>
   <source pages="61-62"/>
+  <keywords>omkvaed</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1692,6 +1823,11 @@ saa vidt, saa langt vi kan.
     <note>Mottoet står i bogen under afdelingens titel »Mo’rs Dreng« og gælder hele digtkredsen.</note>
   </notes>
   <source pages="63-64"/>
+  <keywords>elegi</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1757,6 +1893,14 @@ Jeg glemmer Dødens Haand og Gravens Tue,
   </subtitle>
   <firstline>Kære Dreng! Tro ikke, at din Moder</firstline>
   <source pages="65-66"/>
+  <keywords>enderim</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="marseille" relation="mentioned"/>
+    <place ref="nyboder" relation="mentioned"/>
+    <place ref="messina" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1826,6 +1970,12 @@ der, hvor Længslen bygger. — Tro <i>din Mo’r</i>.
   <subtitle><i>Til Fru Hanne Villadsen, Varde.</i></subtitle>
   <firstline>Min egen kære, lille Mor</firstline>
   <source pages="67-69"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="marseille" relation="setting" primary="true"/>
+    <place ref="varde" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1936,6 +2086,13 @@ og — Kysset, som jeg plejer.
   <indextitle>Bedstes Død</indextitle>
   <firstline>Min egen Dreng! Dit Julebrev det skal i Dag du faa</firstline>
   <source pages="70-71"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="hull" relation="mentioned"/>
+    <place ref="cape-farewell" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1991,6 +2148,12 @@ Ja, styr imod det gode Haab og far saa Gud i Vold.
   <subtitle><i>Til Fru Hanne Villadsen. Varde.</i></subtitle>
   <firstline>Ak! — Bedste død og borte</firstline>
   <source pages="71-73"/>
+  <keywords>elegi</keywords>
+  <places>
+    <place ref="gibraltar" relation="setting" primary="true"/>
+    <place ref="varde" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2092,6 +2255,13 @@ snart mod din Rude slaar!
   </subtitle>
   <firstline>Det er Jul nu igen. — Ak, hvor Aarene rinde</firstline>
   <source pages="74-75"/>
+  <keywords>metafor</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="saint-thomas" relation="mentioned"/>
+    <place ref="bethlehem" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2150,6 +2320,13 @@ fattes ind i min store, guldbladede Bog.
   </subtitle>
   <firstline>Kære! Jeg sidder her og ser mig blind paa dit Billed</firstline>
   <source pages="75-76"/>
+  <keywords>anafor</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="saint-thomas" relation="mentioned"/>
+    <place ref="bengal" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2220,6 +2397,12 @@ og jeg holder usvigeligt Barnebilledet fast.
   <subtitle><i>Til Fru Hanne Villadsen, Varde.</i></subtitle>
   <firstline>Min egen kære, lille Mo’r</firstline>
   <source pages="77-78"/>
+  <keywords>omkvaed</keywords>
+  <places>
+    <place ref="saint-thomas" relation="setting" primary="true"/>
+    <place ref="varde" relation="mentioned"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2291,6 +2474,11 @@ et Kys og — <i>begge</i> Hænder.
   <subtitle>[Knud Villadsen i sin Moders Hjem — samme Nat efter Læsningen af „De gamle Breve“.]</subtitle>
   <firstline>Nu er det dig, der drog paa Langfart ud</firstline>
   <source pages="78-79"/>
+  <keywords>elegi</keywords>
+  <places>
+    <place ref="varde" relation="setting" primary="true"/>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
