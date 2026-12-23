@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kalliopework id="1785-1790-poesier" author="antologierdk" status="incomplete" type="anthology">
+<workhead>
+  <title>Poesier</title>
+  <year>1785-1790</year>
+  <notes>
+    <note editorial="true">Antologi i fire samlinger. Titelbladene nævner ikke redaktøren; Det Kgl. Bibliotek registrerer Hans Vilhelm Riber som redaktør. Fjerde samling indeholder et fælles register over alle fire samlinger.</note>
+  </notes>
+  <source>
+    <title>Poesier</title>
+    <editor id="riber" type="editor">Hans Vilhelm Riber</editor>
+    <place>Kiøbenhavn</place>
+    <publisher>Johan Frederik Schultz</publisher>
+    <year>1785-1790</year>
+  </source>
+</workhead>
+<workbody>
+<subwork ref="1785-poesier"/>
+</workbody>
+</kalliopework>
