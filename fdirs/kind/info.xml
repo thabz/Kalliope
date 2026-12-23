@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kind" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Johann Friedrich</firstname>
+    <lastname>Kind</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1768-03-04</date>
+    </born>
+    <dead>
+      <date>1843-06-25</date>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q78246</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind XIII, s. 891, registerets Kind er et anatomisk opslag.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, alfabetisk register uden opslag om Johann Friedrich Kind.</checked-source>
+    <checked-source id="salmonsen4">Billedside 891 har Kinda kanal, kindbakker og kindbenet.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>

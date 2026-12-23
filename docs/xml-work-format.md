@@ -147,8 +147,13 @@ dramaet, lagres ikke i digtteksten.
 
 Digtet indekseres normalt og vises under sin akt i værkets indholdsfortegnelse.
 Det bliver i samme udgivelse og flyttes ikke til et virtuelt udvalg eller
-*Andre digte*. Metadata fra digtets `<head>` vises kun på dets egen side;
-inline-noter i versene vises også i sammenhængen. Angiv kilde og sidetal på
+*Andre digte*. Metadata fra digtets `<head>` vises som udgangspunkt kun på
+dets egen side. Brug `context-heading="true"` på den indlejrede `<text>`,
+når titel og eventuel undertitel er trykt over versene i den omgivende tekst.
+Visningen genbruger `<title>` og `<subtitle>` som centrerede, unummererede
+linjer med én blank linje efter en eventuel undertitel. Gentag dem ikke
+i `<poetry>`. Inline-noter i versene vises også i
+sammenhængen. Angiv kilde og sidetal på
 samme måde som for andre tekster i udgivelsen. Ved flytning af en tidligere
 kopi bevares dens ID på den indlejrede tekst.
 
@@ -170,7 +175,10 @@ For indlejrede digte dannes oprindelsesnoten automatisk i sidepanelet og
 slutter med »Læs i sammenhæng«. Registrér ikke en gentagelse af denne note
 som en XML-note. Det valgfrie `text.parent_context` i tekst-JSON indeholder
 `title` og `parts`, der enten har `number` og `unit` (`akt`, `scene`, `optog`
-eller `optrin`) eller en scenetitel i `title`. Metadata udledes af værkets
+eller `optrin`) eller en scene- eller afsnitstitel i `title`. I prosaværker
+bruges bogens titel og den omgivende teksts overskrift. Noten viser også
+bogens forfatter, bind, udgivelsesår og digtets trykte sidetal, når de er
+angivet. For drama udledes metadata af værkets
 og sektionernes titler, den omgivende tekst og den seneste genkendelige
 sceneoverskrift før digtet. Et navngivet underværk som *Freyas Altar*
 foretrækkes frem for samlingens titel. Placering og linktekst gengives på
@@ -312,8 +320,13 @@ beholder med én eller flere attester:
 </proofreadings>
 ```
 
-Hver attest indeholder kun det præcise modelnavn og tidspunktet i ISO 8601 med
-tidszone. Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
+Hver attest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
+med tidszone. Brug det præcise modelnavn, hvis det kendes, ellers den
+dokumenterede modelfamilie, fx `Claude`. Brug `model="unknown"`, hvis navnet
+er ukendt eller ikke må offentliggøres. Manglende modelnavn alene forhindrer
+ikke attestation af en dokumenteret, bestået anden korrektur.
+
+Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
 bedre model kan tilføje en ny `<proofreading>`; tidligere attester bevares, og
 Git dokumenterer den attesterede version og efterfølgende ændringer.
 
@@ -548,12 +561,34 @@ Attributter paa `<text>`:
 - `debut="true"`: forfatterens litterære debut.
 - `first-print="true"`: tekstens førstetryk.
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
+- `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
 - `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
   `pagebreak-count` springer kun sammenligningen mellem `source/@pages` og antal
   `<pb>` over for teksten.
+
+#### Fortsættelser
+
+Forbind afsnit i udgivelsesrækkefølge, også på tværs af værkfiler. Brug
+én henvisning pr. forbindelse, fx `<text id="b" series-prev="a">` og
+`<text id="c" series-prev="b">`. Henvisningen fra a til b kan også stå
+som `series-next="b"` på a. Buildet supplerer den modsatte retning og
+accepterer samstemmende henvisninger. Brug kanoniske tekst-id’er.
+Ukendte mål, forgreninger og cirkler giver buildfejl.
+
+Tekstsiden viser »Fortsættelse« før øvrige noter med afsnittets placering
+i den registrerede kæde og links til naboerne. Nummeret hentes fra naboens
+`source/@issue` eller en omgivende sektions titel af formen »Nr. 209, …«.
+Ellers bruges tekstens linktitel. Bevar trykte fortsættelsesangivelser,
+men undlad redaktionelle navigationsnoter. Værkets bladring er uafhængig
+af kæden.
+
+Ved omtaler og henvisninger til andre udgaver bruges samme nummer sammen
+med tidsskriftets titel og udgivelsesdato, fx »Ude og Hjemme, Nr. 190,
+22. maj 1881«. Et eksplicit `issue` med tekstens udgivelsesdato har
+forrang for nummer og dato fra en omgivende sektion.
 
 #### Litterær debut og førstetryk
 
@@ -1406,6 +1441,11 @@ Paa vaerk- og tekstniveau skal `<note>` altid ligge i en `<notes>`-wrapper.
 En direkte `<note>` under `<workhead>` eller `<head>` er ugyldig. Noter og
 fodnoter i selve brødteksten kan fortsat staa direkte i tekstblokkene.
 
+Når en trykt fodnote har en anden, kendt ophavsmand end tekstens forfatter,
+angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote>`.
+Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
+`author` og `editorial="true"` udelukker hinanden.
+
 Attributter paa `<note>`:
 
 - `type`: bruges fx til `credits` og `source`.
@@ -1699,94 +1739,8 @@ visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
 
-Ved skuespil, versdramaer og dramatiske samtaler skal replikker,
-talerangivelser, sceneintroduktioner og korte regibemærkninger skelnes fra
-hinanden. Kontrollér hver types opsætning i facsimilet; en fælles betegnelse
-som »regi« betyder ikke, at alle linjerne skal have samme formatering.
-
-- **Talerangivelser:** Brug `<nonum>`, så navnet ikke tælles som vers.
-  Gengiv kildens centrering med `<center>` og spatiering med `<w>`; bevar
-  anden dokumenteret fremhævelse. Sæt en blank linje over den næste
-  talerangivelse, men ingen indledende blank linje lige efter `<poetry>`.
-- **Sceneintroduktioner:** Brug `<wrap>` til den sammenhængende prosatekst,
-  når den skal kunne ombrydes naturligt. Tilføj `<small>` og centrering,
-  når facsimilet viser det. Overfør ikke automatisk denne opsætning til
-  alle regibemærkninger.
-- **Korte regibemærkninger mellem repliklinjer:** Gengiv lille skrift med
-  inline-tagget `<small>`. På en selvstændig linje i `<poetry>` omgives
-  bemærkningen også af `<nonum>`. Tilføj ikke automatisk centrering,
-  `<wrap>` eller en blank linje over den.
-- **Skillelinjer:** Gengiv kildens centrerede, korte streg som `---` på
-  en selvstændig linje; den bliver til en centreret vandret streg ved
-  rendering. Kontrollér både overgange ved samtale- og sceneoverskrifter
-  og afsnitsskift inde i teksten uden overskrift. Indsæt kun streger med
-  belæg i facsimilet. Sideskift alene er ikke afsnitsskift.
-
-Eksempler på de forskellige markeringer (ikke et sammenhængende tekstuddrag):
-
-```xml
-<nonum><center><w>Palnatoke.</w></center></nonum>
-<nonum><center><wrap><small>(Palnatoke sad med de ypperste Høvdinge i Salen.)</small></wrap></center></nonum>
-<nonum><small>(Længe grublede han, før han igien kom til Orde.)</small></nonum>
-```
-
-**Rollelister og fortaler** er paratekst. Registrér dem som `<text
-skip-index="true">` med deres sædvanlige `id`, så de bevares i værkets
-indholdsfortegnelse uden at optræde i titel- og førstelinjeindekset.
-Nye og omarbejdede rollelister bruger TEI P5's elementer `castList`,
-`castItem`, `castGroup`, `role`, `roleDesc` og `set`. Bevar tekstens id,
-kilde, kvalitetsmærker og placering i værket. En selvstændig rolleliste får
-`<front>` efter tekstens metadatahoved; en `<body>` er kun nødvendig, hvis
-teksten også har almindeligt indhold. `castList` kan desuden stå direkte i
-`body`, fx mellem et argument og dialogen i en samlet dramatisk tekst.
-
-```xml
-<text id="grundtvig2026091320" skip-index="true">
-<head>
-  <title>De Talende</title>
-</head>
-<front>
-<castList>
-<castItem><role><b>Gorm hin Gamle,</b></role> <roleDesc>Leirekonge.</roleDesc></castItem>
-<castGroup rend="braced">
-<castItem><role><b>Knud Daneast,</b></role></castItem>
-<castItem><role><b>Harald Blaatand,</b></role></castItem>
-<roleDesc>deres Sønner.</roleDesc>
-</castGroup>
-<castItem type="list"><role>Hirdmænd.</role></castItem>
-</castList>
-<set>
-<p>Handlingens tid og sted efter kilden.</p>
-</set>
-</front>
-</text>
-```
-
-- `castList` har eventuelt et indledende `head` med den trykte overskrift.
-  Brug ikke både dette og teksthovedets `title` til samme synlige overskrift;
-  teksthovedet kan have `linktitle`, når overskriften står i listen.
-- `castItem` bevarer blandet indhold: kommaer, kolon og anden tegnsætning
-  mellem `role` og `roleDesc` skal skrives i XML. Visningen tilføjer intet.
-- En kollektiv rolle får `type="list"`. En post kan have kun `role`, kun
-  `roleDesc` eller almindelig tekst efter TEI. Fremhævelser som `b`, `i`,
-  `w`, `small` og `sc` står inde i navn eller beskrivelse.
-- `castGroup` kan indeholde andre grupper. `rend="braced"` forbinder
-  personerne med en fælles `roleDesc` med en højreklamme i variabel højde.
-  Uden `braced` vises grupperingen uden klamme. Brug aldrig løse `}` eller
-  arbejdsmarkører som `[shared brace: ...]` til denne funktion.
-- `rend="smallcaps"` på `castList` eller `castGroup` giver kapitæler.
-  `rend` er en mellemrumsadskilt liste af typografiske anvisninger.
-- `set` står i `front` og indeholder et eller flere `p` med handlingens
-  ramme. `rend="center"` bevarer en centreret rammebeskrivelse.
-- `front`, `castList`, `castGroup` og `set` står i kolonne 0. Hvert
-  `castItem` står på én XML-linje; lange beskrivelser må ombrydes uden at
-  skabe verslinjer. `pb` og noter bevares også i personlisten.
-
-Schemaet er `schemas/kalliopework.rng`; der findes ingen aktiv DTD.
-Syntaksen følger [TEI P5's personlister](https://tei-c.org/release/doc/tei-p5-doc/en/html/DR.html#DRcast).
-SVG-klammen dannes kun ved rendering og gemmes aldrig i XML eller ren tekst.
-
-En fortale med indlagte vers kan fortsat have både `<prose>` og `<poetry>`.
+Se [Dramatiske tekster](dramatiske-tekster.md) ved skuespil, versdramaer og
+dramatiske samtaler.
 
 ## Typiske valideringer og faldgruber
 
@@ -1833,6 +1787,9 @@ Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
 flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
 titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
 Brug de almindelige titelfelter til øvrige overskrifter.
+En `<titleblock>` skal have mindst tre linjer i alt på tværs af alle `<part>`.
+Korpustesten tæller hvert direkte `<line>`- eller `<p>`-barn af `<part>`
+som én linje.
 
 Et valgfrit `<titleblock>` efter `<title>` i `<head>` eller `<workhead>`
 erstatter visningen af titel, overtitel og undertitel på læsesiden.

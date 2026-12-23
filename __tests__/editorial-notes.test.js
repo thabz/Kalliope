@@ -28,6 +28,38 @@ describe('editorial note provenance', () => {
     expect(notes[1]).not.toHaveProperty('editorial');
   });
 
+  it('distinguishes a named contributor from Kalliope and the text author', () => {
+    const poets = new Map([['borchsenius', { name: { firstname: 'Otto', lastname: 'Borchsenius' } }]]);
+    const [[fragment]] = htmlToXml(
+      'Ord<footnote author="borchsenius">Trykt.</footnote><footnote editorial="true">Kilde.</footnote><footnote>Egen.</footnote>',
+      { poets }, false
+    );
+    const html = inlineNotes(fragment);
+    expect(html).toContain('data-tooltip="Note af Otto Borchsenius"');
+    expect(html).toContain('aria-label="Note af Otto Borchsenius"');
+    expect(html).toMatch(/<span[^>]*tabindex="0"[^>]*>Borchsenius<\/span>/i);
+    expect(html.match(/data-tooltip="Kalliopes redaktionelle note"/g)).toHaveLength(1);
+    expect(html).not.toContain('href="/da/poet/');
+    expect(html).toContain('Egen.');
+  });
+
+  it('rejects unknown footnote authors', () => {
+    expect(() => htmlToXml('<footnote author="ukendt">Note.</footnote>', { poets: new Map() }))
+      .toThrow('Ukendt ophav til fodnote: ukendt');
+  });
+
+  it('requires a choice between named and editorial provenance', () => {
+    const validate = attributes => execFileSync(
+      'xmllint', ['--noout', '--relaxng', 'schemas/kalliopework.rng', '-'],
+      {
+        input: `<kalliopework id="test" author="test"><workhead><title>Test</title><year>1913</year></workhead><workbody><text id="test"><head><title>Test</title></head><body><prose>Ord<footnote ${attributes}>Note</footnote></prose></body></text></workbody></kalliopework>`,
+        stdio: 'pipe',
+      }
+    );
+    expect(() => validate('author="borchsenius"')).not.toThrow();
+    expect(() => validate('author="borchsenius" editorial="true"')).toThrow();
+  });
+
   it('preserves inline provenance through conversion', () => {
     const result = htmlToXml(
       '<footnote type="errata" editorial="true">rettet] trykt</footnote>', {}, false

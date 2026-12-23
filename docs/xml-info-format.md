@@ -181,6 +181,12 @@ en dødsdato. Kravet gælder også kunstnerposter (`type="artist"`). Brug
 `<date>?</date>`, når datoen ikke er registreret; udelad ikke perioden eller
 datofeltet. Korpustesten håndhæver dette krav.
 
+Korpustesten afviser også beregnede levealdre under 0 eller over 120 år.
+Den bruger forskellen mellem dødsår og fødselsår uden at medregne et år nul.
+Måned og dag indgår ikke. Omtrentlige årstal tæller med. Hvis fødselsåret
+mangler, bruges dåbsåret. Kontrollen springes over for samlinger og for
+personer uden et kendt startår eller dødsår.
+
 Når fødselsåret er ukendt, men dødsåret kendes, vises navnets leveår som
 `(† 1695)` eller fx `(† c. 1700)` ved et omtrentligt dødsår. Når begge år er
 ukendte, vises `(Ukendt levetid)`. Mellemrummet efter `†` er fast (U+00A0),
@@ -273,7 +279,7 @@ bevares. Schemaet og `make test` håndhæver oprydningen.
 
 ## Identifiers
 
-`<identifiers>` samler eksterne id'er:
+`<identifiers>` samler eksterne id'er og søgeformer.
 
 ```xml
 <identifiers>
@@ -312,6 +318,12 @@ Almindelige felter:
 - `<danskforfatterleksikon-dk>`: Dansk Forfatterleksikon-id fra Wikidata-egenskaben P12386.
 - `<runeberg-org>`
 - `<gutenberg-org>`
+- `<kb-creator>` gemmer en søgeform fra Det Kgl. Biblioteks katalog. Brug
+  værdien efter `$$Q` i `pnx.display.creator` frem til næste feltmarkør,
+  fx `<kb-creator>Bruun Camillo</kb-creator>`. Brug værdien i en
+  `creator,exact`-søgning. Registrér hver verificeret form én gang under
+  `<identifiers>`. Kontrollér personen mod fx leveår eller en kendt udgave.
+  Flere personer kan dele søgeform. Feltet er ikke et entydigt person-id.
 
 Wikipedia-felterne indeholder artikeltitler fra Wikidatas sitelinks. Grænsefladen
 vælger feltet for det aktuelle Kalliope-sprog og falder tilbage til

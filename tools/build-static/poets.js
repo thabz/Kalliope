@@ -142,9 +142,16 @@ const build_poets_first_pass = async collected => {
   let collected_poets = globalForceReload
     ? new Map()
     : new Map(loadCachedJSON('collected.poets') || []);
-  const force_reload = collected_poets.size === 0;
+  const poetIds = new Set(all_poet_ids());
   let found_changes = false;
-  for (const id of all_poet_ids()) {
+  for (const id of collected_poets.keys()) {
+    if (poetIds.has(id) === false) {
+      collected_poets.delete(id);
+      found_changes = true;
+    }
+  }
+  const force_reload = collected_poets.size === 0;
+  for (const id of poetIds) {
     const infoFilename = `fdirs/${id}/info.xml`;
     if (!fs.existsSync(infoFilename)) {
       throw new Error(`Missing info.xml in fdirs/${id}.`);

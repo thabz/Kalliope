@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="pottier" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Eugène</firstname>
+    <lastname>Pottier</lastname>
+  </name>
+  <!-- Livsdata efter Bibliothèque nationale de France: https://data.bnf.fr/ark:/12148/cb12180984m -->
+  <period>
+    <born>
+      <date>1816-10-04</date>
+      <place>Paris</place>
+    </born>
+    <dead>
+      <date>1887-11-06</date>
+      <place>Paris</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-19" reason="BnF og Lex dokumenterer ikke en bestemt litterær retning for Pottiers politiske sange."/>
+  <identifiers>
+    <wikidata>Q312915</wikidata>
+    <wikipedia-en>Eugène Pottier</wikipedia-en>
+    <wikipedia-fr>Eugène Pottier</wikipedia-fr>
+    <wikipedia-de>Eugène Pottier</wikipedia-de>
+    <viaf>27109936</viaf>
+    <gnd>118741659</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-19">
+    <checked-source id="salmonsen2">Bind XIX, s. 490, går fra Pottia til Potts Pukkel.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, s. 883, går fra Pottefugl til Potto.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag mellem Potteries og Potts pukkel på https://runeberg.org/salmonsen/4/1343.html.</checked-source>
+    <note>Fransk digter uden kendt dansk virke. DBL og de danske forfatterleksika er derfor fravalgt.</note>
+  </biography-status>
+</person>

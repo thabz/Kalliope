@@ -115,6 +115,12 @@ def buildIdentifiersXml(poetId, wikidataId, doc)
   addIdentifierNode(externalIds, 'P12386', 'danskforfatterleksikon-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P3154', 'runeberg-org', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P1938', 'gutenberg-org', doc, new_identifiers)
+  # KB search forms are maintained independently of Wikidata.
+  doc.xpath('/person/identifiers/kb-creator').each do |creator|
+    new_identifiers.add_child("    ")
+    new_identifiers.add_child(creator.dup)
+    new_identifiers.add_child("\n")
+  end
   new_identifiers.add_child("  ")
   return new_identifiers
 end

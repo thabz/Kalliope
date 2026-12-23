@@ -1,6 +1,50 @@
 #!/bin/sh
 # Read-only inventory of OCR and PDF tools on this machine.
 
+check_tool() {
+    if ! version=$("$@" 2>&1); then
+        printf 'Mangler eller kan ikke køre %s\n' "$1" >&2
+        failed=1
+        return 1
+    fi
+}
+
+check_environment() {
+    failed=0
+    check_tool pdftoppm -v
+    check_tool pdftotext -v
+    if check_tool magick -version; then
+        case "$version" in
+            *"ImageMagick 7."*) ;;
+            *) printf 'Kræver ImageMagick 7 (magick)\n' >&2; failed=1 ;;
+        esac
+    fi
+    if check_tool tesseract --version; then
+        if languages=$(tesseract --list-langs 2>&1); then
+            for model in dan frk osd; do
+                if ! printf '%s\n' "$languages" | grep -Fxq "$model"; then
+                    printf 'Mangler Tesseract-model %s\n' "$model" >&2
+                    failed=1
+                fi
+            done
+            if ! printf '%s\n' "$languages" | grep -Exq '(script/)?Fraktur'; then
+                printf 'Mangler Tesseract-model script/Fraktur eller Fraktur\n' >&2
+                failed=1
+            fi
+        else
+            printf 'Kan ikke hente Tesseracts modelliste\n' >&2
+            failed=1
+        fi
+    fi
+    return "$failed"
+}
+
+case "$#:$1" in
+    0:) ;;
+    1:--check) check_environment; exit $? ;;
+    *) printf 'Brug tools/ocr-environment [--check]\n' >&2; exit 2 ;;
+esac
+
 print_tool() {
     tool=$1
     shift
@@ -93,9 +137,8 @@ if kraken_path=$(command -v kraken 2>/dev/null); then
 fi
 
 printf '\nRecommended roles\n'
-printf '%-25s %s\n' 'Historical OCR / Fraktur :' kraken
+printf '%-25s %s\n' 'OCR model selection      :' tools/select-ocr-model
 printf '%-25s %s\n' 'PDF -> image             :' pdftoppm
 printf '%-25s %s\n' 'Existing PDF text        :' pdftotext
 printf '%-25s %s\n' 'Image preprocessing      :' magick
 printf '%-25s %s\n' 'PDF/OCR utility          :' ocrmypdf
-printf '%-25s %s\n' 'Modern OCR fallback      :' tesseract

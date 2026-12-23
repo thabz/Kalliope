@@ -13,7 +13,7 @@ export const parentText = node => {
 export const embeddedTextIssues = (text, filename = 'XML') => {
   const parent = parentText(text);
   const label = `${filename}: text ${safeGetAttr(text, 'id') ?? '(missing id)'}`;
-  const contextAttributes = ['context-font-size', 'context-indent', 'context-quotes'];
+  const contextAttributes = ['context-font-size', 'context-indent', 'context-quotes', 'context-heading'];
   if (parent == null) {
     return contextAttributes.some(name => safeGetAttr(text, name) != null)
       ? [`${label}: context attributes require an embedded text.`] : [];
