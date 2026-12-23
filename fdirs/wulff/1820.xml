@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1820" author="wulff" status="incomplete" type="poetry">
+<kalliopework id="1820" author="wulff" status="complete" type="poetry">
 <workhead>
   <title>Manfred</title>
   <year>1820</year>
   <pagebreaks/>
   <errata status="applied" pages="[upagineret]" facsimile-pages="111"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-23T12:54:52+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1820-p1.jpg" primary="true"><transcription>Manfred / af / Lord Byron. / Oversat / af / P. F. Wulff. // There are more things in heaven and earth, Horatio / Than are dreamt of in your philosophy. / Hamlet. // Kiøbenhavn, 1820. / trykt paa F. Brummers Forlag hos H. F. Popp.</transcription></picture>
   </pictures>
@@ -29,8 +32,8 @@
 <text id="wulff2026122301" skip-index="true">
 <head>
   <title>Personerne</title>
-  <source pages="[4]" facsimile-pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <source facsimile-pages="7"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <front>
 <castList>
@@ -65,7 +68,7 @@
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091801"/>.</note>
   </notes>
   <source pages="5-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -414,7 +417,7 @@ Dommen afsagt er — vi svinde!
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091801"/>.</note>
   </notes>
   <source pages="22-31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -599,7 +602,7 @@ Du burde været Jæger — Følg mig kun.
     <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
   </notes>
   <source pages="32-40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -772,7 +775,7 @@ Jeg kiender Veien, Faren er forbi —
     <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
   </notes>
   <source pages="40-54"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1058,7 +1061,7 @@ Og jordisk Frygt bekæmpe — Dagen hælder.
     <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
   </notes>
   <source pages="54-59"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1172,7 +1175,7 @@ Vor Tid er omme. Skyen vi bestige!!
     <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
   </notes>
   <source pages="60-73"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1494,7 +1497,7 @@ Jeg som en Skyldner gaaer; nu far I vel!
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
   </notes>
   <source pages="74-87"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1777,7 +1780,7 @@ Jeg følger ham — forsigtigt, men dog sikkert.
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
   </notes>
   <source pages="87-89"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1829,7 +1832,7 @@ Du gik — jeg følger Dig — —
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
   </notes>
   <source pages="89-95"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1965,7 +1968,7 @@ Og I skal høre Grunden til vor Vægring.
     <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
   </notes>
   <source pages="95-107"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
