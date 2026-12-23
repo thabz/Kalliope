@@ -79,7 +79,11 @@
 <head>
   <title>Eensomhed og Tungsind</title>
   <source in="bd16" pages="61-65" facsimile-pages="73-77"/>
-  <keywords>sappho,pope,gessner,thomson,kleiste</keywords>
+  <keywords>sappho,pope,gessner,thomson,kleiste,allegori,drama</keywords>
+  <places>
+    <place ref="peru" relation="mentioned"/>
+    <place ref="windsor-forest" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -111,7 +115,14 @@ Eensomhed. Hvo er du med det mørke Øiekast, giennem hvilket ingen Taare kan tr
     <line>(Efter det Engelske.)</line>
   </subtitle>
   <firstline>Forgieves da Uskyldigheden strøede</firstline>
+  <notes>
+    <note editorial="true">Fri gendigtning af Edward Jerninghams <xref type="translation" poem="jerningham2026122301"/>.</note>
+  </notes>
   <source in="bd16" pages="65-73" facsimile-pages="77-85"/>
+  <keywords>elegi,sentimentalismen</keywords>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -332,6 +343,7 @@ Og takke dig, at du har fulgt mit Raad.
   <title>Til min Datter</title>
   <firstline>Snart, snart maaskee, den Time slaaer</firstline>
   <source in="bd16" pages="73-79" facsimile-pages="85-91"/>
+  <keywords>laeredigt,lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -500,6 +512,7 @@ At see herned og salig smile.
   <title>Amines Billede</title>
   <firstline>Hvorfor smiler du saa blid</firstline>
   <source in="bd16" pages="79-80" facsimile-pages="91-92"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -558,9 +571,10 @@ Billed’! du ei følge mig.
   <subtitle>(Efter Kleist.)</subtitle>
   <firstline>Velkommen, ærlige Philint! min Ven</firstline>
   <notes>
-    <note unknown-original-by="kleiste"/>
+    <note editorial="true">Gendigtning af Ewald Christian von Kleists <xref type="translation" poem="kleiste2026122301"/>.</note>
   </notes>
   <source in="bd16" pages="80-82" facsimile-pages="92-94"/>
+  <keywords>idyl,blank-verse</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -612,6 +626,7 @@ Med Velbehag til Fromhed smiler ned.
   <title>I Foraaret 1789</title>
   <firstline>Med Sang og Klang og festlig Pragt</firstline>
   <source in="bd16" pages="82-83" facsimile-pages="94-95"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -681,7 +696,11 @@ Vi mindes fordum spildte Aar,
   <title>Lovise til Edmund</title>
   <subtitle>en Heroide.</subtitle>
   <firstline>Min Edmund! min? — du var det! — ha den saarer</firstline>
+  <notes>
+    <note editorial="true">Pavels hentede emnet fra Christian Friedrich Timmes brevroman <i>Faramonds Familiengeschichte in Briefen</i> (1779–1781). Johan Werfels danske oversættelse, <i>Faramonds Familie-Historie i Breve</i>, udkom 1786–1787. <a href="https://www.danskforfatterleksikon.dk/1850u/u10689.htm">↬</a></note>
+  </notes>
   <source in="bd16" pages="249-253" facsimile-pages="261-265"/>
+  <keywords>heroide,sentimentalismen</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -794,6 +813,7 @@ Og glemme Jordens Sorg i Himlens Lyst.
   <subtitle>en Sang.</subtitle>
   <firstline>Stiig af dit Leie op</firstline>
   <source in="bd16" pages="254-255" facsimile-pages="266-267"/>
+  <keywords>hymne,vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -855,6 +875,7 @@ Tækkes hans Bryst!
   <subtitle>til Nantes Yndlingslind, da han skulde reise.</subtitle>
   <firstline>Du lille Træe, som kierlig vinker mig</firstline>
   <source in="bd16" pages="256-257" facsimile-pages="268-269"/>
+  <keywords>apostrofe,lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -910,7 +931,13 @@ Da rasle ei dit Løv!
   </subtitle>
   <firstline>Stolt af, at jeg og mig tør regne</firstline>
   <source in="bd16" pages="257-267" facsimile-pages="269-279"/>
-  <keywords>baggesen,ewald</keywords>
+  <keywords>baggesen,ewald,satire,digtekunst</keywords>
+  <places>
+    <place ref="helicon" relation="mentioned"/>
+    <place ref="pindus" relation="mentioned"/>
+    <place ref="valby" relation="mentioned"/>
+    <place ref="china" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1157,7 +1184,11 @@ Med Sang til alle Godes Fryd.
     <line>Gallisch.</line>
   </subtitle>
   <firstline>Hører Du Fiolens Klang</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Friedrich Andreas Gallischs <xref type="translation" poem="gallisch2026122301"/>.</note>
+  </notes>
   <source in="bd16" pages="267-269" facsimile-pages="279-281"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1229,6 +1260,11 @@ Grethes Munterhed forgik.
   <title>Til Præsten Hr. J. Bindesbøll</title>
   <firstline>Jeg dig har været nær, o Ven</firstline>
   <source in="bd16" pages="407-412" facsimile-pages="419-424"/>
+  <keywords>lejlighedsdigtning,lyrik</keywords>
+  <places>
+    <place ref="bringstrup" relation="setting" primary="true"/>
+    <place ref="ringsted" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1376,6 +1412,10 @@ Jeg glædes ved at tænke det.
 <head>
   <firstline>H. S. E</firstline>
   <source in="bd16" pages="414" facsimile-pages="426"/>
+  <keywords>gravskrift</keywords>
+  <places>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1404,6 +1444,10 @@ Jeg glædes ved at tænke det.
 <head>
   <firstline>Occidit EGEDIÆ gentis lux altera, PAULUS</firstline>
   <source in="bd16" pages="414" facsimile-pages="426"/>
+  <keywords>gravskrift,distichon</keywords>
+  <places>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1431,6 +1475,10 @@ At tu, quisquis amas pietatis præmia canos,
 <head>
   <firstline>Hil Dig, Du Ædle, som fra Stövet nu</firstline>
   <source in="bd16" pages="414-415" facsimile-pages="426-427"/>
+  <keywords>gravskrift</keywords>
+  <places>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1484,6 +1532,7 @@ Som höster nu det, som du saaede för.“
   <subtitle>En Elegie.</subtitle>
   <firstline>Saa er du da borte, min elskede Mage</firstline>
   <source in="bd17" pages="112-114" facsimile-pages="120-122"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1549,9 +1598,13 @@ Min Glæde, min Lykke forsvandt da du faldt. —
   <subtitle>(Efter Gøz.)</subtitle>
   <firstline>Du, hvis klynkende Slag høit fra den ranke Top</firstline>
   <notes>
-    <note unknown-original-by="goetzn"/>
+    <note editorial="true">Gendigtning af Johann Nikolaus Götz’ <xref type="translation" poem="goetzn2026122301"/>.</note>
   </notes>
   <source in="bd17" pages="114-115" facsimile-pages="122-123"/>
+  <keywords>ode,apostrofe</keywords>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1583,9 +1636,13 @@ Som jeg døende fældte her.
   <subtitle>(Efter samme.)</subtitle>
   <firstline>Amine sagde</firstline>
   <notes>
-    <note unknown-original-by="goetzn"/>
+    <note editorial="true">Gendigtning af Johann Nikolaus Götz’ <xref type="translation" poem="goetzn2026122302"/>.</note>
   </notes>
   <source in="bd17" pages="115" facsimile-pages="123"/>
+  <keywords>epigram</keywords>
+  <places>
+    <place ref="tempe-valley" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1620,6 +1677,7 @@ En Laurbærqvist.
   <subtitle>efter det Franske.</subtitle>
   <firstline>Ved Kilden laae den unge Belinde</firstline>
   <source in="bd17" pages="116-117" facsimile-pages="124-125"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1696,6 +1754,11 @@ I snevert Liv og Underskiørt.
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063011"/>.</note>
   </notes>
   <source in="bd17" pages="241-242" facsimile-pages="249-250"/>
+  <keywords>epos,fragment,blank-verse</keywords>
+  <places>
+    <place ref="hell" relation="subject" primary="true"/>
+    <place ref="heaven" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1744,6 +1807,18 @@ Det Sted hvorfra de faldt? — o. s. v.
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063012"/>.</note>
   </notes>
   <source in="bd17" pages="242-244" facsimile-pages="250-252"/>
+  <keywords>epos,fragment,blank-verse</keywords>
+  <places>
+    <place ref="hell" relation="setting" primary="true"/>
+    <place ref="styx" relation="mentioned"/>
+    <place ref="acheron" relation="mentioned"/>
+    <place ref="cocytus" relation="mentioned"/>
+    <place ref="phlegethon" relation="mentioned"/>
+    <place ref="lethe" relation="mentioned"/>
+    <place ref="serbonian-bog" relation="mentioned"/>
+    <place ref="damietta" relation="mentioned"/>
+    <place ref="mount-casius" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1819,6 +1894,10 @@ Gorgoner, Hydrer og Chimærers Flok.
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063013"/>.</note>
   </notes>
   <source in="bd17" pages="244-246" facsimile-pages="252-254"/>
+  <keywords>epos,fragment,blank-verse,apostrofe</keywords>
+  <places>
+    <place ref="zion" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1892,6 +1971,12 @@ Ting, som er’ skiult’ for Dødeliges Syn.
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063014"/>.</note>
   </notes>
   <source in="bd17" pages="246-250" facsimile-pages="254-258"/>
+  <keywords>epos,fragment,blank-verse</keywords>
+  <places>
+    <place ref="eden" relation="subject" primary="true"/>
+    <place ref="auran" relation="mentioned"/>
+    <place ref="seleucia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2004,6 +2089,10 @@ I evig Vaardands her sig tumle om.
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063015"/>.</note>
   </notes>
   <source in="bd17" pages="250-252" facsimile-pages="258-260"/>
+  <keywords>epos,fragment,blank-verse,hymne</keywords>
+  <places>
+    <place ref="eden" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2085,6 +2174,10 @@ Det Gode kun! — — —
     <note editorial="true">Oversættelse af John Miltons <xref type="translation" poem="milton1999063017"/>.</note>
   </notes>
   <source in="bd17" pages="253-264" facsimile-pages="261-272"/>
+  <keywords>epos,fragment,blank-verse</keywords>
+  <places>
+    <place ref="eden" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2404,6 +2497,17 @@ At tænde Brudelampen.“
   <title>Til — —</title>
   <firstline>Imellem Stachirs og Cuenzas Bred</firstline>
   <source in="bd17" pages="264-268" facsimile-pages="272-276"/>
+  <keywords>blank-verse,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="africa" relation="subject" primary="true"/>
+    <place ref="stachir" relation="mentioned"/>
+    <place ref="cuenza" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="leona" relation="mentioned"/>
+    <place ref="india" relation="mentioned"/>
+    <place ref="volta-river" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2522,6 +2626,10 @@ Hans høie Klage høre, og forsones.
   <title>Udsigter over Oldtiden</title>
   <firstline>Stolt, hævet op fra lave Dale</firstline>
   <source in="bd17" pages="268-275" facsimile-pages="276-283"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2717,6 +2825,7 @@ Hans Skygge tidt forbi mig fløi.
   <title>Til en Ven, i Julii Maaned</title>
   <firstline>Reen og herlig er den Gtæde</firstline>
   <source in="bd17" pages="275-278" facsimile-pages="283-286"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2822,6 +2931,7 @@ Da nedflyde fra dit Øie
   <title>Til Glæden</title>
   <firstline>Glæde, søde Tryllerinde</firstline>
   <source in="bd17" pages="278-279" facsimile-pages="286-287"/>
+  <keywords>ode,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2883,6 +2993,16 @@ For at see mig lykkelig.
   <subtitle>paa en Foraarsmorgen paa Ruinerne af Næsbyehoveds Slot ved Odense.</subtitle>
   <firstline>Før slebnere Sæder bød Oldtiden Fred</firstline>
   <source in="bd17" pages="384-390" facsimile-pages="392-398"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="naesbyhoved-castle" relation="setting" primary="true"/>
+    <place ref="odense" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="stige-fjord" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3060,6 +3180,7 @@ Dybtnagende Harm ham bebreidende lønner.
   <firstline>Held har den Mand, som fortiener at bære</firstline>
   <dates><event>1789-09-15</event></dates>
   <source in="bd17" pages="390-391" facsimile-pages="398-399"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3112,6 +3233,7 @@ Velsignet den Dag, da Hun fødtes for Dig :/:
     <note editorial="true">Oversættelse af Johann Joachim Eschenburgs <xref type="translation" poem="eschenburg2026081101"/>.</note>
   </notes>
   <source in="bd17" pages="391-393" facsimile-pages="399-401"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3164,6 +3286,7 @@ Os sin bedste Gave skienkede.
   <subtitle>Mad. H. tilegnet.</subtitle>
   <firstline>Hvil da trygt i Gravens mørke Giemme</firstline>
   <source in="bd17" pages="393-395" facsimile-pages="401-403"/>
+  <keywords>elegi,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3242,7 +3365,11 @@ Til at føle denne Sandheds Trøst!
   <title>Bækken</title>
   <subtitle>Efter le Ruisseau i Oeuvr. de la Harpe, Tom. 1.</subtitle>
   <firstline>Før Elskov al min Lykke var</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Jean-François de La Harpes <xref type="translation" poem="laharpe2026122301"/>.</note>
+  </notes>
   <source in="bd17" pages="395-397" facsimile-pages="403-405"/>
+  <keywords>vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3305,6 +3432,7 @@ Hvi svandt ei bort med dig dit Minde!
   <title>Den sørgende Stella</title>
   <firstline>Vifter sagte, milde Aftenvinde</firstline>
   <source in="bd17" pages="397-398" facsimile-pages="405-406"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3340,6 +3468,12 @@ Hører Dødning-Krandsens Flitter bæve
   <title>Ole Svendsen Bakkes Minde</title>
   <firstline>Jeg synger ei for Adelstand</firstline>
   <source in="bd17" pages="398-405" facsimile-pages="406-413"/>
+  <keywords>fortaelling,panegyrik</keywords>
+  <places>
+    <place ref="norway" relation="setting" primary="true"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="halden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3557,6 +3691,7 @@ Han lever i hver Normands Bryst.
 <head>
   <firstline>Dersom</firstline>
   <source in="bd17" pages="417" facsimile-pages="425"/>
+  <keywords>gravskrift,prosa</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3599,6 +3734,7 @@ Han lever i hver Normands Bryst.
   <title>Til en Sagfører</title>
   <subtitle>af det Grædske.</subtitle>
   <source in="bd18" pages="82" facsimile-pages="90"/>
+  <keywords>epigram,prosa</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3616,6 +3752,7 @@ Cleon! hvi saa sørgmodig? — du har tabt en god Sag! — længe har du spillet
   <subtitle>En Fortælling.</subtitle>
   <firstline>En Mand, som kommen var i Ruf til Penge</firstline>
   <source in="bd18" pages="86-98" facsimile-pages="94-106"/>
+  <keywords>fortaelling,satire</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3944,6 +4081,7 @@ Glad sit Bibliothek han færdigt seer.
   <title>Parodie</title>
   <firstline>Lig ei ved Kilden, skiønne Belinde</firstline>
   <source in="bd18" pages="98-99" facsimile-pages="106-107"/>
+  <keywords>parodi,vise,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4002,6 +4140,7 @@ Frygter hvad Frækhed tør begynde,
   <subtitle>I Julii 1789.</subtitle>
   <firstline>Rose! du er meer end skiøn</firstline>
   <source in="bd18" pages="99-100" facsimile-pages="107-108"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4076,6 +4215,14 @@ O! da er jeg lykkelig.
   </subtitle>
   <firstline>Du trofaste Par, som i Oldtidens Dage</firstline>
   <source in="bd18" pages="241-250" facsimile-pages="249-258"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="sigersted" relation="setting" primary="true"/>
+    <place ref="norway" relation="setting"/>
+    <place ref="denmark" relation="setting"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4365,6 +4512,7 @@ Da grønnes din Hæder som Foraarets Løv,
   <subtitle>En Selskabssang.</subtitle>
   <firstline>Omtaagede af Mismods fæle Mørke</firstline>
   <source in="bd18" pages="251-253" facsimile-pages="259-261"/>
+  <keywords>vise,drikkevise,allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4444,6 +4592,7 @@ Fornøiet vær og vel tilfreds
   <subtitle>Af det Franske.</subtitle>
   <firstline>Som Levning af min Fordums Hæder</firstline>
   <source in="bd18" pages="253-255" facsimile-pages="261-263"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4498,6 +4647,7 @@ Dog jo — I hørte mig — jeg føler
   <title>Tusinde er mindre end eet</title>
   <firstline>Damon begierte af Kloe et Kys</firstline>
   <source in="bd18" pages="255" facsimile-pages="263"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4532,7 +4682,14 @@ Men tusind da?
   </subtitle>
   <firstline>Som Skyggen svinder Livet bort</firstline>
   <source in="bd18" pages="391-396" facsimile-pages="399-404"/>
-  <keywords>rahbek</keywords>
+  <keywords>rahbek,lejlighedsdigtning,libretto</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="iceland" relation="mentioned"/>
+    <place ref="novaya-zemlya" relation="mentioned"/>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4674,7 +4831,7 @@ Og Kongen savne dig! —
   <title>Til min Fødselsdag</title>
   <firstline>Atter, atter kommer du tilbage</firstline>
   <source in="bd18" pages="396-397" facsimile-pages="404-405"/>
-  <keywords>ovid</keywords>
+  <keywords>ovid,lejlighedsdigtning,lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4722,7 +4879,13 @@ Døe med mig mit Minde, og mit Navn!
   <title>Til min Lampe</title>
   <firstline>Du blege Glands, som Liv tilsmiler</firstline>
   <source in="bd18" pages="397-400" facsimile-pages="405-408"/>
-  <keywords>homer,ewald,vergil,voltaire</keywords>
+  <keywords>homer,ewald,vergil,voltaire,apostrofe,digtekunst</keywords>
+  <places>
+    <place ref="troy" relation="mentioned"/>
+    <place ref="morven" relation="mentioned"/>
+    <place ref="castalian-spring" relation="mentioned"/>
+    <place ref="ferney-voltaire" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4834,6 +4997,12 @@ Og lever lykkelig og skiult.
   <firstline>Vous paraissés enfin, &amp; la publique joie</firstline>
   <dates><event>1789-10-22</event></dates>
   <source in="bd18" pages="401-403" facsimile-pages="409-411"/>
+  <keywords>lejlighedsdigtning,alexandriner</keywords>
+  <places>
+    <!-- Frederik Hauch som stiftamtmand i Bergen. https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/fastingartikler.pdf#page=119 -->
+    <place ref="bergen" relation="setting" primary="true"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4924,6 +5093,7 @@ Hélas, tout change enfin; Vous ne changés jamais!
   <title>Til Døden</title>
   <firstline>Dig, som forvandler Glædens Smiil til Graad</firstline>
   <source in="bd18" pages="403-405" facsimile-pages="411-413"/>
+  <keywords>ode,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4994,6 +5164,7 @@ Han da skal vogne op i bedre Egne,
   <title>Karl paa Lovises Grav</title>
   <firstline>Her, hvor tause om din Grav</firstline>
   <source in="bd18" pages="405-407" facsimile-pages="413-415"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5074,6 +5245,7 @@ Spirede, i glade Vaare
   <title>Den eene værre end den anden</title>
   <firstline>Hør, sagde Doris til Dorine</firstline>
   <source in="bd18" pages="408" facsimile-pages="416"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5100,6 +5272,7 @@ Hvad var det nu? Jeg siger: var’ de mine,
     <note editorial="true">Fri gendigtning af Martials <xref type="translation" poem="martial2026122302"/>.</note>
   </notes>
   <source in="bd18" pages="408" facsimile-pages="416"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5125,6 +5298,7 @@ At han vil ikke have dig,
     <note editorial="true">Fri gendigtning af Martials <xref type="translation" poem="martial2026122301"/>.</note>
   </notes>
   <source in="bd18" pages="409" facsimile-pages="417"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
