@@ -13,33 +13,25 @@
     <picture type="titlepage" src="1896-p1.jpg"><transcription>Vedbend / Aandelige Sange og Digte / 1886—1896 / af / Adolf Langsted / Andet ændrede og forøgede Oplag // Forlagt af G. E. C. Gad. / Trykt hos Nielsen &amp; Lydiche / 1896</transcription></picture>
   </pictures>
   <source href="https://www.kb.dk/e-mat/dod/115308074507-color.pdf" facsimile="115308074507-color" facsimile-pages-num="133" facsimile-pages-offset="7">Adolf Langsted: <i>Vedbend. Aandelige Sange og Digte 1886–1896</i>, 2. ændrede og forøgede Oplag, G. E. C. Gad, Kbh., 1896.</source>
+  <notes>
+    <note lang="fr"><i>Mais c'est surtout ton nom, ô roi de la nature,</i><br/><i>Qui fait vibrer en moi cet instrument divin!</i><br/><i>Quand j'invoque ce nom, mon cœur plein de murmure</i><br/><i>Résonne comme un temple où l'on chante sans fin.</i><br/><right><sc>A. de Lamartine.</sc></right></note>
+    <note editorial="true">Mottoet er femte strofe af Lamartines <xref poem="lamartine2026122301"/>.</note>
+  </notes>
   <proofreadings>
     <proofreading model="muse-ember-1.1-free" datetime="2026-12-13T18:12:58+01:00"/>
   </proofreadings>
 </workhead>
 <workbody>
 
-<text id="langsted2026121351" skip-index="true">
-<head>
-  <firstline>Mais c'est surtout ton nom, ô roi de la nature</firstline>
-  <source facsimile-pages="12"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<epigraph lang="fr">
-<i>Mais c'est surtout ton nom, ô roi de la nature,</i>
-<i>Qui fait vibrer en moi cet instrument divin!</i>
-<i>Quand j'invoque ce nom, mon cœur plein de murmure</i>
-<i>Résonne comme un temple où l'on chante sans fin.</i>
-
-<right>A. de Lamartine.</right>
-</epigraph>
-</body>
-</text>
-
 <section>
 <head>
   <title>Aandelige Sange</title>
+</head>
+<content>
+
+<section level="2">
+<head>
+  <title>En Moders Sange</title>
 </head>
 <content>
 
@@ -50,6 +42,10 @@
   <subtitle>Mel. af Chr. Barnekow.</subtitle>
   <firstline>Barnlille! vil du være glad</firstline>
   <source pages="7"/>
+  <keywords>salme</keywords>
+  <places>
+    <place ref="cana" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -84,6 +80,7 @@ Da kan du altid være glad.
   <subtitle>Mel. af J. P. E. Hartmann.</subtitle>
   <firstline>Mit Barn! du voxer fra din Vugge</firstline>
   <source pages="8"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -115,12 +112,16 @@ Fra Herrens Fod til Herrens Favn.
 </body>
 </text>
 
+</content>
+</section>
+
 <text id="langsted2026121354">
 <head>
   <title>Tag Jesus med</title>
   <subtitle>Mel. af Chr. Barnekow.</subtitle>
   <firstline>Tag Jesus med, hvorhen du længes</firstline>
   <source pages="9"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -152,6 +153,7 @@ At tage dig — en Synder <w>med</w>.
   <subtitle>Mel.: Naar Solen ganger til Hvile.</subtitle>
   <firstline>Jeg lader vor Herre raade</firstline>
   <source pages="10"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -170,7 +172,7 @@ Som idel Kjærlighed er,
 Han alt til det bedste vender
 Og er i det skjulte nær;
 Jeg har da intet at frygte,
-Om Farer jeg stedtes i,
+Om Farer jeg stedes i,
 Saa sandt Guds Ord er en Lygte,
 Der spreder Lys paa min Sti.
 
@@ -192,6 +194,7 @@ Som inderlig elske Gud.
   <subtitle>Mel. af J. P. E. Hartmann.</subtitle>
   <firstline>Nu folder jeg Haand og Tanke</firstline>
   <source pages="11"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -199,7 +202,7 @@ Som inderlig elske Gud.
 Nu folder jeg Haand og Tanke
 Med Tak for den svundne Dag;
 Nu skyder min Bøn en Ranke
-Mod Himmelens Stjernetag.
+Mod Himmelens Stjærnetag.
 
 Nu lukker jeg Dør og Øje
 Og stænger Alverden ud;
@@ -220,6 +223,7 @@ Gud Herren er Sol og Skjold.
   <subtitle>Mel. af Viggo Sanne.</subtitle>
   <firstline>O Jesu! vil du agte</firstline>
   <source pages="12"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -247,6 +251,7 @@ Jeg da vil møde dig.
   <title>Guds Kjærlighed</title>
   <firstline>Guds Kjærlighed er Fugle-Kvidder</firstline>
   <source pages="13"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -274,6 +279,10 @@ Af naglestungne Hænder gror.
   <title>Dagkjending</title>
   <firstline>Lad mig vaagne en Nat, naar det lakker ad Gry</firstline>
   <source pages="14"/>
+  <keywords>salme</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -290,7 +299,7 @@ Naar der stiger et Suk fra de slumrendes By,
 
 Jesu Kriste, mit Haab, for hvem Natten er Dag,
 For hvem Døden er levende Liv!
-Hvælv en Gang over Graven dit stjernede Tag
+Hvælv en Gang over Graven dit stjærnede Tag
 Og skab Lys ved dit Kjærligheds Bliv.
 
 <nonum><center>Paris. Januar 1896.</center></nonum>
@@ -303,6 +312,7 @@ Og skab Lys ved dit Kjærligheds Bliv.
   <title>Det sande Spejl</title>
   <firstline>O, Jesu! du dig bøje</firstline>
   <source pages="15-16"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -331,6 +341,7 @@ Og naar jeg da ved Tanken
 Om al min Syndighed
 Paa Knæ med Hjærtebanken
 For Herren falder ned,
+
 <pb n="16" facs="022.jpg"/>Da vil din Øjehinde
 Bedugges mer og mer, —
 Spejlbilledet maa svinde;
@@ -349,6 +360,7 @@ Mig engleren for Gud.
   <title>Korstegnet</title>
   <firstline>Plant Korset alle Vegne</firstline>
   <source pages="17-18"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -360,7 +372,7 @@ Mod Klintens hvide Sand
 Til Lods for Døgnets Tanker,
 Som styre sent mod Havn,
 At de maa kaste Anker
-i Jesu Frelservavn.
+I Jesu Frelserfavn.
 
 Plant Korset alle Vegne
 Paa Taarn og Kirketag,
@@ -406,6 +418,7 @@ Et evigt Liv i Gud.
   <title>En Bøn</title>
   <firstline>Gaar jeg paa Arbejd ud</firstline>
   <source pages="19"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -428,6 +441,7 @@ En Naadens Engel!
   <title>Et Hjærtesuk</title>
   <firstline>Naar jeg længe har paa Solen stirret</firstline>
   <source pages="19"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -440,6 +454,12 @@ Indtil jeg ham alle Vegne saa!
 </body>
 </text>
 
+<section level="2">
+<head>
+  <title>Krandse til afdøde</title>
+</head>
+<content>
+
 <text id="langsted2026121364">
 <head>
   <suptitle>Krandse til afdøde</suptitle>
@@ -447,6 +467,10 @@ Indtil jeg ham alle Vegne saa!
   <subtitle>Mel.: Aldrig er jeg uden Vaade.</subtitle>
   <firstline>Tungt er Mindet, ungt er Savnet</firstline>
   <source pages="20"/>
+  <keywords>salme</keywords>
+  <places>
+    <place ref="bethlehem" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -476,6 +500,7 @@ Lyser <w>gjennem</w> Død og Grav.
   <subtitle>Mel.: Amen raaber hver en Tunge.</subtitle>
   <firstline>Sejer! — nu er Striden omme</firstline>
   <source pages="21"/>
+  <keywords>salme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -496,7 +521,7 @@ Sjælen kaldtes ind til Rast.
 
 Sejer! — nu er Natten omme,
 Lad da Paaskemorgen gry!
-Trøstes Englehære komme,
+Trøstens Englehære komme,
 Gravens Skyggevagter fly.
 Herre! tal dit Effata,
 Og lad Stenen væltes fra.
@@ -504,12 +529,16 @@ Og lad Stenen væltes fra.
 </body>
 </text>
 
+</content>
+</section>
+
 <text id="langsted2026121366">
 <head>
   <title>Et Farvel</title>
   <subtitle>Mel.: Stille Nat, hellige Nat.</subtitle>
   <firstline>Langt Farvel! Langt Farvel!</firstline>
   <source pages="22"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -546,6 +575,10 @@ Evigt er Livet i Gud!
   <title>Thomas Lange</title>
   <firstline>Kolde Død! Du staar bestandig med din slebne Segl bered</firstline>
   <source pages="23-24"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="lucerne" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -581,6 +614,7 @@ At han hist maa favne Skuet af <i>de lyse Nætters</i> Glands.
   <subtitle>Mel.: Naar Solen ganger til Hvile.</subtitle>
   <firstline>Antag dig, o Gud, den Kvinde</firstline>
   <source pages="25-26"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -595,7 +629,7 @@ For blot at se Frelsen fødes
 Og fare herfra i Fred.
 
 Guldlampens Lue hun øged
-Ved Troens Oliestrom
+Ved Troens Oliestrøm
 Og kyssed, af Alder kroget,
 Paa Jesu Klædebonssøm;
 Hun valgte Mariasædet
@@ -634,6 +668,10 @@ Som aldrig helder og dør.
   </subtitle>
   <firstline>Nys før det glade Budskab over Lande</firstline>
   <source pages="27-28"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="ribe-cathedral" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -645,7 +683,7 @@ Hun skulde hist blandt Engle holde Jul.
 
 Bly som Convallen, af et Vindpust knækket,
 Hun visned aarle i sin Alders Flor;
-Men Dødens Favntag hende ej forskrækket, —
+Men Dødens Favntag <w>hende</w> ej forskrækked, —
 Hun vidste: dø kan aldrig den, som tror!
 
 Ej efter Strømmen svajed hun lig Sivet,
@@ -661,7 +699,7 @@ Lød hendes Frelsers milde Hyrderøst.
 <pb n="28" facs="034.jpg"/>Da strøg hun af sig hver en Kval og Smerte,
 Da voxed Vingen ud til Himmelfart; —
 I Lys af Barnetroens Julekjerte
-Blev Gravens Mørke hende stjerneklart.
+Blev Gravens Mørke hende stjærneklart.
 
 Nu leger hun i Paradisets Have,
 For alle Jævndøgnsstorme lunt i Læ, —
@@ -677,6 +715,10 @@ En Frugt af Livets eviggrønne Træ.
   <subtitle>Mel.: Den signede Dag med Fryd vi ser.</subtitle>
   <firstline>Du kjærlige Sjæl! far evigt vel</firstline>
   <source pages="29-30"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="golgotha" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -718,6 +760,7 @@ Du længtes mod elskte Sjæle.
   <subtitle>Mel.: Nu ringer alle Klokker mod Sky.</subtitle>
   <firstline>Farvel! Farvel! Den farer vel</firstline>
   <source pages="31-32"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -750,10 +793,10 @@ Ved Klangen af kjendte Stemmer.
 <pb n="32" facs="038.jpg"/>Velmødt! Velmødt! Velmødt igjen!
 Fra alle Sider det klinger;
 Dér mødes atter Ven med Ven
-Paa Kjærligheds Ørneviger.
+Paa Kjærligheds Ørnevinger.
 
 Halleluja! — Befriet il
-Da ind til det dunkle fjerne;
+Da ind til det dunkle fjærne;
 Dér sætte Gud dit lyse Smil
 Paa Himmelen som en Stjærne.
 </poetry>
@@ -778,6 +821,12 @@ Paa Himmelen som en Stjærne.
   <subtitle>En Sangkreds, sat i Musik af Chr. Barnekow.</subtitle>
   <firstline>En eneste Dag, en stakket kun</firstline>
   <source pages="33-37"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="france" relation="setting" primary="true"/>
+    <place ref="amiens" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -906,6 +955,7 @@ At gaa til Kongesønnens Nadver ind.
   <title>St. Birgittas Højsang</title>
   <firstline>Der er en Hymne, som ej forstummer</firstline>
   <source pages="38-39"/>
+  <keywords>hymne</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -922,7 +972,7 @@ En Rosenranke om Korsets Fjæl.
 
 Ja, hist bag Skyen ser jeg dig vinke,
 Min høje Brudgom, min Sjæleskat,
-Din Martyrlrones Rubiner blinke
+Din Martyrkrones Rubiner blinke
 Som Stjærnefunker i dybest Nat.
 
 Naar du mig kalder, saa maa jeg drage
@@ -958,6 +1008,10 @@ Det er den evige Kjærlighed!
   <title>St. Franciscus' Prædiken</title>
   <firstline>Silkebredt mig Vuggen vented, fattig venter Gravens Vraa</firstline>
   <source pages="40-42"/>
+  <keywords>legende</keywords>
+  <places>
+    <place ref="golgotha" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1005,6 +1059,12 @@ Hisset vinker mig en Gisel uforkrænket, straaleskjær.
   <title>Fanevagt</title>
   <firstline>Om Schweizerdyd et Sagn jeg véd</firstline>
   <source pages="43-46"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="sempach" relation="setting" primary="true"/>
+    <place ref="switzerland" relation="mentioned"/>
+    <place ref="austria" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1042,10 +1102,10 @@ Paa Schweizes Sejersheld.
 Med Løvemod han stævner frem
 Og gjør omkring sig lyst,
 <w>Hans</w> Folk skal bære Sejren hjem
-Fra denne Kjæmpedyst.
+Fra denne Kæmpedyst.
 
 Da viger Østrigs Overmagt,
-Og Ridderskabs Flor
+Og Ridderskabets Flor
 Som Ax for Seglen ligger strakt
 Langs ad den golde Jord.
 
@@ -1094,7 +1154,7 @@ I Slagets Pileregn,
 Da gjemte han sin Bannerflig
 Bag Læbens trygge Hegn.
 
-<pb n="46" facs="052.jpg"/>Skjønt hjertestunget bjærged han
+<pb n="46" facs="052.jpg"/>Skjønt hjærtestunget bjærged han
 Palladiets Helligdom.
 O Troskab! slig en Bejler kan
 Du lede længe om.
@@ -1113,6 +1173,10 @@ Og om hans Schweizersind.
   <subtitle>Episode fra Krigen 1864.</subtitle>
   <firstline>Der laa i Eckernförde Fjord</firstline>
   <source pages="47-49"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="eckernfoerde-bay" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1134,7 +1198,7 @@ Det var en fjendtlig Trop.
 
 Da sendtes fra Korvetten Thor
 En Spidsgranat i Land,
-Ind i Geledderne den før
+Ind i Geledderne den fór
 Og dræbte et Par Mand.
 
 En Salve strax der fulgte paa
@@ -1200,14 +1264,21 @@ At holde højt vort Flag! —
   <title>Livet for Kunsten</title>
   <subtitle>(Episode fra Paris 1864.)</subtitle>
   <firstline>I Kunstakademiets Grønnegaard</firstline>
+  <notes>
+    <note editorial="true">Mottoet er slutverset i Schillers <xref poem="schiller2026122301"/>.</note>
+  </notes>
   <source pages="50-52"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="paris" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <epigraph lang="de">
 Ernst ist das Leben,
 Heiter ist die Kunst.
-<right>SCHILLER.</right>
+<right><sc>Schiller</sc>.</right>
 </epigraph>
 
 <poetry>
@@ -1354,7 +1425,7 @@ Da svandt hans sidste Foraarsaften fage,
 Og Nattens Mulm drev paa med Ugleskrig.
 Han higed frem og holdtes dog tilbage, —
 Thi, ak! hvor var det ikke svært at glemme,
-Alt klang som Ekko blot af hendes Stemme.
+Alt klang som Ekko blot af <w>hendes</w> Stemme,
 
 <pb n="55" facs="061.jpg"/>Brat styrted han sig ind i Livets Færden
 At søge Glemsel i dens Lethe-Elv;
@@ -1368,14 +1439,14 @@ Og kan som Vox hvert Synderhjærte bøje.
 Thi har han nu søgt Ly bag Klostrets Mure
 Og Glemsel i en dunkel Celles Skjød,
 Men Mindet skræmmer lig en vagtsom Kure
-Al Søvn af Øjet, blanket af Feberglød,
+Al Søvn af Øjet, blankt af Feberglød,
 Og Naget ridser Pandens dybe Fure,
 Mens Hjærtet kæmper som i Sjælenød; —
 Sin Hu vil han mod Himmelbruden vende,
 Dog Læberne en andens Ros bekjende.
 
 Da stod med ét i Soldis for hans Øje
-En hjertestunget, tornekronet Mand, —
+En hjærtestunget, tornekronet Mand, —
 Han syntes brudt af Livet og dets Møje,
 Dog Kjærlighed besjæled Øjets Brand.
 Paa Munken saa han medynksfuldt og nøje,
@@ -1391,6 +1462,9 @@ Og Munken læste — Kjærlighedens Rune.
   <title>Det sidste Halleluja</title>
   <subtitle>Motiv fra Hermann Kaulbachs Maleri.</subtitle>
   <firstline>Da jeg endnu var en lille Pige</firstline>
+  <pictures>
+    <picture artwork="kunst/kaulbach-das-ende-vom-lied-1892"/>
+  </pictures>
   <source pages="56-57"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1478,7 +1552,7 @@ En Barnesjæl, som drog paa Valfart ud?
 I aarevis jeg vented Brev og Bud,
 Jeg venter end, — men den er død, kanhænde.«
 
-Og mangen Gang som denne Faderøst
+Og mangen Gang som denne Faderrøst
 Kan tordenlydt igjennem Hjærtet runge,
 Da faar — som ved et Under — Salmetunge
 Hvert solrigt Barndomsminde i mit Bryst.
@@ -1503,6 +1577,9 @@ Af Julelyd i mine Hjærtestrænge.
   <title>Korset</title>
   <subtitle>Motiv fra Hofmanns Maleri: Jesu Barndom.</subtitle>
   <firstline>Lille Jesus! hvad tømrer du paa?</firstline>
+  <pictures>
+    <picture artwork="kunst/hofmann-the-childhood-of-jesus-1893"/>
+  </pictures>
   <source pages="60-61"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1546,7 +1623,11 @@ Skal det — et Frelsestegn — bestaa!
   <title>Vort Bedehus</title>
   <subtitle>Matth. 21, 12—14.</subtitle>
   <firstline>Der findes inderst i vort Selv</firstline>
+  <notes>
+    <note editorial="true">Se <xref bible="bibelmatt21,12-14"/>.</note>
+  </notes>
   <source pages="62-63"/>
+  <keywords>allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1601,6 +1682,9 @@ Fra inden — Salmesangen.
   <title>Mod Maalet</title>
   <firstline>Lær mig Bestandighed, I norske Fjælde</firstline>
   <source pages="64"/>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1633,6 +1717,9 @@ Som er Alkjærlighedens aabne Favn.
   <title>Elsker Du mig</title>
   <subtitle>Joh. 21, 15—19.</subtitle>
   <firstline>Elsker du mig? spørg din Sjæl</firstline>
+  <notes>
+    <note editorial="true">Se <xref bible="bibeljohannes21,15-19"/>.</note>
+  </notes>
   <source pages="65"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1714,7 +1801,7 @@ Halleluja! Tak for Englevagt
 Ved Tuen i Dødninghaven;
 Det dyreste, jeg i Muld har lagt,
 Gjenblomstrer i Vaar bag Graven.
-Halleluja! Tak for Englebude
+Halleluja! Tak for Englebud
 Fra Sjælenes Samfundskjæde,
 Fra hele den Vennekreds hos Gud,
 Som kaldtes til Liv og Glæde.
@@ -1731,7 +1818,14 @@ Som kaldtes til Liv og Glæde.
     <line>(Joh. 1, 51.)</line>
   </subtitle>
   <firstline>Saa du end Sydens Himmel</firstline>
+  <notes>
+    <note editorial="true">Se <xref bible="bibeljohannes01,50"/>.</note>
+  </notes>
   <source pages="68-69"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="judea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1837,6 +1931,7 @@ Det er Guds Naade, der skinner frem.
   <title>Den sidste Rose</title>
   <firstline>Da Vaaren gjæsted min lille Have</firstline>
   <source pages="72-73"/>
+  <keywords>allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1895,6 +1990,12 @@ Den sidste, Livet dig levnet har.
   <subtitle>En gammel-kristelig Legende.</subtitle>
   <firstline>Med kristne fyldes atter Romas Fængsler</firstline>
   <source pages="74-77"/>
+  <keywords>legende</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="cana" relation="mentioned"/>
+    <place ref="golgotha" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1954,13 +2055,13 @@ Og vær min Trøst paa mine gamle Dage, —
 Slip Kristennavnet, som dig har fordømt!«
 
 Da peger hun paa Lænken med sin Finger
-Og spørger: »Sig, hvad kalder du det dér?««
+Og spørger: »Sig, hvad kalder du det dér?«
 »Forunderlig, mit Barn! din Tale klinger;
 At det en Lænke er, vel véd enhver!«
 Da svarer hun: »Saa lidt kan den fornægte
 Sit Navn som jeg det Kristennavn, jeg bær',
 Om ellers da min Kristendom er ægte,
-Maa jeg vel kristen kaldes af enhver.««
+Maa jeg vel <w>kristen</w> kaldes af enhver.«
 
 Da slaar i Graad den gamles Stemme over,
 Han hyller til sit Ansigt og gaar bort;
@@ -1988,6 +2089,11 @@ Saa sandt den i hans Væsen har sin Grund.
   <title>Jesu Fodspor</title>
   <firstline>Paa Via Appia — ej langt fra Rom</firstline>
   <source pages="78-79"/>
+  <keywords>legende</keywords>
+  <places>
+    <place ref="via-appia" relation="setting" primary="true"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2005,7 +2111,7 @@ Dér græd han ud sin Smerte hos sin Ven,
 Den Herre, han saa troløst vilde svige; —
 Og som han aanded Kys paa Kappens Flige,
 Han stammed: »Herre min! hvor gaar du hen?«
-»Did op til Rom! did op!« lød Herrens Ord,
+»Did op til Rom! did op!» lød Herrens Ord,
 »For anden Gang det tunge Kors at drage,«
 Og Petrus vandt sin Klippetro tilbage —
 Og fulgte i hans blodbestænkte Spor.
@@ -2036,6 +2142,10 @@ Et Della Pianta, bygt paa Klippegrund!
   <title>Lindormen</title>
   <firstline>Mangt et Sagn kan nemmes fage, nok saa fage glemmes bort</firstline>
   <source pages="80-81"/>
+  <keywords>allegori</keywords>
+  <places>
+    <place ref="golgotha" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2058,7 +2168,7 @@ Før jeg den om Haand og Hjærte som en Fangelænke bar.
 <pb n="81" facs="087.jpg"/>Og jeg raabte: Synden! Synden! — Herre! fri mig ud derfra
 Kom, du stærke Fafnersbane, sejersæl fra Golgatha.
 Hold blot Skjoldet med det knuste Slangehoved for mit Bryst,
-Og forsten min Orm for stedse til mit bange Hjærtes Trost.
+Og forsten min Orm for stedse til mit bange Hjærtes Trøst.
 </poetry>
 </body>
 </text>
@@ -2086,7 +2196,7 @@ Naar han sænkedes i Gravens Hule,
 Da i Jordelinets Fold at skjule
 En Olivenkvist med Blomst og Blad.
 
-Skulde denne Kamppris, som man skjænkede
+Skulde denne Kamppris, som man skjænked
 Den, der Sejren til sin Discos lænked
 Under Legen ved Olympia,
 Smykke Troens iltre Discoskaster,
@@ -2115,6 +2225,11 @@ Livets Vaartegn som et Glædesbud.
   <title>Den sidste Tunnel</title>
   <firstline>Paa et Besøg i Kanton Neuchâtel</firstline>
   <source pages="84-85"/>
+  <places>
+    <place ref="canton-neuchatel" relation="setting" primary="true"/>
+    <place ref="le-locle" relation="setting"/>
+    <place ref="jura-mountains" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2128,7 +2243,7 @@ Med Sølv isprængte Juras golde Stene.
 
 Om Morgenen jeg havde Vejen kjørt, —
 Og nu jeg mindedes, den havde ført
-Igjennem mange skummel Tunnelbue.
+Igjennem mangen skummel Tunnelbue.
 Man havde sagt mig, der var Fakler tændt,
 Og Tanken søgte utaalmodig spændt
 At puste Glød i Haabets matte Lue.
@@ -2166,6 +2281,10 @@ Hvor Livets Aande Himmelglæden tænder.
   </subtitle>
   <firstline>For hvert et Skridt jeg en sindssyg mødte</firstline>
   <source pages="86-87"/>
+  <places>
+    <place ref="geel" relation="setting" primary="true"/>
+    <place ref="antwerp" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2208,6 +2327,9 @@ Hun sidder rede og venter end.
   <title>En Nat paa Chartreuse</title>
   <firstline>Paa Chartreuse en Nat jeg slumred i en Celles skumle Vraa</firstline>
   <source pages="88-89"/>
+  <places>
+    <place ref="grande-chartreuse" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2250,6 +2372,10 @@ Did, hvor ingen Hvile kjendes uden den i Jesu Favn.
   <title>Richard Løvehjærtes Bøn</title>
   <firstline>Da Richard Løvehjærte rykked frem</firstline>
   <source pages="90-92"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="jerusalem" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2328,6 +2454,11 @@ Som vi fra Ungdomsdrømmene den kjende!
   <subtitle>L'Annonciade.</subtitle>
   <firstline>Nær ved Mentona paa en Klippetinde</firstline>
   <source pages="93-95"/>
+  <places>
+    <place ref="menton" relation="setting" primary="true"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2375,7 +2506,7 @@ Som for i Løn at bede andagtstemt.
 Saa var da det den fromme Gubbes Værk! —
 Det var den Tjenerdont, han daglig øved.
 Hans Aand var gjennem mange Trængsler prøvet,
-Og derfor var hans Tro saa gjærningsstærk.
+Og derfor var hans Tro saa gjærningstærk.
 
 O, du, som sidder alt i Støvets Alder
 Forladt og ene uden Ly og Læ, —
@@ -2398,14 +2529,23 @@ Og Andagt bygger i dit Livs Ruin.
 </content>
 </section>
 
-<text id="langsted2026121399" skip-index="true">
+<text id="langsted20261213100">
 <head>
-  <linktitle>Personerne</linktitle>
-  <source pages="96" facsimile-pages="103"/>
+  <title>Vaarbrud</title>
+  <subtitle>En Klosterlegende.</subtitle>
+  <firstline>Det var sig Sanct Franciscus. Han gik langs Søens Bred</firstline>
+  <source pages="96-117"/>
+  <keywords>drama,legende</keywords>
+  <places>
+    <place ref="lake-vanern" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <front>
 <castList>
+<head>
+  Personerne:
+</head>
 <castItem><role>Olaus,</role> <roleDesc>Abbed i Klosteret.</roleDesc></castItem>
 <castItem><role>Fru Märta,</role> <roleDesc>en Adelskvinde.</roleDesc></castItem>
 <castItem><role>Broder Niels.</role></castItem>
@@ -2415,18 +2555,9 @@ Og Andagt bygger i dit Livs Ruin.
 <p>Handlingen foregaar i Middelalderen paa et Kloster ved Venern.</p>
 </set>
 </front>
-</text>
-
-<text id="langsted20261213100">
-<head>
-  <title>Vaarbrud</title>
-  <subtitle>En Klosterlegende.</subtitle>
-  <firstline>Det var sig Sanct Franciscus. Han gik langs Søens Bred</firstline>
-  <source pages="96-117"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
 <body>
 <prose>
+---
 En Klosterhal. Tilhøjre i Forgrunden et Bord og et Par Stole; paa Væggen tilhøjre en Luth. Tilvenstre et lille Alter med et Sølvkrucifix, derover et Madonnabillede paa Væggen. I Baggrunden et bredt Vindue.
 <center>Det er Skumring.</center>
 </prose>
@@ -2440,7 +2571,7 @@ En Klosterhal. Tilhøjre i Forgrunden et Bord og et Par Stole; paa Væggen tilh�
 
 Det var sig Sanct Franciscus. Han gik langs Søens Bred,
 Hvor Sivene for Aftenvinden vugge; —
-<pb n="97" facs="103.jpg"/>Da lod der som en Klage. Han standsed derved;
+<pb n="97" facs="103.jpg"/>Da lød der som en Klage. Han standsed derved;
 Han kjendte noget synge og sukke.
 
 Da fandt han frem en Svane med gjennemboret Bryst.
@@ -2542,7 +2673,7 @@ Nu vil jeg gaa at tænde.
 <nonum><center><sc>Olaus</sc>.</center></nonum>
 
 <right>O nej! tænd ikke nu.</right>
-Er ej den milde Skumring et nønsomt Taageslør,
+Er ej den milde Skumring et nænsomt Taageslør,
 Der drages for den Glæde, der nu med Dagen dør?
 Jeg lider denne Skumring, der lig en Moders Haand
 Al Jordens Glæde dækker saa tyst og redebon.
@@ -2623,7 +2754,7 @@ Til hendes Sjæl at frelse. O Gud! det er min Bøn.
 <nonum><center>— — — — — — — — — — —</center></nonum>
 
 Vel sidder du deroppe hos Kraftens højre Haand,
-Dog drager os mod oven din Kjærlighed, din Aand;
+Dog drager os modoven din Kjærlighed, din Aand;
 Thi er min Tro, at ogsaa i Støvets dunkle Hjem
 Der er et helligt Samfund imellem alle dem,
 Hvem Kjærligheden binder — er de end skilt paa Jord —
@@ -2768,7 +2899,7 @@ Men vaagne til Bevidsthed hun maa for ej at dø.
 
 <nonum><center>(opløftende Hænderne imod Madonnabilledet)</center></nonum>
 
-Undfang en Frelsens Tanke, du høje Himmelmo!
+Undfang en Frelsens Tanke, du høje Himmelmø!
 
 <nonum><center><sc>Fru Märtas Røst</sc> (halvt i Vildelse).</center></nonum>
 
@@ -2901,8 +3032,8 @@ Dit Blik, din Stemme røber, hvor vældigt du har stridt.
 At være ung og skue alt Liv som bag et Glar,
 Som bag en Gitterrude, o Gud! den Lod er svar.
 Hver den, hvis Hjærte banker, hvis Blod er bragt i Kog,
-Om Ly forgæves spørger i skumlest Klosterkrog.
-Jeg søgte dig at glemme. Forgæves! Dag for Dag
+Om Ly forgjæves spørger i skumlest Klosterkrog.
+Jeg søgte dig at glemme. Forgjæves! Dag for Dag
 Min Sjæl som husvild flakked mod dine lyse Drag.
 For ej at se dig Afkald jeg paa min Frihed gav
 Og leved indespærret i Cellen som en Grav,
@@ -2932,7 +3063,7 @@ Bekjend, du har bevaret dit Hjærtes Kjærlighed.
 
 <nonum><center><sc>Olaus</sc>.</center></nonum>
 
-Det er min Tro — mit Hjærte — at her i Støvets Hjem,
+Det er min Tro — mit Hjærtes — at her i Støvets Hjem,
 Der er et helligt Samfund imellem alle dem,
 Hvem Kjærligheden binder — er de end skilt paa Jord —
 Sjæl drager Sjæl modoven, det føler jeg og tror.
@@ -2975,7 +3106,7 @@ Han skal, saa sandt Gud lever, — i Evighed ej dø.
 
 <pb n="114" facs="120.jpg"/><nonum><center><sc>Olaus</sc>.</center></nonum>
 
-O Rigdom s Dyb af Naade! Alt Himlen mig har hørt;
+O Rigdoms Dyb af Naade! Alt Himlen mig har hørt;
 Ad Kjærlighedens Veje har Gud dig himmelført.
 Hvor skjønt, at Livet bunder i Kjærlighedens Drøm.
 
@@ -3058,7 +3189,7 @@ Da skal vi bære — begge det hvide Helgenskrud.
 
 <nonum><center>(bøjet over hende).</center></nonum>
 
-Men indtil da, du kjære! Farvel, far evigt vel!
+Men indtil da, du kjære! Far vel, far evigt vel!
 Paa Gjensyn hist, hvor Dagen ej mere véd af Kvæld.
 
 <nonum><center><sc>Fru Märta</sc></center></nonum>
