@@ -1,5 +1,57 @@
 # Minerva 1789, bind 15–18: stoppet før tekstimport
 
+## Bind 16–18 · [#2537](https://github.com/thabz/Kalliope/issues/2537) · 23. december 2026
+
+Importen standsede ved et nyt teksthul i septemberhæftet i bind 17.
+Det er uafhængigt af hullet i marts i bind 15. Ingen tekster er indsat.
+
+### Bind 17, september, s. 348–349
+
+Professor Eggers’ »Udførlig Efterretning om Creditkassen« begynder på
+[s. 297](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA297).
+I University of Michigans eksemplar viser Google Books følgende rækkefølge.
+PDF-numrene gælder den lokale samling af farvebilleder med PP1 som første
+side og hvert side-id medtaget én gang.
+
+| Google-side og lokalt filnavn | PDF-side | Indhold |
+| --- | ---: | --- |
+| [PA346.jpg](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA346) | 354 | Trykt s. 346, kustode »til«. |
+| [PA347.jpg](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA347) og [PA348.jpg](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA348) | 355–356 | Foldet tabel og bagside. |
+| [PA349.jpg](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA349) | 357 | Trykt s. 347, arksignatur Z 2. Begynder med »til« og slutter midt i en sætning. Kustoden er »tredie«. |
+| [PA350.jpg](https://books.google.dk/books?id=gFs3AAAAMAAJ&pg=PA350) | 358 | Trykt s. 350 begynder med »Fremdeles maa enhver Skyldner«. |
+
+Tabellen ligger mellem s. 346 og 347, hvor teksten fortsætter korrekt.
+Efter s. 347 mangler der derimod brødtekst. Hullet ligger i prosa.
+Det er ikke fastslået, om de to sider indeholder vers.
+
+[Internet Archives kopi](https://archive.org/download/nyminerva00unkngoog/nyminerva00unkngoog.pdf)
+viser samme overgang på PDF-side 352–353, kontrolleret mod sidebillederne.
+[HathiTrust](https://hdl.handle.net/2027/mdp.39015065142708) registrerer
+samme Michigan-eksemplar. Browserkontrollen hindrede direkte sidekontrol.
+
+Til genoptagelse af septemberhæftet kræves billeder af trykte s. 348–349
+fra samme tryk, helst med s. 347 og 350 til kontrol af sammenhængen.
+[Det Kgl. Biblioteks samling](https://soeg.kb.dk/permalink/45KBDK_KGL/1pioq0f/alma99122755202305763)
+er et muligt spor. En anden digitalisering med siderne er ikke fundet.
+
+### Arbejdsstatus for #2537
+
+- [Bind 16](https://books.google.dk/books?id=J1s3AAAAMAAJ) og
+  [bind 17](https://books.google.dk/books?id=gFs3AAAAMAAJ) er gennemset
+  i miniatureoversigter for henholdsvis PA1–PA424 og PA1–PA427 med
+  stikprøver i fuld størrelse. Bind 17 har trykfejlsliste på s. 296.
+- [Bind 18](https://books.google.dk/books?id=AVw3AAAAMAAJ) er kun
+  stikprøvekontrolleret. Efter s. 427 følger [trykfejlslisten](https://books.google.dk/books?id=AVw3AAAAMAAJ&pg=PT1)
+  med henvisninger til s. 230, 285 og 289.
+- Farvebillederne er hentet lokalt. Forberedelsen af OCR-modelvalg for
+  bind 16 og 17 blev afbrudt. Der er ikke valgt model, kørt fuld OCR,
+  foretaget fuld sidekontrol, afsluttet tekstudvalg eller udført korrektur.
+  Ingen facsimiler er publiceret. Omslagsdigte er fravalgt efter #2091.
+- Der er ikke konstateret et tilsvarende hul i april–august eller
+  oktober–december ved disse kontroller. De hæfter kan behandles særskilt.
+
+## Tidligere undersøgelse af bind 15 · 7. december 2026
+
 Arbejdet vedrører [#2403](https://github.com/thabz/Kalliope/issues/2403)
 under [#2091](https://github.com/thabz/Kalliope/issues/2091).
 Kildekontrol 7. december 2026 har påvist et teksthul i bind 15.
@@ -76,7 +128,7 @@ Udvalget ved genoptagelse følger #2091: digte og øvrige versbidrag;
 prosa og omslagsdigte er fravalgt. Ingen tekst må rekonstrueres fra et
 register eller erstattes med en anden udgave.
 
-## Nødvendigt for at genoptage
+## Nødvendigt for at genoptage bind 15
 
 Fremskaf originale Minerva-sider **369–384 fra marts 1789**, helst sammen
 med s. 368 og 385, så tekstkontinuitet, sidetal og arksignaturer kan
