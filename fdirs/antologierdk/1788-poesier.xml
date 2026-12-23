@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1788-poesier" author="antologierdk" status="incomplete" type="anthology" parent="1785-1790-poesier">
+<kalliopework id="1788-poesier" author="antologierdk" status="complete" type="anthology" parent="1785-1790-poesier">
 <workhead>
   <title>Poesier. Tredie Samling</title>
   <year>1788</year>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-23T20:20:47+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1788-poesier-p1.jpg" primary="true"><transcription>Poesier. / Tredie Samling. / Kiøbenhavn 1788. / Forlagt af Johan Frederik Schultz, / Universitets Bogtrykker.</transcription></picture>
   </pictures>
@@ -1122,7 +1125,8 @@ Og hver, som fordum loe, nu græder ved hans Død.
 </body>
 </text>
 
-<text id="plum2026122306" author="plum">
+<!-- Trykket har »mange mange« på s. 58. -->
+<text id="plum2026122306" author="plum" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Til en Veninde</title>
   <firstline>Saa skulde det, jeg spaaede dig i Fjor</firstline>

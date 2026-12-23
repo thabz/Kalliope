@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1785-poesier" author="antologierdk" status="incomplete" type="anthology" parent="1785-1790-poesier">
+<kalliopework id="1785-poesier" author="antologierdk" status="complete" type="anthology" parent="1785-1790-poesier">
 <workhead>
   <title>Poesier. Første Samling</title>
   <year>1785</year>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-23T15:07:49+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1785-poesier-p1.jpg" primary="true"><transcription>Poesier. / Første Samling. / Kiøbenhavn, / paa Johan Frederik Schultzes Forlag. / 1785.</transcription></picture>
   </pictures>

@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1786-poesier" author="antologierdk" status="incomplete" type="anthology" parent="1785-1790-poesier">
+<kalliopework id="1786-poesier" author="antologierdk" status="complete" type="anthology" parent="1785-1790-poesier">
 <workhead>
   <title>Poesier. Anden Samling</title>
   <year>1786</year>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-23T15:38:07+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1786-poesier-p1.jpg" primary="true"><transcription>Poesier. / Anden Samling. / Kiøbenhavn, 1786. / Trykt og sælges hos J. F. Schultz, / Kongel. Universitets Bogtrykker.</transcription></picture>
   </pictures>
