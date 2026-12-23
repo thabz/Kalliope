@@ -3,6 +3,16 @@
 <workhead>
   <title>Digte</title>
   <year>1854</year>
+  <source id="xv" href="https://www.kb.dk/e-mat/dod/115208016110-color.pdf" facsimile="115208016110-color" facsimile-pages-num="441" facsimile-pages-offset="15">
+    <title>Samlede Skrifter</title>
+    <volume>XV</volume>
+    <year>1854</year>
+  </source>
+  <source id="xvi" href="https://www.kb.dk/e-mat/dod/115208016110-color.pdf" facsimile="115208016110-color" facsimile-pages-num="441" facsimile-pages-offset="237">
+    <title>Samlede Skrifter</title>
+    <volume>XVI</volume>
+    <year>1854</year>
+  </source>
   <notes>
     <note editorial="true">I 1854 blev <i>Digte. Første Deel</i> og <i>Digte. Anden Deel</i> udgivet som bind 15 og 16 af forfatterens <i>Samlede Skrifter</i>, hvoraf første bind udkom i 1853. Langt de fleste af digtene havde været trykt tidligere, enten i de indtil da udgivne digtsamlinger eller i lejlighedstryk, tidsskrifter osv., og de ændringer i digtenes form og ordlyd Andersen foretog var som sædvanligt overvejende ubetydelige, men en del digte så dagens lys første gang i de to bind, der tilsammen spænder over 400 sider.</note>
     <note editorial="true">Stavemåde og tegnsætning følger samvittighedsfuldt originaludgaven, kun åbenbare fejl er rettet og i alle tilfælde med originalens ordlyd anmærket i digtnoten, så læseren selv kan vurdere rigtigheden af en rettelse.</note>
@@ -28,14 +38,14 @@
   <notes>
     <note editorial="true">Digtet blev offentliggjort første gang i lejlighedstrykket <i>Festen for Adam Oehlenschlæger</i> (1849), hvor det er direkte henvendt til Adam Oehlenschläger og i fjerde strofe skriver ,,Dig'' (dvs. Oehlenschläger), hvor der i nærværende version læses det ubestemte ,,Den'' og ,,ham''.</note>
   </notes>
-  <source pages="1-2"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="1-2"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <keywords>oehlenschlaeger</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Der er et herligt Land,
-Det kaldes <i>Poesien!</i>
+Det kaldes <w>Poesien</w>!
 Det naaer i Himlen op,
 Det rummes i en Rosenknop,
 Og Hjerte-Melodien
@@ -55,29 +65,56 @@ Det Forbigangne lever der;
 Den stærke Tænker bæver,
 Saa stort er her, saa rigt!
 
-Hvor Verden savner Ord,
+<pb n="2" facs="016.jpg"/>Hvor Verden savner Ord,
 Her liden Fugl har Sange;
-Held <i>Den</i>, som her blev Drot!
+Held <w>Den</w>, som her blev Drot!
 Ved ham alt Sandt og Skjønt og Godt
-- Trods Paradisets Slange -
+— Trods Paradisets Slange —
 Slaaer Glorie om vor Jord!
 
 Det Aandens Hindostan,
 Det Hjem for Melodien,
 Det Pagtens Land med Gud,
 Som staaer naar Verdner slettes ud,
-Det kaldes <i>Poesien</i>,
+Det kaldes <w>Poesien</w>,
 Det Lysets Fædreland.
 </poetry>
 </body>
 </text>
 
-<text id="andersen2002122801">
+<text id="andersen2026122305" variant="andersen2026100190">
+<head>
+  <title>Recension</title>
+  <firstline>Vel rødmer Land og Hav ret smukt i Aftensolens Flamme</firstline>
+  <source in="xv" pages="2"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vel rødmer Land og Hav ret smukt i Aftensolens Flamme,
+Men ak, Maneren, mærker man, bestandig er den samme.
+Original er Solen ei, hvad saa den er forresten;
+Bestandig staaer den op i Øst, og synker ned i Vesten.
+Saa komme Nattens Stjerner frem, men man sig ret maa harme,<!-- Linjeslutningen delvis skjult i bogryggen. -->
+De skinne vel, men Alt er koldt, der er ei Liv, ei Varme.
+En Nattergal ret snurrigt slaaer sin Trille hist bag Muren,
+Men der er ei Methode i, det er jo reent Naturen;
+Desuden er den altfor ung, har neppe Duun paa Hagen,
+Og havde Sangen ingen Feil, saa sang den nok om Dagen.
+Nu staaer da ogsaa Maanen op, og den er ei saa ilde,
+Var den dog bare altid rund, og ikke skifte vilde.
+Høit skummer Bølgen, men for stærkt, den maa sig moderere —<!-- Stregen delvis skjult i bogryggen. -->
+— Det Hele røber vel Genie, men heller ikke mere!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122801" variant="andersen2026100114">
 <head>
   <title>Til min Moder</title>
   <subtitle>(1823.)</subtitle>
   <firstline>I Barndoms Kraftløshed paa Moder-Arme</firstline>
-  <source pages="3"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="3"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -112,12 +149,12 @@ Og Godheds Gud opfylder Fromheds Bøn!
 </body>
 </text>
 
-<text id="andersen2002122802">
+<text id="andersen2002122802" variant="andersen2026100169">
 <head>
   <title>Sjelen</title>
   <subtitle>(1824.)</subtitle>
   <firstline>Kraft, som i vort Indre lever</firstline>
-  <source pages="4-6"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="4-6"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -130,7 +167,7 @@ Kraft, som i vort Indre lever,
 Men ei tolkes kan med Ord;
 Du, som os til Himlen hæver,
 Adler Støvet her paa Jord,
-Er Du vel en Guddoms Aand,
+Er Du vel en Guddoms-Aand,
 Som forvildet sank fra Himlen,
 Og nu under Støvets Baand,
 I en mægtig Kamp og Svimlen
@@ -152,9 +189,9 @@ Skal Du her paa Jorden leve,
 Skjøndt dit Støv er bragt til Ro?
 Skal usynlig Du omsvæve,
 Og hos dine Kjære boe?
-Skal Du see det Frø sig hæve,
+<pb n="5" facs="019.jpg"/>Skal Du see det Frø sig hæve,
 Som din Haand har her nedlagt?
-<pb n="5" facs="019.jpg"/>Skal Du fra dets Krone svæve
+Skal Du fra dets Krone svæve
 I en større Himmel-Pragt?
 Skal Du end herneden skue
 Større Glimt af Almagts Lue?
@@ -171,11 +208,11 @@ Og i Aande-Vrimlens Klynge
 Ære, Priis Alherren synge?
 
 Eller skal Du dristigt svinge
-Dig i det umaalte Blaae?
+Dig i det umaalte Blaa?
 Høre Sphærerne at klinge,
 Og den dybe Klang forstaae?
 Eller er det i det Fjerne,
-Høit, hist under Nattens Blaae,
+Høit, hist under Nattens Blaa,
 At Du paa en venlig Stjerne
 Først fra Støvet luttres maae,
 Før Du med de Engle glade,
@@ -189,10 +226,10 @@ O hvi maatte Du da brænde
 Efter Himlens høie Fred?
 Hvorfor mon da Herren tænde
 Anelse om Evighed?
-„Lev og nyd," blev da, o Gud,
+„<w>Lev og nyd</w>," blev da, o Gud,
 Livets store, sande Bud.
 
-Nei, o Aand! Du lever! lever!
+Nei, o Aand! Du lever! <w>lever!</w>
 Ellers var jo Gud ei Gud;
 Til en Salighed Du svæver,
 Som kun Engle stamme ud.
@@ -206,12 +243,12 @@ Hist hvor ingen Storme true.
 </body>
 </text>
 
-<text id="andersen2002122803">
+<text id="andersen2002122803" variant="andersen2026100107">
 <head>
   <title>Det døende Barn</title>
   <subtitle>(1825.)</subtitle>
   <firstline>Moder, jeg er træt, nu vil jeg sove</firstline>
-  <source pages="6-7"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="6-7"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -246,36 +283,36 @@ O, jeg er saa træt! — maa Øiet lukke —
 </body>
 </text>
 
-<text id="andersen2002122804">
+<text id="andersen2002122804" variant="andersen2026100110">
 <head>
   <title>Nytaarsnat</title>
   <subtitle>(1826.)</subtitle>
   <firstline>Nu slumrer Hoben i den store Stad</firstline>
-  <source pages="7-8"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="7-8"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 — Nu slumrer Hoben i den store Stad,
 I usle Vraa den Arme drømmer glad;
-<!-- Facsimilet synes at have "forte" (jf. "sorte" i ældre udgaver). -->Ham Natten dækker med de forte Vinger
+Ham Natten dækker med de sorte Vinger
 Og ei han drømmer, hvad ham Dagen bringer.
 Et Nu — og Aaret synker i sin Grav,
-Det nye stiger frem af Lidens Hav —
+Det nye stiger frem af Tidens Hav —
 Seer Du hvor bleg, hvor kraftløs Gubben staaer?
 Tolv Maaneder alt gjorde hvidt hans Haar.
 
-<!-- "første" med svag Ø-streg i facsimilet. --><pb n="8" facs="022.jpg"/>Den første Tid Dig ikke undre maa,
+<pb n="8" facs="022.jpg"/>Den korte Tid Dig ikke undre maa,
 Een Nat, blot een, kan gjøre Lokken graa.
 Farvel, Du Gubbe med din Børneflok,
 Du gaaer til Hvile, Du har kjæmpet nok,
 Din Ild er slukket, brudt din Vandrings-Stav,
-Snart visner ogsaa Krandjen paa din Grav,
+Snart visner ogsaa Krandsen paa din Grav,
 Dens Blomster flagrer hen i Nattens Vinde; —
 Var det hiint store Maal, Du vilde finde?
 Hvad hjalp nu al din Stræben, al din Lyst?
 Et Aar — og Døden isnede dit Bryst.
-Vort hele Liv henspinder jo saa brat;
+Vort hele Liv hensvinder jo saa brat;
 — Et Stjerneskud i Evighedens Nat —
 Et Skridt fra Intet til et Intet atter,
 Hvad eller til — hvad Tanken ikke fatter!
@@ -289,12 +326,12 @@ Kun Dødens Iis kan Hjertets Flamme dæmpe! —
 </body>
 </text>
 
-<text id="andersen2002122805">
+<text id="andersen2002122805" variant="andersen20261001133">
 <head>
   <title>Rimedjævelen</title>
   <subtitle>(1828.)</subtitle>
   <firstline>Før jeg med Blæk Papiret vil bemale</firstline>
-  <source pages="8-12"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="8-13"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -305,22 +342,21 @@ Før jeg med Blæk Papiret vil bemale,
 En lille Tale:
 Troer, Læser, Du paa Aander, eller ei?
 — ,,Nei!!!''
-
-<pb n="9" facs="023.jpg"/>Det flang lidt negativt, dog lad saa være,
+<pb n="9" facs="023.jpg"/>Det klang lidt negativt, dog lad saa være,
 Hør videre og svar mig saa, min Kjære!
 — Naar Du har Ærter spiist, saa mange som Du vil,
-Tør Du da nægte, der er Ærter til?
+Tør Du da negte, der er Ærter til?
 Naar i din egen Krop en Aand logerer,
 Den existerer?
 Hver Adams Søn en saadan føle vil,
 Og altsaa, seer man, der er Aander til!
 Er mit Beviis Dig ikke klart, min Kjære,
-Læs Swedenborg — dog lad det heller være! —
+Læs <w>Swedenborg</w> — dog lad det heller være! —
 — De fleste Aander, som paa Jord har hjemme,
 Er' slemme;
-Blant Andet opfandt deres Præ-Genie
-Tallotterie;
-Snørliv for Damer og for Officierer,
+Blandt Andet opfandt deres Præ-Genie
+Tallotteri;
+Snørliv for Damer og for Officerer,
 Som fælt generer.
 En saadan Djævel eller lille Nisse
 Tilvisse
@@ -338,7 +374,6 @@ Ak! alle Dage
 Seer jeg en lille Djævel mig ledsage;
 Han lever i mig, om mig, allevegne,
 Dog kan jeg ei hans Skikkelse betegne,
-
 <pb n="10" facs="024.jpg"/>Skjøndt vaagen og i Drømme, hver en Time
 Han gjør, at jeg maa — rime. —
 Ved Dødsfald tidt,
@@ -349,11 +384,11 @@ Men skjøndt af mig han aldrig Noget fik,
 Holdt han dog Stik.
 — I Skolen selv ved Typto og Amare,
 Jeg følte ham i mine Lemmer fare,
-Selv ved Examen — disse ,,Farens Dage" —
+Selv ved Examen — disse ,,<w>Farens Dage</w>" —
 Han turde plage,
 Skjøndt midt om Natten <w>Badens</w> Grammatik
-Mig skræmmed', med sit Robespjerre-Blik
-Liig hiin — — (ja Navnet har jeg glemt,
+Mig skræmmed' med sit Robespierre-Blik
+Lig hiin — — (ja Navnet har jeg glemt,
 Og det er slemt,
 Men i <w>Horatses</w> Breve kan det findes,
 Saa vidt jeg mindes),
@@ -363,15 +398,14 @@ Saa gaaer det mig: hvorhen jeg end mig vender,
 Med Vers det ender,
 Derfor man skjænder
 Og raaber til mig vredt, i hver en Time:
-,,Lad vær', at rime!"
+,,Lad vær' at rime!"
 Ja, Herre Gud! just det jeg vilde gjerne,
 Men jeg er født ved en usalig Stjerne.
 Bedrøvet,
 Naar Dit og Dat er røvet,
-Jeg skrive maa en Elegie med Jamber,
+Jeg skrive maa en Elegi med Jamber,
 Og er jeg glad — det bliver Dithyramber.
 O, hvis jeg dog min Djævel undflye kunde!
-
 <pb n="11" facs="025.jpg"/>Men selv ei Døden vil han mig forunde:
 Nys vilde jeg i <w>Peblingsøen</w> blunde,
 Smukt paa Papiret stod min Svane-Sang;
@@ -381,19 +415,19 @@ Min Djævel sender mig en Ven fra Landet.
 Der blev nu talt om — Ingenting, med Mere;
 Jeg vil ei repetere
 Den lange Snak, da der var Intet i,
-Til sidst kom Talen hen paa Poesi,
+Tilsidst kom Talen hen paa Poesi,
 Da følte jeg en dyb veemodig Længsel,
 At tage frem min Sang af Lommens Fængsel,
 Og læse ham min Afskeds-Elegi,
 Mens Folk paa Veien gik os taus forbi;
 Thi ærligt talt — for ei at sige Mere,
 Jeg har den Feil med flere,
-Og sikkertligt den fra min Djævel kommer,
+Og sikkerligt den fra min Djævel kommer,
 Har jeg et Vers i en af mine Lommer,
 Da vee hver Ven, der kommer mig for Øie,
 Han maa det døie! —
 Saa gik det her — ja, knap var Verset endt,
-Før Tænkerne var' bort fra Peblingsøen;
+Før Tankerne var' bort fra Peblingsøen;
 Jeg følte det saa sødt i denne Time,
 At kunne rime.
 Men nu forleden
@@ -401,10 +435,9 @@ Kom jeg igjen i Heden,
 Da stod mig Runde-Taarn som Trøstens Kjæmpe
 Der kunde mig min Rime-Djævel dæmpe;
 Jeg foer forbi smaa Huse og Pauluner,
-Saa ei til Livets brogede Kattuner,
-Uldstrømper, Sokker, Shavler, røde Baand,
+Saae ei til Livets brogede Kattuner,
+Uldstrømper, Sokker, Shawler, røde Baand,
 Der hang paa høire, som paa venstre Haand;
-
 <pb n="12" facs="026.jpg"/>Ei <w>Reitzels</w> Bogskab paa den brune Muur,
 Thi Gaden var mig som et Fangebuur.
 Nu følte jeg mig kold, nu atter varm,
@@ -420,8 +453,8 @@ En Skrædder sad og sang paa Husets Qvist,
 Og, mens han syede paa Næstens Trøie,
 Steg Sang og Skorsteens-Røg imod det Høie;
 Paa Søen Skibe fløi i hvide Frakker,
-Og hist jeg skued' <w>Sveas</w> gule Bakker.
-Paa Ære
+Og hist jeg skued' <w>Sveas</w> gule Bakker:
+Paa Ære,
 Jeg maatte være
 Lidt mindre følsom, end en Kampesteen,
 Hvis ikke Følelserne, hver og een,
@@ -437,18 +470,16 @@ Jeg skrev og skrev — jeg hørte Sphærer klinge,
 Men glemte reent at springe. —
 Saa gik det da, saa vil det altid gaae,
 En Rime-Djævel sagtens seire maa;
-
 <pb n="13" facs="027.jpg"/>Ja, voxte der paa Marken Hat og Frakke,
 Var Morgenrøden noget Spiseligt,
 Jeg lod den hele vide Verden snakke;
 Men sligt
 Et <w>Eldorado</w> ei man finder.
-
 Dog, muligt alt, man paa Liiglagnet spinder,
-Det sidste Bret til Kisten færdigt staaer;
+Det sidste Bræt til Kisten færdigt staaer;
 Gid da, naar Laaget over mig man slaaer,
 Det blive maa med denne Indskrift siret:
-,,Han intet Ondt bedrev, kun klattede Papiret.''
+,,<w>Han intet Ondt bedrev, kun klattede Papiret.</w>''
 </poetry>
 </body>
 </text>
@@ -457,97 +488,97 @@ Det blive maa med denne Indskrift siret:
 <head>
   <title>Rabbi Meyer</title>
   <firstline>Israels Folk forsamlet var i Skolen</firstline>
-  <source pages="13-16"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="13-16"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Israels Folk forsamlet var i Skolen;
-Ind ad Ruden minned' Sommerfølen,
+Ind ad Ruden skinned' Sommersolen,
 Rabbi Meyer stod paa Talerstolen,
-Silfestjolen
-Faldt om ham i pragtigt Draperi!
+Silkekjolen
+Faldt om ham i pragtigt Drapperi!
 
-Vandringen i Ørken han udmalte,
+Vandringen i Ørk'nen han udmalte,
 Manna blev hvert Ord hans Tunge talte,
-Hjertets Sprog født Hjerterne hvalte;
+Hjertets Sprog sødt Hjerterne husvalte;
 Mod den hvalte,
-Høie Himmel sprang sig Tanken fri.
+Høie Himmel svang sig Tanken fri.
 
-,,For den unge Slagt hav Eders Bønner!
-,,Jehova med Canaanæs-Landet lønner,
-<!-- Ordlyd usikker: facsimilet synes at vise "Eud". -->,,I de friske Eud vort Haab sig grønner,
-,,Bore Sønner
+,,For den unge Slægt hæv Eders Bønner!
+,,Jehova med Canaans-Landet lønner,
+,,I de friske Skud vort Haab sig grønner,
+,,Vore Sønner
 ,,Høste vil den Sæd, vi har nedlagt!"
 
-<pb n="14" facs="028.jpg"/>Mens han talte, som i broget Skare
+<pb n="14" facs="028.jpg"/>Mens han talte, kom i broget Skare
 Folk mod Byen, tvende Liig de bare,
-Bølgen fun sit bragte Rov lod fare;
-Liig, hvo bare
+Bølgen kun sit dræbte Rov lod fare;
+Siig, hvo vare
 Disse Liig? O Rabbi! Israels Pragt!
 
-Rabbis Sønner, fyndige i Loven,
+Rabbis Sønner, kyndige i Loven,
 Kraftige, som Cederen i Skoven,
-Dinene var' Stjernen lig deroven,
-Under Boven
-Slutt, udslutt, nu fun det sidste Leer!
+Øinene var' Stjernen lig deroven,
+Under Voven
+Slukt, udslukt, nu kun det døde Leer!
 
 Ei fra Dødens Cherub vristes Rovet.
 Rabbis Hustru bøiede sit Hoved:
 ,,Herren gav, han tog, han være lovet!"
-Sødt henjovet
+Sødt hensovet
 Laae de, for ei her at vaagne meer.
 
 Over hendes Øines bedste Glæde
-Bredte hun det hvide Døbingflade,
+Bredte hun det hvide Dødningklæde,
 Græd, det er en Trøst at kunne græde;
-Nu indtrade
-Saa hun Rabbi, og hun smilede da.
+Nu indtræde
+Saae hun Rabbi, og hun smilte da.
 
-Kjærligt han paa Haanden kyss' hende,
-Dagen og dens Viften var tilende,
-Og han hjalp Solvlamperne at tænde.
+Kjærligt han paa Panden kyssed' hende,
+Dagen og dens Virken var tilende,
+Og han hjalp Sølvlamperne at tænde.
 Snart de brænde.
 ,,Mine Sønner gaaet er herfra?
 
-,,Sig hvorfor de ikke er herinde?
+,,Siig hvorfor de ikke er herinde?
 ,,Ei jeg dem i Skolen kunde finde,
-,,Der de savnedes jo ingenfinde."
+,,Der de savnedes jo ingensinde."
 Rabbis Qvinde
-Svarede: ,,De ere fat herved!"
+Svarede: ,,De ere tæt herved!"
 
 <pb n="15" facs="029.jpg"/>Nadverdugen hun paa Bordet lagde,
 Bægeret med Viin hun Manden rakte,
 Gud han takked' for hvad Dagen bragte;
-<!-- Facsimilet viser "Alter". -->Alter sagde
+Atter sagde
 Han: ,,Kald begge mine Sønner ned!"
 
-Hun mod Himlen faae, som en Forklaret!
+Hun mod Himlen saae, som en Forklaret!
 Qvindens Tro ei briste kan, som Glaret,
-,,De er ikke langt herfra!" hun svarede',
+,,De er ikke langt herfra!" hun svared',
 ,,Sødt bevaret
 ,,Er for os vor Stammes Blomsterblad!"
 
-Rabbi smilede, var saa vel tilmode,
+Rabbi smilte, var saa vel tilmode,
 Livets bedste Timer for ham stode,
 Herren takked' han for alt det Gode,
 Denne Klode
-Er velsignet. Lassebon han had.
+Er velsignet. Takkebøn han bad.
 
 ,,Kald dog mine Sønner!" — ,,Tilgiv Kjære!"
 Sagde hun: ,,Du maa mig først belære,
 ,,Du er min Forstand, mit Lys, min Ære —
 ,,Maa mig være
-,,Her forundt et Spørgsmål?" — ,,Tal Du fun!"
+,,Her forundt et Spørgsmaal?" — ,,Tal Du kun!"
 
-— ,,Et Klenodie, der knap sit Mage,
+— ,,Et Klenodie, der knap fik Mage,
 ,,Blev betroet mig for nogle Dage;
 ,,Hjem igjen vil Eieren det tage,
 ,,Skal tilbage
 ,,Jeg vel give denne sjeldne Skat?"
 
-— ,,Kan om sligt Du spørge, Israels Datter?
-,,Tage i Betenkning? Giv det atter!" —
+— ,,Kan om Sligt Du spørge, Israels Datter?
+,,Tage i Betænkning? Giv det atter!" —
 — ,,Rabbi, ei min Sjælekamp Du fatter,
 ,,Jeg det skatter,
 ,,Det har fyldt min Tanke Dag og Nat!"
@@ -555,11 +586,11 @@ Sagde hun: ,,Du maa mig først belære,
 <pb n="16" facs="030.jpg"/>,,Giv tilbage hvad Dig ei tilhører!" —
 Med sin Læbe hun hans Kind berører,
 Kjærligt mildt hun ham til Leiet fører,
-Der afflører
-Hun de fjære Liig; de blunde sødt!
+Der afslører
+Hun de kjære Liig; de blunde sødt!
 
 ,,Mine Sønner! O, hvad er min Brøde!
-,,Mine Sønner!" — Og hans Taarer fløde.
+,,Mine Sønner!" Og hans Taarer fløde.
 ,,Livets Aften er mig nu saa øde,
 ,,Døde, døde
 ,,Ere de! Mit Haab, mit Alt er dødt!"
@@ -570,27 +601,27 @@ Følte Gud i sig paa Prøvens Dage.
 ,,Giv tilbage
 ,,Hvad dets Eier fordre kan med Ret!
 
-,,Hvis jeg vreged' mig, en Synd jeg voved'!"
-Rabbi Meyer bøjede sit Hoved:
+,,Hvis jeg vægred' mig, en Synd jeg voved'!"
+Rabbi Meyer hævede sit Hoved:
 ,,Herren gav, han tog, han være lovet!
-,,Sødt henjovet'
+,,Sødt hensoved'
 ,,Er de Fromme! Støvet vorde Muld!"
 
 Og han følte Trøst og Haab derinde,
-Saa, et Sjæle-Mob, som ingenfinde.
-,,Den, som Gud velsigne vil, han finder
+Ja, et Sjæle-Mod, som ingensinde.
+,,Den, som Gud velsigne vil, han finde
 ,,Skal en Qvinde,
 ,,Trofast, prøvet, som det rene Guld!"
 </poetry>
 </body>
 </text>
 
-<text id="andersen2002122807">
+<text id="andersen2002122807" variant="andersenandrea10">
 <head>
   <title>Aftenlandskab</title>
   <subtitle>(1830.)</subtitle>
   <firstline>See Solen gaaer ned i det deiligste Rødt</firstline>
-  <source pages="17-18"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="17-18"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -608,7 +639,7 @@ Høit kneiser ved Degnens Huus et Træ,
 Der sidder den Gamle med Børn og Fæ;
 En Rævebælg hænger paa Træets Green,
 I Toppen kneiser Stork Langebeen.
-Men Gadekjæret er bleven en Pjøs,
+Men Gadekjæret er blevet en Pjøs,
 Dog vandes der Heste af Karl og Knøs;
 De fløite og synge til Frøernes Qvæk,
 Og ride saa væk.
@@ -625,7 +656,7 @@ Og Børnene fromt om Bordet staae,
 <pb n="18" facs="032.jpg"/>Ved Kirkegaards-Muren hvor Hindbærret groer,
 Der sidder paa Stenen en gammel Mo'er;
 Bag Huen man skimter det sølvgraa Haar,
-En Bøtte med Mælk ved Fødderne staaer;
+En Bøtte med Melk ved Fødderne staaer;
 Sin Støttestav holder hun paa sit Skjød,
 Jeg troer hun spiser det tørre Brød.
 Bag Muren sidde de Elskende to — —
@@ -634,26 +665,26 @@ O lad dem ha' Ro! —
 </body>
 </text>
 
-<text id="andersen2002122808">
+<text id="andersen2002122808" variant="andersen2002110705">
 <head>
   <title>Avis aux lectrices</title>
   <subtitle>(1830.)</subtitle>
   <firstline>Jeg savner Noget! — skal jeg Navnet sige?</firstline>
-  <source pages="18-19"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="18-19"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
-<epigraph lang="de">Und wenn Du schiltst und wenn Du tobt,
-<!-- Facsimilet viser „ward'''; mulig trykfejl for „werd'''. -->Ich ward' es geduldig leiden;
-Doch wenn Du meine Vers' nicht lobt,
+<epigraph lang="de">Und wenn Du schiltst und wenn Du tobst,
+Ich werd' es geduldig leiden;
+Doch wenn Du meine Vers' nicht lobst,
 Laß ich mich von dir scheiden.
-<w>S. Heine.</w>
+<w>H. Heine.</w>
 </epigraph>
 <poetry>
 Jeg savner Noget! — skal jeg Navnet sige?
 Det er just ikke af en sjelden Slags;
 Jeg savner — ja — en lille, bitte Pige —
-Uf, Herre Gud! - nu leer man ad mig strax!
+Ak, Herre Gud! - nu leer man ad mig strax!
 Tør jeg da aldrig elske, aldrig sværme?
 Hvad? Er jeg ikke gammel nok dertil?
 Gud veed, jeg vil jo ei en Sjæl fornærme,
@@ -675,20 +706,17 @@ Thi jeg er stor nok for os begge To.
 O, kom! Lad ei det søde Haab mig svigte;
 Thi Kjærlighed dog klæder Folk saa net.
 Men Du maa rose alle mine Digte,
-Thi jeg staaer op, saasnart Du glemmer det.
+Thi jeg slaaer op, saasnart Du glemmer det.
 </poetry>
 </body>
 </text>
 
-<text id="andersen2002122809">
+<text id="andersen2002122809" variant="andersen20261001109">
 <head>
-  <title>Tanker ved en ituslagen Sylpotte</title>
+  <title>Tanker ved en ituslagen Jydepotte<footnote>Er ikke optaget i <w>Gravblomsterne</w>.</footnote></title>
   <subtitle>(1829.)</subtitle>
   <firstline>Du er ei meer!</firstline>
-  <notes>
-    <note>Kildens fodnote til titlen (s. 19): „Er ikke optaget i Grabblomsterne.''</note>
-  </notes>
-  <source pages="19-21"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="19-21"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -710,9 +738,9 @@ Saa gaaer det selv Naturens bedste Datter.
 <pb n="20" facs="034.jpg"/>Ak, var Du falden i en Kunstners Haand,
 Du havde vundet ved hans Skaber-Aand;
 Som Vase skulde Du da Øiet gotte;
-Men Skjæbnen bød — Du blev en Sylpotte.
+Men Skjæbnen bød — Du blev en Jydepotte.
 Dit Liv svandt hen saa stille, indgetogen;
-Som Askepot Du stod i Skammekrogen.
+Som <w>Askepot</w> Du stod i Skammekrogen.
 Tidt saae jeg Dig imellem Røg og Ild,
 Naar Maanens Straale flød paa Ruden mild.
 Jeg saae din Damp, i den steg Aander frem,
@@ -722,7 +750,7 @@ Da hørte jeg det koge i dit Indre.
 Ja, Du har følt og lidt som en Heltinde,
 Fred med dit Minde!
 
-— En Digter hører helst sin egen Sang;
+En Digter hører helst sin egen Sang;
 Thi vil jeg læse min saa mangen Gang,
 Til Alfen kommer paa de hvide Vinger
 Og Trøsten bringer.
@@ -732,7 +760,7 @@ Da vidste jeg, det ei var rigtigt fat;
 Et Skrig fra Kjøkkenet jog mig af mine Drømme,
 Der saae jeg dine Skaar i Suppe svømme.
 Alt var Forvirring, slukt var Skorsteens-Flammen —
-Malene græd og samlede Dig sammen.
+<w>Malene</w> græd og samlede Dig sammen.
 I Gaarden skal nu dine Stumper hvile,
 Smaa-Blomster snart vil fra din Gravhøi smile.
 Lad Tiden dække Alt med sine Vinger,
@@ -755,12 +783,12 @@ Snart hvile ogsaa vore trætte Bene.
 </body>
 </text>
 
-<text id="andersen2002122810">
+<text id="andersen2002122810" variant="andersen20261001132">
 <head>
   <title>Hjertetyven</title>
   <subtitle>(1830.)</subtitle>
   <firstline>Bekjendt er Amor jo, det slemme Skarn!</firstline>
-  <source pages="21-24"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="21-24"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -784,34 +812,34 @@ De see ham atter allerhelst som Pige.
 <pb n="22" facs="036.jpg"/>I Grunden er han, ja, fra Taa til Top,
 En Tyveknægt, der burde klynges op.
 — Den første Gang jeg saae ham for mit Øie,
-Bar jeg endnu en Dreng og gik i Trøie;
+Var jeg endnu en Dreng og gik i Trøie;
 Jeg leged' Skjul med nogle andre Børn,
 Ved Plankeværket stod en Rosentjørn,
 Der krøb jeg ind, man kunde mig ei finde,
 Thi ganske stille sad jeg jo derinde;
-Da kom vor Naboes Lise — og hvad meer?
+Da kom vor Naboes <w>Lise</w> — og hvad meer?
 Vor Indqvartering — han, den smukke Officeer!
 Men hvad de talte om, det veed jeg ikke,
-Kun saae jeg alle Roserne at nitte,
+Kun saae jeg alle Roserne at nikke,
 Og midt i en af dem, som hang
 Ud over Plankeværket — tænk en Gang!
 Der sad, — ja ganske underligt det klinger!
 Der sad en Officeer knap som en Finger,
 Med Knebelsbarter, Sabel og Kasket,
-Der lined Officeeren paa en Plet!
-Jeg saae, hvor Rosen gynge i Vinden,
-Saa, at den Lise slog paa Næsen og paa Rinden,
+Der ligned Officeeren paa en Plet!
+Jeg saae, hvor Rosen gyngede i Vinden,
+Saae, at den <w>Lise</w> slog paa Næsen og paa Kinden,
 Derfor den store Officeer den brød,
-Og Lise tog den, men var ganske rød.
-Bips, fløi en Sommerfugl paa smukke Vinger,
+Og <w>Lise</w> tog den, men var ganske rød.
+Vips, fløi en Sommerfugl paa smukke Vinger,
 Det Amor var — og med sin lille Finger
-Han bad mig være taus med hvad jeg saae;
+Han bød mig være taus med hvad jeg saae;
 Thi der blev kysset og jeg saae derpaa!
 Jeg siden traf den lille Amor ofte,
-Snart var han silkeklædt, snart i en Badmels Kofte;
+Snart var han silkeklædt, snart i en Vadmels Kofte;
 Men jeg, som ældre, mærkede nu snart,
 At, hvad han gjorde, var just ei saa rart,
-Thi loved' jeg høit, i hvor det vilde gaae,
+Thi lovede jeg høit, i hvor det vilde gaae,
 <pb n="23" facs="037.jpg"/>Paa mig han skulde aldrig Fingre faae.
 Det svor jeg høit, den Tid jeg gik til Præsten,
 Og nu — ja, vil I bare høre Resten! —
@@ -820,30 +848,30 @@ Er der en Hasselskov, den er ei stor,
 Men Øiet taber sig i Jordbær-Vrimlen,
 Der kom jeg just i Dag, — høit Solen stod paa Himlen;
 Bag Buskene en Bondedreng jeg saae,
-Der gik og samled' Jordbær paa et Straa;
-Jeg samled' selv mig Haanden fuld og spiiste;
-Den Lille mig sit fulde Græsstraae viiste,
+Der gik og samled Jordbær paa et Straa;
+Jeg samled' selv mig Haanden fuld og spiste;
+Den Lille mig sit fulde Græsstraa viste,
 Og som vi stod', kom vi i Passiar;
 Da var det, som man mig i Hjertet skar,
-Jeg blev saa løierlig — høit lo Krabaten,
+Jeg blev saa løierlig — høit loe Krabaten,
 Thi Bondedrengen var den lille Satan.
 Det var ei Jordbær, nei! men Hjerter smaa,
 Han alle havde truffet paa sit Straa;
 Det mærkede jeg nu, og mellem disse,
 Mit eget arme Hjerte var tilvisse!
-Jeg skjændte, græd og bad, men høit han lo,
+Jeg skjændte, græd og bad, men høit han loe,
 Og svarede mig kun et kort: ,,Jo, jo!
-See, disse Hjerter jeg i Dag har faaet,
+,,See, disse Hjerter jeg i Dag har faaet,
 Og dit, det er det sidste her paa Straaet.''
-Paa disse Ord ifær han lagde Vagt,
+Paa disse Ord især han lagde Vægt,
 Og løb saa bort, den slemme Tyveknægt!
 Jeg løb, saa godt jeg kunde, strax bag efter,
 Og skreg, og skreg igjen af alle Kræfter,
 Men altfor snart han mig af Øie kom.
 Nu kan jeg tænke, løber han vel om
 Fra Dør til Dør med sine stjaalne Hjerter,
-Og hvad ifær der allermest mig smerter,
-<pb n="24" facs="038.jpg"/>Faldbyder mit til baade den og den;
+Og hvad især der allermeest mig smerter,
+<pb n="24" facs="038.jpg"/>Falbyder mit til baade den og den;
 Nu maa jeg see at stjæle et igjen!
 Hvis ingen kan og vil mig et forære?
 Thi hjerteløs, det kan jeg ikke være!
@@ -851,62 +879,60 @@ Thi hjerteløs, det kan jeg ikke være!
 </body>
 </text>
 
-<text id="andersen2002122811">
+<text id="andersen2002122811" variant="andersen2026080805">
 <head>
-  <title>Mai</title>
-  <firstline>Hver Maaned har sin Character</firstline>
-  <notes>
-    <note>Kildens fodnote til titlen (s. 24): „Dette og de to efterfølgende Digte ere fra „Aarets tolv Maaneder''. (1832)</note>
-  </notes>
-  <source pages="24-27"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <title>Mai<footnote>Dette og de to efterfølgende Digte ere fra „Aarets tolv Maaneder“. (1832.)</footnote></title>
+  <firstline>Hver Maaned har sin Characteer</firstline>
+  <source in="xv" pages="24-27"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Hver Maaned har sin Character,
-Sit Gang og sine Pligter,
-Mai er ei mindre eller næer,
+Hver Maaned har sin Characteer,
+Sit Hang og sine Pligter,
+<w>Mai</w> er ei mindre eller meer,
 End Aarets unge Digter!
 Han synger paa sin Blomstersti,
 Om Kjærlighed og Poesi.
 
-Han synger os om Helene,
-Om Romeo og Berther,
-Om Hermann og hans Dorothe',
+Han synger os om <w>Helene</w>,
+Om <w>Romeo</w> og <w>Werther</w>,
+Om <w>Hermann</w> og hans <w>Dorothe'</w>,
 Og vinder alle Hjerter.
 Den hele, blomstrende Natur
 Er Kjærlighedens Troubadour.
 
-Med samme Grønt stod Rigens Gang
+Med samme Grønt stod Bøgens Hang
 Og hvælved' sig foroven,
-Da Freia mødte første Gang
-Sin Odur her i Skoven.
+Da <w>Freia</w> mødte første Gang
+Sin <w>Odur</w> her i Skoven.
 De planted' ved den stille Bæk
-Den yndlig friske Rosenhæk.
+Den sydlig friske Rosenhæk.
+
 <pb n="25" facs="039.jpg"/>Saaledes løb den klare Aa,
 Og Linet laae paa Blegen,
-Da Signe Kongeskibet saae
+Da <w>Signe</w> Kongeskibet saae
 Fra Stranden, under Egen.
 Saa dufted' Skov og Blomst og Blad,
-Da hun og Hagbarth skiltes ad!
+Da hun og <w>Hagbarth</w> skiltes ad!
 
-See, lig et Speil staaer Ø og Strand
+See, lig et Speil staaer Sø og Strand
 Om Landets Blomsterbede;
 Hvad Bølgen saae i fremmed Land,
 Det drømmer den dernede,
 Hvor paa den Vei saa dyb og bred,
-Agnete dog fandt Kjærlighed.
+<w>Agnete</w> dog fandt Kjærlighed.
 
 Hør, Bølgen nynner Dig sin Drøm:
-,,Ved Grønlands Kyst jeg vugged';
+,,Mod <w>Grønlands</w> Kyst jeg vugged';
 Kajakken gled paa striden Strøm,
 Hvor mangen Sælhund dukked'.
 Der lærte jeg, paa nøgne Bred,
 Hvor Hjerter slaae, boer Kjærlighed.''
 
 ,,Jeg over Verdens-Havet gik,
-<!-- Facsimilet viser „Blidstille''; ældre udgaver har „Blikstille''. -->Blidstille hvilte Søen,
-Hvor Trommen lød, som stolt Music,
+Blikstille hvilte Søen,
+Hvor Trommen lød, som stolt Musik,
 For dem paa Palme-Øen;
 Den Vilde høit i Dandsen sprang,
 Det var om Kjærlighed han sang.''
@@ -917,6 +943,7 @@ Indbyder til en Vandrings-Gang
 Bag Skovens grønne Grene.
 Høit Lærken slaaer paa Mark og Eng,
 Den bygger der sin Brudeseng.
+
 <pb n="26" facs="040.jpg"/>I Dammen hvide Blomster staae
 Imellem brede Blade,
 See Fiskene med Halen slaae
@@ -929,46 +956,46 @@ Den halve Eng den skygger,
 Men dobbelt Lys faaer Mark og By;
 Hvad er det der man bygger?
 Der staaer en Stang med Baand og Flag,
-Det er i Dag jo Valborg Dag!
+Det er i Dag jo <w>Valborg</w> Dag!
 
 Hver Ungersvend med Sundheds Kind,
 Sig paa sin Ganger svinger,
 I Dag han rider Sommer ind,
 Hør, hvor Musikken klinger!
-En gammel, simpel Melodie;
+En gammel, simpel Melodi;
 Smukt blander Sangen sig deri.
 
-— ,,Vor Skov og Mark sig fryder smukt.
-Hør dette, som vi bede!
-O Valborg, skjænk os Græs og Frugt,
-Vær for os Gud med Glæde!
+    — ,,Vor Skov og Mark sig fryder smukt.
+    Hør dette, som vi bede!
+    O Valborg, skjænk os Græs og Frugt,
+    Vær for os Gud med Glæde!
 
-Thi bære vi Dig Mai i By,
-Hør dette, som vi bede!
-Og love Dig med Psalmer nye,
-Vær for os Gud med Glæde!
+    Thi bære vi Dig Mai i By,
+    Hør dette, som vi bede!
+    Og love Dig med Psalmer nye,
+    Vær for os Gud med Glæde!
 
-Lad Humlen voxe høi og stor,
-Hør dette, som vi bede!
-Velsign Du Kornet, at det groer,
-Vær for os Gud med Glæde!
+    Lad Humlen voxe høi og stor,
+    Hør dette, som vi bede!
+    Velsign Du Kornet, at det groer,
+    Vær for os Gud med Glæde!
 
-<pb n="27" facs="041.jpg"/>Tag Danmark i din Varetægt,
-Hør dette, som vi bede!
-Beskjærm vor Konge og hans Slægt,
-Vær for os Gud med Glæde!
+<pb n="27" facs="041.jpg"/>    Tag <w>Danmark</w> i din Varetægt,
+    Hør dette, som vi bede!
+    Beskjærm vor Konge og hans Slægt,
+    Vær for os Gud med Glæde!
 
-Du kjender bedst vort sande Navn,
-Hør dette, som vi bede!
-Vi bede det i Jesu Navn,
-Vær for os Gud med Glæde!'' —
+    Du kjender bedst vort sande Gavn,
+    Hør dette, som vi bede!
+    Vi bede det i Jesu Navn,
+    Vær for os Gud med Glæde!'' —
 
 Dem svare høit de Piger smaae:
 ,,Velkommen Mai Du være!''
 Saa lysteligt skal Dandsen gaae,
-Men hvem skal Krandjen bære?
+Men hvem skal Krandsen bære?
 — See, rødmende hun blandt dem staaer.
-Sæt Krandjen om de løste Haar!
+Sæt Krandsen om de løste Haar!
 
 — Spil kun din simple Melodi,
 Du Gamle hist ved Muren,
@@ -980,11 +1007,11 @@ At Poesi er Kjærlighed!
 </body>
 </text>
 
-<text id="andersen2002122812">
+<text id="andersen2002122812" variant="andersen2006053001">
 <head>
   <title>Sommerflugt og — Hvile</title>
   <firstline>Gjærdet staaer med vilde Roser</firstline>
-  <source pages="27-33"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="27-33"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -993,7 +1020,7 @@ Gjærdet staaer med vilde Roser,
 Nedenfor er' Tørvemoser,
 Storken der paa røde Hoser
 Fisker i det lave Vand.
-Under disse gamle Pile,
+<pb n="28" facs="042.jpg"/>Under disse gamle Pile,
 Her paa Stenen vil jeg hvile,
 See omkring mig mange Mile,
 Medens Garnet de udspile
@@ -1004,14 +1031,14 @@ Hvor, omkrandset af Naturen,
 Fiskerhytten staaer med Muren,
 Overgroet af Bukketjørn!
 Inde toner Aftensangen,
-Mens, med Seilet løst om Stangen,
+Mens med Seilet løst om Stangen,
 Baaden lige sætter Gangen
 Ind mod Kysten, hvor i Tangen
 Lege halvt afklædte Børn.
 
-<pb n="28" facs="042.jpg"/>Lille Baad, det er min Villie,
-At med Dig paa Søens Lillie,
-Over Skummets hvide Lillie,
+Lille Baad, det er min Villie,
+At med Dig paa Søens Tillie,
+Over Skummets hvide Lilie,
 Svæver jeg til Skibet der;
 Stolt det staaer med sine Master,
 Medens Solen, som en Aster,
@@ -1025,21 +1052,21 @@ Bølge, Luft og Hjerte synger
 Høit din Priis, Du stolte Hav!
 Du er skjøn, naar Bølgen tier,
 Øen ved dit Hjerte dier,
-Til Begeistring Du indvier
+<pb n="29" facs="043.jpg"/>Til Begeistring Du indvier
 Os ved Stormens Melodier,
 Skjøndt hver Bølge er en Grav!
 
 Lystig bort, Du raske Skipper!
 Mellem Brændinger og Klipper,
 Til, hvor Nordens Bjerg-Pynt slipper
-Ved den iisomkrandste Pol.
+Ved den iisomkrandste Pol!
 Snart igjen vi vexle dette,
 Vi det tunge Anker lette,
-<pb n="29" facs="043.jpg"/>Havet ligger, som en Slette,
+Havet ligger som en Slette,
 Palme-Øer Fladen spætte,
 I den hede Middags-Sol.
 
-Vildt de grønne Bølger kaage;
+Vildt de grønne Bølger koge;
 Høit paa Seilet slaaer en Maage,
 Og i Maan'skin, som en Taage,
 Dødningskibet gaaer forbi.
@@ -1047,11 +1074,11 @@ Men i Stavnen paa sit Anker,
 Sidder Skipperen i Tanker;
 Fra de tangomvundne Planker,
 I de hvide Skjær og Banker,
-Toner Dybets Melodie.
+Toner Dybets Melodi.
 
 Glad vi følge Hjemmets Svale,
 Flyve over Bølge-Dale
-Til de danske Bøgesale,
+Til de danske Bøge-Sale,
 Tiden svandt, men som et Blund.
 Alt opløser sig i Minder,
 Verdens-Havet selv hensvinder.
@@ -1065,7 +1092,7 @@ Rige bindes fast til Rige,
 Ved en bladfuld Bøgegreen.
 Høit paa Luftens friske Strømme,
 Skyer hen mod Maanen svømme,
-Og de to, med Blikke ømme,
+Og de To, med Blikke ømme,
 Sidde taus i søde Drømme
 Tæt ved Bækken paa en Steen! —
 
@@ -1089,9 +1116,9 @@ Og den stakkels Flue synger,
 Der paa Spindelvævet gynger;
 Sangen snart vist ende vil.
 
-<pb n="31" facs="045.jpg"/>Gubben her jeg hører heller,
-End hvad Cooper selv fortæller.
-Raske, lystige Noveller
+Gubben her jeg hører heller,
+End hvad <w>Cooper</w> selv fortæller;
+<pb n="31" facs="045.jpg"/>Raske, lystige Noveller
 Kan han fra den vilde Sø.
 Nu i Masten, nu i Rummet,
 Alt jeg med ham har fornummet;
@@ -1101,7 +1128,7 @@ Ude, langt fra Land og Ø.
 
 Djærvt fra Søens raske Gutter
 Nok saa lystigt Videt sprutter;
-Timer svinde som Minutter,
+Timer svinde som Minuter,
 Ved at høre paa ham her. —
 — Det er sildigt, skal jeg mene!
 Thi god Nat! jeg vandrer ene.
@@ -1109,13 +1136,13 @@ Bag de tætte Hasselgrene,
 I den tause Aftenscene,
 Mødes jeg med Vennen der!
 
-Ludvig, lad os med hverandre
+<w>Ludvig</w>, lad os med hverandre
 Arm i Arm ved Stranden vandre,
 See hvor Skyerne forandre
 Deres Form i Nattens Luft.
 Armen jeg om Vennen slynger,
 Hjertet sig til Hjertet klynger,
-<pb n="32" facs="046.jpg"/>Venskab, Dig min Sjæl besynger,
+Venskab, Dig min Sjæl besynger,
 Hver en Sorg, som Hjertet tynger,
 Svinder da i Blomster-Duft.
 
@@ -1123,17 +1150,17 @@ Du mit Hjertes Dyb vil fatte;
 Dine Aandens rige Skatte,
 Og det Uskylds-Præg, Gud satte
 I dit Blik, mit Hjerte vandt.
-Broder, lad vort Løsen være:
-,,Venskab, Viden, Kunst og Ære'',
+<pb n="32" facs="046.jpg"/>Broder, lad vort Løsen være:
+,,Venskab, Viden, Kunst og Ære,''
 Hjertets friske Træ det bære
-Vil som Blomst og Frugt, du Kjære!
+Vil som Blomst og Frugt, du Kjære
 Gud jeg takker, Dig jeg fandt!
 
-Tanken flagrer i Naturen,
+Tanken flagrer i Naturen
 Flyver over Bølge-Furen,
 Til hvor Linden, smukt ved Muren,
 Voxer i den store Stad;
-Der jeg Eduard besøger;
+Der jeg <w>Eduard</w> besøger;
 Livsglad, mellem sine Bøger,
 Sidder han og lystigt smøger;
 Snillet efter Kundskab søger;
@@ -1154,16 +1181,16 @@ Gjennembæve mig med Lyst.
 Havet staaer saa blankt og stille,
 Himlen speiler sig deri,
 Som de Hjerter kysse ville,
-Smelte det i Melodie.
+Smelte det i Melodi.
 
 <pb n="33" facs="047.jpg"/>Hvorfor tør jeg ei udsige
-Over en Tanke i mit Bryst?
-Straffer sig ei Barnets Rige
-Selv ud over Himmelens Lyst?
+Hver en Tanke i mit Bryst?
+Strækker sig ei Barnets Rige
+Selv ud over Himlens Kyst?
 
 Hen ad Livets Strøm vi seile,
 Sorg er Baglast i vor Baad,
-Medens Smiil af Engle spille
+Medens Smiil af Engle speile
 Sig i hver Uskyldigs Graad.
 
 Ved hvert Hjerte vil jeg blunde,
@@ -1173,8 +1200,8 @@ Om hvor meget godt der er.
 
 Jorden staaer som Brudesale,
 Hver en Luftning aander Fred,
-Hjerret maa sig høit udtale,
-Svulme, svæve i Kjærlighed!
+Hjertet maa sig høit udtale,
+Svulme, døe i Kjærlighed!
 </poetry>
 </body>
 </text>
@@ -1183,48 +1210,48 @@ Svulme, svæve i Kjærlighed!
 <head>
   <title>August</title>
   <firstline>Heden trykker; Østens Varme blunder lidt hos os i Dag!</firstline>
-  <source pages="33-36"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="33-37"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Heden trykker; Østens Varme blunder lidt hos os i Dag!
 Som en ægte persisk Fyrste, vil jeg strække mig i Mag.
-Grøften er mit Hovedgjærde, smukt den staaer med Kaprifol',
+Grøften er mit Hovedgjærde, smukt den staaer med Caprifol',
 Egetræets grønne Grene skjærme mod den stærke Sol.
 Flagrende, men luftig lette Skygardiner hænge ned;
-Teppet, hvorpaa jeg har lagt mig, er et broget Blomsterbed.
+Tæppet, hvorpaa jeg har lagt mig, er et broget Blomsterbed.
 <pb n="34" facs="048.jpg"/>Kløver, Rølleker, Papaver spille i den grønne Grund,
 Og med modne Hindbær hænger Grenen lige ved min Mund.
 Nyde, drømme, søde Lykke! see, ved Blomstens Hjerte tyst,
-Ligger Bien sødt beruset, Blomst og Bie er Bryst ved Bryst.
+Ligger Bien sødt beruset, Blomst og Bi er Bryst ved Bryst.
 Sommerfuglen lystigt flagrer, kysser hvert et broget Blad,
-Synger ei, men hvidsker stille Kjærligheds — den veed nok, hvad! —
+Synger ei, men hvisker stille Kjærligheds — den veed nok, hvad! —
 Ha! en kjølig Luftning zittrer gjennem Skovens grønne Tag,
 Høit paa Himlen staaer et Bjergland, Uveirsskyer Lag ved Lag;
 Nu, som Kjæmpeseil de svulme, nu er det en Klippehal,
-Hør det stærke Echo ruller gjennem Bjergets dybe Dal.
+Hør det stærke Eccho ruller gjennem Bjergets dybe Dal.
 Hver en Fugl sig bange skjuler, og et Gys i Skoven gaaer,
 Mens i store Kredse Svalen Jorden med sin Vinge slaaer.
 Skyen brister, Regnen strømmer, den betage vil mit Syn!
 Himlen viser Flamme-Tanker, Videt gnistrer Lyn paa Lyn.
 
-— I det lille lave Skovhuus staaer jeg, til det er forbi,
-Men da Ruderne er knækked', ei for Regn jeg bliver fri;
+— I det lille, lave Skovhuus staaer jeg, til det er forbi,
+Men da Ruderne er' knækked', ei for Regn jeg bliver fri;
 Konen sidder paa en Træstol, dier Barnet, søde Lyst!
 See, de butted' runde Fingre lægger det paa hendes Bryst!
-Stormen rusker stærkt i Taget, flyver nu til Markens Neeg,
-Favner dem og knækker Axet i sin Elskovs vilde Leeg.
+Stormen rusker stærkt i Taget, flyver nu til Markens Neg,
+Favner dem og knækker Axet i sin Elskovs vilde Leg.
 Tys, nu sagtnes det derude, Himlen bliver atter blaa,
 Hele Skoven, alle Blomster dobbelt duftende jo staae,
 Og paa Horizonten Solen synker ned saa luerød,
 Den sit vilde Flamme-Hjerte lægger nu i Bølgens Skjød.
 Vindens kjøle, milde Luftning tørrer atter Blomstens Kind,
 Høstfolk gaae nu hjem fra Marken, synge høit med muntert Sind.
-Pigerne skal over Stænten, tør man ikke see derpaa? -
+Pigerne skal over Stænten, tør man ikke see derpaa? —
 Skjørtet hænger fast ved Gjærdet, saa de Andre hjelpe maae.
 See, hvor alle Blomster nikke! hvad de tænke, veed jeg klart,
-Kunde man forstaae Mimiken, hørte man vist noget rart.
+Kunde man forstaae Mimiken, hørte man vist noget Rart.
 
 ----
 
@@ -1273,11 +1300,11 @@ Trykker sig saa salig op til Bryst og Arm,
 Aldrig dog den svulme kan som deres Barm.
 Aldrig nogen Morgen den i Solens Skjær
 Rødmet har saa deiligt frisk, som Kinden her!
-Ingen Tid den viiste Himlen os saa klar,
+Ingen Tid den viste Himlen os saa klar,
 Som den Uskylds-Himmel, den i disse har.
-Nu med Vandet, Pigen paa den anden slaaer,
+Nu med Vandet, Pigen paa den Anden slaaer,
 Om de runde Skuldre falder deres Haar;
-Maaneskinnet viser det saa tykt og stort —
+Maaneskinnet viser det saa tyst og stort —
 — Men der gik jo Maanen! — det var grusomt gjort! —
 
 ----
@@ -1294,576 +1321,11 @@ Jo, jo!
 
 <nonum><center><sc>Jægeren.</sc></center></nonum>
 Blomsten dufter, for at brydes,
-Frugten modnes, for at nydes,
+<!-- Trykt: Frugen. -->Frugen modnes, for at nydes,
 Ender Livet, var det da
 Dog et jublende: ,,Trara!''
-<pb n="37" facs="051.jpg"/>Echo svarer, hør! ,,ja, ja!
+<pb n="37" facs="051.jpg"/>Eccho svarer, hør! ,,ja, ja!
 Lev og nyd, trara, trara!"
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122814">
-<head>
-  <title>En Reisende</title>
-  <firstline>I den lille Kjøbstad er en Gade</firstline>
-  <source pages="40"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-I den lille Kjøbstad er en Gade
-Hvor ei Tiden har forandret stort;
-See, det gamle Vertshuus sin Facade
-Vender ud ind mod Kirkegaardens Port.
-Her er jo et Herberg paa hver Side.
-Der til Venstre var det, Hornet flang,
-Men til Høire falder Psalme-Sang.
-Gaden har et Herberg paa hver Side,
-Hvor mon bedst man hviler gab jeg vide.
-Jeg maa ind til Venstre denne Gang.
-
-Biblens Byer seer jeg, Upsals Spire,
-Londons Tunnel! hvad har jeg ei seet!
-Verdens Steder gled forbi mit Øie,
-Øiet dog har mere grædt end leet.
-O jeg har en Længsel efter Hvile,
-Og jeg har dog intet Dagsværk gjort.
-Sove maa jeg, styrkes, handle stort,
-Over Solen Trillioner Mile, —
-Jeg er træt, imorgen maa jeg ile,
-Død, luk op, dit store Herbergs Port!
-</poetry>
-</body>
-</text>
-
-<!-- Trykket har »hvad — ?« med mellemrum før spørgsmålstegnet (jf. facs 056.jpg). -->
-<text id="andersen2002122815" ignore-tests="space-before-question">
-<head>
-  <title>Et Digt om Romerne</title>
-  <firstline>En Kurvemager havde gjort</firstline>
-  <source pages="40-42"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-En Kurvemager havde gjort
-En Kurv. Nu det var ikke stort,
-<pb n="41" facs="055.jpg"/>Men den var smuk og Manden værdig.
-„Nu, Gud see Lov, at den er færdig!''
-Udraabte han, da Konen kom;
-Men Konen brød sig ei derom.
-— „Siig: Gud see Lov, den er istand!''
-— „Det gjør jeg ikke, lille Mand!
-Du har jo sagt det, det er nok!'' —
-— „Siig: Gud see Lov!'' — Han tog sin Stok.
-Hun sagde: „nei, jeg ikke vil!''
-Saa fik hun Prygl, og han slog til.
-Høit skreg hun; Nabokonen kom
-Og spurte ud: hvorfor? hvorom?
-Og strax, saasnart hun hørte det,
-Saa gav hun ganske Konen ret,
-Gik hjem og hun var meget vred;
-Knap fik hun Tid at sidde ned,
-En Mand fortalte hun det Hele.
-„Din Mening kan jeg ikke dele,''
-Begyndte han: „det var ei Ret,
-At Konen ikke sagde det!'' —
-— „Jo det var Ret! hun skulde ei,
-Jeg havde heller ikke, jeg!'' —
-— „Du?'' sparede Manden, „ei Du turde! —
-For jeg slog ogsaa! — ja jeg gjorde!''
-— „Det gav jeg see, min lille Mand!'' —
-— „Det gjør jeg ei!'' — saa slog han til.
-Hun skreg — det var det samme Spil.
-Strax som den næste Nabomøer,
-Hun hørte Alt, og høit hun svor,
-At Romerne de havde Ret.
-En Mand hun strax fortalte det,
-<pb n="42" facs="056.jpg"/>Og Enden her, jo det gik smukt,
-<!-- Facsimilet viser „fit fit''; bogstaverne kan være ſit (sit) eller en Fraktur-gengivelse af fik. Ordlyden er bevaret ufortolket. -->Madamen med fit fit Product;
-Fra Huus til Huus det stadigt gik,
-Og Prygl de Allesammen fik,
-Thi ingen Kone fandt Behøv,
-At sige Mandens: „Gud see Lov!''
-Fra Gade det til Gade som,
-Til sidst saa var det Byen om,
-Ja Landet med! og eens det gik,
-De sagde „Nei,'' og Prygl de fik.
-Om det er Sandhed eller hvad — ?
-Du spørge kan din Kone ad.
-
-<nonum><center><sc>Moral.</sc></center></nonum>
-Brug Riis og ikke Stok, min Ven!
-Thi hun forløses kun ved den.
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122816">
-<head>
-  <title>Klinteforset paa Møen</title>
-  <subtitle>(1829.)</subtitle>
-  <firstline>Det er en lys, en deilig Sommernat</firstline>
-  <source pages="43-48"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Det er en lys, en deilig Sommernat;
-En Jæger vandrer mellem Klintens Krat,
-Han er saa bleg, af! Sorgen tungt ham nager.
-<pb n="44" facs="058.jpg"/>Med Jæger-Taske og med ladt Gevær
-Han eensom vandrer Klippe-Skrænten nær,
-Mens Hunden rundt i store Kredse jager.
-— Just denne Nat, for otte Somre siden,
-Hans Moder døde, længe alt for Tiden,
-Og nys hans Brud man jordede bag Kirken,
-Hvor Storken bygger Rede høit i Birken.
-En mægtig Vemod gaaer i Sjælen frem,
-Han tænker paa de Kjære, paa sit Hjem,
-Den lille Have ved det gamle Huus,
-Alt, Huset selv, det faldet er i Gruus. —
-En Stund han staaer der tankefuld nedbøiet,
-Da hever fromt, fortrøstningsfuldt han Øiet;
-Guds store Himmel skinner reen og blaa,
-Saa udstrakt for han aldrig Havet saae.
-Mens fjernt han seer i Maanelyset blaane
-Den hvide Klint paa Stevns og paa Arcone,
-Hans Tanke gaaer i Verdens-Rummet ud,
-Og troende han føler paa sin Gud;
-Han græder meer ei for de tabte Kjære,
-Han skal med dem jo snart gienjamlet være.
-En salig Fred opfylder alt hans Bryst;
-Hans Øie følger langs den høie Kyst;
-Som Tempelvægge staaer den hvide Klint med Skoven,
-Og Himlen danner Kupplen for oven.
-
-Dybt nede leger Bølgen med Klintens brune Tang,
-Det lyder sært i Natten, som dæmpet Orgelsang.
-Fra Stevns og fra Arcona en Straale lyser smukt,
-Og spiller som en Stjerne hen over Hav og Bugt.
-Som Jægeren det skuer, sært banker da hans Bryst,
-Thi Lyset hurtigt nærmer sig Møens hvide Kyst.
-<pb n="45" facs="059.jpg"/>Stevns Klintekonge kommer med Spil og Havfru-Sang,
-Hans Kjortel er en Taage, hans Haar og Skjæg er Tang,
-Et Dødningbeen hans Scepter, Sølv-Kronen skinner blaa,
-Og rundt om Armen svømme Delphiner store, smaa,
-Sit Scepter høit han hæver, og ved de stærke Slag
-Sig Klinten for ham aabner, men uden Larm og Brag.
-
-Snart kommer og Arconas Drot
-Til Møens hvide Sommerslot.
-Hans Krone flammer som Guldet rødt,
-Men Kinden er bleg og Øiet dødt;
-En Skibsmast er hans Spiir og Stang,
-Og Kappen er vævet af Skum og Tang,
-Den flagrer saa sært i Nattens Vind,
-I det han stiger i Fjeldet ind.
-
-En Stund er Alt saa stille, kun Bølgen ruller fort,
-Da stiger ud af Fjeldet en Taage tyk og sort,
-Og begge Konger ile fra Møens Klint i Harm,
-Den tykke Taage skjuler den lette Bølgefarm;
-Men Havet vildt sig hæver, det er saa sært at see
-De høie, sorte Bølger med Skummets hvide Snee;
-De valte sig mod Kysten og løfte Steen og Tang,
-Men høit fra Dronningstolen man hører sælsom Sang;
-Der sidder Klintens Dronning, den høie, blege Mø,
-Og skuer stolt og rolig ud paa den sorte Sø!
-„Et jordisk Bryst jeg elsker, men ingen Klinte-Drot.
-Dig, Jæger, jeg udkaarer, boe hos mig i mit Slot!
-Dybt under Dig sig hvælver en Verden skjøn og smuk,
-Der skal hos mig Du glemme Jordlivets bittre Suk.
-Lad Beilerne kun fnyse, og rase vildt paa Sø,
-Du er min Brudgom, Jæger, Dig kaarer Klintens Mø!''
-<pb n="46" facs="060.jpg"/>Saa toner det i Natten, og Stormen stiger meer,
-Gjennem Krat og Grene den hvide Mø han seer;
-Et Fader vor han læser, et Kors han for sig slaaer,
-Og roligt med sin Bøsse han hjem til Hytten gaaer.
-Han tænker paa sin Moder og paa sin tabte Brud,
-Saa inderligt han beder: „send Du mig Døden, Gud!''
-Hver Søndag klinger festligt hen over Bondens Vang,
-Fra Landsby-Kirken, deiligt den stærke Orgelsang,
-Og Menigheden synger og alle Lærker slaae!
-De sorte Kors paa Graven i Sommersolen staa;
-Og under Kirkens Bue han atter beder Gud:
-„O lad mig snart gienjamles med Moder og med Brud!''
-— De søndagsklædte Bønder med Hustruer og Smaa
-Med Psalmebog i Haanden, fra Kirken hjemad gaae;
-Sødt dufter Mark og Enge, og Skoven staaer saa grøn,
-Men ved de Kjæres Grave han læser først en Bøn.
-I Hyldetræet synger en lille Fugl saa smukt:
-„Snart skal, som jeg, Du svinge Dig bort fra Jordens Bugt!
-Før Vinterstormen kommer, din Vinge voxer ud,
-Og Du skal atter favne din Moder og din Brud!''
-
-Han hører Fuglen gjerne, thi Sangen han forstaaer,
-Men naar ved Midnat ene han gjennem Skoven gaaer,
-Da seer han mellem Krattet den hvide Klintens Mø,
-Hun sidder høit paa Skrænten, tæt ved den salte Sø.
-Snart vinker hun saa venlig, snart truer hun i Harm,
-Men Natte-Duggen falder som Graad paa hendes Barn.
-
-    Endt er den gyldne Sommer,
-    Alt Vinterstormen kommer
-    Og Svalen drager bort, —
-    O, sikkert ikkun kort.
-<pb n="47" facs="061.jpg"/>Den arme Jæger dæmpe maa sin Længsel,
-Snart aabner Englen ham vist Livets Fængsel.
-Tidt tænker han paa Fuglens Trøstesang.
-Nu Sneen ligger alt paa Mark og Vang,
-De hvide Bier sværme vildt derude
-Og Blomster staa paa Vinduets frosne Rude.
-— Mørk Natten er, en stormende Orcan;
-Det knager vildt i Skovens Birk og Gran,
-Men under Hylden, mellem Stormens Brag,
-Man tydelig fornemmer Øre-Slag.
-Skovtyven bruger sig i slig en Nat;
-Der kommer Ingen for at faae ham fat,
-„Du flinke Jæger skynd Dig! — ud Du maa!'' —
-Med sit Gevær og Jæger-Tasken paa
-Han styrter sig afsted, han Lyden følger.
-Alt er han Skrænten nær — han hører Havets Bølger;
-Men hver en Sti og Plet han kjender nøie,
-Skjøndt Alt er Nat og Mørke for hans Øie.
-— Alt ryster Stormen stærkere sin Vinge,
-Ret foran sig han hører Døren klinge.
-Et Skridt — — — og med et Skrig,
-I Dybet ligger han et blodigt Liig.
-
-„Jeg fanged' Dig min Brudgom!'' saa synger Klintens Mø;
-„Ak, var Du villigt kommen, da skulde Du ei dø.
-Dit Liig jeg kun kan trykke op til mit hvide Bryst,
-Din stolte Sjæl har svinget sig høit til Himlens Kyst!''
-
-Ved Kirken i de Dødes stille Have
-Høit bølger Græsset paa de glemte Grave,
-Men høit paa Klinten staaer
-Det hvide Kors alt mange, mange Aar;
-<pb n="48" facs="062.jpg"/>Lidt synger Lærken der i Aftenrøden,
-Hvor Jægeren fandt Døden;
-Og Bølgen leger venligt med Klintens brune Tang,
-Det klinger smukt i Natten, som dæmpet Orgelsang.
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122817">
-<head>
-  <title>Slaaentjornen</title>
-  <subtitle>(1851.)</subtitle>
-  <firstline>Vor Junker kom i Skoven, der Grethe han saae</firstline>
-  <source pages="48"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Vor Junker kom i Skoven, der Grethe han saae,
-Hun gik og samled Jordbær, hun traf dem paa Straa,
-De modneste de bedste, hvert af dem frisk og sødt.
-„Ei Grethelil,'' saa talte han: „det er jo heldigt mødt.
-Jeg vil hjælpe med at plukke!''
-
-Det rødeste det bedste, jeg fandt denne Stund,
-Det sødeste meest friske, det groer paa din Mund,
-Du veed ei selv din Rigdom, men Grethe jeg veed den,
-Og derfor vil jeg hjælpe Dig, jeg er en ærlig Ven.
-Jeg vil hjælpe med at plukke!''
-
-I Skoven stod en Slaaentjorn, den hørte derpaa,
-Før Junkeren det vidste i Tjornen han laae,
-Og Grethe løb, hun smilte, og sagde mange Tak!
-Den Slaaentjorn havde Torne og alle Torne stak.
-Jeg vil hjælpe med at plukke!
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122818">
-<head>
-  <title>Kjærlighed</title>
-  <subtitle>(1830.)</subtitle>
-  <firstline>See Solen blusser saa elskovsrød!</firstline>
-  <source pages="49-50"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<epigraph>Kjærlighed er stærk som Døden, —
-— Skjøn som Morgenrøden.
-<w>Dehlenschläger.</w>
-</epigraph>
-<poetry>
-See Solen blusser saa elskovsrød!
-Den lægger sit Hoved i Bølgens Skjød.
-Dog, hvem kan skildre det ret med Ord!
-Tilbedende tier den hele Jord,
-Kun Blomsterne nikke i Vinden,
-De kysse hinanden paa Kinden.
-
-<pb n="50" facs="064.jpg"/>I Bugten hist, hvor Sivene groe,
-Der gynge i Baaden de Elskende to;
-I Havet, i Øiet og høit i det Blaa,
-Alle tre Steder jo Himle staae,
-Men allerherligst blandt disse,
-Er Øiets Himmel tilvisse.
-
-Den Himmel eier det reneste Blaa,
-Og Tankerne der, som Stjerner staae;
-Der skuer man klart i Aandernes Land,
-Man føler sig Barn og dog en Mand;
-Hver Tanke mod Himlen sig taber,
-Og Hjerter troer paa sin Skaber.
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122819">
-<head>
-  <title>Den fremmede Fugl</title>
-  <subtitle>(1830.)</subtitle>
-  <firstline>Seer Du Huset med de røde Bjelker i den hvide Muur?</firstline>
-  <source pages="50-53"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<epigraph lang="de">Soll ich dir die Gegend zeigen,
-Mußt Du erst das Dach besteigen.
-<w>Goethe.</w>
-</epigraph>
-<poetry>
-Seer Du Huset med de røde Bjelker i den hvide Muur?
-Rundt om kneise stolte Bøge i den store, frie Natur,
-Seer Du hist, bag Bromberhækken, Drengen med det aabne Blik?
-Ene tumler han sig, lystig efter muntre Drenges Skik;
-Men nu standser han og lytter, thi høit oppe paa en Green
-Sidder der en Fugl og synger, o en lille, deilig en!
-Ret som Guld og skjønne Perler skinner Hoved jo og Krop,
-Fuglen selv er ikke større end en fyldig Rosenknop.
-Drengen og den lille Sanger blive snart fortrolig, her,
-Og de skiftes til at synge i det røde Aftenfjer.
-
-<pb n="51" facs="065.jpg"/>Men i Drengens Hoved spøger mange rare Eventyr,
-Dem han alle vil fortælle for det lille, smukke Dyr;
-Men see, Fuglen kan dem alle, selv han saae det paa sin Flugt,
-Ingen kan som han fortælle, nei, det er dog alt for smukt!
-Men det er ei nok med dette, den kan ogsaa hexe lidt;
-<!-- Facsimilets Fraktur-glyf for „x'' i „hexe'' ligner „r''; læsningen er kontrolleret mod 1833S. -->Tusind Mile kan den flyve, mens den siger „qvirevit!''
-See den flyver, og den kommer, Drengen er saa sjæleglad,
-Fuglen bringer sjeldne Frøkorn, svøbte i et Rosenblad.
-I hvert Frø er' skjulte Kræfter, knap er et i Jorden lagt,
-Før et Trylleslot der voxer i sin hele, stolte Pragt.
-Taget er af Morgenrøde, Søilerne af Bjergets Snee,
-Og igjennem Slots-Portalet kan man ind i Himlen see!
-Men et andet Frøkorn svulmer til en deilig Sommersky,
-Og med Dreng og Fugl den svæver over Skov og Mark og By,
-Seiler ind i Aftensolen, o den er saa rød og stor!
-Stiger derpaa ind i Himlen, hvor den gode Gud jo boer;
-Seer de mange, mange Stjerner, der som hvide Blomster staae,
-Jesusbarn og Guds Engle med de store Vinger paa.
-Aften daler atter med dem, bringer dem til Skovens Krat,
-Hvor de smukke Alfer lege i den lyse Sommer-Nat,
-Og hvor Aanden af hvert Blomster, der henvisner Aar for Aar,
-Atter nu i Midnats-Timen duftende for Øiet staaer.
-Fra et Frøkorn stiger hurtigt frem en Palme høi og stor,
-Drengen der med Fuglen sidder, Træet meer og mere groer;
-Høit det voxer over Skoven, over Skyen mod sin Gud,
-Breder stolt sin grønne Krone over hele Jorden ud.
-Fjerne Lande, fjerne Have seer han dybt dernede staa,
-Dog imellem Jord og Himmel underlig han længes maa.
-Over Skyen, høit deroppe, Hjertet vil mod Jorden ned,
-Og fra Jorden vil det atter søge høit — hvad det ei veed.
-Saadan svinde Aar og Dage, Barnets søde Sorg og Lyst,
-Øiet bliver da til Flamme, thi det brænder i hans Bryst.
-<pb n="52" facs="066.jpg"/>Fuglen flyver, Fuglen kommer, og den flyver bort igjen;
-See, da sidder han ved Stranden, stirrer over Fladen hen;
-Øiet seer kun Hav og Himmel; Alt er det umaalte Blaa;
-Ingen Ø og ingen Skyer for det trætte Øie staae.
-Men see hist, en sneehvid Svane nærmer sig mod Kysten her,
-Og sin kjære Fugl han kjender i den stolte Svane der.
-Ja, en Blomsterbaad den trækker, bundet ved sit Vinge-Par!
-Og en underdeilig Pige den jo med i Baaden har.
-Fra det barnlig' kloge Øie strømmer Freden i hans Bryst.
-Kjærlighed —! O Hjertet svulmer — Du er meer end jordisk Lyst!
-Tanken styrker, Tanken knuser, Jord og Himmel er saa nær!
-Alle gode Aander juble i det klare Morgenskjær.
-Skoven mere grøn sig hvælver, Alt er Duft og Alt er Sang,
-Og der kysses og der drømmes, og der kysses nok engang!
-Uger svinde som Minutter, Aaret er en Sommer-Nat,
-Hvor kun Glædens Alfer lege i det friske, grønne Krat.
-Hvad kan Svanen bringe mere end en trofast Hjertenskjær?
-Blomsterbaaden gynger atter, hvad mon vel den bringer her?
-Det er meget meer end Perler, meget meer end Sølv og Guld;
-Søde Englebørn den bringer, hele Baaden er jo fuld!
-Moderen dem ømt omfavner, Faderen er Barn med dem,
-Og de begge to er' bange, at de flyve fra dem hjem,
-Flyve op til Himmerige, til de andre Børn hos Gud,
-Thi et Nu — og Engle-Vingen voxe kan fra Skuldren ud!
-Fuglen kaster Svanehammen, er den lille Fugl igjen,
-Og den flagrer og den synger smukt i Barnehimmelen.
-Trylleslottet stiger atter af det lille Blomster-Frø,
-Og til Solens Land de seile henad Himlens store Sø;
-Palmen voxer, og i Kronen gynger Børneflokken glad,
-Og med Alferne de skabe Baade af et Rosenblad.
-Manden seer sin Barnehimmel og sin første Kjærlighed,
-Som to klare Stjerner funkle de i Mandens Blomsterbed;
-<pb n="53" facs="067.jpg"/>Men i Svanehammen stiger han i det umaalte Blaa,
-Og som Sandet dybt i Havet seer han Verd'ner for sig staae.
-Alt er kun een Guddoms Tanke, Alt er kun een Kjærlighed!
-Aanden svulmer, Hjertet synker til sin Barnehimmel ned. —
-Men saa sært sig Verden tumler, det er en ret broget Drøm!
-Aarene, som Draaber, svinde i den store, stride Strøm.
-Gjennem samme Tidens Prisme hver betragter Livet her,
-Men vi see det ikke altid gjennem samme Farveskjær. —
-
-Taus og ene sidder Manden ved den kolde Marmorsteen,
-Børn og Hustrue ere døde, Fuglen synger ei paa Green.
-Øiet seer hen over Havet, hvor den røde Sol gaaer ned;
-„Mon dog aldrig Svane kommer? Faaer dog Hjertet aldrig Fred?''
-Og saa inderlig han længes, træt er Hjertet af at slaae,
-Men der dypper ingen Svane op fra Havets dunkle Blaa.
-— Dog, hvad er det hist som svæver i det milde Aftenskjær?
-See, paa Svanens hvide Vinger kommer Dødens Engel her;
-Hvad han synger, synes Manden han har hørt som Barn engang,
-Og en mægtig Hjemvee føler Hjertet ved hiin Barndoms-Sang.
-Fuglen kan ei bringe mere fra det underfulde Land,
-Derfor er det, Englen kommer til den trætte Vandringsmand;
-Begge stige de i Baaden, glide fra den snævre Bugt,
-Og i Aftnens sidste Straale seer den, som en Stjerne smukt.
-Men naar Baaden reent er svunden, er han i det bedre Hjem,
-<!-- Frakturens „vorne'' er læst som „voxne'' (jf. 1833S); x-glyfet ligner r. -->Og de store, hvide Vinger voxne er' fra Skuldren frem.
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122820">
-<head>
-  <title>Moderen med Barnet</title>
-  <firstline>Hist, hvor Veien slaaer en Bugt</firstline>
-  <source pages="55-56"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Hist, hvor Veien slaaer en Bugt,
-Ligger der et Huus saa smukt.
-Væggene lidt skjæve staae,
-Ruderne er ganske smaa,
-Døren synker halvt i Knæ,
-Hunden gjør, det lille Kræ,
-Under Taget Svaler qvid're,
-Solen synker — og saa vid're.
-
-I den røde Aftensol
-Sidder Moder i sin Stol;
-Kinden luer dobbelt rød,
-Barnet har hun paa sit Skjød.
-Drengen er saa frisk og sund,
-Æblekinden rød og rund!
-See, hvor hun i Spøg ham banker
-Paa de søde Pusselanker.
-
-<pb n="56" facs="070.jpg"/>Katten staaer og krummer Ryg,
-Men forstyrres af en Myg;
-Barsk han den med Poten slaaer,
-Og igjen som Hofmand staaer.
-Moder klapper Barnets Kind;
-See hvor sødt det sover ind,
-Drømmer om de Engle smukke
-I sin lille pene Vugge.
-</poetry>
-</body>
-</text>
-
-<text id="andersen2002122821">
-<head>
-  <title>Møsters Skjermbræt</title>
-  <firstline>Naar Kulden barsk sig nærmed'</firstline>
-  <source pages="56-58"><i>Samlede Skrifter</i>, bind XV (1854).</source>
-  <quality>korrektur1,kilde,side</quality>
-</head>
-<body>
-<poetry>
-Naar Kulden barsk sig nærmed',
-Naar Vintrens hvide Bier sværmed',
-Var der saa hjemligt og saa lunt i Møsters Stue.
-
-Paa Kliisetaffelovnen saae man malet smukt,
-Hvorledes Jonas blev af Hvalen slugt.
-Idyllisk knistred' Ildens røde Lue.
-For Dørene hang Lapper og et paa Gulvet laae,
-Og grønne Tafts-Gardiner for Vinduet man saae.
-Paa Væggen var der i forgyldte Ramme,
-Med Tulipan i Haanden en Madame;
-(Saavidt jeg troer,
-Var det min Moders Bedstemøer.)
-Desuden saae man al vor Slægt i Silhouetter.
-Men hvad der meest behaged' mig og lille Fætter,
-Det var et Skjermbræt, nydeligt at see,
-Thi Billeder var klistret smukt derpaa,
-Og jeg og Fætter, vi var' dengang smaa,
-Og sad paa Skammelen i Møsters Stue.
-<pb n="57" facs="071.jpg"/>Vi see hvorledes bort fra Paradiset
-Adam og Eva løb af Frygt for Riset,
-Dengang de havde gjort den gode Gud imod.
-Kain flygtede med Mærket paa sin Pande.
-Syndflodens Vande
-Gik over Skov og Bjerg. I Arken Noa bad,
-Og Duen kom med Haabets Olieblad.
-Ved Ørknens Kilde Hagar sad,
-Og Drengen hvilte bleg i hendes Skjød;
-Det falske Sodom' sank i Flamme-Glød.
-Vi hørte Josephs Klager,
-Saa Pharao med samt Ægyptens Plager.
-Her tog' de Barnet Moses op af Vandet,
-Der førte han, som Mand, sit Folk til Canaans-Landet.
-Med Spil og Sang drog Jephtas Datter ud.
-Vildt hærged' Samson, her stod Ruth som Brud.
-Nu see vi Drotter,
-Den bange Saul, hos Seeren hist i Grotten.
-Kong David sad med Harpen i sin Haand;
-Hist førtes Folket bort i Lænker og i Baand.
-Imellem Fædre-Hjems Ruiner
-Nomade-Skaren gif med Sorgens Miner,
-Da lyste Stjernen for det taarefyldte Øie,
-Og Engle sang: „Jehova i det Høie.''
-De hellige Konger tre ved Krybben stod,
-Hvor Oxen kyssed' Jesu-Barnets Fod.
-
-— Saa tidt og gjerne
-Vi see derpaa, og i vor lille Hjerne
-<pb n="58" facs="072.jpg"/>Fremstod en Verden underfuld og smuk.
-Men ak, en Morgen blev der Graad og Suk;
-Ved Døren holdt en Reisevogn — klart skinned' Solen;
-Den lille Fætter skulde langveis bort til Skolen.
-— Jeg saae ham ei i hele otte Aar,
-Men nu igaar
-Fortæller Møster: „lille Fætter kommer
-Endnu i Dag, og bli'r her for i Sommer.''
-Da blev jeg ret saa glad; hvert Barndoms-Minde
-Randt mig i Sinde;
-Jeg glemte reent, jeg alt var femten Aar.
-Saa underligt mit Hjerte slaaer,
-Da jeg ham hører komme. Uf, saa bange
-Jeg bag det gamle Skjermbræt skiulte mig.
-
-Han kyssed' Møster, Gud, saa mange Gange!
-Og sagde: „Hvor jeg længtes efter Dig!''
-— Han var saa smuk, jeg havde knap ham kjendt,
-Men nu var han jo ogsaa en Student.
-
-Snart fandt han mig: ak, jeg var næsten død!
-Jeg følte, jeg blev ganske rød.
-Uf, hvor hans Kys dog brændte, min Kind var luehed;
-Jeg slog mit Øie ned —
-Da stod en lille Dreng med Kogger og med Pile
-Paa Skjermen her;
-Ei før vi lagde Mærke til ham der,
-Nu syntes han saa ondskabsfuld at smile.
-
-Thi før, da jeg og Fætter vare smaa,
-Vi heller paa de andre Stykker saae,
-Nu vil han hævne sig med sine Pile!
 </poetry>
 </body>
 </text>
@@ -1875,7 +1337,7 @@ Nu vil han hævne sig med sine Pile!
   <notes>
     <note editorial="true">Trykt første gang april 1832 i <i>Valkyrien</i>, 1. bind, side 279-80.</note>
   </notes>
-  <source pages="37-38">
+  <source in="xv" pages="37-38">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -1884,7 +1346,7 @@ Nu vil han hævne sig med sine Pile!
 </head>
 <body>
 <poetry>
-Kong <i>Gylfe</i> sidder i Gildehuus,
+Kong <w>Gylfe</w> sidder i Gildehuus,
 Saa klare Kjerterne brænde;
 Han drikker Mjød af det blanke Kruus,
 Med sine gjæveste Svende.
@@ -1898,7 +1360,7 @@ En Qvinde kunde den kyse!
 Det er, som Stormen ryster en Eeg,
 Som vilde Øxne der fnyse.
 Ja, Sangen trænger til Marv og Been,
-<i>Saa</i> synger Bølgen mod Klippens Steen,
+<w>Saa</w> synger Bølgen mod Klippens Steen,
 Og huler de stolte Kyster,
 Som den i Brændingen kryster.
 
@@ -1906,28 +1368,28 @@ Snart stiger Tonen klagende, øm,
 Det haardeste Bryst at bøie,
 Snart klinger den mild, som Barnets Drøm,
 Som Fuglens Sang i det Høie.
-Kong <i>Gylfe</i> lytter saa taus dertil.
-,,Din Sang jeg kongelig lønne vil!
+Kong <w>Gylfe</w> lytter saa taus dertil.
+<pb n="38" facs="052.jpg"/>,,Din Sang jeg kongelig lønne vil!
 Spænd fire Øxne for Ploven,
-Pløi Dig en Ager fra Skoven!
+Pløi Dig en Ager fra Skoven!''
 
-Hvad Du i et Døgn kan pløie der,
+,,Hvad Du i et Døgn kan pløie der,
 For Sangen jeg Dig vil skjænke!''
-- Hun takker og gaaer - Men Een og hver
+— Hun takker og gaaer — Men Een og hver
 Nu sidde saa taus paa Bænke.
 ,,Tys! atter rører hun Harpen snildt.''
-- ,,Det Øxnene er, som fnyser vildt!''
-- ,,Tys! hører I Storm og Torden?''
-- ,,Nei! Ploven hun sætter i Jorden.''
+— ,,Det Øxnene er, som fnyse vildt!''
+— ,,Tys! hører I Storm og Torden?''
+— ,,Nei! Ploven hun sætter i Jorden.''
 
 ,,Tro mig, jeg hører nu hendes Sang,
 Som Brændingen monne den tone!''
-- ,,Nei, det er Ploven hun sætter igang,
+— ,,Nei, det er Ploven hun sætter igang,
 Hun pløier det Bedste fra Skaane!
 I Furen bølger den salte Sø,
 Hun har sig pløiet en deilig Ø,
 Med Kjæmpehøie og Skove.''
-- Vi Danske maae <i>Gefion</i> love!
+— Vi Danske maae <w>Gefion</w> love!
 </poetry>
 </body>
 </text>
@@ -1939,7 +1401,7 @@ Med Kjæmpehøie og Skove.''
   <notes>
     <note editorial="true">Trykt første gang i <i>Hertha. Svensk-Dansk Nyårsgåfva för 1840</i>, side 156-57.</note>
   </notes>
-  <source pages="38-39">
+  <source in="xv" pages="38-39">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -1951,41 +1413,139 @@ Med Kjæmpehøie og Skove.''
 Tolv Sønner Aaret har; pas paa,
 Saa skal I deres Skudsmaal faae.
 
-Den første Søn er <i>Januar</i>,
+Den første Søn er <w>Januar</w>,
 Stor Trang til Vintertøi han har.
 
-Hans Broder, <i>Februar</i> ved Navn,
+<pb n="39" facs="053.jpg"/>Hans Broder, <w>Februar</w> ved Navn,
 ,,Slaaer Katten af'' hver Fastelavn.
 
-Men <i>Marts</i> det er et lille Smøl,
+Men <w>Marts</w> det er et lille Smøl,
 Han vælter sig i Regn og Søl.
 
-En evig Feber har <i>April</i>,
+En evig Feber har <w>April</w>,
 Han skjærer Ansigt, det er Smiil.
 
-Men <i>Mai</i>, hans Rygte det er godt,
+Men <w>Mai</w>, hans Rygte det er godt,
 I Smug han lastes dog saa smaat.
 
-Høit raaber <i>Juni:</i> ,,Godtfolk kom,
+Høit raaber <w>Juni:</w> ,,Godtfolk kom,
 Kjør med i Skoven, see Jer om!''
 
-Og <i>Juli</i> - tidt han gjør lidt vaadt,
+Og <w>Juli</w> — tidt han gjør lidt vaadt,
 Men af den Regn har Jorden godt.
 
-<i>August</i> fortæller: ,,her er smukt!
+<w>August</w> fortæller: ,,her er smukt!
 I Gangen strutter det med Frugt.''
 
-<i>September</i> har en Farvepot,
+<w>September</w> har en Farvepot,
 Han maler baade Stort og Smaat.
 
-<i>October</i> er i slet Humeur
+<w>October</w> er i slet Humeur
 Fordi den gamle Sommer døer.
 
-<i>November</i> blæser Storm-Trompet,
+<w>November</w> blæser Storm-Trompet,
 Jeg troer den Karl har aldrig leet!
 
-<i>December</i> fra sit Vinter-Skjul
+<w>December</w> fra sit Vinter-Skjul
 Tilraaber os: ,,Kom med, leg Juul!''
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122814">
+<head>
+  <title>En Reisende</title>
+  <firstline>I den lille Kjøbstad er en Gade</firstline>
+  <source in="xv" pages="40"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I den lille Kjøbstad er en Gade
+Hvor ei Tiden har forandret stort;
+See, det gamle Vertshuus sin Façade
+Vender ud mod Kirkegaardens Port.
+Her er jo et Herberg paa hver Side.
+Der til Venstre var det, Hornet klang,
+Men til Høire falder Psalme-Sang.
+Gaden har et Herberg paa hver Side,
+Hvor mon bedst man hviler gad jeg vide.
+Jeg maa ind til Venstre denne Gang.
+
+Biblens Byer saae jeg, Upsals Høie,
+Londons Tunnel! hvad har jeg ei seet!
+Verdens Steder gled forbi mit Øie,
+Øiet dog har mere grædt end leet.
+O jeg har en Længsel efter Hvile,
+Og jeg har dog intet Dagværk gjort.
+Sove maa jeg, styrkes, handle stort,
+Over Solen Trillioner Mile, —
+Jeg er træt, imorgen maa jeg ile,
+Død, luk op, dit store Herbergs Port!
+</poetry>
+</body>
+</text>
+
+<!-- Trykket har »hvad — ?« med mellemrum før spørgsmålstegnet (jf. facs 056.jpg). -->
+<text id="andersen2002122815" ignore-tests="space-before-question">
+<head>
+  <title>Et Digt om Konerne</title>
+  <firstline>En Kurvemager havde gjort</firstline>
+  <source in="xv" pages="40-42"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Kurvemager havde gjort
+En Kurv. Nu det var ikke stort,
+<pb n="41" facs="055.jpg"/>Men den var smuk og Manden værdig.
+„Nu, Gud skee Lov, at den er færdig!''
+Udraabte han, da Konen kom;
+Men Konen brød sig ei derom.
+— „Siig: Gud skee Lov, den er istand!''
+— „Det gjør jeg ikke, lille Mand!
+Du har jo sagt det, det er nok!'' —
+— „Siig: Gud skee Lov!'' — Han tog sin Stok.
+Hun sagde: „nei, jeg ikke vil!''
+Saa fik hun Prygl, og han slog til.
+Høit skreg hun; Nabokonen kom
+Og spurgte ud: hvorfor? Hvorom?
+Og strax, saasnart hun hørte det,
+Saa gav hun ganske Konen ret,
+Gik hjem og hun var meget vred;
+Knap fik hun Tid at sidde ned,
+Sin Mand fortalte hun det Hele.
+„Din Mening kan jeg ikke dele,''
+Begyndte han: „det var ei Ret,
+At Konen ikke sagde det!'' —
+— „Jo det var Ret! hun skulde ei,
+Jeg havde heller ikke, jeg!'' —
+— „Du?'' svarede Manden, „ei Du turde! —
+For jeg slog ogsaa! — ja jeg gjorde!''
+— „Det gad jeg see, min lille Mand!'' —
+— „Siig: Gud skee Lov, den er istand!'' —
+— „Det gjør jeg ei!'' — saa slog han til.
+Hun skreg — det var det samme Spil.
+Strax kom den næste Nabomo'er,
+Hun hørte Alt, og høit hun svor,
+At Konerne de havde Ret.
+Sin Mand hun strax fortalte det,
+<pb n="42" facs="056.jpg"/>Og Enden her, jo det gik smukt,
+Madamen med fik sit Product;
+Fra Huus til Huus det stadigt gik,
+Og Prygl de Allesammen fik,
+Thi ingen Kone fandt behov,
+At sige Mandens: „Gud skee Lov!''
+Fra Gade det til Gade kom,
+Tilsidst saa var det Byen om,
+Ja Landet med! og eens det gik,
+De sagde „Nei,'' og Prygl de fik.
+Om det er Sandhed eller hvad — ?
+Du spørge kan din Kone ad.
+
+<nonum><center><sc>Moral.</sc></center></nonum>
+Brug Kys og ikke Stok, min Ven!
+Thi hun forstokkes kun ved den.
 </poetry>
 </body>
 </text>
@@ -1993,12 +1553,12 @@ Tilraaber os: ,,Kom med, leg Juul!''
 <text id="andersen2002122601">
 <head>
   <title>Skovbal</title>
-  <subtitle>(1825)</subtitle>
+  <subtitle>(1825.)</subtitle>
   <firstline>Den friske, varme Sommerluft</firstline>
   <notes>
     <note editorial="true">Trykt første gang i 1835 som lejlighedstryk: <i>Sang ved Skovballet den 31 Juli 1835. Forfattet af H.C. Andersen</i>.</note>
   </notes>
-  <source pages="43">
+  <source in="xv" pages="42-43">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2015,7 +1575,7 @@ Orangelandets Alfehær
 Besøger Nordens Bøgetræer,
 Da er her skjønt at være!
 
-De vinke os fra Byens Muur,
+<pb n="43" facs="057.jpg"/>De vinke os fra Byens Muur,
 Og gjerne Hjertet kommer,
 Thi skjønnest er dog Guds Natur
 Vor korte smukke Sommer;
@@ -2042,15 +1602,196 @@ I hvor vi monne være!
 </body>
 </text>
 
+<text id="andersen2002122816" variant="andersen2026100132">
+<head>
+  <title>Klintekorset paa Møen</title>
+  <subtitle>(1829.)</subtitle>
+  <firstline>Det er en lys, en deilig Sommernat</firstline>
+  <source in="xv" pages="43-48"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det er en lys, en deilig Sommernat;
+En Jæger vandrer mellem Klintens Krat,
+Han er saa bleg, ak! Sorgen tungt ham nager.
+<pb n="44" facs="058.jpg"/>Med Jæger-Taske og med ladt Gevær
+Han eensom vandrer Klippe-Skrænten nær,
+Mens Hunden rundt i store Kredse jager.
+— Just denne Nat, for otte Somre siden,
+Hans Moder døde, længe alt før Tiden,
+Og nys hans Brud man jordede bag Kirken,
+Hvor Storken bygger Rede høit i Birken.
+En mægtig Veemod gaaer i Sjelen frem,
+Han tænker paa de Kjære, paa sit Hjem,
+Den lille Have ved det gamle Huus,
+Ak, Huset selv, det faldet er i Gruus. —
+En Stund han staaer der tankefuld nedbøiet,
+Da hæver fromt, fortrøstningsfuldt han Øiet;
+Guds store Himmel skinner reen og blaa,
+Saa udstrakt før han aldrig Havet saae.
+Mens fjernt han seer i Maanelyset blaane
+Den hvide Klint paa <w>Stevns</w> og paa <w>Arcone</w>,
+Hans Tanke gaaer i Verdens-Rummet ud,
+Og troende han stoler paa sin Gud;
+Han græder meer ei for de tabte Kjære,
+Han skal med dem jo snart gjensamlet være.
+En salig Fred opfylder alt hans Bryst;
+Hans Øie følger langs den høie Kyst;
+Som Tempelvægge staaer den hvide Klint med Skoven,
+Og Himlen danner Kuppelen for oven.
+
+Dybt nede leger Bølgen med Klintens brune Tang,
+Det lyder sært i Natten, som dæmpet Orgelsang.
+Fra <w>Stevns</w> og fra <w>Arcona</w> en Straale lyser smukt,
+Og spiller som en Stjerne hen over Hav og Bugt.
+Som Jægeren det skuer, sært banker da hans Bryst,
+Thi Lyset hurtigt nærmer sig Møens hvide Kyst.
+<pb n="45" facs="059.jpg"/>Stevns Klintekonge kommer med Spil og Havfru-Sang,
+Hans Kjortel er en Taage, hans Haar og Skjæg er Tang,
+Et Dødningbeen hans Scepter, Sølv-Kronen skinner blaa,
+Og rundt om Armen svømme Delphiner store, smaa,
+Sit Scepter høit han hæver, og ved de stærke Slag
+Sig Klinten for ham aabner, men uden Larm og Brag.
+
+    Snart kommer og Arconas Drot
+    Til Møens hvide Sommerslot.
+    Hans Krone flammer som Guldet rødt,
+    Men Kinden er bleg og Øiet dødt;
+    En Skibsmast er hans Spiir og Stang,
+    Og Kappen er vævet af Skum og Tang,
+    Den flagrer saa sært i Nattens Vind,
+    Idet han stiger i Fjeldet ind.
+
+En Stund er Alt saa stille, kun Bølgen ruller fort,
+Da stiger ud af Fjeldet en Taage tyk og sort,
+Og begge Konger ile fra Møens Klint i Harm,
+Den tykke Taage skjuler den lette Bølgekam;
+Men Havet vildt sig hæver, det er saa sært at see
+De høie, sorte Bølger med Skummets hvide Snee;
+De vælte sig mod Kysten og løfte Steen og Tang,
+Men høit fra Dronningstolen man hører selsom Sang;
+Der sidder Klintens Dronning, den høie, blege Mø,
+Og skuer stolt og rolig ud paa den sorte Sø!
+„Et jordisk Bryst jeg elsker, men ingen Klinte-Drot.
+Dig, Jæger, jeg udkaarer, boe hos mig i mit Slot!
+Dybt under Dig sig hvælver en Verden skjøn og smuk,
+Der skal hos mig Du glemme Jordlivets bittre Suk.
+Lad Beilerne kun fnyse, og rase vildt paa Sø,
+Du er min Brudgom, Jæger, Dig kaarer Klintens Mø!''
+<pb n="46" facs="060.jpg"/><w>Saa</w> toner det i Natten, og Stormen stiger meer,
+Igjennem Krat og Grene den hvide Mø han seer;
+Et <w>Fader vor</w> han læser, et Kors han for sig slaaer,
+Og roligt med sin Bøsse han hjem til Hytten gaaer.
+Han tænker paa sin Moder og paa sin tabte Brud,
+Saa inderligt han beder: „send Du mig Døden, Gud!''
+Hver Søndag klinger festligt hen over Bondens Vang,
+Fra Landsby-Kirken, deiligt den stærke Orgelsang,
+Og Menigheden synger og alle Lærker slaae!
+De sorte Kors paa Graven i Sommersolen staae,
+Og under Kirkens Bue han atter beder Gud:
+„O lad mig snart gjensamles med Moder og med Brud!''
+— De søndagsklædte Bønder med Hustruer og Smaa
+Med Psalmebog i Haanden, fra Kirken hjemad gaae;
+Sødt dufte Mark og Enge, og Skoven staaer saa grøn,
+Men ved de Kjæres Grave han læser først en Bøn.
+I Hyldetræet synger en lille Fugl saa smukt:
+„Snart skal, som jeg, Du svinge Dig bort fra Jordens Bugt!
+Før Vinterstormen kommer, din Vinge voxer ud,
+Og Du skal atter favne din Moder og din Brud!''
+
+Han hører Fuglen gjerne, thi Sangen han forstaaer,
+Men naar ved Midnat ene han gjennem Skoven gaaer,
+Da seer han mellem Krattet den hvide Klintens Mø,
+Hun sidder høit paa Skrænten, tæt ved den salte Sø.
+Snart vinker hun saa venlig, snart truer hun i Harm,
+Men Natte-Duggen falder som Graad paa hendes Barm.
+
+    Endt er den gyldne Sommer,
+    Alt Vinterstormen kommer
+    Og Svalen drager bort, —
+    O, sikkert ikkun kort.
+
+<pb n="47" facs="061.jpg"/>Den arme Jæger dæmpe maa sin Længsel,
+Snart aabner Englen ham vist Livets Fængsel.
+Tidt tænker han paa Fuglens Trøstesang.
+Nu Sneen ligger alt paa Mark og Vang,
+De hvide Bier sværme vildt derude
+Og Blomster staae paa Vinduets frosne Rude.
+— Mørk Natten er, en stormende Orcan;
+Det knager vildt i Skovens Birk og Gran,
+Men under Hylen, mellem Stormens Brag,
+Man tydelig fornemmer Øxe-Slag.
+Skovtyven bruger sig i slig en Nat;
+Der kommer Ingen for at faae ham fat,
+„Du flinke Jæger skynd Dig! — ud Du maa!'' —
+Med sit Gevær og Jæger-Tasken paa
+Han skynder sig afsted, han Lyden følger.
+Alt er han Skrænten nær — han hører Havets Bølger;
+Men hver en Sti og Plet han kjender nøie,
+Skjøndt Alt er Nat og Mørke for hans Øie.
+— Alt ryster Stormen stærkere sin Vinge,
+Tæt foran sig han hører Øxen klinge.
+Et Skridt — — — og med et Skrig,
+I Dybet ligger han et blodigt Liig.
+
+„Jeg fanged' Dig min Brudgom!'' saa synger Klintens Mø;
+„Ak, var Du villigt kommen, da skulde Du ei dø.
+Dit Liig jeg kun kan trykke op til mit hvide Bryst,
+Din stolte Sjæl har svunget sig høit til Himlens Kyst!''
+
+Ved Kirken i de Dødes stille Have
+Høit bølger Græsset paa de glemte Grave,
+Men høit paa <w>Klinten</w> staaer
+Det hvide Kors alt mange, mange Aar;
+<pb n="48" facs="062.jpg"/>Tidt synger Lærken der i Aftenrøden,
+Hvor Jægeren fandt Døden;
+Og Bølgen leger venligt med Klintens brune Tang,
+Det klinger smukt i Natten, som dæmpet Orgelsang.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122817" variant="andersen1999041401">
+<head>
+  <title>Slaaentjørnen</title>
+  <subtitle>(1851.)</subtitle>
+  <firstline>Vor Junker kom i Skoven, der Grethe han saae</firstline>
+  <source in="xv" pages="48"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vor Junker kom i Skoven, der Grethe han saae,
+Hun gik og samled Jordbær, hun trak dem paa Straa,
+De modneste de bedste, hvert af dem frisk og sødt.
+„Ei Grethelil,'' saa talte han: „det er jo heldigt mødt.
+Jeg vil hjelpe med at plukke!''
+
+„Det rødeste det bedste, jeg fandt denne Stund,
+Det sødeste meest friske, det groer paa din Mund,
+Du veed ei selv din Rigdom, men Grethe jeg veed den,
+Og derfor vil jeg hjelpe Dig, jeg er en ærlig Ven.
+Jeg vil hjelpe med at plukke!''
+
+I Skoven stod en Slaaentjørn, den hørte derpaa,
+Før Junkeren det vidste i Tjørnen han laae,
+Og Grethe løb, hun smilte, og sagde mange Tak!
+Den Slaaentjørn havde Torne og alle Torne stak.
+Jeg vil hjelpe med at plukke!
+</poetry>
+</body>
+</text>
+
 <text id="andersen2002122603">
 <head>
   <title>Rosen paa Kisten</title>
-  <subtitle>(1851)</subtitle>
+  <subtitle>(1851.)</subtitle>
   <firstline>See Sørgetoget gjennem Gyden gaaer</firstline>
   <notes>
     <note editorial="true">Første gang trykt i 1849 som fjerde sang i <i>Fire Sange for een Syngestemme med Accompagnement af Pianoforte</i>, under titlen ,,Rosen''.</note>
   </notes>
-  <source pages="49">
+  <source in="xv" pages="49">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2077,6 +1818,162 @@ Hvad drømmer den paa Kistens sorte Fjel.
 </body>
 </text>
 
+<text id="andersen2002122818" variant="andersen2026100141">
+<head>
+  <title>Kjærlighed</title>
+  <subtitle>(1830.)</subtitle>
+  <firstline>See Solen blusser saa elskovsrød!</firstline>
+  <source in="xv" pages="49-50"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph>Kjærlighed er stærk som Døden, —
+— Skjøn som Morgenrøden.
+<w>Oehlenschläger.</w>
+</epigraph>
+<poetry>
+See Solen blusser saa elskovsrød!
+Den lægger sit Hoved i Bølgens Skjød.
+Dog, hvem kan skildre det ret med Ord!
+Tilbedende tier den hele Jord,
+Kun Blomsterne nikke i Vinden,
+De kysse hinanden paa Kinden.
+
+<pb n="50" facs="064.jpg"/>I Bugten hist, hvor Sivene groe,
+Der gynge i Baaden de Elskende to;
+I Havet, i Øiet og høit i det Blaa,
+Alle tre Steder jo Himle staae,
+Men allerherligst blandt disse,
+Er Øiets Himmel tilvisse.
+
+Den Himmel eier det reneste Blaa,
+Og Tankerne der, som Stjerner staae;
+Der skuer man klart i Aandernes Land,
+Man føler sig Barn og dog en Mand;
+Hver Tanke mod Himlen sig taber,
+Og Hjertet troer paa sin Skaber.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122819" variant="andersen2026100152">
+<head>
+  <title>Den fremmede Fugl</title>
+  <subtitle>(1830.)</subtitle>
+  <firstline>Seer Du Huset med de røde Bjelker i den hvide Muur?</firstline>
+  <source in="xv" pages="50-53"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">Soll ich dir die Gegend zeigen,
+Mußt Du erst das Dach besteigen.
+<w>Goethe.</w>
+</epigraph>
+<poetry>
+Seer Du Huset med de røde Bjelker i den hvide Muur?
+Rundt om kneise stolte Bøge i den store, frie Natur,
+Seer Du hist, bag Brombærhækken, Drengen med det aabne Blik?
+Ene tumler han sig, lystig efter muntre Drenges Skik;
+Men nu standser han og lytter, thi høit oppe paa en Green
+Sidder der en Fugl og synger, o en lille, deilig en!
+Ret som Guld og skjønne Perler skinner Hoved jo og Krop,
+Fuglen selv er ikke større end en fyldig Rosenknop.
+Drengen og den lille Sanger blive snart fortrolig, her,
+Og de skiftes til at synge i det røde Aftenskjær.
+
+<pb n="51" facs="065.jpg"/>Men i Drengens Hoved spøger mange rare Eventyr,
+Dem han alle vil fortælle for det lille, smukke Dyr;
+Men see, Fuglen kan dem alle, selv han saae det paa sin Flugt,
+Ingen kan som han fortælle, nei, det er dog alt for smukt!
+Men det er ei nok med dette, den kan ogsaa hexe lidt;
+<!-- Facsimilets Fraktur-glyf for „x'' i „hexe'' ligner „r''; læsningen er kontrolleret mod 1833S. -->Tusind Mile kan den flyve, mens den siger „qvirevit!''
+See den flyver, og den kommer, Drengen er saa sjæleglad,
+Fuglen bringer sjeldne Frøkorn, svøbte i et Rosenblad.
+I hvert Frø er' skjulte Kræfter, knap er et i Jorden lagt,
+Før et Trylleslot der voxer i sin hele, stolte Pragt.
+Taget er af Morgenrøde, Søilerne af Bjergets Snee,
+Og igjennem Slots-Portalet kan man ind i Himlen see!
+Men et andet Frøkorn svulmer til en deilig Sommersky,
+Og med Dreng og Fugl den svæver over Skov og Mark og By,
+Seiler ind i Aftensolen, o den er saa rød og stor!
+Stiger derpaa ind i Himlen, hvor den gode Gud jo boer;
+Seer de mange, mange Stjerner, der som hvide Blomster staae,
+Jesusbarnet og Guds Engle med de store Vinger paa.
+Skyen daler atter med dem, bringer dem til Skovens Krat,
+Hvor de smukke Alfer lege i den lyse Sommer-Nat,
+Og hvor Aanden af hvert Blomster, der henvisner Aar for Aar,
+Atter nu i Midnats-Timen duftende for Øiet staaer.
+Fra et Frøkorn stiger hurtigt frem en Palme høi og stor,
+Drengen der med Fuglen sidder, Træet meer og mere groer;
+Høit det voxer over Skoven, over Skyen mod sin Gud,
+Breder stolt sin grønne Krone over hele Jorden ud.
+Fjerne Lande, fjerne Have seer han dybt dernede staae,
+Dog imellem Jord og Himmel underlig han længes maa.
+Over Skyen, høit deroppe, Hjertet vil mod Jorden ned,
+Og fra Jorden vil det atter søge hist — hvad det ei veed.
+Saadan svinde Aar og Dage, Barnets søde Sorg og Lyst,
+Øiet bliver da til Flamme, thi det brænder i hans Bryst.
+<pb n="52" facs="066.jpg"/>Fuglen flyver, Fuglen kommer, og den flyver bort igjen;
+See, da sidder han ved Stranden, stirrer over Fladen hen;
+Øiet seer kun Hav og Himmel; Alt er det umaalte Blaa;
+Ingen Ø og ingen Skyer for det trætte Øie staae.
+Men see hist, en sneehvid Svane nærmer sig mod Kysten her,
+Og sin kjære Fugl han kjender i den stolte Svane der.
+Ja, en Blomsterbaad den trækker, bundet ved sit Vinge-Par!
+Og en underdeilig Pige den jo med i Baaden har.
+Fra det barnlig' kloge Øie strømmer Freden i hans Bryst.
+Kjærlighed —! O Hjertet svulmer — Du er meer end jordisk Lyst!
+Tanken styrter, Tanken knuser, Jord og Himmel er saa nær!
+Alle gode Aander juble i det klare Morgenskjær.
+Skoven mere grøn sig hvælver, Alt er Duft og Alt er Sang,
+Og der kysses og der drømmes, og der kysses nok engang!
+Uger svinde som Minuter, Aaret er en Sommer-Nat,
+Hvor kun Glædens Alfer lege i det friske, grønne Krat.
+Hvad kan Svanen bringe mere end en trofast Hjertenskjær?
+Blomsterbaaden gynger atter, hvad mon vel den bringer her?
+Det er meget meer end Perler, meget meer end Sølv og Guld;
+Søde Englebørn den bringer, hele Baaden er jo fuld!
+Moderen dem ømt omfavner, Faderen er Barn med dem,
+Og de begge To er' bange, at de flyve fra dem hjem,
+Flyve op til Himmerige, til de andre Børn hos Gud,
+Thi et Nu — og Engle-Vingen voxe kan fra Skuldren ud!
+Fuglen kaster Svanehammen, er den lille Fugl igjen,
+Og den flagrer og den synger smukt i Barnehimmelen.
+Trylleslottet stiger atter af det lille Blomster-Frø,
+Og til Solens Land de seile henad Himlens store Sø;
+Palmen voxer, og i Kronen gynger Børneflokken glad,
+Og med Alferne de skabe Baade af et Rosenblad.
+Manden seer sin Barnehimmel og sin første Kjærlighed,
+Som to klare Stjerner funkle de i Mandens Blomsterbed;
+<pb n="53" facs="067.jpg"/>Men i Svanehammen stiger han i det umaalte Blaa,
+Og som Sandet dybt i Havet seer han Verd'ner for sig staae.
+Alt er kun <w>een</w> Guddoms Tanke, Alt er kun <w>een</w> Kjærlighed!
+Aanden svulmer, Hjertet synker til sin Barnehimmel ned. —
+Men saa sært sig Verden tumler, det er en ret broget Drøm!
+Aarene, som Draaber, svinde i den store, stride Strøm.
+Gjennem samme Tidens Prisme hver betragter Livet her,
+Men vi see det ikke altid gjennem samme Farveskjær. —
+
+Taus og ene sidder Manden ved den kolde Marmorsteen,
+Børn og Hustru ere døde, Fuglen synger ei paa Green.
+Øiet seer hen over Havet, hvor den røde Sol gaaer ned;
+„Mon dog aldrig Svanen kommer? Faaer dog Hjertet aldrig Fred?''
+Og saa inderlig han længes, træt er Hjertet af at slaae,
+Men der dykker ingen Svane op fra Havets dunkle Blaa.
+— Dog, hvad er det hist som svæver i det milde Aftenskjær?
+See, paa Svanens hvide Vinger kommer Dødens Engel her;
+Hvad han synger, synes Manden han har hørt som Barn engang,
+Og en mægtig Hjemvee føler Hjertet ved hiin Barndoms-Sang.
+Fuglen kan ei bringe mere fra det underfulde Land,
+Derfor er det, Englen kommer til den trætte Vandringsmand;
+Begge stige de i Baaden, glide fra den snævre Bugt,
+Og i Aftnens sidste Straale sees den, som en Stjerne smukt.
+Men naar Baaden reent er svunden, er han i det bedre Hjem,
+<!-- Frakturens „vorne'' er læst som „voxne'' (jf. 1833S); x-glyfet ligner r. -->Og de store, hvide Vinger voxne er' fra Skuldren frem.
+</poetry>
+</body>
+</text>
+
 <text id="andersen2002122604">
 <head>
   <title>Fædrelandet</title>
@@ -2084,7 +1981,7 @@ Hvad drømmer den paa Kistens sorte Fjel.
   <notes>
     <note editorial="true">Trykt første gang som lejlighedstryk: <i>Fædrelandet. 28. Mai 1840</i> (1840).</note>
   </notes>
-  <source pages="54-55">
+  <source in="xv" pages="54-55">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2106,11 +2003,11 @@ Og dette Land, det kaldes Danmark!''
 Naar Svanen synger sin sidste Sang,
 Den synger om de grønne Øer,
 Om Kjæmpegrave paa Kløvervang,
-Om Skovomkrandste stille Søer;
+Om skovomkrandste stille Søer;
 Den Strand, hvor Havfruen i Maaneskjær
 Forkynder høit hvad Stort sig rører her.
         Havet har fortalt
-        Smukt til Svanen Alt; -
+        Smukt til Svanen Alt; —
 Og dette Land, det kaldes Danmark!
 
 Den lille Svale veed god Besked,
@@ -2123,7 +2020,7 @@ Et ærligt Sind og Stræben Fuglen saae;
         Alt for Fædreland,
 Og dette Land, det kaldes Danmark!
 
-Ja, Danmark er vort Fædreland,
+<pb n="55" facs="069.jpg"/>Ja, Danmark er vort Fædreland,
 For det at virke, er at leve!
 Gud signe Kongen og hver en Mand,
 Som ærligt stræber det at hæve!
@@ -2132,6 +2029,136 @@ Hvor Skoven gjør til Indsøe Bugt og Fjord,
         Axets Guldkorn groe!
         Gid der Lykken boe!
 Vort Fædreland, det kaldes Danmark!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122820" variant="andersen1830a0">
+<head>
+  <title>Moderen med Barnet</title>
+  <firstline>Hist, hvor Veien slaaer en Bugt</firstline>
+  <source in="xv" pages="55-56"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hist, hvor Veien slaaer en Bugt,
+Ligger der et Huus saa smukt.
+Væggene lidt skjæve staae,
+Ruderne er ganske smaa,
+Døren synker halvt i Knæ,
+Hunden gjør, det lille Kræ,
+Under Taget Svaler qvid're,
+Solen synker — og saa vid're.
+
+I den røde Aftensol
+Sidder Moder i sin Stol;
+Kinden luer dobbelt rød,
+Barnet har hun paa sit Skjød.
+Drengen er saa frisk og sund,
+Æblekinden rød og rund!
+See, hvor hun i Spøg ham banker
+Paa de søde Pusselanker.
+
+<pb n="56" facs="070.jpg"/>Katten staaer og krummer Ryg,
+Men forstyrres af en Myg;
+Barsk han den med Poten slaaer.
+Og igjen som Hofmand staaer.
+Moder klapper Barnets Kind;
+See hvor sødt det sover ind,
+Drømmer om de Engle smukke
+I sin lille, pene Vugge.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2002122821" variant="andersen2026100145">
+<head>
+  <title>Mosters Skjermbræt</title>
+  <firstline>Naar Kulden barsk sig nærmed'</firstline>
+  <source in="xv" pages="56-58"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Naar Kulden barsk sig nærmed',
+Naar Vintrens hvide Bier sværmed',
+Var der saa hjemligt og saa lunt i Mosters Stue.
+Paa Flisekakkelovnen saae man malet smukt,
+Hvorledes <w>Jonas</w> blev af Hvalen slugt.
+Idyllisk knistred' Ildens røde Lue.
+For Dørene hang Tæpper og et paa Gulvet laae,
+Og grønne Tafts-Gardiner for Vinduet man saae.
+Paa Væggen var der i forgyldte Ramme,
+Med Tulipan i Haanden en Madame;
+(Saavidt jeg troer,
+Var det min Moders Bedstemo'er.)
+Desuden saae man al vor Slægt i Silhouetter.
+Men hvad der meest behaged' mig og lille Fætter,
+Det var et Skjermbræt, nydeligt at skue,
+Thi Billeder var klinet smukt derpaa,
+Og jeg og Fætter, vi var' dengang smaa,
+Og sad paa Skammelen i Mosters Stue.
+<pb n="57" facs="071.jpg"/>Vi saae hvorledes bort fra Paradiset
+<w>Adam</w> og <w>Eva</w> løb af Frygt for Riset,
+Dengang de havde gjort den gode Gud imod.
+<w>Kain</w> flygtede med Mærket paa sin Pande.
+<w>Syndflodens</w> Vande
+Gik over Skov og Bjerg. I Arken <w>Noa</w> bad,
+Og Duen kom med Haabets Olieblad.
+Ved Ørknens Kilde <w>Hagar</w> sad,
+Og Drengen hvilte bleg i hendes Skjød;
+Det fæle <w>Sodom'</w> sank i Flamme-Glød.
+Vi hørte <w>Josephs</w> Klager,
+Saae <w>Pharao</w> med samt Ægyptens Plager.
+Her tog' de Barnet <w>Moses</w> op af Vandet,
+Der førte han, som Mand, sit Folk til <w>Canaans</w>-Landet.
+Med Spil og Sang drog <w>Jephtas</w> Datter ud.
+Vildt hærged' <w>Samson</w>, her stod <w>Ruth</w> som Brud.
+Nu saae vi Drotten,
+Den bange <w>Saul</w>, hos Hexen hist i Grotten.
+Kong <w>David</w> sad med Harpen i sin Haand;
+Hist førtes Folket bort i Lænker og i Baand.
+Imellem Fædre-Hjems Ruiner
+Nomade-Skaren gik med Sorgens Miner,
+Da lyste Stjernen for det taarefyldte Øie,
+Og Engle sang: „<w>Jehova</w> i det Høie.''
+<w>De hellige Konger tre</w> ved Krybben stod',
+Hvor Oxen kyssed' <w>Jesu-Barnets</w> Fod.
+
+— Saa tidt og gjerne
+Vi saae derpaa, og i vor lille Hjerne
+Fremstod en Verden underfuld og smuk.
+Men ak, en Morgen blev der Graad og Suk;
+<pb n="58" facs="072.jpg"/>Ved Døren holdt en Reisevogn — klart skinned' Solen;
+Den lille <w>Fætter</w> skulde langveis bort til Skolen.
+— Jeg saae ham ei i hele otte Aar,
+Men nu igaar
+Fortæller <w>Moster</w>: „lille <w>Fætter</w> kommer
+Endnu i Dag, og bli'r her for i Sommer.''
+Da blev jeg ret saa glad; hvert Barndoms-Minde
+Randt mig isinde;
+Jeg glemte reent, jeg alt var femten Aar.
+Saa underligt mit Hjerte slaaer,
+Da jeg ham hører komme. Ak, saa bange
+Jeg bag det gamle Skjermbræt skjulte mig.
+
+Han kyssed' Moster, Gud, saa mange Gange!
+Og sagde: „Hvor jeg længtes efter Dig!''
+— Han var saa smuk, jeg havde knap ham kjendt,
+Men nu var han jo ogsaa en Student.
+
+Snart fandt han mig: ak, jeg var næsten død!
+Jeg følte, jeg blev ganske rød.
+Ak, hvor hans Kys dog brændte, min Kind var luehed;
+Jeg slog mit Øie ned —
+Da stod en lille Dreng med Kogger og med Pile
+Paa Skjermen her;
+Ei før vi lagde Mærke til ham der,
+Nu syntes han saa ondskabsfuld at smile.
+Thi før, da jeg og <w>Fætter</w> vare smaa,
+Vi heller paa de andre Stykker saae,
+Nu vil han hævne sig med sine Pile!
 </poetry>
 </body>
 </text>
@@ -2156,7 +2183,7 @@ Vort Fædreland, det kaldes Danmark!
     <note editorial="true">Trykt første gang som ,,En lille Vise'' i <i>Kjøbenhavns Morgenblad</i>, 23/2 1840.</note>
     <note editorial="true">Digtets melodi er angivet som Christian Winthers <xref poem="winther1999070502"/>, som igen baserer sig på den norske folkevise <xref poem="folkeviserno2018080401"/>.</note>
   </notes>
-  <source pages="59-60">
+  <source in="xv" pages="59-60">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2176,7 +2203,7 @@ Paa røde Roser og paa Tamerinth,
 I Foden træder den sig ei en Splint,
     Dog for vist og sandt
     Ingen Elephant
-Fik sig en Fader, som  vor Fader!
+Fik sig en Fader, som vor Fader!
 
 En Hvalros har det saa mageligt,
 Han lider ei af Solens Hede;
@@ -2195,10 +2222,10 @@ Jo, Ørnen den er ei saa ringe!
 De røde Roser og de Øine blaae,
 I Dalen dybt de for ham neie maae,
     Dog tør vi Børn
-    Sige: ,,Ingen Ørn
+    Sige: „ingen Ørn
 Har sig en Fader, som vor Fader!''
 
-Nei, Elephant, Hvalros og Ørn,
+<pb n="60" facs="074.jpg"/>Nei, Elephant, Hvalros og Ørn,
 Jo, de maae smøre sig om Munden!
 Tænk! de fik heller ikke slige Børn,
 Som os, det ærgrer dem i Grunden!
@@ -2215,13 +2242,13 @@ Ved din Skaal hver en Rose nikker!
 <head>
   <title><num>II</num>Hør Venners Stemme: drik og spiis!</title>
   <subtitle>
-    <line>„Ved en Vens Afrejse til Paris!“</line>
+    <line>„Ved en Vens Afreise til Paris!“</line>
     <line>Mel. Jeg er et Søndagsbarn!</line>
   </subtitle>
-  <toctitle><num>II</num>„Ved en Vens Afrejse til Paris!“</toctitle>
+  <toctitle><num>II</num>„Ved en Vens Afreise til Paris!“</toctitle>
   <indextitle>Ved en Vens Afreise til Paris!</indextitle>
   <firstline>Hør Venners Stemme: drik og spiis!</firstline>
-  <source pages="60-61"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="60-61"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2239,14 +2266,14 @@ Hvo er saa lystig vel, som Du!
 Vi see Dig alt halv udenlandsk,
 Grisetter smaa Dig lære Fransk;
 Du reiser bort som Nordens Iis,
-Men kommer hjem som - ak Paris!
+Men kommer hjem som — ak Paris!
 
 Du oversættes skal paa Fransk,
 Originalen er dog Dansk,
-Dit Træk med Hovedet, dit Smiil -
+Dit Træk med Hovedet, dit Smiil —
 Nei, aldrig glemmes det Emil!
 
-Skjøndt Hjertet sidder lidt paatvers,
+<pb n="61" facs="075.jpg"/>Skjøndt Hjertet sidder lidt paatvers,
 Skal Visen aande kun Comers!
 Igjennem Taarer kan man lee!
 Farvel! farvel! det Bedste skee!
@@ -2260,7 +2287,7 @@ Farvel! farvel! det Bedste skee!
   <subtitle>Mel. Der var engang en tapper Mand</subtitle>
   <indextitle>Vi er i Marts, men Martsviol</indextitle>
   <firstline>Vi er i Marts, men Martsviol</firstline>
-  <source pages="61-62"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="61-62"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2286,13 +2313,13 @@ Paa østerlandsk: Divanen! :/:
 Det er omtrent eengang hvert Aar,
 Vi her slaae Basserallen,
 I Danmarks ny Historie staaer
-Det ei - spørg kun von <i>Allen!</i>
+Det ei — spørg kun von <w>Allen</w>!
 Men det er ligemeget det,
 Vi ærgre os slet ikke.
 :/: Vi svinge Hue og Kasket,
 Vor egen Skaal vi drikke! :/:
 
-Har Tiden ingen Martsviol,
+<pb n="62" facs="076.jpg"/>Har Tiden ingen Martsviol,
 Saa har den her ,,Slukefter''!
 Din Skaal, min Skaal, vort Selskabs Skaal,
 Hurra, af alle Kræfter!
@@ -2310,7 +2337,7 @@ Og ingen Rigsdags Tanker,
   <subtitle>Mel. Hvis et godt Raad I følge kan</subtitle>
   <indextitle>Hæv Dig vor Sang! her synger Stort og Smaat</indextitle>
   <firstline>Hæv Dig vor Sang! her synger Stort og Smaat</firstline>
-  <source pages="62-63"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="62-63"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2336,19 +2363,63 @@ Til en Fest er Blomster noget Vigtigt!
 :/: Nu maae vi binde en Tone-Bouquet,
 Dog Hjertets Sang er aldrig slet! :/:
 
-Blomster har Du selv i Hjertets Mindebog,
+<pb n="63" facs="077.jpg"/>Blomster har Du selv i Hjertets Mindebog,
 Blomster, som kan Sindet styrke og fornøie.
 Dengang Nattens Sky hen for dit Øie drog,
 Stærkt og klart saae dit indre Øie!
-:/: Skyen tager Flugt! - dog nok er sagt,
+:/: Skyen tager Flugt! — dog nok er sagt,
 Du os forstaaer: Skaal Solens Pragt! :/:
 
 Der boer i hvert et Bryst, som elsker ret,
 Toner, som ingen Digter kan udsige;
-Han kun peger hen - men vi, vi føle det,
+Han kun peger hen — men vi, vi føle det,
 Det er Summen fra Kjærlighedens Rige!
 :/: Hjertet har seet da Skyen laae,
 Hjertet vil og vor Sang forstaae! :/:
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122301">
+<head>
+  <title><num>V</num>„Det er Liv at reise.“</title>
+  <subtitle>
+    <line>(Afsjungen i Studenterforeningen, da Borgaard reiste.)</line>
+    <line>Mel. Danmark deiligst Vang og Vænge.</line>
+  </subtitle>
+  <indextitle>Det er Liv at reise</indextitle>
+  <firstline>Foraars-Taagerne sig hæve</firstline>
+  <source in="xv" pages="63-64"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Foraars-Taagerne sig hæve,
+Grøn er hver en Plet!
+Det at reise er at leve,
+Blodet ruller let!
+Solen kalder, Blomster dufte,
+Milde Sommervinde lufte;
+Ud, ja ud! vi Seilet heise.
+Det er Liv at reise!
+
+Damp paa Bølgen, Damp paa Banen,
+Fremad drage vil,
+Hverken Svalen eller Svanen
+Flyve bedre til;
+<pb n="64" facs="078.jpg"/>Nye Folk og nye Byer
+Vexle om, som Luftens Skyer,
+Held Enhver, som Seil kan heise!
+Det er Liv at reise!
+
+Fuglen Vingen slaaer mod Rude,
+Vi maae ud, afsted!
+Kundskabs-Frugten groer derude,
+Sundheds-Æblet med:
+Flyve vil vi! Frugter plukke!
+Alt det Herlige, det Smukke!
+Glæde! Glæde! Seil vi heise!
+Det er Liv at reise!
 </poetry>
 </body>
 </text>
@@ -2363,7 +2434,7 @@ Hjertet vil og vor Sang forstaae! :/:
   <toctitle><num>VI</num>Sang, skreven og afsjungen paa Fregatten Bellona under Opseilingen til Helsingør</toctitle>
   <indextitle>Sang, skreven og afsjungen paa Fregatten Bellona under Opseilingen til Helsingør</indextitle>
   <firstline>Du, som nys Flugten satte</firstline>
-  <source pages="64-65">
+  <source in="xv" pages="64-65">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2375,7 +2446,7 @@ Hjertet vil og vor Sang forstaae! :/:
 Du, som nys Flugten satte
 Ned mod Italia
 Og Kunstens rige Skatte
-Os bragte hjem derfra,<note>Fregatten Bellona bragte, som. bekjendt, den første Ladning hertil af <i>Thorvaldsens</i> Kunstværker.</note>
+Os bragte hjem derfra<note>Fregatten Bellona bragte, som bekjendt, den første Ladning hertil af <w>Thorvaldsens</w> Kunstværker.</note>,
 Flyv atter over Vandet,
 Sang er hvert Bølgeslag,
 Bring til Columbus-Landet
@@ -2383,7 +2454,7 @@ Det stolte danske Flag!
 
 Med Skove, Fiskerleier
 Staaer Sjællands Kyst saa smukt,
-Og for dens Skjønhed neier
+<pb n="65" facs="079.jpg"/>Og for dens Skjønhed neier
 Bellona i sin Flugt.
 Hver Luftning Afsked bringer,
 Det er en Sommerdag,
@@ -2406,7 +2477,7 @@ Farvel! Held Danmarks Flag!
   <notes>
     <note editorial="true">Trykt første gang som lejlighedstryk: <i>Ved Botanikeren Liebmanns Afreise til Mexico 1840</i> (1840).</note>
   </notes>
-  <source pages="65-66">
+  <source in="xv" pages="65-66">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2420,7 +2491,7 @@ Staaer i Mexico,
 ,,Danmark deiligst Vang og Vænge''
 I din Tanke boe!
 Tropisk Farve-Pragt Du finder,
-Dog i Hjertet lever Minder,
+Dog i Hjertet leve Minder,
 Ei Du vil derude glemme
 Kløverblomsten hjemme!
 
@@ -2428,7 +2499,7 @@ Videnskaben Guld Du hente
 I Amerika!
 Ja med slige Skatte vente
 Vi Dig hjem derfra.
-Danmarks Søn,  gjør Danmark Ære,
+Danmarks Søn, gjør Danmark Ære,
 Blomst og Træ dit Navn maa bære!
 Kraftig Villie, Tro paa Himlen
 Følge Dig i Vrimlen!
@@ -2437,7 +2508,7 @@ Ja med den vor Tanke følger
 Dig til fjerne Strand,
 Over Oceanets Bølger
 Fra dit Fædreland.
-Eengang i den danske Sommer
+<pb n="66" facs="080.jpg"/>Eengang i den danske Sommer
 Naar Du atter til os kommer,
 Hvilken Jubel vil der være!
 Gud med Dig, Du kjære!
@@ -2452,7 +2523,7 @@ Gud med Dig, Du kjære!
   <toctitle><num>VIII</num>Ved Festen for Architekt Bindesbøll</toctitle>
   <indextitle>Ved Festen for Architekt Bindesbøll</indextitle>
   <firstline>Som Du tænkte det staaer nu Museet</firstline>
-  <source pages="66"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="66"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2481,15 +2552,596 @@ Glædens Guld, tag din Betaling Ven!
 </content>
 </section>
 
+<text id="andersen2026122302" variant="andersen2026100134">
+<head>
+  <title>Barnet ved Kirken</title>
+  <firstline>Vi over Kirkegaarden maae</firstline>
+  <source in="xv" pages="66-68"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vi over Kirkegaarden maae,
+De sorte Kors i Sneen staae,
+<pb n="67" facs="081.jpg"/>Skjult ligge Gravens Stene;
+Den gamle Præst gaaer til sit Hjem,
+Bag Kirken bryder Maanen frem;
+Det er en Midnats-Scene.
+
+Alt Maanens Straale Muren naaer,
+Et lille Barn ved Døren staaer,
+Det er saa blegt og stille.
+Den gamle Præst gaaer mere nær;
+„Hvem er Du og hvad vil Du her?
+Du fryser jo, Du Lille!“
+
+„O gjør mig Intet, lad mig gaae!
+Min Moder ei det vide maa,
+Saa græd hun meget mere.“
+„— Nei Barn! Dig intet Ondt vil skee!
+Men Haanden bløder! lad mig see!
+Er' Ingen hos Dig flere?“
+
+„O gamle Mand! jeg ret har grædt!
+Men der var Intet uden <w>det</w> —
+Det, som jeg ei tør sige!
+For Gjæld de stakkels Fader tog',
+Ja Alting, selv vor Psalmebog,
+Fordi vi ei er' rige!“
+
+„Og Moder græder for de Smaa,
+Vi Allesammen sulte maae,
+Der er saa tungt derhjemme!“
+„— Du lille Stakkel, staae ei her!
+Men et Papir Du har jo der,
+Som Du for mig vil gjemme?“
+
+<pb n="68" facs="082.jpg"/>„Kom giv mig det, jeg er Dig god,
+Men hvad er det? Det er dit Blod!
+Hvad er det, Du har streget?“
+„— O Gud, o vær ei vred for det!
+Jeg veed nok, det er ikke Ret,
+Men Moder græd saa meget!“
+
+„Hun sagde: kun den gode Gud
+Kan hjelpe os af Nøden ud,
+Naar bare han kun vilde.
+Men ingen Hjelp vi fra ham fik,
+Og derfor jeg til Kirken gik
+Nu, da det er saa silde.“
+
+„For at faae Blod, min Haand jeg skar —
+Til Gud jeg mig forskrevet har,
+Men ikke til den <w>Slemme</w>.
+Gud vil jo gjerne see de Smaa?
+Til evig Tid han mig maa faae,
+Naar han dem hjelper hjemme!“
+
+„Men Moder maa ei vide det,
+Hun har saa mange Taarer grædt,
+Saa græd hun mange flere —!“
+Da trykker Præsten Barnets Haand:
+„Dig signe Gud, den hellig' Aand!
+Du skal ei græde mere.“
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122303">
+<head>
+  <title>„En Guddoms Tanke er Du, Poesi!“</title>
+  <subtitle>(1832.)</subtitle>
+  <indextitle>En Guddoms Tanke er Du, Poesi!</indextitle>
+  <firstline>En Guddoms Tanke er Du, Poesi</firstline>
+  <source in="xv" pages="68-71"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Guddoms Tanke er Du, Poesi,
+Udsprungen fra det store Fader-Hjerte,
+<pb n="69" facs="083.jpg"/>Din Sjæl er Kraft, din Tale Melodi,
+Dit Smiil kan dulme selv et Jordlivs Smerte.
+Dit Klædebon er hver en Skov, der groer,
+Den røde Lava, Bjerget svøbt i Skyer,
+Det dybe Hav, hvor Leviaten boer,
+Selv Verdens-Vrimlen i de store Byer.
+For Dig er ikke Livets Bibel lukt,
+Dit Hjem er alle Jorderigets Lande,
+Igjennem Universet gaaer din Flugt
+Med Stjerne-Diademet om din Pande!
+Saadan Du staaer for hvert begeistret Sind,
+Og Sjæl og Tanke klart din Guddom fatte,
+Du lukker Barnet i din Himmel ind,
+Og viser Manden dine Guddoms-Skatte. —
+Imellem skotter Verden til din Flugt,
+Skjøndt Verden har saa Meget at bestille,
+Og mangen Lærd beskriver Dig ret smukt
+Og lærer dem, som gjerne lære ville;
+De faae, hvad Mester da har tænkt og meent,
+Det store Kæmpelegem' man trancherer,
+Og seer, at Poesi er noget pænt,
+Og Digteren en flittig, god Polerer,
+En velstuderet Mand, en dygtig En,
+Der ærlig Døgnets Middags-Suppe laver,
+Der kunstig skjærer ud en Ferskensteen,
+Og ride kan Spidsfindighedens Traver,
+Der siger, „Poesi er Formelys,
+Der støbes udenfra og smukt skal tindre,
+Men ei en Væxt, der under Nattens Gys
+Og Dagens Ild udvikles fra sit Indre.“
+Den voxer ikke kunstig til en Muur,
+En Væxt, der under Saxen Form blev givet,
+<pb n="70" facs="084.jpg"/>Men griber ved sin stolte Kraft-Natur,
+Og viser, fra det Indre strømmer Livet!
+— Naar Solens Straale gjennem Ruden gaaer,
+Dit Øie Millioner Støv-Gran finder,
+Dog, det er ikke Blomsterstøv Du faaer,
+Nei, Hverdags-Fnuget er det, som forsvinder.
+Blæs kun derpaa, da hvirvler Støvet smukt,
+Og der er Form og Runding, smukke Bølger,
+Men Døgnets Sol gaaer ned, et dødt Product,
+Er Alt, hvad af den hele Stræben følger.
+<w>Prometheus</w> lig, staaer Skjalden paa vor Kyst,
+Med Tidens store Uhr hans Hjerte banker,
+En Verdens Taarer bølge i hans Bryst,
+Cherubens Flugt blev skjænket til hans Tanker,
+Han klipper ikke Stads og springer Buk,
+Og skjælder ud paa skjønne Melodier,
+Thi da vil Musen flygte med et Suk,
+Og Guddoms-Stemmen dybt i Hjertet tier.
+Løs Formens Baand, den ægte Poesi
+I Prosa selv som Poesi vil straale,
+Men Hverdags-Tanken i sin Form-Magi,
+Er et Metal, der ikke Ild kan taale.
+Lad Mængden glædes ved det Stads, den seer,
+Ved disse Spring og Viddets Pirouetter,
+Det morer her at finde <w>Paul</w> og <w>Peer</w>,
+Hvordan, som Solen, ogsaa de har Pletter. —
+Nei, Musen flyver stolt mod Himlens Sol,
+Hun seer til Havets Ørken som til Bækken,
+Til Digterhjertet i en Martsviol,
+Og til hver Fugl, der qviddrer mildt fra Hækken.
+Hun tier ved sin kjære Digters Grav,
+Han lever jo der, hvor hun selv har hjemme;
+<pb n="71" facs="085.jpg"/>Men det, som han den hele Verden gav,
+Det nævner ham, thi det ved ham fik Stemme.
+Og Vaaren viser ved sin Kamp og Strid,
+At Liv maa gjennem Dødens Iis fremspringe,
+Saa var, saa bliver det til evig Tid,
+Den stærke Aand skal Formerne betvinge.
+Ei Solens Straale i den frie Luft
+Formaaer at danne Blomstens fine Bæger,
+Det er ei den, der fylder den med Duft,
+Nei, fra det Indre Kraften sig bevæger!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122304" variant="andersenandrea9">
+<head>
+  <title>Martsviolerne</title>
+  <subtitle>(1829.)</subtitle>
+  <firstline>Sig Himlen hvælver saa reen og klar</firstline>
+  <source in="xv" pages="71"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Sig Himlen hvælver saa reen og klar,
+Iisblomster fryse paa Rudens Glar.
+
+I Solens Flamme saa smukt de staae,
+En Yngling kommer og seer derpaa.
+
+Men som han paa de Blomster seer,
+To Pige-Øine derude leer.
+
+Saa skjønne Blomster han aldrig saae,
+To Martsvioler saa smukke blaae.
+
+Iisblomsten smelter ved Kindens Brand,
+— Vor Herre hjelpe den unge Mand!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122306" variant="andersen2026100126">
+<head>
+  <title>Ørkenens Søn</title>
+  <subtitle>(1830.)</subtitle>
+  <firstline>Den vilde Hingst jeg tumler</firstline>
+  <source in="xv" pages="72"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den vilde Hingst jeg tumler,
+  Vi flyve paa Sletten afsted,
+Men Hjertet slipper dog ikke
+  Den stærke Kjærlighed.
+
+Som Solen brænder i Sandet,
+  Saa brænder det dybt i mit Bryst;
+Det er, som Hjertet vil sprænges
+  Af Længsel og af Lyst!
+
+Saa høi og saa stor er Himlen,
+  Med Sol og Stjerner paa,
+Dog rummer den ei den Flamme,
+  Mit Hjerte dølge maa!
+
+Der brænder mig Ild i Blodet,
+  Flyv, vilde Hingst, afsted!
+Mit unge Hjerte sprænges
+  Af haabløs Kjærlighed!
+</poetry>
+</body>
+</text>
+
+<section level="3">
+<head>
+  <toctitle>Hjertets Melodier</toctitle>
+</head>
+<content>
+
+<text id="andersen2026122307">
+<head>
+  <title><num>I</num>To brune Øine jeg nylig saae</title>
+  <subtitle>(1830.)</subtitle>
+  <firstline>To brune Øine jeg nylig saae</firstline>
+  <source in="xv" pages="72-73"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+Himmelhoch jauchzend,
+Zum Tode betrübt,
+Glücklich allein
+Ist die Seele, die <w>liebt</w>.
+<right><w>Goethe</w>.</right>
+</epigraph>
+<poetry>
+To brune Øine jeg nylig saae,
+I dem mit Hjem og min Verden laae,
+<pb n="73" facs="087.jpg"/>Der flammede Snillet og Barnets Fred;
+Jeg glemmer dem aldrig i Evighed!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122308">
+<head>
+  <title><num>II</num>Min Tanke er et mægtigt Fjeld</title>
+  <firstline>Min Tanke er et mægtigt Fjeld</firstline>
+  <source in="xv" pages="73"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Min Tanke er et mægtigt Fjeld,
+Der over Himlene gaaer;
+Mit Hjerte er et Hav saa dybt,
+Hvor Bølge mod Bølge slaaer.
+
+Og Fjeldet løfter dit Billed
+Høit mod Himlenes Blaa,
+Men selv Du lever i Hjertet,
+Hvor dybe Brændinger gaae.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122309">
+<head>
+  <title><num>III</num>Du gav mig Blomster; hvis de læge kunde</title>
+  <firstline>Du gav mig Blomster; hvis de læge kunde</firstline>
+  <source in="xv" pages="73"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du gav mig Blomster; hvis de læge kunde,
+Da vandt jeg atter Lunets frie Lyst,
+Men nei, de aabne meer den dybe Vunde,
+Og sprede Giften i mit unge Bryst.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122310">
+<head>
+  <title><num>IV</num>Min Tankes Tanke ene Du er vorden</title>
+  <firstline>Min Tankes Tanke ene Du er vorden</firstline>
+  <source in="xv" pages="73"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Min Tankes Tanke ene Du er vorden,
+Du er mit Hjertes første Kjærlighed,
+Jeg elsker Dig, som Ingen her paa Jorden,
+Jeg elsker Dig i Tid og Evighed!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122311">
+<head>
+  <title><num>V</num>Henvisned' er' de Blomster, Du mig gav</title>
+  <firstline>Henvisned' er' de Blomster, Du mig gav</firstline>
+  <source in="xv" pages="73"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Henvisned' er' de Blomster, Du mig gav,
+Men fra de Dødes Grav
+Staae Aander frem, i Livets dunkle Gange:
+Gjenkjend dem her, i mine bedste Sange.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122312">
+<head>
+  <title><num>VI</num>Du fatter ei Bølgernes evige Gang</title>
+  <firstline>Du fatter ei Bølgernes evige Gang</firstline>
+  <source in="xv" pages="74"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du fatter ei Bølgernes evige Gang,
+Ei Aanden, som svulmer i Tonernes Klang,
+Ei Følelsen dybt i Blomstens Duft,
+Sollysets Flamme mod Storm og Luft,
+De Fugles Qviddren af Længsel og Lyst,
+Og troer dog, Du fatter en Digters Bryst?
+
+Der svulmer det meer, end i Bølgens Gang,
+Der findes jo Kilden til hver en Sang,
+Der voxer Blomsten med evig Duft,
+Der brænder det uden den kjølende Luft,
+Der kjæmpe Aander i Længsel og Lyst,
+De kjæmpe med Døden dybt i hans Bryst!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122313">
+<head>
+  <title><num>VII</num>Jeg elsker Dig — Dig, som jeg ei tør sige!</title>
+  <firstline>Jeg elsker Dig — Dig, som jeg ei tør sige!</firstline>
+  <source in="xv" pages="74"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg elsker Dig — Dig, som jeg ei tør sige!
+Du staaer som Tanken i mit Drømmerige,
+Du skaber Aanden i hver dristig Sang,
+Thi svulmer Hjertet, ret som Bølgens Gang,
+Og brister stolt — thi Skjalden er en Gud;
+Du er jo Brud — og lykkelig som Brud.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122314" variant="andersen20261212411">
+<head>
+  <title><num>VIII</num>Man har et Sagn — et Eventyr</title>
+  <firstline>Man har et Sagn — et Eventyr</firstline>
+  <source in="xv" pages="74"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Man har et Sagn — et Eventyr:
+Hvert Musling-Dyr,
+Der bygger i den dybe, salte Sø,
+Naar det har skabt sin Perle, maa det døe.
+O Kjærlighed! Du blev mit Hjerte givet,
+Og Perlen koster Livet.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<text id="andersen2026122315" variant="andersen2026100109">
+<head>
+  <title>Livet en Drøm</title>
+  <subtitle>(1830.)</subtitle>
+  <firstline>Du kjender Grunden til min dybe Smerte</firstline>
+  <source in="xv" pages="75-78"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+— Der Mensch —
+Träumt sein ganzes Seyn und Thun,
+Bis zuletzt die Träum' entschweben.
+<right><w>Calderon</w> (übersetzt v. <w>Gries</w>.)</right>
+</epigraph>
+<poetry>
+<nonum><center>Til Vennen.</center></nonum>
+Du kjender Grunden til min dybe Smerte,
+Du kjender hver en Tanke i mit Bryst;
+Jeg holder fast ved Dig med Sjæl og Hjerte,
+O vær mig tro, i Smerte og i Lyst!
+Mit stolte Haab jeg saae som Boble briste,
+O lad mig ikke Venskab ogsaa miste!
+
+Dit aabne Blik, dit barnlig' rene Hjerte,
+Og hun — <w>vor Søster</w> — bandt mig fast til Dig;
+Nu er hun død — jeg saae din stille Smerte,
+Imens din Læbe vilde trøste mig. —
+— — O Broder, Livets bedste Bobler briste,
+O lad mig ei dit stærke Venskab miste!
+
+Nei Du er tro! — hvor mildner Du min Smerte!
+— Mens nu Du trykker broder-ømt min Haand,
+Med Blik mod Blik og Hjerte imod Hjerte,
+En mægtig Tanke stiger for min Aand,
+Den bringer Fryd og Veemod uden Lige,
+Og hvad den seer, vil Læben Dig udsige.
+
+<nonum><center>1.</center></nonum>
+I det store Verdens-Rum, over Sol og over Stjerne,
+Høit, hvor ingen Tanke naaer, i det blaa, umaalte Fjerne,
+Leve gjennem Evighed Aandehærens Myriader,
+Fuld af Kraft og Kjærlighed, skabt' af Naadens store Fader.
+<pb n="76" facs="090.jpg"/>Deres Kamp Begeistring er, deres Længsel Kjærligheden,
+Begge voxe Stund for Stund, gjennem hele Evigheden.
+Feile de, da straffer Gud hine faldne Aandeskarer,
+De maae slumre, slumre dybt; — men det kun Minuter varer.
+Kort kun standses Aandens Flugt, snart den atter fri kan svæve,
+<w>Drømmen</w> i hiin Straffe-Søvn, <w>det er Livet her, vi leve.</w>
+Er endogsaa Drømmen smuk, eie vi al jordisk Lykke,
+Den er dog en Skygge kun mod hiint Liv, hvor vi skal bygge!
+Døden her er Livet hist, snart er Straf og Drøm tilende!
+Men i Drømmen her kun svagt Aanden kan sig selv gjenkjende.
+
+<nonum><center>2.</center></nonum>
+Døden kalder. — Sprængt er det jordiske Baand.
+Drømmen er endt. Fri svæver den mægtige Aand,
+Mindes sin Drøm og svimler i svulmende Lyst.
+Nu er <w>hun</w> hans! — See, Bryst imod Bryst,
+Læbe mod Læbe og Øie mod Øie,
+Svæve de elskende Aander gjennem det Høie.
+<w>Een</w> er kun Tanken, <w>een</w> deres Stræben;
+Som Toner flyder Drømmen fra Læben,
+Drømmen om Jordlivet her,
+Den vi drømme enhver:
+
+    „Underligt jeg nylig drømte,
+      og jeg var — jeg veed ei hvor!
+    Jeg var i et Legem fængslet,
+      var ei længer fri og stor,
+    Følte Tvivl og Sorg og Længsel,
+      som den aldrig føles her,
+    Til en Klode var jeg bundet,
+      Hjemmet var saa snevert der.
+<pb n="77" facs="091.jpg"/>    Dunst og Taage, livløs Glimmer
+      var dens hele Herlighed;
+    Jeg var Barn, og jeg blev Yngling,
+      kjendte ei til Kjærlighed;
+    Saae ei Dig, nei ung og modig
+      i min tunge Larvedragt,
+    Fyldt med Anelse om Himlen,
+      spøgte jeg med Jordens Pragt;
+    Loe af Sorgen, som af Glæden,
+      „<w>Kaadhed</w>“ kaldes det at lee,
+    Tidt for Støvets tunge Larve
+      Hjertet kan ei Hjertet see.
+    Underligt mit Indre brændte,
+      sært jeg tumled' mig omkring,
+    Tidt mit unge Hjerte blødte,
+      men det var kun Hverdags-Ting;
+    Da engang — jeg klart det mindes,
+      Jorden stod i Sommer-Pragt,
+    Dig jeg fandt, og mig Du ligned',
+      Fængslet under Larvens Dragt.
+    Men, alt første Gang vi mødtes,
+      følte jeg, at det var <w>Dig</w>;
+    Og jeg saae din Kind at rødme,
+      skjøndt Du ikke kjendte mig.
+    Du var min, i Sjæl og Tanke,
+      inderlig jeg bad til Gud;
+    Ei jeg kunde mig løsrive,
+      skjøndt Du var en Andens Brud.
+    Dog jeg vilde Flammen dæmpe,
+      nøde Hjertet til at lee,
+    Men vi maatte atter mødes,
+      mødes til vor bittre Vee;
+<pb n="78" facs="092.jpg"/>    I dit barnlig fromme Øie
+      Sjælens dybe Stemme laae,
+    Aldrig dog din Læbe sagde,
+      hvad jeg i dit Øie saae.
+    Pligten var Dig høi og hellig,
+      og vi maatte skilles ad;
+    Dybt Du græd — men kun som <w>Søster</w>, —
+      aldrig blev mit Hjerte glad.
+    Dig jeg leved', Dig jeg tænkte,
+      Du kun i mit Hjerte laae,
+    Livet var saa langt, saa bittert,
+      Dig jeg aldrig mere saae.
+    Tidt jeg sang i stille Smerte,
+      — Ungdoms-Lunet var forbi;
+    Mængden hørte Sangen stige,
+      kaldte Smerten Poesi!
+    Saadan svandt der Aar og Dage,
+      Døden bar jeg i mit Bryst.
+    — Døden endte Nattens Drømme,
+      og jeg vaagner nu i Lyst;
+    Du er min, vi skal ei skilles,
+      mægtigt svulmer Tankens Strøm;
+    Alle Himlens Himle tone:
+      „<w>Jordelivet er en Drøm!</w>“
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122316" variant="andersen20261001112">
+<head>
+  <title>Studenten</title>
+  <subtitle>(1829.)</subtitle>
+  <firstline>Høit under Taget, hvor Svalen boer</firstline>
+  <source in="xv" pages="78-79"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Høit under Taget, hvor Svalen boer,
+Har ogsaa Studenten sit Kammer;
+Der sidder han nærmere Englenes Chor,
+Trods Stuens og Salens Madamer.
+<pb n="79" facs="093.jpg"/>Paa Væggen hænger hans hele Stads,
+I Lommen er Skillinger fire,
+Paa Bordet ligger <w>Homer</w> og <w>Horats</w>
+Samt mange beskrevne Papire.
+
+Et Tællelys brænder i Stagen smukt,
+Selv skjærer han Aftensmaden.
+Det er saa silde, hans Dør er lukt,
+Kun Vægteren sværmer paa Gaden;
+Lad ham kun sværme i blaa Talar,
+Det rager Studenten jo ikke.
+Han stirrer saa taus gjennem Rudens Glar,
+Seer Stjernerne blinke og nikke.
+
+Han tænker paa mangen en Barndoms-Drøm,
+Imedens han stopper sin Hose;
+Da bliver om Hjertet han ganske øm,
+Hans Kinder see ud som en Rose.
+Han yndes af Mange, har dog ingen Ven,
+End sige en lille Veninde;
+Thi flagre hans Sukke i Natten hen,
+Til Nar for de lystige Vinde.
+
+Men sukke og græde er ingen Plaiseer,
+Undtagen for syge Poeter;
+See! Maanen sidder paa Taget og leer
+Ad ham og ad <w>Povel</w> og <w>Peter</w>.
+Studenten damper sin Pibe ud,
+Og vender saa Lyset i Stagen;
+Saa beder han barnlig en Bøn til Gud,
+Og trækker saa Dynen om Hagen.
+</poetry>
+</body>
+</text>
+
 <text id="andersen2002122608">
 <head>
   <title>Stakkels Mary Anne</title>
-  <subtitle>(Engelsk Folkevise, udsat af <i>J. P. E. Hartmann</i>)</subtitle>
+  <subtitle>(Engelsk Folkevise, udsat af <i>J. P. E. Hartmann.</i>)</subtitle>
   <firstline>Under Gravens Græstørv sover</firstline>
   <notes>
     <note editorial="true">Trykt første gang i <i>Samling af fleerstemmige Mandssange</i> (1852).</note>
   </notes>
-  <source pages="80">
+  <source in="xv" pages="80">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2499,31 +3151,219 @@ Glædens Guld, tag din Betaling Ven!
 <body>
 <poetry>
 Under Gravens Græstørv sover
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Piger, kom kun! græder over
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Falsk var han, som tro hun troede,
 Slangen sig om Hjertet snoede,
-Fred ei meer paa Jorden boede, -
-    Stakkels Mary Anne!
+Fred ei meer paa Jorden boede, —
+  Stakkels Mary Anne!
 
 Bleg blev Kinden, Smilet døde,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Hele Verden syntes øde,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Nær ved Kilden under Borgen,
 Hvor han ikke kom hiin Morgen,<note editorial="true">han] kan</note>
 Stod hun, Billedet paa Sorgen,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 
 Haabet holdt hun til det sidste,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Men saa maatte Hjertet briste,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
 Over Ungdom, Skjønhed, Glæde
 Breder Gravens Græs sit Klæde,
 Egnens Piger Dig begræde,
-    Stakkels Mary Anne!
+  Stakkels Mary Anne!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122317">
+<head>
+  <title>Manden fra Paradiis</title>
+  <subtitle><line>En komisk Fortælling.</line><line>(1830.)</line></subtitle>
+  <firstline>Der var engang en Enke —</firstline>
+  <source in="xv" pages="81-86"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+— Man schreibet von <w>Paris</w>, es habe kein Gefahr, —
+<span lang="da">— Til <w>Paradiis</w> fra os er nu fast ingen Fart. —</span>
+<right><span lang="da"><w>Holbergs</w> „Peder Paars.“</span></right>
+</epigraph>
+<poetry>
+Der var engang en Enke —
+Dog nei! — — jeg maa mig først betænke; —
+Hun havde været det, men var nu gift paany,
+Med En fra <w>Thy</w>.
+(Det maae vi ikke glemme.)
+
+— En Aftenstund, da Manden ei var hjemme,
+Sad hun med Haanden under Kind;
+Selv Theemaskinen var en Smule sovet ind.
+(Den ellers sang en Tone, reen og klar,
+Og førte tidt ved Bordet den bedste Passiar.)
+Fra Jordens Taageland
+Fløi Tankerne til hendes første Mand;
+Hun kunde ei den søde Sjæl forglemme,
+Og ak! den Anden var jo ikke hjemme.
+„Du har det godt!“ udbrød hun. „Fri for Nød
+Du sidder i det <w>abrahamske</w> Skjød,
+Og seer til os, der i den snevre Stue
+Maa plages slemt af Hoste og af Snue.“
+
+Hun taug og faldt igjen i Tanker,
+Da hører hun, hvor det paa Døren banker;
+Hun skotter hen til Krogen,
+„Uh! er der Nogen?“
+(Thi hun var bange for — ja det var hele Tingen —
+At <w>see</w> en Aand i <w>Den</w>, der havde før slet ingen.)
+<pb n="82" facs="096.jpg"/>Nu banker det igjen, og saa gaaer Døren op —
+Men det er ingen Aand, nei En med Kjød og Krop;
+Det er en Haandværkssvend, der nu har sprængt sit Buur,
+Og gaaer fra By til By og seer paa Guds Natur;
+Han gjør Visiter kun, for ei at smægte.
+Sligt kalder man: at <w>fægte</w>.
+
+Han var, det saae hun nok, en sølle En,
+Der gik i dette Liv paa sine egne Been;
+Og som han sagde det, der Noget laae i Tonen,
+Der rørte Konen.
+Hun spurgte ham, hvorfra han kom, hvorhen han gik;
+Og Svaret som hun fik,
+Det var: han drog paa Bursche-Viis
+Nu gjennem <w>Tydskland</w> til <w>Paris</w>. —
+Da blev hun i sit Hjerte glad,
+Hun dækked' op med Øl og Mad,
+Og sagde: „Sæt Sig dog, og spiis!
+Hvad, reiser Han til <w>Paradiis</w>?
+O, Herre Gud! I dette Land
+Der har jeg jo min første Mand!
+Hils ham fra mig og fra vor Datter,
+Og hils ham ogsaa lidt fra Fatter!“
+
+Da mærkede Skjelmen, at ei vor Viv
+I Geographien var meget stiv,
+At hende klang paa ligeviis
+De Navne: <w>Paris</w> og <w>Paradiis</w>.
+Thi faldt han strax i Talen ind:
+„Jeg kjender ham, det gode Skind.“ —
+— „Ak!“ udbrød da hans Hjertenskjær,
+„I altsaa før har været der!
+<pb n="83" facs="097.jpg"/>„Hvor lever dog den søde Skat?“ —
+— „Ak, det er ilde med ham fat!
+Jeg var der for en Maaned siden;
+Da sled han meget suurt paa Tiden,
+Stod tidlig op, kom seent i Seng,
+Og var de Andres Hunde-Dreng.
+Hvad Tøi han fik i Gravens Nat,
+Gik strax itu, det tynde Pjat!
+Af Kjoler har han ikke een,
+Og tænk: han gaaer med bare Been!“ —
+De Ord i hendes Hjerte stak som Syle,
+Og hun begyndte gyseligt at hyle,
+Fik nu, og det i største Hast,
+En Bylt af baade løst og fast,
+Ja Skjorter, Strømper, uldne Sokker,
+(Og jeg veed Pokker,)
+Og bad, mens Øiet stod i Vand:
+„O bring det til min salig Mand,
+Og siig: jeg sender Meer afsted,
+Naar jeg kun seer en Leilighed.
+Ak ja! ak ja! Det er dog haardt,
+Han der skal gaae til Spot og Tort!“
+
+Da Knøsen havde spiist sig mæt,
+Han loved' at besørge det,
+Tog Bylten, takkede og gik;
+Men Konen sad med vaade Blik.
+Thi vil vi springe nogle Timer frem
+Til hendes Mand kom hjem,
+(Jeg mener ham, den <w>sidste</w>,
+Den <w>første</w>, veed I, staaer paa Dødens Liste.) —
+
+<pb n="84" facs="098.jpg"/>„Nu, jeg kan hilse Dig fra salig Thiis.“
+(Saa hed den første Mand; og det er slemt,
+Jeg Navnet har i Førstningen forglemt!)
+„Her var nys En, der gik til Paradiis! —“
+Og nu fortalte hun om ham, som alt var gaaet,
+Og hvad han havde med paa Reisen faaet.
+Men Manden fatted' snart den hele Ting,
+Og i et Spring han sadlede sin allerbedste Hest,
+Og foer afsted, som Skyerne i Blæst.
+Han vilde, sagde han til Konen,
+Dog tale selv en Smule med Personen.
+
+Det var en deilig Nat med Maaneskin og Sligt,
+Der klæder endnu bedre i et elegisk Digt;
+Høit Nattergalen slog, og Uglen peb Discant,
+Og hvad der her var bedst: den rette Vei han fandt,
+Hvor Tyven gik afsted i Maanens blege Straale.
+(Thi mere Lys en Tyv i Grunden ei kan taale.) —
+
+Nu vil vi da med Tyven gaae!
+Saasnart han saae,
+En foer afsted som bare Fanden,
+Han tænkte ganske ret: der har vi Manden,
+Og kastede sin Bylt i Grøften nær ved Krattet,
+Og satte sig derved, thi han var fattet.
+Med skyldfrit Sind han vilde sig forskandse,
+Og sang om „grønne Jomfru-Krandse,“
+Idet han stirrede paa Nattens klare Himmel,
+Til Manden kom og standsede sin Skimmel,
+Og spurgte, uden megen anden Snakken,
+Om ei han havde seet en Mand med Bylt paa Nakken,
+Og, for at give Sagen mere Vægt,
+En Tyveknegt. —
+
+<pb n="85" facs="099.jpg"/>„Jovist!“ var Svaret, „nylig saae jeg En,
+Der gjorde lange Been;
+Saasnart han saae, I vilde ham indhente,
+Svandt han i Skoven, hurtig, som en Glente.
+Men skynd Jer lidt, saa kan i Knegten fange!“
+Den Anden takkede ham mange Gange,
+Og bad ham holde lidt paa Hesten.
+(Nu veed I Resten:)
+Den gode Mand i Skoven sprang,
+Men Tyven sig paa Hesten svang,
+Tog Bylten med, „hyp, — vil du gaae!“
+Det var en Lyst at see derpaa. —
+
+Udmattet, stønnende og bister
+Kom Manden som en vred Philister,
+Men tænk Jer nu hans store Skræk,
+Da ogsaa Hesten her var væk.
+Han raabte: „hov!“ han raabte: „hei!“
+Men Tyven løbet var sin Vei.
+— Da ingen Anden var tilstede,
+Fik Maanen hele Mandens Vrede.
+„Paa slig en Daad Du skinne kan;
+O tvi Dig an!
+Har Du ei hørt, en Tyvehæler
+Rangerer lige med en Stjæler.
+Jo, jo, Du er en deilig En!“ —
+Saa gik han hjem paa sine Been.
+
+„Naa, traf Du ham?“ saa spurgte Konen;
+Men Manden havde nedstemt Tonen
+Og sagde: „Jo, min kjære Skat,
+„Jeg fik ham dog til Lykke fat!
+<pb n="86" facs="100.jpg"/>„Vor bedste Hest jeg gav ham med,
+At han kan komme lidt afsted!“
+— Da blev hans Kone ganske mild:
+„O lille Mand, hvor Du er snild!
+Det maa man dog de Mandfolk skjænke,
+<w>At de kan tænke!</w>“
+
+---
+
+Moralen, som man finder,
+Er, at der gives dumme Qvinder;
+Dog — Mændene i samme Farve spille,
+Men, <w>de kan bedre tie stille!</w>
 </poetry>
 </body>
 </text>
@@ -2531,12 +3371,12 @@ Egnens Piger Dig begræde,
 <text id="andersen2002111307">
 <head>
   <title>Prolog og Epilog</title>
-  <subtitle>(Fremsagte paa et Privattheater ved en Forestilling, givet af Elever fra det kongelige Theater)</subtitle>
+  <subtitle>(Fremsagte paa et Privattheater ved en Forestilling, givet af Elever fra det kongelige Theater.)</subtitle>
   <firstline>En Aftenunderholdning med Bevilling</firstline>
   <notes>
-    <note editorial="true">Epilogen blev trykt første gang i <i>Digte, gamle og nye</i> (1846).</note>
+    <note editorial="true">Epilogen blev trykt første gang i <w>Digte, gamle og nye</w> (1846).</note>
   </notes>
-  <source pages="86-87">
+  <source in="xv" pages="86-87">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2547,39 +3387,90 @@ Egnens Piger Dig begræde,
 <poetry>
 En Aftenunderholdning med Bevilling,
 (Naturligviis maa der Bevilling til;)
-En Aftenunderholdning faaer De, en <i>Udstilling</i>, -
+En Aftenunderholdning faaer De, en <w>Udstilling</w>, —
 Udstilling, ja, det Navn her passe vil,
 Thi det er en Udstilling af Elever,
 Saaledes som Theatret disse har;
 Men da vor Virkekreds er der saa snever,
 At Publicum os neppe bliver vaer,
 Saa ville vi os dristigt dette nærme,
-Og for i Aften glemme alle Baand; -
+Og for i Aften glemme alle Baand; —
 Det er de unge Bier her, som sværme,
 De gaae iaften lidt paa egen Haand,
 Og Publicum vil see hvad her sig rører,
 Og muligt gjette Skjæbnen, som vi faae,
-Om Hoben eller Kunsten vi tilhører,
+<pb n="87" facs="101.jpg"/>Om Hoben eller Kunsten vi tilhører,
 Paa hvilken Plads vi skal i Templet staae;
 Elevens Fremtid ligger mellem Gaader,
 Og Menneskene spaae, men Een kun raader;
 Til Kunstens Maal er Veien heel besværlig;
-Ei ganske <i>ved sig selv</i> man kommer frem,
-Tidt ender man hos <i>Titchen</i> eller <i>Werlich</i>,
+Ei ganske <w>ved sig selv</w> man kommer frem,
+Tidt ender man hos <w>Titchen</w> eller <w>Werlich</w>,
 Hjelp maa der til, en Bølge maa os bære,
 Thi det er ikke nok, Flid og Talent,
 Og denne Bølges Navn er godt bekjendt,
-Den kaldes <i>Publicum</i>, - den for os være! -
+Den kaldes <w>Publicum</w>, — den for os være! —
 
 ---
 
-<nonum><center><sc>Et Par Ord</sc></center></nonum>
-<nonum><center><small><i>Epilog</i></small></center></nonum>
-<center><wrap><small>fremsagt af en af Eleverne, der paa det kongelige Theater endnu kun var brugt til at være Bud eller Tjener</small></wrap></center>
-<resetnum/>Høistærede! - jeg troer De vil mig kjende,
+<nonum><center><sc>Et Par Ord.</sc></center></nonum>
+<nonum><center><small><w>Epilog</w></small></center></nonum>
+<nonum><center><small>(fremsagt af en af Eleverne, der paa det kongelige Theater endnu kun var</small></center></nonum>
+<nonum><center><small>brugt til at være Bud eller Tjener).</small></center></nonum>
+<resetnum/>Høistærede! — jeg troer De vil mig kjende,
 De veed jeg fører ei den lange Snak;
-En kort Replik og saa er Alt tilende -
-Iaften skal jeg sige - ,,Mangetak!''
+En kort Replik og saa er Alt tilende —
+Iaften skal jeg sige — ,,Mangetak!''
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122318">
+<head>
+  <title>Elbkongens Brud</title>
+  <subtitle>(1832.)</subtitle>
+  <firstline>Det er saa stille i Fjendens Leir</firstline>
+  <source in="xv" pages="87-88"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det er saa stille i Fjendens Leir,
+Nu sover Hæren, den drømmer Seier;
+En Eneste vaager paa Kampens Færd,
+Han læner sig til sit gode Sværd,
+Og synger sin Ungdoms glade Drøm,
+Ved den brusende Strøm.
+
+<pb n="88" facs="102.jpg"/>Hvad rører sig vel i Sivet her?
+Det er, som Taage ved Maaneskjær.
+I Vinden flagrer et sølvblaat Liin,
+Der staaer en Qvinde saa fager og fiin,
+Hun lytter og smiler saa mangen Gang,
+Til hans jublende Sang.
+
+Ei Elskov rørte hans unge Bryst,
+Han synger sin Barndoms Smerte og Lyst,
+Og Havfruen aner et bedre Liv.
+Hun hæver sig op fra de grønne Siv,
+Og seer ham i Øiet en eneste Gang,
+Da forstummer hans Sang.
+
+Selv bliver hun bleg og atter rød,
+I Øiet tændes Kjærligheds Glød.
+Hun trykker hans Haand — hvor bæver hans Bryst.
+Han stammer sin Kjærligheds rene Lyst,
+Hun blegner og koldt bryder Læben ud:
+„Jeg er Elbkongens Brud!“
+
+„Ak, havde jeg aldrig hørt din Sang,
+Lev vel, Du seer mig for sidste Gang!“
+Hun er forsvunden — høit Bølgen slaaer! —
+Et blomstrende Siv i Vandet staaer,
+Det visner — see, nu synker det ned!
+Kan Sivet vel døe af Kjærlighed?
+— Trompeten gjalder i Fjendens Leir.
+Ud, til Død eller Seier!
 </poetry>
 </body>
 </text>
@@ -2593,14 +3484,14 @@ Iaften skal jeg sige - ,,Mangetak!''
 <text id="andersen2002122701">
 <head>
   <title><num>I</num>Hvad Herligt ude Du har seet og hørt</title>
-  <subtitle>(Ved hans Hjemkomst fra Udlandet 1835)</subtitle>
+  <subtitle>(Ved hans Hjemkomst fra Udlandet 1835.)</subtitle>
   <indextitle>Til J. P. E. Hartmann ved hans Hjemkomst fra Udlandet 1835</indextitle>
   <firstline>Hvad Herligt ude Du har seet og hørt</firstline>
   <notes>
     <note editorial="true">Trykt første gang som lejlighedstryk: <i>Velkomstsang til J. P. Hartmann, fra hans Venner</i> (1836).</note>
     <note editorial="true">Hartmann hjemkom først i 1836, se Det Kongelige Biblioteks korte Hartmann-biografi <a href="http://www.kb.dk/elib/noder/hartmann/bioudl/index.htm">↬</a>.</note>
   </notes>
-  <source pages="89">
+  <source in="xv" pages="89">
     <title>Samlede Skrifter</title>
     <volume>XV</volume>
     <year>1854</year>
@@ -2646,22 +3537,22 @@ Velkommen! vi Dig ærligt Haanden give!
 <text id="andersen2002122702">
 <head>
   <title>Den 14de Mai</title>
-  <subtitle>(Afsjunget af Musik-Conservatoriets Elever)</subtitle>
+  <subtitle>(Afsjunget af Musik-Conservatoriets Elever.)</subtitle>
   <toctitle><num>II</num>Den 14de Mai</toctitle>
   <indextitle>Til J. P. E. Hartmann den 14de Mai</indextitle>
   <firstline>Maimaaned pynter med Grønt vore Skove</firstline>
   <notes>
     <note editorial="true">Kantate til komponisten J.P.E. Hartmanns fødselsdag, formentlig hans 40-års dag i 1845. Der hentydes til nogle af de kendteste af hans allerede dengang talrige kompositioner. Om Andersen og Hartmann, se Det Kongelige Biblioteks korte biografi <a href="http://www.kb.dk/elib/noder/hartmann/biohca/index.htm">↬</a>.</note>
   </notes>
-  <source pages="90-91"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <source in="xv" pages="90-91"><i>Samlede Skrifter</i>, bind XV (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center><sc>Chor</sc></center></nonum>
+<nonum><center><sc>Chor.</sc></center></nonum>
 Maimaaned pynter med Grønt vore Skove,
 Sangeren fødes, ja, det er en Fest!
-,,Flyv Fugl,  flyv over Furresøens Vove!''
+,,Flyv Fugl, flyv over Furresøens Vove!''
 Syng Du med os, Du synger dog bedst.
 
 Flammen i Øiet er vore Kjerter,
@@ -2669,36 +3560,695 @@ Guldet vi bringe er kun en Sang,
 Men den er født i svulmende Hjerter,
 Mere end Guldet er Hjerternes Klang!
 
-<nonum><center><sc>Vexelsang med Chor</sc></center></nonum>
-    Du skildred' os <i>Jennaros</i> dybe Sjæl,
+<nonum><center><sc>Vexelsang med Chor.</sc></center></nonum>
+    Du skildred' os <w>Jennaros</w> dybe Sjæl,
     Hvad Broderhjertet føle kan og lide,
     Du med Corsarerne en stormfuld Qvel
     Lod os paa høie Tonebølger ride.
 
-    Hvad Bonden følte ved Kong <i>Fredriks</i> Grav,
+    Hvad Bonden følte ved Kong <w>Fredriks</w> Grav,
     Hvad en Skjærsommer-Nat ved Gurre vækker,
     Du os i sikkre Tone-Omrids gav!
 
-<nonum><center><sc>Recitativ</sc></center></nonum>
+<nonum><center><sc>Recitativ.</sc></center></nonum>
     Dyb Sørgemarschen lød, de Dødes Rækker
     Gik med bag Baaren op af Kirkens Gang,
     Da dybt for Kunstens Heros Orglet klang!
 
-<nonum><center><sc>Qvartet</sc></center></nonum>
+<nonum><center><sc>Qvartet.</sc></center></nonum>
     Et Hav af Toner med din Sjæl blev født,
     Det svulmer høitidsfuldt, det smelter sødt.
 
-<nonum><center><sc>Chor</sc></center></nonum>
-    Vi skue op til Dig i Toners Rige
-    Vi slutte os til Dig ved Hjertets Slag,
-    Du blev ved Viv og Børn den Lykkelige,
-    Som ved din Kunst! - Hver Dag er Festens Dag!
+<pb n="91" facs="105.jpg"/><nonum><center><sc>Chor.</sc></center></nonum>
+Vi skue op til Dig i Toners Rige
+Vi slutte os til Dig ved Hjertets Slag,
+Du blev ved Viv og Børn den Lykkelige,
+Som ved din Kunst! — Hver Dag er Festens Dag!
 </poetry>
 </body>
 </text>
 
 </content>
 </section>
+
+<text id="andersen2026122319">
+<head>
+  <title>Den rædselsfulde Time</title>
+  <subtitle>(1826.)</subtitle>
+  <firstline>Kom ei Rundetaarn for nær, er det Midnatstide</firstline>
+  <source in="xv" pages="91-93"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+Es giebt so bange Zeiten,
+Es giebt so trüben Muth,
+Wo Alles sich vom weiten
+Gespenstisch zeigen thut.
+<right><w>Novalis</w>.</right>
+</epigraph>
+<poetry>
+Kom ei Rundetaarn for nær, er det Midnatstide;
+Hvad mig nylig hændte der, skal I faae at vide.
+Paa Bibliotheket hist er ei rart saa silde,
+Thi ved Midnat holde der Aander Dands og Gilde.
+Jeg om Dagen gik derop, for en Bog at laane,
+Gik en Smule deromkring, og kom til at daane;
+Ingen savned' mig, de gik, jeg blev der alene,
+Ak, ved selve Tanken end ryste mine Bene.
+Længe laae jeg i en Krog uden mindste Spratten;
+Da jeg til mig selv nu kom, var det ud paa Natten.
+Jeg er ingen Natte-Helt, derfor blev jeg bange.
+Dybt i Kirken under mig ligge Døde mange;
+Hvis de nu ved Midnatstid kom herop at læse,
+De i Nakken dreied' mig vist min egen Næse.
+Maanen skinnede saa klar, Uglen sang derude,
+Maanens Skin og Uglens Sang flød igjennem Rude:
+<pb n="92" facs="106.jpg"/>Da blev jeg poetisk stemt, Gud maa hvordan vide,
+Og for Øieblikket svandt al min Hjerte-Qvide.
+Ak, men nu slog Klokken Tolv, det var fælt at høre;
+Alle Bøger rundtomkring saae jeg sig at røre.
+Nogle skjændtes, andre sang, Sproget var lidt blandet;
+Som paa Babels-Taarn det klang ganske reent forbandet.
+Alle sprang fra Hylderne, dandsed' med hinanden,
+Jeg var bange for at faae nogle Bind i Panden.
+See, nu blev en Contradands underligt rangeret,
+Mange Bøger dandsed' med, skjøndt uconfirmeret.
+Langs med Væggen stilled' sig store Folianter,
+Det var sikkert satte Folk, eller gamle Tanter.
+Badens Fru <w>Grammatica</w>, smukt forgyldt paa Bagen,
+Kom at engagere mig; jeg blev som et Lagen.
+Ak det krilled' i min Taa, Hjertet steg til Halsen;
+Men jeg slap, <w>Cornelius</w> hende bød til Valsen.
+<w>Atlas</w> af <w>Pontoppidan</w>, klædt i Svinelæder,
+Med Fru <i>Flora danica</i> hist i Dandsen træder;
+<w>Reisers fürgterlige</w> Bog sprang med <w>Iliaden</w>.
+Ak det suste skrækkeligt, som en Storm fra Gaden.
+Fra Musæet lød en Røst: „Hvad er her paa Færde?“
+Og en Landse traadte frem fulgt af tvende Sværde;
+„Schwerenoth! I lærde Pak! Vil I være rolig?
+Unde I ei Helten Ro i sin snevre Bolig?
+Hvad er vel en lurvet Bog mod en Pandser-Plade?
+I er' kun Peermadsens Gang, vi er Østergade!“
+Og nu hugged' Sværdet om, saa der Funker lyste,
+Det var fælt, det kan I troe, al mit Hjerte gyste;
+Bøgerne fik ogsaa Skræk, hvert et Blad jo bæved,
+Som en broget Fuglehær De til Hjemmet svæved',
+Og paa Hylderne i Hast deres Pladser søgte.
+Men hist i Musæet, ak! det langt værre spøgte.
+<pb n="93" facs="107.jpg"/>Op af hver en Askepot steg de Dødes Bene,
+Uh! En Ildstrøm risled' mig gjennem hver en Sene.
+Sylselet jeg følte mig, Døren op jeg sprænger,
+Ak, hvad seer jeg! — Rundetaarn er der ikke længer.
+Støtten lig i <w>Don Juan</w> Taarnet promenerte,
+Men slig Vandring, kan I troe, fælt mig her generte.
+Afgrund for og Aander bag værre er end Døden;
+Maanen stod saa lasket fed, hjalp mig ei i Nøden.
+Som en <w>Sappho</w> stod jeg her, Vinden tog i Kjolen,
+Nede Vægteren jeg saae, blaa som Martsviolen.
+Deilig var min Monolog, Ingen den kan fatte;
+Først jeg selv min Død begræd, lod mig derpaa dratte.
+Vinden peb i Marv og Been, alt mit Indre raaber,
+Men til Lykke havde jeg hos mig Hofmandsdraaber.
+    Au! det var et hæsligt Stød. — — — —
+        — — Himmel! see dog bare,
+Jeg jo ligger i min Seng uden mindste Fare.
+Ak, det Hele var en Drøm, Himlen være lovet!
+Læser, gid Du vaagne maa, dersom Du har sovet!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122320">
+<head>
+  <title>Phantasistykke</title>
+  <subtitle><line>i min egen Maneer.</line><line>(1829.)</line></subtitle>
+  <firstline>I Himlen sidde Guds Engle smaa</firstline>
+  <source in="xv" pages="93-94"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Himlen sidde Guds Engle smaa
+Rundt om det store Catheder;
+De sidde alle med Vinger paa,
+Og blæse saa smukt i Trompeter.
+<pb n="94" facs="108.jpg"/>Om Aftenen lægges Trompeten bort,
+Madonna hun seer det ret gjerne;
+Saa spilles der lystigt — ei Laps eller Kort,
+Der leges med Maane og Stjerne.
+Tidt triller en Stjerne fra Himlen ud,
+Sligt kaldes paa Jorden et Stjerneskud.
+
+I Himlen er der en smuk Musik,
+Og Alt har Hjerte og Stemme;
+Man kjeder sig aldrig et Øieblik,
+Man føler, at her er man hjemme.
+Tidt flyver en lille Engle-Trop
+Herned til de jordiske Dale,
+Og bringer de sovende Smaabørn op
+Til Gud i de himmelske Sale.
+Tidt tage de ogsaa en stakkels Poet,
+At han kan fortælle den Stads han har seet.
+
+O, det er en lystig og underlig Tour,
+Høit op over Ørn, over Ugle.
+Dybt hænger Verden, det gamle Buur,
+Med sine brogede Fugle;
+Smaa-Englene synge saa pænt i Chor,
+Og alle Sphærerne spille.
+O Himlen er saa stor, saa stor!
+Man føler sig ganske lille,
+Den Voxne bliver et Barn igjen;
+Som Børn vi komme i Himmelen.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122321">
+<head>
+  <title>Hjerte-Suk til Maanen</title>
+  <subtitle>(1826.)</subtitle>
+  <firstline>Hulde Maane, stig fra Skyen frem!</firstline>
+  <source in="xv" pages="95-96"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+— — — Liebe
+Kennt der allein, der ohne Hoffnung liebt.
+<right><w>Schiller</w>.</right>
+</epigraph>
+<poetry>
+Hulde Maane, stig fra Skyen frem!
+Solen hviler alt bag Laas og Lukke.
+Ak, Madam, Madam! jeg elsker Dem,
+Vær ei kold mod mine hede Sukke!
+De er bleg, og jeg er ligesaa;
+Begge vandre eensomt vi og ene.
+Hurtigt gaaer De hen ad Himlens Blaa,
+Ogsaa jeg har gode, lange Bene.
+Er det sandt, at Maanen trækker Vand,
+Vil jeg græde mig til Ægtemand.
+
+Hav mig naadig dog i deres Sind!
+Husk den Tid, da jeg var meget lille,
+Da jeg spilled' Skorsteen, Klink og Pind,
+Og fik Riis, skjøndt ei jeg have vilde.
+De har Kundskab om mit Barndoms-Liv,
+Jeg var god — en lille Sukker-Unge,
+Nu jeg er det i Superlativ,
+Men beskedent tier her min Tunge.
+O Madam, Madam! Kom ned til mig!
+Eller ogsaa tag mig op til Dig!
+
+De har hørt saa mangen Elskers Suk,
+Trøstet ham ved Deres kydske Flamme
+Ak! Men mig De svarer ei et Muk,
+Det er ikke christeligt, Madame!
+<pb n="96" facs="110.jpg"/>Gjerne sukked' jeg for Dem paa Spansk,
+Men jeg er ei stiv i Grammatiken.
+Ak, jeg mægter knap at tale Dansk,
+Hjertet synker ned i Kjole-Fikken.
+Skjænker De ei snart mit Hjerte Ro,
+Vist jeg spiller <w>Werther</w> Nummer To.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122322">
+<head>
+  <title>Kometen</title>
+  <subtitle><line>(En Historie.)</line><line>(1829.)</line></subtitle>
+  <firstline>Da Sol stod op, og alle Nattens Terner</firstline>
+  <source in="xv" pages="96-100"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Sol stod op, og alle Nattens Terner
+(Jeg mener Stjerner)
+Med Hast igjennem Himlens Porte flyede,
+En Skrædder sad paa Bordet alt og syede,
+Ved Siden af ham stod et simpelt Fad
+Med Mad.
+Dog nei! man saae Ruiner kun paa Bunden,
+Den tykke Mælk var dybt i Helten svunden,
+Mens Nattergalen slog i Bøgelunden.
+— Med roligt Sind
+Han tænkte nu saa fromt paa Ingenting.
+Da nærmer bondeklædt sig Skjæbnens Dronning,
+Og sælger ham en Krukke fyldt med Honning.
+— Bag Hyldetræet sad de Alfefruer
+Med Graad paa Kind,
+Og for at frelse fløi de nu som Fluer
+I Stuen ind,
+<pb n="97" facs="111.jpg"/>Og summede en Sang for Heltens Øre,
+Hvis Mening var: Du maa ei Krukken røre.
+Men barsk af Væsen,
+Han slog dem med en ulden Lap i Næsen,
+Hver Gang de kom;
+Selv spiste han, til Krukken reent var tom.
+Nu gik der, kan jeg tænke, et Qvarteer,
+Maaskee lidt meer,
+Dog Tiden her gjør ikke stort til Sagen;
+Da — ak, han vidste selv ei hvad,
+Den arme Mand, som han paa Bordet sad
+I lovligt Kald, blev ganske som et Lagen;
+I Læben bed han med de gule Tænder,
+Og begge Hænder
+Mechanisk greb' om de bespændte Lænder,
+Thi dybt derinde
+Jog <w>Boreas</w> med alle sine Vinde,
+Tambourmajoren, tretten Niagaraer,
+Smaa Djævle-Skarer
+Og meget Andet, som jeg ei kan huske,
+Han følte der at pine, save, ruske;
+Da kom hans Hustru fra det nære Kammer,
+Saae al hans Jammer,
+Og spurgte ømt: „hvad er Dig vederfaret?
+Men „au!“ og „au!“ og atter „au!“ var Svaret.
+— En Stund hun hører Mandens dybe Sukke,
+Nu seer hun Fadet og den tomme Krukke,
+Da aner hun, men gyser endnu mere.
+„En Mavesnaps kan ene ham curere!
+„Ak bleg som Døden
+„Han støder paa sit Bord i Morgenrøden!“
+<pb n="98" facs="112.jpg"/>Saa taler hun og flyver, let som Skovens Hind,
+I fire Spring paa Apotheket ind,
+Men stum som Fisken,
+En <w>Niobe</w>, hun staaer saa bleg ved Disken.
+End gik et langt Minut,
+Før Apothekets snilde Substitut
+Forstod Mimiken,
+Og søgte nu paa Hylden efter Drikken.
+Da Vee! Hvad har ei <w>Fanden</w> at bestille,
+Høit under Loftet hang en støvet Krokodille,
+Der gav ham paa Organet for hans Snille
+Et saadant Smæk,
+Saa hele Substituten fik et Knæk.
+— I Hast han nu Madamen expederte,
+Men ak, leverte
+Slig <w>brændbar</w> Luft, som man for Luftballoner laver,
+Men ei for Skrædder-Maver.
+Og med en Fart
+Hun var i Hjemmet snart,
+Og rakte Manden Flasken fyldt med Drikken.
+Men knap til Livs han fik den,
+Før neppe selv han kunde sig forstaae;
+Det var, som om han havde Vinger paa.
+„Ak hvad er det! ak hvad er det!“
+Udbrød han. „See, hvor jeg er let!
+„Saa flink til Beens, — jeg troer, jeg svæver!“
+— Men Skrædderkonen bæver,
+Thi som han gjør fra Bordet lette Hop,
+Gaaer Vinduet op,
+Og som en Luftballon han gjennem Luften stiger.
+Høit Qvinden skriger,
+<pb n="99" facs="113.jpg"/>Men skjøndt hun reiser sig paa Taa,
+Kan hun dog ei den arme Skrædder naae.
+— O hvilket Syn! han svæver over Byen,
+Og svinder som et Stjerneskud bag Skyen. —
+
+---
+
+— — Tre lange Uger gaae med Suk og Graad.
+Nymaanen seiler som en gylden Baad
+Paa Himlens Ocean; med vaade Blikke
+Hun skuer did — men ak! han er der ikke.
+Hun havde tænkt: han kommer nok med Maanen.
+Men ei han kom; — thi falder hun i Daanen.
+Det gik vel siden over,
+Men ikkun lidet hun om Natten sover
+Thi vaagen og i Drømme
+Hun seer sin Skrædder høit paa Luftens Strømme.
+— En Aften sad hun efter vante Skik
+Med Taare-Blik,
+Mens Tappenstregen lystigt lød i Staden;
+Da høres Larm paa Gaden;
+Hun seer derud — ak, stor er Folkevrimlen,
+Thi høit paa Himlen
+Der staaer en stor og underlig Komet,
+Hvis Mage ei de ældste Folk har seet.
+Om Pest, om Krig og Hungersnød man taler,
+Thi see: Kometen den har tvende Haler.
+— De Lærde strømme til fra alle Kanter,
+Besee den i Qvadranter,
+Udregne dens excentriske Ellipser,
+Men knipser
+Tilsidst hinanden over Næsen,
+Thi man er ueens om Kometens Væsen.
+<pb n="100" facs="114.jpg"/>Dens Astronomer
+Beskrive den i flere tykke Tomer;
+I Bladene de flaae hinandens Ære,
+Den hele Stad
+Forglemmer Søvn og Mad,
+Selv Raadet tænker paa, hvordan det dog kan være.
+Da pludselig Kometen
+Nær havde rammet Raadet i Planeten,
+Thi den med eet faldt ned fra Himmel-Scenen,
+Og laae beskedent midt i Rendestenen.
+— Fra Øster og fra Vester
+Løb Folket til at see de sjeldne Rester;
+Selv Skrædderkonen med sin vaade Kind,
+Kom til og rørte i den med en Pind,
+For af de brudte Dele
+At faae et klart Begreb om Tingens Hele.
+Men, som nu Alle søge rundtomkring,
+Hun støder paa et Spænde og en Ring:
+Ved dette Syn hun raaber høit og græder:
+„Ak! Jemini! Kometen er min Skrædder!
+Det er hans Spænde! det er hans Ring!
+Men af ham selv er der Ingenting!!!“
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122323">
+<head>
+  <title>Kometen 1835<footnote>Fremsagt af Jfr. <w>Jørgensen</w> paa Hr. og Mad. <w>Winsløw's</w> Aftenunderholdning paa det kongelige Theater, den 7de Marts 1830.</footnote></title>
+  <firstline>Lad Verden tee sig nok saa lærd, foruden og forinden</firstline>
+  <source in="xv" pages="100-104"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph>
+Saa rædsom en Historie
+Jeg aldrig har oplevet.
+<right><w>Ingemann</w>.</right>
+</epigraph>
+<poetry>
+Lad Verden tee sig nok saa lærd, foruden og forinden,
+Naar først Kometen viser sig, den ryger dog af Pinden.
+<pb n="101" facs="115.jpg"/>Saa seer man, den er ei solid, men saa er det for silde;
+Nu lapser den sig alt for fælt, og derfor gaaer det ilde.
+Ja, hører nu, hvordan det gaaer, og hvad der snart vil hænde;
+Thi <w>siden</w> faae vi neppe Tid at see paa Verdens Ende.
+
+— Omtrent naar Tappenstregen slaaer,
+Naar Vægteren paa Gaden gaaer,
+Og synger høit mod Skyen,
+Mens <w>Flyveposten</w> flagrer over Byen:
+Da viser sig Kometen stor og rød;
+Men hver Mand troer: „O det har ingen Nød,
+Den gaaer nok over!“
+Selv Byens Magistrat med denne Tanke sover.
+— Men ak! Kometen kjender ei til Hvile,
+I hver Minut den løber hundred' Mile;
+Den imod vor Jord fremrykker,
+Men slaaer os ikke lige strax i Stykker.
+Nei, den gjør os en anden stor Fortræd,
+<w>Den ta'er vor Jord paa Slæbetouget med.</w>
+
+„Ak!“ sukke gamle Folk og falde hen i Daanen:
+„Hvi løb den ikke heller af med Maanen!“
+— „<span lang="de">Und immer weiter</span>, hop, hop, hop!“
+Vi fare Alle i Galop;
+Men at vor Jord saaledes galoperer,
+Just ei generer.
+Man holder meget jo af <w>Galopade</w>,
+Paa Baller, som paa Østergade;
+Man kjender Touren, holder let Balancen;
+Men Jorden — ak! den taber Contenancen.
+Ved disse nye Spring
+Den glemmer reent, at dreie sig omkring.
+<pb n="102" facs="116.jpg"/>Fra <w>Maribo</w> man hører Klager,
+„Som Mange megen Skræk indjager;“
+Man mærker, det er ilde fat,
+Kometen bli'er i Bladet sat,
+Men ak! Den løber dog afsted,
+Og Jorden — ja, den løber med.
+
+Da mærker man, selv hos det mindste Noer,
+At Dandse-Organet i Hjertet boer;
+Thi Hjertet hopper fra Bryst til Hals,
+Som i Wiener-Vals.
+— Snart er' vi Solen ganske nær,
+Af Hede tabe vi vort Veir;
+Enhver gjør Vind — men ak, for lidt.
+Med de bekjendte korte Trit,
+Og Arme, som Græshoppe-Been,
+De unge Damer løbe hver og een,
+Gjør Vind paa Gaden op og ned;
+Men Luften bliver lige hed.
+— Tilsidst vi Solen dog passere;
+Men mange fede Folk crepere,
+Og Bladene, ak ja! — de komme slemt tilkort,
+Thi alt hvad Vand er, tørres ganske bort.
+
+Men lad det gaae med Verden som det vil,
+Man vænner sig dertil.
+Snart gaaer Enhver til sine gamle Skikke,
+Man frygter ikke,
+Man holder Baller, drikker Thee og snakker,
+— Jeg takker!!!!
+Men ei Kometen falder os i Talen.
+Tilsidst faaer den dog Lyst at røre os med Halen;
+<pb n="103" facs="117.jpg"/>Men neppe er det skeet,
+Saa gaaer det galt med Jord og med Komet.
+O, kunde vi Halen dog englisere,
+Saa skulde vi ikke saa brat crepere!
+Betænk, hvilken „fürgterlig Ildebrand!“
+— Fælt sprutter Jorden af polemisk Vand;
+Men ei det nytter, den gaaer reent itu.
+Men kan det trøste, nu,
+Saa gaaer det ei Kometen meget bedre,
+Thi <w>den</w> og <w>vi</w> med Alt gaae da til vore Fædre. —
+
+O hvilken Virvar dog i vor Natur!
+I Nakken faae vi den chinesiske Muur,
+Ja Rundetaarn og selv Theatret vælter,
+I Taschenbücher man paa Gaden ælter,
+Og tænk en Gang — de brænde!
+Nu hører man et Knald, og saa har Verden Ende. —
+
+Men som en Phønix, mærk mit Ord,
+Snart af Kometen og vor Jord
+En Klode danner sig paa ny,
+Med Folk og Fæ, med Mark og By.
+Men deres Storhed ei vi fatte,
+Mod dem er' vi kun Paddehatte;
+Forstanden tred've Grader naaer.
+(Mod dem var <w>Plato</w> selv et Faar.)
+De skrive, skrive og studere,
+Spadsere
+I Luften, grave dybt i Jorden;
+Da finde de baade i Syd og Norden
+Ret tydeligt Spor af en Verden før,
+Og det er vores, som det sig bør.
+<pb n="104" facs="118.jpg"/>Man finder Folk — ja hele Lag,
+Med Ordner baade for og bag;
+Men man tør ikke Personerne røre,
+Thi de ere skjøre. —
+Ja, hvad som findes, selv mindste Kat,
+Betragtes strax som en gylden Skat.
+Saaledes, Kjære,
+Vi komme engang i Agt og Ære,
+Faae Plads paa Museum, i Kirke og Slot;
+Som Antiqviteter de os vil vise.
+O lader os Alle Kometen prise!
+<w>Naar Enden er god, er jo Alting godt!</w>
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122324">
+<head>
+  <title>Rosenknoppen</title>
+  <firstline>Rosenknop saa fast og rund</firstline>
+  <source in="xv" pages="104-105"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Rosenknop saa fast og rund,
+Deilig som en Pigemund!
+Jeg Dig kysser, som min Brud,
+Yndigt meer Du springer ud.
+Nok et Kys Dig Læben sender,
+  Føl hvor jeg brænder!
+
+Jeg vil skrifte, som sig bør:
+Ingen har jeg kysset før!
+Ingen Pige venter mig,
+Rose, jeg maa kysse Dig!
+Ak, Du ei min Længsel kjender,
+  Føl hvor jeg brænder!
+
+<pb n="105" facs="119.jpg"/>Med hvert Kys Du faaer en Sang,
+Naar Du da er Støv engang,
+Sangen kalder Dig ihu,
+Ingen kyssed' mig, kun Du.
+Kun ved Dig jeg Kysset kjender.
+  Føl hvor jeg brænder.
+
+Danmarks Døttre ved min Grav
+Sige for hver Sang, jeg gav:
+„Han just havde Kys fortjent!“
+Herligt sagt, men lidt for seent,
+Løn mig mens jeg er ilive!
+  Kys I mig give!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122325">
+<head>
+  <title>De to Fugle</title>
+  <firstline>Der bygger en Fugl her dybt i mit Bryst</firstline>
+  <source in="xv" pages="105-106"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der bygger en Fugl her dybt i mit Bryst,
+Saa langt fra Blad og fra Grene;
+Den synger i Smerte og selsom Lyst,
+Fordi den sidder saa ene.
+Den tør kun slynge sig fast til Gud,
+Og see gjennem Øinenes Rude ud!
+
+For hende den synger sin Sorg og Lyst,
+Ved Nætter og lyse Dage;
+Der bygger en Fugl i hendes Bryst,
+Den søger den sig som Mage.
+Den titter ogsaa fra Øiets Blaa —
+Mon Fuglen ikke kan Fuglen forstaae?
+
+<pb n="106" facs="120.jpg"/>Hos mig den synger Alt, hvad den veed,
+Mit Liv, min Tanke, min Stræben;
+Den selv forraader min Kjærlighed,
+Der flygted bly for Læben.
+Den synger sin dybe Sorg og Lyst,
+Men Svar har ei Fuglen i hendes Bryst.
+
+Den seer saa taus gjennem Rudens Glar,
+Og det gjør mig sorgfuld og bange.
+Fortjener ei Fuglen det mindste Svar,
+For Hjertets de dybe Sange?
+Den fattige Fugl et Hjerte bær',
+Saa tro, som den med de gyldne Fjer!
+
+Den synger og sørger sig vist ihjel —
+En Anden kan Bruden fæste,
+Og hun — ja hun glemmer Fuglen vel,
+Og det er jo ogsaa det Bedste!
+De to var' ei for hinanden skabt',
+Nu, døer den ene, hvad er saa tabt!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122326">
+<head>
+  <title>Spillemanden</title>
+  <firstline>I Landsbyen gaaer det saa lystigt til</firstline>
+  <source in="xv" pages="106-107"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Landsbyen gaaer det saa lystigt til,
+Der holdes et Bryllup med Dands og Spil;
+Der drikkes Skaaler i Viin og Mjød,
+Men Bruden ligner en pyntet Død.
+
+<pb n="107" facs="121.jpg"/>Ja død hun er for sin Hjertenskjær,
+Thi han er ikke som Brudgom her,
+I Krogen staaer han med Sorgen sin,
+Og spiller saa lystigt paa Violin.
+
+Han spiller til Lokkerne blive ham graae,
+Han spiller saa Strængene briste maae,
+Til Violinen med Sorg og Gru
+Han trykker mod Hjertet reent itu.
+
+Det er saa tungt, saa knusende tungt,
+At døe mens Hjertet endnu er ungt!
+Jeg mægter ei længer at see derpaa!
+Jeg føler det gjennem mit Hoved gaae.
+
+See, Mændene holde ham fast i Favn —
+— Men hvorfor nævne I mig ved Navn?
+<w>Vor Herre</w> bevare Enhvers Forstand!
+Jeg selv er en fattig Spillemand.
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122327">
+<head>
+  <title>Bøgetræet</title>
+  <firstline>Høi og stolt jeg Kronen bar</firstline>
+  <source in="xv" pages="107-108"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">„Träume sind Schäume.“</epigraph>
+<poetry>
+Høi og stolt jeg Kronen bar,
+Ægte jo min Stamme var.
+Mine Børn, de stolte Grene,
+Havde Alting paa det Rene,
+<pb n="108" facs="122.jpg"/>Fik ei Skjænd og fik ei Hug,
+Drak kun Sol og Morgen-Dug:
+Alt har jeg som Moder gjort.
+De maae blive noget Stort —
+Tænkte jeg — det kan ei feile.
+Som en Skibsmast hver skal seile
+Lystigt over salten Vande,
+See og sees i fjerne Lande.
+Men af tretten, jeg har havt,
+<w>Een</w> blev kun et Kosteskaft.
+Gjærdestave blev de tre,
+Men de <w>ni</w>, o bittre Vee!
+De fik dog den værste Ende,
+De blev kun til Pindebrænde!
+</poetry>
+</body>
+</text>
+
+<text id="andersen2026122328">
+<head>
+  <title>„Pjat, Pjat!“</title>
+  <subtitle>(1832)</subtitle>
+  <indextitle>Pjat, Pjat!</indextitle>
+  <firstline>Om Theebordet sidde de Damer smukt</firstline>
+  <source in="xv" pages="108-109"><i>Samlede Skrifter</i>, bind XV (1854).</source>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Om Theebordet sidde de Damer smukt,
+Ak, Munden er aldrig paa dem lukt:
+          Pjat! Pjat!
+Den Ene taler om Silke og Baand,
+Den Anden viser sin hvide Haand,
+Den Tredie er poetisk stemt,
+Hun sværmer, og stiger, saa det er slemt.
+          Pjat! Pjat!
+
+Om Ballerne snakkes der bredt og vidt,
+Ja Politiken faaer ogsaa sit
+          Pjat! Pjat!
+<pb n="109" facs="123.jpg"/>Ved Bordet sidder en Mandsperson,
+Han er saa rar i Conversation;
+Han smiler og skjænker dem Videts Mjød,
+Og Damerne sige: „hvor han er sød!“
+          Pjat! Pjat!
+
+Nu tager man da Theatret fat,
+Saa komme de først i den rette Pjat.
+          Pjat! Pjat!
+Tilsidst skrider Natten endelig frem,
+Men saa — ja saa skal der følges hjem.
+Det hjelper ikke at krybe i Skjul;
+Nu gaaer det først som en Kjep i et Hjul:
+          „Pjat! Pjat!
+          Pjat! Pjat!“
+</poetry>
+</body>
+</text>
 
 <text id="andersen20261212511" variant="andersen2001091301" ignore-tests="loose-letters">
 <head>
@@ -2830,7 +4380,7 @@ Her seer man »<w>Formens evige Magie.</w>«
   <toctitle><num>2</num>Med Lamartines Reise i Orienten</toctitle>
   <indextitle>Med Lamartines Reise i Orienten</indextitle>
   <firstline>Imellem Bogens Ryg og Rand</firstline>
-  <source pages="17"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="17"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2848,7 +4398,7 @@ Du finder det hele Østerland.
   <toctitle><num>4</num>Med en Tøffel</toctitle>
   <indextitle>Med en Tøffel</indextitle>
   <firstline>Dertil er Du dog ei istand</firstline>
-  <source pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2866,7 +4416,7 @@ At sætte denne over din Mand.
   <toctitle><num>5</num>Med en Pidsk</toctitle>
   <indextitle>Med en Pidsk</indextitle>
   <firstline>Du faaer en Pidsk, som det sig bør</firstline>
-  <source pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2886,7 +4436,7 @@ Her inden fire Vægge.
   <toctitle><num>6</num>Med en Bog-Kniv</toctitle>
   <indextitle>Med en Bog-Kniv</indextitle>
   <firstline>Med denne Kniv kan Du sprætte op</firstline>
-  <source pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2904,7 +4454,7 @@ Og see hver Tanke i Bogens Krop.
   <toctitle><num>7</num>Med en Felt-Flaske</toctitle>
   <indextitle>Med en Felt-Flaske</indextitle>
   <firstline>Mens Sneen fyger hid og did</firstline>
-  <source pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="18"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2924,7 +4474,7 @@ Det er en Morgen-Lærke.
   <toctitle><num>9</num>Med H. C. Andersens Eventyr</toctitle>
   <indextitle>Med H. C. Andersens Eventyr</indextitle>
   <firstline>Her har Du Nøglen, om jeg saa tør sige</firstline>
-  <source pages="19"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="19"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2942,7 +4492,7 @@ Der aabner Dig Slots-Haven i hans Rige.
   <toctitle><num>14</num>Med en Smørkande</toctitle>
   <indextitle>Med en Smørkande</indextitle>
   <firstline>Vers og Smør ei passe sammen</firstline>
-  <source pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2962,7 +4512,7 @@ Som en Juleblomst skal staae.
   <toctitle><num>16</num>Med en Visker</toctitle>
   <indextitle>Med en Visker</indextitle>
   <firstline>Du som staaer der og smidsker</firstline>
-  <source pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2982,7 +4532,7 @@ Men Du fortjente to.
   <toctitle><num>17</num>Med et Speil</toctitle>
   <indextitle>Med et Speil</indextitle>
   <firstline>Lykkens Yndling er Du af Naturen</firstline>
-  <source pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="20"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3007,7 +4557,7 @@ Dette Speil, det viser dit Portrait.
   <toctitle><num>21</num>Med en Bronze-Hest som Papirpresser</toctitle>
   <indextitle>Med en Bronze-Hest som Papirpresser</indextitle>
   <firstline>Her kommer en Hest paa flyvende Fire</firstline>
-  <source pages="21"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="21"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3039,7 +4589,7 @@ Og staaer i Tøir paa en Tanke-Skat.
   <toctitle><num>I</num>Paa Grevindens Fødselsdag</toctitle>
   <indextitle>Paa Grevindens Fødselsdag</indextitle>
   <firstline>Der er et Sted paa en af Danmarks Øer</firstline>
-  <source pages="31-32"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="31-32"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3080,7 +4630,7 @@ Dig glæde for det Gode, Du har gjort!
   <subtitle>(1849)</subtitle>
   <indextitle>En Glædes-Fest i Dag vi har</indextitle>
   <firstline>En Glædes-Fest i Dag vi har</firstline>
-  <source pages="34-35"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="34-35"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3148,7 +4698,7 @@ Vor Moder, vor Veninde!
   <pictures>
     <picture artwork="kunst/collinske-gaarden-amaliegade-19aarh" />
   </pictures>
-  <source pages="68-69"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="68-69"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <places>
     <place ref="collinske-gaard" relation="subject" primary="true"/>
     <place ref="amaliegade" relation="mentioned"/>
@@ -3194,7 +4744,7 @@ Held ham, vor Stolthed og vor Kjærlighed!
 <head>
   <title>Med „Molbechs Eventyr“</title>
   <firstline>Her aabnes Dig et Slot med tusind Sale</firstline>
-  <source pages="71-72"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="71-72"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3235,7 +4785,7 @@ Men han er bare for det - Færgemand.
   <toctitle><num>V</num>Herman Løvenskjold</toctitle>
   <indextitle>Herman Løvenskjold</indextitle>
   <firstline>Du gav Sylphiden smukke Tonevinger</firstline>
-  <source pages="74"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="74"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3258,7 +4808,7 @@ Ved det hun just forfølge vil, - Geni!
   <pictures>
     <picture artwork="marstrand/carstensen-1844" />
   </pictures>
-  <source pages="75"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="75"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3287,7 +4837,7 @@ Hvo svinger Glædens Tryllestav som Du.
   <toctitle><num>IX</num>A. Böttger</toctitle>
   <indextitle>A. Böttger</indextitle>
   <firstline>Du førte os til Byrons Guld</firstline>
-  <source pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3314,7 +4864,7 @@ Der kun opruller Lykke.
   <toctitle><num>X</num>B. v. Beskov</toctitle>
   <indextitle>B. v. Beskov</indextitle>
   <firstline>Du Kjærlige, Du Milde, med et Hjerte som Faa</firstline>
-  <source pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3337,7 +4887,7 @@ Beskeden og saa rig dog paa Digtekunstens Skatte;
   <toctitle><num>XI</num>Fru v. Beskov</toctitle>
   <indextitle>Fru v. Beskov</indextitle>
   <firstline>Din Sjæl er blød og gjennemsigtig selv</firstline>
-  <source pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="76"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3362,7 +4912,7 @@ Til Dig betroer sig gjerne da hver Een.
   <toctitle><num>XII</num>Miss Roß</toctitle>
   <indextitle>Miss Roß</indextitle>
   <firstline>Da Skotlands Skjalde i Bjergene sang</firstline>
-  <source pages="77"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="77"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3380,7 +4930,7 @@ Skotlands Tidsel som Rose udsprang.
   <toctitle><num>XIII</num>Fru Bournonville</toctitle>
   <indextitle>Fru Bournonville</indextitle>
   <firstline>Hvem Gud har kjær gav han Geniets Flamme</firstline>
-  <source pages="77"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="77"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3410,7 +4960,7 @@ Hans Navn, hans Lykke, blev dit Hjertes Værk.
   <toctitle><num>XIV</num>Frøken Christy Hohlenberg</toctitle>
   <indextitle>Frøken Christy Hohlenberg</indextitle>
   <firstline>Fra Hindostan, - som Digterne jo sige</firstline>
-  <source pages="77-78"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="77-78"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3436,7 +4986,7 @@ Som Norden sjelden veed og sjelden troer.
   <toctitle><num>XV</num>I Fru Tesdorphs Stambog</toctitle>
   <indextitle>I Fru Tesdorphs Stambog</indextitle>
   <firstline>Hvor Luther talte og hvor Goethe sang</firstline>
-  <source pages="78"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="78"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3463,7 +5013,7 @@ Dig blomstre Livets Rose frisk og længe!
   <title><num>3</num>Dagen stiger</title>
   <indextitle>Dagen stiger</indextitle>
   <firstline>Dagen stiger</firstline>
-  <source pages="107"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="107"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3485,7 +5035,7 @@ Alle Smaa-Blomsterne høre derpaa.
   <subtitle>(Rom 1840)</subtitle>
   <indextitle>Op til de vaade Øer, hvor Vinden blæser koldt</indextitle>
   <firstline>Op til de vaade Øer, hvor Vinden blæser koldt</firstline>
-  <source pages="107-108"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="107-108"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3505,7 +5055,7 @@ Og bitter er den Taare der flyder paa min Kind.
   <title><num>7</num>Jeg gav dem mit fulde Hjerte</title>
   <indextitle>Jeg gav dem mit fulde Hjerte</indextitle>
   <firstline>Jeg gav dem mit fulde Hjerte</firstline>
-  <source pages="108"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="108"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3528,7 +5078,7 @@ Traadte mig med deres Hæl.
   <toctitle><num>11</num>Til en ung Billedhugger</toctitle>
   <indextitle>Til en ung Billedhugger</indextitle>
   <firstline>Naar snart Du staaer i Rom i Mindets Sale</firstline>
-  <source pages="109"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="109"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3546,7 +5096,7 @@ Saa Eccho runger i Europas Dale:
   <title><num>12</num>Amagerbonden har hollandsk Blod</title>
   <indextitle>Amagerbonden har hollandsk Blod</indextitle>
   <firstline>Amagerbonden har hollandsk Blod</firstline>
-  <source pages="109"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="109"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3567,7 +5117,7 @@ Men han er dansk i sin Gulerod.
   <toctitle><num>14</num>Til Fru Mortier de Fontaine</toctitle>
   <indextitle>Til Fru Mortier de Fontaine</indextitle>
   <firstline>Du Sangens Datter, lad fra Danskens Strand</firstline>
-  <source pages="110"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="110"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3585,7 +5135,7 @@ Om Svealandets Sagn og Deilighed!
   <title><num>27</num>Imellem fattigt Græs og Urt</title>
   <indextitle>Imellem fattigt Græs og Urt</indextitle>
   <firstline>Imellem fattigt Græs og Urt</firstline>
-  <source pages="113"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="113"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3607,7 +5157,7 @@ Men hvad af Gud der i den boer!
   <toctitle><num>28</num>Med „I Sverrig“ til en dansk Maler</toctitle>
   <indextitle>Med „I Sverrig“ til en dansk Maler</indextitle>
   <firstline>I Nabolandet er en Billedskat</firstline>
-  <source pages="113"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="113"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3625,7 +5175,7 @@ Modtag lidt Guldstøv, som jeg der har fundet!
   <title><num>32</num>Tilfreds i sit Hjerte og glad i sit Sind</title>
   <indextitle>Tilfreds i sit Hjerte og glad i sit Sind</indextitle>
   <firstline>Tilfreds i sit Hjerte og glad i sit Sind</firstline>
-  <source pages="114"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="114"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3646,7 +5196,7 @@ Naar ikke Hjertet i Glæde kan slaae.
   <toctitle><num>35</num>Storken</toctitle>
   <indextitle>Storken</indextitle>
   <firstline>Storken bringer os alle de Smaa</firstline>
-  <source pages="115"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="115"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3669,7 +5219,7 @@ Saa skal han Characteren faae:
   <toctitle><num>37</num>Til H. C. Lumbye</toctitle>
   <indextitle>Til H. C. Lumbye</indextitle>
   <firstline>Min fyenske Landsmand, som med Toner smukt</firstline>
-  <source pages="116"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="116"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <places>
     <place ref="tivoli" relation="mentioned"/>
   </places>
@@ -3695,7 +5245,7 @@ En ny Ole Lukøie Galopade.<note>En saadan blev componeret af Hr. Lumbye og spil
   <title><num>38</num>I Graven gjemmes vor Jordlivs Kjole</title>
   <indextitle>I Graven gjemmes vor Jordlivs Kjole</indextitle>
   <firstline>I Graven gjemmes vor Jordlivs Kjole</firstline>
-  <source pages="116"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="116"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3711,7 +5261,7 @@ Naar vi gjør Reisen til andre Sole!
   <title><num>46</num>Mildt paa din Pande læser man: Fyrstinden</title>
   <indextitle>Mildt paa din Pande læser man: Fyrstinden</indextitle>
   <firstline>Mildt paa din Pande læser man: Fyrstinden</firstline>
-  <source pages="118"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="118"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3732,7 +5282,7 @@ Men i dit Øie - Moderhjertet - <i>Qvinden</i>.
   <toctitle><num>50</num>Paa Ballet</toctitle>
   <indextitle>Paa Ballet</indextitle>
   <firstline>Som Dandsens Toner svinde Livets Lykke</firstline>
-  <source pages="120"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="120"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3755,7 +5305,7 @@ Men borte er hun, som en deilig Drøm.
   <toctitle><num>52</num>Indskrift paa en ny Bygning</toctitle>
   <indextitle>Indskrift paa en ny Bygning</indextitle>
   <firstline>Hvo der vil sætte Huus efter hver Mands Sind</firstline>
-  <source pages="120"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="120"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3777,7 +5327,7 @@ Han bygger et Huus hen i Veir og Vind.
   <toctitle><num>53</num>Til Axel Fredstrup</toctitle>
   <indextitle>Til Axel Fredstrup</indextitle>
   <firstline>Er ,,Lykkens Blomst'' end kastet hen</firstline>
-  <source pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3803,7 +5353,7 @@ Her i den lille Nisse.
   <dates>
     <event>1853-08-18</event>
   </dates>
-  <source pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3830,7 +5380,7 @@ Kan Dansken nu Himmelbjerget naae.
   <toctitle><num>55</num>Under en ung afdød Piges Portrait</toctitle>
   <indextitle>Under en ung afdød Piges Portrait</indextitle>
   <firstline>Igjennem hendes Øines Dyb man saae</firstline>
-  <source pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="121"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3853,7 +5403,7 @@ Fra Hjertets Hjem ind i Guds Herlighed.
   <toctitle><num>56</num>Broderet paa et Guitarbaand</toctitle>
   <indextitle>Broderet paa et Guitarbaand</indextitle>
   <firstline>Sang i Hjerte, Sværd i Haand</firstline>
-  <source pages="122"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="122"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3874,7 +5424,7 @@ Over Dig den danske Aand.
   <toctitle><num>57</num>Foran i et Exemplar af „Eventyr“</toctitle>
   <indextitle>Foran i et Exemplar af „Eventyr“</indextitle>
   <firstline>Bogladen er en sand Aladdins Hule</firstline>
-  <source pages="122"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="122"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3901,7 +5451,7 @@ Hvad Mængden kalder: ,,Børne-Eventyr''.
   <toctitle><num>58</num>Ved et Barns Død</toctitle>
   <indextitle>Ved et Barns Død</indextitle>
   <firstline>Dit Øie loe, din Kind var rød</firstline>
-  <source pages="122-123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="122-123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <keywords>balladestrofe</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -3927,7 +5477,7 @@ Vi mindes Dig - og græde!
   <toctitle><num>59</num>Til Sangerinden Madam Simonsen</toctitle>
   <indextitle>Til Sangerinden Madam Simonsen</indextitle>
   <firstline>At Nattergalens Sang og Droslens Slag</firstline>
-  <source pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3954,7 +5504,7 @@ Vor Tak i Versets Toner naae dit Øre.
   <dates>
     <event>1853-03-30</event>
   </dates>
-  <source pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3977,7 +5527,7 @@ Du ædle Qvinde, sjeldne Kunstnerinde.
   <toctitle><num>61</num>Cavaleren til sin Dame</toctitle>
   <indextitle>Cavaleren til sin Dame</indextitle>
   <firstline>Jeg kom herhen for de Vandlidte</firstline>
-  <source pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="123"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3995,7 +5545,7 @@ Og jeg gaaer hjem blandt de Brandlidte.
   <toctitle><num>62</num>I Dandsen</toctitle>
   <indextitle>I Dandsen</indextitle>
   <firstline>Jeg dandser længe, jeg dandser kort</firstline>
-  <source pages="124"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="124"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4018,7 +5568,7 @@ Og det er jo altid Noget.
   <toctitle><num>65</num>Inscriptioner i Bazaren for Sygehjemmet 1854</toctitle>
   <indextitle>Inscriptioner i Bazaren for Sygehjemmet 1854</indextitle>
   <firstline>For Pengene, som til Conditoren gaaer</firstline>
-  <source pages="125"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="125"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4041,7 +5591,7 @@ Her vinder Du altid - Taknemligheds Guld!
 <head>
   <title>Den unge Herr Petersen</title>
   <firstline>Og det var den unge Herr Petersen</firstline>
-  <source pages="144"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="144"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4077,7 +5627,7 @@ Og Rollingerne ligesaa.
   <toctitle><num>I</num>Ved en Forestilling af Familien Price</toctitle>
   <indextitle>Ved en Forestilling af Familien Price</indextitle>
   <firstline>Nu er det Vinter, det vi Alle føle</firstline>
-  <source pages="150-151"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="150-151"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <keywords>holberg,oehlenschlaeger</keywords>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4126,7 +5676,7 @@ Betragt den med den gamle Kjærlighed.
   <toctitle><num>II</num>I lignende Anledning, fremsagt af Carl Price</toctitle>
   <indextitle>I lignende Anledning, fremsagt af Carl Price</indextitle>
   <firstline>Prologen er altid en Slags Bouquet</firstline>
-  <source pages="151-152"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="151-152"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4170,7 +5720,7 @@ Velkommen! Gid De maae sige det samme!
   <toctitle><num>III</num>Ved en givet Forestilling til Indtægt for „den blinde Soldat“</toctitle>
   <indextitle>Ved en givet Forestilling til Indtægt for „den blinde Soldat“</indextitle>
   <firstline>Tillad jeg siger hvad De alt veed</firstline>
-  <source pages="152-153"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="152-153"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4218,7 +5768,7 @@ Og nu er Aftnen en Glædesfest.
   <toctitle><num>IV</num>Fremsagt af Hr. Ch. Schmidt ved hans Sommerforestilling i Casino 1853</toctitle>
   <indextitle>Fremsagt af Hr. Ch. Schmidt ved hans Sommerforestilling i Casino 1853</indextitle>
   <firstline>Borddandsen kjender De! Ja De har kjendt den</firstline>
-  <source pages="153-154"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="153-154"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4254,7 +5804,7 @@ Ved Deres Bifald gaaer min Feber bort!
   <subtitle>(Til hans Forældre og Sødskende)</subtitle>
   <indextitle>Grev Joachim Moltke-Bregentved</indextitle>
   <firstline>Tænk kun paa ham hvis Støv er Graven bragt</firstline>
-  <source pages="190-191"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <source in="xvi" pages="190-191"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
