@@ -78,7 +78,7 @@ De antikke grupper bruger `nationality` til den moderne kode for flagopslag.
 `un` bruges som en praktisk "uden fast landegruppe"-gruppe og sorteres efter danske regler.
 
 Nationaliteter skal findes i flagopslaget i `common/flags.js`. Det understøtter
-`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `is`,
+`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `hu`, `is`,
 `ch`, `at`, `pt`, `cz`, `tr` og `fo`. Fx bevarer Runeberg sin gruppering under »andre«:
 
 ```xml
@@ -103,6 +103,7 @@ Sprogkoder, som buildet accepterer i dag:
 - `is`
 - `fo`
 - `cs`
+- `hu`
 - `un`
 - `it`
 

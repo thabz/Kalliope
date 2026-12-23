@@ -29,7 +29,14 @@
 <head>
   <toctitle>Tilegnelse</toctitle>
   <firstline>I rastløs Virken og med livfuldt Øie</firstline>
+  <dates>
+    <written>1863-11-03</written>
+  </dates>
   <source facsimile-pages="18-23"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -54,9 +61,7 @@ Og Kraftens skjulte Liv, i Stoffets Vexlen rummet.
   Sig Møllen hæver, fuldt endnu bevaret,
 Men med hvert Omrids dog i blanke Luer klaret.
 
-<pb n="None" facs="018.jpg"/><nonum><center>IV</center></nonum>
-
-   Men Tidens Krav, hvor trindt om Jord de stige,
+<pb n="IV" facs="018.jpg"/>   Men Tidens Krav, hvor trindt om Jord de stige,
    Har samme Røst og tolke samme Trang:
    En rig Formæling af det Virkelige
    Med Tanken, som sig over Jorden svang.
@@ -76,9 +81,7 @@ Og Nordens Aand er vakt og vil til Verden tale.
    Med Nordlyspragt dens Straaler høit sig mælde,
 Da Baunet morgenrødt slog ud fra norske Fjelde.
 
-<pb n="None" facs="019.jpg"/><nonum><center>V</center></nonum>
-
-   Og Folket, see, det har jo lyse Drømme,
+<pb n="V" facs="019.jpg"/>   Og Folket, see, det har jo lyse Drømme,
    Skjønt om dets Himmel tykner sig en Sky;
    Den gamle Drage, den vil ud at svømme
    Og vender Stavnen høit mod Kampens Gny.
@@ -98,9 +101,7 @@ Staaer blank som Skjolderand en Vagt af klare Tanker.
    De Glimt, som dybt i Tidens Nat sig brøde,
 Men hvori Livets Aand skal Verdenslivet møde.
 
-<pb n="None" facs="020.jpg"/><nonum><center>VI</center></nonum>
-
-   Men de, som flokkes ved den høie Skole
+<pb n="VI" facs="020.jpg"/>   Men de, som flokkes ved den høie Skole
    Og der om større Synskraft banke paa,
    Tit fik de kolde Glimt af Aandens Sole,
    Der ikke Sjælens egen Ild kan naae.
@@ -120,9 +121,7 @@ Det gnistrer ud saa sært, saa glimtfuldt af Din Viden.
    Naar det gaaer frem, er Ungdom med til Legen,
 Den lokker Fartens Hast — og aldrig har den svegen!
 
-<pb n="None" facs="021.jpg"/><nonum><center>VII</center></nonum>
-
-   Ja, Danmarks Ungdom høit og lydt skal sande:
+<pb n="VII" facs="021.jpg"/>   Ja, Danmarks Ungdom høit og lydt skal sande:
    Du Tankens Liv gav Flammedaab i Ord,
    Og Aandens Lysning saae den paa Din Pande,
    Og som en Susen det i Luften foer. --
@@ -142,9 +141,7 @@ Dog Takkens Ord nu fuldt og uden Sky skal klinge.
    Og løftes Livet i de Straaler rige,
 Hvad der har fyldt mit Liv, skal med i Bølgen stige!
 
-<pb n="None" facs="022.jpg"/><nonum><center>VIII</center></nonum>
-
-   Men de, som raabe høit og fælde Dommen
+<pb n="VIII" facs="022.jpg"/>   Men de, som raabe høit og fælde Dommen
    Om hvad i Kimingen de skue grye,
    O lad dem larme kun og slaae paa Trommen
    Og troe, at Aanden ei mod Skraal tør knye!
@@ -155,7 +152,7 @@ Hvad der har fyldt mit Liv, skal med i Bølgen stige!
 Mens Glemsels Mulm og Grus dybt tynger deres Lænder!
 
 <nonum>3 Nov. 1863.</nonum>
-<nonum><right>Rudolf Schmidt.</right></nonum>
+<nonum><right><b>Rudolf Schmidt.</b></right></nonum>
 </poetry>
 </body>
 </text>
@@ -315,7 +312,6 @@ Det er, som hørte jeg en Tale,
 Jeg før ei ret har agtet paa;
 Som, naar jeg helt min Sands anspændte,
 Jeg helt nu vilde den forstaae.
-
 <nonum><right>1ste Paaskedag 1860.</right></nonum>
 </poetry>
 </body>
@@ -404,6 +400,7 @@ Mens Livet sagtner og svinder.
   <subtitle>(Novbr. 1857.)</subtitle>
   <firstline>Undine! Barn, som sneg Dig ind</firstline>
   <source pages="11-12"/>
+  <keywords>fouque</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -498,7 +495,6 @@ Men af Menneskehjertet det mindste Ord,
 Der naaer til et Hjerte, deri strax boer,
 Og der vil det frodigt og trygt sig fjæle
 Og skyder en Blomst, ingen Kulde kan kvæle!
-
 <nonum><right>17 Dec. 1861.</right></nonum>
 </poetry>
 </body>
@@ -539,6 +535,9 @@ End Dit Liv kan bære Blomst og Frugt.
   <title>To Vandrere</title>
   <subtitle>(Efter Alexander Petöfi.)</subtitle>
   <firstline>Blandt Fjelde, hvor den fødtes</firstline>
+  <notes>
+    <note>Gendigtning af Sándor Petőfis <xref type="translation" poem="petofi2026122301"/>.</note>
+  </notes>
   <source pages="17-18"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -668,6 +667,10 @@ Ei Kjærlighed møde det kan!
   <title>Odysseus</title>
   <firstline>Fra Haand til Haand i Hal blev Buen rakt</firstline>
   <source pages="22-23"/>
+  <keywords>homer</keywords>
+  <places>
+    <place ref="ithaca" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -771,6 +774,10 @@ Det vilde Savn kun svulmed.
     <written>1860-05-05</written>
   </dates>
   <source pages="27"/>
+  <keywords>enkomion</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -789,7 +796,6 @@ Jorden har lyttet, og tusinde Stemmer
 Jubled ved Gaaden i Strengenes Sang:
 Folket i Norden alene dog gjemmer
 Dybt i sit Bryst den beslægtede Klang.
-
 <nonum><right>5te Mai 1860.</right></nonum>
 </poetry>
 </body>
@@ -804,6 +810,7 @@ Dybt i sit Bryst den beslægtede Klang.
     <performed>1861-11-15</performed>
   </dates>
   <source pages="28-29"/>
+  <keywords>petersennm,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -859,6 +866,13 @@ Om ogsaa den Unge har skjønnet derpaa.
   <subtitle>(Ved det nordiske Studentermøde 1862.)</subtitle>
   <firstline>Velkommen da ved Isefjørd</firstline>
   <source pages="30-32"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="isefjord" relation="setting" primary="true"/>
+    <place ref="roskilde-cathedral" relation="setting"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -926,6 +940,7 @@ Forjættelsernes gyldne, Glands.
   <subtitle>(Mai 1863.)</subtitle>
   <firstline>Der er en Higen: kjæk som Lærkens Trille</firstline>
   <source pages="33-34"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -983,6 +998,7 @@ I Vaaren under Eders Hyttes Tag!
   <title>Didrik af Bern</title>
   <firstline>Og det var hin Drot, Kong Didrik af Bern</firstline>
   <source pages="35-36"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1041,6 +1057,13 @@ Og det var den Stærkes Villie.
   <subtitle>(1855.)</subtitle>
   <firstline>Fra Kirketaarnet runged</firstline>
   <source pages="37-49"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="rhine" relation="setting" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1055,7 +1078,6 @@ Et Mars ne lui laissa rien entier que le coeur.
 </epigraph>
 <poetry>
 <nonum><center>I.</center></nonum>
-
 Fra Kirketaarnet runged
 Forlængst det tolvte Slag,
 Ved Nattens Barm nu dier
@@ -1172,8 +1194,8 @@ Men da hun sent sig reiser,
 Hvor forbauses hun da ikke:
 Det straalende Guld hun seer da
 For sine Fødder ligge.
-<pb n="42" facs="064.jpg"/><nonum><center>II.</center></nonum>
 
+<pb n="42" facs="064.jpg"/><nonum><center>II.</center></nonum>
 Gjennem Buevindvet skinner
 Den klare Høstdags Sol;
 Den gamle Rantzau sidder
@@ -1256,7 +1278,6 @@ Vil Du falde dog til Ære
 For det Land, der bar Din Vugge.»
 
 <pb n="45" facs="067.jpg"/><nonum><center>III.</center></nonum>
-
 I en lille By ved Rhinen
 Er leiret den franske Hær;
 Trommeslag og Trompetstød
@@ -1391,6 +1412,7 @@ For det Land, der bar hans Vugge.
   <title>Liremanden</title>
   <firstline>Fra Hus til Hus jeg med Liren gaaer</firstline>
   <source pages="50-53"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1493,7 +1515,11 @@ Kaste han mig en Skilling i Hatten.
   <title>De to Ravne</title>
   <subtitle>(Efter en skotsk Folkevise.)</subtitle>
   <firstline>Som ene jeg vandred i Dale</firstline>
+  <notes>
+    <note>Gendigtning af den skotske folkevise <xref type="translation" poem="anonymsco2026100201"/>.</note>
+  </notes>
   <source pages="54-55"/>
+  <keywords>folkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1534,6 +1560,7 @@ Skal fare henover hans hvide Ben.
     <note>Anm. Sujettet taget af Laxdæla-Saga.</note>
   </notes>
   <source pages="56-59"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1626,6 +1653,7 @@ Jeg lader for stedse den fangen!»
   <title>Kong Volmer paa Jagt</title>
   <firstline>Du sank for Pilen, og slog i Græs</firstline>
   <source pages="60-62"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1701,6 +1729,11 @@ Naar Volmer eie blot maa sit Gurre!
     <note>Efter Snorre, Kap. 748.</note>
   </notes>
   <source pages="63-67"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="iceland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1806,6 +1839,10 @@ Hans Sind fik Lys, og han blev atter glad.
   <title>Kong Edvard og hans Frænde<footnote>Det er om Edvard Bekjenderen, at dette Sagn fortælles.</footnote></title>
   <firstline>Englands Drot, Kong Edvard, og hans Frænde</firstline>
   <source pages="68-69"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="england" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1844,7 +1881,16 @@ Skræmme Troen bort af vore Hjerter.»
     <line>Sprog og Literætur.“ Kbhvn. 1860.)</line>
   </subtitle>
   <firstline>Det var sig Kong Valdemar, den Herre saa bold</firstline>
+  <notes>
+    <note>Digtet bygger på det oldnordiske sagn <xref poem="anonymis2026122301"/>.</note>
+  </notes>
   <source pages="70-78"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="india" relation="mentioned"/>
+    <place ref="ganges" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1956,7 +2002,6 @@ Den trængte, paa hans Gang, med mangfoldige Krav,
 Der joge hverandre som Bølger paa et Hav.
 
 <nonum><center>II.</center></nonum>
-
 Og det var sig Kong Valdemar, den Herre saa gjæv:
 Han havde Vingen hildet i det fuleste Væv;
 Da saaes det, han af Lykken med Haan var forladt:
@@ -2065,6 +2110,11 @@ Og trilled og faldt saa — paa Lovbogens Blad.
   <title>Vilhelm Erobrerens Frieri</title>
   <firstline>Normannahertug i Kvælden staaer</firstline>
   <source pages="79-84"/>
+  <keywords>romance</keywords>
+  <places>
+    <place ref="bruges" relation="setting" primary="true"/>
+    <place ref="flanders" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2231,6 +2281,7 @@ Skal vorde min Husbond- med Ære!»
   <subtitle>(En Legende.)</subtitle>
   <firstline>En gammel Eneboer sit Liv i Løn</firstline>
   <source pages="85-94"/>
+  <keywords>legende</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2496,6 +2547,7 @@ I Dagens røde Skin: tre grønne Kviste.
   <subtitle>(Et Folkeeventyr.)</subtitle>
   <firstline>En Moder eied i sit Barn en Skat</firstline>
   <source pages="95-96"/>
+  <keywords>eventyr</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2552,6 +2604,9 @@ Den hende tvang fra Smerten ud i Livet
   <title>Konstnerens Forsvar</title>
   <firstline>Hvorfor trænge Skarer sig mod Pladsen</firstline>
   <source pages="97-114"/>
+  <places>
+    <place ref="bruges" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2727,8 +2782,8 @@ Og saa Mangen, der, af Venskab dreven,
 Med Fortrøstning kommen var til Stedet,
 Gik, nedslagen helt og fyldt af Uro,
 Langsomt og i Taushed bort derfra.
-<pb n="104" facs="126.jpg"/><nonum><center>III.</center></nonum>
 
+<pb n="104" facs="126.jpg"/><nonum><center>III.</center></nonum>
 Dømt til Døden! Bleg og bøiet sad han,
 Sænked imod Knæet dybt sin Pande.
 Ei vel, som en Træl, hvem Bjældeklangen
@@ -2775,8 +2830,8 @@ Som ham Aanden selv det gav, et Billed
 Til dets Pryd. Med Haandtryk de ham loved,
 At af dem med Flid den og til Forsken
 For hans Frelse skulde vorde brugt.
-<pb n="106" facs="128.jpg"/><nonum><center>IV.</center></nonum>
 
+<pb n="106" facs="128.jpg"/><nonum><center>IV.</center></nonum>
 Atter stod han, hvor den brudte Lysning
 Dæmpet faldt paa Hallens skumle Vægge;
 Atter stod han der, hvor hin Beskyldnings
@@ -2864,7 +2919,6 @@ Fældet er forlængst, og Intet er der
 Kommet frem, som kunde rokke den.«
 
 <nonum><center>VI.</center></nonum>
-
 Ene lod de ham tilbage; Nøglen
 Dreied sig i Laasens rustne Gange;
 Lyden sagde ham, at han var ene,
@@ -2916,7 +2970,6 @@ Sank en Mathed paa det brudte Legem,
 Og han slumred ind ved Støttens Fod.
 
 <nonum><center>VII.</center></nonum>
-
 Graa den viste sig, den kolde Dagning,
 Og med Fakler, gjennem kolde Gange,
 Og med Hast i alle Miner præget
@@ -2985,7 +3038,6 @@ Og dens stive Blik paa dem sig fæsted,
 Røgte grant blandt Mennesker dens Kald.
 
 <nonum><center>VIII.</center></nonum>
-
 Men i Staden Brygge, hvor de mange
 Minder frem en svunden Alder mane,
 Staaer af Træ, med ædel Enfold snittet,
@@ -3040,6 +3092,7 @@ At jeg bar en Uro i mit Hjerte.
   <title>Sonet</title>
   <firstline>Du rakte Svanen Bred med hvide Hænder</firstline>
   <source pages="117"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3070,6 +3123,7 @@ Meer end i Flugt paa brede Vingers Svæven
   <title>Sonet</title>
   <firstline>Jeg sidder dybt i Nattens Time vaagen</firstline>
   <source pages="118"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3245,6 +3299,7 @@ I løftet Renhed, som blandt høie Skyer,
   <title>Sonet</title>
   <firstline>Mod Solen dreier Blomsten sig i Haven</firstline>
   <source pages="125"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3314,6 +3369,7 @@ Da lyder med et Blik mod Stjerners Hær:
   <title>Sonet</title>
   <firstline>Naar Fiskeren, hvor Østens Floder rinde</firstline>
   <source pages="128"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3459,7 +3515,6 @@ Da hos mig i Kvæld ved Foden Du sad.
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
-
 Du er som en deilig Blomst for mit Syn,
 En Blomst, saa ren og saa smuk,
 Og gjerne Dig Hjertets redeste Blod
@@ -3476,7 +3531,6 @@ Og lønlig tit frygter jeg, Vingen Du
 Skal hæve til Flugt paany.
 
 <pb n="135" facs="157.jpg"/><nonum><center>II.</center></nonum>
-
 Du er som i Havens Blomsterhær
 Den lyse, prangende Lilie;
 Men al Din Deiligheds faure Skær
@@ -3716,6 +3770,7 @@ Fængsled og bandt i Drømmen den forinden?
   <title>To Roser</title>
   <firstline>Hun sidder bøiet ved sit Broderi</firstline>
   <source pages="145"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3785,96 +3840,95 @@ I Lysning malt, der giver Blomsten Dug?
   <title>Distika</title>
   <firstline>Høi i den blaanende Dag Du roer paa Vingerne stærke</firstline>
   <source pages="148-152"/>
+  <keywords>distichon</keywords>
+  <places>
+    <place ref="greek-underworld" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>Ørnen.</center></nonum>
+<nonum><center><b>Ørnen.</b></center></nonum>
+
 Høi i den blaanende Dag Du roer paa Vingerne stærke,
     Som om i Luft og i Lys drikke Du vil kun en Rus;
-
 Dog med skarpeste Syn hver Prik har Du fulgt i det Lave:
     Aldrig i Nedslag sit Maal feiler Din vældige Klo.
 
-<nonum><center>Svanen.</center></nonum>
+<nonum><center><b>Svanen.</b></center></nonum>
 
 Rank paa det mørke Vand Du flyder med Halsen, den høie,
     Møder med snehvidt Bryst, Svane, den grumsede Flod.
-
 Ikke dog frygter Du den; thi kunde Dig Dyndet, det sorte,
     Mørkne de skinnende Fjær, var jo en Svane Du ei.
 
-<pb n="149" facs="171.jpg"/><nonum><center>Badet.</center></nonum>
+<pb n="149" facs="171.jpg"/><nonum><center><b>Badet.</b></center></nonum>
 
 Udad med Armens Kraft Du kløve de stridige Strømme,
-     Lad saa tilbage Dig mildt drive den skvulpende Flod;
-
+    Lad saa tilbage Dig mildt drive den skvulpende Flod;
 Lod da med Helten Du faaer: først møder ham Kampen i Livet,
-     Derpaa ham Kjærligheds Ro vugger med ømmeste Kys.
+    Derpaa ham Kjærligheds Ro vugger med ømmeste Kys.
 
-<nonum><center>Vindstille.</center></nonum>
+<nonum><center><b>Vindstille.</b></center></nonum>
+
 Vinden sov ind, og Bølgen har sagtnet sin vuggende Gænge,
-     Klart, uden Krusning, o Hav, bredes for Solen Dit Speil;
-
+    Klart, uden Krusning, o Hav, bredes for Solen Dit Speil;
 Men fra sit Dæk urolig seer Skipperen Seilene slappes:
-     Vind og Bølgeslag kun bære ham Skuden i Havn.
+    Vind og Bølgeslag kun bære ham Skuden i Havn.
 
-<nonum><center>Myggene.</center></nonum>
+<nonum><center><b>Myggene.</b></center></nonum>
 
 Søger Du træt Dig en Krog til Hvile for Sindet og Foden,
-     Sværme de nær Dig, og Stik mærker paa Haand Du og Kind:
-
+    Sværme de nær Dig, og Stik mærker paa Haand Du og Kind:
 Skrider saa freidig Du frem ad Veien, hvor tættest de summe,
-     Gjennem den splittede Sværm urørt Du vandrer Din Gang.
+    Gjennem den splittede Sværm urørt Du vandrer Din Gang.
 
-<pb n="150" facs="172.jpg"/><nonum><center>Bækken.</center></nonum>
+<pb n="150" facs="172.jpg"/><nonum><center><b>Bækken.</b></center></nonum>
 
 Lystig Du skrider med Sang og sliber de glindsende Smaasten,
     Kysser hver Blomst i Smug, speiler den hældende i Pil:
-
 Lystigst dog gaaer Du Din Gang, og høiere lyder dog Sangen,
     Naar Du i Dalens Skød dreier det vældige Hjul.
 
-<nonum><center>Fjeldet.</center></nonum>
+<nonum><center><b>Fjeldet.</b></center></nonum>
+
 Opad stiger min Fod, og videre breder sig Synet,
     Fjernt kun det dæmrende Blaa taarner af Taage sin Mur;
 Men som et svindende Punkt sees Hytten med Arnen, der blusser:
-
     Børnenes glade Raab døe i den kølige Luft.
 
-<nonum><center>Akilles.</center></nonum>
+<nonum><center><b>Akilles.</b></center></nonum>
+
 Sorg ham dæmrer i Sind: et jordisk Livsløb, et stakket,
     Blev der beskaaret den Kraft, som af en Guddom sprang ud;
 Dog det karrige Maal er kun Helten en drivende Spore:
-
     Stolt imod Hades' Nat tænder han Rygtet som Baun.
 
-<pb n="151" facs="173.jpg"/><nonum><center>Vandspringet.</center></nonum>
+<pb n="151" facs="173.jpg"/><nonum><center><b>Vandspringet.</b></center></nonum>
+
 Straale! hvi stiger Du med forfængelig Higen fra Kummen?
-     Fanger Din Zittren et Glimt, synke Du maa jo paa Stand?
-
+    Fanger Din Zittren et Glimt, synke Du maa jo paa Stand?
 O, blot et Glimt jo fange jeg vil kun i tindrende Brydning,
-     Døe med Glimtet i Mulm — døe og saa fødes paany!
+    Døe med Glimtet i Mulm — døe og saa fødes paany!
 
-<nonum><center>Synagogen.</center></nonum>
+<nonum><center><b>Synagogen.</b></center></nonum>
 
 Altid i Templets Hal den brænder, den hellige Lampe,
     Dagene svinde, men tro Flammen bestandig fornyes.
-
 Saadan er det og Ret: i Kredsen, en Guddom har viet,
     Ilden jo slukkes ei bør, larmer end Verden forbi.
 
-<nonum><center>Sæbeboblen.</center></nonum>
+<nonum><center><b>Sæbeboblen.</b></center></nonum>
 
 Barnet med Undren staaer, taus følgende Farvernes Vexlen,
     Glad i det bølgende Skær seer det et Eventyr gjemt:
 Glæden i Smilet kun del, men ikke dele Du Synet —
-
     Ak, thi hvad Barnet seer, ikke dog skue Du vil!
 
-<pb n="152" facs="174.jpg"/><nonum><center>Den gordiske Knude.</center></nonum>
+<pb n="152" facs="174.jpg"/><nonum><center><b>Den gordiske Knude.</b></center></nonum>
+
 Sindrig de Traadene knytted, og stolt' af den indbildte Visdom
-Troed' en Gaade de skabt, Tiden ei løse formaaer.
+    Troed' en Gaade de skabt, Tiden ei løse formaaer.
 Helten, den udkaarne, kom med Indvielsens Glands paa sin Pande,
     Knuden han saae, og med Smil kløved han den med sit Sværd.
 </poetry>
@@ -3887,12 +3941,15 @@ Helten, den udkaarne, kom med Indvielsens Glands paa sin Pande,
   <title>Johan Ludvig Heiberg</title>
   <firstline>Saa sank da han: saa faldt den største Stamme</firstline>
   <source pages="153-157"/>
+  <keywords>heibergjl,elegi,terziner</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
-
 Saa sank da han: saa faldt den største Stamme,
 Af dem, der end i Skoven stod tilbage,
 Saa maatte ham saa brat nu Lynet ramme!
@@ -3906,8 +3963,8 @@ I Tidens Brænding sees bag Bølger høie,
 Et stille Vemod Hjertet mægtig fylder.
 
 Og Taaren stiger sagte til vort Øie!
-<pb n="154" facs="176.jpg"/><nonum><center>II.</center></nonum>
 
+<pb n="154" facs="176.jpg"/><nonum><center>II.</center></nonum>
 Der laa en Taage kring de danske Strande,
 Og Livet randt saa trægt med Bølger tunge:
 Ei vil med Aandens Vin dets Strøm sig blande.
@@ -3953,8 +4010,8 @@ Saa høit i Sang sig løfter Eders Stemmer,
 Da sender og til Skjaldens Grav en Tanke:
 
 Nu er han død, hans Støv nu Jorden gjemmer!
-<pb n="156" facs="178.jpg"/><nonum><center>III.</center></nonum>
 
+<pb n="156" facs="178.jpg"/><nonum><center>III.</center></nonum>
 Vel sandt: han stilled fjendlig sig mod Tiden.
 Dens fjerne Maal ei skimtede hans Øie:
 Thi fandt han Skraalet stort og Frugten liden.
@@ -3999,6 +4056,7 @@ Naar Kjærligheden slaaer sin Bro derover!
   <subtitle>(Lærer i Historien, Assistent ved Universitets-Bibliotheket.)</subtitle>
   <firstline>Aarle mod det Svundnes Land Du saae</firstline>
   <source pages="158-159"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4355,7 +4413,6 @@ Men Egen sukker, mens de milde
 Høstvinde splitte Løvet ad,
 Og gjennem Luften daler stille
 Ned paa min Haand det gustne Blad.
-
 <nonum><right>Aug. 1860.</right></nonum>
 </poetry>
 </body>
@@ -4483,6 +4540,7 @@ Saa krøller den Halen, gi'er Følelsen Rum
   <title>Sonet</title>
   <firstline>Den snævre Sands, af Smaaheds Mur omgjærdet</firstline>
   <source pages="178"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4513,6 +4571,7 @@ Naar Vandet Du vil hælde paa — en Svane!
   <title>Hunden og Fuglene</title>
   <firstline>Fra Husets Dør, med Poter to tæt murede om Næsen</firstline>
   <source pages="179"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4551,6 +4610,7 @@ Saa kommer snart Du gjennem Alfabetet!
   <title>Himmelblaaet</title>
   <firstline>Hvor høiner sig det fjerne Blaa saa rolig</firstline>
   <source pages="181"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

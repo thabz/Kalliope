@@ -489,6 +489,15 @@
     <type>town</type>
     <parent ref="jutland"/>
   </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
+  <place id="bruges">
+    <name>Brugge</name>
+    <canonical-name>Bruges</canonical-name>
+    <wikidata>Q12994</wikidata>
+    <type>city</type>
+    <alias>Brygge</alias>
+    <parent ref="flanders"/>
+  </place>
   <place id="bruttium">
     <name>Bruttium</name>
     <type>historical region</type>
