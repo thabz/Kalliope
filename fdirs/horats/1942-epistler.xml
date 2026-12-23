@@ -5,7 +5,7 @@
   <year>1942</year>
   <pagebreaks/>
   <!-- Titelbladet siger MCMXLII. Verso: First printed 1926; Revised and reprinted 1929; Reprinted 1932, 1936, 1939, 1942. IA-metadata (1926) og Perseus-TEI (1929) identificerer ikke dette genoptryks år. -->
-  <!-- Kun den latinske hovedtekst i Epistulae I, 1 og I, 20 er medtaget; engelsk oversættelse og kritisk apparat er udeladt. -->
+  <!-- Kun den latinske hovedtekst i Epistulae I, 1, 2, 7 og 20 er medtaget; engelsk oversættelse og kritisk apparat er udeladt. -->
   <!-- Maskinelt udgangspunkt: Perseus Digital Library, canonical-latinLit, phi0893.phi005.perseus-lat2, CC BY-SA 4.0. Hele den valgte tekst er kontrolleret mod 1942-trykket; digitaliseringsfejl og afvigende tegnsætning er rettet mod scannet. -->
   <source href="https://archive.org/details/satiresepistlesa00horauoft/page/n8/mode/2up">
     <author id="horats">Horace</author>
@@ -142,6 +142,201 @@ praecipue sanus, nisi cum pituita molesta est.
 </text>
 
 <!-- De mellemliggende ulige sider indeholder den udeladte engelske oversættelse; derfor pagebreak-count-undtagelsen. facs bruger de nulbaserede IA-sideindekser som numeriske JPEG-filnavne; fx 287.jpg svarer til IA-endpointet page/n287.jpg. -->
+<text id="horats2026121901" lang="la" ignore-tests="pagebreak-count">
+<head>
+  <title>Epistula I, II</title>
+  <firstline>Troiani belli scriptorem, Maxime Lolli</firstline>
+  <source href="https://archive.org/details/satiresepistlesa00horauoft/page/n297/mode/2up" pages="262-266"/>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Troiani belli scriptorem, Maxime Lolli,
+dum tu declamas Romae, Praeneste relegi;
+qui quid sit pulchrum, quid turpe, quid utile, quid non,
+planius ac melius Chrysippo et Crantore dicit.
+cur ita crediderim, nisi quid te distinet, audi.
+  Fabula, qua Paridis propter narratur amorem
+Graecia barbariae lento collisa duello,
+stultorum regum et populorum continet aestus.
+Antenor censet belli praecidere causam:
+quid Paris? ut salvus regnet vivatque beatus
+cogi posse negat. Nestor componere litis
+inter Peliden festinat et inter Atriden;
+hunc amor, ira quidem communiter urit utrumque.
+quidquid delirant reges, plectuntur Achivi.
+seditione, dolis, scelere atque libidine et ira
+Iliacos intra muros peccatur et extra.
+  Rursus, quid virtus et quid sapientia possit,
+utile proposuit nobis exemplar Ulixen,
+<pb n="264" facs="299.jpg"/>qui domitor Troiae multorum providus urbes
+et mores hominum inspexit, latumque per aequor,
+dum sibi, dum sociis reditum parat, aspera multa
+pertulit, adversis rerum immersabilis undis.
+Sirenum voces et Circae pocula nosti;
+quae si cum sociis stultus cupidusque bibisset,
+sub domina meretrice fuisset turpis et excors,
+vixisset canis immundus vel amica luto sus.
+nos numerus sumus et fruges consumere nati,
+sponsi Penelopae nebulones, Alcinoique
+in cute curanda plus aequo operata iuventus,
+cui pulchrum fuit in medios dormire dies et
+ad strepitum citharae cessatum ducere curam.
+  Ut iugulent hominem, surgunt de nocte latrones;
+ut te ipsum serves, non expergisceris? atqui
+si noles sanus, curres hydropicus; et ni
+posces ante diem librum cum lumine, si non
+intendes animum studiis et rebus honestis,
+invidia vel amore vigil torquebere. nam cur
+quae laedunt oculum festinas demere; si quid
+est animum, differs curandi tempus in annum?
+dimidium facti qui coepit habet; sapere aude;
+incipe! qui recte vivendi prorogat horam,
+rusticus exspectat dum defluat amnis; at ille
+labitur et labetur in omne volubilis aevum.
+  Quaeritur argentum puerisque beata creandis
+uxor, et incultae pacantur vomere silvae:
+<pb n="266" facs="301.jpg"/>quod satis est cui contingit, nihil amplius optet.
+non domus et fundus, non aeris acervus et auri
+aegroto domini deduxit corpore febris,
+non animo curas; valeat possessor oportet,
+si comportatis rebus bene cogitat uti.
+qui cupit aut metuit, iuvat illum sic domus et res,
+ut lippum pictae tabulae, fomenta podagram,
+auriculas citharae collecta sorde dolentis.
+sincerum est nisi vas, quodcumque infundis acescit.
+  Sperne voluptates; nocet empta dolore voluptas.
+semper avarus eget; certum voto pete finem.
+invidus alterius macrescit rebus opimis;
+invidia Siculi non invenere tyranni
+maius tormentum. qui non moderabitur irae,
+infectum volet esse, dolor quod suaserit et mens,
+dum poenas odio per vim festinat inulto.
+ira furor brevis est: animum rege; qui nisi paret
+imperat; hunc frenis, hunc tu compesce catena.
+  Fingit equum tenera docilem cervice magister
+ire viam qua monstret eques; venaticus, ex quo
+tempore cervinam pellem latravit in aula,
+militat in silvis catulus. nunc adhibe puro
+pectore verba puer, nunc te melioribus offer.
+quo semel est imbuta recens, servabit odorem
+testa diu. quod si cessas aut strenuus anteis,
+nec tardum opperior nec praecedentibus insto.
+</poetry>
+</body>
+</text>
+
+<text id="horats2026121902" lang="la" ignore-tests="pagebreak-count">
+<head>
+  <title>Epistula I, VII</title>
+  <firstline>Quinque dies tibi pollicitus me rure futurum</firstline>
+  <source href="https://archive.org/details/satiresepistlesa00horauoft/page/n329/mode/2up" pages="294-302"/>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Quinque dies tibi pollicitus me rure futurum,
+Sextilem totum mendax desideror. atque
+si me vivere vis sanum recteque valentem,
+quam mihi das aegro, dabis aegrotare timenti,
+Maecenas, veniam, dum ficus prima calorque
+dissignatorem decorat lictoribus atris,
+dum pueris omnis pater et matercula pallet.
+officiosaque sedulitas et opella forensis
+adducit febris et testamenta resignat.
+quod si bruma nives Albanis illinet agris,
+ad mare descendet vates tuus et sibi parcet
+contractusque leget; te, dulcis amice, reviset
+cum Zephyris, si concedes, et hirundine prima.
+  Non quo more piris vesci Calaber iubet hospes,
+tu me fecisti locupletem. “vescere, sodes.”
+“iam satis est.” “at tu quantum vis tolle.” “benigne.”
+“non invisa feres pueris munuscula parvis.”
+“tam teneor dono, quam si dimittar onustus.”
+“ut libet; haec porcis hodie comedenda relinques.”
+<pb n="296" facs="331.jpg"/>prodigus et stultus donat quae spernit et odit;
+haec seges ingratos tulit et feret omnibus annis.
+vir bonus et sapiens dignis ait esse paratus,
+nec tamen ignorat quid distent aera lupinis.
+dignum praestabo me etiam pro laude merentis.
+quod si me noles usquam discedere, reddes
+forte latus, nigros angusta fronte capillos,
+reddes dulce loqui, reddes ridere decorum et
+inter vina fugam Cinarae maerere protervae.
+  Forte per angustam tenuis volpecula rimam
+repserat in cumeram frumenti, pastaque rursus
+ire foras pleno tendebat corpore frustra;
+cui mustela procul, “si vis,” ait, “effugere istinc,
+macra cavum repetes artum, quem macra subisti.”
+hac ego si compellor imagine, cuncta resigno;
+nec somnum plebis laudo satur altilium nec
+otia divitiis Arabum liberrima muto.
+saepe verecundum laudasti, rexque paterque
+audisti coram nec verbo parcius absens:
+inspice si possum donata reponere laetus.
+haud male Telemachus, proles patientis Ulixei:
+“non est aptus equis Ithace locus, ut neque planis
+<pb n="298" facs="333.jpg"/>porrectus spatiis nec multae prodigus herbae:
+Atride, magis apta tibi tua dona relinquam.”
+parvum parva decent: mihi iam non regia Roma,
+sed vacuum Tibur placet aut imbelle Tarentum.
+  Strenuus et fortis causisque Philippus agendis
+clarus, ab officiis octavam circiter horam
+dum redit atque Foro nimium distare Carinas
+iam grandis natu queritur, conspexit, ut aiunt,
+adrasum quendam vacua tonsoris in umbra
+cultello proprios purgantem leniter unguis.
+“Demetri,” (puer hic non laeve iussa Philippi
+accipiebat) “abi, quaere et refer, unde domo, quis,
+cuius fortunae, quo sit patre quove patrono.”
+it, redit et narrat, Volteium nomine Menam,
+praeconem, tenui censu, sine crimine, notum
+et properare loco et cessare et quaerere et uti,
+gaudentem parvisque sodalibus et lare certo
+et ludis et post decisa negotia Campo.
+“scitari libet ex ipso quodcumque refers: dic
+ad cenam veniat.” non sane credere Mena,
+mirari secum tacitus. quid multa? “benigne,”
+respondet. “neget ille mihi?” “negat improbus et te
+neglegit aut horret.” Volteium mane Philippus
+vilia vendentem tunicato scruta popello
+occupat et salvere iubet prior. ille Philippo
+excusare laborem et mercennaria vincla,
+<pb n="300" facs="335.jpg"/>quod non mane domum venisset, denique quod non
+providisset eum. “sic ignovisse putato
+me tibi, si cenas hodie mecum.” “ut libet.” “ergo
+post nonam venies: nunc i, rem strenuus auge.”
+ut ventum ad cenam est, dicenda tacenda locutus
+tandem dormitum dimittitur. Hic ubi saepe
+occultum visus decurrere piscis ad hamum,
+mane cliens et iam certus conviva, iubetur
+rura suburbana indictis comes ire Latinis.
+impositus mannis arvum caelumque Sabinum
+non cessat laudare. videt ridetque Philippus,
+et sibi dum requiem, dum risus undique quaerit,
+dum septem donat sestertia, mutua septem
+promittit, persuadet uti mercetur agellum.
+mercatur. ne te longis ambagibus ultra
+quam satis est morer, ex nitido fit rusticus atque
+sulcos et vineta crepat mera, praeparat ulmos,
+immoritur studiis et amore senescit habendi.
+verum ubi oves furto, morbo periere capellae,
+spem mentita seges, bos est enectus arando,
+offensus damnis media de nocte caballum
+arripit iratusque Philippi tendit ad aedis.
+quem simul aspexit scabrum intonsumque Philippus,
+“durus,” ait, “Voltei, nimis attentusque videris
+esse mihi.” “pol, me miserum, patrone, vocares,
+si velles,” inquit, “verum mihi ponere nomen.
+<pb n="302" facs="337.jpg"/>quod te per Genium dextramque deosque Penatis
+obsecro et obtestor, vitae me redde priori!”
+  Qui semel aspexit, quantum dimissa petitis
+praestent, mature redeat repetatque relicta.
+metiri se quemque suo modulo ac pede verum est.
+</poetry>
+</body>
+</text>
+
 <text id="horats2026111005" lang="la" ignore-tests="pagebreak-count">
 <head>
   <title>Epistula I, XX</title>

@@ -45,10 +45,12 @@ describe('versioned corpus dataset', () => {
     const publicationText = { ...authorText, id: 'onea', indexable: false };
     const head = new DOMParser().parseFromString(
       '<head><identifiers><dgf-id variant="B" witness="b">5</dgf-id>' +
-      '<dgf-id appendix="c">149</dgf-id><dv-id>59</dv-id></identifiers></head>', 'text/xml',
+      '<dgf-id appendix="c">149</dgf-id><dv-id>59</dv-id>' +
+      '<ccf-id part="II" variant="Ab">1</ccf-id></identifiers></head>', 'text/xml',
     ).documentElement;
     const textData = {
       text: {
+        debut: true, first_print: true,
         identifiers: getIdentifiers(head, identifierAllowlist.text),
         content_lang: 'da',
         source: { pages: '12–13' },
@@ -75,9 +77,11 @@ describe('versioned corpus dataset', () => {
       expect(readFile).toHaveBeenCalledWith(textPath('two'), 'utf8');
       expect(diskRecords.map(record => record.id)).toEqual(['one', 'two']);
       expect(diskRecords[0]).toEqual(expect.objectContaining({
+        debut: true, first_print: true,
         identifiers: {
           'dgf-id': [{ value: '5', variant: 'B', witness: 'b' }, { value: '149', appendix: 'c' }],
           'dv-id': [{ value: '59' }],
+          'ccf-id': [{ value: '1', part: 'II', variant: 'Ab' }],
         },
         full_text: 'En linje\nEn anden linje',
         source_pages: '12–13',
@@ -227,6 +231,7 @@ describe('incremental corpus dataset', () => {
     // repository sources or the developer's generated API files.
     for (const filename of [
       'tools/build-static/corpus-dataset.js',
+      'tools/build-static/text-dates.js',
       'tools/build-static/external-identifiers.js',
       'tools/build-static/formatting.js',
       'tools/build-static/xml.js',
@@ -361,4 +366,13 @@ describe('incremental corpus dataset', () => {
     expect(() => buildCorpusDataset(collected)).toThrow();
     expect(fs.readFileSync('caches/corpus-dataset.json')).toEqual(state);
   });
+});
+
+it('exports every repeated date to the existing events array', () => {
+  const fields = buildTextAuditFields({ dates: {
+    event: '1800-01-01', additional: [{ type: 'event', date: '1880-02-02' }],
+  } }, { text: {} }, {});
+  expect(fields.events).toEqual([
+    { type: 'event', date: '1800-01-01' }, { type: 'event', date: '1880-02-02' },
+  ]);
 });

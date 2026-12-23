@@ -359,7 +359,7 @@ export const poetMenu = (poet) => {
     {
       id: 'bio',
       title: _('Biografi', lang),
-      hide: !poet.has_biography,
+      hide: poet.has_biography !== true && (poet.debuts?.length ?? 0) === 0,
       url: Links.bioURL(lang, poet.id),
     },
   ];

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="stamford" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Heinrich Wilhelm von</firstname>
+    <lastname>Stamford</lastname>
+  </name>
+  <!-- Livsdata: https://www.deutsche-biographie.de/gnd117206881.html og https://www.literaturport.de/literaturlandschaft/autoren-berlinbrandenburg/autor/heinrich-wilhelm-von-stamford/. Kilderne er uenige om fødestedet. -->
+  <period>
+    <born>
+      <date>1740</date>
+    </born>
+    <dead>
+      <date>1807-05-16</date>
+      <place>Slesvig</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <viaf>784077</viaf>
+    <gnd>117206881</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-11-30">
+    <checked-source id="dbl1">Stamford, Standford og Stamfort giver intet opslag i bind XVI–XVII.</checked-source>
+    <checked-source id="salmonsen2">Stamford i bind XXII er stednavn.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har ingen biografi om digteren.</checked-source>
+    <checked-source id="salmonsen4">Opslag i navnerækken ved Stamford Bridge, sp. 4273–4275, gav ingen biografi.</checked-source>
+    <note>Identitet og livsdata er kontrolleret mod Deutsche Biographie og det tyske autoritetsregister. Der er et biografisk opslag hos Deutsche Biographie.</note>
+  </biography-status>
+</person>

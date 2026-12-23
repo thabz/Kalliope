@@ -972,6 +972,9 @@ Farvel, min Ven! Gid Lykken dig ledsage!
   <title>Anden Act</title>
   <indextitle>Det er lystigt nok at staae</indextitle>
   <firstline>Det er lystigt nok at staae</firstline>
+  <places>
+    <place ref="elysium" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2</quality>
 </head>
 <body>
@@ -3172,6 +3175,9 @@ Nu komme vi paa Minutet.
   <title>Aftensmaaltidet</title>
   <toctitle><num>III</num>Aftensmaaltidet</toctitle>
   <firstline>Ved dette muntre, gjæstfrie Bord</firstline>
+  <places>
+    <place ref="zealand" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

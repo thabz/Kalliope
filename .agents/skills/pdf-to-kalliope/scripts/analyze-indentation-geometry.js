@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'fs';
+import { compareReadingOrder, sameFragment, sourceIdentity } from './poetry-fragments.js';
 import { fileURLToPath } from 'url';
 import {
   estimatePageRotation,
@@ -57,7 +58,7 @@ const selectBaseline = ({
   const values = basisLines.map(line => line.levelledLeft);
   if (comparesWithXml) {
     const observedBaselineValues = basisLines
-      .filter(line => Number(observed[line.verseLine - 1]) === 0)
+      .filter(line => Number(observed[line.inputIndex]) === 0)
       .map(line => line.levelledLeft);
     const clusters = baselineClusters(
       observedBaselineValues,
@@ -85,7 +86,7 @@ const selectBaseline = ({
         const displacement =
           (line.levelledLeft - cluster.left) / normalCharacterAdvance;
         const predicted = displacement >= indentMin;
-        const observedIndented = Number(observed[line.verseLine - 1]) > 0;
+        const observedIndented = Number(observed[line.inputIndex]) > 0;
         return predicted !== observedIndented;
       }).length
       : 0;
@@ -118,6 +119,7 @@ const normalizeLine = (line, index) => {
     throw new TypeError('OCR-linjens character_advance skal være et positivt tal.');
   }
   return {
+    ...line,
     inputIndex: index,
     page: Number(line.page ?? 1),
     left: numeric('left'),
@@ -163,13 +165,15 @@ const analyzeIndentationGeometry = input => {
   const lines = input.lines
     .map(normalizeLine)
     .filter(Boolean)
-    .sort(
-      (left, right) =>
-        left.page - right.page || left.top - right.top || left.left - right.left
-    )
-    .map((line, index) => ({ ...line, verseLine: index + 1 }));
+    .sort(compareReadingOrder)
+    .map((line, index) => ({ ...line, verseLine: sourceIdentity(line, index + 1) }));
+  if (lines.some(line => !Number.isInteger(line.verseLine) || line.verseLine < 1) ||
+    new Set(lines.map(line => line.verseLine)).size !== lines.length) {
+    throw new TypeError('source_verse_line identities must be unique positive integers.');
+  }
   const comparesWithXml = input.observed_indentation != null;
-  const observed = input.observed_indentation ?? Array(lines.length).fill(0);
+  const observedInput = input.observed_indentation ?? Array(lines.length).fill(0);
+  const observed = observedInput;
   const indentationSections = input.indentation_sections ??
     Array(lines.length).fill(1);
   if (
@@ -192,29 +196,32 @@ const analyzeIndentationGeometry = input => {
     );
   }
   lines.forEach((line, index) => {
-    line.indentationSection = Number(indentationSections[index]);
+    line.indentationSection = Number(indentationSections[line.inputIndex]);
   });
 
   const pages = [];
-  const candidates = [];
+  const candidates = lines.filter(line => line.fragment_assignment != null &&
+    line.fragment_assignment !== 'assigned').map(line => ({ type: 'unresolved_fragment_assignment',
+      verse_line: line.verseLine, assignment: line.fragment_assignment }));
   const suggestedIndentedLines = [];
   const pageSections = [...new Set(lines.map(line =>
-    `${line.page}:${line.indentationSection}`
+    JSON.stringify([line.page, line.indentationSection, line.baseline_group ?? line.fragment_id ?? null])
   ))].map(key => {
-    const [page, indentationSection] = key.split(':').map(Number);
-    return { page, indentationSection };
+    const [page, indentationSection, baselineGroup] = JSON.parse(key);
+    return { page, indentationSection, baselineGroup };
   });
-  pageSections.forEach(({ page, indentationSection }) => {
+  pageSections.forEach(({ page, indentationSection, baselineGroup }) => {
     const pageLines = lines.filter(line =>
-      line.page === page && line.indentationSection === indentationSection
+      line.page === page && line.indentationSection === indentationSection &&
+      (line.baseline_group ?? line.fragment_id ?? null) === baselineGroup
     );
     const hasObservedBaseline = !comparesWithXml || pageLines.some(
       line => line.indentationGeometrySafe &&
-        Number(observed[line.verseLine - 1]) === 0
+        Number(observed[line.inputIndex]) === 0
     );
     const hasObservedIndentation = comparesWithXml && pageLines.some(
       line => line.indentationGeometrySafe &&
-        Number(observed[line.verseLine - 1]) > 0
+        Number(observed[line.inputIndex]) > 0
     );
     const rotation = estimatePageRotation(pageLines);
     const levelledLines = pageLines.map(line => ({
@@ -247,13 +254,14 @@ const analyzeIndentationGeometry = input => {
         : characters >= indentMin
           ? 'indented'
           : 'ambiguous';
-      const observedIndented = Number(observed[line.verseLine - 1]) > 0;
+      const observedIndented = Number(observed[line.inputIndex]) > 0;
       if (!line.indentationGeometrySafe) {
         candidates.push({
           type: 'unreliable_indentation_geometry',
           verse_line: line.verseLine,
           page,
           indentation_section: indentationSection,
+      baseline_group: baselineGroup,
           confidence: 'possible',
           reason: unreliableReason(line.indentationGeometryIssue),
           cause: line.indentationGeometryIssue,
@@ -270,6 +278,7 @@ const analyzeIndentationGeometry = input => {
           verse_line: line.verseLine,
           page,
           indentation_section: indentationSection,
+      baseline_group: baselineGroup,
           confidence: 'strong',
           displacement_characters: Number(characters.toFixed(3)),
           reason: 'Facsimilelinjen er forskudt mere end den sikre indrykningstærskel.',
@@ -280,6 +289,7 @@ const analyzeIndentationGeometry = input => {
           verse_line: line.verseLine,
           page,
           indentation_section: indentationSection,
+      baseline_group: baselineGroup,
           confidence: 'strong',
           displacement_characters: Number(characters.toFixed(3)),
           reason: 'Facsimilelinjen er forskudt mere end den sikre indrykningstærskel, men XML-linjen er ikke indrykket.',
@@ -293,6 +303,7 @@ const analyzeIndentationGeometry = input => {
           verse_line: line.verseLine,
           page,
           indentation_section: indentationSection,
+      baseline_group: baselineGroup,
           confidence: 'strong',
           displacement_characters: Number(characters.toFixed(3)),
           reason: 'XML-linjen er indrykket, men facsimilelinjens forskydning er højst én normal tegnbredde.',
@@ -303,9 +314,10 @@ const analyzeIndentationGeometry = input => {
           verse_line: line.verseLine,
           page,
           indentation_section: indentationSection,
+      baseline_group: baselineGroup,
           confidence: 'possible',
           displacement_characters: Number(characters.toFixed(3)),
-          observed_indentation: Number(observed[line.verseLine - 1]),
+          observed_indentation: Number(observed[line.inputIndex]),
           reason: `Forskydningen ligger mellem tærsklerne (${alignedMax}–${indentMin} tegnbredder).`,
         });
       }
@@ -325,6 +337,7 @@ const analyzeIndentationGeometry = input => {
         type: 'unanchored_page_indentation',
         page,
         indentation_section: indentationSection,
+      baseline_group: baselineGroup,
         confidence: 'possible',
         verse_lines: pageLines.map(line => line.verseLine),
         reason:
@@ -334,6 +347,7 @@ const analyzeIndentationGeometry = input => {
     pages.push({
       page,
       indentation_section: indentationSection,
+      baseline_group: baselineGroup,
       line_count: pageLines.length,
       baseline_left: Number(baselineLeft.toFixed(3)),
       normal_character_advance: Number(normalCharacterAdvance.toFixed(3)),

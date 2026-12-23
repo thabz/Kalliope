@@ -147,8 +147,13 @@ dramaet, lagres ikke i digtteksten.
 
 Digtet indekseres normalt og vises under sin akt i værkets indholdsfortegnelse.
 Det bliver i samme udgivelse og flyttes ikke til et virtuelt udvalg eller
-*Andre digte*. Metadata fra digtets `<head>` vises kun på dets egen side;
-inline-noter i versene vises også i sammenhængen. Angiv kilde og sidetal på
+*Andre digte*. Metadata fra digtets `<head>` vises som udgangspunkt kun på
+dets egen side. Brug `context-heading="true"` på den indlejrede `<text>`,
+når titel og eventuel undertitel er trykt over versene i den omgivende tekst.
+Visningen genbruger `<title>` og `<subtitle>` som centrerede, unummererede
+linjer med én blank linje efter en eventuel undertitel. Gentag dem ikke
+i `<poetry>`. Inline-noter i versene vises også i
+sammenhængen. Angiv kilde og sidetal på
 samme måde som for andre tekster i udgivelsen. Ved flytning af en tidligere
 kopi bevares dens ID på den indlejrede tekst.
 
@@ -170,7 +175,10 @@ For indlejrede digte dannes oprindelsesnoten automatisk i sidepanelet og
 slutter med »Læs i sammenhæng«. Registrér ikke en gentagelse af denne note
 som en XML-note. Det valgfrie `text.parent_context` i tekst-JSON indeholder
 `title` og `parts`, der enten har `number` og `unit` (`akt`, `scene`, `optog`
-eller `optrin`) eller en scenetitel i `title`. Metadata udledes af værkets
+eller `optrin`) eller en scene- eller afsnitstitel i `title`. I prosaværker
+bruges bogens titel og den omgivende teksts overskrift. Noten viser også
+bogens forfatter, bind, udgivelsesår og digtets trykte sidetal, når de er
+angivet. For drama udledes metadata af værkets
 og sektionernes titler, den omgivende tekst og den seneste genkendelige
 sceneoverskrift før digtet. Et navngivet underværk som *Freyas Altar*
 foretrækkes frem for samlingens titel. Placering og linktekst gengives på
@@ -224,6 +232,21 @@ Titelfelter kan bruge `<num>` som prefix:
 ```
 
 Det bliver splittet i `prefix` og egentlig titel i indholdsfortegnelsen.
+
+Teksters `<title>`, `<toctitle>`, `<linktitle>` og `<indextitle>` må ikke
+bestå af et løbenummer alene (arabertal eller romertal), heller ikke når et
+andet titelfelt er udfyldt. Et `<num>`-prefix skal efterfølges af en titel.
+Firecifrede arabertal tillades som årstalstitler, fx `1836`.
+Ved et unavngivet, nummereret digt bruges førstelinjen efter nummeret:
+
+```xml
+<title><num>I</num>Mig gribe lyse Tanker, og med dem jeg flyver væk</title>
+<firstline>Mig gribe lyse Tanker, og med dem jeg flyver væk</firstline>
+```
+
+`<firstline>` bevares uden `<num>`. Korpustjekket håndhæver reglen i hvert
+af de fire titelfelter, også på tekster med `skip-index="true"`.
+
 
 ### Workhead pagebreaks
 
@@ -297,8 +320,13 @@ beholder med én eller flere attester:
 </proofreadings>
 ```
 
-En modelattest indeholder det præcise modelnavn og tidspunktet i ISO 8601 med
-tidszone. Afsluttet manuel korrektur kan attesteres af redaktøren med `reviewer`
+En modelattest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
+med tidszone. Brug det præcise modelnavn, hvis det kendes, ellers den
+dokumenterede modelfamilie, fx `Claude`. Brug `model="unknown"`, hvis navnet
+er ukendt eller ikke må offentliggøres. Manglende modelnavn alene forhindrer
+ikke attestation af en dokumenteret, bestået anden korrektur.
+
+Afsluttet manuel korrektur kan attesteres af redaktøren med `reviewer`
 i stedet for `model`:
 
 ```xml
@@ -324,6 +352,12 @@ CI, at hvert inkluderet teksthoved har kvalitetsflagene
 Senere note-, metadata- og tekstændringer udløser ikke automatisk krav om en ny
 attest.
 
+Et indholdsbind med `<subwork>`-henvisninger kan markeres komplet, når alle
+henviste underværker er komplette. Færdigkontrollen opløser henvisningerne i
+den validerede Git-version og kontrollerer tekstkvalitet, attester og
+rettelsesark rekursivt. Manglende, ufuldstændige eller cykliske henvisninger
+afvises; en tom oversigtsfil uden henvisninger er fortsat ugyldig.
+
 ### Workhead source
 
 Bibliografiske oplysninger kan angives struktureret på både værk- og tekstniveau:
@@ -340,9 +374,15 @@ Bibliografiske oplysninger kan angives struktureret på både værk- og tekstniv
 </source>
 ```
 
-- `title` er obligatorisk. `edition`, `volume`, `place`, `publisher`, `printer`
-  og `year` er valgfrie og kan forekomme højst én gang. Alle felter indeholder
-  ikke-tom ren tekst. År kan bevare usikkerhed, fx `[1804]`.
+- `title` er obligatorisk. `edition`, `volume`, `place`, `publisher`, `printer`,
+  `year` og `publication-year` er valgfrie og kan forekomme højst én gang. Alle
+  felter indeholder ikke-tom ren tekst. Uden `publication-year` kan `year` bevare
+  usikkerhed, fx `[1804]`.
+- `publication-year` angiver det faktiske udgivelsesår, når det afviger fra
+  titelbladets årstal i `year`. Begge gemmes som rene årstal. Kildevisningen
+  føjer `year` til den kursiverede titel og viser `publication-year` i kantede
+  parenteser sidst i kildeangivelsen. Uden `publication-year` er visningen
+  uændret, og feltet bruges hverken i værklister, navigation eller sortering.
 - `author`, `editor` og `translator` kan gentages. `id` er valgfrit og bevares
   i metadata. Kildevisningen gengiver personnavne og publikationstitler uden
   links; digitaliseringen linkes med kildeikonet fra `source/@href`. Det gælder
@@ -534,7 +574,10 @@ Attributter paa `<text>`:
 
 - `id`: globalt tekst-id. Bruges i URL'er og links.
 - `author`: valgfrit forfatter-id, hvis teksten har en anden forfatter end værket.
+- `debut="true"`: forfatterens litterære debut.
+- `first-print="true"`: tekstens førstetryk.
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
+- `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
 - `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
@@ -542,10 +585,58 @@ Attributter paa `<text>`:
   `pagebreak-count` springer kun sammenligningen mellem `source/@pages` og antal
   `<pb>` over for teksten.
 
+#### Fortsættelser
+
+Forbind afsnit i udgivelsesrækkefølge, også på tværs af værkfiler. Brug
+én henvisning pr. forbindelse, fx `<text id="b" series-prev="a">` og
+`<text id="c" series-prev="b">`. Henvisningen fra a til b kan også stå
+som `series-next="b"` på a. Buildet supplerer den modsatte retning og
+accepterer samstemmende henvisninger. Brug kanoniske tekst-id’er.
+Ukendte mål, forgreninger og cirkler giver buildfejl.
+
+Tekstsiden viser »Fortsættelse« før øvrige noter med afsnittets placering
+i den registrerede kæde og links til naboerne. Nummeret hentes fra naboens
+`source/@issue` eller en omgivende sektions titel af formen »Nr. 209, …«.
+Ellers bruges tekstens linktitel. Bevar trykte fortsættelsesangivelser,
+men undlad redaktionelle navigationsnoter. Værkets bladring er uafhængig
+af kæden.
+
+Ved omtaler og henvisninger til andre udgaver bruges samme nummer sammen
+med tidsskriftets titel og udgivelsesdato, fx »Ude og Hjemme, Nr. 190,
+22. maj 1881«. Et eksplicit `issue` med tekstens udgivelsesdato har
+forrang for nummer og dato fra en omgivende sektion.
+
+#### Litterær debut og førstetryk
+
+Markér kun den konkrete oprindelige offentliggørelse. De to attributter er
+uafhængige. Udelad attributten, når forholdet ikke er dokumenteret. Kun
+værdien `true` er tilladt. Hverken datoen eller rækkefølgen af Kalliopes
+udgaver er i sig selv belæg.
+
+Angiv en verificerbar kilde, helst med URL, i en XML-kommentar umiddelbart
+før `<text>`. Én kommentar kan dække begge oplysninger. Eksempel på starten
+af en registrering af det oprindelige avistryk af *Raab til Polen* med et
+illustrativt tekst-id.
+
+```xml
+<!-- Debut og førstetryk: https://tekstnet.dk/books/paludan-mueller-fr_dandserinden/introduction/ -->
+<text id="eksempel" debut="true" first-print="true">
+```
+
+Kommentaren er redaktionel og vises ikke. Bevar den almindelige kildeangivelse.
+Et genoptryk kan henvise til originaltrykket med `variant`. Under »Andre
+udgaver« vises markeringerne ved den udgave, de tilhører.
+
+Debuten vises på forfatterens biografiside, også for tekster med særskilt
+`author`. Datoen hentes fra tekstens `dates/published`, ellers fra udgavens
+udgivelsesdato eller år. Kun daterede debuter vises på tidslinjen.
+En eksisterende tekstbegivenhed i digterens `events.xml` med samme dato og
+link til samme tekst vises i stedet for den automatiske begivenhed.
+
 #### Tekstens alternative identifikatorer
 
-I tekstens `<head>` kan `<identifiers>` indeholde `<wikidata>`, `<dgf-id>`
-og `<dv-id>`. DgF og DV er forskellige registre; numrene må ikke blandes.
+I tekstens `<head>` kan `<identifiers>` indeholde `<wikidata>`, `<dgf-id>`,
+`<dv-id>` og `<ccf-id>`. DgF, DV og CCF er forskellige registre; numrene må ikke blandes.
 Beholderen står efter datoer og før noter i den kanoniske formatering.
 
 ```xml
@@ -570,6 +661,13 @@ ikke variant C. Attributterne ændrer ikke selve katalognummeret.
 Identifikatorerne er valgfrie og opretter hverken aliases, sammenlægninger
 eller `text/@variant`-relationer. Registrér kun kildebelagte oplysninger.
 
+CCF (*Corpus Carminum Færoensium*) følger samme nummerformat og kvalifikatorer.
+Kun CCF tillader desuden `part` til en navngiven del af et kvad:
+`<ccf-id part="II" variant="Ab">1</ccf-id>`. Del og recension registreres
+hver for sig; en fælles CCF-tilknytning dokumenterer ikke tekstidentitet.
+Feltet bevares som arrayet `ccf-id` i tekst-API og bulkdata, med `value` og
+de faktisk registrerede kvalifikatorer.
+
 I tekst-API'ets `text.identifiers` og bulkpostens `identifiers` bevares
 `wikidata` som en streng. De to katalogtyper er altid arrays med objekter:
 `{"dgf-id":[{"value":"5","variant":"B","witness":"b"}]}`.
@@ -587,7 +685,7 @@ winther2018081002
 
 Det effektive digter-id findes i elementets eget `author`, derefter i den
 nærmeste omsluttende sektions `author` og ellers i værkets
-`kalliopework/@author`. Antologi-id’er som `antologierdk` må aldrig bruges
+`kalliopework/@author`. Antologi- og tidsskrift-id’er (præfikserne `^antologier` og `^tidsskrifter`) må aldrig bruges
 som præfiks for tekst- eller section-id’er. Ved ukendt forfatter angives en
 passende `anonym*`-post som `author`, fx `author="anonym1700dk"` og
 `id="anonym1700dk2026081501"`. Løbenumre må ikke genbruges, hvis en tekst slettes
@@ -606,8 +704,8 @@ historiske id-formater fortsat kan bevares uændret.
 Korpustesten sammenligner arbejdsfilerne med den fælles base for `origin/master`
 og `HEAD`, så nye id'er også kontrolleres lokalt inden commit.
 Korpustesten afviser desuden eksisterende tekst- og section-id'er med
-antologipræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
-Id-generatoren afviser ligeledes antologipræfikser.
+antologi- eller tidsskriftpræfiks i alle tilfælde, også ved ukendt forfatter og `skip-index="true"`.
+Id-generatoren afviser ligeledes antologi- og tidsskriftpræfikser.
 
 ### Text head
 
@@ -742,6 +840,18 @@ entydig i et indeks. `<toctitle>`, `<linktitle>` og `<indextitle>` kan bruges,
 når Kalliopes visning kræver en særskilt dokumenteret titelvariant, men de må
 ikke erstatte eller begrunde en omskrivning af de kildebaserede titelfelter.
 
+Kvalitetskontrollen advarer med `subtitle-slash`, når `subtitle` eller
+`suptitle` indeholder en skråstreg med blanktegn på begge sider, også inde i
+et `line`-element. Kontrollér, om skråstregen erstatter et trykt linjeskift;
+i så fald bruges særskilte `line`-elementer. En dokumenteret trykt skråstreg
+kan undtages med `ignore-tests="subtitle-slash"` på den konkrete tekst eller
+sektion, eller på værkroden for værkhovedet. Begrund undtagelsen i en
+XML-kommentar. Undtagelsen arves ikke af underliggende tekster.
+Advarslen vises i korpustesten og `npm run check-text-quality`, men giver
+ikke fejlstatus. JSON-rapportens `summary.warnings` tæller advarsler,
+mens `summary.qualityIssues` kun tæller blokerende fund. Titelbladets
+`transcription` er ikke omfattet.
+
 En overskrift, der typografisk er sat helt med versaler eller kapitæler,
 normaliseres til læsbar brug af store og små bogstaver; den typografiske
 fremhævelse må ikke transskriberes som fulde versaler. Skriv eksempelvis
@@ -749,6 +859,15 @@ fremhævelse må ikke transskriberes som fulde versaler. Skriv eksempelvis
 blandet brug af store og små bogstaver, når den er tekstligt betydningsfuld,
 herunder egennavne og egentlige initialord. Reglen gælder både titelfelter og
 interne overskrifter i brødteksten.
+
+Korpustesten håndhæver normaliseringen i `title`, `indextitle`, `toctitle`,
+`linktitle`, `breadcrumbtitle`, `subtitle` og `suptitle`, også linjevis i
+flerlinjede over- og undertitler. Romertal og initialrækker er tilladt.
+Et dokumenteret initialord kan undtages med `ignore-tests="uppercase-heading"`
+på den konkrete tekst eller sektion; på værkroden gælder undtagelsen kun
+værkhovedet. Skriv begrundelsen i en XML-kommentar. Titelblokke og titelbladets
+`transcription` bevarer kildens typografi og er ikke omfattet af testen.
+Interne overskrifter uden entydig strukturel markering kontrolleres manuelt.
 
 Hvis hierarkiet ikke kan afgøres sikkert fra kilden, bevares de sikre
 oplysninger, og tvivlen markeres med en eksplicit `TODO:`-note i stedet for at
@@ -939,6 +1058,11 @@ Eller en navngivet kilde:
 Attributter:
 
 - `in`: kilde-id fra `<workhead><source id="...">`. Uden `in` bruges `default`.
+- `issue`: trykt nummer i et tidsskrift eller en avis. Angiv nummeret på
+  tekstens strukturerede eller nedarvede kilde og den fulde udgivelsesdato
+  i `<dates><published>`. Ved flere numre, fx `issue="71 72 73"`, skal der
+  stå én `<published>` pr. nummer i samme rækkefølge. Kildevisningen parrer
+  hvert nummer med dag og måned og viser årstallet én gang for samme årgang.
 - `pages`: trykte sidetal.
 - `href`: valgfri URL til teksten eller den digitale udgave. Tilsidesætter evt. `href` på den arvede værkkilde.
 - `facsimile`: override af faksimile.
@@ -983,6 +1107,24 @@ Indhold i tekstens `<source>` override'r kildeteksten:
 
 ### Text dates
 
+Korpustesten kræver datometadata for entydige, fulde datoer i tekstens `title`,
+`subtitle` og `suptitle` samt afsluttende dateringslinjer i `body`. Den genkender
+månedsnavne og almindelige forkortelser på dansk, svensk, norsk, engelsk, tysk
+og fransk, historiske dagendelser som `5te` og `1ste` samt ISO-datoer.
+Delvise datoer, usikre datoer og datoer i noter eller bibliografiske kilder
+udløser ikke kontrollen. Almindelige datoomtaler inde i brødteksten samt
+dateringer fulgt af en signatur kræver fortsat manuel kontrol.
+Testen kontrollerer datoens tilstedeværelse; dens type skal vurderes ud fra
+kildens sammenhæng. Den trykte ordlyd bevares.
+
+Registrér alle sikre datoer i én `dates`-beholder. En type kan gentages, fx
+`<event>1800-01-01</event><event>1880-02-02</event>` for fødsel og død.
+Alle gentagelser indgår i datorelationerne og korpusdatasættets `events`.
+Buildets interne metadata bevarer de hidtidige første-dato-felter; yderligere
+datoer gemmes i `additional` som objekter med `type` og `date`.
+Datoer placeret direkte i `head` uden en `dates`-beholder bruges ikke af buildet.
+
+
 ```xml
 <dates>
   <written>1871-03-12</written>
@@ -1014,6 +1156,9 @@ Datohjaelperne kender også negative år og enkelte `ca.`-udtryk i andre sammenh
 - `<epigraph>`: litterært motto eller epigraf.
 
 ### Prosaafsnit
+
+Indlagte afsnitsoverskrifter i prosa, fx `IV.`, skal altid have en blank linje
+før og efter overskriften, så den står tydeligt adskilt fra brødteksten.
 
 Facsimilet bestemmer prosaens afsnitsgrænser, førstelinjeindryk og afstand
 mellem afsnit. Skriv hvert sammenhængende afsnit på én XML-linje i `<prose>`;
@@ -1176,6 +1321,17 @@ Når en tekst står på unummererede sider uden `source/@pages`, kontrolleres
 antallet af interne sideskift i stedet mod `source/@facsimile-pages`, hvis det
 angiver et almindeligt numerisk interval.
 
+
+Ved hele paralleltekster på skiftende sider kan `<pagebreaks order="text"/>`
+erklære rækkefølge pr. tekstpost. Hver tekst skal da angive
+`source/@facsimile-sequence`, fx `44 46 48`: en strengt stigende,
+mellemrumsepareret liste af positive enbaserede fysiske facsimilesider.
+Listen angiver hovedtekstens sider, inklusive startsiden; `<pb>` skal svare
+præcis til listens øvrige sider. `facsimile-pages="44-48"` angiver fortsat
+hele det dækkende interval, inklusive noter. Noternes sideskift valideres
+særskilt og ændrer ikke hovedtekstens aktive side. Modsprogets sider kræver
+ingen kunstige markører. Uden `order="text"` gælder den eksisterende model.
+
 Særlige linjeformer:
 
 - En blank linje bevares.
@@ -1214,7 +1370,9 @@ fritager ikke den enkeltstående dobbelte afstand.
 
 ## Sections
 
-Sektioner grupperer tekster og kan nestes:
+Sektioner grupperer tekster og kan nestes. Hver sektion skal have et
+`<head>` efterfulgt af ét `<content>`, som omslutter teksterne og eventuelle
+undersektioner. RELAX NG-valideringen håndhæver strukturen:
 
 ```xml
 <section id="hansenfj2026081501" author="hansenfj" level="2">
@@ -1299,6 +1457,11 @@ Paa vaerk- og tekstniveau skal `<note>` altid ligge i en `<notes>`-wrapper.
 En direkte `<note>` under `<workhead>` eller `<head>` er ugyldig. Noter og
 fodnoter i selve brødteksten kan fortsat staa direkte i tekstblokkene.
 
+Når en trykt fodnote har en anden, kendt ophavsmand end tekstens forfatter,
+angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote>`.
+Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
+`author` og `editorial="true"` udelukker hinanden.
+
 Attributter paa `<note>`:
 
 - `type`: bruges fx til `credits` og `source`.
@@ -1322,6 +1485,29 @@ almindelig note.
 
 Kildeproveniens skal angives med `<source>`. Brug ikke en `<note>` med
 formuleringen »Teksten følger ...« som erstatning for en struktureret kilde.
+
+Kildens egentlige tabeller i `<note>` og `<footnote>` skrives som semantiske
+HTML-tabeller: `<table>`, valgfrit `<thead>`, obligatorisk `<tbody>`, og en
+eller flere `<tr>` med `<th>` eller `<td>`. Celler kan have positivt
+`colspan` og `rowspan`; `<th>` kan have `scope="row"` eller `scope="col"`.
+Brug kun overskriftsceller, når kilden har en tilsvarende funktion. Bevar
+række- og kolonneindholdet, også når en fælles celle spænder over flere
+kolonner. Tilføj ikke separatorord eller tegnsætning. Bøjningsskemaer er
+ikke vers og må ikke gengives med `<poetry>` eller `<two-columns>`.
+En tabel fortsat på en ny fysisk side kan have `<pb>` i den relevante celle;
+hele tabellens rækker og celler bevares.
+
+Eksempel på et bøjningsskema i en kildenote:
+
+```xml
+<footnote>Tajr deklineres saaledes i Plurali:
+<table><tbody>
+<tr><th scope="row">Nom.</th><td>Tajr</td><td>teâr</td><td>tej.</td></tr>
+<tr><th scope="row">Gen.</th><td>Tajrra</td><td>tajrra</td><td>tajrra</td></tr>
+<tr><th scope="row">Dat.</th><td colspan="3">Tajm eller Tajmun.</td></tr>
+<tr><th scope="row">Acc.</th><td>Tajr</td><td>teâr</td><td>tej.</td></tr>
+</tbody></table></footnote>
+```
 
 Noter i selve teksten kan skrives som `<note>` eller `<footnote>` i tekstblokkene:
 
@@ -1427,6 +1613,10 @@ til interne redaktionelle kommentarer.
 
 ## Links og inline-tags
 
+`<subtitle>` må aldrig indeholde `<a>` eller `<xref>`, heller ikke i indlejret
+markup. Bevar undertitlens ordlyd og placér henvisningen i en særskilt note i
+`<head>` eller `<workhead>`. Korpustesten håndhæver forbuddet.
+
 Inline XML bliver renderet client-side af `components/textcontent.js`.
 
 Layout- og typografitags skal have indhold. Tomme `<center>`, `<right>`,
@@ -1445,6 +1635,9 @@ Almindelige inline-tags:
   førstelinjer og brødtekst; egentlige makroner bevares som makroner.
 - `<span lang="sv">`: markerer et inline-tekststykke på et andet sprog uden
   at ændre typografien. Brug ISO 639-1-sprogkoder som `sv`, `de` og `fr`.
+- `<span id="don-quixote">I den samme Uge</span>`: giver en passage et stabilt
+  anker til links som `/da/text/tekst-id#don-quixote`. Brug et unikt id på
+  tekstens side og bevar passageordlyden.
 - `<s>` og `<small>`: lille skrift. Gennemstregning angives med `<strike>`.
 - `<w>`: spatieret tekst; renderes aktuelt som kursiv.
 - `<sc>`: small caps.
@@ -1503,6 +1696,14 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
 ```
 
+En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
+`type="translation-source"`, så den vises under »Forlæg«. Markeringen bruges
+også, når originalteksten ikke er indsat på Kalliope:
+
+```xml
+<note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i>Mein Onkel Bernhard</i> in: <i>Vom Don zur Donau</i>, 1878.</note>
+```
+
 `type="translation"` paa digtlinks bruges til oversaettelsesrelationer.
 En forlægsnote skal nævne originalforfatteren, når denne er kendt, og forklare relationen, fx
 »Oversættelse af«, »Gendigtning af« eller »Fri gendigtning af«. Fri formulering,
@@ -1519,7 +1720,8 @@ Disse tags paavirker linjenummerering eller linjelayout:
 
 - `<nonum>...</nonum>`: linjen faar ikke automatisk nummer.
 - `<num>...</num>`: manuelt visningsnummer for linjen.
-- `<margin>...</margin>`: margintekst/visningsnummer.
+- `<margin>...</margin>`: margintekst/visningsnummer i venstre side.
+- `<margin side="right">...</margin>`: kildens højre margintekst i en poesiblok.
 - `<resetnum/>`: nulstiller automatisk linjenummerering til 1.
 - `<wrap>...</wrap>`: undgaar poesilinje-layout for lange linjer.
 
@@ -1536,99 +1738,25 @@ En linje må højst have én linjejustering og må derfor aldrig indeholde både
 `<right>` og `<center>`. Typografiske markører som `<i>`, `<small>`, `<w>`,
 `<b>` og `<sc>` kan indlejres i vilkårlig rækkefølge.
 
-Hvis en linje indeholder `<num>` eller `<margin>`, regnes teksten for at have egne
+Højre margintekst skrives på samme XML-linje som det vers, den hører til:
+
+```xml
+<margin side="right">Gen. VII.</margin>ſom byllien ey kwndhæ brydhæ,
+```
+
+Den udtrækkes til linjens `rightMargin` i `content_html` og vises i en særskilt
+kolonne til højre. Både vers og margintekst ombrydes på smalle skærme uden
+overlap. Marginteksten bevarer inline-typografi og slår ikke automatiske
+linjenumre fra. Udeladt `side` bevarer den eksisterende venstremargin;
+andre værdier end `right` understøttes ikke.
+
+Hvis en linje indeholder `<num>` eller `<margin>` uden `side`, regnes teksten for at have egne
 visningsnumre, og automatisk visning af hver femte linje slaas fra.
 
 ### Dramatiske tekster: talere, regi og rollelister
 
-Ved skuespil, versdramaer og dramatiske samtaler skal replikker,
-talerangivelser, sceneintroduktioner og korte regibemærkninger skelnes fra
-hinanden. Kontrollér hver types opsætning i facsimilet; en fælles betegnelse
-som »regi« betyder ikke, at alle linjerne skal have samme formatering.
-
-- **Talerangivelser:** Brug `<nonum>`, så navnet ikke tælles som vers.
-  Gengiv kildens centrering med `<center>` og spatiering med `<w>`; bevar
-  anden dokumenteret fremhævelse. Sæt en blank linje over den næste
-  talerangivelse, men ingen indledende blank linje lige efter `<poetry>`.
-- **Sceneintroduktioner:** Brug `<wrap>` til den sammenhængende prosatekst,
-  når den skal kunne ombrydes naturligt. Tilføj `<small>` og centrering,
-  når facsimilet viser det. Overfør ikke automatisk denne opsætning til
-  alle regibemærkninger.
-- **Korte regibemærkninger mellem repliklinjer:** Gengiv lille skrift med
-  inline-tagget `<small>`. På en selvstændig linje i `<poetry>` omgives
-  bemærkningen også af `<nonum>`. Tilføj ikke automatisk centrering,
-  `<wrap>` eller en blank linje over den.
-- **Skillelinjer:** Gengiv kildens centrerede, korte streg som `---` på
-  en selvstændig linje; den bliver til en centreret vandret streg ved
-  rendering. Kontrollér både overgange ved samtale- og sceneoverskrifter
-  og afsnitsskift inde i teksten uden overskrift. Indsæt kun streger med
-  belæg i facsimilet. Sideskift alene er ikke afsnitsskift.
-
-Eksempler på de forskellige markeringer (ikke et sammenhængende tekstuddrag):
-
-```xml
-<nonum><center><w>Palnatoke.</w></center></nonum>
-<nonum><center><wrap><small>(Palnatoke sad med de ypperste Høvdinge i Salen.)</small></wrap></center></nonum>
-<nonum><small>(Længe grublede han, før han igien kom til Orde.)</small></nonum>
-```
-
-**Rollelister og fortaler** er paratekst. Registrér dem som `<text
-skip-index="true">` med deres sædvanlige `id`, så de bevares i værkets
-indholdsfortegnelse uden at optræde i titel- og førstelinjeindekset.
-Nye og omarbejdede rollelister bruger TEI P5's elementer `castList`,
-`castItem`, `castGroup`, `role`, `roleDesc` og `set`. Bevar tekstens id,
-kilde, kvalitetsmærker og placering i værket. En selvstændig rolleliste får
-`<front>` efter tekstens metadatahoved; en `<body>` er kun nødvendig, hvis
-teksten også har almindeligt indhold. `castList` kan desuden stå direkte i
-`body`, fx mellem et argument og dialogen i en samlet dramatisk tekst.
-
-```xml
-<text id="grundtvig2026091320" skip-index="true">
-<head>
-  <title>De Talende</title>
-</head>
-<front>
-<castList>
-<castItem><role><b>Gorm hin Gamle,</b></role> <roleDesc>Leirekonge.</roleDesc></castItem>
-<castGroup rend="braced">
-<castItem><role><b>Knud Daneast,</b></role></castItem>
-<castItem><role><b>Harald Blaatand,</b></role></castItem>
-<roleDesc>deres Sønner.</roleDesc>
-</castGroup>
-<castItem type="list"><role>Hirdmænd.</role></castItem>
-</castList>
-<set>
-<p>Handlingens tid og sted efter kilden.</p>
-</set>
-</front>
-</text>
-```
-
-- `castList` har eventuelt et indledende `head` med den trykte overskrift.
-  Brug ikke både dette og teksthovedets `title` til samme synlige overskrift;
-  teksthovedet kan have `linktitle`, når overskriften står i listen.
-- `castItem` bevarer blandet indhold: kommaer, kolon og anden tegnsætning
-  mellem `role` og `roleDesc` skal skrives i XML. Visningen tilføjer intet.
-- En kollektiv rolle får `type="list"`. En post kan have kun `role`, kun
-  `roleDesc` eller almindelig tekst efter TEI. Fremhævelser som `b`, `i`,
-  `w`, `small` og `sc` står inde i navn eller beskrivelse.
-- `castGroup` kan indeholde andre grupper. `rend="braced"` forbinder
-  personerne med en fælles `roleDesc` med en højreklamme i variabel højde.
-  Uden `braced` vises grupperingen uden klamme. Brug aldrig løse `}` eller
-  arbejdsmarkører som `[shared brace: ...]` til denne funktion.
-- `rend="smallcaps"` på `castList` eller `castGroup` giver kapitæler.
-  `rend` er en mellemrumsadskilt liste af typografiske anvisninger.
-- `set` står i `front` og indeholder et eller flere `p` med handlingens
-  ramme. `rend="center"` bevarer en centreret rammebeskrivelse.
-- `front`, `castList`, `castGroup` og `set` står i kolonne 0. Hvert
-  `castItem` står på én XML-linje; lange beskrivelser må ombrydes uden at
-  skabe verslinjer. `pb` og noter bevares også i personlisten.
-
-Schemaet er `schemas/kalliopework.rng`; der findes ingen aktiv DTD.
-Syntaksen følger [TEI P5's personlister](https://tei-c.org/release/doc/tei-p5-doc/en/html/DR.html#DRcast).
-SVG-klammen dannes kun ved rendering og gemmes aldrig i XML eller ren tekst.
-
-En fortale med indlagte vers kan fortsat have både `<prose>` og `<poetry>`.
+Se [Dramatiske tekster](dramatiske-tekster.md) ved skuespil, versdramaer og
+dramatiske samtaler.
 
 ## Typiske valideringer og faldgruber
 
@@ -1671,6 +1799,14 @@ opdages. Rapporten køres ikke af `build-static`. Se `docs/person-editorial.md`.
 
 ## Udførlige titelpartier
 
+Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
+flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
+titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
+Brug de almindelige titelfelter til øvrige overskrifter.
+En `<titleblock>` skal have mindst tre linjer i alt på tværs af alle `<part>`.
+Korpustesten tæller hvert direkte `<line>`- eller `<p>`-barn af `<part>`
+som én linje.
+
 Et valgfrit `<titleblock>` efter `<title>` i `<head>` eller `<workhead>`
 erstatter visningen af titel, overtitel og undertitel på læsesiden.
 `<title>` bevarer den normaliserede titel til søgning og navigation.
@@ -1685,3 +1821,26 @@ sprogmarkeringer og fodnoter understøttes. De erstattede subtitle/suptitle-
 felter udelades, så den fulde gengivelse kun vedligeholdes ét sted.
 Buildets tekst- og værk-JSON har et valgfrit `title_block` med delene og deres
 indholdsblokke; det offentlige JSONL-format er uændret.
+
+### Parallelle sangstrofer over et nodeopslag
+
+Når flere strofer hver især begynder på samme fysiske side og fortsætter på
+opslagets næste side, kan hver strofe stå i sin egen `<poetry facs="397.jpg">`.
+Attributten angiver denne parallelle tekststrøms første facsimile; den er ikke
+et sideskift. Bevar sideskiftet inde i hver strofe som almindelig `<pb>` på det
+præcise sted, også midt i en verslinje. Sideskift skal gå fremad inden for hver
+strøm. Startfacsimilet skal ligge inden for tekstens `source/@facsimile-pages`
+(som er enbaseret, mens JPEG-filnavnet er nulbaseret). Uden `facs` arver et
+poetry-element fortsat den almindelige sidestrøm. Brug kun denne form, når
+kilden faktisk har parallelle sangtekster eller de nedenfor beskrevne
+parallelle verscitater i noter; den må ikke skjule fejlagtig
+læserækkefølge. Korrekturværktøjerne samler alle fragmenter på deres fysiske
+side og kontrollerer hver strofe mod det rigtige facsimile.
+
+I `order="text"` kan dokumenterede parallelle verscitater i samme note
+registreres som selvstændige `<poetry facs="156.jpg">`-strømme. Hver blok
+bevarer hele sit citat, selv når original og oversættelse begge fortsætter
+på `157.jpg`; dens egne `<pb>` skal gå fremad fra blokkens startfacsimile.
+Start og overgange skal ligge inden for tekstens `facsimile-pages`. En ny
+parallelblok kan genoptage samme fysiske startside uden at flytte notens
+eller hovedtekstens øvrige tekst. Brug ikke kolonnemarkup i noter.

@@ -387,6 +387,9 @@ Thi lad os være Børn i Aften!
   </dates>
   <source pages="16-18"/>
   <keywords>thorvaldsen</keywords>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1359,6 +1362,9 @@ O! gid jeg under Mulden laae!
   <title>Klage</title>
   <subtitle>Mauelz i Tyrol 5te Novbr. 1830</subtitle>
   <firstline>Min Vei er tung</firstline>
+  <dates>
+    <written>1830-11-05</written>
+  </dates>
   <source pages="52-53"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3482,6 +3488,9 @@ Hans herlige Vidunder!
     <picture artwork="kuchler/1831-italienerinde"/>
   </pictures>
   <source pages="135-138"/>
+  <places>
+    <place ref="rome" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3967,6 +3976,9 @@ Os Nympher blandt vor Midte!
   <title>Sjælland</title>
   <firstline>Jeg synger, som jeg kan</firstline>
   <source pages="155-162"/>
+  <places>
+    <place ref="zealand" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

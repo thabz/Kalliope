@@ -37,6 +37,10 @@
     <note editorial="true">Første gang trykt i Politiken 13. juli 1914.</note>
   </notes>
   <source pages="9-10"/>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
 </head>
 <body>
@@ -94,7 +98,13 @@ Lykke og lyse Nætter.
     <line>(Af Novellen ,,Hemmeligheden''.)</line>
   </subtitle>
   <firstline>Nu ligger Danmark i Vaar igen</firstline>
+  <dates>
+    <event>2142-05-25</event>
+  </dates>
   <source pages="11-14"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
 </head>
 <body>
@@ -1182,6 +1192,9 @@ flyr mod Gry.
     <line>23. Juli 1911.</line>
   </subtitle>
   <firstline>Imellem Lande ruller Sø</firstline>
+  <dates>
+    <event>1911-07-23</event>
+  </dates>
   <source pages="65-66"/>
   <quality>korrektur1,kilde,side</quality>
 </head>

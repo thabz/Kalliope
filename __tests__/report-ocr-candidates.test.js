@@ -87,6 +87,9 @@ describe('OCR candidate report helpers', () => {
 
     expect(wordHasInternalUppercaseCircumflex('bÔer')).toBe(true);
     expect(wordHasInternalUppercaseCircumflex('Ô')).toBe(false);
+    expect(wordHasInternalUppercaseCircumflex('QVEÂI')).toBe(false);
+    expect(wordHasInternalUppercaseCircumflex('BRÛSA')).toBe(false);
+    expect(wordHasInternalUppercaseCircumflex('QveÂi')).toBe(true);
 
     expect(wordHasInternalUppercase('tidJig')).toBe(true);
     expect(wordHasInternalUppercase('liUe')).toBe(true);

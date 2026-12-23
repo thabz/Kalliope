@@ -4,6 +4,7 @@ import fs from 'fs';
 import { DOMParser } from '@xmldom/xmldom';
 import * as bible from './bible-abbr.js';
 import sharp from 'sharp';
+import { poetName } from '../build-static/formatting.js';
 
 const envInt = (name, fallback) => {
   const value = parseInt(process.env[name], 10);
@@ -76,6 +77,9 @@ const writeText = (filename, text) => {
   }
   fs.writeFileSync(filename, text);
 };
+
+export const escapeXml = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const xmlEntityMap = {
   amp: '&',
@@ -243,6 +247,16 @@ const htmlToXml = (html, collected, isPoetry, context) => {
       .replaceAll(escapedGreaterThanPlaceholder, '&gt;')
   );
 
+  decoded = decoded.replace(/<footnote\b[^>]*\sauthor\s*=\s*["']([^"']+)["'][^>]*>/g, (opening, id) => {
+    const person = collected?.poets?.get(id);
+    if (person == null) {
+      throw new Error(`Ukendt ophav til fodnote: ${id} (${context?.textId ?? '?'}).`);
+    }
+    const name = poetName(person);
+    const label = person.name.lastname ?? name;
+    return opening.replace(/(\/?>)$/, ` author_name="${escapeXml(name)}" author_label="${escapeXml(label)}"$1`);
+  });
+
   while (decoded.match(regexp)) {
     decoded = decoded.replace(regexp, (_, type, id) => {
       if (type === 'poem') {
@@ -335,6 +349,13 @@ const htmlToXml = (html, collected, isPoetry, context) => {
     if (l.indexOf('<num>') > -1) {
       options.displayNum = l.match(/<num>(.*)<\/num>/)[1];
       l = l.replace(/<num>(.*)<\/num>/, '');
+    }
+    if (isPoetry === true) {
+      l = l.replace(/<margin\s+side=["']right["']\s*>(.*?)<\/margin>/g,
+        (_, text) => {
+          options.rightMargin = text;
+          return '';
+        });
     }
     if (isPoetry && l.indexOf('<margin>') > -1) {
       options.margin = l.match(/<margin>(.*)<\/margin>/)[1];

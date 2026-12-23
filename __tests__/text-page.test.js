@@ -62,6 +62,57 @@ describe('text page breadcrumbs', () => {
 
   beforeEach(() => jest.clearAllMocks());
 
+  it('shows continuation before other metadata with only the available neighbours', () => {
+    const render = series => renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <TextPage {...textData} text={{ ...textData.text, first_print: true, series }} lang="da" />
+      </LangContext.Provider>
+    );
+    const prev = { id: 'a', issue: '209' };
+    const next = { id: 'c', issue: '211' };
+    const html = render({ part: 2, total: 3, prev, next });
+    expect(html).toContain('href="/da/text/a"');
+    expect(html).toContain('href="/da/text/c"');
+    expect(html.replace(/<[^>]+>/g, '')).toContain(
+      'FortsættelseAfsnit 2 af 3. Fortsættelse fra nr. 209. Fortsættes i nr. 211.Kilde'
+    );
+    expect(render({ part: 1, total: 3, next })).not.toContain('Fortsættelse fra');
+    expect(render({ part: 3, total: 3, prev })).not.toContain('Fortsættes i');
+    expect(render(null)).not.toContain('Fortsættelse');
+  });
+
+  it('labels only the original printing in the source or other editions', () => {
+    const flags = { debut: true, first_print: true };
+    const render = changes => renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <TextPage {...textData} text={{ ...textData.text, ...changes }} lang="da" />
+      </LangContext.Provider>
+    ).replace(/<[^>]+>/g, '');
+    expect(render(flags)).toContain('KildeLitterær debut · Førstetryk');
+    const reprint = render({ variants: [{ id: 'orig', citation: 'Avisen.', ...flags }] });
+    expect(reprint).toContain('Andre udgaverAvisen.Litterær debut · Førstetryk');
+    expect(reprint).not.toContain('KildeLitterær debut');
+    expect(render({})).not.toContain('Førstetryk');
+  });
+
+  it('keeps one full blank line around a rule at a block boundary', () => {
+    const data = JSON.parse(JSON.stringify(textData));
+    data.text.blocks = [
+      { type: 'prose', lines: [
+        ['A'], [''], ['B'], [''], ['<hr/>', { html: true, hr: true }], [''],
+      ], options: {} },
+      { type: 'poetry', lines: [['C']], options: {} },
+      { type: 'prose', lines: [['D']], options: {} },
+    ];
+    const html = renderToStaticMarkup(
+      <LangContext.Provider value="da"><TextPage {...data} lang="da" /></LangContext.Provider>
+    );
+    expect(html.match(/class="[^"]*half-height-blank/g)).toHaveLength(1);
+    expect(html).toMatch(/class="[^"]*poem-hr spaced-rule/);
+    expect(html.match(/style="margin-top:1.5em"/g)).toHaveLength(1);
+    expect(html).toMatch(/>C<.*style="margin-top:1.5em".*>D</s);
+  });
+
   it('uses the Chinese block language within a Danish text', () => {
     const data = JSON.parse(JSON.stringify(textData));
     data.text.content_lang = 'da';
@@ -92,6 +143,20 @@ describe('text page breadcrumbs', () => {
     expect(body).not.toContain(label);
     expect(body).not.toContain('#embedded-');
     expect(html.split(`>${label}</a>`)).toHaveLength(2);
+  });
+
+  it('identifies the prose volume, its author and the printed pages of a guest poem', () => {
+    const data = JSON.parse(JSON.stringify(textData));
+    const bibliography = { authors: [{ name: 'Johanne Luise Heiberg' }], volume: '1', year: '1913' };
+    data.work = { ...data.work, type: 'prose', title: 'Et Liv gjenoplevet i Erindringen', sources: { default: { bibliography } } };
+    data.text.parent_text_id = 'chapter';
+    data.text.parent_context = { title: 'I. 1812—1842', parts: [{ title: 'Johan Ludvig Heiberg' }] };
+    data.text.source = { pages: '125' };
+    const html = renderToStaticMarkup(<LangContext.Provider value="da"><TextPage {...data} lang="da" /></LangContext.Provider>);
+    expect(html.replace(/<[^>]+>/g, '')).toContain(
+      'Fra afsnittet »Johan Ludvig Heiberg« i Johanne Luise Heiberg: Et Liv gjenoplevet i Erindringen, bind 1 (1913), s. 125. Læs i sammenhæng'
+    );
+    expect(html).toContain(`/da/text/chapter#embedded-${data.text.id}`);
   });
 
   it('uses the work title for existing parent links without freshly built context metadata', () => {
@@ -189,6 +254,7 @@ describe('text page breadcrumbs', () => {
     for (const heading of ['Omtalt i', 'Gendigtning']) {
       const section = sections.find(section => section.includes(heading));
       expect(section).toContain('»De to Røvere«</a>, i: ');
+      expect(section.replace(/<[^>]*>/g, '')).toContain('Adam Oehlenschläger: »De to Røvere«');
       expect(section.match(/<a\b/g)).toHaveLength(1);
       expect(section).toContain('s. 353–356.');
       expect(section).toContain('bd. 24, Kjøbenhavn: Forlaget, 1861, s. 353–356.');

@@ -1001,6 +1001,9 @@ Englen, ved hvilken er tabt, men atter gjenfundet, et Eden!
   <title>Farum</title>
   <firstline>Her i Farums skovomkrandste Eden</firstline>
   <source pages="38-41"/>
+  <places>
+    <place ref="farum" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3581,6 +3584,9 @@ Dig kan ei Jordens svage Sønner dømme!
   <title>Konen ved Ledet i Frederiksdal</title>
   <firstline>Der løber en Vei gjennem Frederiksdal</firstline>
   <source pages="143-145"/>
+  <places>
+    <place ref="frederiksdal" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -195,8 +195,11 @@ Notens første vers
     });
     const [block] = result.blocks;
 
-    expect(result.status).toBe('ready');
-    expect(block.geometry_ready).toBe(true);
+    expect(result.status).toBe('manual_review');
+    expect(block.geometry_ready).toBe(false);
+    expect(block.ambiguous).toContainEqual(expect.objectContaining({
+      type: 'unresolved_physical_seam', after_source_verse_line: 3, before_source_verse_line: 4,
+    }));
     expect(block.lines).toHaveLength(4);
     expect(block.observed_boundaries).toEqual([2, 3]);
     expect(block.observed_indentation).toEqual([0, 4, 0, 0]);

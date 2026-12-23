@@ -66,6 +66,11 @@ const Bladrer = (props) => {
   );
 };
 
+const publicationLabel = (text, lang) => [
+  ...(text.debut === true ? [_('Litterær debut', lang)] : []),
+  ...(text.first_print === true ? [_('Førstetryk', lang)] : []),
+].join(' · ');
+
 const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = false }) => {
   const lang = useContext(LangContext);
   const renderedRefs = refs.map((ref, i) => {
@@ -77,6 +82,8 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
       );
     }
 
+    const label = publicationLabel(ref, lang);
+    const flags = label.length > 0 ? <div className="reference-metadata">{label}</div> : null;
     const poetPrefix = showPoet === true && ref.poet != null && ref.poet.trim().length > 0
       ? `${ref.poet}: `
       : null;
@@ -85,6 +92,7 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         <div className="reference" key={ref.id}>
           {poetPrefix}
           <TextInline contentHtml={[[removeSourcePoetLinks(ref.citation, currentPoetId), { html: true }]]} />
+          {flags}
         </div>
       );
     }
@@ -108,6 +116,7 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         {metadata.length > 0 ? (
           <div className="reference-metadata">{metadata.join(' · ')}</div>
         ) : null}
+        {flags}
       </div>
     );
   });
@@ -133,6 +142,23 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         }
       `}</style>
     </div>
+  );
+};
+
+const Continuation = ({ series, lang }) => {
+  const link = target => (
+    <Link href={Links.textURL(lang, target.id)}>
+      {target.issue == null ? target.title : _('nr. {number}', lang, { number: target.issue })}
+    </Link>
+  );
+  return (
+    <MetadataGroup title={_('Fortsættelse', lang)}>
+      <div>
+        {_('Afsnit {part} af {total}.', lang, { part: series.part, total: series.total })}
+        {series.prev != null ? <> {_('Fortsættelse fra', lang)} {link(series.prev)}.</> : null}
+        {series.next != null ? <> {_('Fortsættes i', lang)} {link(series.next)}.</> : null}
+      </div>
+    </MetadataGroup>
   );
 };
 
@@ -351,7 +377,7 @@ const TextPage = (props) => {
   );
 
   if (text.parent_text_id != null) {
-    notes.unshift(<EmbeddedContextNote key="embedded-context" text={text} workTitle={work.title} lang={lang} />);
+    notes.unshift(<EmbeddedContextNote key="embedded-context" text={text} work={work} lang={lang} />);
   }
 
   text.notes
@@ -474,7 +500,9 @@ const TextPage = (props) => {
     ),
     lang
   );
+  const publication = publicationLabel(text, lang);
   const hasAboutText =
+    publication.length > 0 ||
     translationSourceNotes.length > 0 ||
     renderedSource != null ||
     notes.length > 0 ||
@@ -496,8 +524,9 @@ const TextPage = (props) => {
           {translationSourceNotes}
         </MetadataGroup>
       ) : null}
-      {renderedSource != null ? (
+      {renderedSource != null || publication.length > 0 ? (
         <MetadataGroup title={_('Kilde', lang)}>
+          {publication.length > 0 ? <div><em>{publication}</em></div> : null}
           {renderedSource}
         </MetadataGroup>
       ) : null}
@@ -517,6 +546,7 @@ const TextPage = (props) => {
             contentLang={text.content_lang}
             currentPoetId={poet.id}
             spacing="5px"
+            showPoet={true}
           />
         </MetadataGroup>
       ) : null}
@@ -536,6 +566,7 @@ const TextPage = (props) => {
 
   let sidebar = null;
   if (
+    text.series != null ||
     hasAboutText ||
     text.pictures.length > 0 ||
     text.keywords.length > 0 ||
@@ -544,6 +575,7 @@ const TextPage = (props) => {
   ) {
     sidebar = (
       <Stack spacing="20px">
+        {text.series != null ? <Continuation series={text.series} lang={lang} /> : null}
         {renderedNotes}
         {renderedTextMetadata}
         <RelatedDateTexts texts={text.related_date_texts || []} lang={lang} />
@@ -598,10 +630,14 @@ const TextPage = (props) => {
         highlight: highlightInterval,
         ...options,
       };
-      const previousType = text.blocks[i - 1]?.type;
+      const previousBlock = text.blocks[i - 1];
+      const previousLines = previousBlock?.lines;
+      const endsWithSpacedRule = previousLines?.at(-1)?.[0] === '' &&
+        previousLines.at(-2)?.[1]?.hr === true;
       const needsSeparation =
         ['poetry', 'prose'].includes(type) &&
-        ['poetry', 'prose'].includes(previousType);
+        ['poetry', 'prose'].includes(previousBlock?.type) &&
+        endsWithSpacedRule === false;
       return (
         <div key={type + i} id={block.anchor != null ? `embedded-${block.anchor}` : undefined}
           style={needsSeparation === true ? { marginTop: '1.5em' } : undefined}>

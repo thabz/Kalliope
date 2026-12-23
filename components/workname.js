@@ -18,7 +18,13 @@ const WorkName = ({ work, cursive = false, useTitle = 'title' }) => {
   let titlePart = <span>{titleTranslated}</span>;
   let yearPart = null;
   if (year != null) {
-    yearPart = <span>({formattedYear(year, lang)})</span>;
+    const label = formattedYear(year, lang);
+    const yearInCrumb =
+      useTitle === 'breadcrumbtitle' &&
+      (titleTranslated === label || titleTranslated?.endsWith(` ${label}`));
+    if (!yearInCrumb) {
+      yearPart = <span>({label})</span>;
+    }
   }
 
   const parts = [titlePart, yearPart].map((p, i) => {

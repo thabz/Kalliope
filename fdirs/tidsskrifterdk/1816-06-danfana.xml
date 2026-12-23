@@ -1198,6 +1198,9 @@ Men det lar sig ikke giøre!
   </subtitle>
   <firstline>Fyld mig Digterrusens fulde Maal</firstline>
   <source pages="553-555" facsimile-pages="576-578"/>
+  <places>
+    <place ref="cocytus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1525,7 +1528,9 @@ Fader Phøbus, Bønnen for de andre!
     <line>— Ved Hendes Afreise, den 6te Mai 1816. —</line>
   </subtitle>
   <firstline>Om en Yngling i en Dal herniden</firstline>
-  <written>1816-05-06</written>
+  <dates>
+    <written>1816-05-06</written>
+  </dates>
   <notes>
     <note editorial="true" unknown-original-by="baggesen"/>
   </notes>

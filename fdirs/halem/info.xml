@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="halem" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Gerhard Anton von</firstname>
+    <lastname>Halem</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1752-03-02</date>
+      <place>Oldenburg</place>
+    </born>
+    <dead>
+      <date>1819-01-04</date>
+      <place>Eutin</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q1511247</wikidata>
+    <wikipedia-de>Gerhard Anton von Halem</wikipedia-de>
+    <gnd>118700944</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-14">
+    <checked-source id="salmonsen2">Intet opslag om Gerhard Anton von Halem i det alfabetiske register hos Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen identificeret artikel om digteren i supplementets register.</checked-source>
+    <note>Den tyske forfatter er søgt under efternavnet i Salmonsen.</note>
+  </biography-status>
+</person>

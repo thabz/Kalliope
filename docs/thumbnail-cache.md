@@ -68,8 +68,9 @@ men billedbuffere og opgavekø gør ikke.
 
 ## Målinger
 
-Trinnet logger fremdrift for både kontrollerede og genererede billeder samt en
-JSON-statistik pr. rod. Statistikken indeholder kildeantal, cachehits, genererede
+Trinnet logger fremdrift for både kontrollerede og genererede billeder.
+Statistik returneres til kalderen og vises af `tools/measure-thumbnails.js`,
+men udskrives ikke i det normale build-output. Statistikken indeholder kildeantal, cachehits, genererede
 output og reparationer (en delmængde af genererede output med allerede matchende
 genereringsnøgle), receipt-/manifestlæsninger, billedhash-læsninger og bytes.
 `receiptReads` og `manifestReads` tæller læseforsøg, inklusive manglende filer;
@@ -100,3 +101,28 @@ identiske billedfiler. Eftermålingen skal have nul genererede output, samme
 antal cachehits og uændrede outputchecksums. Serverens mekaniske disk kan give
 andre tider end en lokal SSD; sammenlign ikke direkte med en anden maskines
 historiske buildtid.
+
+## Publicering af facsimiler
+
+`tools/build-facsimiles.js` udtrækker PDF-billeder i en midlertidig mappe og
+kopierer kun de valgte JPEG-sider til det færdige udtræk. Både almindelig
+PDF-rendering og direkte billedudtræk validerer den sammenhængende,
+nulbaserede JPEG-serie før publicering. Andre filer, mapper og symbolske
+links i et nyt udtræk afvises; midlertidige PPM/PBM-filer ryddes op.
+
+`tools/sync-facsimiler.sh` bruger en NUL-separeret positivliste fra
+`tools/prepare-facsimile-sync.js`. Kilderoden skal have den normale struktur
+`<digter>/<værk>`; følgende almindelige filer godkendes:
+
+- `<digter>/<værk>.pdf` (og store bogstaver i PDF-endelsen).
+- `<digter>/<værk>/<side>.jpg`, hvor side er mindst tre cifre, fx `000` eller `1000`.
+- `<digter>/<værk>/t/<side>-w<bredde>.jpg` i de ni konfigurerede miniaturebredder.
+
+Skjulte mapper, AppleDouble-filer, symbolske links, PPM/PBM, JP2, andre
+billedformater og midlertidige kodningsfiler sendes ikke. Kilde-PDF'er skal
+være almindelige filer, ikke symbolske links til midlertidige arbejdsmapper.
+Kun godkendte kildefiler og deres overmapper får normaliseret rettigheder
+til 644/755. Rsync modtager kun filstier, så medtagne overmapper udløser
+ikke rekursiv kopiering af arbejdsfiler. Synkronisering sletter ikke
+allerede eksisterende filer på destinationen; historiske rester kræver
+særskilt kontrolleret oprydning.

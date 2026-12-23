@@ -1964,6 +1964,9 @@ I dine Smerter evigt vederqvæges.
   <title><num>35.</num>Hvorfra han er? Ak, fra dit Fædreland</title>
   <firstline>Hvorfra han er? Ak, fra dit Fædreland</firstline>
   <source pages="66"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <form>
     <analysis pattern="sonnet" confidence="0.92"/>
   </form>

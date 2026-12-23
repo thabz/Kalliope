@@ -1,8 +1,11 @@
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
 import { buildTextBlocks } from './build-static/text-blocks.js';
 import fs from 'fs';
+import { sectionIssue } from './build-static/periodical.js';
+import { buildSeries, seriesMetadata } from './build-static/series.js';
 import { changedDateTextIds } from './build-static/related-dates.js';
 import { execSync } from 'child_process';
 import path from 'path';
@@ -70,6 +73,8 @@ import {
   effectiveTextTitles,
   countHeadingFootnotes,
   extractDates,
+  extractPublicationFlags,
+  publicationFlagsForApi,
   extractTitle,
   extractSubtitles,
   get_notes,
@@ -290,9 +295,11 @@ const handle_text = async (
   ];
   if (
     !collected.poetMetadataDirty?.has(textMeta.poetId) &&
+    collected.changedSeriesIds.has(sourceTextId) === false &&
     collected.changedDateTextIds.has(sourceTextId) === false &&
     !isFileModified('tools/build-static.js', 'tools/build-static/anthologies.js',
       'tools/build-static/artwork.js', 'tools/build-static/parsing.js',
+      'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
       'tools/build-static/edition-reference.js', 'tools/build-static/source.js',
       'tools/build-static/textrefs.js', 'tools/build-static/text-blocks.js', 'tools/build-static/embedded-text.js',
       'tools/build-static/embedded-context.js',
@@ -413,7 +420,13 @@ const handle_text = async (
       // Skip self
       return id !== sourceTextId;
     })
-    .map(id => buildEditionReference(collected.texts.get(id), collected));
+    .map(id => {
+      const variant = collected.texts.get(id);
+      return {
+        ...buildEditionReference(variant, collected),
+        ...publicationFlagsForApi(variant),
+      };
+    });
   const relatedDateTexts = relatedTextsForDates(
     sourceTextId,
     textDates,
@@ -560,6 +573,7 @@ const handle_text = async (
     section_titles,
     text: {
       id: textId,
+      ...publicationFlagsForApi(textMeta),
       identifiers: textMeta.identifiers ?? {},
       title: replaceDashes(titleText(title)),
       ...(title.title.indexOf('<') > -1 ?
@@ -585,6 +599,7 @@ const handle_text = async (
       refs: refsArray,
       translations: translationsArray,
       variants: variantsArray,
+      series: collected.series.get(sourceTextId),
       related_date_texts: relatedDateTexts,
       pictures: await get_pictures(
         head,
@@ -823,16 +838,21 @@ const validateWorkYear = (year, filename) => {
   }
 };
 
-const fullDatePattern = /^-?\d{3,4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
+const textDatePattern = /^-?\d{3,4}(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/;
 
 const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => {
   const value = date == null ? null : date.trim();
   if (value == null || value.length === 0) {
     return;
   }
-  if (!fullDatePattern.test(value)) {
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
     throw new Error(
-      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has invalid <${tagName}> in <dates>: ${value}. Expected YYYY-MM-DD.`
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
+  }
+  if (textDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has invalid <${tagName}> in <dates>: ${value}. Expected YYYY, YYYY-MM or YYYY-MM-DD.`
     );
   }
 };
@@ -843,9 +863,9 @@ const validateTextDates = (
   sourceWorkId,
   sourceTextId
 ) => {
-  ['published', 'written', 'performed', 'event'].forEach((type) => {
+  textDateEntries(textDates, ['published', 'written', 'performed', 'event']).forEach(({ type, date }) => {
     validateTextDate(
-      textDates[type],
+      date,
       type,
       sourcePoetId,
       sourceWorkId,
@@ -866,23 +886,6 @@ const removeWorkDates = (dates, poetId, workId) => {
     } else {
       dates.set(date, filtered);
     }
-  });
-};
-
-const addTextDates = (dates, text, textDates) => {
-  ['written', 'performed', 'event'].forEach((type) => {
-    const date = textDates[type] == null ? null : textDates[type].trim();
-    if (date == null || date.length === 0) {
-      return;
-    }
-    const items = dates.get(date) || [];
-    const { type: textType, ...textData } = text;
-    items.push({
-      dateType: type,
-      textType,
-      ...textData,
-    });
-    dates.set(date, items);
   });
 };
 
@@ -918,11 +921,7 @@ const relatedTextsForDates = (textId, textDates, collected) => {
 
   const result = [];
   const seen = new Set();
-  ['written', 'performed', 'event'].forEach((dateType) => {
-    const date = textDates[dateType] == null ? null : textDates[dateType].trim();
-    if (date == null || date.length === 0) {
-      return;
-    }
+  textDateEntries(textDates).forEach(({ type: dateType, date }) => {
     const items = collected.dates.get(date) || [];
     items.forEach((item) => {
       const itemVariantIds = resolve_variants(item.id, collected) || [item.id];
@@ -968,6 +967,8 @@ const works_first_pass = (collected) => {
 
   let found_changes = false;
   const anthologyCodeModified = isFileModified(
+    'tools/build-static/parsing.js',
+    'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
     'tools/build-static.js',
     'tools/build-static/anthologies.js',
     'tools/build-static/edition-reference.js',
@@ -1150,8 +1151,14 @@ const works_first_pass = (collected) => {
         }
         const baseText = {
           id: textId,
+          lang: safeGetAttr(part, 'lang'),
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
+          ...(tagName(part) === 'text' ? {
+            ...extractPublicationFlags(part),
+            ...seriesMetadata(part),
+            ...(type === 'periodical' || type === 'newspaper' ? sectionIssue(part) : {}),
+          } : {}),
           identifiers: getIdentifiers(head, identifierAllowlist.text),
           editionSource: resolveEditionSource({
             sourceNode: getChildByTagName(head, 'source'),
@@ -1255,6 +1262,15 @@ const works_first_pass = (collected) => {
     works.set(fullWorkId, data);
   });
 
+  // A change in one issue can renumber a whole chain across work files.
+  collected.series = buildSeries(texts);
+  const previousSeries = new Map(loadCachedJSON('collected.series') ?? []);
+  collected.changedSeriesIds = new Set();
+  for (const id of new Set([...previousSeries.keys(), ...collected.series.keys()])) {
+    if (JSON.stringify(previousSeries.get(id)) !== JSON.stringify(collected.series.get(id))) {
+      collected.changedSeriesIds.add(id);
+    }
+  }
   sortCollectedDates(dates);
   collected.changedDateTextIds = changedDateTextIds(previousDates, dates);
   if (found_changes || anthologyCodeModified) {
@@ -1298,6 +1314,7 @@ const works_second_pass = async (collected) => {
         'tools/build-static/anthologies.js',
         'tools/build-static/artwork.js',
         'tools/build-static/parsing.js',
+        'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
         'tools/build-static/source.js',
         'tools/build-static/edition-reference.js',
         'tools/build-static/textrefs.js',
@@ -1326,11 +1343,12 @@ const works_second_pass = async (collected) => {
         collected.poetMetadataDirty?.has(text.poetId)
       );
       const sourceChanged = collected.changedSourceWorkKeys.has(`${poetId}/${workId}`);
-      const relatedDatesChanged = sourceTexts.some(text =>
+      const relationsChanged = sourceTexts.some(text =>
+        collected.changedSeriesIds.has(text.sourceTextId ?? text.id) ||
         collected.changedDateTextIds.has(text.sourceTextId ?? text.id)
       );
       const sourceFilesModified = isFileModified(...sourceFiles);
-      if (sourceChanged === false && !poetMetadataModified && sourceFilesModified === false && relatedDatesChanged === false) {
+      if (sourceChanged === false && !poetMetadataModified && sourceFilesModified === false && relationsChanged === false) {
         return;
       }
       let doc = loadXMLDoc(filename);
@@ -1526,6 +1544,7 @@ const main = async () => {
   await b('build_sitemap_xml', build_sitemap_xml, collected);
   await b('build_anniversaries_ical', build_anniversaries_ical, collected);
   // Publish the discovery registry only after all text outputs are complete.
+  writeCachedJSON('collected.series', Array.from(collected.series));
   // Commit file hashes last: interruption before that leaves inputs dirty.
   flushImageSizeCache();
   writeCachedJSON('poet-files', collected.poetFilesCache);

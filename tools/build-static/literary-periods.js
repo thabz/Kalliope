@@ -1,18 +1,17 @@
 import fs from 'fs';
+import { countries } from '../../common/commondata.js';
 
 const catalogFilename = 'content/literary-periods.json';
 const requiredTitleLanguages = ['da', 'en', 'fr', 'de'];
-const knownCountries = new Set([
-  'dk', 'se', 'no', 'is', 'gb', 'de', 'fr', 'us', 'it', 'un',
-]);
+const knownCountries = new Set(countries.map(({ code }) => code));
 const knownTraditions = new Set([
   'dk', 'se', 'no', 'gb', 'de', 'fr', 'us', 'it',
   'es', 'fa', 'grc', 'la', 'nl', 'is', 'sv-fi', 'ru',
 ]);
 const traditionCountries = {
   dk: ['dk'], se: ['se'], no: ['no'], gb: ['gb'], de: ['de', 'un'],
-  fr: ['fr'], us: ['us'], it: ['it'], es: ['un'], fa: ['un'],
-  grc: ['un'], la: ['un'], nl: ['un'], is: ['is', 'un'], 'sv-fi': ['un'], ru: ['un'],
+  fr: ['fr'], us: ['us'], it: ['it'], es: ['es', 'un'], fa: ['un'],
+  grc: ['ancgr'], la: ['ancrom', 'un'], nl: ['un'], is: ['is'], 'sv-fi': ['un'], ru: ['un'],
 };
 
 const validateLiteraryPeriods = catalog => {

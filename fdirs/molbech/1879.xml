@@ -21,10 +21,13 @@
 </head>
 <content>
 
-<text id="molbech2026091101" variant="molbech1840a0">
+<text id="molbech2026091101" aliases="molbech1840a0">
 <head>
   <title>Jesu Fred</title>
   <firstline>Der er Sorg og Kamp paa Verdenshavet</firstline>
+  <notes>
+    <note editorial="true">Cf. <xref bible="bibeljohannes14,27"/>.</note>
+  </notes>
   <source pages="3-4" facsimile-pages="16-17"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6068,6 +6071,9 @@ Hjerte slaaer i Harpen.
   <subtitle>Sang ved det nordiske Studentermøde 1843.</subtitle>
   <firstline>I gjæve Ungersvende</firstline>
   <source pages="220-223" facsimile-pages="233-236"/>
+  <places>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6327,6 +6333,9 @@ Din og Danmarks Lykke!
   </pictures>
   <source pages="229-237" facsimile-pages="242-250"/>
   <keywords>terziner</keywords>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7208,6 +7217,7 @@ Vær stille!
   <firstline>Nu har den ædleste Kvinde lukket sit Øie træt</firstline>
   <dates>
     <event>1858-11-25</event>
+    <event>1790-09-18</event>
   </dates>
   <source pages="262-265" facsimile-pages="275-278"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

@@ -1168,6 +1168,9 @@ men byg I kun dristig med ham mod det blaa!
     <note editorial="true" type="credits">Bidrag fra Sven Sørensen.</note>
   </notes>
   <source pages="48-49"/>
+  <places>
+    <place ref="vallekilde" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1525,12 +1528,6 @@ at vække hos Dem en nyfødt Latter.
   <subtitle>Til en Tegning af O. A. Hermansen</subtitle>
   <firstline>Vistnok er de mørke og tunge</firstline>
   <dates><event>1859-12-17</event></dates>
-  <notes>
-    <note editorial="true">Den viste tegning er oprindelig trykt til Thor Langes »Gaaet bort« i <i>Ude og Hjemme</i>, nr. 235, 2. april 1882, s. 321. Det er ikke dokumenteret, om det er den tegning, som digtets undertitel henviser til.</note>
-  </notes>
-  <pictures>
-    <picture artwork="kunst/hermansen-krageflokke-1882"/>
-  </pictures>
   <source pages="63-65"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -2221,6 +2218,9 @@ saa bliver alting godt.
   <firstline>Der var hans Hjem, da den nye Dag</firstline>
   <source pages="91"/>
   <keywords>frederik7</keywords>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2243,6 +2243,9 @@ Gud give Sommer, som han gav Vaar!
   <firstline>Der rulled en Strøm mod det høje Slot</firstline>
   <source pages="92-95"/>
   <keywords>frederik7</keywords>
+  <places>
+    <place ref="hillerod" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -3437,6 +3440,9 @@ og vi vil lære at føre dem godt;
   <subtitle>Som Slutningssangen af ,,Æventyr i Rosenborg Have.``</subtitle>
   <firstline>O Anna, kjære, ved Brudebordet</firstline>
   <source pages="144-146"/>
+  <places>
+    <place ref="roskilde" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

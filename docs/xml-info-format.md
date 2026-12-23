@@ -67,13 +67,19 @@ Landekoder, som buildet accepterer i dag:
 - `fr`
 - `us`
 - `it`
+- `es`
+- `is`
+- `ancgr` (Antikkens Grækenland)
+- `ancrom` (Antikkens Rom)
 - `un`
+
+De antikke grupper bruger `nationality` til den moderne kode for flagopslag.
 
 `un` bruges som en praktisk "uden fast landegruppe"-gruppe og sorteres efter danske regler.
 
 Nationaliteter skal findes i flagopslaget i `common/flags.js`. Det understøtter
-`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `is`,
-`ch`, `at`, `pt`, `cz` og `tr`. Fx bevarer Runeberg sin gruppering under »andre«:
+`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `hu`, `is`,
+`ch`, `at`, `pt`, `cz`, `tr` og `fo`. Fx bevarer Runeberg sin gruppering under »andre«:
 
 ```xml
 <person id="runeberg" country="un" nationality="fi" lang="sv" type="poet">
@@ -95,7 +101,9 @@ Sprogkoder, som buildet accepterer i dag:
 - `es`
 - `nl`
 - `is`
+- `fo`
 - `cs`
+- `hu`
 - `un`
 - `it`
 
@@ -130,7 +138,8 @@ Understøttede felter:
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.
 - `<sortname>`: eksplicit sorteringsnavn.
-- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data.
+- `<pseudonym>`: pseudonym. Kan forekomme flere gange i data; alle navne vises
+  kommasepareret på biografisiden og i API-feltet `name.pseudonym`.
 - `<christened>`: døbenavn/fødenavn.
 - `<realname>`: egentligt navn bag pseudonym.
 
@@ -173,6 +182,12 @@ en dødsdato. Kravet gælder også kunstnerposter (`type="artist"`). Brug
 `<date>?</date>`, når datoen ikke er registreret; udelad ikke perioden eller
 datofeltet. Korpustesten håndhæver dette krav.
 
+Korpustesten afviser også beregnede levealdre under 0 eller over 120 år.
+Den bruger forskellen mellem dødsår og fødselsår uden at medregne et år nul.
+Måned og dag indgår ikke. Omtrentlige årstal tæller med. Hvis fødselsåret
+mangler, bruges dåbsåret. Kontrollen springes over for samlinger og for
+personer uden et kendt startår eller dødsår.
+
 Når fødselsåret er ukendt, men dødsåret kendes, vises navnets leveår som
 `(† 1695)` eller fx `(† c. 1700)` ved et omtrentligt dødsår. Når begge år er
 ukendte, vises `(Ukendt levetid)`. Mellemrummet efter `†` er fast (U+00A0),
@@ -194,6 +209,11 @@ Hvis `period` mangler både `born` og `baptized`, eller hvis `dead` mangler,
 bliver perioden behandlet som ukomplet i den statiske data. Biografisiden kan
 dog stadig findes, hvis der er `bio.xml`, `events.xml` eller portrætter.
 
+Når dødsdatoen er ukendt, medtager tidslinjen kun fælles historiske
+begivenheder inden for 150 år efter fødsels- eller dåbsdatoen. Er ingen af
+disse datoer kendt, vises ingen fælles begivenheder. Personens egne begivenheder
+og senere udgaver vises altid.
+
 En dåbsdato vises som »Døbt« på biografisiden og som »døbt« i tidslinjen. Den
 bruges som dokumenteret startår i navnenes årsspænd og årssortering, men den
 behandles ikke som fødselsdag i »I dag«, jubilæumskalenderen eller
@@ -213,6 +233,12 @@ fx `dk-`, `gb-`, `de-`, `es-` eller `sv-fi-`, og må kun bruges for personer i
 periodens angivne landeområde. Det redaktionelle katalog ligger i
 `content/literary-periods.json` og valideres under `build-static`; XML-feltet
 refererer kun til id'erne.
+
+Hvis undersøgte kilder ikke dokumenterer en sikker tilknytning til katalogets
+perioder, bruges en eksplicit uafklaret status frem for en placering efter
+leveår: `<literary-periods status="unclassified" checked-on="2026-12-04"
+reason="Ingen sikker periodetilknytning i de undersøgte biografiske kilder."/>`.
+Dato og en konkret begrundelse kræves. Status giver intet periodemedlemskab.
 
 Feltet bruges til `/literary-periods` og til at gruppere digtere efter periode.
 
@@ -254,7 +280,7 @@ bevares. Schemaet og `make test` håndhæver oprydningen.
 
 ## Identifiers
 
-`<identifiers>` samler eksterne id'er:
+`<identifiers>` samler eksterne id'er og søgeformer.
 
 ```xml
 <identifiers>
@@ -293,6 +319,12 @@ Almindelige felter:
 - `<danskforfatterleksikon-dk>`: Dansk Forfatterleksikon-id fra Wikidata-egenskaben P12386.
 - `<runeberg-org>`
 - `<gutenberg-org>`
+- `<kb-creator>` gemmer en søgeform fra Det Kgl. Biblioteks katalog. Brug
+  værdien efter `$$Q` i `pnx.display.creator` frem til næste feltmarkør,
+  fx `<kb-creator>Bruun Camillo</kb-creator>`. Brug værdien i en
+  `creator,exact`-søgning. Registrér hver verificeret form én gang under
+  `<identifiers>`. Kontrollér personen mod fx leveår eller en kendt udgave.
+  Flere personer kan dele søgeform. Feltet er ikke et entydigt person-id.
 
 Wikipedia-felterne indeholder artikeltitler fra Wikidatas sitelinks. Grænsefladen
 vælger feltet for det aktuelle Kalliope-sprog og falder tilbage til

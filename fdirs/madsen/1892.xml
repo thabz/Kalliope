@@ -1915,6 +1915,9 @@ Prinsessen med Lykken i Værge.
   <title>St. Helenes Kilde</title>
   <firstline>Den ligger højt oppe mod Kattegats Strand</firstline>
   <source pages="117-124"/>
+  <places>
+    <place ref="helene-spring" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

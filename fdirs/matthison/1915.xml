@@ -1619,13 +1619,16 @@ drog sære Syner os forbi.
 <text id="matthison2019051549">
 <head>
   <title>Jordefærd i Christiania</title>
-  <subtitle>18. Marts 1813.</subtitle>
+  <subtitle>18. Marts 1913.</subtitle>
   <firstline>Et heftigt Uvejr raser nu til Morgen</firstline>
   <dates>
     <event>1913-03-18</event>
   </dates>
   <source pages="52"/>
   <keywords>sonnet</keywords>
+  <places>
+    <place ref="oslo" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1762,6 +1765,9 @@ sprang tvende Hjerter læk.
   </notes>
   <source pages="56"/>
   <keywords>christian4,sonnet</keywords>
+  <places>
+    <place ref="rosenborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

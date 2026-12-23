@@ -3,6 +3,8 @@ import { isFileModified } from '../libs/caching.js';
 import {
   compareNormalizedDate,
   normalizeTimelineDate,
+  normalizedYear,
+  parseDate,
 } from '../../common/dates.js';
 import {
   safeGetAttr,
@@ -18,6 +20,18 @@ const sortedTimeline = (timeline) => {
   return timeline.sort((a, b) =>
     compareNormalizedDate(a.normalized_date, b.normalized_date)
   );
+};
+
+const addYearsToNormalizedDate = (normalizedDate, years) => {
+  const parsed = parseDate(normalizedDate);
+  if (parsed == null || parsed.year == null) {
+    return null;
+  }
+  return [
+    normalizedYear(parsed.year + years),
+    String(parsed.month || 1).padStart(2, '0'),
+    String(parsed.day || 1).padStart(2, '0'),
+  ].join('-');
 };
 
 const loadTimeline = async (filename, collected) => {
@@ -209,37 +223,75 @@ const buildPoetTimelineJson = async (poet, collected) => {
         ],
       });
     }
-    let poetEvents = (
+    const poetEvents = (
       await loadTimeline(`fdirs/${poet.id}/events.xml`, collected)
     ).map((e) => {
       e.is_history_item = false;
       e.normalized_date = normalizeTimelineDate(e.date);
       return e;
     });
+    for (const debut of poet.debuts ?? []) {
+      const normalizedDate = normalizeTimelineDate(debut.date);
+      // Preserve a more detailed editorial event linking this publication on the same day.
+      const alreadyListed = poetEvents.some(event =>
+        event.date === debut.date && event.type === 'text' &&
+        event.content_html.some(([line]) =>
+          line.includes(`poem="${debut.id}"`) || line.includes(`text="${debut.id}"`)
+        )
+      );
+      if (normalizedDate != null && !alreadyListed) {
+        items.push({
+          date: debut.date,
+          normalized_date: normalizedDate,
+          type: 'debut',
+          is_history_item: false,
+          debut,
+        });
+      }
+    }
     items = [...items, ...poetEvents];
     items = sortedTimeline(items);
   }
   if (items.length >= 2) {
     const startDate = items[0].normalized_date;
     let endDate = items[items.length - 1].normalized_date;
-    if (poet.period?.dead != null && poet.period.dead.date !== '?') {
-      endDate = normalizeTimelineDate(poet.period.dead.date);
+    const deadDate = poet.period?.dead?.date;
+    const bornDate = poet.period?.born?.date;
+    const birthDate =
+      bornDate != null && bornDate !== '?'
+        ? bornDate
+        : poet.period?.baptized?.date;
+    let includeGlobalItems = true;
+    if (deadDate != null && deadDate !== '?') {
+      endDate = normalizeTimelineDate(deadDate);
+    } else if (birthDate != null && birthDate !== '?') {
+      const lifeCap = addYearsToNormalizedDate(
+        normalizeTimelineDate(birthDate),
+        150
+      );
+      if (lifeCap != null && compareNormalizedDate(lifeCap, endDate) === -1) {
+        endDate = lifeCap;
+      }
+    } else {
+      includeGlobalItems = false;
     }
-    let globalItems = collected.timeline
-      .map((e) => {
-        e.normalized_date = normalizeTimelineDate(e.date);
-        return e;
-      })
-      .filter((e) => {
-        return (
-          compareNormalizedDate(e.normalized_date, startDate) === 1 &&
-          compareNormalizedDate(e.normalized_date, endDate) === -1
-        );
-      });
+    const globalItems = includeGlobalItems
+      ? collected.timeline
+          .map((e) => {
+            e.normalized_date = normalizeTimelineDate(e.date);
+            return e;
+          })
+          .filter((e) => {
+            return (
+              compareNormalizedDate(e.normalized_date, startDate) === 1 &&
+              compareNormalizedDate(e.normalized_date, endDate) === -1
+            );
+          })
+      : [];
     items = [...globalItems, ...items];
     items = sortedTimeline(items);
   }
-  if (items.length == 1) {
+  if (items.length === 1 && (poet.debuts?.length ?? 0) === 0) {
     // We only have a single born or dead event. Not an interesting timeline,
     // so ignore it.
     items = [];

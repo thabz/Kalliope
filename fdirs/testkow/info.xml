@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="testkow" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Sophie</firstname>
+    <lastname>Testkow</lastname>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-04" reason="De undersøgte kilder dokumenterer ikke en sikker litterær periodetilknytning."/>
+  <!-- Navneformen er trykt på s. 113 og i indholdsfortegnelsen til Blade fra danske Kvinder (1872), https://www.kb.dk/e-mat/dod/130021854450-color.pdf. Ingen sikker identifikation eller livsdata fundet. -->
+  <biography-status status="not-found" checked-on="2026-12-04">
+    <checked-source id="dbl1">Intet Testkow-opslag i bind XVII eller i det samlede personregister hos litteraturpriser.dk.</checked-source>
+    <checked-source id="salmonsen2">Intet Testkow-opslag i bind XXIII.</checked-source>
+    <note>Forfatteren er kun sikkert dokumenteret ved samlingens navngivne bidrag. Søgninger på Sophie og Sofie Testkow gav ingen brugbar biografisk identifikation; senere biografikilder kan derfor ikke vælges sikkert.</note>
+  </biography-status>
+</person>

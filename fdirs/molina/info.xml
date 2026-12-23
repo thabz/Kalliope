@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="molina" country="es" lang="es" type="poet">
+  <name>
+    <firstname>Tirso de</firstname>
+    <lastname>Molina</lastname>
+    <realname>Gabriel Téllez</realname>
+  </name>
+  <!-- Navneform efter https://www.cervantesvirtual.com/obra-visor/sonetos-%2D37/html/ffefd8e0-82b1-11df-acc7-002185ce6064_2.html -->
+  <period>
+    <born>
+      <date>1579</date>
+      <place>Madrid</place>
+    </born>
+    <baptized>
+      <date>1579-03-29</date>
+      <place>Madrid, San Sebastián</place>
+    </baptized>
+    <dead>
+      <date>1648</date>
+      <place>Almazán</place>
+    </dead>
+  </period>
+  <!-- Dåb, ikke fødselsdag: https://cervantesvirtual.com/portales/tirso_de_molina/cronologia/ . Kilden angiver døden omtrent 20. februar 1648; derfor bevares kun det sikre dødsår. -->
+  <literary-periods>es-guldalder</literary-periods>
+  <identifiers>
+    <wikidata>Q295598</wikidata>
+    <wikipedia-da>Tirso de Molina</wikipedia-da>
+    <wikipedia-en>Tirso de Molina</wikipedia-en>
+    <wikipedia-fr>Tirso de Molina</wikipedia-fr>
+    <wikipedia-de>Tirso de Molina</wikipedia-de>
+    <viaf>87464366</viaf>
+    <gnd>118642863</gnd>
+    <lex-dk>Tirso_de_Molina</lex-dk>
+    <teaterleksikon-lex-dk>Tirso_de_Molina</teaterleksikon-lex-dk>
+    <runeberg-org>tellegab</runeberg-org>
+    <gutenberg-org>49817</gutenberg-org>
+  </identifiers>
+</person>

@@ -7,6 +7,17 @@ import { htmlToXml } from '../tools/libs/helpers.js';
 const collected = { texts: new Map(), keywords: new Map(), dict: new Map() };
 
 describe('epigraph rendering', () => {
+  it('keeps the hanging indent on verse but off mottoes with explicit line breaks', () => {
+    const contentHtml = htmlToXml('Første linje<br/>Anden linje<br/><right>Gray.</right>', collected, false);
+    const motto = renderToStaticMarkup(<TextContent type="epigraph" contentHtml={contentHtml} />);
+    const verse = renderToStaticMarkup(<TextContent type="poetry" contentHtml={contentHtml} />);
+
+    expect(motto).not.toContain('inner-poem-line');
+    expect(motto).toContain('Første linje<br/>Anden linje<br/>');
+    expect(motto).toContain('text-align:right');
+    expect(verse).toContain('inner-poem-line');
+  });
+
   it('keeps motto styling, language and width without verse numbers', () => {
     const registry = createStyleRegistry();
     const html = renderToStaticMarkup(

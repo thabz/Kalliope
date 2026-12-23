@@ -34,19 +34,32 @@ describe('text ids', () => {
       .toContain('oersted');
   });
 
-  it.each(['text', 'section'])('rejects anthology prefixes even for existing unindexed %s elements', element => {
+  it.each(['antologierdk', 'tidsskrifterdk'].flatMap(prefix =>
+    ['text', 'section'].map(element => [prefix, element]),
+  ))('rejects %s prefixes even for existing unindexed %s elements', (prefix, element) => {
     const parsed = parseWorkTextIds(`
-      <kalliopework author="antologierdk"><workbody>
-        <${element} id="antologierdk20261024201904" skip-index="true"/>
+      <kalliopework author="${prefix}"><workbody>
+        <${element} id="${prefix}20261024201904" skip-index="true"/>
       </workbody></kalliopework>
     `);
 
     expect(newTextIdErrors(parsed.texts, parsed.texts)).toEqual([
-      expect.stringContaining('må ikke bruge antologipræfiks'),
+      expect.stringContaining('må ikke bruge antologi- eller tidsskriftpræfiks'),
     ]);
     expect(() => nextTextId({
-      poetId: 'antologierdk', dateStamp: '20261024', existingIds: [],
-    })).toThrow('Antologipræfiks');
+      poetId: prefix, dateStamp: '20261024', existingIds: [],
+    })).toThrow('Antologi- eller tidsskriftpræfiks');
+  });
+
+  it.each(['antologierdk', 'tidsskrifterdk'])('rejects %s ids even with a valid author', prefix => {
+    const text = { filename: 'test.xml', id: `${prefix}2026081501`, poetId: 'barfodf' };
+    expect(newTextIdErrors([text], [text])).toEqual([
+      expect.stringContaining('må ikke bruge antologi- eller tidsskriftpræfiks'),
+    ]);
+  });
+
+  it('keeps the anthology prefix restriction at antologier', () => {
+    expect(textIdError({ id: 'antologi2026081501', poetId: 'antologi' })).toBeNull();
   });
 
   it('does not reuse a gap in the daily sequence', () => {
@@ -184,7 +197,7 @@ describe('text ids', () => {
         corpusDirectory,
         dateStamp: '20260815',
         filename,
-      })).toThrow('Antologipræfiks');
+      })).toThrow('Antologi- eller tidsskriftpræfiks');
       expect(generateTextId({
         author: 'anonym1700dk',
         corpusDirectory,

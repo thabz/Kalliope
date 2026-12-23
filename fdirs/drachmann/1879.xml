@@ -1888,6 +1888,9 @@ og da staar hans Teltdør aaben.
   <title>Et Opraab</title>
   <subtitle>(»Fædrelandet« 22de Febr. 1878.)</subtitle>
   <firstline>Jeg sad</firstline>
+  <dates>
+    <published>1878-02-22</published>
+  </dates>
   <source pages="67-72"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -2048,6 +2051,7 @@ Jeg tænker at høre et Ekko derhjemme.
   <source pages="73-84"/>
   <places>
     <place ref="lake-esrum" relation="subject" primary="true"/>
+    <place ref="elysium" relation="mentioned"/>
   </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4499,6 +4503,9 @@ med Moderhilsen paa den fælles Grav.
   <title>Kr. Mantzius</title>
   <subtitle>† 5. Juni 1879.</subtitle>
   <firstline>Du Graver, stands et Øjeblik dit Værk</firstline>
+  <dates>
+    <event>1879-06-05</event>
+  </dates>
   <source pages="170-173"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4696,6 +4703,9 @@ Men saadan en Konge har Svensken kær,
   <subtitle>(Dragonens Ven beretter).</subtitle>
   <firstline>Han kom fra Frankrige hjem</firstline>
   <source pages="178-181"/>
+  <places>
+    <place ref="soro" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4871,6 +4881,9 @@ som trodser Vintren og Graven.
   <subtitle>(Decb. 1877.)</subtitle>
   <firstline>Giv Plads for en Sang her ved Bordet</firstline>
   <source pages="185-188"/>
+  <places>
+    <place ref="paris" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -5351,6 +5364,9 @@ Jeg laa derude, jeg red for Anker, —
   <title>Den store Serenade i Venezia</title>
   <firstline>Hør, hvor Bølgerne skvulpe</firstline>
   <source pages="209-217"/>
+  <places>
+    <place ref="venice" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

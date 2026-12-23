@@ -53,7 +53,7 @@ I Døden for mit Land!
 </body>
 </text>
 
-<text id="plough2001112502">
+<text id="plough2001112502" variant="plough2026072256">
 <head>
   <title>Lille Karen</title>
   <firstline>Husker du i Høst, da vi hjemad fra Marken gik</firstline>
@@ -84,41 +84,6 @@ Fuglen bygger Rede, og Skoven staar Brud,
 Alt hvad af Liv her veed,
 Drømmer om Kærlighed!
 :,: Sig mig, lille Karen, hvad mener du nu? :,:
-</poetry>
-</body>
-</text>
-
-<text id="plough2001120101">
-<head>
-  <title>Længe var Nordens herlige Stamme</title>
-  <firstline>Længe var Nordens herlige Stamme</firstline>
-  <notes>
-    <note editorial="true">1842. Sunget i København ved et besøg af studenter fra Lund.</note>
-  </notes>
-  <places>
-    <place ref="nordic-countries" relation="mentioned"/>
-  </places>
-  <quality>korrektur1</quality>
-</head>
-<body>
-<poetry>
-Længe var Nordens
-Herlige Stamme
-Spaltet i trende
-Sygnende Skud;
-Kraften, som kunde
-Verden behersket,
-Tyggede Sul fra
-Fremmedes Bord.
-
-Atter det Skilte
-Bøjer sig sammen,
-Engang i Tiden
-Vorder det Et;
-Da skal det frie
-Mægtige Norden
-Føre til Sejer
-Folkenes Sag!
 </poetry>
 </body>
 </text>
@@ -180,6 +145,10 @@ Gud han raader, naar vi fange Sejr igen.
   <notes>
     <note editorial="true" type="credits">Bidrag fra Sven Sørensen.</note>
   </notes>
+  <places>
+    <place ref="fredericia" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>

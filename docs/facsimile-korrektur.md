@@ -129,7 +129,9 @@ Begynd med en visuel gennemgang af facsimilet uden at stole på den eksisterende
 XML-opdeling. Registrer:
 
 - tekstens begyndelse og slutning
-- titler, undertitler og deloverskrifter
+- titler, undertitler og deloverskrifter (brug standardtitelfelterne.
+  `<titleblock>` er forbeholdt komplekse titelopsætninger med flere linjer og
+  flere skriftstørrelser i tryk før 1800)
 - strofegrænser og ekstra blanklinjer
 - nummererede og unummererede strofer
 - skillelinjer, signaturer og andre ikke-verslinjer
@@ -333,10 +335,7 @@ ikke-verslinje `<nonum><center>* * *</center></nonum>`, uanset hvor mange
 mellemrum OCR'en har indsat mellem stjernerne. Der skal være en tom linje både
 før og efter markøren.
 
-Ved dramatiske tekster følges også
-[vejledningen om talere, regi og rollelister](xml-work-format.md#dramatiske-tekster-talere-regi-og-rollelister).
-Kontrollér særskilt talernavnenes spatiering, sceneintroduktionernes lille
-skrift og ombrydning samt korte regibemærkninger og interne skillelinjer.
+Ved dramatik følges også [vejledningen om talere, regi og rollelister](dramatiske-tekster.md).
 
 ## 4. Brug flere OCR-pass som kontrol
 
@@ -531,3 +530,18 @@ godkendelse til at publicere den.
 - [ ] XML validerer, og hele testsuiten består.
 - [ ] Scratch-filer er fjernet.
 - [ ] PR'en indeholder kun den aftalte ændring.
+
+### Fysiske tekstfragmenter ved flerspaltet tryk
+
+OCR-rækkefølge og XML-versrækkefølge er forskellige identiteter. Geometriværktøjerne
+bevarer `source_verse_line` og en dokumenteret `reading_order`. Ved avisspalter
+kan `prepare-poetry-geometry.js` og `analyze-whole-work.js` modtage et tredje
+argument med et visuelt verificeret fragmentmanifest. Hvert fragment angiver
+`page`, `id`, `order` og `window: [left, top, right, bottom]` i de originale
+OCR-koordinater. Manifestet hører til korrekturens scratchmateriale.
+
+Ord fra sammenflettede OCR-rækker fordeles kun ved entydig placering inden for
+et fragment; rå ordkoordinater bevares. Ufordelte ord, ufuldstændig dækning og
+fragmentovergange kræver særskilt visuel afgørelse. Et kolonnehop kan ikke
+måle et strofemellemrum. Indryksbaseline beregnes særskilt for hvert fysisk
+fragment og hver logisk sektion. Et manifest er ikke en korrekturattest.

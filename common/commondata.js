@@ -3,6 +3,8 @@ export const availableImageWidths = [
   100, 150, 200, 250, 300, 400, 500, 600, 800,
 ];
 
+export const facsimileImageWidths = [250, 500, 800];
+
 // Det er vigtigt at webp kommer før jpg, da Chrome vælger den første source
 // den kender.
 export const availableImageFormats = ['jpg'];
@@ -84,6 +86,42 @@ export const countries = [
       en: 'North American',
       fr: 'nord-américains',
       de: 'nordamerikanische',
+    },
+  },
+  {
+    code: 'es',
+    adjective: {
+      da: 'spanske',
+      en: 'Spanish',
+      fr: 'espagnols',
+      de: 'spanische',
+    },
+  },
+  {
+    code: 'is',
+    adjective: {
+      da: 'islandske',
+      en: 'Icelandic',
+      fr: 'islandais',
+      de: 'isländische',
+    },
+  },
+  {
+    code: 'ancgr',
+    adjective: {
+      da: 'oldgræske',
+      en: 'Ancient Greek',
+      fr: 'grecs anciens',
+      de: 'altgriechische',
+    },
+  },
+  {
+    code: 'ancrom',
+    adjective: {
+      da: 'oldromerske',
+      en: 'Ancient Roman',
+      fr: 'romains antiques',
+      de: 'altrömische',
     },
   },
   {

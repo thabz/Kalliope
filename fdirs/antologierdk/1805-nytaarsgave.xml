@@ -9,7 +9,8 @@
     <place>Kiøbenhavn</place>
     <publisher>S. Poulsen</publisher>
     <printer>J. Breinholm</printer>
-    <year>[1804]</year>
+    <year>1805</year>
+    <publication-year>1804</publication-year>
   </source>
   <pictures>
     <picture type="titlepage" src="1805-nytaarsgave-p1.jpg">
@@ -2492,6 +2493,9 @@ Dybt i det Betragtningen mig holder,
   <title><num>VIII.</num>Phantasos’s Rige</title>
   <firstline>Her springer Hændelsen af sine Baand</firstline>
   <source pages="121"/>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

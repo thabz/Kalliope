@@ -21,7 +21,11 @@ describe('biography XML structure', () => {
     expect(biographies).not.toBeNull();
     expect(entries.length).toBeGreaterThan(0);
     for (const biography of entries) {
-      expect(getChildByTagName(biography, 'body')).not.toBeNull();
+      const body = getChildByTagName(biography, 'body');
+      expect(body).not.toBeNull();
+      const nestedLinks = Array.from(body.getElementsByTagName('a'))
+        .filter(link => link.getElementsByTagName('a').length > 0);
+      expect(nestedLinks.map(link => link.toString())).toEqual([]);
       const hidden = biography.getAttribute('hidden');
       expect(hidden == null || hidden === 'true').toBe(true);
     }

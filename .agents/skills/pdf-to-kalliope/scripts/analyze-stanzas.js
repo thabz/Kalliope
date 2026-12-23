@@ -81,6 +81,10 @@ const parseBody = body => {
   };
 
   lines.forEach(line => {
+    // A diagram annotates the following verse; it does not divide the stanza.
+    if (/^\s*<nonum data-metrical-diagram="true">/u.test(line)) {
+      return;
+    }
     // Printed omission lines are not verses or stanza boundaries.
     if (/^\s*<nonum>\s*[—–](?:\s*[—–])+\s*<\/nonum>\s*$/u.test(line)) {
       return;

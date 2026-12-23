@@ -1051,6 +1051,9 @@ Uret slaar syv Slag, som ingen hører.
   <title>Tivoli</title>
   <firstline>Aftenen kommer, og Træerne svulmer</firstline>
   <source pages="44-46"/>
+  <places>
+    <place ref="tivoli" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -1121,6 +1124,9 @@ Hjertet er vaagnet, har rejst sig, har sukket
   <title>Rosenborg Slot</title>
   <firstline>Se paa Sandstenens Tegning, hvor den drejer</firstline>
   <source pages="47"/>
+  <places>
+    <place ref="rosenborg-castle" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

@@ -367,6 +367,9 @@ Du pille vil de Kierne.
 <head>
   <title>Indskrift paa Stentavle i Verninge Kirke over Ambrosius Stubs Svoger Pastor Schyth, d. 7. Januar 1756</title>
   <firstline>Du levende dødelige</firstline>
+  <dates>
+    <event>1756-01-07</event>
+  </dates>
   <notes>
     <note editorial="true">Cf. <xref bible="bibeljohannes01,47"/></note>
   </notes>
@@ -416,6 +419,9 @@ Du pille vil de Kierne.
 <head>
   <title>Ansøgning til Stiftamtmand G. F. Holstein 5. Juni 1756</title>
   <firstline>HøyVelbaarne</firstline>
+  <dates>
+    <written>1756-06-05</written>
+  </dates>
   <source pages="28-29"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -487,6 +493,9 @@ Sit Kiøn, sin Stand til Ziir, sit Fædre-Land til Nytte;
     <event>1757-03-31</event>
   </dates>
   <source pages="31-35"/>
+  <places>
+    <place ref="odense" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2291,6 +2300,9 @@ Saa kand du her paa Jord forsikret stædse være
   <title>Bort Jordisk Sorg! jeg hører Sion siunge</title>
   <firstline>Bort Jordisk Sorg! jeg hører Sion siunge</firstline>
   <source pages="108"/>
+  <places>
+    <place ref="zion" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

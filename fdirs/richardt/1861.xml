@@ -159,6 +159,10 @@ Men den kan rumme Mange!
   <subtitle>(1860.)</subtitle>
   <firstline>En Skaal for det blinkende Søernes Baand</firstline>
   <source pages="9-11"/>
+  <places>
+    <place ref="sweden" relation="subject"/>
+    <place ref="norway" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -477,6 +481,9 @@ Nei, vort Løsen er: Meer Smør i Grøden
   <subtitle>(Foraaret 1857.)</subtitle>
   <firstline>O Danmark i Din Kappe blaa</firstline>
   <source pages="22-23"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -751,6 +758,9 @@ Og Du faaer Kritiker fra agtede Hænder!
   <title>Danmarks Frihed</title>
   <subtitle>(Den 5. Juni 1860.)</subtitle>
   <firstline>Frihed! Du Nordens kjække Mø</firstline>
+  <dates>
+    <event>1860-06-05</event>
+  </dates>
   <source pages="33-35"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

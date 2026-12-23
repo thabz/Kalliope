@@ -219,6 +219,9 @@ Fromme Baldur Eiegod!
   <firstline>Ak, hvor det stundom dog ret vederqvæger</firstline>
   <source pages="6-8"/>
   <!-- Programdigt -->
+  <places>
+    <place ref="paris" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -696,6 +699,9 @@ Skaal for alle Norges Piger!
   <title>Da jeg reiste til Italien</title>
   <firstline>Du vil, min Ven! jeg skal ei reise længer</firstline>
   <source pages="19-21"/>
+  <places>
+    <place ref="italy" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -788,6 +794,9 @@ Omfavner jeg kun mine Landsmandinder.
   <firstline>Der staae igien de taarnehøie Trolde</firstline>
   <source pages="21-24"/>
   <keywords>balladestrofe</keywords>
+  <places>
+    <place ref="simplon-pass" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5272,7 +5281,7 @@ Fordi han viser Kræfter, som Dyret?
   <subtitle>I Anledning af den 3die (Fru Frederike Bruns Fødselsdag).</subtitle>
   <firstline>Hvad sørged i Gaar vi for Veiret i Dag?</firstline>
   <dates>
-    <event>1815-06-03</event>
+    <event>1815-06-04</event>
   </dates>
   <source pages="141-144"/>
   <quality>korrektur1,kilde,side</quality>
@@ -5934,6 +5943,9 @@ Vi hilse dig i Glædens Favn.
   <title>Sølvbryllupsfesten i Leire</title>
   <firstline>Hvor kan vel i det skiønne Danmark bedst</firstline>
   <source pages="159-161"/>
+  <places>
+    <place ref="lejre" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -7150,6 +7162,9 @@ Hver en Fryd, som svandt.
   <title>Voigt</title>
   <firstline>Du, som med Trylleseglen i Haand, med den blinkende Spade</firstline>
   <source pages="194-195"/>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -8197,6 +8212,9 @@ Med sin Elskerinde.
   <toctitle>Ved Ole Hieronimus Mynsters Grav. Oct. 1818</toctitle>
   <firstline>Atter foer en Genius fra Jorden</firstline>
   <source pages="222-224"/>
+  <places>
+    <place ref="elysium" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

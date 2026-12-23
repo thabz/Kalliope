@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bruun" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Camillo</firstname>
+    <lastname>Bruun</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1818-02-03</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1880-06-04</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som redaktør og digter, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Camillo_Bruun</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>BCamilloBruun</danskforfatterleksikon-dk>
+    <kb-creator>Bruun Camillo</kb-creator>
+  </identifiers>
+</person>

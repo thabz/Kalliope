@@ -36,3 +36,34 @@ export {
   workName,
   workLinkName,
 };
+
+// Compact publication attribution for virtual contributor tables of contents.
+const publicationHeading = work => {
+  const title = workName(work);
+  const bibliography = work.sources?.default?.bibliography;
+  const joinNames = people => {
+    const names = people.map(person => person.name).filter(name => typeof name === 'string' && name.trim().length > 0);
+    return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} og ${names.at(-1)}`;
+  };
+  const authors = joinNames(bibliography?.authors ?? []);
+  if (authors.length > 0) {
+    return `${authors}: ${title}`;
+  }
+  const editors = bibliography?.editors ?? [];
+  const groups = [];
+  editors.forEach(editor => {
+    const label = editor.type === 'editor' ? 'red. af' : 'udg. af';
+    const last = groups.at(-1);
+    if (last?.label === label) {
+      last.people.push(editor);
+    } else {
+      groups.push({ label, people: [editor] });
+    }
+  });
+  return title + groups.map(group => {
+    const names = joinNames(group.people);
+    return names.length > 0 ? `, ${group.label} ${names}` : '';
+  }).join('');
+};
+
+export { publicationHeading };

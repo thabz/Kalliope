@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="turgenev" country="un" nationality="ru" lang="ru" type="poet">
+  <name>
+    <firstname>Ivan Sergejevitj</firstname>
+    <lastname>Turgenev</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1818-11-09</date>
+      <place>Orjol</place>
+    </born>
+    <dead>
+      <date>1883-09-03</date>
+      <place>Bougival</place>
+    </dead>
+  </period>
+  <literary-periods>ru-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q42831</wikidata>
+    <wikipedia-da>Ivan Turgenev</wikipedia-da>
+    <wikipedia-en>Ivan Turgenev</wikipedia-en>
+    <wikipedia-fr>Ivan Tourgueniev</wikipedia-fr>
+    <wikipedia-de>Iwan Sergejewitsch Turgenew</wikipedia-de>
+    <gravsted-dk>ivanturgenev</gravsted-dk>
+    <viaf>41847346</viaf>
+    <gnd>118643010</gnd>
+    <lex-dk>Ivan_Turgenev</lex-dk>
+    <teaterleksikon-lex-dk>Ivan_Turgenev</teaterleksikon-lex-dk>
+    <danskforfatterleksikon-dk>u3037</danskforfatterleksikon-dk>
+    <runeberg-org>turgeiva</runeberg-org>
+    <gutenberg-org>922</gutenberg-org>
+  </identifiers>
+</person>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="weilbach" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Philip</firstname>
+    <lastname>Weilbach</lastname>
+  </name>
+  <!-- https://runeberg.org/salmonsen/2/24/0670.html og https://www.wikidata.org/wiki/Q3364185 -->
+  <period>
+    <born>
+      <date>1834-08-05</date>
+      <place>Usserød</place>
+    </born>
+    <dead>
+      <date>1900-11-22</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Salmonsen omtaler Weilbachs oversættelser og kunsthistoriske forfatterskab uden at placere ham i en litterær retning."/>
+  <identifiers>
+    <wikidata>Q3364185</wikidata>
+    <wikipedia-da>Philip Weilbach</wikipedia-da>
+    <wikipedia-en>Philip Weilbach</wikipedia-en>
+    <wikipedia-fr>Philip Weilbach</wikipedia-fr>
+    <wikipedia-de>Philip Weilbach</wikipedia-de>
+    <gravsted-dk>philipweilbach</gravsted-dk>
+    <viaf>34344439</viaf>
+    <gnd>105537311X</gnd>
+    <lex-dk>Philip_Weilbach</lex-dk>
+    <biografisk-leksikon-lex-dk>Philip_Weilbach</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>WPhilipWeilbach</danskforfatterleksikon-dk>
+    <runeberg-org>weilbphi</runeberg-org>
+    <kb-creator>Weilbach Philip</kb-creator>
+  </identifiers>
+</person>

@@ -1,5 +1,7 @@
+import { escapeXml } from '../libs/helpers.js';
 import {
   getChildByTagName,
+  getChildrenByTagName,
   getChildren,
   safeGetAttr,
   safeGetInnerXMLWithout,
@@ -141,9 +143,10 @@ export const resolveSourceFacsimileForText = ({
 };
 
 const personRoles = { author: 'authors', editor: 'editors', translator: 'translators' };
-const bibliographyFields = ['title', 'edition', 'volume', 'place', 'publisher', 'printer', 'year'];
-export const escapeXml = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const bibliographyFields = ['title', 'edition', 'volume', 'place', 'publisher', 'printer', 'year', 'publication-year'];
+const pureYearPattern = /^\d+$/;
+const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export { escapeXml };
 
 export const parseSourceBibliography = sourceNode => {
   const children = getChildren(sourceNode) ?? [];
@@ -189,6 +192,13 @@ export const parseSourceBibliography = sourceNode => {
       throw new Error(`Ukendt bibliografisk kildefelt <${child.tagName}>.`);
     }
   }
+  const publicationYear = bibliography['publication-year'];
+  if (publicationYear != null && pureYearPattern.test(publicationYear) === false) {
+    throw new Error('Bibliografisk <publication-year> skal være et rent årstal uden parenteser.');
+  }
+  if (publicationYear != null && bibliography.year != null && pureYearPattern.test(bibliography.year) === false) {
+    throw new Error('Bibliografisk <year> skal være et rent årstal, når <publication-year> angives.');
+  }
   const hasFreeText = Array.from(sourceNode.childNodes).some(child =>
     (child.nodeType === 3 || child.nodeType === 4) && child.textContent.trim().length > 0
   );
@@ -196,6 +206,27 @@ export const parseSourceBibliography = sourceNode => {
     throw new Error('En struktureret kilde kræver en titel og må ikke indeholde fritekst.');
   }
   return bibliography;
+};
+
+const issueDate = new Intl.DateTimeFormat('da-DK', {
+  day: 'numeric', month: 'long', timeZone: 'UTC',
+});
+
+const sourceIssues = (sourceNode, issue) => {
+  const numbers = issue.trim().split(/\s+/);
+  const dates = getChildByTagName(sourceNode.parentNode, 'dates');
+  const published = getChildrenByTagName(dates, 'published') ?? [];
+  if (numbers.length !== published.length) {
+    throw new Error('source/@issue kræver én <published> pr. nummer.');
+  }
+  return numbers.map((number, index) => {
+    const date = published[index].textContent.trim();
+    if (!/^[1-9]\d*$/.test(number) || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+      !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+      throw new Error(`Ugyldigt nummer eller udgivelsesdato: ${number}, ${date}.`);
+    }
+    return { number, date };
+  });
 };
 
 // Return the same inline XML consumed by TextInline for legacy references.
@@ -215,7 +246,14 @@ export const formatSourceBibliography = (bibliography, poets = new Map(), {
       : `${rendered.slice(0, -1).join(', ')} og ${rendered.at(-1)}`;
   };
   const authors = bibliography.authors ?? [];
-  const title = `<i>${escapeXml(bibliography.title)}</i>`;
+  const publicationYear = bibliography['publication-year'];
+  const year = bibliography.year;
+  const titleHasYear = year != null &&
+    new RegExp(`(?:^|\\D)${escapeRegExp(year)}(?:$|\\D)`).test(bibliography.title);
+  const displayTitle = publicationYear != null && year != null && titleHasYear === false
+    ? `${bibliography.title}${/[.!?]$/.test(bibliography.title) ? ' ' : '. '}${year}`
+    : bibliography.title;
+  const title = `<i>${escapeXml(displayTitle)}</i>`;
   const linkedTitle = workId == null ? title : `<a work="${escapeXml(workId)}">${title}</a>`;
   const parts = [`${authors.length === 0 ? '' : `${names(authors)}: `}${linkedTitle}`];
   const editorGroups = new Map();
@@ -242,12 +280,30 @@ export const formatSourceBibliography = (bibliography, poets = new Map(), {
   } else if (imprint != null) {
     parts.push(imprint);
   }
-  if (bibliography.year != null) parts.push(escapeXml(bibliography.year));
+  if (publicationYear != null) {
+    parts.push(`[${escapeXml(publicationYear)}]`);
+  } else if (year != null) {
+    parts.push(escapeXml(year));
+  }
+  for (const { number, date } of bibliography.issues ?? []) {
+    const dateYear = date.slice(0, 4);
+    const suffix = dateYear === (publicationYear ?? year) ? '' : ` ${dateYear}`;
+    parts.push(`nr. ${number} (${issueDate.format(new Date(date))}${suffix})`);
+  }
   return `${parts.join(', ').replace(/\.$/, '')}.`;
 };
 
 export const resolveSourceReference = ({ sourceNode, inheritedSource, poets }) => {
   const bibliography = parseSourceBibliography(sourceNode);
+  const issue = safeGetAttr(sourceNode, 'issue');
+  if (issue != null) {
+    const base = bibliography ?? inheritedSource?.bibliography;
+    if (base == null || (bibliography == null && safeGetInnerXMLWithout(sourceNode, ['identifiers'])?.trim())) {
+      throw new Error('source/@issue kræver en struktureret kilde.');
+    }
+    const resolved = { ...base, issues: sourceIssues(sourceNode, issue) };
+    return { source: formatSourceBibliography(resolved, poets), bibliography: resolved };
+  }
   if (bibliography != null) {
     return { source: formatSourceBibliography(bibliography, poets), bibliography };
   }

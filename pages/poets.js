@@ -2,6 +2,7 @@ import { useContext } from 'react';
 import * as Client from '../common/client.js';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
+import { poetListTitle } from '../common/poet-list-title.js';
 import * as Sorting from '../common/sorting.js';
 import * as Strings from '../common/strings.js';
 import _ from '../common/translations.js';
@@ -49,27 +50,18 @@ const periodPoetListItem = (poet) => {
 };
 
 const groupsByLetter = (poets, lang, country) => {
-  let groups = new Map();
+  const locale = Sorting.localeForCountry(country);
+  const groups = new Map();
 
   poets
     .filter((p) => p.type !== 'person')
     .filter((p) => p.type !== 'artist')
     .forEach((p) => {
-      let key = null;
-      if (p.name.sortname != null) {
-        key = p.name.sortname[0];
-        if (key === 'A' && p.name.sortname.indexOf('Aa') === 0) {
-          key = 'Å';
-        }
-      } else if (p.name.lastname != null) {
-        key = p.name.lastname[0];
-        if (key === 'A' && p.name.lastname.indexOf('Aa') === 0) {
-          key = 'Å';
-        }
-      } else {
-        key = _('Ukendt digter', lang);
-      }
-      let group = groups.get(key) || [];
+      const name = p.name.sortname ?? p.name.lastname;
+      const key = name == null || name.length === 0
+        ? _('Ukendt digter', lang)
+        : Sorting.sectionLetter(name, locale);
+      const group = groups.get(key) ?? [];
       group.push(p);
       groups.set(key, group);
     });
@@ -80,7 +72,7 @@ const groupsByLetter = (poets, lang, country) => {
       items: group.sort(Sorting.poetsByLastnameForCountry(country)),
     });
   });
-  return sortedGroups.sort(Sorting.sectionsByTitle);
+  return sortedGroups.sort(Sorting.sectionsByTitleForLocale(locale));
 };
 
 const poetYearIntervalTitle = (year) => {
@@ -192,17 +184,7 @@ const Poets = (props) => {
     <SectionedList sections={sections} keyboardNavigation={groupBy === 'name'} />
   );
 
-  let pageTitle = null;
-
-  if (country !== 'dk') {
-    const cn = CommonData.countries.filter((c) => {
-      return c.code === country;
-    })[0];
-    pageTitle =
-      Strings.toTitleCase(cn.adjective[lang]) + ' ' + _('digtere', lang);
-  } else {
-    pageTitle = _('Digtere', lang);
-  }
+  const pageTitle = poetListTitle(country, lang);
 
   const countryCodeToURL = (code) => {
     return Links.poetsURL(lang, groupBy, code);

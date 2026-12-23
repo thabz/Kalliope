@@ -1,3 +1,4 @@
+import { textDateEntries } from './text-dates.js';
 import { DOMParser } from '@xmldom/xmldom';
 import { sourceWorkKey } from './work-cache.js';
 import crypto from 'crypto';
@@ -19,6 +20,7 @@ const OUTPUT_FILES = [
 ].map(filename => `${OUTPUT_DIRECTORY}/${filename}`).concat('public/api/manifest.json');
 const BUILD_CODE_FILES = [
   'tools/build-static/corpus-dataset.js',
+  'tools/build-static/text-dates.js',
   'tools/build-static/external-identifiers.js',
   'tools/build-static/formatting.js',
   'tools/build-static/xml.js',
@@ -176,6 +178,21 @@ const schema = {
         additionalProperties: false,
       },
     },
+    ccfIdentifiers: {
+      type: 'array',
+      items: {
+        type: 'object',
+        required: ['value'],
+        properties: {
+          value: { type: 'string', pattern: '^[1-9][0-9]*$' },
+          variant: { type: 'string', pattern: '^\\S+$' },
+          witness: { type: 'string', pattern: '^\\S+$' },
+          appendix: { type: 'string', pattern: '^\\S+$' },
+          part: { type: 'string', pattern: '^\\S+$' },
+        },
+        additionalProperties: false,
+      },
+    },
     poet: {
       type: 'object',
       required: ['id', 'name', 'country', 'lang', 'type', 'canonical_url'],
@@ -217,12 +234,15 @@ const schema = {
         api_url: { type: 'string', format: 'uri' },
         full_text: { type: 'string' },
         firstline: { type: 'string' },
+        debut: { const: true },
+        first_print: { const: true },
         identifiers: {
           type: 'object',
           properties: {
             wikidata: { type: 'string' },
             'dgf-id': { '$ref': '#/$defs/catalogueIdentifiers' },
             'dv-id': { '$ref': '#/$defs/catalogueIdentifiers' },
+            'ccf-id': { '$ref': '#/$defs/ccfIdentifiers' },
           },
           additionalProperties: false,
         },
@@ -269,9 +289,12 @@ keyed by \`id\`. A text's \`poet_id\` and \`work_id\` reference those files.
 These IDs, relation fields, canonical URLs, and direct API URLs are the v1
 public contract. Other fields may be added compatibly.
 
+Text records may flag a literary debut (\`debut\`) or first printing (\`first_print\`) with \`true\`.
 Text records may contain \`identifiers\`: \`wikidata\` remains a string;
 \`dgf-id\` and \`dv-id\` are arrays of objects with a positive integer string
 in \`value\` and optional \`variant\`, \`witness\`, and \`appendix\` strings.
+\`ccf-id\` uses the same array format and additionally permits \`part\`, kept
+separate from \`variant\`.
 These catalogue numbers are shared classifications, not unique text IDs or
 URL aliases. Qualifiers preserve case and do not form part of the number.
 
@@ -372,13 +395,7 @@ const buildWorkRecords = (collected) => sortById(
 
 const buildTextAuditFields = (textMeta, textData, source) => ({
   firstline: textMeta.firstline,
-  events: ['written', 'performed', 'event'].flatMap((type) => {
-    const date = textMeta.dates?.[type];
-    if (typeof date !== 'string' || date.trim().length === 0) {
-      return [];
-    }
-    return [{ type, date: date.trim() }];
-  }),
+  events: textDateEntries(textMeta.dates),
   has_footnotes:
     textData.text?.has_footnotes === true ||
     textData.text?.has_footnotes === 1,
@@ -405,6 +422,8 @@ const buildTextRecord = (collected, textMeta, textData) => {
     api_url: `${SITE_URL}/${textPath.replace(/^public\//, '')}`,
     full_text: normalizedFullText(textData.text ?? {}),
     keywords: textData.text?.keywords ?? [],
+    debut: textData.text?.debut,
+    first_print: textData.text?.first_print,
     identifiers: textData.text?.identifiers ?? textMeta.identifiers,
     source,
     ...buildTextAuditFields(textMeta, textData, source),

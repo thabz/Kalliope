@@ -1,7 +1,9 @@
 <?xml version="1.0"?>
-<kalliopework id="1851b" author="hertzh" status="complete" type="poetry">
+<kalliopework id="1851b" author="hertzh" status="complete" type="poetry" parent="1851-1862">
 <workhead>
-  <title>Digte fra forskjellige Perioder, Deel II</title>
+  <title>Digte fra forskjellige Perioder, Anden Deel</title>
+  <toctitle>Anden Deel</toctitle>
+  <breadcrumbtitle>Anden Deel</breadcrumbtitle>
   <year>1851</year>
   <pictures>
     <picture type="titlepage" src="1851b-p1.jpg"><transcription>Digte / fra / forskjellige Perioder / af / Henrik Hertz. // Anden Deel. // Kjøbenhavn. / Forlagt af Universitetsboghandler C. A. Reitzel. / Trykt hos Kgl. Hofbogtrykker Bianco Luno. / 1851.</transcription></picture>
@@ -2349,6 +2351,10 @@ Jeg er jo blandt Studenter!
   <toctitle><num>II.</num>Reisen til Viinlandene</toctitle>
   <firstline>Vort Dagværk er til Ende</firstline>
   <source pages="93-97"/>
+  <places>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -4020,6 +4026,9 @@ Bad ham beholde hele Summen.
   <title>En lille Fortælling</title>
   <subtitle>Fremsagt først Gang paa det kgl. Theater af Hr. <w>Rosenkilde</w> den 27de Mai 1832.</subtitle>
   <firstline>Den Kunst, at døe, naar Død og Doctor kalde</firstline>
+  <dates>
+    <performed>1832-05-27</performed>
+  </dates>
   <source pages="166-171"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
@@ -4728,6 +4737,9 @@ Jeg veed ei rigtigt selv hvorledes.
   <title>Til en svensk Dame</title>
   <firstline>Imellem Kattegat og Østresalt</firstline>
   <source pages="197-198"/>
+  <places>
+    <place ref="kattegat" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

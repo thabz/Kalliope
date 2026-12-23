@@ -1,4 +1,5 @@
 import { execFileSync } from 'child_process';
+import { trackedWorkFilenames } from '../../tools/libs/work-files.js';
 
 describe('kalliopework RELAX NG schema', () => {
   const poetryWork = content => `
@@ -20,6 +21,46 @@ describe('kalliopework RELAX NG schema', () => {
   );
 
   const sourceWork = source => `<kalliopework id="1900" author="digter"><workhead><title>Digte</title><year>1900</year>${source}</workhead></kalliopework>`;
+
+  it('accepts only explicit true publication flags on text occurrences', () => {
+    const work = poetryWork('Første linje');
+    const flagged = attributes => work.replace('<text ', `<text ${attributes} `);
+    expect(() => validate(flagged('debut="true" first-print="true"'))).not.toThrow();
+    expect(() => validate(flagged('debut="false"'))).toThrow();
+    expect(() => validate(flagged('first-print="1"'))).toThrow();
+    expect(() => validate(work.replace('<workhead>', '<workhead debut="true">'))).toThrow();
+  });
+
+  it('validates all tracked works', () => {
+    const files = trackedWorkFilenames();
+    expect(files.length).toBeGreaterThan(0);
+
+    try {
+      execFileSync(
+        'xmllint',
+        ['--noout', '--relaxng', 'schemas/kalliopework.rng', ...files],
+        { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
+      );
+    } catch (error) {
+      const diagnostics = error.stderr?.split('\n')
+        .filter(line => line.endsWith(' validates') === false).join('\n').trim();
+      throw new Error(diagnostics === '' || diagnostics == null ? error.message : diagnostics);
+    }
+  });
+
+  it('requires one content element after the head of every section', () => {
+    const text = '<text id="digter1900a"><head><title>Vers</title></head><body><poetry>Vers</poetry></body></text>';
+    const section = content => `<section><head><title>Januar</title></head>${content}</section>`;
+    const work = content => sourceWork('').replace('</kalliopework>', `<workbody>${content}</workbody></kalliopework>`);
+    const wrappedText = `<content>${text}</content>`;
+
+    expect(() => validate(work(section(wrappedText)))).not.toThrow();
+    expect(() => validate(work(section(text)))).toThrow();
+    expect(() => validate(work(section('')))).toThrow();
+    expect(() => validate(work(section(wrappedText + '<content/>')))).toThrow();
+    expect(() => validate(work(section(`<content>${section(wrappedText)}</content>`)))).not.toThrow();
+    expect(() => validate(work(section(`<content>${section(text)}</content>`)))).toThrow();
+  });
 
   it('accepts physical page counting and an explicit correction to a printed page number', () => {
     expect(() => validate(sourceWork('<pagebreaks count-by="facsimile"/>'))).not.toThrow();
@@ -45,7 +86,8 @@ describe('kalliopework RELAX NG schema', () => {
     const xml = poetryWork('Vers').replace('<head>', '<head><identifiers>' +
       '<dgf-id variant="B" witness="b">5</dgf-id>' +
       '<dv-id>59</dv-id><dgf-id appendix="c">149</dgf-id>' +
-      '<dgf-id witness="b">8</dgf-id><wikidata>Q123</wikidata></identifiers>');
+      '<dgf-id witness="b">8</dgf-id><ccf-id part="II" variant="Ab">1</ccf-id>' +
+      '<wikidata>Q123</wikidata></identifiers>');
     expect(() => validate(xml)).not.toThrow();
   });
 
@@ -53,14 +95,26 @@ describe('kalliopework RELAX NG schema', () => {
     '<dgf-id>0</dgf-id>', '<dgf-id>01</dgf-id>', '<dv-id>-1</dv-id>',
     '<dv-id>1.5</dv-id>', '<dgf-id>DgF 5</dgf-id>', '<dgf-id> 5</dgf-id>',
     '<dgf-id/>', '<dgf-id variant="">5</dgf-id>', '<dgf-id appendix=" ">5</dgf-id>',
-    '<dgf-id bogus="B">5</dgf-id>', '<isbn>1</isbn>',
+    '<dgf-id bogus="B">5</dgf-id>', '<ccf-id>0</ccf-id>',
+    '<ccf-id part=" " variant="Ab">1</ccf-id>', '<dgf-id part="II">1</dgf-id>', '<isbn>1</isbn>',
   ])('rejects malformed text identifiers: %s', identifier => {
     expect(() => validate(poetryWork('Vers').replace('<head>', `<head><identifiers>${identifier}</identifiers>`))).toThrow();
+  });
+
+  it('accepts right margin text and rejects unsupported sides', () => {
+    expect(() => validate(poetryWork('<margin side="right"><i>Gen. VII.</i></margin>Vers'))).not.toThrow();
+    expect(() => validate(poetryWork('<margin side="above">Gen. VII.</margin>Vers'))).toThrow();
   });
 
   it('accepts documented quotation margins', () => {
     expect(() => validate(poetryWork(
       '<blockquote left="10%" right="0">Citat med <i>kursiv</i>.</blockquote>',
+    ))).not.toThrow();
+  });
+
+  it('accepts documented strikethrough markup', () => {
+    expect(() => validate(poetryWork(
+      'Vers med <strike>tekstkritisk forkastet</strike> ord.',
     ))).not.toThrow();
   });
 
@@ -82,6 +136,7 @@ describe('kalliopework RELAX NG schema', () => {
       '<source><author id="digter" realname="Navn">Pseudonym</author><title>Digte</title></source>',
       '<source><title>Antologi</title><editor type="editor">A</editor><editor>B</editor></source>',
       '<source><author id="digter">Navn</author><editor>A</editor><title>Digte</title><editor id="anden">B</editor><translator>C</translator><edition>2. udgave</edition><volume>1</volume><place>København</place><publisher>Forlag</publisher><printer>Trykkeri</printer><year>[1900]</year><identifiers><kb-alma>123</kb-alma></identifiers></source>',
+      '<source><title>Nytaarsgave</title><editor>Simon Poulsen</editor><place>Kiøbenhavn</place><publisher>Simon Poulsen</publisher><printer>P. Poulsen</printer><year>1802</year><publication-year>1801</publication-year></source>',
       '<source>Fritekst <i>titel</i>.</source>', '<source pages="1-2"/>',
     ]) expect(() => validate(sourceWork(source))).not.toThrow();
   });
@@ -100,6 +155,8 @@ describe('kalliopework RELAX NG schema', () => {
     '<source><title>Digte</title><editor type="edition">A</editor></source>',
     '<source><title>Digte</title><editor type="">A</editor></source>',
     '<source><title>Digte</title><translator type="editor">A</translator></source>',
+    '<source><title>Digte</title><publication-year/></source>',
+    '<source><title>Digte</title><publication-year>1801</publication-year><publication-year>1802</publication-year></source>',
   ])('rejects malformed bibliographic sources: %s', source => {
     expect(() => validate(sourceWork(source))).toThrow();
   });

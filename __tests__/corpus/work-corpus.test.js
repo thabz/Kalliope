@@ -1,3 +1,4 @@
+import { hasSortingForLang } from '../../common/sorting.js';
 import { collectTranslationNoteIssues } from '../../tools/translation-note-validation.js';
 import { discoverPoetFiles } from '../../tools/libs/poet-files.js';
 import { execFileSync } from 'child_process';
@@ -13,6 +14,8 @@ import {
   collectPageBreakIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
+  collectSubtitleLinkIssues,
   collectSourcePolicyIssues,
   collectSourceStructureIssues,
   collectFacsimilePageSourceIssues,
@@ -60,6 +63,7 @@ const hyphenatedCoordinationWords = new Set([
 
 describe('tracked work corpus', () => {
   let filenames;
+  const missingSorting = [];
   let translationNoteIssues;
   let bodyLinkIssues;
   let standaloneFootnoteIssues;
@@ -85,6 +89,8 @@ describe('tracked work corpus', () => {
   let textStructureIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
+  let shortTitleBlockIssues;
+  let subtitleLinkIssues;
   let errataIssues;
   let unindexedAnthologyTexts;
   let wrappedSeparatorIssues;
@@ -123,6 +129,8 @@ describe('tracked work corpus', () => {
     textStructureIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
+    shortTitleBlockIssues = [];
+    subtitleLinkIssues = [];
     errataIssues = [];
     unindexedAnthologyTexts = [];
     wrappedSeparatorIssues = [];
@@ -148,6 +156,7 @@ describe('tracked work corpus', () => {
         if (/^\p{L}+$/u.test(firstname)) names.push(firstname);
         authorCache.set(poetId, {
           id: poetId, names,
+          lang: info.documentElement.getAttribute('lang'),
           anonymous: info.documentElement.getAttribute('type') === 'collection',
         });
       }
@@ -212,7 +221,14 @@ describe('tracked work corpus', () => {
         }
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
-        if (text.hasAttribute('id')) textAuthors.set(text.getAttribute('id'), resolveAuthorId(text, filename.split('/')[1]));
+        if (text.hasAttribute('id') === false) continue;
+        const id = text.getAttribute('id');
+        textAuthors.set(id, resolveAuthorId(text, filename.split('/')[1]));
+        const author = authorForText(id);
+        const lang = text.hasAttribute('lang') ? text.getAttribute('lang') : author.lang;
+        if (hasSortingForLang(lang) === false) {
+          missingSorting.push(`${filename}#${id}: ${lang}`);
+        }
       }
       const referenceDocument = parseWorkXml('<kalliopework/>');
       for (const note of getElementsByTagNames(workDocument, ['note', 'footnote'])) {
@@ -240,6 +256,10 @@ describe('tracked work corpus', () => {
       singleLineSubtitleIssues.push(
         ...collectSingleLineSubtitleIssues(filename, workDocument),
       );
+      shortTitleBlockIssues.push(
+        ...collectShortTitleBlockIssues(filename, workDocument),
+      );
+      subtitleLinkIssues.push(...collectSubtitleLinkIssues(filename, workDocument));
       sourceAuthorIssues.push(...collectSourceAuthorIssues(filename, workDocument));
       anthologySourceIssues.push(...collectAnthologySourceIssues(filename, workDocument));
       if (/<hr\b/u.test(xml)) {
@@ -370,6 +390,10 @@ describe('tracked work corpus', () => {
     expect(translationNoteIssues).toEqual([]);
   });
 
+  it('has a sorting rule for every text language', () => {
+    expect(missingSorting).toEqual([]);
+  });
+
   it('contains tracked work files', () => {
     expect(filenames.length).toBeGreaterThan(0);
   });
@@ -470,8 +494,16 @@ describe('tracked work corpus', () => {
     expect(redundantTextTitleMetadataIssues).toEqual([]);
   });
 
+  it('requires at least three lines across all parts of a title block', () => {
+    expect(shortTitleBlockIssues).toEqual([]);
+  });
+
   it('does not wrap a single subtitle line in a line element', () => {
     expect(singleLineSubtitleIssues).toEqual([]);
+  });
+
+  it('keeps links out of subtitles throughout the work corpus', () => {
+    expect(subtitleLinkIssues).toEqual([]);
   });
 
   it('keeps declared page-break markup consistent', () => {

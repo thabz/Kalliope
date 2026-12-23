@@ -45,6 +45,11 @@ for eksempel `09-08.jpg`.
 `getKalliopeIconDate()` understøtter `?date=MM-DD`, så et ikon kan ses uden at
 ændre systemdatoen. Ugyldige datoer ignoreres.
 
+`pages/_app.js` vælger ikonet i `getInitialProps` og sender billedstien til
+headeren gennem `KalliopeIconContext`. Dermed indeholder den første HTML det
+valgte ikon, og browseren skal ikke først vise standardikonet. Valget gentages
+ved navigation, også når URL'en indeholder en forhåndsvisningsdato.
+
 ## Billedkrav
 
 - Formatet er JPEG.

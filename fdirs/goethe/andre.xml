@@ -3032,6 +3032,9 @@ Ihm ja zur Seite sich fügte.
 <head>
   <title>Vier Jahreszeiten</title>
   <firstline>Wasser ist Körper und Boden der Fluss</firstline>
+  <places>
+    <place ref="seine" relation="mentioned"/>
+  </places>
 </head>
 <body>
 <poetry>
@@ -3852,6 +3855,9 @@ Lass ihn dereinst, wie mich, doch freudiger genießen!
   <title>Epilog zu Schillers Glocke</title>
   <subtitle>Wiederholt und erneut bei der Vorstellung am 10. Mai 1815</subtitle>
   <firstline>Freude dieser Stadt bedeute</firstline>
+  <dates>
+    <performed>1815-05-10</performed>
+  </dates>
   <notes>
     <note editorial="true">Mindedigt over vennen <a poet="schiller">Schiller</a> fremført første gang 16. september 1805, skrevet som epilog til Schillers <xref poem="schiller2020041301"/>.</note>
     <note editorial="true">Johann Wolfgang von Goethe: Berliner Ausgabe. Poetische Werke [Band 1–16], Band 2, Berlin 1960 ff, pp. 92-96,122-123.</note>
@@ -4175,6 +4181,47 @@ Himmlische Macht!
 Nur so viel Glut,
 Dort meine Hütte,
 Dorthin zu waten!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026122101" lang="de">
+<head>
+  <title><num>34b</num>Epigramme</title>
+  <subtitle>Venedig 1790</subtitle>
+  <linktitle>Epigramme, nr. 34b</linktitle>
+  <firstline>Klein ist unter den Fürsten Germaniens freilich der meine</firstline>
+  <source href="https://www.textgridrep.org/browse/11dzw.0#tg151.3.248" pages="227-228">
+    <author id="goethe">Johann Wolfgang von Goethe</author>
+    <title>Berliner Ausgabe. Poetische Werke</title>
+    <editor>Siegfried Seidel</editor>
+    <place>Berlin</place>
+    <publisher>Aufbau</publisher>
+    <year>1960</year>
+  </source>
+  <!-- TextGrid, Digitale Bibliothek, textgrid:11dzw.0, nr. 34b. Kildeudgaven er angivet som Berlin 1960 ff. -->
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Klein ist unter den Fürsten Germaniens freilich der meine;
+Kurz und schmal ist sein Land, mäßig nur, was er vermag.
+Aber so wende nach innen, so wende nach außen die Kräfte
+Jeder; da wär's ein Fest, Deutscher mit Deutschen zu sein.
+Doch was priesest du <i>ihn</i>, den Taten und Werke verkünden?
+Und bestochen erschien' deine Verehrung vielleicht;
+Denn mir hat er gegeben, was Große selten gewähren,
+Neigung, Muße, Vertraun, Felder und Garten und Haus.
+<pb n="228"/>Niemand braucht ich zu danken als ihm, und manches bedurft ich,
+Der ich mich auf den Erwerb schlecht, als ein Dichter, verstand.
+Hat mich Europa gelobt, was hat mir Europa gegeben?
+Nichts! Ich habe, wie schwer! meine Gedichte bezahlt.
+Deutschland ahmte mich nach, und Frankreich mochte mich lesen.
+England, freundlich empfingst du den zerrütteten Gast.
+Doch was fördert es mich, daß auch sogar der Chinese
+Malet mit ängstlicher Hand Werthern und Lotten auf Glas?
+Niemals frug ein Kaiser nach mir, es hat sich kein König
+Um mich bekümmert, und er war mir August und Mäcen.
 </poetry>
 </body>
 </text>

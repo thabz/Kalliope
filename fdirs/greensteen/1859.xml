@@ -60,6 +60,9 @@ og om en Ven, Du fandt paa Danmarks Sletter.
     <note>Har staaet aftrykt i ,,Fædrelandet'' (Mai, 1857) og nogle norske Blade. Den blev, i noget længere Skikkelse, afsungen ved en Fest, som de Normænd, der opholdt sig her i Byen, havde arrangeret paa Enighedsværn, den 17de Mai 1857.</note>
   </notes>
   <source pages="4-6"/>
+  <places>
+    <place ref="norway" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -705,6 +708,9 @@ men brød sig Pokker om Apollos Sange.
   <title>Sang om Isefjorden</title>
   <firstline>Ifald engang der kom en Gjest fra Fjældet</firstline>
   <source pages="33-35"/>
+  <places>
+    <place ref="isefjord" relation="setting"/>
+  </places>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>

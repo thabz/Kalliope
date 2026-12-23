@@ -22,6 +22,7 @@ Læs den relevante specialdokumentation før ændringer på området:
 - `docs/xml-biographies-format.md` ved ændringer i `fdirs/<id>/bio.xml`
 - `docs/facsimile-korrektur.md` ved transskription og fuld korrektur af tekst,
   strofer og typografi mod et facsimile
+- `docs/ocr-modelvalg.md` ved valg af OCR-model til PDF-import
 - `docs/ocr-korrektur-laerebog.md` ved generelle læringsprincipper for redigering
   og reparation af OCR-scannede tekster
 - `docs/kalliope-xml-design-v1.1.md` ved ændringer i XML-modellen for

@@ -32,7 +32,12 @@ command -v node tesseract pdftoppm
 tesseract --list-langs
 ```
 
-The standard end-to-end benchmark is:
+For PDF imports, select the primary model with `tools/select-ocr-model`
+as described in `docs/ocr-modelvalg.md`. This skill supplies supplementary
+Tesseract evidence in a separate directory. Its recommendations apply only
+to the diagnostic profile. Do not substitute them for the PDF selection.
+
+Run the diagnostic benchmark with
 
 ```shell
 node .agents/skills/prepare-fraktur-ocr/scripts/fraktur-ocr.js run SOURCE \
@@ -59,8 +64,8 @@ UTF-8 files named `<page-id>.txt`. Only that mode may recommend a configuration,
 using exact character error rate. Without ground truth the report contains
 confidence and pairwise disagreement but no winner.
 
-Pass `--scope all` to `recognize` to run the profile over the complete
-publication after benchmarking. Pass `--include-binarized` only when the
+For image directories, `recognize --scope all` runs the whole profile.
+For PDFs use `tools/select-ocr-model recognize SOURCE.pdf SCRATCH`. Pass `--include-binarized` only when the
 binarized diagnostic variant should join the normal profile.
 
 Read [references/bundle-contract.md](references/bundle-contract.md) when

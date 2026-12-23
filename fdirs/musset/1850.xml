@@ -1992,6 +1992,9 @@ De Tolose au Guadalété.
 <head>
   <title>Madrid</title>
   <firstline>Madrid, princesse des Espagnes</firstline>
+  <places>
+    <place ref="madrid" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1</quality>
 </head>
 <body>
