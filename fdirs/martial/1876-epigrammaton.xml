@@ -16,6 +16,8 @@
   </pictures>
   <proofreadings>
     <proofreading model="gpt-6.1-sol" datetime="2026-12-04T23:30:36.387123+00:00"/>
+    <!-- VI.40 og IX.5. -->
+    <proofreading model="GPT-6" datetime="2026-12-23T13:24:27+01:00"/>
   </proofreadings>
 </workhead>
 <workbody>
@@ -199,6 +201,23 @@ Dones tu mihi ne tuos libellos.
 </body>
 </text>
 
+<text id="martial2026122301" lang="la">
+<head>
+  <title>Epigrammata VI.40</title>
+  <firstline>Femina praeferri potuit tibi nulla, Lycori</firstline>
+  <source facsimile-pages="157" pages="136" href="https://archive.org/details/mvalmartialisep02martgoog/page/n156/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
+</head>
+<body>
+<poetry>
+Femina praeferri potuit tibi nulla, Lycori:
+  Praeferri Glycerae femina nulla potest.
+Haec erit hoc quod tu: tu non potes esse quod haec est.
+  Tempora quid faciunt! hanc volo, te volui.
+</poetry>
+</body>
+</text>
+
 <text id="martial2026120411" lang="la">
 <head>
   <title>Epigrammata VII.77</title>
@@ -242,6 +261,21 @@ Egi, Sexte, tuam, pactus duo milia, causam.
 <poetry>
 Disticha qui scribit, puto, volt brevitate placere.
   Quid prodest brevitas, dic mihi, si liber est?
+</poetry>
+</body>
+</text>
+
+<text id="martial2026122302" lang="la">
+<head>
+  <title>Epigrammata IX.5</title>
+  <firstline>Nubere vis Prisco: non miror, Paula: sapisti</firstline>
+  <source facsimile-pages="220" pages="199" href="https://archive.org/details/mvalmartialisep02martgoog/page/n219/mode/1up"/>
+  <quality>korrektur1,kilde,side,korrektur2</quality>
+</head>
+<body>
+<poetry>
+Nubere vis Prisco: non miror, Paula: sapisti.
+  Ducere te non volt Priscus: et ille sapit.
 </poetry>
 </body>
 </text>

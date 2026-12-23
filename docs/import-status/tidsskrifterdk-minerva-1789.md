@@ -1,9 +1,48 @@
-# Minerva 1789, bind 15–18: stoppet før tekstimport
+# Minerva 1789, bind 15–18
 
 ## Bind 16–18 · [#2537](https://github.com/thabz/Kalliope/issues/2537) · 23. december 2026
 
-Importen standsede ved et nyt teksthul i septemberhæftet i bind 17.
-Det er uafhængigt af hullet i marts i bind 15. Ingen tekster er indsat.
+[PR #2990](https://github.com/thabz/Kalliope/pull/2990) føjer 54 tekstposter
+og tre titelblade til kalenderåret. Redaktionens beslutning er at se bort
+fra de manglende sider i september. Der er intet rekonstrueret. Årgangen
+forbliver `incomplete`, da bind 15 hører under [#2403](https://github.com/thabz/Kalliope/issues/2403).
+
+| Bind og farveskanning | Hæfter og antal poster | Trykte sider med bidrag | Sider kontrolleret i udvalget |
+| --- | --- | --- | ---: |
+| [16](https://books.google.dk/books?id=J1s3AAAAMAAJ) | April 6, maj 5, juni 4 | 61–83, 249–269, 407–412, 414–415 | 52 |
+| [17](https://books.google.dk/books?id=gFs3AAAAMAAJ) | Juli 4, august 10, september 8 | 112–117, 241–279, 384–405, 417 | 68 |
+| [18](https://books.google.dk/books?id=AVw3AAAAMAAJ) | Oktober 4, november 4, december 9 | 82, 86–100, 241–255, 391–409 | 50 |
+
+### Kilder, udvalg og korrektur
+
+Alle tre bind er gennemset fra første til sidste billede. Hvert bind har
+440 facsimilesider med eget titelblad på PDF-side 5. Trykt side 1 svarer
+til PDF-side 13 i bind 16 og side 9 i bind 17 og 18. Bind 18 har de ombyttede
+sidetal 203 og 200 på PA201 og PA202. Teksten fortsætter i billedrækkefølgen.
+Et blåt mærke ved et i på PA407 er bevaret i facsimilet.
+
+Bind 16 har intet rettelsesark. Listen i bind 17 på s. 296 og
+[listen efter s. 427 i bind 18](https://books.google.dk/books?id=AVw3AAAAMAAJ&pg=PT1)
+angår udeladte tekster. I hvert bind er omslagsdigte, korte verscitater
+og almindelige prosaartikler udeladt efter #2091. Udvalget omfatter også
+den allegoriske samtale »Eensomhed og Tungsind«, det korte græske epigram
+»Til en Sagfører« i prosa og gravskrifterne i juni og september. Forord,
+noter og brevvekslingen efter Thaarups kantate følger bidragene.
+
+Ophav er sammenholdt med [Nyerups register fra 1801](https://www.kb.dk/e-mat/dod/130020877678.pdf).
+Sidehenvisninger findes i XML. Usikre signaturer som B * * er bevaret
+uden at gætte på ophavet. »Den sørgende Stella« og »Til Døden« har
+paralleltryk hos Frankenau. Der er også variantforbindelser til Buchholm,
+Haste, Rahbek og Thaarup. Seks Milton-fragmenter henviser til Kalliopes
+engelske tekster. Ottende bog i Minerva svarer her til syvende bog i
+tibogsudgaven. Olufsens elegi er knyttet til Eschenburgs tekst. To frie gendigtninger i december er sammenholdt med
+Martial VI.40 og IX.5 i Schneidewins udgave fra 1876.
+
+Ved OCR-modelvalget blev fem sider pr. bind kontrolleret mod billederne.
+Den målte tegnfejlrate var 9,24 % i bind 16 (german_print), 6,92 % i
+bind 17 og 6,62 % i bind 18 (begge svensk_fraktur). Begge korrekturer
+er udført direkte mod facsimilerne. Trykkets usædvanlige læsninger
+»nyestgne« (usikker ligatur) på s. 244 og »Gtæde« på s. 275 i bind 17 er bevaret.
 
 ### Bind 17, september, s. 348–349
 
@@ -29,34 +68,17 @@ viser samme overgang på PDF-side 352–353, kontrolleret mod sidebillederne.
 [HathiTrust](https://hdl.handle.net/2027/mdp.39015065142708) registrerer
 samme Michigan-eksemplar. Browserkontrollen hindrede direkte sidekontrol.
 
-Til genoptagelse af septemberhæftet kræves billeder af trykte s. 348–349
-fra samme tryk, helst med s. 347 og 350 til kontrol af sammenhængen.
-[Det Kgl. Biblioteks samling](https://soeg.kb.dk/permalink/45KBDK_KGL/1pioq0f/alma99122755202305763)
-er et muligt spor. En anden digitalisering med siderne er ikke fundet.
-
-### Arbejdsstatus for #2537
-
-- [Bind 16](https://books.google.dk/books?id=J1s3AAAAMAAJ) og
-  [bind 17](https://books.google.dk/books?id=gFs3AAAAMAAJ) er gennemset
-  i miniatureoversigter for henholdsvis PA1–PA424 og PA1–PA427 med
-  stikprøver i fuld størrelse. Bind 17 har trykfejlsliste på s. 296.
-- [Bind 18](https://books.google.dk/books?id=AVw3AAAAMAAJ) er kun
-  stikprøvekontrolleret. Efter s. 427 følger [trykfejlslisten](https://books.google.dk/books?id=AVw3AAAAMAAJ&pg=PT1)
-  med henvisninger til s. 230, 285 og 289.
-- Farvebillederne er hentet lokalt. Forberedelsen af OCR-modelvalg for
-  bind 16 og 17 blev afbrudt. Der er ikke valgt model, kørt fuld OCR,
-  foretaget fuld sidekontrol, afsluttet tekstudvalg eller udført korrektur.
-  Ingen facsimiler er publiceret. Omslagsdigte er fravalgt efter #2091.
-- Der er ikke konstateret et tilsvarende hul i april–august eller
-  oktober–december ved disse kontroller. De hæfter kan behandles særskilt.
+Hvis et andet eksemplar kommer frem, kan s. 348–349 efterkontrolleres
+med s. 347 og 350 som holdepunkter. [Det Kgl. Biblioteks samling](https://soeg.kb.dk/permalink/45KBDK_KGL/1pioq0f/alma99122755202305763)
+er et muligt spor.
 
 ## Tidligere undersøgelse af bind 15 · 7. december 2026
 
 Arbejdet vedrører [#2403](https://github.com/thabz/Kalliope/issues/2403)
 under [#2091](https://github.com/thabz/Kalliope/issues/2091).
 Kildekontrol 7. december 2026 har påvist et teksthul i bind 15.
-Ingen tekster er indsat, og den eksisterende bibliografiske registrering i
-`fdirs/tidsskrifterdk/1789-minerva.xml` er uændret og fortsat `incomplete`.
+Der blev 7. december ikke indsat tekster. Den bibliografiske registrering i
+`fdirs/tidsskrifterdk/1789-minerva.xml` var dengang uændret og `incomplete`.
 
 ## Blokering: bind 15, marts, s. 369–384
 
@@ -110,7 +132,7 @@ med de manglende sider.
   Dette dokumenterer den udførte søgning, ikke at andre eksemplarer er umulige
   at finde.
 
-## Arbejde og afgrænsning
+## Arbejde og afgrænsning ved kontrollen 7. december
 
 `tools/ocr-environment` er kørt; de eksisterende OCR- og PDF-værktøjer findes.
 Farvebilleder fra Google Books er hentet som lokalt arbejdsmateriale for
