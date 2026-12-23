@@ -274,6 +274,23 @@ const collectSubtitleLinkIssues = (filename, document) => {
   return issues;
 };
 
+const collectShortTitleBlockIssues = (filename, document) => {
+  const issues = [];
+  for (const block of Array.from(document.getElementsByTagName('titleblock'))) {
+    const parts = directChildren(block, 'part');
+    const lineCount = parts.reduce((count, part) =>
+      count + directChildren(part, 'line').length + directChildren(part, 'p').length, 0);
+    if (lineCount < 3) {
+      const head = block.parentNode;
+      const ownerId = head.parentNode.getAttribute('id') ?? '(missing id)';
+      issues.push(
+        `${filename}: ${head.nodeName} ${ownerId} has a <titleblock> with fewer than three lines. Use ordinary title fields.`,
+      );
+    }
+  }
+  return issues;
+};
+
 const collectSingleLineSubtitleIssues = (filename, document) => {
   const issues = [];
 
@@ -823,6 +840,7 @@ export {
   collectAnthologySourceIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,

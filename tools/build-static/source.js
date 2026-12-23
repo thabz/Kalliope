@@ -1,3 +1,4 @@
+import { escapeXml } from '../libs/helpers.js';
 import {
   getChildByTagName,
   getChildrenByTagName,
@@ -145,8 +146,7 @@ const personRoles = { author: 'authors', editor: 'editors', translator: 'transla
 const bibliographyFields = ['title', 'edition', 'volume', 'place', 'publisher', 'printer', 'year', 'publication-year'];
 const pureYearPattern = /^\d+$/;
 const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-export const escapeXml = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export { escapeXml };
 
 export const parseSourceBibliography = sourceNode => {
   const children = getChildren(sourceNode) ?? [];

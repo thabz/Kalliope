@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="goldsmith" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>Oliver</firstname>
+    <lastname>Goldsmith</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1728-11-10</date>
+      <place>Irland</place>
+    </born>
+    <dead>
+      <date>1774-04-04</date>
+      <place>London</place>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q236236</wikidata>
+    <wikipedia-en>Oliver Goldsmith</wikipedia-en>
+    <gnd>118696211</gnd>
+  </identifiers>
+</person>

@@ -1,3 +1,8 @@
+// En skrivedato med kun år eller år og måned kan fejlagtigt knytte tekster
+// sammen under »andre tekster knyttet til samme dato«, så den kræver en
+// fuld dato: https://github.com/thabz/Kalliope/issues/2764
+const fullTextDatePattern = /^-?\d{3,4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
+
 // Preserve the first-date fields used by existing caches, retaining any repetitions.
 const textDateEntries = (dates, types = ['written', 'performed', 'event']) => {
   const candidates = [
@@ -24,4 +29,4 @@ const addTextDates = (dates, text, textDates) => {
   }
 };
 
-export { textDateEntries, addTextDates };
+export { fullTextDatePattern, textDateEntries, addTextDates };

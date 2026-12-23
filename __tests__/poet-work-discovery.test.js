@@ -59,6 +59,16 @@ describe('poet metadata after automatic work discovery', () => {
     expect(poets.get('poet')).toMatchObject({ has_works: false, has_poems: false, has_texts: false });
   });
 
+  it('removes deleted people from memory and disk even when remaining files are unchanged', async () => {
+    const current = ['poet', { id: 'poet', has_works: false }];
+    loadCachedJSON.mockReturnValue([current, ['removed', { id: 'removed' }]]);
+
+    const poets = await build_poets_first_pass({ workids: new Map([['poet', []]]) });
+
+    expect(Array.from(poets)).toEqual([current]);
+    expect(writeCachedJSON).toHaveBeenCalledWith('collected.poets', [current]);
+  });
+
   it('keeps cached metadata when both files and work membership are unchanged', async () => {
     await build_poets_first_pass({ workids: new Map([['poet', []]]), changedWorkPoetIds: new Set() });
     expect(writeCachedJSON).not.toHaveBeenCalled();

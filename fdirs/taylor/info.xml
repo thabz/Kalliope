@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="taylor" country="gb" lang="en" type="poet">
+  <!-- https://www.eighteenthcenturypoetry.org/authors/pers00133.shtml -->
+  <name>
+    <firstname>William</firstname>
+    <lastname>Taylor</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1673</date>
+    </born>
+    <dead>
+      <date>1750</date>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-21">
+    <checked-source id="salmonsen2">Bind XXIII har en række opslag under Taylor, ingen om William Taylor (1673–1750).</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om digteren i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Billedside 1677 har Alfred Edward, Frederick Winslow, James Hudson og Myron Charles Taylor.</checked-source>
+    <note>Ingen kendt dansk-norsk tilknytning, så de danske og dansk-norske forfatterleksika er udeladt.</note>
+  </biography-status>
+</person>

@@ -455,10 +455,13 @@ The published attestation contains only `model` and an ISO 8601 `datetime`
 with timezone. Do not add a hash, sidecar reference or automatic invalidation
 metadata to it. Preserve older attestations when a later model adds another.
 
-When preparing a proofreading attestation, read
+Before starting the independent review, read
 [Modeloplysninger ved korrekturattestation](references/model-attestation.md)
-to resolve the reviewer's exact model and record its provenance. Follow that
-lookup before declaring the model unavailable.
+and ask the reviewer to report the model and completion time with timezone.
+Use the exact model if available, otherwise the documented model family.
+Use `model="unknown"` if the name is unavailable or cannot be published.
+Missing model details alone must never block attestation or completion.
+Still verify the independent review, its scope, outcome and completion time.
 
 ## 4. Ignore the PDF's existing OCR layer
 
@@ -479,8 +482,15 @@ replace fresh OCR from the page images or direct visual proofreading.
 Follow `docs/facsimile-korrektur.md` when extracting embedded images or
 rendering PDF pages.
 
+Before full OCR, follow `docs/ocr-modelvalg.md` and run
+`tools/select-ocr-model prepare SOURCE.pdf SCRATCH`. Visually transcribe and
+verify the complete sampled pages from the images independently of any OCR.
+Run `select`, then `recognize` with the same PDF and scratch directory.
+Keep the verified report and its inputs until the review checkpoint.
+Never choose a primary engine by name, font, date, confidence or prior use.
+
 For historical Danish Fraktur, use `$prepare-fraktur-ocr` before transcription
-to create a validated scratch bundle with cleaned image variants, distributed
+to create a separate supplementary scratch bundle with cleaned image variants, distributed
 text-dense benchmark pages and separate Tesseract readings. Consume its TXT and
 TSV files as OCR evidence while retaining the bundle's page IDs and hashes. Do
 not copy its sampling heuristic into this skill, infer layout from its TSV
@@ -1340,6 +1350,32 @@ format.
 
 A motto is normally a quotation, not a subtitle.
 
+### Mandatory visual review of every `<nonum>` line
+
+Before final proofreading, list every occurrence in the finished XML, for
+example with `rg -n '<nonum\b' WORK.xml`. Check each line and its neighbours
+against the page image, including lines immediately after a `<pb>`. Also look
+for headings and signatures still counted as verse. Record the checks in the
+page inventory's typography disposition, including spacing decisions.
+
+Check alignment, weight, letterspacing and vertical space independently.
+Keep `<nonum>` outermost, alignment inside it and emphasis on the printed words.
+For a bold, letterspaced heading separated from the surrounding verse, use:
+
+```xml
+Sidste vers før overskriften.
+
+<pb n="62" facs="069.jpg"/><nonum><center><b><w>Recitativ.</w></b></center></nonum>
+
+Første vers efter overskriften.
+```
+
+Check both sides of each block. Keep adjacent headings together when the
+print does. Avoid extra blank lines at the edges of `<poetry>` and keep the
+page marker attached to the first content on the page. Do not infer styling
+from a repeated label alone. Recheck verse numbering, stanza boundaries and
+page transitions after editing.
+
 For centered non-verse lines in poems, use `<nonum><center>…</center></nonum>`.
 Compare each line with the facsimile. Inside `<center>`, use `<b>` for bold
 type, `<small>` for smaller type, `<w>` for letterspacing and `<i>` for italics.
@@ -1773,7 +1809,7 @@ Create and verify the checkpoint with:
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js create \
   /tmp/<work>-checkpoint.json /tmp/<work>-findings.jsonl \
   /tmp/<work>-pages.jsonl /tmp/<work>-review.json \
-  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json
+  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json SOURCE.pdf SCRATCH
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js verify \
   /tmp/<work>-checkpoint.json
 ```
@@ -1887,6 +1923,7 @@ For a complete import, all applicable items below must be true:
 - [ ] The findings JSONL register preserves every finding and has no `open` or
       `fixed` status.
 - [ ] The PDF's existing OCR layer was not trusted as the transcription source.
+- [ ] The primary OCR model was selected by verified CER for this PDF.
 - [ ] OCR working images were rendered at 300 DPI.
 - [ ] The generated facsimile was synchronized to the Kalliope server and
       `npm run check-facsimiles` passed against the public `000.jpg`.
@@ -1903,6 +1940,9 @@ For a complete import, all applicable items below must be true:
       is represented in XML; boundaries concealed by a page break were assessed
       as specified in section 9. Editorial spacing before signatures and source
       credits follows section 12.
+- [ ] Every `<nonum>` line and its surroundings were checked against the
+      facsimile for alignment, bold type, letterspacing and blank lines on
+      both sides. The page inventory records the result (section 12).
 - [ ] Every verse line's horizontal position was visually checked; indented
       lines were not converted to stanza breaks or flattened by OCR.
 - [ ] Every relevant page was visually checked for italic, letterspaced and

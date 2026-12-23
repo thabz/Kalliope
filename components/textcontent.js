@@ -454,14 +454,18 @@ const renderXmlString = (inputString) => {
         const note = node.cloneNode(true);
         const first = note.firstChild;
         const editorial = node.getAttribute('editorial') === 'true';
-        const authorMarker = editorial === false && first?.nodeType === 3
+        const author = node.hasAttribute('author_name') ? {
+          name: node.getAttribute('author_name'),
+          label: node.getAttribute('author_label'),
+        } : null;
+        const authorMarker = author == null && editorial === false && first?.nodeType === 3
           ? first.textContent.match(/^\s*(\*+(?:\))?)\s*/)?.[1] ?? null
           : null;
         if (authorMarker != null) {
           first.textContent = first.textContent.replace(/^\s*\*+(?:\))?\s*/, '');
         }
         const noteContent = handle_nodes(note.childNodes);
-        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} editorial={editorial} />;
+        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} author={author} editorial={editorial} />;
       }
       case 'sc':
         return (
@@ -603,7 +607,9 @@ const TextContent = (props) => {
     } else {
       rendered = replaceHyphens(l[0]);
       if (rendered.trim().length === 0) {
-        if (type === 'prose') {
+        const besideRule = contentHtml[i - 1]?.[1]?.hr === true ||
+          contentHtml[i + 1]?.[1]?.hr === true;
+        if (type === 'prose' && besideRule === false) {
           className += ' half-height-blank';
         }
         rendered = <br />;
@@ -657,6 +663,9 @@ const TextContent = (props) => {
       );
     } else if (lineOptions.hr) {
       className += ' poem-line poem-hr';
+      if (contentHtml[i - 1]?.[0] === '' && contentHtml[i + 1]?.[0] === '') {
+        className += ' spaced-rule';
+      }
       return (
         <div className={className} key={keyPrefix + i}>
           {rendered}
@@ -835,6 +844,15 @@ const TextContent = (props) => {
           line-height: 4px !important;
           padding-bottom: 3px;
           margin-left: 0 !important;
+        }
+        :global(.poem-hr.spaced-rule) {
+          padding-bottom: 0;
+        }
+        :global(.poem-hr.spaced-rule::before) {
+          display: none;
+        }
+        :global(.poem-hr.spaced-rule hr) {
+          margin-block: 0;
         }
         :global(.last-highlighted-line) {
           border-bottom: 1px solid rgb(238, 232, 213);

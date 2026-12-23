@@ -57,6 +57,19 @@
     <!-- Samme maleri genkontrolleret visuelt mod Marinehistorisk Tidsskrift 1994, nr. 2, s. 51, fig. 7: https://www.marinehist.dk/MHT/1994-2-MHT.pdf#page=22. Her bekræftes Jens Juel, ca. 1789 og privat eje. Anker (1884), s. 20, bekræfter olieportrættet fra 1789: https://runeberg.org/hsneedorff/0040.html. Fysiske mål, ejerens navn og sikkert Wikidata-værkmatch er fortsat ikke dokumenteret. -->
     <!-- metadata checked: 2026-11-06 -->
   </picture>
+  <picture id="1779-karl-august" year="1779" href="https://www.goethe-weimar.de/fileadmin/user_upload/Augenblick_4-2025_www.pdf#page=1">
+    <i>Hertug Karl August af Sachsen-Weimar-Eisenach</i>, Genève, 1779, oliemaleri. Weimar.
+    <!-- Farvefoto fra Klassik Stiftung Weimar, gengivet på forsiden af AugenBlick, nr. 4, 2025. Den originale JPEG er udtaget uden opskalering eller beskæring (262 × 304 px). -->
+    <!-- Sammenholdt med træsnittet i Ude og Hjemme, 5. årg., s. 275, og den sort-hvide gengivelse med angivelse af Landesbibliothek i Weimar hos Friedrich Zollinger, Goethe in Zürich, s. 84. Ingen sikre oplysninger om underlag, mål, nutidigt inventarnummer eller Wikidata-id. -->
+    <!-- Jens Juel (1745–1802) identificeret i korpus som juel. Frit værk, fotografisk reproduktion af todimensionalt maleri. Ingen særskilt licens angivet i bladet. -->
+    <!-- metadata checked: 2026-12-15 -->
+  </picture>
+  <picture id="1779-goethe-ude-og-hjemme" year="1779" subject="goethe" href="https://archive.org/details/ude-og-hjemme-aarg-5/page/n284/mode/1up">
+    <i>Digteren Goethe</i>, 1779. Gengivelse efter et træsnit i Rollets <i>Die Goethe-Bildnisse</i>, trykt i <i>Ude og Hjemme</i>, 5. årg., 1882, s. 273.
+    <!-- Ph. Weilbach beskriver på s. 274 Juels kridttegning i Lavaters samling i Wien, nr. 7508, og træsnittet som mellemled. Jens Juel og Goethe er identificeret i korpus. Træskærer, mål og nutidigt inventarnummer er ikke verificeret. -->
+    <!-- Frit historisk tryk. Udsnit af farveskanningen, billede 284. Intet ændret i motivet. -->
+    <!-- metadata checked: 2026-12-15 -->
+  </picture>
   <picture id="klopstock-oval" year="1779 ca." subject="klopstock" museum="fnm" invnr="a-2569">
     <i>Friedrich Gottlieb Klopstock</i>, ca. 1779.
   </picture>
@@ -81,5 +94,19 @@
     <identifiers>
       <wikidata>Q51225498</wikidata>
     </identifiers>
+  </picture>
+  <picture id="schwarz-kms3242" subject="schwarz" museum="smk" invnr="KMS3242">
+    <i>Skuespilleren Frederik Schwarz</i>, olie på lærred, 77,5 × 61 cm.
+    <!-- Kilde: https://api.smk.dk/api/v1/art?object_number=KMS3242; katalog: https://open.smk.dk/artwork/image/KMS3242. Jens Juel er sikkert identificeret som eksisterende juel i Kalliopes korpus (1745–1802, Wikidata Q581361). Motivnavn, teknik, nettohøjde/bredde og inventarnummer fra SMK API. -->
+    <!-- SMK-angivelsen 1760–1802 er et kunstnerbaseret bredt interval; en præcis værkdato er ikke oplyst. Fotograferingsdato og fotograf er ikke oplyst. Officiel nativefil er monokrom; ingen farveversion fundet via API, image_native, IIIF-manifest eller Commons. Billedet er hentet uændret, ikke farvelagt. -->
+    <!-- Billedfil: https://api.smk.dk/api/v1/thumbnail/4ae4747c-9f1b-4b53-8413-147a3eb301c2.jpg. SMK public_domain=true; https://creativecommons.org/publicdomain/mark/1.0/ . Reproduktion/metadata krediteres SMK–Statens Museum for Kunst. Fotorettigheder og kreditering holdes i denne kommentar. -->
+    <!-- metadata checked: 2026-12-13 -->
+  </picture>
+  <picture id="schwarz-kms3421" subject="schwarz" museum="smk" invnr="KMS3421">
+    <i>Skuespilleren Frederik Schwarz</i>, olie på lærred, 48,5 × 37,5 cm, ovalt format.
+    <!-- Kilde: https://api.smk.dk/api/v1/art?object_number=KMS3421; katalog: https://open.smk.dk/artwork/image/KMS3421. Jens Juel er sikkert identificeret som eksisterende juel i Kalliopes korpus (1745–1802, Wikidata Q581361). Motivnavn, teknik, nettohøjde/bredde og inventarnummer fra SMK API. -->
+    <!-- SMK-angivelsen 1760–1802 er et kunstnerbaseret bredt interval; en præcis værkdato er ikke oplyst. Fotograferingsdato og fotograf er ikke oplyst. Officiel nativefil er monokrom; ingen farveversion fundet via API, image_native, IIIF-manifest eller Commons. Billedet er hentet uændret, ikke farvelagt. -->
+    <!-- Billedfil: https://api.smk.dk/api/v1/thumbnail/06f93a36-0b64-4251-a7d6-7f0fb506db84.jpg. SMK public_domain=true; https://creativecommons.org/publicdomain/mark/1.0/ . Reproduktion/metadata krediteres SMK–Statens Museum for Kunst. Fotorettigheder og kreditering holdes i denne kommentar. -->
+    <!-- metadata checked: 2026-12-13 -->
   </picture>
 </pictures>

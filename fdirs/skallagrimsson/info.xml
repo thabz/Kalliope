@@ -3,7 +3,9 @@
   <name>
     <firstname>Egil</firstname>
     <lastname>Skallagrímsson</lastname>
+    <alternative>Egill Skallagrímsson</alternative>
   </name>
+  <!-- Navneform efter https://www.wikidata.org/wiki/Q314454 -->
   <period>
     <born>
       <date>ca. 0900</date>
@@ -13,5 +15,15 @@
     </dead>
   </period>
   <literary-periods status="unclassified" checked-on="2026-12-04" reason="Den kontrollerede historiske kilde placerer forfatterskabet i den islandske skjaldedigtning; ingen tilknytning til katalogets konkrete periode-id'er er verificeret."/>
+  <identifiers>
+    <wikidata>Q314454</wikidata>
+    <wikipedia-da>Egill Skallagrímsson</wikipedia-da>
+    <wikipedia-en>Egill Skallagrímsson</wikipedia-en>
+    <wikipedia-fr>Egill Skallagrímsson</wikipedia-fr>
+    <wikipedia-de>Egill Skallagrímsson</wikipedia-de>
+    <viaf>69322064</viaf>
+    <gnd>102432201</gnd>
+    <runeberg-org>egilskal</runeberg-org>
+  </identifiers>
   <!-- Navn og omtrentlige livsår: Salmonsens Konversationsleksikon,2.udgave,VI,1917,s.765–766, https://runeberg.org/salmonsen/2/6/0807.html og0808.html. -->
 </person>

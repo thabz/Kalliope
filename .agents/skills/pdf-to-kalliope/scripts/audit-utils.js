@@ -75,12 +75,46 @@ const inheritedNotePageBreaks = note => {
     explicit.has(pageBreakKey(serializer.serializeToString(pageBreak))) === false);
 };
 
+// Match complete outer note blocks, including nested notes. A non-greedy
+// regular expression ends at an inner closing tag and leaks the outer tail.
+const replaceNoteBlocks = (text, replacement) => {
+  const tags = /<\/?(?:note|footnote)\b[^>]*>/gu;
+  let depth = 0;
+  let start = 0;
+  let cursor = 0;
+  let output = '';
+  for (const match of text.matchAll(tags)) {
+    const closing = match[0].startsWith('</');
+    const empty = match[0].endsWith('/>');
+    if (depth === 0) {
+      if (closing) continue;
+      if (empty) {
+        output += text.slice(cursor, match.index) + replacement(match[0]);
+        cursor = match.index + match[0].length;
+        continue;
+      }
+      start = match.index;
+      depth = 1;
+    } else if (closing) {
+      depth -= 1;
+      if (depth === 0) {
+        const end = match.index + match[0].length;
+        output += text.slice(cursor, start) + replacement(text.slice(start, end));
+        cursor = end;
+      }
+    } else if (!empty) {
+      depth += 1;
+    }
+  }
+  return output + text.slice(cursor);
+};
+
 const serializeWithoutNoteText = node => {
   const raw = serializeChildren(node);
   if (hasIndependentNoteStreams(node) === true) return stripNotes(raw);
   if (/<(?:note|footnote)\b/u.test(raw) === false) return raw;
   const explicit = explicitPageBreaks(node);
-  return raw.replace(/<(note|footnote)\b[^>]*>[\s\S]*?<\/\1>/gu,
+  return replaceNoteBlocks(raw,
     note => (note.match(/<pb\b[^>]*\/>/gu) ?? [])
       .filter(pageBreak => explicit.has(pageBreakKey(pageBreak)) === false)
       .join(''));
@@ -94,7 +128,7 @@ const serializeVerseLines = node => {
 };
 
 const stripNotes = text =>
-  text.replace(/<(note|footnote)\b[^>]*>[\s\S]*?<\/\1>/g, '');
+  replaceNoteBlocks(text, () => '');
 
 const normalizeLine = line =>
   stripNotes(line)
