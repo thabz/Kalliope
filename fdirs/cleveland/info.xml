@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="cleveland" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>John</firstname>
+    <lastname>Cleveland</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1613-06-16</date>
+    </born>
+    <dead>
+      <date>1658-04-29</date>
+    </dead>
+  </period>
+  <literary-periods>gb-restauration-og-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q740706</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind V, billedside 81 og register: landskab, byer og Grover Cleveland.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har Cleveland mellem Clevedon og Clevelandit, ingen John Cleveland.</checked-source>
+    <checked-source id="salmonsen4">Billedside 305 har byen og Grover Cleveland.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>

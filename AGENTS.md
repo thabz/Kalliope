@@ -22,6 +22,9 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
 
 ## Repository-skills
 
+- Brug `$create-kalliope-work-issue` ved oprettelse og kildekontrol af
+  GitHub-issues om tilføjelse af værker, antologier og tidsskrifter.
+
 - Brug `$add-kalliope-person` ved personoprettelse og målrettet berigelse.
 - Brug `$add-person-portrait` ved portrætsøgning, portrætmetadata og square-beskæring.
 - Brug `$add-kalliope-picture` ved tilføjelse af kunstbilleder, illustrationer og
@@ -29,6 +32,11 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   bruger den til den fælles billedregistrering; titelbladsbehandling og dagsikoner
   følger fortsat deres særlige arbejdsgange.
 
+- Brug `$kalliope-drama` ved indsættelse og korrektur af skuespil, versdramaer
+  og dramatiske samtaler, også i tidsskrifter.
+- Brug `$add-kalliope-newspaper-year` ved gennemgang og import af avisårgange
+  og daterede rækker af avis- eller ugebladsnumre. Saml som standard numrene
+  i én XML-fil pr. årgang med daterede nummersektioner, også for Fædrelandet.
 - Brug `$add-kalliope-work`, når et nyt værk skal indsættes og afleveres som
   en pull request.
 - Brug også `$pdf-to-kalliope`, når kilden er en komplet scannet PDF, der skal

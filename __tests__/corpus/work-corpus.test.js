@@ -14,6 +14,7 @@ import {
   collectPageBreakIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectSourcePolicyIssues,
   collectSourceStructureIssues,
@@ -88,6 +89,7 @@ describe('tracked work corpus', () => {
   let textStructureIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
+  let shortTitleBlockIssues;
   let subtitleLinkIssues;
   let errataIssues;
   let unindexedAnthologyTexts;
@@ -127,6 +129,7 @@ describe('tracked work corpus', () => {
     textStructureIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
+    shortTitleBlockIssues = [];
     subtitleLinkIssues = [];
     errataIssues = [];
     unindexedAnthologyTexts = [];
@@ -252,6 +255,9 @@ describe('tracked work corpus', () => {
       }
       singleLineSubtitleIssues.push(
         ...collectSingleLineSubtitleIssues(filename, workDocument),
+      );
+      shortTitleBlockIssues.push(
+        ...collectShortTitleBlockIssues(filename, workDocument),
       );
       subtitleLinkIssues.push(...collectSubtitleLinkIssues(filename, workDocument));
       sourceAuthorIssues.push(...collectSourceAuthorIssues(filename, workDocument));
@@ -486,6 +492,10 @@ describe('tracked work corpus', () => {
 
   it('does not retain text title metadata identical to the title', () => {
     expect(redundantTextTitleMetadataIssues).toEqual([]);
+  });
+
+  it('requires at least three lines across all parts of a title block', () => {
+    expect(shortTitleBlockIssues).toEqual([]);
   });
 
   it('does not wrap a single subtitle line in a line element', () => {

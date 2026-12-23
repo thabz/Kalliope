@@ -43,9 +43,6 @@
   </subtitle>
   <toctitle>Ved Flodtid, 1</toctitle>
   <dates><published>1877-10-07</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonen fortsættes i <a poem="buddel2026120402">nr. 2</a>.</note>
-  </notes>
   <source pages="1-4" facsimile-pages="7-10"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -147,7 +144,7 @@ som véd: der er kort kun tilbage!
   <dates><published>1877-10-14</published></dates>
 </head>
 <content>
-<text id="buddel2026120402" author="buddel" lang="da">
+<text id="buddel2026120402" author="buddel" lang="da" series-prev="buddel2026120401">
 <head>
   <title>Ved Flodtid</title>
   <subtitle>
@@ -156,9 +153,6 @@ som véd: der er kort kun tilbage!
   </subtitle>
   <toctitle>Ved Flodtid, 2</toctitle>
   <dates><published>1877-10-14</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="buddel2026120401">nr. 1</a>. Næste afsnit: <a poem="buddel2026120403">nr. 3</a>.</note>
-  </notes>
   <source pages="14-17" facsimile-pages="20-23"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -329,7 +323,7 @@ til dine stræbende Tinder!
 </body>
 </text>
 
-<text id="buddel2026120403" author="buddel" lang="da">
+<text id="buddel2026120403" author="buddel" lang="da" series-prev="buddel2026120402">
 <head>
   <title>Ved Flodtid</title>
   <subtitle>
@@ -338,9 +332,6 @@ til dine stræbende Tinder!
   </subtitle>
   <toctitle>Ved Flodtid, 3</toctitle>
   <dates><published>1877-10-21</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="buddel2026120402">nr. 2</a>. Næste afsnit: <a poem="buddel2026120404">nr. 4</a>.</note>
-  </notes>
   <source pages="22-24" facsimile-pages="28-30"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -431,7 +422,7 @@ o! vil De? sig kun et eneste . . . .“
   <dates><published>1877-10-28</published></dates>
 </head>
 <content>
-<text id="buddel2026120404" author="buddel" lang="da">
+<text id="buddel2026120404" author="buddel" lang="da" series-prev="buddel2026120403">
 <head>
   <title>Ved Flodtid</title>
   <subtitle>
@@ -440,9 +431,6 @@ o! vil De? sig kun et eneste . . . .“
   </subtitle>
   <toctitle>Ved Flodtid, 4</toctitle>
   <dates><published>1877-10-28</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="buddel2026120403">nr. 3</a>. Næste afsnit: <a poem="buddel2026120405">nr. 5</a>.</note>
-  </notes>
   <source pages="34-36" facsimile-pages="40-42"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -493,7 +481,7 @@ Og deres Stemmer fandt Gjenklang inde paa Strandbredden. Dér gik Aaen over sine
   <dates><published>1877-11-04</published></dates>
 </head>
 <content>
-<text id="buddel2026120405" author="buddel" lang="da">
+<text id="buddel2026120405" author="buddel" lang="da" series-prev="buddel2026120404">
 <head>
   <title>Ved Flodtid</title>
   <subtitle>
@@ -502,9 +490,6 @@ Og deres Stemmer fandt Gjenklang inde paa Strandbredden. Dér gik Aaen over sine
   </subtitle>
   <toctitle>Ved Flodtid, 5</toctitle>
   <dates><published>1877-11-04</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="buddel2026120404">nr. 4</a>.</note>
-  </notes>
   <source pages="43-46" facsimile-pages="49-52"/>
   <places>
     <place ref="copenhagen" relation="mentioned"/>
@@ -1102,7 +1087,6 @@ Herpaa jeg lever, og — paa <w>det</w> jeg tror.
   <dates><published>1877-11-25</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="christensen2026120503">nr. 9</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
@@ -1147,7 +1131,7 @@ En yngre tysk Forfatter — <w>Karl Emil Franzos</w> — samlede forrige Aar en 
   <dates><published>1877-12-02</published></dates>
 </head>
 <content>
-<text id="christensen2026120503" author="christensen" aliases="anonym1800dk20261204515" lang="da">
+<text id="christensen2026120503" author="christensen" aliases="anonym1800dk20261204515" lang="da" series-prev="christensen2026120502">
 <head>
   <title>Opstanden i Wolowce</title>
   <subtitle>
@@ -1158,7 +1142,6 @@ En yngre tysk Forfatter — <w>Karl Emil Franzos</w> — samlede forrige Aar en 
   <dates><published>1877-12-02</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="christensen2026120502">nr. 8</a>. Næste afsnit: <a poem="christensen2026120504">nr. 10</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
@@ -1248,7 +1231,7 @@ men blinde var kun vi.
   <dates><published>1877-12-09</published></dates>
 </head>
 <content>
-<text id="christensen2026120504" author="christensen" aliases="anonym1800dk20261204529" lang="da">
+<text id="christensen2026120504" author="christensen" aliases="anonym1800dk20261204529" lang="da" series-prev="christensen2026120503">
 <head>
   <title>Opstanden i Wolowce</title>
   <subtitle>
@@ -1259,7 +1242,6 @@ men blinde var kun vi.
   <dates><published>1877-12-09</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="christensen2026120503">nr. 9</a>. Næste afsnit: <a poem="christensen2026120505">nr. 11</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
@@ -1433,7 +1415,7 @@ i Dødens evigkolde Marmorsale.
   <dates><published>1877-12-16</published></dates>
 </head>
 <content>
-<text id="christensen2026120505" author="christensen" aliases="anonym1800dk20261204528" lang="da">
+<text id="christensen2026120505" author="christensen" aliases="anonym1800dk20261204528" lang="da" series-prev="christensen2026120504">
 <head>
   <title>Opstanden i Wolowce</title>
   <subtitle>
@@ -1444,7 +1426,6 @@ i Dødens evigkolde Marmorsale.
   <dates><published>1877-12-16</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Der Aufstand von Wolowce</span></i> in: <i>Aus Halb-Asien</i>, 1876.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="christensen2026120504">nr. 10</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0063/sknr63697.htm -->
@@ -1985,7 +1966,6 @@ der var dog saa meget endnu at se!
   <dates><published>1877-12-30</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Elise Polko: <i><span lang="de">Ein’ feste Burg ist unser Gott</span></i> in: <i>Musikalische Märchen, Phantasien und Skizzen, bind 1</i>, 1852.</note>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk20261204525">nr. 14</a>.</note>
 
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2396.htm -->
@@ -2052,7 +2032,7 @@ Efterstaaende lille Tidsbillede kunde maaske passende indledes af nogle historis
   <dates><published>1878-01-06</published></dates>
 </head>
 <content>
-<text id="anonym1800dk20261204525" author="anonym1800dk" lang="da">
+<text id="anonym1800dk20261204525" author="anonym1800dk" lang="da" series-prev="anonym1800dk20261204527">
 <head>
   <title>Fra Musikkens Verden</title>
   <subtitle>Af <b>Elise Polko.</b> Bearbejdet efter Originalens ellevte Oplag ved <b>O. T.</b> (Sluttet.)</subtitle>
@@ -2060,7 +2040,6 @@ Efterstaaende lille Tidsbillede kunde maaske passende indledes af nogle historis
   <dates><published>1878-01-06</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Elise Polko: <i><span lang="de">Ein’ feste Burg ist unser Gott</span></i> in: <i>Musikalische Märchen, Phantasien und Skizzen, bind 1</i>, 1852.</note>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk20261204527">nr. 13</a>.</note>
 
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2396.htm -->
@@ -2426,7 +2405,6 @@ Aandens Susen.
   <dates><published>1878-01-27</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Schiller in Barnow</span></i> in: <i>Die Juden von Barnow</i>, 1877.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="christensen2026120507">nr. 18</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
@@ -2543,7 +2521,7 @@ for Fader min at staa!“
   <dates><published>1878-02-03</published></dates>
 </head>
 <content>
-<text id="christensen2026120507" author="christensen" aliases="anonym1800dk20261204520" lang="da">
+<text id="christensen2026120507" author="christensen" aliases="anonym1800dk20261204520" lang="da" series-prev="christensen2026120506">
 <head>
   <title>Schiller i Barnow</title>
   <subtitle>Efter K. E. <w>Franzos</w> ved <b>F. Christensen.</b> (Fortsat.)</subtitle>
@@ -2551,7 +2529,6 @@ for Fader min at staa!“
   <dates><published>1878-02-03</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Schiller in Barnow</span></i> in: <i>Die Juden von Barnow</i>, 1877.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Forrige afsnit: <a poem="christensen2026120506">nr. 17</a>. Næste afsnit: <a poem="christensen2026120508">nr. 19</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
@@ -2597,7 +2574,7 @@ In <w>einem</w> Strom des Lichts zurück!
   <dates><published>1878-02-10</published></dates>
 </head>
 <content>
-<text id="christensen2026120508" author="christensen" aliases="anonym1800dk20261204519" lang="da">
+<text id="christensen2026120508" author="christensen" aliases="anonym1800dk20261204519" lang="da" series-prev="christensen2026120507">
 <head>
   <title>Schiller i Barnow</title>
   <subtitle>Efter K. E. <w>Franzos</w> ved <b>F. Christensen.</b> (Sluttet.)</subtitle>
@@ -2605,7 +2582,6 @@ In <w>einem</w> Strom des Lichts zurück!
   <dates><published>1878-02-10</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i><span lang="de">Schiller in Barnow</span></i> in: <i>Die Juden von Barnow</i>, 1877.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="christensen2026120507">nr. 18</a>.</note>
     <!-- Trykt oversætterangivelse: Oversættelsen er signeret „F. Christensen.“. -->
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850tit/0064/sknr64958.htm -->
@@ -3511,9 +3487,6 @@ og uden dem man kan sin Bane bryde.
   </subtitle>
   <toctitle>Kunstnere, 1</toctitle>
   <dates><published>1878-03-10</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026120452">nr. 24</a>.</note>
-  </notes>
   <source pages="213-216" facsimile-pages="223-226"/>
   <places>
     <place ref="italy" relation="mentioned"/>
@@ -3699,7 +3672,7 @@ og lige liflig er dens Aftenrøde.
   <dates><published>1878-03-17</published></dates>
 </head>
 <content>
-<text id="drachmann2026120452" author="drachmann" lang="da">
+<text id="drachmann2026120452" author="drachmann" lang="da" series-prev="drachmann2026120451">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -3708,9 +3681,6 @@ og lige liflig er dens Aftenrøde.
   </subtitle>
   <toctitle>Kunstnere, 2</toctitle>
   <dates><published>1878-03-17</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120451">nr. 23</a>. Næste afsnit: <a poem="drachmann2026120453">nr. 25</a>.</note>
-  </notes>
   <source pages="225-228" facsimile-pages="235-238"/>
   <places>
     <place ref="oresund" relation="setting" primary="true"/>
@@ -3938,7 +3908,7 @@ saasnart de blot faa Lov til at skrige.
   <dates><published>1878-03-24</published></dates>
 </head>
 <content>
-<text id="drachmann2026120453" author="drachmann" lang="da">
+<text id="drachmann2026120453" author="drachmann" lang="da" series-prev="drachmann2026120452">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -3947,9 +3917,6 @@ saasnart de blot faa Lov til at skrige.
   </subtitle>
   <toctitle>Kunstnere, 3</toctitle>
   <dates><published>1878-03-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120452">nr. 24</a>. Næste afsnit: <a poem="drachmann2026120454">nr. 26</a>.</note>
-  </notes>
   <source pages="235-237" facsimile-pages="245-247"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4196,7 +4163,7 @@ han <w>hugger sig næppe igjennem</w> mod Fjenden.
   <dates><published>1878-03-31</published></dates>
 </head>
 <content>
-<text ignore-tests="space-before-comma-with-markup" id="drachmann2026120454" author="drachmann" lang="da">
+<text ignore-tests="space-before-comma-with-markup" id="drachmann2026120454" author="drachmann" lang="da" series-prev="drachmann2026120453">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -4205,9 +4172,6 @@ han <w>hugger sig næppe igjennem</w> mod Fjenden.
   </subtitle>
   <toctitle>Kunstnere, 4</toctitle>
   <dates><published>1878-03-31</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120453">nr. 25</a>. Næste afsnit: <a poem="drachmann2026120455">nr. 27</a>.</note>
-  </notes>
   <source pages="241-243" facsimile-pages="251-253"/>
   <places>
     <place ref="venice" relation="mentioned"/>
@@ -4441,7 +4405,7 @@ Den 25 Marts 1878.
   <dates><published>1878-04-07</published></dates>
 </head>
 <content>
-<text id="drachmann2026120455" author="drachmann" lang="da">
+<text id="drachmann2026120455" author="drachmann" lang="da" series-prev="drachmann2026120454">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -4450,9 +4414,6 @@ Den 25 Marts 1878.
   </subtitle>
   <toctitle>Kunstnere, 5</toctitle>
   <dates><published>1878-04-07</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120454">nr. 26</a>. Næste afsnit: <a poem="drachmann2026120456">nr. 28</a>.</note>
-  </notes>
   <source pages="249-251" facsimile-pages="263-265"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4965,7 +4926,7 @@ hvor Fossen bryder sig vilde Baner.
 </body>
 </text>
 
-<text id="drachmann2026120456" author="drachmann" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="drachmann2026120456" author="drachmann" lang="da" ignore-tests="repeated-adjacent-word" series-prev="drachmann2026120455">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -4974,9 +4935,6 @@ hvor Fossen bryder sig vilde Baner.
   </subtitle>
   <toctitle>Kunstnere, 6</toctitle>
   <dates><published>1878-04-14</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120455">nr. 27</a>. Næste afsnit: <a poem="drachmann2026120457">nr. 30</a>.</note>
-  </notes>
   <source pages="263-266" facsimile-pages="277-280"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5501,7 +5459,7 @@ Jeg har Lodskud; Grunden er pejlet!
   <dates><published>1878-04-28</published></dates>
 </head>
 <content>
-<text id="drachmann2026120457" author="drachmann" lang="da">
+<text id="drachmann2026120457" author="drachmann" lang="da" series-prev="drachmann2026120456">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -5510,9 +5468,6 @@ Jeg har Lodskud; Grunden er pejlet!
   </subtitle>
   <toctitle>Kunstnere, 7</toctitle>
   <dates><published>1878-04-28</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120456">nr. 28</a>. Næste afsnit: <a poem="drachmann2026120458">nr. 31</a>.</note>
-  </notes>
   <source pages="279-282" facsimile-pages="293-296"/>
   <places>
     <place ref="atlantic-ocean" relation="mentioned"/>
@@ -5681,7 +5636,7 @@ Skandale! Ligefrem Skandale! — Ikke en Gang i en fast Livsstilling, og den fjo
   <dates><published>1878-05-05</published></dates>
 </head>
 <content>
-<text id="drachmann2026120458" author="drachmann" lang="da">
+<text id="drachmann2026120458" author="drachmann" lang="da" series-prev="drachmann2026120457">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -5690,9 +5645,6 @@ Skandale! Ligefrem Skandale! — Ikke en Gang i en fast Livsstilling, og den fjo
   </subtitle>
   <toctitle>Kunstnere, 8</toctitle>
   <dates><published>1878-05-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120457">nr. 30</a>. Næste afsnit: <a poem="drachmann2026120459">nr. 33</a>.</note>
-  </notes>
   <source pages="293-294" facsimile-pages="307-308"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6064,7 +6016,7 @@ og min Sjæl af denne Skygge, som paa Gulvet hist man sér,
 </body>
 </text>
 
-<text id="drachmann2026120459" author="drachmann" lang="da">
+<text id="drachmann2026120459" author="drachmann" lang="da" series-prev="drachmann2026120458">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -6073,9 +6025,6 @@ og min Sjæl af denne Skygge, som paa Gulvet hist man sér,
   </subtitle>
   <toctitle>Kunstnere, 9</toctitle>
   <dates><published>1878-05-19</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120458">nr. 31</a>. Næste afsnit: <a poem="drachmann2026120460">nr. 34</a>.</note>
-  </notes>
   <source pages="313-314" facsimile-pages="327-328"/>
   <places>
     <place ref="europe" relation="mentioned"/>
@@ -6305,7 +6254,7 @@ Det tog s’gu til sidst en mærkværdig Ende!“
 </body>
 </text>
 
-<text id="drachmann2026120460" author="drachmann" lang="da">
+<text id="drachmann2026120460" author="drachmann" lang="da" series-prev="drachmann2026120459">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -6314,9 +6263,6 @@ Det tog s’gu til sidst en mærkværdig Ende!“
   </subtitle>
   <toctitle>Kunstnere, 10</toctitle>
   <dates><published>1878-05-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120459">nr. 33</a>. Næste afsnit: <a poem="drachmann2026120461">nr. 35</a>.</note>
-  </notes>
   <source pages="325-326" facsimile-pages="339-340"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6424,7 +6370,7 @@ ret ofte maa mødes i Sommerhumør.
 </body>
 </text>
 
-<text id="drachmann2026120461" author="drachmann" lang="da">
+<text id="drachmann2026120461" author="drachmann" lang="da" series-prev="drachmann2026120460">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -6433,9 +6379,6 @@ ret ofte maa mødes i Sommerhumør.
   </subtitle>
   <toctitle>Kunstnere, 11</toctitle>
   <dates><published>1878-06-02</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Forrige afsnit: <a poem="drachmann2026120460">nr. 34</a>. Næste afsnit: <a poem="drachmann2026120462">nr. 36</a>.</note>
-  </notes>
   <source pages="333-334" facsimile-pages="347-348"/>
   <places>
     <place ref="borsen-copenhagen" relation="setting" primary="true"/>
@@ -6508,7 +6451,7 @@ ret ofte maa mødes i Sommerhumør.
   <dates><published>1878-06-09</published></dates>
 </head>
 <content>
-<text id="drachmann2026120462" author="drachmann" lang="da">
+<text id="drachmann2026120462" author="drachmann" lang="da" series-prev="drachmann2026120461">
 <head>
   <title>Kunstnere</title>
   <subtitle>
@@ -6517,9 +6460,6 @@ ret ofte maa mødes i Sommerhumør.
   </subtitle>
   <toctitle>Kunstnere, 12</toctitle>
   <dates><published>1878-06-09</published></dates>
-  <notes>
-    <note editorial="true">Der er 12 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026120461">nr. 35</a>.</note>
-  </notes>
   <source pages="341-342" facsimile-pages="355-356"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6823,9 +6763,6 @@ naar Haabet er vakt og Maven er tom,
   <subtitle>Hollandsk Karaktertræk, fortalt af <b>Anton Nielsen.</b></subtitle>
   <toctitle>Jordskjælv, 1</toctitle>
   <dates><published>1878-06-23</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="nielsenanton2026120402">nr. 39</a>.</note>
-  </notes>
   <source pages="360-361" facsimile-pages="374-375"/>
   <places>
     <place ref="amsterdam" relation="setting" primary="true"/>
@@ -7042,15 +6979,12 @@ hvem det er, de jorde.
 </content>
 </section>
 
-<text id="nielsenanton2026120402" author="nielsenanton" lang="da">
+<text id="nielsenanton2026120402" author="nielsenanton" lang="da" series-prev="nielsenanton2026120401">
 <head>
   <title>Jordskjælv</title>
   <subtitle>Hollandsk Karaktertræk, fortalt af <b>Anton Nielsen.</b></subtitle>
   <toctitle>Jordskjælv, 2</toctitle>
   <dates><published>1878-06-30</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="nielsenanton2026120401">nr. 38</a>.</note>
-  </notes>
   <source pages="364-368" facsimile-pages="378-382"/>
   <places>
     <place ref="amsterdam" relation="setting" primary="true"/>
@@ -7245,9 +7179,6 @@ den slugte et pludseligt Jordskjælv op.
   <subtitle>Af <b>Kristofer Janson.</b></subtitle>
   <toctitle>Den Tossede, 1</toctitle>
   <dates><published>1878-07-07</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="janson2026120402">nr. 41</a>.</note>
-  </notes>
   <source pages="374-375" facsimile-pages="392-393"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -7363,15 +7294,12 @@ at krone og at ophøje,
   <dates><published>1878-07-14</published></dates>
 </head>
 <content>
-<text id="janson2026120402" author="janson" lang="da">
+<text id="janson2026120402" author="janson" lang="da" series-prev="janson2026120401">
 <head>
   <title>Den Tossede</title>
   <subtitle>Af <b>Kristofer Janson.</b> (Sluttet.)</subtitle>
   <toctitle>Den Tossede, 2</toctitle>
   <dates><published>1878-07-14</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="janson2026120401">nr. 40</a>.</note>
-  </notes>
   <source pages="389-390" facsimile-pages="407-408"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -7786,7 +7714,6 @@ paa Agren Leerne klinge.
   <toctitle>Aquis submersus, 1</toctitle>
   <dates><published>1878-08-04</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Føljetonen fortsættes i <a poem="petersencfv20261204511">nr. 45</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="417-418" facsimile-pages="435-436"/>
@@ -7826,14 +7753,13 @@ I vor „Slotshave“, som hørte til det tidligere hertugelige Slot, men i Mand
   <dates><published>1878-08-11</published></dates>
 </head>
 <content>
-<text id="petersencfv20261204511" aliases="anonym1800dk20261204511" author="petersencfv" lang="da">
+<text id="petersencfv20261204511" aliases="anonym1800dk20261204511" author="petersencfv" lang="da" series-prev="petersencfv20261204514">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b> (Fortsat.)</subtitle>
   <toctitle>Aquis submersus, 2</toctitle>
   <dates><published>1878-08-11</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204514">nr. 44</a>. Næste afsnit: <a poem="petersencfv20261204508">nr. 46</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="421-424" facsimile-pages="439-442"/>
@@ -8003,14 +7929,13 @@ begræd nu som et Barn den døde Svale.
   <dates><published>1878-08-18</published></dates>
 </head>
 <content>
-<text id="petersencfv20261204508" aliases="anonym1800dk20261204508" author="petersencfv" lang="da">
+<text id="petersencfv20261204508" aliases="anonym1800dk20261204508" author="petersencfv" lang="da" series-prev="petersencfv20261204511">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 3</toctitle>
   <dates><published>1878-08-18</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204511">nr. 45</a>. Næste afsnit: <a poem="petersencfv20261204509">nr. 47</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="433-437" facsimile-pages="451-455"/>
@@ -8130,14 +8055,13 @@ og hvisker sagte: „Pluk den!“ —
   <dates><published>1878-08-25</published></dates>
 </head>
 <content>
-<text id="petersencfv20261204509" aliases="anonym1800dk20261204509" author="petersencfv" lang="da">
+<text id="petersencfv20261204509" aliases="anonym1800dk20261204509" author="petersencfv" lang="da" series-prev="petersencfv20261204508">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 4</toctitle>
   <dates><published>1878-08-25</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204508">nr. 46</a>. Næste afsnit: <a poem="petersencfv20261204599">nr. 48</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="441-445" facsimile-pages="459-463"/>
@@ -8330,14 +8254,13 @@ Jeg havde kun et Par Dage holdt Sommerferie i Præstegaarden, og det var mig sel
 </body>
 </text>
 
-<text ignore-tests="smaa" id="petersencfv20261204599" aliases="anonym1800dk20261204599" author="petersencfv" lang="da">
+<text ignore-tests="smaa" id="petersencfv20261204599" aliases="anonym1800dk20261204599" author="petersencfv" lang="da" series-prev="petersencfv20261204509">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 5</toctitle>
   <dates><published>1878-09-01</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204509">nr. 47</a>. Næste afsnit: <a poem="petersencfv20261204531">nr. 49</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="452-453" facsimile-pages="470-471"/>
@@ -8483,14 +8406,13 @@ Det fløj mig denne Sinde gjennem Tankerne, og jeg maatte bittert le; thi nu var
 </body>
 </text>
 
-<text id="petersencfv20261204531" aliases="anonym1800dk20261204531" author="petersencfv" lang="da">
+<text id="petersencfv20261204531" aliases="anonym1800dk20261204531" author="petersencfv" lang="da" series-prev="petersencfv20261204599">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 6</toctitle>
   <dates><published>1878-09-08</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204599">nr. 48</a>. Næste afsnit: <a poem="petersencfv20261204513">nr. 50</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="463-465" facsimile-pages="481-483"/>
@@ -8571,14 +8493,13 @@ Men der var endnu længe til Middagsringningen. Altsaa bad jeg Hans Ottsen, at h
   <dates><published>1878-09-15</published></dates>
 </head>
 <content>
-<text id="petersencfv20261204513" aliases="anonym1800dk20261204513" author="petersencfv" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="petersencfv20261204513" aliases="anonym1800dk20261204513" author="petersencfv" lang="da" ignore-tests="repeated-adjacent-word" series-prev="petersencfv20261204531">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 7</toctitle>
   <dates><published>1878-09-15</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Forrige afsnit: <a poem="petersencfv20261204531">nr. 49</a>. Næste afsnit: <a poem="petersencfv20261204506">nr. 52</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="475-476" facsimile-pages="493-494"/>
@@ -8695,14 +8616,13 @@ men De skal faa at vide, hvad jeg véd fra Jomfru Svendsen.
 </body>
 </text>
 
-<text id="petersencfv20261204506" aliases="anonym1800dk20261204506" author="petersencfv" lang="da" ignore-tests="repeated-adjacent-word">
+<text id="petersencfv20261204506" aliases="anonym1800dk20261204506" author="petersencfv" lang="da" ignore-tests="repeated-adjacent-word" series-prev="petersencfv20261204513">
 <head>
   <title>Aquis submersus</title>
   <subtitle>Novelle af <b>Theodor Storm.</b> Oversat af <b>Viggo Petersen.</b></subtitle>
   <toctitle>Aquis submersus, 8</toctitle>
   <dates><published>1878-09-29</published></dates>
   <notes>
-    <note editorial="true">Der er 8 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="petersencfv20261204513">nr. 50</a>.</note>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storms <i>Aquis submersus</i> (1876).</note>
   </notes>
   <source pages="492-494" facsimile-pages="510-512"/>

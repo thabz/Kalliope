@@ -11,11 +11,19 @@ tools/select-ocr-model prepare "$pdf" "$scratch"
 
 ## Stikprøve og reference
 
-`prepare` gengiver siderne ved 300 DPI og bruger en indledende Tesseract-læsning
-til at tælle tegn. Sider uden genkendte tegn udelades fra stikprøven. De første
-fem sider springes over, hvis der er nok tekstsider efter dem. Programmet
-vælger den mest teksttætte side i hvert af fem intervaller. Ved færre end fem
-tekstsider bruges alle. Kontrollér visuelt, at de viste sider dækker trykket.
+`prepare` finder sidetallet med `pdfinfo` og deler siderne fra side 6 i
+`sample_size` omtrent lige store intervaller (normalt fem). I hvert interval
+trækkes op til fem sider uden tilbagelægning. PDF'ens SHA-256 styrer rækkefølgen,
+og `bundle.json` gemmer hvert udtræk i `draws`. Kun de udtrukne sider gengives
+ved 300 DPI, orienteringskontrolleres og læses med Tesseract.
+
+Siden med flest genkendte tegn vælges, hvis den har mindst 50 tegn.
+Grænsen frasorterer bl.a. sider med kun sidetal eller en kort overskrift.
+Ellers trækkes op til fem nye sider i samme interval, indtil det er tømt.
+Manglende pladser fyldes først med de bedste ubrugte tekstsider fra de
+andre intervaller, derefter med nye udtræk derfra og til sidst fra side 1–5.
+Findes der færre brugbare sider end ønsket, bruges alle. Kontrollér visuelt,
+at de viste sider dækker trykket.
 
 Transskriber hver vist side i sin helhed fra billedet, og kontrollér den igen
 mod facsimilet. Gem f.eks. teksten til `images/original/page-0012.png` som

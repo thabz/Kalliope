@@ -167,7 +167,6 @@ Madam Späckbom ejede et Hus, som kaldtes Noahs Ark. Nede i de lune, hyggelige V
   <dates><published>1881-10-02</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af René Maizeroy. Oversættelsen er signeret „N. J. B.“.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121102">nr. 210</a>.</note>
   </notes>
   <source pages="9-10" facsimile-pages="17-18"/>
   <places>
@@ -243,9 +242,6 @@ Madam Späckbom ejede et Hus, som kaldtes Noahs Ark. Nede i de lune, hyggelige V
   <subtitle>Et literaturhistorisk Bidrag. Af Henrik Jæger.</subtitle>
   <toctitle>Asbjørnsen og „Huldreæventyret“, 1</toctitle>
   <dates><published>1881-10-09</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Næste afsnit: <a poem="jaeger20261218355">nr. 211</a>.</note>
-  </notes>
   <source pages="13-17" facsimile-pages="21-25"/>
   <keywords>asbjoernsen,moe,welhaven,wergeland,winther,ingemann,oehlenschlaeger,grundtvig,steffens,munch,shelley,byron,goethe,hugo,heine,collett,collettjc</keywords>
   <quality>kilde,side</quality>
@@ -346,7 +342,7 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
 </body>
 </text>
 
-<text id="anonym1800dk2026121102" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121102" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121101">
 <head>
   <title>Kvit eller Dobbelt</title>
   <subtitle>Af René Maizeroy. Ved N. J. B.</subtitle>
@@ -354,7 +350,6 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
   <dates><published>1881-10-09</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af René Maizeroy. Oversættelsen er signeret „N. J. B.“.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsætter fra <a poem="anonym1800dk2026121101">nr. 209</a> og fortsættes i <a poem="anonym1800dk2026121103">nr. 211</a>.</note>
   </notes>
   <source pages="17-21" facsimile-pages="25-29"/>
   <places>
@@ -494,15 +489,12 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
 </body>
 </text>
 
-<text id="jaeger20261218355" author="jaeger" lang="no">
+<text id="jaeger20261218355" author="jaeger" lang="no" series-prev="jaeger20261218205">
 <head>
   <title>Asbjørnsen og „Huldreæventyret“</title>
   <subtitle>Et literaturhistorisk Bidrag. Af Henrik Jæger. (Fortsat.)</subtitle>
   <toctitle>Asbjørnsen og „Huldreæventyret“, 2</toctitle>
   <dates><published>1881-10-16</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="jaeger20261218205">nr. 210</a>. Næste afsnit: <a poem="jaeger20261218515">nr. 212</a>.</note>
-  </notes>
   <source pages="28-32" facsimile-pages="36-40"/>
   <keywords>asbjoernsen,moe,welhaven,munch</keywords>
   <quality>kilde,side</quality>
@@ -529,7 +521,7 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
 </body>
 </text>
 
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121103" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121103" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121102">
 <head>
   <!-- Trykt »et et«, kontrolleret mod facsimilet. -->
   <title>Kvit eller Dobbelt</title>
@@ -538,7 +530,6 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
   <dates><published>1881-10-16</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af René Maizeroy. Oversættelsen er signeret „N. J. B.“.</note>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen begynder i <a poem="anonym1800dk2026121101">nr. 209</a> og fortsætter fra <a poem="anonym1800dk2026121102">nr. 210</a>.</note>
   </notes>
   <source pages="32-35" facsimile-pages="40-43"/>
   <places>
@@ -675,9 +666,6 @@ Et lux perpetua luceat eis.</span></blockquote>
   <subtitle>Af William Black.</subtitle>
   <toctitle>Manden, der lignede Shakspeare, 1</toctitle>
   <dates><published>1881-10-23</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134057">nr. 213</a>.</note>
-  </notes>
   <source pages="40-44" facsimile-pages="48-52"/>
   <keywords>shakespeare</keywords>
   <places>
@@ -789,15 +777,12 @@ klare Klokke, viede, velsignede!
 </body>
 </text>
 
-<text id="jaeger20261218515" author="jaeger" lang="no">
+<text id="jaeger20261218515" author="jaeger" lang="no" series-prev="jaeger20261218355">
 <head>
   <title>Asbjørnsen og „Huldreæventyret“</title>
   <subtitle>Et literaturhistorisk Bidrag. Af Henrik Jæger. (Fortsat.)</subtitle>
   <toctitle>Asbjørnsen og „Huldreæventyret“, 3</toctitle>
   <dates><published>1881-10-23</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="jaeger20261218355">nr. 211</a>. Næste afsnit: <a poem="jaeger20261218585">nr. 213</a>.</note>
-  </notes>
   <source pages="44-47" facsimile-pages="52-55"/>
   <keywords>asbjoernsen,moe,tieck,brandescec,andersen,collett,collettjc,scott</keywords>
   <quality>kilde,side</quality>
@@ -838,15 +823,12 @@ klare Klokke, viede, velsignede!
   <dates><published>1881-10-30</published></dates>
 </head>
 <content>
-<text id="jaeger20261218585" author="jaeger" lang="no">
+<text id="jaeger20261218585" author="jaeger" lang="no" series-prev="jaeger20261218515">
 <head>
   <title>Asbjørnsen og „Huldreæventyret“</title>
   <subtitle>Et literaturhistorisk Bidrag. Af Henrik Jæger. (Sluttet.)</subtitle>
   <toctitle>Asbjørnsen og „Huldreæventyret“, 4</toctitle>
   <dates><published>1881-10-30</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="jaeger20261218515">nr. 212</a>.</note>
-  </notes>
   <source pages="51-53" facsimile-pages="59-61"/>
   <keywords>asbjoernsen,moe,welhaven,wergeland,bjoernson,ibsen,zola,collett,collettjc</keywords>
   <quality>kilde,side</quality>
@@ -879,16 +861,13 @@ klare Klokke, viede, velsignede!
 </body>
 </text>
 
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134057" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134057" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134056">
 <head>
   <!-- Trykt »at at«, kontrolleret mod facsimilet. -->
   <title>Manden, der lignede Shakspeare</title>
   <subtitle>Af William Black.</subtitle>
   <toctitle>Manden, der lignede Shakspeare, 2</toctitle>
   <dates><published>1881-10-30</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134056">nr. 212</a>. Næste afsnit: <a poem="anonym1800dk202612134058">nr. 214</a>.</note>
-  </notes>
   <source pages="56-57" facsimile-pages="64-65"/>
   <keywords>shakespeare</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1196,15 +1175,12 @@ som sænked mørk sit Blik mod dette Par.
 </body>
 </text>
 
-<text id="anonym1800dk202612134058" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134058" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134057">
 <head>
   <title>Manden, der lignede Shakspeare</title>
   <subtitle>Af William Black.</subtitle>
   <toctitle>Manden, der lignede Shakspeare, 3</toctitle>
   <dates><published>1881-11-06</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134057">nr. 213</a>.</note>
-  </notes>
   <source pages="68-71" facsimile-pages="76-79"/>
   <keywords>shakespeare</keywords>
   <places>
@@ -1604,9 +1580,6 @@ til de hædrende Epauletter!
   <subtitle>Fortælling af Rudin.</subtitle>
   <toctitle>Lille Viggo, 1</toctitle>
   <dates><published>1881-11-27</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121143">nr. 218</a>.</note>
-  </notes>
   <source pages="100-104" facsimile-pages="108-112"/>
   <places>
     <place ref="copenhagen" relation="mentioned"/>
@@ -1703,16 +1676,13 @@ til de hædrende Epauletter!
   <dates><published>1881-12-04</published></dates>
 </head>
 <content>
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121143" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121143" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121142">
 <head>
   <!-- Trykt »paa paa«, kontrolleret mod facsimilet. -->
   <title>Lille Viggo</title>
   <subtitle>Fortælling af Rudin.</subtitle>
   <toctitle>Lille Viggo, 2</toctitle>
   <dates><published>1881-12-04</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121142">nr. 217</a>.</note>
-  </notes>
   <source pages="112-113" facsimile-pages="120-121"/>
   <places>
     <place ref="denmark" relation="mentioned"/>
@@ -2126,9 +2096,6 @@ Det Samme vil jeg nu — gjør du saa Blæst.«
   <subtitle>Fortælling af Rosenthal-Bonin.</subtitle>
   <toctitle>Viftemaleren fra Nagasaki, 1</toctitle>
   <dates><published>1881-12-18</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134061">nr. 221</a>.</note>
-  </notes>
   <source pages="136-140" facsimile-pages="144-148"/>
   <places>
     <place ref="nagasaki" relation="setting" primary="true"/>
@@ -2500,15 +2467,12 @@ At læges i Menneskers Drømme.
 </body>
 </text>
 
-<text id="anonym1800dk202612134061" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134061" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134060">
 <head>
   <title>Viftemaleren fra Nagasaki</title>
   <subtitle>Fortælling af Rosenthal-Bonin.</subtitle>
   <toctitle>Viftemaleren fra Nagasaki, 2</toctitle>
   <dates><published>1881-12-25</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134060">nr. 220</a>.</note>
-  </notes>
   <source pages="161-162" facsimile-pages="169-170"/>
   <places>
     <place ref="nagasaki" relation="setting" primary="true"/>
@@ -3030,9 +2994,6 @@ dér rinder ej Kilden, dér bygges paa Sand,
   <subtitle>Fortælling af Rosenthal-Bonin.</subtitle>
   <toctitle>St. Antonius’ Dag, 1</toctitle>
   <dates><published>1882-01-22</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134050">nr. 226</a>.</note>
-  </notes>
   <source pages="204-209" facsimile-pages="216-221"/>
   <places>
     <place ref="pisa" relation="setting" primary="true"/>
@@ -3116,15 +3077,12 @@ dér rinder ej Kilden, dér bygges paa Sand,
   <dates><published>1882-01-29</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134050" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134050" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134059">
 <head>
   <title>St. Antonius’ Dag</title>
   <subtitle>Fortælling af Rosenthal-Bonin. (Sluttet.)</subtitle>
   <toctitle>St. Antonius’ Dag, 2</toctitle>
   <dates><published>1882-01-29</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134059">nr. 225</a>.</note>
-  </notes>
   <source pages="214-220" facsimile-pages="226-232"/>
   <places>
     <place ref="pisa" relation="setting" primary="true"/>
@@ -4153,9 +4111,6 @@ Jubel mod Himmelens Hvælv!
   <subtitle>(Af Etatsraad <b>E. Collin’s</b> »<i>H. C. Andersen og det Collinske Hus</i>«, som i Løbet af næste Maaned udkommer paa C. A. Reitzels Forlag.)</subtitle>
   <toctitle>H. C. Andersen i det Collinske Hus, 1</toctitle>
   <dates><published>1882-02-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="collin2026121502">nr. 231</a>.</note>
-  </notes>
   <source pages="262-265" facsimile-pages="274-277"/>
   <keywords>andersen,heibergjl,molbechsr</keywords>
   <places>
@@ -4471,7 +4426,7 @@ I gjennembore saa.
 </body>
 </text>
 
-<text id="collin2026121502" author="collin" lang="da">
+<text id="collin2026121502" author="collin" lang="da" series-prev="collin2026121501">
 <head>
   <title>H. C. Andersen i det Collinske Hus</title>
   <subtitle>
@@ -4480,9 +4435,6 @@ I gjennembore saa.
   </subtitle>
   <toctitle>H. C. Andersen i det Collinske Hus, 2</toctitle>
   <dates><published>1882-03-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="collin2026121501">nr. 230</a>.</note>
-  </notes>
   <source pages="275-280" facsimile-pages="287-292"/>
   <keywords>andersen,hertzh,oersted,ingemann,molbechsr</keywords>
   <places>
@@ -4555,9 +4507,6 @@ Da grønnes alt din Krans paa denne Klode.
   <subtitle>Fortælling af Paul Arène. Ved N. J. B.</subtitle>
   <toctitle>Straamandens Død, 1</toctitle>
   <dates><published>1882-03-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134054">nr. 232</a>.</note>
-  </notes>
   <source pages="280-282" facsimile-pages="292-294"/>
   <places>
     <place ref="provence" relation="setting" primary="true"/>
@@ -5129,15 +5078,12 @@ skjød en Anden op paa Tronen:
 </body>
 </text>
 
-<text id="anonym1800dk202612134054" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134054" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134053">
 <head>
   <title>Straamandens Død</title>
   <subtitle>Fortælling af Paul Arène. Ved N. J. B. (Sluttet.)</subtitle>
   <toctitle>Straamandens Død, 2</toctitle>
   <dates><published>1882-03-12</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134053">nr. 231</a>.</note>
-  </notes>
   <source pages="292-294" facsimile-pages="304-306"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5222,9 +5168,6 @@ skjød en Anden op paa Tronen:
   <subtitle>Novelle af F. W. Scholander.</subtitle>
   <toctitle>Casa Polidoro, 1</toctitle>
   <dates><published>1882-03-19</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134043">nr. 234</a>.</note>
-  </notes>
   <source pages="297-300" facsimile-pages="309-312"/>
   <places>
     <place ref="rome" relation="setting" primary="true"/>
@@ -5526,15 +5469,12 @@ i den glade Tro, at der overhovedet var en eneste af disse fire Linjer, der rime
 </body>
 </text>
 
-<text id="anonym1800dk202612134043" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134043" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134042">
 <head>
   <title>Casa Polidoro</title>
   <subtitle>Novelle af F. W. Scholander. (Fortsat.)</subtitle>
   <toctitle>Casa Polidoro, 2</toctitle>
   <dates><published>1882-03-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134042">nr. 233</a>. Næste afsnit: <a poem="anonym1800dk202612134044">nr. 235</a>.</note>
-  </notes>
   <source pages="314-317" facsimile-pages="326-329"/>
   <places>
     <place ref="rome" relation="setting" primary="true"/>
@@ -5614,15 +5554,12 @@ En jævn, tæt tilsneet Mark udenfor Moskwa, indfattet i Bue af den tilfrosne Fl
 </body>
 </text>
 
-<text id="anonym1800dk202612134044" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134044" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134043">
 <head>
   <title>Casa Polidoro</title>
   <subtitle>Novelle af F. W. Scholander. (Fortsat.)</subtitle>
   <toctitle>Casa Polidoro, 3</toctitle>
   <dates><published>1882-04-02</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134043">nr. 234</a>. Næste afsnit: <a poem="anonym1800dk202612134045">nr. 236</a>.</note>
-  </notes>
   <source pages="323-329" facsimile-pages="339-345"/>
   <places>
     <place ref="rome" relation="setting" primary="true"/>
@@ -5713,9 +5650,6 @@ indtil Hjærtet forbløder herinde?
   <subtitle>Naturstudie af Holger Drachmann. Med Tegninger af Forfatteren og H. Tegner.</subtitle>
   <toctitle>En hyggelig Krog, 1</toctitle>
   <dates><published>1882-04-09</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026121311">nr. 237</a>.</note>
-  </notes>
   <source pages="333-335" facsimile-pages="349-351"/>
   <places>
     <place ref="england" relation="mentioned"/>
@@ -6132,16 +6066,13 @@ til mig des fastere binde.
 </text>
 
 <!-- Trykkets tre a’er er kontrolleret mod facsimilet: paaagtet -->
-<text ignore-tests="repeated-adjacent-word,smaa" id="anonym1800dk202612134045" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word,smaa" id="anonym1800dk202612134045" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134044">
 <head>
   <!-- Trykt »til til«, kontrolleret mod facsimilet. -->
   <title>Casa Polidoro</title>
   <subtitle>Novelle af F. W. Scholander. (Fortsat.)</subtitle>
   <toctitle>Casa Polidoro, 4</toctitle>
   <dates><published>1882-04-09</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134044">nr. 235</a>. Næste afsnit: <a poem="anonym1800dk202612134046">nr. 237</a>.</note>
-  </notes>
   <source pages="337-341" facsimile-pages="353-357"/>
   <places>
     <place ref="rome" relation="setting" primary="true"/>
@@ -6173,15 +6104,12 @@ til mig des fastere binde.
   <dates><published>1882-04-16</published></dates>
 </head>
 <content>
-<text id="drachmann2026121311" author="drachmann" lang="da">
+<text id="drachmann2026121311" author="drachmann" lang="da" series-prev="drachmann2026121310">
 <head>
   <title>En hyggelig Krog</title>
   <subtitle>Naturstudie af Holger Drachmann. (Sluttet). Med Tegning af H. Tegner.</subtitle>
   <toctitle>En hyggelig Krog, 2</toctitle>
   <dates><published>1882-04-16</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026121310">nr. 236</a>.</note>
-  </notes>
   <source pages="346-348" facsimile-pages="362-364"/>
   <places>
     <place ref="germany" relation="mentioned"/>
@@ -6286,15 +6214,12 @@ til mig des fastere binde.
 </body>
 </text>
 
-<text id="anonym1800dk202612134046" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134046" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134045">
 <head>
   <title>Casa Polidoro</title>
   <subtitle>Novelle af F. W. Scholander. (Sluttet.)</subtitle>
   <toctitle>Casa Polidoro, 5</toctitle>
   <dates><published>1882-04-16</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134045">nr. 236</a>.</note>
-  </notes>
   <source pages="348-354" facsimile-pages="364-370"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -6850,9 +6775,6 @@ Han havde altid indtaget en særlig Plads mellem vore ældre Digtere, som den af
   <subtitle>Af Victor Joly. Ved H. W.</subtitle>
   <toctitle>Stakkels Catargy, 1</toctitle>
   <dates><published>1882-05-14</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134052">nr. 242</a>.</note>
-  </notes>
   <source pages="400-402" facsimile-pages="416-418"/>
   <places>
     <place ref="saxony" relation="mentioned"/>
@@ -6957,9 +6879,6 @@ Stakkels Catargy! Paa den Tid, jeg gjorde hans Bekjendtskab, var han allerede ga
   <subtitle>Fortælling af Gottfried Keller.</subtitle>
   <toctitle>De tre retfærdige Kammagere, 1</toctitle>
   <dates><published>1882-05-21</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134049">nr. 243</a>.</note>
-  </notes>
   <source pages="406-411" facsimile-pages="422-427"/>
   <places>
     <place ref="seldwyla" relation="setting" primary="true"/>
@@ -6984,15 +6903,12 @@ Stakkels Catargy! Paa den Tid, jeg gjorde hans Bekjendtskab, var han allerede ga
 </body>
 </text>
 
-<text id="anonym1800dk202612134052" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134052" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134051">
 <head>
   <title>Stakkels Catargy</title>
   <subtitle>Af Victor Joly. Ved H. W. (Sluttet.)</subtitle>
   <toctitle>Stakkels Catargy, 2</toctitle>
   <dates><published>1882-05-21</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134051">nr. 241</a>.</note>
-  </notes>
   <source pages="412-413" facsimile-pages="428-429"/>
   <places>
     <place ref="africa" relation="mentioned"/>
@@ -7238,15 +7154,12 @@ Men hans træske Snare brast.
 </body>
 </text>
 
-<text id="anonym1800dk202612134049" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134049" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134048">
 <head>
   <title>De tre retfærdige Kammagere</title>
   <subtitle>Fortælling af Gottfried Keller. (Fortsat.)</subtitle>
   <toctitle>De tre retfærdige Kammagere, 2</toctitle>
   <dates><published>1882-05-28</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134048">nr. 242</a>. Næste afsnit: <a poem="anonym1800dk2026121132">nr. 244</a>.</note>
-  </notes>
   <source pages="424-427" facsimile-pages="440-443"/>
   <places>
     <place ref="seldwyla" relation="setting" primary="true"/>
@@ -7376,7 +7289,7 @@ Vindene udenfor tænkte paa Foraar. Solen brændte de søndagsklædte Folk i Gad
 </body>
 </text>
 
-<text id="anonym1800dk2026121132" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121132" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134049">
 <head>
   <title>De tre retfærdige Kammagere</title>
   <subtitle>Fortælling af Gottfried Keller. (Fortsat.)</subtitle>
@@ -7384,7 +7297,6 @@ Vindene udenfor tænkte paa Foraar. Solen brændte de søndagsklædte Folk i Gad
   <dates><published>1882-06-04</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Gottfried Keller.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134049">nr. 243</a>. Næste afsnit: <a poem="anonym1800dk2026121133">nr. 245</a>.</note>
   </notes>
   <source pages="433-438" facsimile-pages="449-454"/>
   <places>
@@ -7707,7 +7619,7 @@ det er Garibaldi, som rykker i Marken paa Frihedens Dag.
 </body>
 </text>
 
-<text id="anonym1800dk2026121133" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121133" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121132">
 <head>
   <title>De tre retfærdige Kammagere</title>
   <subtitle>Fortælling af Gottfried Keller. (Sluttet.)</subtitle>
@@ -7715,7 +7627,6 @@ det er Garibaldi, som rykker i Marken paa Frihedens Dag.
   <dates><published>1882-06-11</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Gottfried Keller.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121132">nr. 244</a>.</note>
   </notes>
   <source pages="445-449" facsimile-pages="461-465"/>
   <places>
@@ -7820,9 +7731,6 @@ sit Gjenskjær kaste over Vejen!
   <subtitle>Af Georg Brandes.</subtitle>
   <toctitle>Edmond og Jules de Goncourt, 1</toctitle>
   <dates><published>1882-06-25</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Næste afsnit: <a poem="brandes202612184785">nr. 248</a>.</note>
-  </notes>
   <source pages="465-469" facsimile-pages="481-485"/>
   <keywords>hugo,musset,voltaire,gautier</keywords>
   <quality>kilde,side</quality>
@@ -8031,15 +7939,12 @@ vor varme Haandflade gjemmer
   <dates><published>1882-07-02</published></dates>
 </head>
 <content>
-<text id="brandes202612184785" author="brandes" lang="da">
+<text id="brandes202612184785" author="brandes" lang="da" series-prev="brandes202612184655">
 <head>
   <title>Edmond og Jules de Goncourt</title>
   <subtitle>Af Georg Brandes. (Sluttet.)</subtitle>
   <toctitle>Edmond og Jules de Goncourt, 2</toctitle>
   <dates><published>1882-07-02</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes202612184655">nr. 247</a>.</note>
-  </notes>
   <source pages="478-480" facsimile-pages="498-500"/>
   <keywords>gautier</keywords>
   <quality>kilde,side</quality>
@@ -8407,7 +8312,6 @@ han er Helgen — og Kunstens Vorherre kanske.
   <dates><published>1882-07-16</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storm.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121135">nr. 251</a>.</note>
   </notes>
   <source pages="504-510" facsimile-pages="524-530"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -8662,7 +8566,7 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
 </body>
 </text>
 
-<text id="anonym1800dk2026121135" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121135" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121134">
 <head>
   <title>I Slottet</title>
   <subtitle>Novelle af Theodor Storm. (Fortsat.)</subtitle>
@@ -8670,7 +8574,6 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
   <dates><published>1882-07-23</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storm.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121134">nr. 250</a>. Næste afsnit: <a poem="anonym1800dk2026121136">nr. 252</a>.</note>
   </notes>
   <source pages="520-523" facsimile-pages="540-543"/>
   <places>
@@ -8744,7 +8647,7 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
   <dates><published>1882-07-30</published></dates>
 </head>
 <content>
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121136" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk2026121136" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121135">
 <head>
   <!-- Trykt »han han«, kontrolleret mod facsimilet. -->
   <title>I Slottet</title>
@@ -8753,7 +8656,6 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
   <dates><published>1882-07-30</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storm.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121135">nr. 251</a>. Næste afsnit: <a poem="anonym1800dk2026121137">nr. 253</a>.</note>
   </notes>
   <source pages="527-529" facsimile-pages="547-549"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -9014,9 +8916,6 @@ og Ørefignet rammer kun Luften.
   </subtitle>
   <toctitle>Bjørnson og Ibsen, 1</toctitle>
   <dates><published>1882-08-06</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Næste afsnit: <a poem="brandes202612185505">nr. 254</a>.</note>
-  </notes>
   <source pages="537-541" facsimile-pages="557-561"/>
   <keywords>bjoernson,ibsen,wergeland,heine,hugo,voltaire,schiller,byron,hertzh,oehlenschlaeger,blicher,grundtvig,heibergjl,kierkegaard</keywords>
   <quality>kilde,side</quality>
@@ -9178,7 +9077,7 @@ Ved Synet af dette paakaldte Smith alle Sjæles Arvefjende, medens Baker ved et 
 </body>
 </text>
 
-<text id="anonym1800dk2026121137" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121137" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121136">
 <head>
   <title>I Slottet</title>
   <subtitle>Novelle af Theodor Storm. (Sluttet.)</subtitle>
@@ -9186,7 +9085,6 @@ Ved Synet af dette paakaldte Smith alle Sjæles Arvefjende, medens Baker ved et 
   <dates><published>1882-08-06</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Theodor Storm.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk2026121136">nr. 252</a>.</note>
   </notes>
   <source pages="545-548" facsimile-pages="565-568"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -9277,7 +9175,7 @@ kunde jeg gaa.«
   <dates><published>1882-08-13</published></dates>
 </head>
 <content>
-<text id="brandes202612185505" author="brandes" lang="da">
+<text id="brandes202612185505" author="brandes" lang="da" series-prev="brandes202612185375">
 <head>
   <title>Bjørnson og Ibsen</title>
   <subtitle>
@@ -9286,9 +9184,6 @@ kunde jeg gaa.«
   </subtitle>
   <toctitle>Bjørnson og Ibsen, 2</toctitle>
   <dates><published>1882-08-13</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes202612185375">nr. 253</a>. Næste afsnit: <a poem="brandes202612185615">nr. 255</a>.</note>
-  </notes>
   <!-- Trykt side 555 er en helsidesillustration uden artikeltekst. -->
   <source pages="550-557" facsimile-pages="570-577"/>
   <keywords>bjoernson,ibsen,wergeland,hugo,goethe,shakespeare,byron,tegner,hertzh,oehlenschlaeger,welhaven,grundtvig,heibergjl,kierkegaard,shelley</keywords>
@@ -9589,7 +9484,7 @@ Siden vi kjøre, behøver jeg ikke at gaa, maa mit Lommeuhr formodenlig have tæ
   <dates><published>1882-08-20</published></dates>
 </head>
 <content>
-<text id="brandes202612185615" author="brandes" lang="da">
+<text id="brandes202612185615" author="brandes" lang="da" series-prev="brandes202612185505">
 <head>
   <title>Bjørnson og Ibsen</title>
   <subtitle>
@@ -9598,9 +9493,6 @@ Siden vi kjøre, behøver jeg ikke at gaa, maa mit Lommeuhr formodenlig have tæ
   </subtitle>
   <toctitle>Bjørnson og Ibsen, 3</toctitle>
   <dates><published>1882-08-20</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes202612185505">nr. 254</a>. Næste afsnit: <a poem="brandes202612185815">nr. 256</a>.</note>
-  </notes>
   <source pages="561-565" facsimile-pages="581-585"/>
   <keywords>ibsen,bjoernson,goethe,heibergjl,hertzh,kierkegaard,oehlenschlaeger,schiller</keywords>
   <quality>kilde,side</quality>
@@ -9928,7 +9820,7 @@ for, som det hedder, at gaa over i Massen.
   <dates><published>1882-08-27</published></dates>
 </head>
 <content>
-<text id="brandes202612185815" author="brandes" lang="da" ignore-tests="smaa">
+<text id="brandes202612185815" author="brandes" lang="da" ignore-tests="smaa" series-prev="brandes202612185615">
 <head>
   <title>Bjørnson og Ibsen</title>
   <subtitle>
@@ -9937,9 +9829,6 @@ for, som det hedder, at gaa over i Massen.
   </subtitle>
   <toctitle>Bjørnson og Ibsen, 4</toctitle>
   <dates><published>1882-08-27</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes202612185615">nr. 255</a>. Næste afsnit: <a poem="brandes202612185885">nr. 257</a>.</note>
-  </notes>
   <source pages="581-584" facsimile-pages="601-604"/>
   <keywords>ibsen,bjoernson,goethe,heine,kierkegaard,schiller</keywords>
   <quality>kilde,side</quality>
@@ -10081,7 +9970,7 @@ har krøblet og kløvet os.
   <dates><published>1882-09-03</published></dates>
 </head>
 <content>
-<text id="brandes202612185885" author="brandes" lang="da" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text">
+<text id="brandes202612185885" author="brandes" lang="da" ignore-tests="mixed-aa-circumflex,single-circumflex-a-in-text" series-prev="brandes202612185815">
 <head>
   <title>Bjørnson og Ibsen</title>
   <subtitle>
@@ -10090,9 +9979,6 @@ har krøblet og kløvet os.
   </subtitle>
   <toctitle>Bjørnson og Ibsen, 5</toctitle>
   <dates><published>1882-09-03</published></dates>
-  <notes>
-    <note editorial="true">Forrige afsnit: <a poem="brandes202612185815">nr. 256</a>.</note>
-  </notes>
   <source pages="588-594" facsimile-pages="608-614"/>
   <keywords>ibsen,bjoernson,collettjc,goethe,heibergjl,hugo,kierkegaard,schiller</keywords>
   <quality>kilde,side</quality>
@@ -10169,7 +10055,6 @@ Det er den sorte The.
   <dates><published>1882-09-03</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Bret Harte, signeret „J. Th.“.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk2026121139">nr. 258</a>.</note>
   </notes>
   <source pages="594-595" facsimile-pages="614-615"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -10199,7 +10084,7 @@ Det er den sorte The.
   <dates><published>1882-09-10</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026121139" author="anonym1800dk" lang="da">
+<text id="anonym1800dk2026121139" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121138">
 <head>
   <title>Flip</title>
   <subtitle>Novelle af Bret Harte. [Juli 1882.] Oversat af J. Th. (Fortsat.)</subtitle>
@@ -10207,7 +10092,6 @@ Det er den sorte The.
   <dates><published>1882-09-10</published></dates>
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Bret Harte, signeret „J. Th.“.</note>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121138">nr. 257</a>. Næste afsnit: <a poem="anonym1800dk202612134040">nr. 259</a>.</note>
   </notes>
   <source pages="605-606" facsimile-pages="625-626"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -10359,15 +10243,12 @@ og forsvandt i Lindeskyggen.
 </body>
 </text>
 
-<text id="anonym1800dk202612134040" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134040" author="anonym1800dk" lang="da" series-prev="anonym1800dk2026121139">
 <head>
   <title>Flip</title>
   <subtitle>Novelle af Bret Harte. [Juli 1882.] Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Flip, 3</toctitle>
   <dates><published>1882-09-17</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk2026121139">nr. 258</a>. Næste afsnit: <a poem="anonym1800dk202612134041">nr. 260</a>.</note>
-  </notes>
   <source pages="613-619" facsimile-pages="633-639"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -10518,15 +10399,12 @@ styrted sig ned med susende Hast fra den knejsende Taarntind.
   <dates><published>1882-09-24</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134041" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134041" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134040">
 <head>
   <title>Flip</title>
   <subtitle>Novelle af Bret Harte. [Juli 1882.] Oversat af J. Th. (Sluttet.)</subtitle>
   <toctitle>Flip, 4</toctitle>
   <dates><published>1882-09-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134040">nr. 259</a>.</note>
-  </notes>
   <source pages="623-630" facsimile-pages="643-650"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

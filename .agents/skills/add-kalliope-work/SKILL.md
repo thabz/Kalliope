@@ -24,11 +24,8 @@ oversættelse, skal `$add-translation-original` også bruges. Dens krav styrer
 identifikation, versionsvalg, kildeprioritering og den præcise
 oversættelsesrelation.
 
-Følg altid repositoryets aktuelle `AGENTS.md`. Skillen giver ikke i sig selv
-tilladelse til commit, push eller oprettelse af en PR. Indhent den godkendelse,
-som `AGENTS.md` kræver, efter at brugeren har kunnet gennemgå ændringerne.
-Et nyt værk skal dog altid ende i en oprettet PR; en lokal ændring eller et
-reviewoplæg er kun et mellemtrin og ikke den færdige levering.
+Følg repositoryets aktuelle `AGENTS.md`. Aflever et nyt værk i en ny eller
+eksisterende PR. Brugeren gennemgår ændringerne i PR'en.
 
 ## 1. Undersøg repositoryet før ændringer
 
@@ -163,7 +160,7 @@ verificeres før overdragelsen i stedet for blot at stå som udestående.
 
 ## 4. Forbered review og pull request
 
-Før brugerens review skal du sammenfatte:
+Sammenfat følgende i PR-beskrivelsen:
 
 - hvad der er indsat og fra hvilken udgave;
 - hvilke filer der er ændret;
@@ -171,8 +168,8 @@ Før brugerens review skal du sammenfatte:
 - alle kendte usikkerheder og udeståender med præcise placeringer;
 - de konkrete punkter, brugeren skal vurdere.
 
-Når PR'en må oprettes, læs og brug
-[PR-skabelonen](references/pr-description.md). PR-beskrivelsen skal begynde med
+Brug [PR-skabelonen](references/pr-description.md), når du opretter eller
+opdaterer PR'en. PR-beskrivelsen skal begynde med
 checklisten og derefter indeholde alle skabelonens obligatoriske afsnit.
 
 Efter PR-oprettelsen skal du vente på GitHub CI og kontrollere det endelige

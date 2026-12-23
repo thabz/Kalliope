@@ -44,7 +44,6 @@
   <dates><published>1878-10-06</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="janson2026120404">nr. 54</a>.</note>
   </notes>
   <source pages="1-3" facsimile-pages="7-9" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n6/mode/1up"/>
   <places>
@@ -224,7 +223,7 @@ vil hun evig fængsle dig til Klinten!
 </body>
 </text>
 
-<text id="janson2026120404" author="janson">
+<text id="janson2026120404" author="janson" series-prev="janson2026120403">
 <head>
   <title>Det trettende Barn</title>
   <subtitle>Skildringer fra Finmarken af <b>Nils Øwre</b>. Ved <b>Kristofer Janson</b>. (Fortsat.)</subtitle>
@@ -232,7 +231,6 @@ vil hun evig fængsle dig til Klinten!
   <dates><published>1878-10-13</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="janson2026120403">nr. 53</a>. Fortsættes i <a poem="janson2026120405">nr. 55</a>.</note>
   </notes>
   <source pages="17-21" facsimile-pages="23-27" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n22/mode/1up"/>
   <places>
@@ -330,7 +328,7 @@ der bærer Ingen Vand mod dem!
   <dates><published>1878-10-20</published></dates>
 </head>
 <content>
-<text id="janson2026120405" author="janson">
+<text id="janson2026120405" author="janson" series-prev="janson2026120404">
 <head>
   <title>Det trettende Barn</title>
   <subtitle>Skildringer fra Finmarken af <b>Nils Øwre</b>. Ved <b>Kristofer Janson</b>. (Fortsat.)</subtitle>
@@ -338,7 +336,6 @@ der bærer Ingen Vand mod dem!
   <dates><published>1878-10-20</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="janson2026120404">nr. 54</a>. Fortsættes i <a poem="janson2026120406">nr. 56</a>.</note>
   </notes>
   <source pages="27-30" facsimile-pages="33-36" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n32/mode/1up"/>
   <places>
@@ -404,7 +401,7 @@ Paa Elvebakken talte man ikke om den sidste Hændelse. Da Moderen fandt Henriks 
   <dates><published>1878-10-27</published></dates>
 </head>
 <content>
-<text id="janson2026120406" author="janson">
+<text id="janson2026120406" author="janson" series-prev="janson2026120405">
 <head>
   <title>Det trettende Barn</title>
   <subtitle>Skildringer fra Finmarken af <b>Nils Øwre</b>. Ved <b>Kristofer Janson</b>. (Sluttet.)</subtitle>
@@ -412,7 +409,6 @@ Paa Elvebakken talte man ikke om den sidste Hændelse. Da Moderen fandt Henriks 
   <dates><published>1878-10-27</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="janson2026120405">nr. 55</a>.</note>
   </notes>
   <source pages="36-40" facsimile-pages="42-46" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n41/mode/1up"/>
   <places>
@@ -952,7 +948,6 @@ paa ny til Kampene hen.
   <dates><published>1878-11-17</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="nielsenz2026120402">nr. 60</a>.</note>
   </notes>
   <!-- Trykt byline: Af Zakarias Nielsen. -->
   <source pages="65-67" facsimile-pages="71-73" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n70/mode/1up"/>
@@ -1077,7 +1072,7 @@ til disse raske Svende!
   <dates><published>1878-11-24</published></dates>
 </head>
 <content>
-<text id="nielsenz2026120402" author="nielsenz" ignore-tests="period-space">
+<text id="nielsenz2026120402" author="nielsenz" ignore-tests="period-space" series-prev="nielsenz2026120401">
 <head>
   <title>En Historie fra Vraaby Vandmølle</title>
   <subtitle>Af Zakarias Nielsen. Med Tegninger af E. Henningsen. (Fortsat.)</subtitle>
@@ -1085,7 +1080,6 @@ til disse raske Svende!
   <dates><published>1878-11-24</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="nielsenz2026120401">nr. 59</a>. Fortsættes i <a poem="nielsenz2026120403">nr. 61</a>.</note>
   </notes>
   <!-- Trykt byline: Af Zakarias Nielsen. -->
   <source pages="77-82" facsimile-pages="83-88" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n82/mode/1up"/>
@@ -1366,7 +1360,7 @@ maa jeg end mit unge Liv forspilde.
   <dates><published>1878-12-01</published></dates>
 </head>
 <content>
-<text id="nielsenz2026120403" author="nielsenz" ignore-tests="period-space,repeated-adjacent-word">
+<text id="nielsenz2026120403" author="nielsenz" ignore-tests="period-space,repeated-adjacent-word" series-prev="nielsenz2026120402">
 <head>
   <title>En Historie fra Vraaby Vandmølle</title>
   <subtitle>Af Zakarias Nielsen. Med Tegninger af E. Henningsen. (Sluttet.)</subtitle>
@@ -1374,7 +1368,6 @@ maa jeg end mit unge Liv forspilde.
   <dates><published>1878-12-01</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="nielsenz2026120402">nr. 60</a>.</note>
   </notes>
   <!-- Trykt byline: Af Zakarias Nielsen. -->
   <source pages="90-92" facsimile-pages="96-98" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n95/mode/1up"/>
@@ -1534,7 +1527,6 @@ Næste Søndag sad Johanne uden for Gavlen og græd. Hendes Stævnemøde med Han
   <dates><published>1878-12-08</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="schandorph2026120460">nr. 63</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. -->
   <source pages="93-95" facsimile-pages="99-101" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n98/mode/1up"/>
@@ -1663,7 +1655,7 @@ mens Sangen lød og Orgelklangen bruste.
 </body>
 </text>
 
-<text id="schandorph2026120460" author="schandorph">
+<text id="schandorph2026120460" author="schandorph" series-prev="schandorph2026120458">
 <head>
   <title>En fattig Drengs Ungdomseventyr</title>
   <subtitle>Fortælling af S. Schandorph.</subtitle>
@@ -1671,7 +1663,6 @@ mens Sangen lød og Orgelklangen bruste.
   <dates><published>1878-12-15</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120458">nr. 62</a>. Fortsættes i <a poem="schandorph2026120461">nr. 65</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. -->
   <source pages="110-112" facsimile-pages="116-118" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n115/mode/1up"/>
@@ -1833,7 +1824,7 @@ Julen aabnes ikke, før Klokkerne klinge!
   <dates><published>1878-12-29</published></dates>
 </head>
 <content>
-<text id="schandorph2026120461" author="schandorph" ignore-tests="pagebreak-count">
+<text id="schandorph2026120461" author="schandorph" ignore-tests="pagebreak-count" series-prev="schandorph2026120460">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 141. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -1842,7 +1833,6 @@ Julen aabnes ikke, før Klokkerne klinge!
   <dates><published>1878-12-29</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120460">nr. 63</a>. Fortsættes i <a poem="schandorph2026120462">nr. 66</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="139-142" facsimile-pages="145-152" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n144/mode/1up"/>
@@ -2004,7 +1994,7 @@ og Ingen mere lider!
 </body>
 </text>
 
-<text id="schandorph2026120462" author="schandorph" ignore-tests="pagebreak-count">
+<text id="schandorph2026120462" author="schandorph" ignore-tests="pagebreak-count" series-prev="schandorph2026120461">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 151. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -2013,7 +2003,6 @@ og Ingen mere lider!
   <dates><published>1879-01-05</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120461">nr. 65</a>. Fortsættes i <a poem="schandorph2026120463">nr. 67</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="148-153" facsimile-pages="158-163" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n157/mode/1up"/>
@@ -2071,7 +2060,6 @@ og for min gamle Hue!
   <dates><published>1879-01-05</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="anonym1800dk20261204678">nr. 67</a>.</note>
   </notes>
   <!-- Trykt byline: efter Paul Bonnaud -->
   <source pages="153-154" facsimile-pages="163-164" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n162/mode/1up"/>
@@ -2219,7 +2207,7 @@ Men ned over Fjældet blusser et Spor
 </body>
 </text>
 
-<text id="schandorph2026120463" author="schandorph" ignore-tests="pagebreak-count">
+<text id="schandorph2026120463" author="schandorph" ignore-tests="pagebreak-count" series-prev="schandorph2026120462">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 161. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -2228,7 +2216,6 @@ Men ned over Fjældet blusser et Spor
   <dates><published>1879-01-12</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120462">nr. 66</a>. Fortsættes i <a poem="schandorph2026120464">nr. 68</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="158-162" facsimile-pages="168-172" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n167/mode/1up"/>
@@ -2340,7 +2327,7 @@ brød atter af og raabte: „Dreng!“
 </body>
 </text>
 
-<text id="anonym1800dk20261204678" author="anonym1800dk">
+<text id="anonym1800dk20261204678" author="anonym1800dk" series-prev="anonym1800dk20261204677">
 <head>
   <title>Carl Schinner</title>
   <subtitle>En Julefortælling efter Paul Bonnaud. (Sluttet.)</subtitle>
@@ -2348,7 +2335,6 @@ brød atter af og raabte: „Dreng!“
   <dates><published>1879-01-12</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204677">nr. 66</a>.</note>
   </notes>
   <!-- Trykt byline: efter Paul Bonnaud -->
   <source pages="162-163" facsimile-pages="172-173" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n171/mode/1up"/>
@@ -2392,7 +2378,7 @@ brød atter af og raabte: „Dreng!“
   <dates><published>1879-01-19</published></dates>
 </head>
 <content>
-<text id="schandorph2026120464" author="schandorph" ignore-tests="pagebreak-count,repeated-adjacent-word">
+<text id="schandorph2026120464" author="schandorph" ignore-tests="pagebreak-count,repeated-adjacent-word" series-prev="schandorph2026120463">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 171. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -2401,7 +2387,6 @@ brød atter af og raabte: „Dreng!“
   <dates><published>1879-01-19</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120463">nr. 67</a>. Fortsættes i <a poem="schandorph2026120465">nr. 69</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="168-173" facsimile-pages="178-183" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n177/mode/1up"/>
@@ -2539,7 +2524,7 @@ skjønt hvert et Liv maa dø.
   <dates><published>1879-01-26</published></dates>
 </head>
 <content>
-<text id="schandorph2026120465" author="schandorph" ignore-tests="period-space">
+<text id="schandorph2026120465" author="schandorph" ignore-tests="period-space" series-prev="schandorph2026120464">
 <head>
   <title>En fattig Drengs Ungdomseventyr</title>
   <subtitle>Fortælling af S. Schandorph. (Fortsat.)</subtitle>
@@ -2547,7 +2532,6 @@ skjønt hvert et Liv maa dø.
   <dates><published>1879-01-26</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120464">nr. 68</a>. Fortsættes i <a poem="schandorph2026120466">nr. 70</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="182-184" facsimile-pages="192-194" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n191/mode/1up"/>
@@ -2601,7 +2585,7 @@ Madonnaskikkelsen, som Kristian havde hyldet i mystisk Tilbedelse, og som hans v
   <dates><published>1879-02-02</published></dates>
 </head>
 <content>
-<text id="schandorph2026120466" author="schandorph" ignore-tests="pagebreak-count,period-space,repeated-adjacent-word">
+<text id="schandorph2026120466" author="schandorph" ignore-tests="pagebreak-count,period-space,repeated-adjacent-word" series-prev="schandorph2026120465">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 188, 189. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -2610,7 +2594,6 @@ Madonnaskikkelsen, som Kristian havde hyldet i mystisk Tilbedelse, og som hans v
   <dates><published>1879-02-02</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120465">nr. 69</a>. Fortsættes i <a poem="schandorph2026120467">nr. 71</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="187-191" facsimile-pages="197-201" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n196/mode/1up"/>
@@ -2796,7 +2779,7 @@ Hil dig, Ammon, du er Herren, du er Kongen, du er Gud!
   <dates><published>1879-02-09</published></dates>
 </head>
 <content>
-<text id="schandorph2026120467" author="schandorph" ignore-tests="pagebreak-count,period-space">
+<text id="schandorph2026120467" author="schandorph" ignore-tests="pagebreak-count,period-space" series-prev="schandorph2026120466">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 199. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En fattig Drengs Ungdomseventyr</title>
@@ -2805,7 +2788,6 @@ Hil dig, Ammon, du er Herren, du er Kongen, du er Gud!
   <dates><published>1879-02-09</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120466">nr. 70</a>. Fortsættes i <a poem="schandorph2026120459">nr. 72</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Fortsat.) -->
   <source pages="195-200" facsimile-pages="205-210" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n204/mode/1up"/>
@@ -2939,7 +2921,7 @@ priviligeret Bogtrykker C. P. Lyng! hersteds.</center>
   <dates><published>1879-02-16</published></dates>
 </head>
 <content>
-<text id="schandorph2026120459" author="schandorph" ignore-tests="period-space">
+<text id="schandorph2026120459" author="schandorph" ignore-tests="period-space" series-prev="schandorph2026120467">
 <head>
   <title>En fattig Drengs Ungdomseventyr</title>
   <subtitle>Fortælling af S. Schandorph. (Sluttet.)</subtitle>
@@ -2947,7 +2929,6 @@ priviligeret Bogtrykker C. P. Lyng! hersteds.</center>
   <dates><published>1879-02-16</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="schandorph2026120467">nr. 71</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling af S. Schandorph. (Sluttet.) -->
   <source pages="205-208" facsimile-pages="215-218" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n214/mode/1up"/>
@@ -3803,7 +3784,6 @@ bevirked, at den Gren, som bladløs hang
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="ritto2026120402">nr. 81</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
   <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. -->
@@ -4032,7 +4012,7 @@ Venezia hviler i Maaneskinsdrømme.
 </body>
 </text>
 
-<text id="ritto2026120402" author="ritto" ignore-tests="period-space">
+<text id="ritto2026120402" author="ritto" ignore-tests="period-space" series-prev="ritto2026120401">
 <head>
   <title>Kystsejleren ved Kap Fréhel</title>
   <subtitle>Af Th. Pavie. Oversat af O. P. Ritto. (Fortsat.)</subtitle>
@@ -4041,7 +4021,6 @@ Venezia hviler i Maaneskinsdrømme.
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="ritto2026120401">nr. 80</a>. Fortsættes i <a poem="ritto2026120403">nr. 82</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
   <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. (Fortsat.) -->
@@ -4187,7 +4166,7 @@ du bliver evig den Samme!
 </body>
 </text>
 
-<text id="ritto2026120403" author="ritto" ignore-tests="period-space">
+<text id="ritto2026120403" author="ritto" ignore-tests="period-space" series-prev="ritto2026120402">
 <head>
   <title>Kystsejleren ved Kap Fréhel</title>
   <subtitle>Af Th. Pavie. Oversat af O. P. Ritto. (Sluttet.)</subtitle>
@@ -4196,7 +4175,6 @@ du bliver evig den Samme!
   <notes>
     <note editorial="true" type="translation-source">Oversættelse af Théodore Pavie: <i><span lang="fr">Le caboteur du Cap Fréhel</span></i> in: <i>Revue des Deux Mondes, 2e période, bind 20</i>, 1859, s. 769–795.</note>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="ritto2026120402">nr. 81</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u2327.htm -->
   <!-- Trykt byline: Af Th. Pavie. Oversat af O. P. Ritto. (Sluttet.) -->
@@ -4687,7 +4665,6 @@ og øverst paa Slottets Tag vort gamle Banner vajede end.
   <dates><published>1879-05-25</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="drachmann2026120485">nr. 87</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. -->
   <source pages="337-339" facsimile-pages="355-357" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n354/mode/1up"/>
@@ -4844,7 +4821,7 @@ den vil til Held en Gang.
 </body>
 </text>
 
-<text id="drachmann2026120485" author="drachmann">
+<text id="drachmann2026120485" author="drachmann" series-prev="drachmann2026120484">
 <head>
   <title>En uromantisk Novelle</title>
   <subtitle>Af Holger Drachmann. (Fortsat.)</subtitle>
@@ -4852,7 +4829,6 @@ den vil til Held en Gang.
   <dates><published>1879-06-01</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="drachmann2026120484">nr. 86</a>. Fortsættes i <a poem="drachmann2026120486">nr. 88</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. (Fortsat.) -->
   <source pages="347-350" facsimile-pages="365-368" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n364/mode/1up"/>
@@ -4950,7 +4926,7 @@ Jeg takker dig, min Fader, at du ikke var rig.
   <dates><published>1879-06-08</published></dates>
 </head>
 <content>
-<text id="drachmann2026120486" author="drachmann" ignore-tests="period-space">
+<text id="drachmann2026120486" author="drachmann" ignore-tests="period-space" series-prev="drachmann2026120485">
 <head>
   <title>En uromantisk Novelle</title>
   <subtitle>Af Holger Drachmann. (Fortsat.)</subtitle>
@@ -4958,7 +4934,6 @@ Jeg takker dig, min Fader, at du ikke var rig.
   <dates><published>1879-06-08</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="drachmann2026120485">nr. 87</a>. Fortsættes i <a poem="drachmann2026120487">nr. 89</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. (Fortsat.) -->
   <source pages="357-361" facsimile-pages="375-379" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n374/mode/1up"/>
@@ -5213,7 +5188,7 @@ en Poesiens Sædemand blandt Folket.
 </body>
 </text>
 
-<text id="drachmann2026120487" author="drachmann" ignore-tests="pagebreak-count">
+<text id="drachmann2026120487" author="drachmann" ignore-tests="pagebreak-count" series-prev="drachmann2026120486">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 369. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En uromantisk Novelle</title>
@@ -5222,7 +5197,6 @@ en Poesiens Sædemand blandt Folket.
   <dates><published>1879-06-15</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="drachmann2026120486">nr. 88</a>. Fortsættes i <a poem="drachmann2026120488">nr. 90</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. (Fortsat.) -->
   <source pages="367-371" facsimile-pages="385-389" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n384/mode/1up"/>
@@ -5385,7 +5359,7 @@ og sér os og be'r for os. Amen.
 </body>
 </text>
 
-<text id="drachmann2026120488" author="drachmann">
+<text id="drachmann2026120488" author="drachmann" series-prev="drachmann2026120487">
 <head>
   <title>En uromantisk Novelle</title>
   <subtitle>Af Holger Drachmann. (Fortsat.)</subtitle>
@@ -5393,7 +5367,6 @@ og sér os og be'r for os. Amen.
   <dates><published>1879-06-22</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="drachmann2026120487">nr. 89</a>. Fortsættes i <a poem="drachmann2026120489">nr. 91</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. (Fortsat.) -->
   <source pages="380-382" facsimile-pages="398-400" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n397/mode/1up"/>
@@ -5493,9 +5466,6 @@ Just som Maleren vilde gaa ud af Døren, faldt hans Øjne tilfældigvis paa den 
   <subtitle>Portrætudkast af <b>Herman Bang</b>. I. Forfatteren af „Jason“.</subtitle>
   <toctitle>Vor Realismes Forfattere. I. Forfatteren af „Jason“</toctitle>
   <dates><published>1879-06-29</published></dates>
-  <notes>
-    <note editorial="true">Se også <a poem="bang20261218202">nr. 92</a> og <a poem="bang20261218203">nr. 95</a>.</note>
-  </notes>
   <source pages="385-387" facsimile-pages="403-405" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n402/mode/1up"/>
   <keywords>aarestrup,drachmann,schandorph</keywords>
   <quality>kilde,side</quality>
@@ -5525,7 +5495,7 @@ Just som Maleren vilde gaa ud af Døren, faldt hans Øjne tilfældigvis paa den 
 </body>
 </text>
 
-<text id="drachmann2026120489" author="drachmann" ignore-tests="pagebreak-count">
+<text id="drachmann2026120489" author="drachmann" ignore-tests="pagebreak-count" series-prev="drachmann2026120488">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 389. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>En uromantisk Novelle</title>
@@ -5534,7 +5504,6 @@ Just som Maleren vilde gaa ud af Døren, faldt hans Øjne tilfældigvis paa den 
   <dates><published>1879-06-29</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="drachmann2026120488">nr. 90</a>.</note>
   </notes>
   <!-- Trykt byline: Af Holger Drachmann. (Sluttet.) -->
   <source pages="388-392" facsimile-pages="406-412" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n405/mode/1up"/>
@@ -5639,15 +5608,12 @@ Jeg takker dig, min Fader, at du ikke var rig!“
   <dates><published>1879-07-06</published></dates>
 </head>
 <content>
-<text ignore-tests="repeated-adjacent-word" id="bang20261218202" author="bang" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="bang20261218202" author="bang" lang="da" series-prev="bang20261218201">
 <head>
   <title>Vor Realismes Forfattere</title>
   <subtitle>Portrætudkast af <b>Herman Bang</b>. II. Holger Drachmann.</subtitle>
   <toctitle>Vor Realismes Forfattere. II. Holger Drachmann</toctitle>
   <dates><published>1879-07-06</published></dates>
-  <notes>
-    <note editorial="true">Se også <a poem="bang20261218201">nr. 91</a> og <a poem="bang20261218203">nr. 95</a>.</note>
-  </notes>
   <source pages="393-395" facsimile-pages="413-415" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n412/mode/1up"/>
   <keywords>drachmann,brandes,jacobsen,schandorph,hertzh,winther</keywords>
   <quality>kilde,side</quality>
@@ -5709,7 +5675,6 @@ Drachmann vil mindes som den, der huskede det, ja mer end det, den, som elskede 
   <dates><published>1879-07-06</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="kielland2026120404">nr. 93</a>.</note>
   </notes>
   <!-- Trykt byline: Af Alexander L. Kielland. -->
   <source pages="396-397" facsimile-pages="416-417" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n415/mode/1up"/>
@@ -6243,7 +6208,7 @@ Fred med Huset, Fred paa Jord!
 </body>
 </text>
 
-<text id="kielland2026120404" author="kielland">
+<text id="kielland2026120404" author="kielland" series-prev="kielland2026120403">
 <head>
   <title>Præstegaarden</title>
   <subtitle>Af <b>Alexander L. Kielland.</b> (Sluttet.)</subtitle>
@@ -6251,7 +6216,6 @@ Fred med Huset, Fred paa Jord!
   <dates><published>1879-07-13</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="kielland2026120403">nr. 92</a>.</note>
   </notes>
   <!-- Trykt byline: Af Alexander L. Kielland. -->
   <source pages="412-415" facsimile-pages="432-435" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n431/mode/1up"/>
@@ -6398,15 +6362,12 @@ Fred med Huset, Fred paa Jord!
   <dates><published>1879-07-27</published></dates>
 </head>
 <content>
-<text id="bang20261218203" author="bang" lang="da">
+<text id="bang20261218203" author="bang" lang="da" series-prev="bang20261218202">
 <head>
   <title>Vor Realismes Forfattere</title>
   <subtitle>Portrætudkast af <b>Herman Bang</b>. III. S. Schandorph.</subtitle>
   <toctitle>Vor Realismes Forfattere. III. S. Schandorph</toctitle>
   <dates><published>1879-07-27</published></dates>
-  <notes>
-    <note editorial="true">Se også <a poem="bang20261218201">nr. 91</a> og <a poem="bang20261218202">nr. 92</a>.</note>
-  </notes>
   <source pages="425-430" facsimile-pages="445-450" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n444/mode/1up"/>
   <keywords>schandorph,drachmann,jacobsen,holberg,ingemann,shakespeare,bellman,blicher,nielsenanton</keywords>
   <quality>kilde,side</quality>
@@ -6757,7 +6718,6 @@ a <w>Klingelmann.</w></center>
   <dates><published>1879-08-24</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="fibigercdme2026120402">nr. 100</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling fra den jyske Halvø af Elfride Fibiger. -->
   <source pages="462-464" facsimile-pages="482-484" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n481/mode/1up"/>
@@ -6901,7 +6861,7 @@ Lurens og Harpens Klang.
   <dates><published>1879-08-31</published></dates>
 </head>
 <content>
-<text id="fibigercdme2026120402" author="fibigercdme">
+<text id="fibigercdme2026120402" author="fibigercdme" series-prev="fibigercdme2026120401">
 <head>
   <title>Sorte Stefan</title>
   <subtitle>Fortælling fra den jyske Halvø af Elfride Fibiger. (Sluttet.)</subtitle>
@@ -6909,7 +6869,6 @@ Lurens og Harpens Klang.
   <dates><published>1879-08-31</published></dates>
   <notes>
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="fibigercdme2026120401">nr. 99</a>.</note>
   </notes>
   <!-- Trykt byline: Fortælling fra den jyske Halvø af Elfride Fibiger. (Sluttet). -->
   <source pages="469-472" facsimile-pages="489-492" href="https://archive.org/details/ude-og-hjemme-aarg-2/page/n488/mode/1up"/>
@@ -7006,7 +6965,6 @@ Lurens og Harpens Klang.
     <note editorial="true" type="translation-source">Oversættelse af George Vautier: <i><span lang="fr">Le mari de Suzanne</span></i> in: <i>Revue des Deux Mondes, 3e période, bind 21, nr. 4, 15. juni</i>, 1877, s. 860–884.</note>
 
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættes i <a poem="anonym1800dk20261204684">nr. 102</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u3820.htm -->
   <!-- Trykt byline: Af George Vautier, oversat af K. R. -->
@@ -7080,7 +7038,7 @@ Naa ja, jeg maa frem med det: jeg gifter mig. For dig, min bedste og ældste Ven
   <dates><published>1879-09-14</published></dates>
 </head>
 <content>
-<text id="anonym1800dk20261204684" author="anonym1800dk">
+<text id="anonym1800dk20261204684" author="anonym1800dk" series-prev="anonym1800dk20261204683">
 <head>
   <title>Susannes Mand</title>
   <subtitle>Af George Vautier, oversat af K. R. (Fortsat.)</subtitle>
@@ -7090,7 +7048,6 @@ Naa ja, jeg maa frem med det: jeg gifter mig. For dig, min bedste og ældste Ven
     <note editorial="true" type="translation-source">Oversættelse af George Vautier: <i><span lang="fr">Le mari de Suzanne</span></i> in: <i>Revue des Deux Mondes, 3e période, bind 21, nr. 4, 15. juni</i>, 1877, s. 860–884.</note>
 
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204683">nr. 101</a>. Fortsættes i <a poem="anonym1800dk20261204685">nr. 103</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u3820.htm -->
   <!-- Trykt byline: Af George Vautier, oversat af K. R. (Fortsat.) -->
@@ -7259,7 +7216,7 @@ som pryder altid vores Siæl.
   <dates><published>1879-09-21</published></dates>
 </head>
 <content>
-<text id="anonym1800dk20261204685" author="anonym1800dk" ignore-tests="pagebreak-count">
+<text id="anonym1800dk20261204685" author="anonym1800dk" ignore-tests="pagebreak-count" series-prev="anonym1800dk20261204684">
 <head>
   <!-- Sideintervallet omfatter sider uden denne tekst: 502, 503. De bevarede tekstsider og deres præcise overgange er registreret; ingen tomme tekstmarkører er indsat for de mellemliggende sider. -->
   <title>Susannes Mand</title>
@@ -7270,7 +7227,6 @@ som pryder altid vores Siæl.
     <note editorial="true" type="translation-source">Oversættelse af George Vautier: <i><span lang="fr">Le mari de Suzanne</span></i> in: <i>Revue des Deux Mondes, 3e période, bind 21, nr. 4, 15. juni</i>, 1877, s. 860–884.</note>
 
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204684">nr. 102</a>. Fortsættes i <a poem="anonym1800dk20261204686">nr. 104</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u3820.htm -->
   <!-- Trykt byline: Af George Vautier, oversat af K. R. (Fortsat.) -->
@@ -7375,7 +7331,7 @@ som pryder altid vores Siæl.
   <dates><published>1879-09-28</published></dates>
 </head>
 <content>
-<text id="anonym1800dk20261204686" author="anonym1800dk" ignore-tests="period-space">
+<text id="anonym1800dk20261204686" author="anonym1800dk" ignore-tests="period-space" series-prev="anonym1800dk20261204685">
 <head>
   <title>Susannes Mand</title>
   <subtitle>Af George Vautier, oversat af K. R. (Sluttet.)</subtitle>
@@ -7385,7 +7341,6 @@ som pryder altid vores Siæl.
     <note editorial="true" type="translation-source">Oversættelse af George Vautier: <i><span lang="fr">Le mari de Suzanne</span></i> in: <i>Revue des Deux Mondes, 3e période, bind 21, nr. 4, 15. juni</i>, 1877, s. 860–884.</note>
 
     <!-- Fortsættelsesrelationer: samme kildebelagte føljeton. -->
-    <note editorial="true">Fortsættelse fra <a poem="anonym1800dk20261204685">nr. 103</a>.</note>
   </notes>
   <!-- Originaltitel og udgave: https://danskforfatterleksikon.dk/1850u/u3820.htm -->
   <!-- Trykt byline: Af George Vautier, oversat af K. R. (Sluttet.) -->

@@ -36,6 +36,12 @@
     <parent ref="kattegat"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 69. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="acheron">
+    <name>Acheron</name>
+    <type>mythical river</type>
+    <parent ref="greek-underworld"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
+  </place>
   <place id="adriatic-sea">
     <name>Adriaterhavet</name>
     <canonical-name>Adriatic Sea</canonical-name>
@@ -61,6 +67,11 @@
     <name>Agpat</name>
     <type>settlement</type>
     <!-- Ude og Hjemme, s. 385-389. https://archive.org/details/ude-og-hjemme-aarg-5 -->
+  </place>
+  <place id="aigues-mortes">
+    <name>Aigues-Mortes</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="albano-laziale">
     <name>Albano Laziale</name>
@@ -122,12 +133,23 @@
     <alias>Kongens Palais</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="amboise">
+    <name>Amboise</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
   <place id="america">
     <name>Amerika</name>
     <canonical-name>Americas</canonical-name>
     <wikidata>Q828</wikidata>
     <type>continental region</type>
     <alias>America</alias>
+  </place>
+  <place id="amiens">
+    <name>Amiens</name>
+    <wikidata>Q41604</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="amsterdam">
     <name>Amsterdam</name>
@@ -151,6 +173,11 @@
     <parent ref="spain"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12892 -->
+  <place id="anduze">
+    <name>Anduze</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
   <place id="anklam">
     <name>Anklam</name>
     <type>city</type>
@@ -266,6 +293,18 @@
     <type>village</type>
     <parent ref="jutland"/>
   </place>
+  <place id="asmild-kloster">
+    <name>Asmild Kloster</name>
+    <type>monastery</type>
+    <parent ref="jutland"/>
+    <!-- A.C. Meyer: »Viborg« (1906), s. 61-62. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="assistens-cemetery">
+    <name>Assistens Kirkegård</name>
+    <type>cemetery</type>
+    <parent ref="norrebro"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="athens">
     <name>Athen</name>
     <wikidata>Q1524</wikidata>
@@ -283,6 +322,11 @@
     <type>palace</type>
     <alias>Augustenborg</alias>
     <parent ref="als"/>
+  </place>
+  <place id="auran">
+    <name>Auran</name>
+    <type>biblical place</type>
+    <!-- Minerva 1789, bind 17, »Paradisets Beskrivelse«, s. 246-250. -->
   </place>
   <place id="austerlitz">
     <name>Austerlitz</name>
@@ -303,6 +347,11 @@
     <alias>Østerrige</alias>
     <parent ref="europe"/>
   </place>
+  <place id="auvergne">
+    <name>Auvergne</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
   <place id="avalon">
     <name>Avalon</name>
     <type>mythical island</type>
@@ -313,6 +362,11 @@
     <wikidata>Q19279</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="avignon">
+    <name>Avignon</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="babylon">
     <name>Babylon</name>
@@ -408,12 +462,22 @@
     <alias>Bayerland</alias>
     <parent ref="germany"/>
   </place>
+  <place id="belgium">
+    <name>Belgien</name>
+    <wikidata>Q31</wikidata>
+    <type>country</type>
+  </place>
   <place id="bellevue-schierensee">
     <name>Bellevue ved Schierensee</name>
     <type>summerhouse</type>
     <alias>Bellevue</alias>
     <parent ref="herschberg-schierensee"/>
     <note>Lysthuset i Schmidts »Paa en Pille af Bellevue«, Nytaarsgave for Damer 1795, s. 164. Undertitlen stedfæster det på Herschberg i Schirensee i Holsten.</note>
+  </place>
+  <place id="bengal">
+    <name>Bengalen</name>
+    <type>region</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="benitses">
     <name>Benitses</name>
@@ -466,6 +530,12 @@
     <alias>Bienne</alias>
     <parent ref="switzerland"/>
   </place>
+  <place id="bispebjerg">
+    <name>Bispebjerg</name>
+    <type>district</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="bjornkjaer-castle">
     <name>Bjørnkær Voldsted</name>
     <canonical-name>Bjørnkær</canonical-name>
@@ -494,6 +564,17 @@
     <wikidata>Q4204</wikidata>
     <type>mountain range</type>
     <parent ref="germany"/>
+  </place>
+  <place id="blegdamsvej">
+    <name>Blegdamsvej</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="blois">
+    <name>Blois</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="bohemia">
     <name>Bøhmen</name>
@@ -534,6 +615,13 @@
     <type>city</type>
     <parent ref="france"/>
     <!-- Ude og Hjemme, s. 304-306. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="borgvold">
+    <name>Borgvold</name>
+    <type>park</type>
+    <alias>Borgevold</alias>
+    <parent ref="viborg"/>
+    <!-- A.C. Meyer: »Viborg« (1906), s. 61-62. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="bornholm">
     <name>Bornholm</name>
@@ -597,6 +685,12 @@
     <alias>Ponte dei Sospiri</alias>
     <parent ref="venice"/>
   </place>
+  <place id="bringstrup">
+    <name>Bringstrup</name>
+    <type>settlement</type>
+    <parent ref="denmark"/>
+    <!-- Minerva 1789, bind 16, »Til Præsten Hr. J. Bindesbøll«, s. 407-412. -->
+  </place>
   <place id="brittany">
     <name>Bretagne</name>
     <type>region</type>
@@ -608,15 +702,27 @@
     <type>town</type>
     <parent ref="jutland"/>
   </place>
+  <place id="brocken">
+    <name>Bloksbjerg</name>
+    <type>mountain</type>
+    <alias>Brocken</alias>
+    <parent ref="germany"/>
+    <!-- A.C. Meyer: »Fyraften« (1906), s. 85-86. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="brondby">
     <name>Brøndby</name>
     <type>town</type>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
   <place id="bruges">
     <name>Brugge</name>
+    <canonical-name>Bruges</canonical-name>
+    <wikidata>Q12994</wikidata>
     <type>city</type>
     <alias>Brügge</alias>
+    <alias>Brygge</alias>
+    <parent ref="flanders"/>
     <!-- Ude og Hjemme, s. 38. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
   <place id="bruttium">
@@ -675,16 +781,43 @@
     <parent ref="italy"/>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
   </place>
+  <place id="cana">
+    <name>Kana</name>
+    <wikidata>Q431382</wikidata>
+    <type>biblical settlement</type>
+    <parent ref="galilee"/>
+  </place>
   <place id="canaan">
     <name>Kanaan</name>
     <canonical-name>Canaan</canonical-name>
     <wikidata>Q163329</wikidata>
     <type>historical region</type>
   </place>
+  <place id="canton-neuchatel">
+    <name>Neuchâtel</name>
+    <wikidata>Q12738</wikidata>
+    <type>canton</type>
+    <alias>Kanton Neuchâtel</alias>
+    <parent ref="switzerland"/>
+  </place>
   <place id="cap-frehel">
     <name>Cap Fréhel</name>
     <type>cape</type>
     <!-- Ude og Hjemme, s. 278-282. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="cape-colony">
+    <name>Kaplandet</name>
+    <wikidata>Q370736</wikidata>
+    <type>historical region</type>
+    <alias>Kap</alias>
+    <parent ref="africa"/>
+  </place>
+  <place id="cape-farewell">
+    <name>Kap Farvel</name>
+    <type>cape</type>
+    <alias>Cap Farvel</alias>
+    <parent ref="greenland"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="capitoline-hill">
     <name>Kapitol</name>
@@ -750,6 +883,13 @@
     <type>region</type>
     <parent ref="spain"/>
   </place>
+  <place id="caves-of-han">
+    <name>Grotterne ved Han</name>
+    <wikidata>Q571145</wikidata>
+    <type>cave</type>
+    <alias>Grottes de Han</alias>
+    <parent ref="han-sur-lesse"/>
+  </place>
   <place id="cayster">
     <name>Kaystros</name>
     <canonical-name>Küçük Menderes</canonical-name>
@@ -768,11 +908,26 @@
     <parent ref="jutland"/>
     <!-- Det centrale Jylland som geografisk område. Kilde: https://dcapub.au.dk/djfpublikation/djfpdf/DCArapport135.pdf -->
   </place>
+  <place id="cevennes">
+    <name>Cevennerne</name>
+    <type>mountain range</type>
+    <parent ref="france"/>
+  </place>
+  <place id="chambord">
+    <name>Château de Chambord</name>
+    <type>castle</type>
+    <parent ref="france"/>
+  </place>
   <place id="champs-elysees">
     <name>Champs-Élysées</name>
     <type>street</type>
     <parent ref="paris"/>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="chapelle-royale-dreux">
+    <name>Chapelle royale de Dreux</name>
+    <type>chapel</type>
+    <parent ref="dreux"/>
   </place>
   <place id="charlottenborg-exhibition-building">
     <name>Charlottenborg Udstillingsbygning</name>
@@ -800,6 +955,21 @@
     <type>palace</type>
     <alias>Charlottenlund</alias>
     <parent ref="denmark"/>
+  </place>
+  <place id="chateau-amboise">
+    <name>Château d’Amboise</name>
+    <type>castle</type>
+    <parent ref="amboise"/>
+  </place>
+  <place id="chateau-de-blois">
+    <name>Château de Blois</name>
+    <type>castle</type>
+    <parent ref="blois"/>
+  </place>
+  <place id="chenonceau">
+    <name>Château de Chenonceau</name>
+    <type>castle</type>
+    <parent ref="france"/>
   </place>
   <place id="chiese">
     <name>Chiese</name>
@@ -864,6 +1034,13 @@
     <parent ref="rome"/>
     <!-- Ude og Hjemme, s. 47. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="city-hall-square-copenhagen">
+    <name>Rådhuspladsen</name>
+    <type>square</type>
+    <alias>Raadhusplads</alias>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="city-of-london">
     <name>City of London</name>
     <wikidata>Q23311</wikidata>
@@ -911,6 +1088,12 @@
     <alias>Colosseo</alias>
     <parent ref="rome"/>
   </place>
+  <place id="conciergerie">
+    <name>Conciergerie</name>
+    <type>building</type>
+    <alias>Conciergeriet</alias>
+    <parent ref="paris"/>
+  </place>
   <place id="constantinople">
     <name>Konstantinopel</name>
     <type>city</type>
@@ -952,6 +1135,10 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="cuenza">
+    <name>Cuenza</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
+  </place>
   <place id="cumae">
     <name>Cumae</name>
     <wikidata>Q243456</wikidata>
@@ -980,6 +1167,13 @@
     <parent ref="amsterdam"/>
     <!-- Ude og Hjemme, s. 360-361. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="damietta">
+    <name>Damietta</name>
+    <type>city</type>
+    <alias>Damiata</alias>
+    <parent ref="egypt"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
+  </place>
   <place id="dangleterre">
     <name>Hotel d’Angleterre</name>
     <type>hotel</type>
@@ -1003,6 +1197,11 @@
     <name>Darmstadt</name>
     <wikidata>Q2973</wikidata>
     <type>city</type>
+  </place>
+  <place id="dauphine">
+    <name>Dauphiné</name>
+    <type>historical region</type>
+    <parent ref="france"/>
   </place>
   <place id="delphi">
     <name>Delfi</name>
@@ -1030,6 +1229,18 @@
     <type>island/urban district</type>
     <alias>Diurgaarden</alias>
     <parent ref="stockholm"/>
+  </place>
+  <place id="djursland">
+    <name>Djursland</name>
+    <wikidata>Q906866</wikidata>
+    <type>peninsula</type>
+    <parent ref="jutland"/>
+  </place>
+  <place id="domodossola">
+    <name>Domodossola</name>
+    <type>town</type>
+    <parent ref="italy"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="dover">
     <name>Dover</name>
@@ -1059,6 +1270,11 @@
     <type>city</type>
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 126-128. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="dreux">
+    <name>Dreux</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="dronninggaard">
     <name>Dronninggård</name>
@@ -1094,9 +1310,23 @@
     <alias>Dybbølbankes Mølle</alias>
     <parent ref="dybbol-banke"/>
   </place>
+  <place id="dyrehavsbakken">
+    <name>Dyrehavsbakken</name>
+    <type>park</type>
+    <alias>Bakken</alias>
+    <parent ref="denmark"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="ebro">
     <name>Ebro</name>
     <type>river</type>
+  </place>
+  <place id="eckernfoerde-bay">
+    <name>Eckernförde Fjord</name>
+    <wikidata>Q524958</wikidata>
+    <type>fjord</type>
+    <alias>Egernførde Fjord</alias>
+    <parent ref="germany"/>
   </place>
   <place id="eden">
     <name>Eden</name>
@@ -1119,6 +1349,13 @@
     <alias>Ægypten</alias>
     <alias>Ægypt</alias>
     <parent ref="africa"/>
+  </place>
+  <place id="eider">
+    <name>Ejderen</name>
+    <type>river</type>
+    <alias>Ejd'ren</alias>
+    <parent ref="germany"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="eiger">
     <name>Eiger</name>
@@ -1152,6 +1389,12 @@
     <name>Elben</name>
     <type>river</type>
     <alias>Elbe</alias>
+  </place>
+  <place id="elis">
+    <name>Elis</name>
+    <type>historical region</type>
+    <parent ref="greece"/>
+    <!-- A.C. Meyer: »Hellas« (1906), s. 90-93. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="elysium">
     <name>Elysium</name>
@@ -1213,6 +1456,13 @@
     <type>town</type>
     <parent ref="holstein"/>
   </place>
+  <place id="evian-les-bains">
+    <name>Évian-les-Bains</name>
+    <type>town</type>
+    <alias>Evian</alias>
+    <parent ref="haute-savoie"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="extremadura">
     <name>Extremadura</name>
     <type>region</type>
@@ -1271,6 +1521,12 @@
     <wikidata>Q82670</wikidata>
     <type>city</type>
     <parent ref="italy"/>
+  </place>
+  <place id="finderup-lade">
+    <name>Finderup Lade</name>
+    <type>historical site</type>
+    <parent ref="jutland"/>
+    <!-- A.C. Meyer: »Viborg« (1906), s. 61-62. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="finland">
     <name>Finland</name>
@@ -1441,6 +1697,12 @@
     <parent ref="zealand"/>
     <note>Lokaliteten ved Furesøen nordvest for København.</note>
   </place>
+  <place id="frederikssund">
+    <name>Frederikssund</name>
+    <type>town</type>
+    <parent ref="zealand"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="frederiksvaerk">
     <name>Frederiksværk</name>
     <type>town</type>
@@ -1522,6 +1784,13 @@
     <parent ref="christianshavn"/>
     <!-- Kilde: https://www.kb.dk/e-mat/dod/130020578743.pdf#page=19 -->
   </place>
+  <place id="gammeltorv">
+    <name>Gammeltorv</name>
+    <type>square</type>
+    <alias>Gammel Torv</alias>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="ganges">
     <name>Ganges</name>
     <type>river</type>
@@ -1542,6 +1811,13 @@
     <parent ref="denmark"/>
     <!-- Kilde: https://garderhojfort.dk/historien/fortets-historie/ -->
   </place>
+  <place id="gare-de-lyon">
+    <name>Gare de Lyon</name>
+    <type>railway station</type>
+    <alias>Lyonerbanegaarden</alias>
+    <parent ref="paris"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="garigliano-river">
     <name>Garigliano</name>
     <wikidata>Q287568</wikidata>
@@ -1557,12 +1833,27 @@
     <parent ref="corfu"/>
     <!-- Ude og Hjemme, s. 613-619. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="gasvaerksvej">
+    <name>Gasværksvej</name>
+    <type>street</type>
+    <alias>Gasvejen</alias>
+    <parent ref="vesterbro"/>
+    <!-- A.C. Meyer: »Midnat« (1906), s. 5-6. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+    <!-- https://slaegtsbibliotek.dk/921363.pdf#page=15 -->
+  </place>
   <place id="gauerslund-churchyard">
     <name>Gauerslund Kirkegård</name>
     <type>cemetery</type>
     <alias>Gaverslund Kirkegaard</alias>
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 63. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="geel">
+    <name>Geel</name>
+    <wikidata>Q464454</wikidata>
+    <type>town</type>
+    <alias>Gheel</alias>
+    <parent ref="belgium"/>
   </place>
   <place id="geneva">
     <name>Genève</name>
@@ -1615,6 +1906,11 @@
     <wikidata>Q202451</wikidata>
     <type>commune</type>
     <alias>Gens</alias>
+  </place>
+  <place id="gibraltar">
+    <name>Gibraltar</name>
+    <type>territory</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="gimle">
     <name>Gimle</name>
@@ -1736,6 +2032,13 @@
     <wikidata>Q8810</wikidata>
     <type>city</type>
     <parent ref="spain"/>
+  </place>
+  <place id="grande-chartreuse">
+    <name>Grande Chartreuse</name>
+    <wikidata>Q180709</wikidata>
+    <type>monastery</type>
+    <alias>Chartreuse</alias>
+    <parent ref="france"/>
   </place>
   <place id="grathe-heath">
     <name>Grathe Hede</name>
@@ -1900,11 +2203,24 @@
     <alias>Hainen</alias>
     <parent ref="goettingen"/>
   </place>
+  <place id="halden">
+    <name>Halden</name>
+    <type>town</type>
+    <alias>Frederikshald</alias>
+    <parent ref="norway"/>
+    <!-- Minerva 1789, bind 17, »Ole Svendsen Bakkes Minde«, s. 398-405. -->
+  </place>
   <place id="halland">
     <name>Halland</name>
     <type>region</type>
     <parent ref="sweden"/>
     <!-- Ude og Hjemme, s. 405-408. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="halmtorvet-old">
+    <name>Det gamle Halmtorv</name>
+    <type>square</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="hamburg">
     <name>Hamborg</name>
@@ -1918,6 +2234,13 @@
     <canonical-name>Hamelin</canonical-name>
     <wikidata>Q4062</wikidata>
     <type>city</type>
+  </place>
+  <place id="han-sur-lesse">
+    <name>Han-sur-Lesse</name>
+    <wikidata>Q1026218</wikidata>
+    <type>village</type>
+    <alias>Han</alias>
+    <parent ref="belgium"/>
   </place>
   <place id="handegg-falls">
     <name>Handeckfaldet</name>
@@ -1962,6 +2285,12 @@
     <type>ancient city</type>
     <alias>Charan</alias>
   </place>
+  <place id="harboore">
+    <name>Harboøre</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+    <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
   <place id="harburg-hamburg">
     <name>Harburg</name>
     <wikidata>Q3489</wikidata>
@@ -1975,6 +2304,19 @@
     <wikidata>Q689705</wikidata>
     <type>valley</type>
     <alias>Hasli</alias>
+  </place>
+  <place id="haute-savoie">
+    <name>Haute-Savoie</name>
+    <type>department</type>
+    <alias>Haute Savoie</alias>
+    <parent ref="france"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="heaven">
+    <name>Himlen</name>
+    <type>biblical place</type>
+    <alias>Himmerige</alias>
+    <!-- Minerva 1789, bind 17, »Helvedes Beskrivelse«, s. 241-242. -->
   </place>
   <place id="heidelberg">
     <name>Heidelberg</name>
@@ -2004,6 +2346,12 @@
     <alias>Helene Kilde</alias>
     <parent ref="tisvilde"/>
   </place>
+  <place id="helgenaes">
+    <name>Helgenæs</name>
+    <wikidata>Q117357</wikidata>
+    <type>peninsula</type>
+    <parent ref="djursland"/>
+  </place>
   <place id="helheim">
     <name>Helheim</name>
     <canonical-name>Hel</canonical-name>
@@ -2020,6 +2368,11 @@
     <name>Helgoland</name>
     <type>island</type>
     <alias>Hælgoland</alias>
+  </place>
+  <place id="hell">
+    <name>Helvede</name>
+    <type>biblical place</type>
+    <!-- Minerva 1789, bind 17, »Helvedes Beskrivelse«, s. 241-242. -->
   </place>
   <place id="hellebaek">
     <name>Hellebæk</name>
@@ -2150,17 +2503,42 @@
     <parent ref="copenhagen"/>
     <!-- Hotel Bristol på Rådhuspladsen er registreret i Københavns Kommunes oversigt: https://www.kk.dk/sites/default/files/2024-07/Oversigt%20over%20pr%C3%A6mieringer%20i%20K%C3%B8benhavns%20Kommune%20i%20%C3%A5rene%201903-2024.pdf -->
   </place>
+  <place id="hotel-skagen">
+    <name>Hotel Skagen</name>
+    <type>hotel</type>
+    <parent ref="skagen"/>
+    <!-- A.C. Meyer: »Gallionernes Hal« (1911), s. 85-87. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
   <place id="hougoumont">
     <name>Hougoumont</name>
     <type>estate</type>
     <alias>Hougomont</alias>
     <!-- Ude og Hjemme, s. 285-286. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="hovedvagten-copenhagen">
+    <name>Hovedvagten</name>
+    <type>building</type>
+    <parent ref="kongens-nytorv"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="hull">
+    <name>Hull</name>
+    <type>city</type>
+    <alias>Kingston upon Hull</alias>
+    <parent ref="england"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="hungary">
     <name>Ungarn</name>
     <wikidata>Q28</wikidata>
     <type>country</type>
     <parent ref="europe"/>
+  </place>
+  <place id="hunosogaard">
+    <name>Hunosøgaard</name>
+    <type>estate</type>
+    <parent ref="moen"/>
+    <!-- A.C. Meyer: »Møen« (1906), s. 59. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="iceland">
     <name>Island</name>
@@ -2202,6 +2580,11 @@
     <wikidata>Q1735</wikidata>
     <type>city</type>
     <parent ref="tyrol"/>
+  </place>
+  <place id="ionia">
+    <name>Ionien</name>
+    <type>region</type>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="ireland">
     <name>Irland</name>
@@ -2272,6 +2655,12 @@
     <type>town</type>
     <alias>Jellinge</alias>
     <parent ref="jutland"/>
+  </place>
+  <place id="jena">
+    <name>Jena</name>
+    <type>city</type>
+    <parent ref="germany"/>
+    <!-- A.C. Meyer: »Tiden« (1911), s. 31-32. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
   <place id="jericho">
     <name>Jeriko</name>
@@ -2547,6 +2936,12 @@
     <type>city</type>
     <alias>Corsøer</alias>
   </place>
+  <place id="krabbesholm-skive">
+    <name>Krabbesholm</name>
+    <type>manor</type>
+    <parent ref="skive"/>
+    <!-- A.C. Meyer: »Skive« (1906), s. 60. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="krakow">
     <name>Kraków</name>
     <type>city</type>
@@ -2758,12 +3153,27 @@
     <type>lake</type>
     <alias>Thunersee</alias>
   </place>
+  <place id="lake-vanern">
+    <name>Vänern</name>
+    <wikidata>Q173596</wikidata>
+    <type>lake</type>
+    <alias>Venern</alias>
+    <parent ref="sweden"/>
+  </place>
   <place id="lake-zurich">
     <name>Zürichsøen</name>
     <canonical-name>Lake Zurich</canonical-name>
     <wikidata>Q14407</wikidata>
     <type>lake</type>
     <alias>Zürichsee</alias>
+  </place>
+  <place id="lammeparken">
+    <name>Lammeparken</name>
+    <type>lake</type>
+    <alias>Lammekæret</alias>
+    <parent ref="norrebro"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+    <!-- https://www.kb.dk/e-mat/dod/130020905396.pdf#page=8 -->
   </place>
   <place id="langeland">
     <name>Langeland</name>
@@ -2776,12 +3186,24 @@
     <type>manor</type>
     <parent ref="funen"/>
   </place>
+  <place id="languedoc">
+    <name>Languedoc</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
   <place id="laufen-castle">
     <name>Schloss Laufen</name>
     <type>castle</type>
     <alias>Laufen</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="le-locle">
+    <name>Le Locle</name>
+    <wikidata>Q64093</wikidata>
+    <type>town</type>
+    <alias>Locle</alias>
+    <parent ref="canton-neuchatel"/>
   </place>
   <place id="leipzig">
     <name>Leipzig</name>
@@ -2794,6 +3216,10 @@
     <type>town</type>
     <alias>Leire</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="leona">
+    <name>Leona</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
   </place>
   <place id="lethe">
     <name>Lethe</name>
@@ -2824,6 +3250,13 @@
     <alias>Linth-Canalen</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="lisbon">
+    <name>Lissabon</name>
+    <wikidata>Q597</wikidata>
+    <type>city</type>
+    <alias>Lisboa</alias>
+    <parent ref="portugal"/>
   </place>
   <place id="liselund">
     <name>Liselund</name>
@@ -2978,6 +3411,12 @@
     <type>city</type>
     <parent ref="spain"/>
   </place>
+  <place id="magdeburg">
+    <name>Magdeburg</name>
+    <wikidata>Q1733</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="main-river">
     <name>Main</name>
     <wikidata>Q1670</wikidata>
@@ -3013,6 +3452,12 @@
     <wikidata>Q2119</wikidata>
     <type>city</type>
     <alias>Manheim</alias>
+  </place>
+  <place id="marathon">
+    <name>Marathon</name>
+    <type>town</type>
+    <parent ref="greece"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="marienlyst-helsingor">
     <name>Marienlyst</name>
@@ -3077,6 +3522,19 @@
     <wikidata>Q5715</wikidata>
     <type>ancient city</type>
     <parent ref="egypt"/>
+  </place>
+  <place id="menton">
+    <name>Menton</name>
+    <wikidata>Q180083</wikidata>
+    <type>town</type>
+    <alias>Mentona</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="messina">
+    <name>Messina</name>
+    <type>city</type>
+    <parent ref="sicily"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
   <place id="mettenberg">
     <name>Mettenberg</name>
@@ -3143,6 +3601,21 @@
     <type>mountain</type>
     <alias>Munken</alias>
   </place>
+  <place id="mollegade">
+    <name>Møllegade</name>
+    <type>street</type>
+    <alias>Møllevej</alias>
+    <parent ref="norrebro"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+    <!-- https://dengang.dk/noerrebro-et-kvarter-i-byen/ -->
+  </place>
+  <place id="mols">
+    <name>Mols</name>
+    <wikidata>Q659704</wikidata>
+    <type>peninsula</type>
+    <alias>Molsland</alias>
+    <parent ref="djursland"/>
+  </place>
   <place id="mons-klint">
     <name>Møns Klint</name>
     <wikidata>Q1517331</wikidata>
@@ -3180,6 +3653,11 @@
     <parent ref="california"/>
     <!-- Ude og Hjemme, s. 529-534. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <place id="montpellier">
+    <name>Montpellier</name>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="moriah">
     <name>Moria</name>
     <canonical-name>Moriah</canonical-name>
@@ -3196,11 +3674,28 @@
     <alias>Morocco</alias>
     <parent ref="africa"/>
   </place>
+  <place id="mors">
+    <name>Mors</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
+  <place id="morven">
+    <name>Morven</name>
+    <type>literary place</type>
+    <!-- Minerva 1789, bind 18, »Til min Lampe«, s. 397-400. -->
+  </place>
   <place id="moscow">
     <name>Moskva</name>
     <type>city</type>
     <alias>Moskwa</alias>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="moselle">
+    <name>Mosel</name>
+    <wikidata>Q1667</wikidata>
+    <type>river</type>
+    <alias>Moselle</alias>
   </place>
   <place id="mosken">
     <name>Mosken</name>
@@ -3231,6 +3726,12 @@
     <name>Karmel</name>
     <type>mountain range</type>
     <alias>Carmel</alias>
+  </place>
+  <place id="mount-casius">
+    <name>Kasius</name>
+    <type>mountain</type>
+    <alias>Mount Casius</alias>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="mount-circeo">
     <name>Monte Circeo</name>
@@ -3329,6 +3830,19 @@
     <alias>Ræsbyholm</alias>
     <note>Teksten har Næsbyholm; titelvarianten er registreret som alias.</note>
   </place>
+  <place id="naesbyhoved-castle">
+    <name>Næsbyhoved Slot</name>
+    <type>castle</type>
+    <alias>Næsbyehoveds Slot</alias>
+    <parent ref="odense"/>
+    <!-- Minerva 1789, bind 17, »Tanker«, s. 384-390. -->
+  </place>
+  <place id="naestved">
+    <name>Næstved</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="nagasaki">
     <name>Nagasaki</name>
     <type>city</type>
@@ -3410,6 +3924,13 @@
     <type>town</type>
     <parent ref="switzerland"/>
   </place>
+  <place id="niels-ebbesens-vej">
+    <name>Niels Ebbesens Vej</name>
+    <type>street</type>
+    <alias>Niels Ebbesensvej</alias>
+    <parent ref="frederiksberg"/>
+    <!-- A.C. Meyer: »Sporvognskonduktøren« (1906), s. 77-78. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="niesen">
     <name>Niesen</name>
     <wikidata>Q16693</wikidata>
@@ -3429,6 +3950,11 @@
     <name>Nilen</name>
     <type>river</type>
     <parent ref="africa"/>
+  </place>
+  <place id="nimes">
+    <name>Nîmes</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="nogent-sur-marne">
     <name>Nogent-sur-Marne</name>
@@ -3468,12 +3994,37 @@
     <parent ref="france"/>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="norre-alle">
+    <name>Nørre Allé</name>
+    <type>street</type>
+    <alias>Nørr'allé</alias>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="norre-faelled">
+    <name>Nørrefælled</name>
+    <type>locality</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="norre-herlev-parish">
     <name>Nørre Herlev Sogn</name>
     <type>parish</type>
     <alias>Herløv</alias>
     <parent ref="zealand"/>
     <!-- Kilde: https://trap5.lex.dk/sogn/noerre-herlev-sogn-lynge-frederiksborg-herred/ -->
+  </place>
+  <place id="norrebro">
+    <name>Nørrebro</name>
+    <type>district</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="norreport-copenhagen">
+    <name>Nørreport</name>
+    <type>historical site</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="norreskoven-vejle">
     <name>Nørreskoven ved Vejle</name>
@@ -3540,6 +4091,17 @@
     <alias>Holmgård</alias>
     <parent ref="russia"/>
   </place>
+  <place id="ny-carlsberg-glyptotek">
+    <name>Ny Carlsberg Glyptotek</name>
+    <type>museum</type>
+    <parent ref="copenhagen"/>
+  </place>
+  <place id="nyboder">
+    <name>Nyboder</name>
+    <type>district</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Nyboder« (1911), s. 83-84. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
   <place id="nyborg">
     <name>Nyborg</name>
     <wikidata>Q3530435</wikidata>
@@ -3576,6 +4138,12 @@
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
+  <place id="olympia">
+    <name>Olympia</name>
+    <type>archaeological site</type>
+    <parent ref="greece"/>
+    <!-- A.C. Meyer: »Hellas« (1906), s. 90-93. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="opplandene">
     <name>Oplandene</name>
     <canonical-name>Opplandene</canonical-name>
@@ -3587,6 +4155,11 @@
     <name>Øresund</name>
     <wikidata>Q104662</wikidata>
     <type>strait</type>
+  </place>
+  <place id="orleans">
+    <name>Orléans</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="oscarshall">
     <name>Oscarshall</name>
@@ -3665,6 +4238,11 @@
     <alias>Houses of Parliament</alias>
     <parent ref="london"/>
   </place>
+  <place id="palais-de-industrie">
+    <name>Palais de l’Industrie</name>
+    <type>building</type>
+    <parent ref="paris"/>
+  </place>
   <place id="palatine-hill">
     <name>Palatinerhøjen</name>
     <canonical-name>Palatine Hill</canonical-name>
@@ -3706,16 +4284,34 @@
     <alias>Parnas</alias>
     <parent ref="greece"/>
   </place>
+  <place id="parthenon">
+    <name>Parthenon</name>
+    <type>building</type>
+    <parent ref="athens"/>
+    <!-- A.C. Meyer: »Hellas« (1906), s. 90-93. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="pavia">
     <name>Pavia</name>
     <wikidata>Q6259</wikidata>
     <type>city</type>
     <parent ref="italy"/>
   </place>
+  <place id="pere-lachaise">
+    <name>Père Lachaise</name>
+    <type>cemetery</type>
+    <alias>Père-Lachaise</alias>
+    <parent ref="paris"/>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
   <place id="persia">
     <name>Persien</name>
     <type>region</type>
     <!-- Ude og Hjemme, s. 71-74. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="peru">
+    <name>Peru</name>
+    <type>country</type>
+    <!-- Minerva 1789, bind 16, »Eensomhed og Tungsind«, s. 61-65. -->
   </place>
   <place id="perugia">
     <name>Perugia</name>
@@ -3729,6 +4325,13 @@
     <alias>St. Pirminsberg</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
+  </place>
+  <place id="phlegethon">
+    <name>Flegethon</name>
+    <type>mythical river</type>
+    <alias>Phlegeton</alias>
+    <parent ref="greek-underworld"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="piazza-del-popolo">
     <name>Piazza del Popolo</name>
@@ -3794,6 +4397,11 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 101-106. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="pont-neuf">
+    <name>Pont Neuf</name>
+    <type>bridge</type>
+    <parent ref="paris"/>
+  </place>
   <place id="ponte-milvio">
     <name>Ponte Milvio</name>
     <wikidata>Q1127325</wikidata>
@@ -3811,6 +4419,12 @@
     <alias>Pontinske Sumper</alias>
     <alias>Agro Pontino</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="port-arthur">
+    <name>Port Arthur</name>
+    <type>city</type>
+    <parent ref="china"/>
+    <!-- A.C. Meyer: »Port Arthur« (1906), s. 57-58. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="portici">
     <name>Portici</name>
@@ -3851,6 +4465,11 @@
   <place id="pyrenees">
     <name>Pyrenæerne</name>
     <type>mountain range</type>
+  </place>
+  <place id="quartier-latin">
+    <name>Quartier Latin</name>
+    <type>quarter</type>
+    <parent ref="paris"/>
   </place>
   <place id="randbol">
     <name>Randbøl</name>
@@ -3942,6 +4561,12 @@
     <type>city</type>
     <parent ref="jutland"/>
   </place>
+  <place id="ribe-cathedral">
+    <name>Ribe Domkirke</name>
+    <wikidata>Q700070</wikidata>
+    <type>cathedral</type>
+    <parent ref="ribe"/>
+  </place>
   <place id="riberhus">
     <name>Riberhus</name>
     <type>castle ruin</type>
@@ -4004,6 +4629,12 @@
     <type>town/comune</type>
     <alias>Rocca de Papa</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="roe-bornholm">
+    <name>Rø</name>
+    <type>village</type>
+    <parent ref="bornholm"/>
+    <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
   <place id="roman-forum">
     <name>Forum Romanum</name>
@@ -4179,12 +4810,33 @@
     <parent ref="france"/>
     <!-- Ude og Hjemme, s. 104–105. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="saint-denis">
+    <name>Saint-Denis</name>
+    <type>city</type>
+    <alias>St. Dénis</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="saint-germain-des-pres">
+    <name>Saint-Germain-des-Prés</name>
+    <type>church</type>
+    <parent ref="paris"/>
+  </place>
+  <place id="saint-helena">
+    <name>Sankt Helena</name>
+    <type>island</type>
+    <!-- A.C. Meyer: »Tiden« (1911), s. 31-32. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
   <place id="saint-jean-cliffs">
     <name>Saint-Jean-klipperne</name>
     <canonical-name>Falaises de Saint-Jean</canonical-name>
     <type>cliffs</type>
     <alias>St. Jean</alias>
     <parent ref="geneva"/>
+  </place>
+  <place id="saint-laurent-du-pont">
+    <name>Saint-Laurent-du-Pont</name>
+    <type>town</type>
+    <parent ref="france"/>
   </place>
   <place id="saint-malo">
     <name>Saint-Malo</name>
@@ -4202,6 +4854,25 @@
     <type>city</type>
     <alias>Petersborg</alias>
     <!-- Ude og Hjemme, s. 241-243. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="saint-thomas">
+    <name>Sankt Thomas</name>
+    <type>island</type>
+    <alias>St. Thomas</alias>
+    <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="saksogade">
+    <name>Saxogade</name>
+    <type>street</type>
+    <alias>Saksogade</alias>
+    <parent ref="vesterbro"/>
+    <!-- A.C. Meyer: »Don Juan i Saksogade« (1911), s. 105-106. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
+  <place id="salamis">
+    <name>Salamis</name>
+    <type>island</type>
+    <parent ref="greece"/>
+    <!-- A.C. Meyer: »Hellas« (1906), s. 90-93. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="salerno">
     <name>Salerno</name>
@@ -4431,6 +5102,17 @@
     <type>fictional</type>
     <!-- Ude og Hjemme, s. 406-411. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="seleucia">
+    <name>Seleucia</name>
+    <type>ancient city</type>
+    <!-- Minerva 1789, bind 17, »Paradisets Beskrivelse«, s. 246-250. -->
+  </place>
+  <place id="sempach">
+    <name>Sempach</name>
+    <wikidata>Q7151</wikidata>
+    <type>town</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="senegal">
     <name>Senegal</name>
     <type>country</type>
@@ -4446,6 +5128,11 @@
     <type>country</type>
     <alias>Serpien</alias>
     <parent ref="balkan"/>
+  </place>
+  <place id="serbonian-bog">
+    <name>Den serboniske sump</name>
+    <type>wetland</type>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="seville">
     <name>Sevilla</name>
@@ -4520,6 +5207,25 @@
     <parent ref="vatican-city"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="skaelskoer">
+    <name>Skælskør</name>
+    <wikidata>Q1668279</wikidata>
+    <type>town</type>
+    <alias>Skelskør</alias>
+    <parent ref="zealand"/>
+  </place>
+  <place id="skaelskoer-fjord">
+    <name>Skælskør Fjord</name>
+    <type>fjord</type>
+    <parent ref="zealand"/>
+    <!-- https://www.bykontoret.dk/om-skaelskoer/ -->
+  </place>
+  <place id="skaelskoer-nor">
+    <name>Skælskør Nor</name>
+    <wikidata>Q31193475</wikidata>
+    <type>lake</type>
+    <parent ref="zealand"/>
+  </place>
   <place id="skagen">
     <name>Skagen</name>
     <type>town</type>
@@ -4547,6 +5253,12 @@
     <type>park</type>
     <parent ref="jutland"/>
   </place>
+  <place id="skive">
+    <name>Skive</name>
+    <type>town</type>
+    <parent ref="jutland"/>
+    <!-- A.C. Meyer: »Skive« (1906), s. 60. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="skjern-aa">
     <name>Skjern Å</name>
     <wikidata>Q2025017</wikidata>
@@ -4564,6 +5276,14 @@
     <alias>Skogkloster</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="skydebanen-copenhagen">
+    <name>Skydebanen</name>
+    <type>building</type>
+    <alias>Kongens Skydebane</alias>
+    <parent ref="vesterbro"/>
+    <!-- A.C. Meyer: »Natligt Møde« (1906), s. 8-10. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+    <!-- https://arkivet.thorvaldsensmuseum.dk/people/skydeselskabet -->
+  </place>
   <place id="skyttehuset-vejle">
     <name>Skyttehuset i Vejle</name>
     <type>building</type>
@@ -4574,6 +5294,12 @@
     <name>Slagelse</name>
     <wikidata>Q3414556</wikidata>
     <type>city</type>
+  </place>
+  <place id="sletterhage-lighthouse">
+    <name>Sletterhage Fyr</name>
+    <wikidata>Q2294118</wikidata>
+    <type>lighthouse</type>
+    <parent ref="helgenaes"/>
   </place>
   <place id="snolderod">
     <name>Snolderød</name>
@@ -4615,6 +5341,13 @@
     <wikidata>Q943209</wikidata>
     <type>volcanic crater</type>
     <parent ref="italy"/>
+  </place>
+  <place id="sommerspiret">
+    <name>Sommerspiret</name>
+    <type>cliff</type>
+    <alias>Sommerspir</alias>
+    <parent ref="mons-klint"/>
+    <!-- A.C. Meyer: »Møen« (1906), s. 59. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
   <place id="sonderborg">
     <name>Sønderborg</name>
@@ -4785,6 +5518,10 @@
     <alias>Île Saint-Pierre</alias>
     <parent ref="lake-biel"/>
   </place>
+  <place id="stachir">
+    <name>Stachir</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q1614152 -->
   <place id="stavanger">
     <name>Stavanger</name>
@@ -4803,6 +5540,12 @@
     <type>cliff</type>
     <alias>Stevens Klint</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="stige-fjord">
+    <name>Stige Fjord</name>
+    <type>fjord</type>
+    <alias>Stigefiord</alias>
+    <!-- Minerva 1789, bind 17, »Tanker«, s. 384-390. -->
   </place>
   <place id="stiklestad">
     <name>Stiklestad</name>
@@ -4856,6 +5599,12 @@
     <type>city</type>
     <alias>Strasborg</alias>
     <alias>Strassburg</alias>
+  </place>
+  <place id="stroget">
+    <name>Strøget</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Don Juan i Saksogade« (1911), s. 105-106. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
   <place id="stuttgart">
     <name>Stuttgart</name>
@@ -4923,6 +5672,12 @@
     <type>island</type>
     <alias>Thorsing</alias>
   </place>
+  <place id="tagus">
+    <name>Tajo</name>
+    <wikidata>Q14294</wikidata>
+    <type>river</type>
+    <alias>Tejo</alias>
+  </place>
   <place id="tahiti">
     <name>Tahiti</name>
     <type>island</type>
@@ -4966,6 +5721,13 @@
     <type>mountain range</type>
     <parent ref="greece"/>
   </place>
+  <place id="tempe-valley">
+    <name>Tempedalen</name>
+    <type>valley</type>
+    <alias>Tempe</alias>
+    <parent ref="thessaly"/>
+    <!-- Minerva 1789, bind 17, »Lighed med Apol«, s. 115. -->
+  </place>
   <place id="terni">
     <name>Terni</name>
     <wikidata>Q8621</wikidata>
@@ -4984,6 +5746,12 @@
     <wikidata>Q19686</wikidata>
     <type>river</type>
     <parent ref="england"/>
+  </place>
+  <place id="the-hague">
+    <name>Haag</name>
+    <type>city</type>
+    <parent ref="netherlands"/>
+    <!-- A.C. Meyer: »Det store Stævne« (1911), s. 40-41. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
   <place id="thessaly">
     <name>Thessalien</name>
@@ -5098,6 +5866,22 @@
     <type>tower</type>
     <parent ref="seville"/>
   </place>
+  <place id="tour-de-constance">
+    <name>Tour de Constance</name>
+    <type>tower</type>
+    <alias>Constancetaarnet</alias>
+    <parent ref="aigues-mortes"/>
+  </place>
+  <place id="touraine">
+    <name>Touraine</name>
+    <type>historical region</type>
+    <parent ref="france"/>
+  </place>
+  <place id="tours">
+    <name>Tours</name>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="tower-of-arnolfo">
     <name>Arnolfos Tårn</name>
     <canonical-name>Torre di Arnolfo</canonical-name>
@@ -5162,6 +5946,12 @@
     <alias>Nidaros</alias>
     <parent ref="norway"/>
   </place>
+  <place id="troy">
+    <name>Troja</name>
+    <type>ancient city</type>
+    <alias>Ilium</alias>
+    <!-- Minerva 1789, bind 18, »Til min Lampe«, s. 397-400. -->
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q43 -->
   <place id="tude-aa">
     <name>Tude Å</name>
@@ -5178,6 +5968,13 @@
     <name>Tyrkiet</name>
     <wikidata>Q43</wikidata>
     <type>country</type>
+  </place>
+  <place id="tuscany">
+    <name>Toscana</name>
+    <wikidata>Q1273</wikidata>
+    <type>region</type>
+    <alias>Toskana</alias>
+    <parent ref="italy"/>
   </place>
   <place id="tusculum">
     <name>Tusculum</name>
@@ -5438,6 +6235,12 @@
     <parent ref="switzerland"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="via-appia">
+    <name>Via Appia</name>
+    <wikidata>Q189417</wikidata>
+    <type>road</type>
+    <parent ref="italy"/>
+  </place>
   <place id="via-aurora-rome">
     <name>Via Aurora i Rom</name>
     <canonical-name>Via Aurora</canonical-name>
@@ -5500,6 +6303,17 @@
     <type>park</type>
     <parent ref="rome"/>
   </place>
+  <place id="villeneuve-les-avignon">
+    <name>Villeneuve-lès-Avignon</name>
+    <type>town</type>
+    <parent ref="france"/>
+  </place>
+  <place id="vimmelskaftet">
+    <name>Vimmelskaftet</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- A.C. Meyer: »Hov, Vægter —« (1906), s. 13-15. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
   <place id="vinding-folk-high-school">
     <name>Vinding Folkehøjskole</name>
     <type>school</type>
@@ -5539,6 +6353,11 @@
     <alias>Weichsel</alias>
     <alias>Weichselfloden</alias>
     <parent ref="poland"/>
+  </place>
+  <place id="volta-river">
+    <name>Volta</name>
+    <type>river</type>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
   </place>
   <place id="volturno">
     <name>Volturno</name>
@@ -5591,6 +6410,12 @@
     <parent ref="jutland"/>
     <!-- Vrønding i Tamdrup Sogn ved Horsens. Kilde: https://kommuneplan2021.horsens.dk/tillaeg/2021-12-tematillaeg-for-landsbyerne/opslagsvaerk-over-fremtidige-muligheder-i-landsbyerne/vroending/ -->
   </place>
+  <place id="wagram">
+    <name>Wagram</name>
+    <type>locality</type>
+    <parent ref="austria"/>
+    <!-- A.C. Meyer: »Tiden« (1911), s. 31-32. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
   <place id="walensee">
     <name>Walensee</name>
     <type>lake</type>
@@ -5608,6 +6433,12 @@
     <name>Waterloo</name>
     <type>town</type>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="weimar">
+    <name>Weimar</name>
+    <wikidata>Q3955</wikidata>
+    <type>city</type>
+    <parent ref="thuringia"/>
   </place>
   <place id="wendland-baltic">
     <name>Venden</name>
@@ -5633,6 +6464,13 @@
     <wikidata>Q1721</wikidata>
     <type>city</type>
     <alias>Wisbaden</alias>
+  </place>
+  <place id="windsor-forest">
+    <name>Windsor Forest</name>
+    <type>forest</type>
+    <alias>Windsors Lunde</alias>
+    <parent ref="england"/>
+    <!-- Minerva 1789, bind 16, »Eensomhed og Tungsind«, s. 61-65. -->
   </place>
   <place id="winkel-rheingau">
     <name>Winkel</name>
