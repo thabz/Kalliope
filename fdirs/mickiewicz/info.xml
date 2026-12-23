@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="mickiewicz" country="un" nationality="pl" lang="pl" type="poet">
+  <name>
+    <firstname>Adam</firstname>
+    <lastname>Mickiewicz</lastname>
+    <fullname>Adam Bernard Mickiewicz</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1798-12-24</date>
+      <place>Zavossie</place>
+    </born>
+    <dead>
+      <date>1855-11-26</date>
+      <place>Istanbul</place>
+    </dead>
+  </period>
+  <literary-periods>pl-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q79822</wikidata>
+    <wikipedia-da>Adam Mickiewicz</wikipedia-da>
+    <wikipedia-en>Adam Mickiewicz</wikipedia-en>
+    <wikipedia-fr>Adam Mickiewicz</wikipedia-fr>
+    <wikipedia-de>Adam Mickiewicz</wikipedia-de>
+    <gravsted-dk>adammickiewicz</gravsted-dk>
+    <viaf>64009368</viaf>
+    <gnd>11873377X</gnd>
+    <danskforfatterleksikon-dk>u11792</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
