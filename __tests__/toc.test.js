@@ -44,7 +44,7 @@ it('bevarer rækkefølgen uden links til udeladte bidrag', () => {
 });
 
 it.each([
-  ['en', 'Awaiting digitisation (p. 158–159).', 'Omitted for copyright reasons.'],
+  ['en', 'Awaiting digitisation (pp. 158–159).', 'Omitted for copyright reasons.'],
   ['de', 'Digitalisierung steht noch aus (S. 158–159).', 'Aus urheberrechtlichen Gründen nicht wiedergegeben.'],
   ['fr', 'En attente de numérisation (p. 158–159).', 'Omis pour des raisons de droit d’auteur.'],
 ])('oversætter begge forklaringer på %s', (lang, pages, copyright) => {
@@ -54,4 +54,15 @@ it.each([
   ]} />);
   expect(markup).toContain(pages);
   expect(markup).toContain(copyright);
+});
+
+it.each([
+  ['158', 'p. 158'],
+  ['158 – 159', 'pp. 158–159'],
+  ['158, 161', 'pp. 158, 161'],
+])('vælger engelsk sideforkortelse for %s', (pages, reference) => {
+  const markup = renderToStaticMarkup(<TOC lang="en" toc={[
+    { type: 'missing-text', title: 'Krigerfesten', reason: 'facsimile', pages },
+  ]} />);
+  expect(markup).toContain(`Awaiting digitisation (${reference}).`);
 });

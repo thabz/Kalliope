@@ -9,10 +9,12 @@ const TOC = ({ toc, lang, indent }) => {
     const rows = items.map((item, i) => {
       const { id, title, type, prefix, level } = item;
       if (type === 'missing-text') {
-        const pages = item.pages?.replace(/(\d)-(\d)/g, '$1–$2');
+        const pages = item.pages?.trim().replace(/\s*[-–—]\s*/g, '–');
+        const multiplePages = pages != null && /[–,;]/.test(pages);
+        const pageLabel = lang === 'en' && multiplePages === true ? 'pp. {pages}' : 's. {pages}';
         const explanation = item.reason === 'copyright'
           ? _('Udeladt af ophavsretlige grunde.', lang)
-          : _('Afventer digitalisering af s. {pages}.', lang, { pages });
+          : _('Afventer digitalisering af {reference}.', lang, { reference: _(pageLabel, lang, { pages }) });
         return (
           <tr key={i}>
             <td className="num unlinked" />

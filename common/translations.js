@@ -1,7 +1,7 @@
 const translations = {
-  'en*Afventer digitalisering af s. {pages}.': 'Awaiting digitisation (p. {pages}).',
-  'de*Afventer digitalisering af s. {pages}.': 'Digitalisierung steht noch aus (S. {pages}).',
-  'fr*Afventer digitalisering af s. {pages}.': 'En attente de numérisation (p. {pages}).',
+  'en*Afventer digitalisering af {reference}.': 'Awaiting digitisation ({reference}).',
+  'de*Afventer digitalisering af {reference}.': 'Digitalisierung steht noch aus ({reference}).',
+  'fr*Afventer digitalisering af {reference}.': 'En attente de numérisation ({reference}).',
   'en*Udeladt af ophavsretlige grunde.': 'Omitted for copyright reasons.',
   'de*Udeladt af ophavsretlige grunde.': 'Aus urheberrechtlichen Gründen nicht wiedergegeben.',
   'fr*Udeladt af ophavsretlige grunde.': 'Omis pour des raisons de droit d’auteur.',
