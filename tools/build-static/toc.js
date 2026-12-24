@@ -36,7 +36,7 @@ import {
 
 // Rekursiv function som bruges til at bygge værkers indholdsfortegnelse,
 // men også del-indholdstegnelser til de linkbare sektioner som har en id.
-export const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
+const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
   let work = section;
   while (work != null && tagName(work) !== 'kalliopework') {
     work = work.parentNode;
