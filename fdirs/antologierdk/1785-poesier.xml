@@ -91,6 +91,10 @@ Min Andagt ei med den Uskyldighed!
   <title>En Klubsang</title>
   <firstline>Niels Lembak var en Hædersmand i Norge</firstline>
   <source pages="4-9" facsimile-pages="11-16"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -208,7 +212,7 @@ Af det, vor Klub besynger ham.
 </body>
 </text>
 
-<text id="anonym1700dk2026122301" author="anonym1700dk">
+<text id="anonym1700dk2026122351" author="anonym1700dk">
 <head>
   <title>Claus og Ole</title>
   <subtitle>En Fortælling.</subtitle>
@@ -217,6 +221,7 @@ Af det, vor Klub besynger ham.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="10-21" facsimile-pages="17-28"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -471,6 +476,10 @@ Og Dørren lukkes sukkende derved. —
   <title>I en Vens Stambog, som reiste til Fyen</title>
   <firstline>Held følge dig, min Ven! hvorhen du vandrer</firstline>
   <source pages="22-23" facsimile-pages="29-30"/>
+  <keywords>stambog</keywords>
+  <places>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -544,11 +553,12 @@ Gid jeg maae altid blive den jeg er!
 </body>
 </text>
 
-<text id="rahbek2026122301" author="rahbek" variant="rahbek2001060301">
+<text id="rahbek2026122351" author="rahbek" variant="rahbek2001060301">
 <head>
   <title>En Drikkesang</title>
   <firstline>Hvis jeg var riig, saa raabe alle Munde</firstline>
   <source pages="26-28" first-n="25" facsimile-pages="33-35"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -608,6 +618,11 @@ Hvo skiønsom nød det Smaae fik tit det Større;
   <title>Kulimar og Akmabed</title>
   <firstline>To sande Venner levede</firstline>
   <source pages="29-32" facsimile-pages="36-39"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="africa" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -686,6 +701,10 @@ Vi begge vare dog blandt Afrikanerne.
   <title>I Anledning af den unge Hermann Henrich Konemanns Død</title>
   <firstline>Jeg leies ei til Sang. Min Muse lyder</firstline>
   <source pages="33-35" facsimile-pages="40-42"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -750,7 +769,7 @@ Reen som han sprang deraf — og Drengen smiilte
 </body>
 </text>
 
-<text id="anonym1700dk2026122302" author="anonym1700dk">
+<text id="anonym1700dk2026122352" author="anonym1700dk">
 <head>
   <title>Med en Rose til C</title>
   <firstline>Som Morgenen rødmende bryder</firstline>
@@ -782,6 +801,9 @@ Kam du, som jeg evig tilbeder,
   <subtitle>Min Ven J. Wolf helliget.</subtitle>
   <firstline>Gud, naar jeg er hos dig, saa svinder hele Jorden</firstline>
   <source pages="37-42" facsimile-pages="44-49"/>
+  <places>
+    <place ref="algiers" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -964,6 +986,10 @@ At vores er den bedste Jord.
   <title>Bias</title>
   <firstline>I gamle Dage, siger man</firstline>
   <source pages="46-48" facsimile-pages="53-55"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1030,7 +1056,7 @@ Har du ei Guld, saa bli’er du kuns — en Nar.
 </body>
 </text>
 
-<text id="anonym1700dk2026122303" author="anonym1700dk">
+<text id="anonym1700dk2026122353" author="anonym1700dk">
 <head>
   <title>Til S*</title>
   <subtitle>paa hans Fødselsdag den 4 Oct. 1782.</subtitle>
@@ -1040,6 +1066,7 @@ Har du ei Guld, saa bli’er du kuns — en Nar.
     <note editorial="true">Signeret »N.«, ligesom i registret i <i>Poesier. Fjerde Samling</i> (1790). Forfatteren er ikke identificeret.</note>
   </notes>
   <source pages="49-52" facsimile-pages="56-59"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1128,6 +1155,7 @@ Og qvad og dansed’ rundt omkring. —
   <title>Epigram</title>
   <firstline>Vee den, mod hvem Luciler skrive</firstline>
   <source pages="53" facsimile-pages="60"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1216,6 +1244,7 @@ Skue, Landsmand! nyd et Eden her!
   <title>En Klubsang</title>
   <firstline>Arrig slog Stærkodder Rynker paa Næsen</firstline>
   <source pages="57-59" facsimile-pages="64-66"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1286,6 +1315,12 @@ Han bad os ved første Vacanz om en Plads.
   <title>Det fortvivlede Mord</title>
   <firstline>Hvad Ondt kan Spil dog ikke foraarsage</firstline>
   <source pages="60-65" facsimile-pages="67-72"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="london" relation="mentioned"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1410,6 +1445,7 @@ Min Læser! da gaae bort — og giør som han.
   <title>Bernstorffs Minde</title>
   <firstline>Ei Kongers Smiil, som Avind saarer</firstline>
   <source pages="66-68" facsimile-pages="73-75"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1487,7 +1523,7 @@ Du da blev seet af mig og jeg af dig.
 </body>
 </text>
 
-<text id="anonym1700dk2026122304" author="anonym1700dk">
+<text id="anonym1700dk2026122354" author="anonym1700dk">
 <head>
   <title>Rigdoms Foragt</title>
   <firstline>Behold du rige Mand dit Muld</firstline>
@@ -1545,6 +1581,7 @@ Jeg har lidt Viin og <w>Trine</w> med,
   <subtitle>Mel. En yndig Pige o. s. v.</subtitle>
   <firstline>Det gaaer saa herligt overalt</firstline>
   <source pages="72-75" facsimile-pages="79-82"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1624,8 +1661,13 @@ Min Mening: Tossen græde!
   <firstline>Da Japets Søn, engang for længe siden</firstline>
   <notes>
     <note editorial="true">Usigneret. Tilskrevet Baggesen i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
+    <note editorial="true">Gendigtning af Voltaires <xref type="translation" poem="voltaire2026122401"/>.</note>
   </notes>
   <source pages="76-79" facsimile-pages="83-86"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1701,7 +1743,7 @@ Og i vort Kiøbenhavn heel stærkt i Moden.
 </body>
 </text>
 
-<text id="anonym1700dk2026122305" author="anonym1700dk">
+<text id="anonym1700dk2026122355" author="anonym1700dk">
 <head>
   <title>Paa min Faders Fødselsdag</title>
   <firstline>Da første Gang, med svage Trin</firstline>
@@ -1709,6 +1751,7 @@ Og i vort Kiøbenhavn heel stærkt i Moden.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="80-82" facsimile-pages="87-89"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1761,7 +1804,7 @@ Som holde mig til Dyd. — Dig vil jeg sønlig lyde!
 </body>
 </text>
 
-<text id="anonym1700dk2026122306" author="anonym1700dk">
+<text id="anonym1700dk2026122356" author="anonym1700dk">
 <head>
   <title>Gravskrift</title>
   <firstline>Her hviler Vindt</firstline>
@@ -1769,6 +1812,7 @@ Som holde mig til Dyd. — Dig vil jeg sønlig lyde!
     <note editorial="true">Signeret »P. B. Olsen.«. Forfatteren er ikke identificeret.</note>
   </notes>
   <source pages="83-84" facsimile-pages="90-91"/>
+  <keywords>gravskrift</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1806,6 +1850,7 @@ Blant Englechor,
     <note editorial="true">Signeret »K******k.«. Tilskrevet Rahbek i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="85-87" facsimile-pages="92-94"/>
+  <keywords>drikkevise,romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1879,6 +1924,10 @@ De Hængegriller gaaer
     <note editorial="true">Signeret »H.«, ligesom i registret i <i>Poesier. Fjerde Samling</i> (1790). I Det Kgl. Biblioteks eksemplar af registret er »Br.« tilføjet med hånden. Digtet er Johan Nordahl Bruns <xref poem="brun2001010701"/>.</note>
   </notes>
   <source pages="88-90" facsimile-pages="95-97"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="norway" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1945,6 +1994,11 @@ Som vort Land, og vort Selskab har kiær!
   <title>Den Algierske Søerøver</title>
   <firstline>Uegennyttige Velgiørere</firstline>
   <source pages="91-94" facsimile-pages="98-101"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="algiers" relation="subject"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2028,6 +2082,10 @@ Pral Kristenhed ei meer, at du har eene Dyder!
   <title>Sang i Anledning af Hans Kongelige Høihed Kronprindsens Confirmation</title>
   <firstline>Med glade, høie Jubeltoner</firstline>
   <source pages="95-97" facsimile-pages="102-104"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2117,6 +2175,7 @@ Denne Verden er den bedste!
     <note editorial="true">Signeret »Gutfelt.«, ligesom i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="99-103" facsimile-pages="106-110"/>
+  <keywords>ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2222,6 +2281,7 @@ Mit sidste Suk dit Tab, naar jeg ved Maalet staaer.
   <title>Drikkesang</title>
   <firstline>Skal den hedde viis, som det ei rører</firstline>
   <source pages="104-105" facsimile-pages="111-112"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2266,7 +2326,7 @@ Siænk, og klink og drik — din Donnas Skaal.
 </body>
 </text>
 
-<text id="anonym1700dk2026122307" author="anonym1700dk">
+<text id="anonym1700dk2026122357" author="anonym1700dk">
 <head>
   <title>Den lykkelige Jyde</title>
   <firstline>Der tiente en Svend udi Snarens Qvarteer</firstline>
@@ -2274,6 +2334,9 @@ Siænk, og klink og drik — din Donnas Skaal.
     <note editorial="true">Signeret »A*******.«. Anført under »A.......« i registret i <i>Poesier. Fjerde Samling</i> (1790). Forfatteren er ikke identificeret.</note>
   </notes>
   <source pages="106-109" facsimile-pages="113-116"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2397,6 +2460,7 @@ O <w>Laura</w>! nu forstaaer jeg mine Suk!
   <title>Nytaars-Ønske til Madame Rosing</title>
   <firstline>Hvis De hos Phoebus kan formaae</firstline>
   <source pages="112" facsimile-pages="119"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2419,7 +2483,7 @@ Gid Dyder giøre Lykkelige!
 </body>
 </text>
 
-<text id="thaarup2026122301" author="thaarup" variant="thaarup20260820142">
+<text id="thaarup2026122351" author="thaarup" variant="thaarup20260820142">
 <head>
   <title>Til Madame Rosing,</title>
   <subtitle>som Melpomene ved Roses Urne.</subtitle>
@@ -2427,6 +2491,7 @@ Gid Dyder giøre Lykkelige!
   <linktitle>Til Madame Rosing</linktitle>
   <firstline>Taus som Kummer i den store Scene</firstline>
   <source pages="113-114" facsimile-pages="120-121"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2460,7 +2525,11 @@ Tag det Bifald fra hvert ædelt Hierte,
 <head>
   <title>Efter Horaz</title>
   <firstline>Den, hvis Samvittighed Dyder omgiærde</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Horats’ <xref type="translation" poem="horats2026010314"/>.</note>
+  </notes>
   <source pages="115-116" facsimile-pages="122-123"/>
+  <keywords>ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2608,8 +2677,10 @@ Ah! hvor mit ømme Hierte bæver!
   <firstline>Søg aldrig paa en Nar at lære</firstline>
   <notes>
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790). Digtet er optaget i Thaarups <a work="thaarup/1822">Efterladte poetiske Skrifter</a> (1822).</note>
+    <note editorial="true">Gendigtning af Gisekes <xref type="translation" poem="giseke2026082401"/>.</note>
   </notes>
   <source pages="122" facsimile-pages="129"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2636,6 +2707,10 @@ Men lee, og Nar ham lade blive;
   <title>Til min Ven Schubart paa hans Fødselsdag</title>
   <firstline>Længe laae min Aand i Dvale</firstline>
   <source pages="123-124" facsimile-pages="130-131"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2678,6 +2753,10 @@ Var din Ven, og dette skrev!
   <title>Søemandssang</title>
   <firstline>Vort Fødeland endnu er riigt</firstline>
   <source pages="125-126" facsimile-pages="132-133"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
