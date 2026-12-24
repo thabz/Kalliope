@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1790-poesier" author="antologierdk" status="incomplete" type="anthology" parent="1785-1790-poesier">
+<kalliopework id="1790-poesier" author="antologierdk" status="complete" type="anthology" parent="1785-1790-poesier">
 <workhead>
   <title>Poesier. Fierde Samling</title>
   <year>1790</year>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-24T01:36:40+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1790-poesier-p1.jpg" primary="true"><transcription>Poesier. / Fierde Samling. / Kiøbenhavn, 1790. / Forlagt af Johan Frederik Schultz, / Hof- og Universitetsbogtrykker.</transcription></picture>
   </pictures>
@@ -28,7 +31,14 @@
 <head>
   <title>Moschus’s Klagesang ved Bions Død</title>
   <firstline>Sukker, klagende Skove, og sukker, Doriske Bølger</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Moschos’ <xref type="translation" poem="moschos2026122401"/>.</note>
+  </notes>
   <source pages="1-8" facsimile-pages="10-17"/>
+  <keywords>elegi,heksameter</keywords>
+  <places>
+    <place ref="sicily" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -189,6 +199,11 @@ Sang jeg som du, steg jeg ned, for selv dig at bringe tilbage<footnote>Det er en
   <firstline>Da Jubel-Ild i Kongestad</firstline>
   <dates><event>1789-01-29</event></dates>
   <source pages="9-10" facsimile-pages="18-19"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -231,6 +246,7 @@ Vort Nordens Fryd og Ære!
   <firstline>Som naar Alfader fra sin Himmel</firstline>
   <dates><event>1789-01-29</event></dates>
   <source pages="11-13" facsimile-pages="20-22"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -291,6 +307,10 @@ Saa fremmes Tvillingrigets Vel!
   <firstline>Med Friheds Aand vi samles her</firstline>
   <dates><event>1789-01-29</event></dates>
   <source pages="14-15" facsimile-pages="23-24"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -418,6 +438,7 @@ Stille, reen og skiøn, som du!
   <title>Ved Cancellieraad og Raadmand Jens Hansens Død</title>
   <firstline>Spildt er da vor Graad — spildte vore Bønner</firstline>
   <source pages="20-22" facsimile-pages="29-31"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -476,7 +497,8 @@ Til at døe engang begrædt som du.
 </body>
 </text>
 
-<text id="anonym1700dk2026122402" author="anonym1700dk">
+<!-- Trykket har »aldrig aldrig« på s. 23. -->
+<text id="anonym1700dk2026122402" author="anonym1700dk" ignore-tests="repeated-adjacent-word">
 <head>
   <title>I en Naturforskers Stambog</title>
   <firstline>Vær lykkelig, og vær min Ven</firstline>
@@ -484,6 +506,7 @@ Til at døe engang begrædt som du.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="23" facsimile-pages="32"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -509,6 +532,7 @@ Gudindens nøgne Yndighed!
   <title>Selskabssang</title>
   <firstline>De gode Gamle sang saa tidt</firstline>
   <source pages="24-26" facsimile-pages="33-35"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -615,6 +639,10 @@ Vee dig, Ven! du er ulægelig.
   <firstline>Snart vifte sagte Vinde dig imøde</firstline>
   <dates><event>1789-07-04</event></dates>
   <source pages="29-30" facsimile-pages="38-39"/>
+  <keywords>stambog,rahbek</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -666,6 +694,7 @@ Og drikke dine Tydske Venners Skaal!
     <note editorial="true">Underskrevet »F........«; registret i <i>Poesier. Fierde Samling</i> (1790) fører digtet under »F.......«. Digtet er optaget i Rasmus Frankenaus <i>Nytaarsgave for 1815</i>.</note>
   </notes>
   <source pages="31-32" facsimile-pages="40-41"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -708,6 +737,7 @@ Langt fra Død og Støvets Jammer
     <note editorial="true">Underskrevet »X.«. Anført som »Selskabssang: Den, som først opfandt den Kunst ret at drikke« under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="33-35" facsimile-pages="42-44"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -770,6 +800,10 @@ Vi drikke Huset til Ære.
   <title>Kæmpevise ved Mag. Nyerups Bryllup</title>
   <firstline>Hr. Rasmus han sidder saa sorrigfuld</firstline>
   <source pages="36-40" facsimile-pages="45-49"/>
+  <keywords>kaempevise,lejlighedsdigtning,nyerup</keywords>
+  <places>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -865,6 +899,7 @@ Saa lover den Svend sin Jomfrue.
     <note editorial="true">Underskrevet »H.«. Registret i <i>Poesier. Fierde Samling</i> (1790) fører digtet under »H.« uden yderligere navn.</note>
   </notes>
   <source pages="41" facsimile-pages="50"/>
+  <keywords>petrarca</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -949,6 +984,7 @@ Igiennem Gravens mørke Nat
   <title>Vise</title>
   <firstline>En Skaal for hver, hvis Hierte og hvis Haand</firstline>
   <source pages="44-45" facsimile-pages="53-54"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -988,6 +1024,7 @@ Og Livets Himmel i en huld Veninde!
   <firstline>Ei er det Digteren, som synger her</firstline>
   <dates><event>1789-04-14</event></dates>
   <source pages="46-47" facsimile-pages="55-56"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1077,7 +1114,11 @@ Før en kiærlig Taare væder
   <title>Epigram</title>
   <subtitle>(Efter Boileau.)</subtitle>
   <firstline>Jeg kan ei læse, siger du med Spot</firstline>
+  <notes>
+    <note unknown-original-by="boileau"/>
+  </notes>
   <source pages="50" facsimile-pages="59"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1098,6 +1139,7 @@ Da du dig lader trykke.
   <subtitle>(Efter det Franske.)</subtitle>
   <firstline>Med Slag bortgienner du min stakkels Hund</firstline>
   <source pages="51" facsimile-pages="60"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1119,7 +1161,11 @@ Jeg seer det nok, du mig ei elsker meer.
   <title>Epigram</title>
   <subtitle>(Efter Quinault.)</subtitle>
   <firstline>Før skulde, svoer du, Chloe! Bølgen tage</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Quinaults <xref type="translation" poem="quinault2026072301"/>.</note>
+  </notes>
   <source pages="52" facsimile-pages="61"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1144,6 +1190,7 @@ Og du, du har forandret dig.
     <note editorial="true">Usigneret. Anført som »Selskabssang: Skrivende Brødre om Skikkene stride« under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="53-56" facsimile-pages="62-65"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1212,7 +1259,11 @@ Takke for Viin og for Venskab og Skiemt;
   <title>Fabel</title>
   <subtitle>(Efter Fontaine.)</subtitle>
   <firstline>Junker Ravn i Trætop sad</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af La Fontaines <xref type="translation" poem="fontaine2026082901"/>.</note>
+  </notes>
   <source pages="57-58" facsimile-pages="66-67"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1252,6 +1303,7 @@ Aldrig meer han narres vilde.
   <title>Sonnet</title>
   <firstline>Jeg en Sonnet skal giøre dig</firstline>
   <source pages="59" facsimile-pages="68"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1284,6 +1336,9 @@ See her, her har du din Sonnet.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="60-63" facsimile-pages="69-72"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1366,6 +1421,7 @@ Som er vores, naar vi fremme
   <firstline>Vor Claudius du elsker</firstline>
   <dates><event>1789-04-25</event></dates>
   <source pages="64-67" facsimile-pages="73-76"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1458,6 +1514,7 @@ Den Gode herlig lønner.
     <note editorial="true">Underskrevet »X.«. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="68-69" facsimile-pages="77-78"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1498,6 +1555,7 @@ Og, ført af ham, igiennem Livet.
     <note editorial="true">Usigneret. Anført som »Selskabssang: Venner og Brødre! hvi er der i Livet« under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="70-71" facsimile-pages="79-80"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1616,7 +1674,11 @@ Maaskee skal mangen Ædel glemme
   <title>Idylle til Faarene</title>
   <subtitle>Efter Mad. Deshoulieres.</subtitle>
   <firstline>Uskyldige og muntre Faar</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Deshoulières’ <xref type="translation" poem="deshoulieres2020010201"/>.</note>
+  </notes>
   <source pages="76-78" facsimile-pages="85-87"/>
+  <keywords>idyl</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1682,6 +1744,7 @@ Langt lykkeligere og klogere end vi.
   <title>Myrons Koe</title>
   <firstline>Du Hyrde, lad mig staae i Roe</firstline>
   <source pages="79" facsimile-pages="88"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1700,6 +1763,9 @@ Og følger ei med dig.
 <head>
   <title>Efter Anakreon</title>
   <firstline>Horn gav Naturen Qvæget</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Anakreontikas <xref type="translation" poem="anakreontika2025122802"/>.</note>
+  </notes>
   <source pages="80" facsimile-pages="89"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1736,6 +1802,7 @@ Kan Skiønhed overvinde.
     <note editorial="true">Usigneret. Anført som »Sang: Den Himmelen ynded’, ham gav den paa Jorden« under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="81-82" facsimile-pages="90-91"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1948,7 +2015,11 @@ Dog blomstrer evig skiønt dit Hierte og din Aand.
   <title>Hestenes Rigsdag</title>
   <subtitle>(Efter Gay.)</subtitle>
   <firstline>En ung og vældig Hingst, som gik</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af John Gays <xref type="translation" poem="gay2005052943"/>.</note>
+  </notes>
   <source pages="91-94" facsimile-pages="100-103"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2030,6 +2101,7 @@ Tog, som dets Fædre, Rytter paa sin Bag.
   <title>Vise</title>
   <firstline>Lad miltsyge Daarer bagtale vor Jord</firstline>
   <source pages="95-96" facsimile-pages="104-105"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2078,7 +2150,11 @@ Til Vinens og Venskabs og Kiærligheds Skaal!
 <head>
   <title>Efter Quinault</title>
   <firstline>Den muntre Zephyr taug, opmærksom Bølgen hørte</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Quinaults <xref type="translation" poem="quinault2026122401"/>.</note>
+  </notes>
   <source pages="97" facsimile-pages="106"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2129,6 +2205,7 @@ Da vil jeg ikke elskes mere.
   <firstline>Er Kiærligheds den høie, blide Glæde</firstline>
   <dates><event>1789-06-06</event></dates>
   <source pages="99-100" facsimile-pages="108-109"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2206,6 +2283,7 @@ Hist finder han hende og Himlen igien.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="103-104" facsimile-pages="112-113"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2295,6 +2373,7 @@ Er min Skiæbne altid skiøn.
   <title>Buggevise</title>
   <firstline>Stille, søde Pige</firstline>
   <source pages="107-108" facsimile-pages="116-117"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2339,6 +2418,7 @@ O hvor sødt et Navn!
     <note editorial="true">Underskrevet »X.«. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="109" facsimile-pages="118"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2363,6 +2443,7 @@ Men vi ville hendes Minde hædre:
   <subtitle>(Efter det Tydske.)</subtitle>
   <firstline>Den hele Landsbye samler sig</firstline>
   <source pages="110-114" facsimile-pages="119-123"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2452,6 +2533,7 @@ Hen til min Hanne fører.
   <title>Selskabssang</title>
   <firstline>Snart bortile Livets Dage</firstline>
   <source pages="115-118" facsimile-pages="124-127"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2532,6 +2614,7 @@ Hos Vinen og Venner og Piger
   <linktitle>Epilog</linktitle>
   <firstline>Hvad? har Jeronimus end meer at snakke?“</firstline>
   <source pages="119-120" facsimile-pages="128-129"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2572,7 +2655,11 @@ I vil! thi Venskab vores Talsmand er.
   <title>Fabel</title>
   <subtitle>(Efter Hagedorn.)</subtitle>
   <firstline>Paa Laden Vagt en gammel Hane stod</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Hagedorns <xref type="translation" poem="hagedorn2026122401"/>.</note>
+  </notes>
   <source pages="121" facsimile-pages="130"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2601,7 +2688,11 @@ Bekiendt endnu.“
   <title>Vandreren og Duen</title>
   <subtitle>(Efter Gleim.)</subtitle>
   <firstline>Du stakkels Due! hvorfor er din Klage</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Gleims <xref type="translation" poem="gleim2026110701"/>.</note>
+  </notes>
   <source pages="122" facsimile-pages="131"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2635,6 +2726,12 @@ Giør han det ei, saa dræber Sorgen mig.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="123-124" facsimile-pages="132-133"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2687,6 +2784,12 @@ Og en venlig Taare rinde
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="125-127" facsimile-pages="134-136"/>
+  <keywords>stambog</keywords>
+  <places>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2779,6 +2882,7 @@ At sige — Ja — bliv Ædle lykkelig!
   <title><num>I.</num>Med Lynets Flugt vor Tid forsvinder</title>
   <firstline>Med Lynets Flugt vor Tid forsvinder</firstline>
   <source pages="129-131" facsimile-pages="138-140"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2835,6 +2939,7 @@ Det naae, hvorefter alle hige!
   <title><num>II.</num>Held den, som vil en Murer være</title>
   <firstline>Held den, som vil en Murer være</firstline>
   <source pages="132-134" facsimile-pages="141-143"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2892,6 +2997,7 @@ Den sande ægte Murer ene
   <title><num>III.</num>I elskte Brødres Kreds, blandt festlig skiønne Glæder</title>
   <firstline>I elskte Brødres Kreds, blandt festlig skiønne Glæder</firstline>
   <source pages="135-137" facsimile-pages="144-146"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2958,6 +3064,7 @@ Vi broderligen nu hinanden give Hænder;
   <firstline>Sødt i Dødens fredelige Slummer</firstline>
   <dates><event>1789-10-10</event></dates>
   <source pages="138-139" facsimile-pages="147-148"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3177,6 +3284,7 @@ Evig grønne den, som hans!
   <title>Vise</title>
   <firstline>De Mennesker vide saa lidt, hvad de vil</firstline>
   <source pages="149-150" facsimile-pages="158-159"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3248,7 +3356,11 @@ Og saare brændbart er det alt.
 <head>
   <title><num>I.</num>Sappho</title>
   <firstline>Kommer, Lesbiske Piger! herhid til Lunden, som Juno</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af <xref type="translation" poem="anthologiagraeca2026122404"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="152" facsimile-pages="161"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3267,7 +3379,11 @@ Glade lyksalige Dands! thi Kalliope selv, maae I vide,
 <head>
   <title><num>II.</num>Bestemmelsen</title>
   <firstline>Alle vi kun for at døe opdrages og holdes ved Live</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Palladas’ <xref type="translation" poem="anthologiagraeca2026122407"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="152" facsimile-pages="161"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3282,7 +3398,11 @@ Alle vi kun for at døe opdrages og holdes ved Live;
 <head>
   <title><num>III.</num>Dødens Roes</title>
   <firstline>Frygt ei for Døden; det er dog den, som forskaffer os Hvile</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Agathias Scholasticus’ <xref type="translation" poem="anthologiagraeca2026122406"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="153" facsimile-pages="162"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3301,7 +3421,11 @@ Men af Sygdomme see vi saa mange; den eene den anden,
 <head>
   <title><num>IV.</num>Den sande Rigdom</title>
   <firstline>Siælens Rigdom er sand og virkelig Rigdom; den eier</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Pseudo-Lucianus’ <xref type="translation" poem="anthologiagraeca2026122405"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="153" facsimile-pages="162"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3322,7 +3446,11 @@ Ligner Bien, der maae for sin Honning i hullede Kube
 <head>
   <title><num>V.</num>Ægtestanden</title>
   <firstline>Den, som eengang var gift, og Ægteskab atter forsøger</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af <xref type="translation" poem="anthologiagraeca2026122403"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="154" facsimile-pages="163"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3337,7 +3465,11 @@ Den, som eengang var gift, og Ægteskab atter forsøger,
 <head>
   <title><num>VI.</num>Livets Værd</title>
   <firstline>Thracernes Skik man maaskee vil rose; de pleied’ at græde</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Archias’ <xref type="translation" poem="anthologiagraeca2026122402"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="154" facsimile-pages="163"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3365,6 +3497,9 @@ Hine saa mange Slags Ondt i Livet maae giennemgaae; disse
     <note editorial="true">Registret i <i>Poesier. Fierde Samling</i> (1790) angiver fejlagtigt s. 115 for dette digt.</note>
   </notes>
   <source pages="155-157" facsimile-pages="164-166"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3484,6 +3619,7 @@ Er bedre meent, er meer fortient.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="161-162" first-n="160" facsimile-pages="170-171"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3517,6 +3653,7 @@ O troer mig, Glæden tusind’ Gange
   <subtitle>Sonnet.</subtitle>
   <firstline>Riger falde, Throner styrtes om</firstline>
   <source pages="163" facsimile-pages="172"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3547,6 +3684,7 @@ Venskabs ædle, rene Trofasthed.
   <subtitle>(Efter Guido Posthumus.)</subtitle>
   <firstline>See mit Ansigt er blegt, men dadler I Kunstneren ikke</firstline>
   <source pages="164" facsimile-pages="173"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3591,6 +3729,7 @@ Dandser Livet igiennem! bestrøer dets Bane med Roser!
   <title>Drikkesang</title>
   <firstline>Al Verden til Feide nu udruster sig</firstline>
   <source pages="166-167" facsimile-pages="175-176"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3694,7 +3833,14 @@ End som Olding skal du være
   <title>Agathokles</title>
   <subtitle>(Efter Ausonius.)</subtitle>
   <firstline>Om Agathokles man veed, at han spiste paa Samiske Fade</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Ausonius’ <xref type="translation" poem="ausonius2026122401"/>.</note>
+  </notes>
   <source pages="171" facsimile-pages="180"/>
+  <keywords>epigram</keywords>
+  <places>
+    <place ref="sicily" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3747,7 +3893,14 @@ Hvorpaa Fromheds Taare randt.
 <head>
   <title>Simonides’s Gravskrift over dem, der faldt ved Thermopylæ</title>
   <firstline>Siig, Vandringsmand! til de Lakonier</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Simonides’ <xref type="translation" poem="anthologiagraeca2026122401"/> i <i>Anthologia Graeca</i>.</note>
+  </notes>
   <source pages="173" facsimile-pages="182"/>
+  <keywords>epigram,gravskrift</keywords>
+  <places>
+    <place ref="sparta" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3769,6 +3922,7 @@ Vi adlød Spartas Lov, og ligge her.
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fierde Samling</i> (1790).</note>
   </notes>
   <source pages="174-175" facsimile-pages="183-184"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3802,7 +3956,11 @@ Den allerbedste blandt de Gode
   <title>Champagnevise</title>
   <subtitle>(Efter Horatii 21. Ode i 3. Bog.)</subtitle>
   <firstline>O Flaske som bragtes forseiglet herhid</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Horats’ <xref type="translation" poem="horats2026122402"/>.</note>
+  </notes>
   <source pages="176-177" facsimile-pages="185-186"/>
+  <keywords>drikkevise,ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3848,6 +4006,9 @@ Til Natten hensvinder for kommende Dag!
   <title>Efter Anakreon</title>
   <subtitle>(Til Sartis Musik paa Arien <i>crudo amore</i>.)</subtitle>
   <firstline>Spar kun, Venus! spar din Møie</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Anakreontikas <xref type="translation" poem="anakreontika2025122830"/>.</note>
+  </notes>
   <source pages="178" facsimile-pages="187"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3872,6 +4033,7 @@ Prøv de Baand ham at aftage,
   <title>Vise</title>
   <firstline>Os den viise Syrak lærer</firstline>
   <source pages="179-180" facsimile-pages="188-189"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4061,6 +4223,10 @@ Naturens foreskrevne Orden;
   <title>Vise</title>
   <firstline>Nu bort med Alskens Politik</firstline>
   <source pages="188-189" facsimile-pages="197-198"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="africa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4111,6 +4277,10 @@ Han gaaer i deres Spor!
   <title>Sang, for det borgerlige Artilleriecorps</title>
   <firstline>Dig Fødeland! vor Kraft indviet være</firstline>
   <source pages="190-191" facsimile-pages="199-200"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4150,11 +4320,13 @@ Trods Ild og Død og Skrald og Damp!
 </body>
 </text>
 
-<text id="plum2026122411" author="plum">
+<!-- Trykket har »Lader sig sig see« på s. 192. -->
+<text id="plum2026122411" author="plum" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Til Secretair Pram</title>
   <firstline>Pram! jeg tænker endnu paa den Tid, da mangen en Morgen</firstline>
   <source pages="192-197" facsimile-pages="201-206"/>
+  <keywords>heksameter,pram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4282,6 +4454,7 @@ Men end var du ei der; din Ven var kommet for tidlig.
   <title>Til Henriette Rosenstands Pleiedøttre</title>
   <firstline>Græder, Jettas elskte Piger! græder</firstline>
   <source pages="198-200" facsimile-pages="207-209"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

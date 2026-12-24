@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1788-poesier" author="antologierdk" status="incomplete" type="anthology" parent="1785-1790-poesier">
+<kalliopework id="1788-poesier" author="antologierdk" status="complete" type="anthology" parent="1785-1790-poesier">
 <workhead>
   <title>Poesier. Tredie Samling</title>
   <year>1788</year>
   <pagebreaks/>
   <errata status="none"/>
+  <proofreadings>
+    <proofreading model="Claude" datetime="2026-12-23T20:20:47+01:00"/>
+  </proofreadings>
   <pictures>
     <picture type="titlepage" src="1788-poesier-p1.jpg" primary="true"><transcription>Poesier. / Tredie Samling. / Kiøbenhavn 1788. / Forlagt af Johan Frederik Schultz, / Universitets Bogtrykker.</transcription></picture>
   </pictures>
@@ -29,11 +32,15 @@
   <title>Elegie</title>
   <subtitle>Til en Veninde i hendes Stambog.</subtitle>
   <firstline>Tung af mange mørke Dages Kummer</firstline>
+  <notes>
+    <note editorial="true">Mottoet er fra Gottfried August Bürgers <xref poem="burger2026122401"/>, v. 8.</note>
+  </notes>
   <source pages="1-6" facsimile-pages="8-13"/>
+  <keywords>stambog,elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<epigraph>
+<epigraph lang="de">
 Geliebt wird alles ausser mir.
 
 <right>Bürger.</right>
@@ -156,12 +163,13 @@ Raabte Paradisets skjønne Datter
 </body>
 </text>
 
-<text id="plum2026122301" author="plum">
+<text id="plum2026122351" author="plum">
 <head>
   <title>Til Hanne</title>
   <subtitle>Paa min Fødselsdag.</subtitle>
   <firstline>I Dag min første Tanke skulde være</firstline>
   <source pages="7-8" facsimile-pages="14-15"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -196,12 +204,13 @@ Det kan Du ei. Jeg bliver ved at synde.
 </body>
 </text>
 
-<text id="plum2026122302" author="plum">
+<text id="plum2026122352" author="plum">
 <head>
   <title>En Datters Klage</title>
   <subtitle>ved sin Moders Liigkiste.</subtitle>
   <firstline>Hun var min Moder — ak! hun var</firstline>
   <source pages="9-13" facsimile-pages="16-20"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -307,6 +316,10 @@ Og jeg Ulykkelige har
   <subtitle>Til et Exemplar af Zadig.</subtitle>
   <firstline>O! du som ofte saae min Taare rinde</firstline>
   <source pages="14-19" facsimile-pages="21-26"/>
+  <keywords>elegi,voltaire</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -430,6 +443,7 @@ Den Erycine, som mig skienkte dig.
   <subtitle>Paa hans Fødselsdag.</subtitle>
   <firstline>Det forstaaer sig, Fødselsdagen har</firstline>
   <source pages="20-24" facsimile-pages="27-31"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -524,6 +538,9 @@ Og dens fredelige Aftenrøde
   <title>En daglig Sang</title>
   <subtitle>(Efter Claudius.)</subtitle>
   <firstline>Som Barnets Hjerte glæder sig</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Matthias Claudius’ <xref type="translation" poem="claudius2026090401"/>.</note>
+  </notes>
   <source pages="25-27" facsimile-pages="32-34"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -638,6 +655,7 @@ Jeg blændes i den Glands, som Mørket brød,
   <title>Elegie</title>
   <firstline>Hvad er vor Jords de stolte Mindesmærker</firstline>
   <source pages="31-35" facsimile-pages="38-42"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -736,6 +754,7 @@ Den og Dit Minde er, hvad Monumentet,
   <linktitle>I en Vens Stambog</linktitle>
   <firstline>Naar Du nu, af Udenlandskhed mæt</firstline>
   <source pages="36-37" facsimile-pages="43-44"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -845,6 +864,7 @@ Kun Dødens kolde Blund skal den afbryde,
   <linktitle>Buggevise</linktitle>
   <firstline>Det gamle Ansigt hænger der</firstline>
   <source pages="42-45" facsimile-pages="49-52"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -915,6 +935,7 @@ At vise dig hvordan han staaer,
   <subtitle>Til — —</subtitle>
   <firstline>Vis er Døden. Salig Slummer</firstline>
   <source pages="46-51" facsimile-pages="53-58"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1078,7 +1099,7 @@ Thi Musen steeg til mig fra mørke Grave,
 </body>
 </text>
 
-<text id="anonym1700dk2026122313" author="anonym1700dk">
+<text id="anonym1700dk2026122363" author="anonym1700dk">
 <head>
   <title>Til Minna</title>
   <firstline>Blodig har jeg kæmpet, Tryllerinde</firstline>
@@ -1108,6 +1129,7 @@ Er ubodeligt som denne Seier.
   <title>Ved Vessels Død</title>
   <firstline>Imens han leved’, alle Muser smiilte</firstline>
   <source pages="55" facsimile-pages="62"/>
+  <keywords>lejlighedsdigtning,wessel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1122,7 +1144,8 @@ Og hver, som fordum loe, nu græder ved hans Død.
 </body>
 </text>
 
-<text id="plum2026122306" author="plum">
+<!-- Trykket har »mange mange« på s. 58. -->
+<text id="plum2026122306" author="plum" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Til en Veninde</title>
   <firstline>Saa skulde det, jeg spaaede dig i Fjor</firstline>
@@ -1291,6 +1314,7 @@ Min roligsovende Veninde!
   <title>Ved den unge Reizensteins Død, 1777</title>
   <firstline>Nat omgiver dig, og dit brustne Øie</firstline>
   <source pages="65-67" facsimile-pages="72-74"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1336,7 +1360,7 @@ Lign den Salige! og bliv saa ved Dyder,
 </body>
 </text>
 
-<text id="anonym1700dk2026122314" author="anonym1700dk">
+<text id="anonym1700dk2026122364" author="anonym1700dk">
 <head>
   <title>Ved en Vens Bryllup</title>
   <firstline>Antag o Ven! min Bryllups-Sang</firstline>
@@ -1344,6 +1368,7 @@ Lign den Salige! og bliv saa ved Dyder,
     <note editorial="true">Underskrevet »C«. Registret i <i>Poesier. Fjerde Samling</i> (1790) fører digtet under »C.« uden yderligere navn.</note>
   </notes>
   <source pages="68-70" facsimile-pages="75-77"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1398,6 +1423,7 @@ Som Omhu for Din Lykke bar.
   <title>Ved Zelines Bortreise</title>
   <firstline>Hvad Mørke for min Sjæl udbreder sig</firstline>
   <source pages="71-75" facsimile-pages="78-82"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1498,6 +1524,7 @@ At pines længer, før det reent forgaaer.
   <title><num>I.</num>Sov min rare Pige</title>
   <firstline>Sov min rare Pige</firstline>
   <source pages="76-77" facsimile-pages="83-84"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1539,6 +1566,7 @@ Ved din Moders Bryst.
   <title><num>II.</num>Du, som blev født ei blot til Lyst</title>
   <firstline>Du, som blev født ei blot til Lyst</firstline>
   <source pages="78-80" facsimile-pages="85-87"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1696,18 +1724,20 @@ Hvis du mig ei kan elske længer,
 </body>
 </text>
 
-<text id="anonym1700dk2026122315" author="anonym1700dk">
+<text id="anonym1700dk2026122365" author="anonym1700dk">
 <head>
   <title>Har da Jorden ingen Støtte</title>
   <firstline>Har da Jorden ingen Støtte</firstline>
   <notes>
     <note editorial="true">Usigneret og uden titel; anført som »Elegie: Har da Jorden ingen Støtte« under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
+    <note editorial="true">Mottoet gengiver Homers svar i <i>Ἀγὼν Ὁμήρου καὶ Ἡσιόδου</i>, <xref poem="homer2026122401"/>, v. 78–79.</note>
   </notes>
   <source pages="86-98" facsimile-pages="93-105"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<epigraph>
+<epigraph lang="el">
 Ἀρχὴν μὴ φῦναι ἐπιχθονίοισι ἄριστον
 Φύντα δ’ οπως ὤκιστα πύλας ἄιδαω περῆσαι.
 
@@ -1988,6 +2018,10 @@ Ei engang bedrages meer!
   <title>J. Erichsens Minde</title>
   <firstline>Du var Skaber af din egen Hæder</firstline>
   <source pages="99" facsimile-pages="106"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="iceland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2173,6 +2207,10 @@ Kan synge Vaarens Priis!
   <title>Elegie ved Henrik Gerners Død</title>
   <firstline>Det var mit elskte Kald med festelige Sange</firstline>
   <source pages="108-110" facsimile-pages="115-117"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2224,6 +2262,7 @@ I føle, at den, jeg begræder — er den samme,
   <title>Ved Henrik Gerners Jordefærd</title>
   <firstline>Du, som byder over Død og Grav</firstline>
   <source pages="111-112" facsimile-pages="118-119"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2262,6 +2301,10 @@ Der, hvor han er!
     <note editorial="true">Underskrevet »x.«. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790). I Det Kgl. Biblioteks eksemplar er »Baggesen« tilføjet med hånden.</note>
   </notes>
   <source pages="113" facsimile-pages="120"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2281,6 +2324,7 @@ Om og imens han levede du smiilte.
   <title>Elegie</title>
   <firstline>Høitidelige Skygger</firstline>
   <source pages="114-118" facsimile-pages="121-125"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2377,6 +2421,7 @@ Mig Lindring i mit Savn!
   <subtitle>Til Frederik Leopold, Greve af Stolberg.</subtitle>
   <firstline>Som det fortryllende, himmelske, blendende</firstline>
   <source pages="119-121" facsimile-pages="126-128"/>
+  <keywords>stolbergf</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2440,6 +2485,10 @@ Vidner sin Afmagt.
   <firstline>Naar paa tunge, tornestrødde Veie</firstline>
   <dates><event>1788-05-01</event></dates>
   <source pages="122-125" facsimile-pages="129-132"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2589,6 +2638,7 @@ Hvor er den, om ei hos dig?
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="129-131" facsimile-pages="136-138"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2641,6 +2691,7 @@ Saa skal De atter sig fornøie
   <title>Elegie</title>
   <firstline>Taus er Naturen, Skabningen er øde</firstline>
   <source pages="132-134" facsimile-pages="139-141"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2784,6 +2835,7 @@ Som paa Jorden fik den Lod at græde;
   <firstline>Under Skyggerne i Floras Enge</firstline>
   <dates><event>1787-11-08</event></dates>
   <source pages="139-140" facsimile-pages="146-147"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2825,6 +2877,7 @@ I Elysiums de blide Skygger,
   <title>Gravskrivt</title>
   <firstline>I! hvis Hjerter nød den blide Glæde</firstline>
   <source pages="141" facsimile-pages="148"/>
+  <keywords>gravskrift</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2888,6 +2941,7 @@ Et Hav af Fryd modtager det!
   <firstline>Hæld ham, som Sjælens Mulm adspreder</firstline>
   <dates><event>1788-01-29</event></dates>
   <source pages="144-147" facsimile-pages="151-154"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2968,6 +3022,12 @@ Vei til Hæld, og den skal prise
   <subtitle>(Til en Veninde Morgenen efter hendes Brøllup.)</subtitle>
   <firstline>Iblandt de mange Væsner, som</firstline>
   <source pages="148-154" facsimile-pages="155-161"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3108,6 +3168,7 @@ Det, som det er, i Deres Hænder.
   <title>Selskabssang</title>
   <firstline>Vær du vort Selskabs Skytsgudinde</firstline>
   <source pages="155-156" facsimile-pages="162-163"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3157,6 +3218,9 @@ Hæld være Venskabs Harmonie!
   <title>De Elskendes Salighed</title>
   <subtitle>(Efter Hølty.)</subtitle>
   <firstline>End er du ei til Himlen vendt tilbage</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Höltys <xref type="translation" poem="holty2019121101"/>.</note>
+  </notes>
   <source pages="157-159" facsimile-pages="164-166"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3222,6 +3286,10 @@ Hun bliver hans; han bliver evig hendes,
   <title>Elegie ved Andreas Christian Hwiids Grav</title>
   <firstline>Her i disse landligsimple Grave</firstline>
   <source pages="160-164" facsimile-pages="167-171"/>
+  <keywords>elegi,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3312,6 +3380,7 @@ Hellig er den Jord, hvori han hviler!
   <firstline>Hver en Voldsmand er min Riigdoms Herre</firstline>
   <dates><event>1788-01-01</event></dates>
   <source pages="165" facsimile-pages="172"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3388,6 +3457,7 @@ Jeg den ønsker ei tilbage,
   <subtitle>(Ved Øvelsernes Begyndelse i et dramatisk Selskab.)</subtitle>
   <firstline>Med Glæde liig den fromme Vandrers Glæde</firstline>
   <source pages="167-168" facsimile-pages="174-175"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3440,6 +3510,7 @@ Og — o! jeg føler det, — I ynde os endnu.
   <subtitle>(Ved én Selskabsbroders Bortreise.)</subtitle>
   <firstline>Vintren sanker os til vante Glæder</firstline>
   <source pages="169-171" facsimile-pages="176-178"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3532,6 +3603,7 @@ Det, og Glædeu evig trone her!
     <note editorial="true">Usigneret. Anført som »Epilog paa et dramatisk Selskabs Stiftelsesdag« under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="172-174" facsimile-pages="179-181"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3586,6 +3658,7 @@ Han her ved Brødres Aand og Venskab nød.
   <subtitle>(Ved et privat Theaters Slutning.)</subtitle>
   <firstline>Hver Himlens Yndling, som den huld har givet</firstline>
   <source pages="175-176" facsimile-pages="182-183"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
