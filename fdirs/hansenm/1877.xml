@@ -31,6 +31,11 @@
   <title>Danmark</title>
   <firstline>Jeg elsker Danmarks Bøgelunde</firstline>
   <source pages="1-10"/>
+  <places>
+    <place ref="dannevirke" relation="mentioned"/>
+    <place ref="denmark" relation="subject"/>
+    <place ref="southern-jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -272,6 +277,9 @@ og haaber paa Frelse og stoler paa Gud.
   <title>Sønderjylland</title>
   <firstline>Herlige Land med de tusindaars Minder</firstline>
   <source pages="11-12"/>
+  <places>
+    <place ref="southern-jutland" relation="subject"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -314,6 +322,7 @@ Folkenes Sag over Uret og List
   <title>Til Kongen</title>
   <firstline>Kom, vor Konge, vi bringe Dig</firstline>
   <source pages="13-14"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -369,6 +378,7 @@ der skal aldrig briste.
     <event>1869-07-28</event>
   </dates>
   <source pages="15-16"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -479,6 +489,9 @@ Det er en Lov for danske Mænd.
   <title>Til de unge Skytter</title>
   <firstline>Vi hilse Dig, Du kjække lille Skare</firstline>
   <source pages="20-21"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -575,6 +588,7 @@ maa Kraften vies til Nordens Aand.
   <title>Mindesmærket over faldne Krigere</title>
   <firstline>Det er ej blot en Sten, som andre Stene</firstline>
   <source pages="24-25"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -621,6 +635,10 @@ hvad Kampen gjaldt, det gjælder den endnu.
   <title>Hans Tjellesen Schmidt</title>
   <firstline>Han var ikke Andet end Menigmand</firstline>
   <source pages="26-27"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -835,6 +853,7 @@ lad os kun begynde straks og heller idag end imorgen.
   <title>Ved en Skoleindvielse</title>
   <firstline>Vi er et Lem, et lille Led</firstline>
   <source pages="35"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -919,6 +938,9 @@ saa det gjalder i Dal og i Skov og i Vang.
   <title>Ydun</title>
   <firstline>Hvor er den Aand fra</firstline>
   <source pages="38-40"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -995,6 +1017,7 @@ Mørkets Jætter.
   <title>Paa Vesterskjerninge-Hundstrup Sangforenings Tiaarsdag</title>
   <firstline>Vi bære ei Staal ved vor Side</firstline>
   <source pages="41-42"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1034,6 +1057,10 @@ om Freden og Glæden, der fylder vort Bryst!
   <title>Ved en Sangfest</title>
   <firstline>De gamle Daners Harpe hang</firstline>
   <source pages="43-44"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1079,6 +1106,7 @@ og frem til Aandens stolte Sejr!
   <subtitle><w>Prolog</w>, fremsagt ved en Aftenunderholdning.</subtitle>
   <firstline>Vi bringe en Hilsen fra Tonernes Land</firstline>
   <source pages="45-47"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1139,6 +1167,7 @@ at Sjælen maa fyldes med Himmelens Fred.
   <title>Sonnetter</title>
   <firstline>Man tvistes ofte om, hvorved en Kvinde</firstline>
   <source pages="48-53"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1265,6 +1294,9 @@ indtil Du hviler ved min Banetue.
   <title>En Stemning</title>
   <firstline>Hvi fik jeg dog en saadan rastløs Aand</firstline>
   <source pages="54-55"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1586,6 +1618,9 @@ det kan jeg først nu ret forstaa.
   <subtitle>(Børnevise.)</subtitle>
   <firstline>Jeg veed, hvor der findes en Have saa skjøn</firstline>
   <source pages="67-68"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1914,6 +1949,10 @@ ej evig ham fra sig støde.
     <note>Nederst på s. 80: Skrivemaaden er her noget forskjellig fra første Udgave. For at gjøre Sangene mere læselige for alle, har jeg nærmet mig det almindelige Skriftsprog saa meget som muligt, uden at træde den fyenske Mundarts Ejendommelighed for nær.</note>
   </notes>
   <source pages="80-81"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1960,6 +1999,7 @@ de Hele er fora’ret eller og at de er mej.
   <title>Di Kjærlighed</title>
   <firstline>Di Kjærlighed er mej mere værd</firstline>
   <source pages="82"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1997,6 +2037,7 @@ jo de, der kroner de Hele.
     <note>Nederst på s. 85: Øj’re: Yngre</note>
   </notes>
   <source pages="83-85"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2081,6 +2122,7 @@ maa Boni vær Bone, de ka je da forstaa.
     <note>Nederst på s. 87: øjres: vaagnes.</note>
   </notes>
   <source pages="86-87"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2138,6 +2180,7 @@ og hvad saa ajle anjre er, de ve du jo nok saa.
     <note>Nederst på s. 89: vette: vil ikke. maaske: maa ikke.</note>
   </notes>
   <source pages="88-90"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
