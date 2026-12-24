@@ -32,7 +32,11 @@
   <title>Til en Bondekone</title>
   <subtitle>(Efter Horatius's 3 Bog, 23 Ode, til Phidile).</subtitle>
   <firstline>Naar troelig du tilbeder Gud</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Horats’ <xref type="translation" poem="horats2026122401"/>.</note>
+  </notes>
   <source pages="1-4" facsimile-pages="136-139"/>
+  <keywords>ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -114,7 +118,11 @@ Vist med lyksalig Evighed
   <title>Til Zeline</title>
   <subtitle>(Efter Tibullus’s 3 Bogs 3 Elegie).</subtitle>
   <firstline>Hvad nytter det, med idelige Bønner</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Lygdamus’ <xref type="translation" poem="lygdamus2026122401"/>.</note>
+  </notes>
   <source pages="5-7" facsimile-pages="140-142"/>
+  <keywords>elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -173,7 +181,7 @@ Snart, snart, o! <w>Pluto</w>! lad mig Arme stige
 </body>
 </text>
 
-<text id="anonym1700dk2026122308" author="anonym1700dk">
+<text id="anonym1700dk2026122358" author="anonym1700dk">
 <head>
   <title>Paa en Faders Fødselsdag</title>
   <firstline>Med Glæde, som kun Hjertet fatter</firstline>
@@ -181,6 +189,7 @@ Snart, snart, o! <w>Pluto</w>! lad mig Arme stige
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="8-10" facsimile-pages="143-145"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -233,14 +242,16 @@ Da skal o Gud! min Vandel give
 </body>
 </text>
 
-<text id="anonym1700dk2026122309" author="anonym1700dk">
+<text id="anonym1700dk2026122359" author="anonym1700dk">
 <head>
   <title>Carl og Elina<footnote>En Omarbeidelse af Romancen: <w>Kloster-Ranet</w>, i Hr. Sandvigs <w>Levninger af Middel-Alderens Digtekonst</w>. Kjøbenhavn, 1780. <w>Forf</w>.</footnote></title>
   <firstline>Herr Carl han reed saa vide om</firstline>
   <notes>
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790). Fodnoten til titlen er underskrevet »Forf.«.</note>
+    <note editorial="true">Mottoet er fra Horats’ <xref poem="horats2026103101"/>, v. 106–107.</note>
   </notes>
   <source pages="11-19" facsimile-pages="146-154"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -459,6 +470,7 @@ Den heele Verdens Nonner gaae,
   <title>Selskabssang paa Stiftelses-Dagen</title>
   <firstline>Du, vort Selskabs Skytsgudinde</firstline>
   <source pages="20-22" facsimile-pages="155-157"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -609,6 +621,7 @@ Fra Glædens Giver, Godheds Gud!
   <title>Ved en Vens Bryllup</title>
   <firstline>Venskab! Venskab! Himlens skjønne Datter</firstline>
   <source pages="28-30" facsimile-pages="163-165"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -720,6 +733,7 @@ Snart tilbage til sin ømme Ven!
   <linktitle>Prolog</linktitle>
   <firstline>Deelt mellem bitter Qval og milde Glæder</firstline>
   <source pages="33-36" facsimile-pages="168-171"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -797,7 +811,16 @@ Saa skal han Hædrens Laurbær-Krandse vinde,
   <toctitle>Efter Horatius</toctitle>
   <linktitle>Efter Horatius</linktitle>
   <firstline>Jeg har mig reist et Monument</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Horats’ <xref type="translation" poem="horats2026092705"/>.</note>
+  </notes>
   <source pages="37-39" facsimile-pages="172-174"/>
+  <keywords>ode</keywords>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -850,6 +873,10 @@ Bring til Comptoiret mig igien!
   <title>Caffebordet i Olympen</title>
   <firstline>I Olympens høje Riddersale</firstline>
   <source pages="40-48" facsimile-pages="175-183"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1082,6 +1109,7 @@ Sødt under tusende buldrende Tordener,
   <title><num>I.</num>Poeter roeste mangen Gang</title>
   <firstline>Poeter roeste mangen Gang</firstline>
   <source pages="51-54" facsimile-pages="186-189"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1151,6 +1179,10 @@ Vi kiøle Vinen af deri,
   <title><num>II.</num>Der var en Lov i Grækenland</title>
   <firstline>Der var en Lov i Grækenland</firstline>
   <source pages="55-56" facsimile-pages="190-191"/>
+  <keywords>drikkevise</keywords>
+  <places>
+    <place ref="greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1186,6 +1218,7 @@ Er’ vi dog visere end de.
   <title><num>III.</num>Der var engang en tapper Mand</title>
   <firstline>Der var engang en tapper Mand</firstline>
   <source pages="57-58" facsimile-pages="192-193"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1236,6 +1269,7 @@ Sad froe, som vi, ved sligt et Bord,
   <title><num>IV.</num>Venskab, Kjærlighed og Viin</title>
   <firstline>Venskab, Kjærlighed og Viin</firstline>
   <source pages="59-61" facsimile-pages="194-196"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1303,6 +1337,7 @@ Det er vores egen Skaal!
   <title>I en Vens Stambog</title>
   <firstline>I Kummer svunde bort din Ungdoms Dage</firstline>
   <source pages="62-63" facsimile-pages="197-198"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1347,6 +1382,7 @@ Som søger Roe forgjæves allevegne,
   <title>I samme Stambog</title>
   <firstline>Vor Lod er Kummer. Ingen Bøn bevæger</firstline>
   <source pages="64" facsimile-pages="199"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1376,6 +1412,7 @@ Og kommer Smerten siden, — lad den komme!
   <title>I en Venindes Stambog</title>
   <firstline>Den Sindets Roe, som jeg skal aldrig smage</firstline>
   <source pages="65-67" facsimile-pages="200-202"/>
+  <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1553,6 +1590,10 @@ At jeg lever i dit Minde,
   <subtitle>En Fortælling.</subtitle>
   <firstline>Etsteds i Tydskland skal der være</firstline>
   <source pages="73-81" facsimile-pages="208-216"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="germany" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1732,6 +1773,9 @@ Hvor Mester <w>Naal</w> blev første Præsident.
   <title>Til Zeline</title>
   <subtitle>Efter <w>Catullus</w>.</subtitle>
   <firstline>Giv mig, Zeline! tusind Kys, og atter</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Catuls <xref type="translation" poem="catul2026122401"/>.</note>
+  </notes>
   <source pages="82-83" facsimile-pages="217-218"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1762,6 +1806,7 @@ Saa mange Gange kyste han sin Pige,
   <title>Drikkesang</title>
   <firstline>Brødre! lader Sangen stige</firstline>
   <source pages="84-85" facsimile-pages="219-220"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1797,6 +1842,7 @@ Høit skal klinge,
   <title>En Club-Sang</title>
   <firstline>Som Mænd og Brødre vi samles her</firstline>
   <source pages="86-87" facsimile-pages="221-222"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1838,7 +1884,7 @@ Og hver, hvis Lyst er vort Selskabs Ære,
 </body>
 </text>
 
-<text id="anonym1700dk2026122310" author="anonym1700dk">
+<text id="anonym1700dk2026122360" author="anonym1700dk">
 <head>
   <title>Selskabs-Sang</title>
   <subtitle>ved en Vens Bortreise.</subtitle>
@@ -1847,6 +1893,7 @@ Og hver, hvis Lyst er vort Selskabs Ære,
     <note editorial="true">Usigneret. Anført under »Unævnte« i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="88-91" facsimile-pages="223-226"/>
+  <keywords>vise,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1917,7 +1964,7 @@ Dog, nei! det er ei sidste Gang,
 </body>
 </text>
 
-<text id="anonym1700dk2026122311" author="anonym1700dk">
+<text id="anonym1700dk2026122361" author="anonym1700dk">
 <head>
   <title>Til Ungdommen</title>
   <firstline>Bort vilde Pøbel! bort fra mig</firstline>
@@ -2019,7 +2066,7 @@ Han, som er evig, seer din Dyd,
 </body>
 </text>
 
-<text id="anonym1700dk2026122312" author="anonym1700dk">
+<text id="anonym1700dk2026122362" author="anonym1700dk">
 <head>
   <title>Under en Venindes Silhouette</title>
   <firstline>Velgjørende Skygge! du mig skal ledsage</firstline>
@@ -2060,6 +2107,7 @@ Skal Skyggen mig vise.
   <title><num>I.</num>Til Baggesen</title>
   <firstline>At ingen er saa reent ulykkelig</firstline>
   <source pages="98" facsimile-pages="233"/>
+  <keywords>epigram,baggesen</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2080,6 +2128,7 @@ Om denne Sætning jeg ei enig med Dig bliver;
   <subtitle>i et Exemplar af mine komiske Fortællinger.</subtitle>
   <firstline>Til Latter Himlen just saa lige</firstline>
   <source pages="99" facsimile-pages="234"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2100,6 +2149,7 @@ Men Creditorer og deslige
   <subtitle>i en Bog af <w>Wieland</w>.</subtitle>
   <firstline>Tak Himmelen, Madam! at Skjebnen ei faldt paa</firstline>
   <source pages="100" facsimile-pages="235"/>
+  <keywords>epigram,wieland</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2120,6 +2170,10 @@ De heele Skokke Vers af mig da vilde faae,
   <subtitle>(efter det Svenske.)</subtitle>
   <firstline>Lucil! hvad Ondt har jeg Dig gjort</firstline>
   <source pages="101" facsimile-pages="236"/>
+  <keywords>epigram</keywords>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2140,6 +2194,7 @@ Veed Du, hvad Kjøbenhavn da dømmer?
   <subtitle>V.</subtitle>
   <firstline>Det kalder jeg en Skurk</firstline>
   <source pages="102" facsimile-pages="237"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2187,6 +2242,9 @@ Naar har Du seet en Hund at klattre op paa Stige?
     <note editorial="true">Usigneret. Tilskrevet Pram i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="103-113" facsimile-pages="238-248"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2408,6 +2466,10 @@ O iil, mig Mod og Ild og Liv at laane,
     <note editorial="true">Usigneret. Tilskrevet Pram i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
   </notes>
   <source pages="114-126" facsimile-pages="249-261"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2775,6 +2837,7 @@ Og, uden Tal og Maal paa Tiden,
   <linktitle>Epilog</linktitle>
   <firstline>Skjøn vaagner du, Natur! — See, Vaaren bryder</firstline>
   <source pages="132-136" facsimile-pages="267-271"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2922,6 +2985,7 @@ Ak! thi gjennem dine Blikke
   <title>Selskabs-Sang</title>
   <firstline>Mild som Aftenstjernen smile</firstline>
   <source pages="140-142" facsimile-pages="275-277"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2971,6 +3035,9 @@ Adle du vort Selskabs Glæder,
 <head>
   <title>Efter Bürger</title>
   <firstline>O! hvem der har en Venneviv</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Bürgers <xref type="translation" poem="burger2026122402"/>.</note>
+  </notes>
   <source pages="143-145" facsimile-pages="278-280"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3108,8 +3175,10 @@ Saa sagde den Elskte, hvis Savn jeg begræder;
   <firstline>Brødre op! Drikker Viin</firstline>
   <notes>
     <note editorial="true">Usigneret; »Riber.« står under den tredje af de tre sange. Tilskrevet Riber i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
+    <note editorial="true">Gendigtning af Matthias Claudius’ <xref type="translation" poem="claudius2026122402"/>.</note>
   </notes>
   <source pages="149-151" facsimile-pages="284-286"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3170,6 +3239,7 @@ Bør vi og ei være rede?
   <firstline>Jeg var i min Uskyldighed</firstline>
   <notes>
     <note editorial="true">Usigneret; »Riber.« står under den tredje af de tre sange. Tilskrevet Riber i registret i <i>Poesier. Fjerde Samling</i> (1790).</note>
+    <note editorial="true">Gendigtning af Matthias Claudius’ <xref type="translation" poem="claudius2001102204"/>.</note>
   </notes>
   <source pages="152-154" facsimile-pages="287-289"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3229,6 +3299,9 @@ Slet ikke, — og han fløi afsted;
   <title><num>III.</num>Phidile</title>
   <subtitle>efter Brude-Vielsen.</subtitle>
   <firstline>O Præstemand! Gud signe dig</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Matthias Claudius’ <xref type="translation" poem="claudius2026122401"/>.</note>
+  </notes>
   <source pages="155-156" facsimile-pages="290-291"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
