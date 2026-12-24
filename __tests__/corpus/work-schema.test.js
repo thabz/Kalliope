@@ -31,6 +31,13 @@ describe('kalliopework RELAX NG schema', () => {
     expect(() => validate(work.replace('<workhead>', '<workhead debut="true">'))).toThrow();
   });
 
+  it('requires a calendar date for unsuccessful searches on text', () => {
+    const dated = date => poetryWork('Vers').replace('<text ', `<text original-not-found-on="${date}" `);
+    expect(() => validate(dated('2024-02-29'))).not.toThrow();
+    expect(() => validate(dated('2025-02-29'))).toThrow();
+    expect(() => validate(dated('2025-01-01Z'))).toThrow();
+  });
+
   it('validates all tracked works', () => {
     const files = trackedWorkFilenames();
     expect(files.length).toBeGreaterThan(0);

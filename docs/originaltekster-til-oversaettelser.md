@@ -17,6 +17,25 @@ Hvis originalværket ikke kan identificeres sikkert, bevares eller oprettes den
 eksisterende markering med `note/@unknown-original-by`, når originalforfatteren
 er kendt. Opret ikke en omtrentlig relation til et beslægtet værk.
 
+## Markering af forlæg og forgæves søgning
+
+En tekst må højst have én af disse fire markeringer.
+
+- Ved et forlæg i Kalliope bruges en note med `<xref type="translation" poem="..."/>`.
+- Ved et identificeret forlæg uden for Kalliope bruges en bibliografisk `<note type="translation-source">` uden internt link.
+- Ved kendt originalforfatter og uidentificeret forlæg bruges `unknown-original-by`.
+- Ved forgæves søgning uden kendt originalforfatter angives den faktiske
+  søgedato på oversættelsen, fx `<text id="eksempel" original-not-found-on="2026-12-24">`.
+
+Når et oversættelseslink tilføjes, fjernes `type="translation-source"` fra
+noten. Find forlæg uden internt link med `rg 'type="translation-source"' fdirs content`.
+Indlejrede tekster vurderes hver for sig.
+
+Opdatér datoen ved næste forgæves forsøg. Fjern attributten, så snart
+originalforfatteren eller forlægget er identificeret, også hvis originalteksten endnu ikke er indsat.
+Markeringen er redaktionel og indgår hverken på hjemmesiden eller i det
+offentlige API. Find de markerede tekster med `rg 'original-not-found-on=' fdirs content`.
+
 ## Valg af tekstversion og kilde
 
 Vælg i denne rækkefølge:

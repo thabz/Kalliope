@@ -141,6 +141,11 @@
 
   <define name="textElement">
     <element name="text">
+      <optional>
+        <attribute name="original-not-found-on">
+          <data type="date"><param name="pattern">[0-9]{4}-[0-9]{2}-[0-9]{2}</param></data>
+        </attribute>
+      </optional>
       <optional><attribute name="debut"><value type="string">true</value></attribute></optional>
       <optional><attribute name="first-print"><value type="string">true</value></attribute></optional>
       <optional><attribute name="id"><text/></attribute></optional>
