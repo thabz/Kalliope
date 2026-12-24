@@ -84,6 +84,12 @@ Til god og gylden Høst!
   <title>Et Billede fra Kampen</title>
   <subtitle>Af Anton Nielsen.</subtitle>
   <source pages="3-11"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="samso" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -234,6 +240,10 @@ Hvis Du har rejst paa den gyngende Landevej imellem Sjælland og Jylland, saa ha
   <title>Fragtmanden</title>
   <firstline>Er Kjøbsteddamerne gaaet fra Sandsen?</firstline>
   <source pages="12-14"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="slagelse" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -323,6 +333,12 @@ Da ventes han just — men har tre Mil tilbage.
   <title>Den stumme Dronning</title>
   <subtitle>Folkeæventyr fra Sjælland, Fyn og Jylland.</subtitle>
   <source pages="15-20"/>
+  <keywords>eventyr</keywords>
+  <places>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -416,6 +432,9 @@ Tøm med Jubel det skummende Bæger!
   <title>I Hønsegaarden</title>
   <firstline>Morgensolen titter i Hønsegaarden ind</firstline>
   <source pages="23-24"/>
+  <places>
+    <place ref="scania" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -458,6 +477,14 @@ Eller ogsaa la'er hun det være.
   <title>Halfred Vanraadeskjald og Kong Olaf Trygvason</title>
   <subtitle>Efter Kilderne af G. Rode.</subtitle>
   <source pages="25-32"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="gotland" relation="mentioned"/>
+    <place ref="iceland" relation="mentioned"/>
+    <place ref="norway" relation="mentioned"/>
+    <place ref="trondheim" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -640,6 +667,7 @@ Dit Hjertelag er mit!
   <title>Høstviser</title>
   <firstline>Lad Andre kun prise den larmende By</firstline>
   <source pages="36-37"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -725,6 +753,7 @@ til en kommende Høst.
   <title>Søormen</title>
   <subtitle>Af Magdalene Thoresen.</subtitle>
   <source pages="38-40"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -839,6 +868,15 @@ Og løber saa lystig i Skov og i Krat.
   <title>Aron Isak og hans Familie</title>
   <subtitle>En Fortælling af Carit Etlar.</subtitle>
   <source pages="45-57"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="fredericia" relation="mentioned"/>
+    <place ref="hamburg" relation="mentioned"/>
+    <place ref="leipzig" relation="mentioned"/>
+    <place ref="netherlands" relation="mentioned"/>
+    <place ref="viborg" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1059,6 +1097,7 @@ Med det Første bliver min Dannelse højere.
 <head>
   <title>Den anden Verden</title>
   <source pages="62"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1074,6 +1113,7 @@ Der var engang en gammel fattig Daglejer, som laa paa sit Yderste. Han lod da Pr
 <head>
   <title>Udvandringen</title>
   <source pages="63-64"/>
+  <keywords>fortaelling</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1192,6 +1232,12 @@ Han hører vist med til Racen.
   <title>Blakken</title>
   <subtitle>Af Bjørnstjerne Bjørnson.</subtitle>
   <source pages="69-76"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="gudbrandsdalen" relation="mentioned"/>
+    <place ref="romsdal" relation="mentioned"/>
+    <place ref="trondheim" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1342,6 +1388,7 @@ Det blomstre om min Krykke.
   <title>Fra Brændekurven</title>
   <subtitle>Lidt Botanik. Af Knud Balløe.</subtitle>
   <source pages="82-90"/>
+  <keywords>prosa</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1478,6 +1525,17 @@ Thi ham hører Seiren og Frelsen til.
     </picture>
   </pictures>
   <source pages="94-123" facsimile-pages="103-132"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="aarhus" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="india" relation="mentioned"/>
+    <place ref="samso" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+    <place ref="uppsala" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
