@@ -40,6 +40,7 @@
   <source pages="9-14"/>
   <keywords>romance</keywords>
   <places>
+    <place ref="tonsberg" relation="setting" primary="true"/>
     <place ref="norway" relation="setting"/>
     <place ref="iceland" relation="mentioned"/>
     <place ref="spain" relation="mentioned"/>
@@ -193,6 +194,7 @@ Rigere Kongedatter af Norge aldrig gaaer!
   <source pages="15-21"/>
   <keywords>romance</keywords>
   <places>
+    <place ref="valladolid" relation="mentioned"/>
     <place ref="norway" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -863,6 +865,7 @@ En Hvile paa Reisen finde.
   <source pages="39-53"/>
   <keywords>romance</keywords>
   <places>
+    <place ref="narbonne" relation="setting" primary="true"/>
     <place ref="france" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1665,6 +1668,7 @@ Til Landet, hvor den klare Ebro glider.
   <source pages="67-74"/>
   <keywords>romance</keywords>
   <places>
+    <place ref="valladolid" relation="setting" primary="true"/>
     <place ref="spain" relation="setting"/>
     <place ref="burgos" relation="mentioned"/>
     <place ref="norway" relation="mentioned"/>
@@ -2004,6 +2008,7 @@ Og en Slummer sank paa hendes Øie.
   <source pages="79-90"/>
   <keywords>romance</keywords>
   <places>
+    <place ref="valladolid" relation="setting" primary="true"/>
     <place ref="spain" relation="setting"/>
     <place ref="seville" relation="mentioned"/>
     <place ref="toledo" relation="mentioned"/>
