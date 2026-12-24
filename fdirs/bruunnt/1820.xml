@@ -32,6 +32,9 @@
   <title>Dødninghovedet oppløiet paa en Valplads</title>
   <firstline>Maa Du ei finde Ro i Moderjorden?</firstline>
   <source pages="1-5"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -143,6 +146,9 @@ men i Kampen er mit Hierte trygt:
   <subtitle>†</subtitle>
   <firstline>Hvis er den Gravhøi, som sig hisset hæver?</firstline>
   <source pages="6-8"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -198,6 +204,7 @@ der ved sin Daad foreviger Dit Minde!
   <subtitle>(Til Musik af <w>Righini</w>.)</subtitle>
   <firstline>Aar fremstraale, Aar forsvinde</firstline>
   <source pages="9"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -329,6 +336,7 @@ kan selv det mindste Barn!”
   <subtitle>(Vise efter det Svenske.)</subtitle>
   <firstline>Rosen Guders Øie fryder</firstline>
   <source pages="14-15"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -383,7 +391,11 @@ da bliver Venskab og vor Graad aftørrer.
   <title>Tag Jer i Agt</title>
   <subtitle>(Vise efter <w>Müchler</w>.)</subtitle>
   <firstline>Tag Jer i Agt!</firstline>
+  <notes>
+    <note unknown-original-by="muechler"/>
+  </notes>
   <source pages="16-18"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -485,7 +497,11 @@ naar jeg omfavner min Viv!
   <title>Kiephestene</title>
   <subtitle>(Oversættelse af den engelske Drikkevise: <i>the Hobbies</i>.)</subtitle>
   <firstline>Faer Dryden paastod (og vi veed han var klog!)</firstline>
+  <notes>
+    <note editorial="true">Fri gendigtning af den engelske vise <xref type="translation" poem="anonymuk2026122401"/>.</note>
+  </notes>
   <source pages="20-22"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -586,6 +602,7 @@ I seile bort, og lade mig tilbage.
   <subtitle>paa den danske Skueplads.<footnote>Disse vare Hædersmandens sidste Ord paa den Skueplads, hvis Prydelse han i mange Aar havde været. Den dybe Veemodsfølelse, hvormed han, trods sin Afmagt, fremsagde dem efter sin Benefice-Forestilling af <w>Herman von Unna</w> syntes at bebude, at han aldrig mere skulde virke enten for Musers Glæde eller Nødlidendes Gavn.</footnote></subtitle>
   <firstline>Min Livets Lampe var i Dag et Aar</firstline>
   <source pages="24-25"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -627,7 +644,16 @@ er Levebalsom for et saaret Bryst!
 <head>
   <title>Jeannot og Colin</title>
   <subtitle>(Fortælling af Voltaire.)</subtitle>
+  <notes>
+    <note editorial="true">Oversættelse af Voltaires <xref type="translation" poem="voltaire2026122401"/>.</note>
+  </notes>
   <source pages="26-46"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="lyon" relation="mentioned"/>
+    <place ref="paris" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -690,6 +716,7 @@ Jeannot var som ude af sig selv, og følte sit Hierte deelt imellem Sorg og Glæ
   </subtitle>
   <firstline>Tør frygtsom Læbe fra erkiendtlig Siel</firstline>
   <source pages="47-49"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -792,6 +819,7 @@ som i Sieleadel ligned Dig!
     <event>1816-11-18</event>
   </dates>
   <source pages="52-53"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -843,6 +871,7 @@ gienstraale i Tiden forvandlet til Guld!
   </subtitle>
   <firstline>Snellere end Vind og Bølge</firstline>
   <source pages="54-55"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -886,6 +915,10 @@ og forjætter Vintren Trøst!
   </subtitle>
   <firstline>Han, Thalia til sin Glæde skabde</firstline>
   <source pages="56-61"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1046,6 +1079,9 @@ Sielen styrkes af Din Guddomsrøst!
   <subtitle>Afsiungen af dem selv i Concerten paa Skuepladsen.</subtitle>
   <firstline>Fader! som høit over Stiernerne boer</firstline>
   <source pages="64-65"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1161,6 +1197,9 @@ Din Fornuft som Leder svarer ei.
   <title>Jean Pauls Yndlingssang</title>
   <subtitle>(Oversat til Musik.)</subtitle>
   <firstline>Navne nævne Dig ei</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Hermann Wilhelm Franz Ueltzens <xref type="translation" poem="ueltzen2026122401"/>.</note>
+  </notes>
   <source pages="69"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1202,6 +1241,7 @@ ene skal høres af Gud!
     <event>1817-02-15</event>
   </dates>
   <source pages="70-71"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1240,6 +1280,7 @@ de jeg var kier, forglemme mig dog ei!
   <subtitle>Melodie af <w>Fanchon</w>: Vor Verden her er et Orchester.</subtitle>
   <firstline>En Bolle Punsch — det er min Glæde!</firstline>
   <source pages="72-73"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1282,6 +1323,9 @@ saa er det gammel nordisk Skik!
     <line>(Melodie af Skatten.)</line>
   </subtitle>
   <firstline>Jeg snart de firsindstyve naaer</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Gabriel-Charles de Lattaignants <xref type="translation" poem="lattaignant2026122401"/>. Anden og tredje strofe står i omvendt rækkefølge.</note>
+  </notes>
   <source pages="74-75"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1337,6 +1381,7 @@ i denne Nat den sidste Snees at stiele.
   <title>Delias Stillids</title>
   <subtitle>Idyl af Madame <w>Petigny</w>.</subtitle>
   <source pages="76-79"/>
+  <keywords>idyl</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1369,6 +1414,9 @@ Græder, Gratier! græder, Elskovsguder! Egnens Nympher og Hyrdinder, begræder 
   <title>Den syge Landsbypige</title>
   <subtitle>(Efter <w>Castelli</w>.)</subtitle>
   <firstline>Moder! hos Doctoren var jeg nys henne</firstline>
+  <notes>
+    <note unknown-original-by="castelli"/>
+  </notes>
   <source pages="80-82"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1473,6 +1521,7 @@ som Du er elsket, sund og lykkelig!
   <title>Drikkevise</title>
   <firstline>See, Aftensolen hilser Dig</firstline>
   <source pages="84-86"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1607,7 +1656,11 @@ straale Trøst i knuuste Hierter ind!
   <title>Romance</title>
   <subtitle>(Efter <w>Florian</w>, til Musik af <w>Himmel</w>.)</subtitle>
   <firstline>O, Kierligheds og Hymens Pagt</firstline>
+  <notes>
+    <note unknown-original-by="florian"/>
+  </notes>
   <source pages="90"/>
+  <keywords>romance</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1703,6 +1756,9 @@ og aabner os Slummerens Havn.
   <title>Pigen fra den fremmede Egn</title>
   <subtitle>(Efter <w>Schiller</w>, til Melodie af <w>Grosheim</w>.)</subtitle>
   <firstline>I Dalen under Bøgens Kroner</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Schillers <xref type="translation" poem="schiller2018072801"/>.</note>
+  </notes>
   <source pages="94-95"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1754,6 +1810,10 @@ den skiønneste blandt Blomsterne.
   </subtitle>
   <firstline>Fra første Stund, da jeg med Ynglingsild</firstline>
   <source pages="96-97"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1797,6 +1857,7 @@ ved Fremtiids Daad at takke Danmarks Folk!
   <title><num>2.</num>I denne Time jeg formoder —</title>
   <firstline>I denne Time jeg formoder —</firstline>
   <source pages="98-100"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1894,6 +1955,7 @@ Kierlighed er Lønnen jeg attraaer!
   <subtitle><w>Melodie</w>: Livets Stationer.</subtitle>
   <firstline>I Vennelag svandt vor lyksalige Aften</firstline>
   <source pages="102-103"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2094,6 +2156,7 @@ og vind forøget Kunstnerindehæder!
   </subtitle>
   <firstline>Omsider har da Grethe Lov at snakke</firstline>
   <source pages="110-111"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2179,6 +2242,7 @@ og vi vaagne op til evigt Held;
   <title>Tankesprog</title>
   <subtitle>(Af <w>Jean Pauls</w> Livsbilleder.)</subtitle>
   <source pages="114-118"/>
+  <keywords>aforisme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2311,6 +2375,7 @@ Et eneste godt Forsæt reder og lufter et sønderslidt Livs skarpe Sotteseng og 
   <title>Tankesprog</title>
   <subtitle>(Af <w>Benzel Sternaus</w> Verdensanskuelser.)</subtitle>
   <source pages="119-132"/>
+  <keywords>aforisme</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2640,6 +2705,10 @@ Ham trefold give den igien!
   </subtitle>
   <firstline>Beskiærm, o Fader i det Høie</firstline>
   <source pages="134-138"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2749,6 +2818,10 @@ selv ældes ubekiendt med Sorg!
   <subtitle>†</subtitle>
   <firstline>Vor elskte Foersom! i Din Sommer</firstline>
   <source pages="139-140"/>
+  <keywords>foersom,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2797,6 +2870,7 @@ mens Sandhed vidner ved Din Grav:
   <subtitle>(Fremsagt af Skuespiller <w>Liebe</w> ved Skuespiller <w>Haacks</w> Declamatorium.)</subtitle>
   <firstline>Alt et Aar, vor Foersom! er forsvundet</firstline>
   <source pages="141-144"/>
+  <keywords>foersom,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2885,6 +2959,7 @@ have de dog Vennemindets Værd.”
   </subtitle>
   <firstline>Jeg mine Faderløses Sag skal tale</firstline>
   <source pages="145-146"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2943,6 +3018,7 @@ vil <b>Venskab</b> Graaden huldt aftørre.
   <subtitle>i det venskabelige Selskab 1819.</subtitle>
   <firstline>I Harmoniens Tempel Venskabs Glæde</firstline>
   <source pages="147-149"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3017,6 +3093,7 @@ hvis Smiil er Mandens Lyst og Løn!
     <event>1819-12-05</event>
   </dates>
   <source pages="150-151"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3065,6 +3142,7 @@ han stige til <b>Charlottes</b> Favn!!!
   <subtitle>(Fremsagt af Skuespiller <w>Stage</w>.)</subtitle>
   <firstline>Hvor Ynglingen i Livets Morgenrøde</firstline>
   <source pages="152-153"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3168,6 +3246,10 @@ ved Almagtsthronens Fod jeg Dig bønfalder:
   </subtitle>
   <firstline>Let gynger Matrosen paa vildene Sø</firstline>
   <source pages="156-157"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3283,6 +3365,7 @@ hans Sprog vi fatte: Held os, Broder! Held!
   <subtitle>Melodie af <w>Fanchon</w>.</subtitle>
   <firstline>Med det fulde Glas i Haand</firstline>
   <source pages="161-162"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3345,6 +3428,10 @@ men en Spækhøker eller Urtekræmmer!
   </subtitle>
   <firstline>Naar fra det Maal, hvor i min Høst jeg staaer</firstline>
   <source pages="163-164"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3383,6 +3470,10 @@ taknemmelig skal dette Hierte fryde!
   <subtitle>(Til Musik af <w>Du Puy</w>.)</subtitle>
   <firstline>Den sidste Midnatstime lød</firstline>
   <source pages="165-167"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3444,6 +3535,7 @@ for elsket Fædreland!
   </subtitle>
   <firstline>I Livets Vaar det blev mit skiønne Kald</firstline>
   <source pages="168-169"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3714,6 +3806,10 @@ maa Hiertets Adel gielde for Geniet!
   <subtitle><w>Melodie af Alma og Elfride</w>.</subtitle>
   <firstline>Vor Fader, Leder, Kunstexempel!</firstline>
   <source pages="179-180"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3762,6 +3858,12 @@ vor Lærer, Fader længe vær!!!
   <subtitle><w>Melodie</w>: Hvor var det skiønt, ifald vi kunde med hverandre.</subtitle>
   <firstline>Et helligt Øiemeed vort Samfund er indviet</firstline>
   <source pages="181-182"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3816,6 +3918,10 @@ Hør, Sandheds Stemme, medens Venskab Bægret tømmer:
   </subtitle>
   <firstline>Du, som var af Gud saa riigt udrustet</firstline>
   <source pages="183-186"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3895,6 +4001,7 @@ er sød som Barnets første Blund.
   </subtitle>
   <firstline>Jeg ved Livet morer mig</firstline>
   <source pages="187-188"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3938,6 +4045,7 @@ Livets Blomst afmeier.
   </subtitle>
   <firstline>Hvis man tillader mig et lille Ord</firstline>
   <source pages="189-192"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4028,6 +4136,7 @@ vor Evne svag — med disse tag til Takke!
   </subtitle>
   <firstline>Kunstens Ynder, den skaansomme Dommer</firstline>
   <source pages="193"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4059,6 +4168,7 @@ om hvert Smiil i Erkiendtligheds Bryst!
   <subtitle><w>Melodie</w>: af Ludlams Hule.</subtitle>
   <firstline>Ven! tag Flasken i Din Haand!</firstline>
   <source pages="194-195"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4111,6 +4221,9 @@ som blandt os i Aften!
   </subtitle>
   <firstline>Den Herlige, som stod i Norden</firstline>
   <source pages="196-198"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4173,6 +4286,7 @@ fremstraaler her Din Hæderskrands.
   <subtitle><w>Melodie</w>: Det hedder en Acquisition.</subtitle>
   <firstline>Frisk! skynd Dig! grib det fulde Glas</firstline>
   <source pages="199-200"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4247,6 +4361,7 @@ saa tænk paa disse Ord og paa Din Ven.
   <title>Nytaarsang</title>
   <firstline>Gamle Aar! Du brat forsvinder</firstline>
   <source pages="202-203"/>
+  <keywords>lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4338,6 +4453,10 @@ den synes huldt at klage:
   </subtitle>
   <firstline>Langt fra sit moderlige Fødested</firstline>
   <source pages="206-207"/>
+  <keywords>lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4388,6 +4507,7 @@ at torde kalde mig Din Landsmandinde!
   <subtitle><w>Melodie</w>: Seilladsen af <w>Hurka</w>.</subtitle>
   <firstline>Nu bort af vort Hierte med Sorgen!</firstline>
   <source pages="208-209"/>
+  <keywords>drikkevise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4471,6 +4591,9 @@ thi det samler ham med Dig igien!
   <subtitle><w>Melodie</w>: <i>God save the King</i>.</subtitle>
   <firstline>Alt fra vor Barndoms Favn</firstline>
   <source pages="212-213"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4625,6 +4748,10 @@ fortsæt Livets Reise!
   <subtitle>(Foran i et Exemplar af Syngestykket: <w>de to Ord</w>.)</subtitle>
   <firstline>I Frankrig var det nok til Stykkets Lykke</firstline>
   <source pages="218"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4706,6 +4833,10 @@ og elsk og beundre Geniet!
   </subtitle>
   <firstline>Hvor alting aander Munterhed</firstline>
   <source pages="221-223"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4815,6 +4946,7 @@ Hiertets Ekko svarer: ”<w>Sees igien!</w>”
   <subtitle>(Til Melodie af <w>Righini</w>.)</subtitle>
   <firstline>Vi Fiskere leve</firstline>
   <source pages="226-227"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4855,6 +4987,7 @@ vi haste paa ny!
   <subtitle>(Til italiensk Melodie.)</subtitle>
   <firstline>Mig som Rolling en Rangle henrykked</firstline>
   <source pages="228-229"/>
+  <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4898,6 +5031,9 @@ det er barnlig Hengivenheds Held!
   </subtitle>
   <firstline>Din Fødselsdag, Ven! vi modtage med Fryd</firstline>
   <source pages="230-232"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5096,6 +5232,9 @@ Mod og Krigerære!!!
   <title>Hvor skal jeg finde, hvad jeg søger?</title>
   <subtitle>(Efter <w>Mahlmann</w>.)</subtitle>
   <firstline>Mig fryded Verdens Smiil</firstline>
+  <notes>
+    <note unknown-original-by="mahlmann"/>
+  </notes>
   <source pages="238-240"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5161,6 +5300,9 @@ mig drager op med rastløs Trængsel!
     <line>(Til Musik af <w>Andreas Romberg</w>.)</line>
   </subtitle>
   <firstline>See, Timeglasset rinder</firstline>
+  <notes>
+    <note unknown-original-by="kosegarten"/>
+  </notes>
   <source pages="241-248"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5354,6 +5496,10 @@ den jubler: ”Støv forgaaer!
   <title>Folkesang</title>
   <firstline>Leve Konge, Fødeland!”</firstline>
   <source pages="249-251"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5432,6 +5578,11 @@ som den Du i <b>Atilia</b><footnote>I <w>Collins Regulus</w>.</footnote> Dig ban
   <title>Thalias og Melpomenes Kunstreise</title>
   <firstline>Vaagn, Ravnekrog, op af Din dorske Slummer!</firstline>
   <source pages="252-265"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5772,6 +5923,9 @@ berøve Dig den sidste Trøst,
   <title>God Nat!</title>
   <subtitle>(Efter <w>Theodor Körner</w>.)</subtitle>
   <firstline>Nu god Nat!</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Theodor Körners <xref type="translation" poem="koerner2026122401"/>.</note>
+  </notes>
   <source pages="268-269"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5814,6 +5968,9 @@ Gud Dig skiærmer! glem hvert Nag!
   <subtitle>(Efter <w>Fr. Laun</w>.)</subtitle>
   <firstline>Dagfærslen forstummed i travle By</firstline>
   <source pages="270-276"/>
+  <places>
+    <place ref="france" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
