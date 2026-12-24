@@ -560,6 +560,8 @@ Attributter paa `<text>`:
 - `author`: valgfrit forfatter-id, hvis teksten har en anden forfatter end værket.
 - `debut="true"`: forfatterens litterære debut.
 - `first-print="true"`: tekstens førstetryk.
+- `original-not-found-on="YYYY-MM-DD"`: dato for seneste forgæves søgning
+  efter oversættelsens forlæg. Følg [vejledningen om originaltekster](originaltekster-til-oversaettelser.md).
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
 - `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
 - `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
@@ -1681,8 +1683,9 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 ```
 
 En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
-`type="translation-source"`, så den vises under »Forlæg«. Markeringen bruges
-også, når originalteksten ikke er indsat på Kalliope:
+`type="translation-source"`, så den vises under »Forlæg«. Fjern denne attribut,
+når noten får et oversættelseslink. Følg reglerne om de fire gensidigt
+udelukkende markeringer i [vejledningen om originaltekster](originaltekster-til-oversaettelser.md).
 
 ```xml
 <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i>Mein Onkel Bernhard</i> in: <i>Vom Don zur Donau</i>, 1878.</note>
