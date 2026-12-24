@@ -18,6 +18,7 @@ Læs den relevante specialdokumentation før ændringer på området:
   portrætreferencer eller kvadratiske portrætter
 - `docs/titelbladsbilleder.md` ved udtræk, opretning, beskæring eller
   kvalitetskontrol af titelbladsbilleder
+- `docs/reparationsissues.md` ved oprettelse og opdatering af issues om manglende facsimilesider
 - `docs/xml-work-format.md` ved ændringer i XML-værkfiler
 - `docs/xml-biographies-format.md` ved ændringer i `fdirs/<id>/bio.xml`
 - `docs/facsimile-korrektur.md` ved transskription og fuld korrektur af tekst,

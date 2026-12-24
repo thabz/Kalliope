@@ -1866,6 +1866,7 @@ Dokumentér supplerende kilder. Brug aldrig lakuner for skanningsfejl.
 Historisk fragmentariske kilder, skader og ulæseligheder i selve kilden
 kan gengives med tydelig markering efter dokumenteret redaktionel vurdering.
 
+Følg [vejledningen med skabelon til reparationsissues](reparationsissues.md).
 Genbrug eller opret ét issue pr. digitalisering med labelen
 **Afventer reparation**. Angiv kilde, manglende trykte sider (`pages`),
 tilstødende PDF-sider og filnavne, belæg, berørte tekster, eventuel kontakt
