@@ -39,7 +39,7 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   i én XML-fil pr. årgang med daterede nummersektioner, også for Fædrelandet.
 - Brug `$add-kalliope-work`, når et nyt værk skal indsættes og afleveres som
   en pull request.
-- Brug også `$pdf-to-kalliope`, når kilden er en komplet scannet PDF, der skal
+- Brug også `$pdf-to-kalliope`, når kilden er en scannet PDF, der skal
   OCR-behandles eller transskriberes. I den arbejdsgang styrer
   `$pdf-to-kalliope` selve PDF-, transskriptions- og korrekturarbejdet, mens
   `$add-kalliope-work` styrer PR-checklisten og overdragelsen til brugeren.
@@ -186,3 +186,13 @@ personer kan dele samme søgeform.
 - Ved denne arbejdsgang har redaktionen allerede publiceret facsimilerne.
   Kontrollér dem som beskrevet i vejledningen. Kør aldrig serversynkronisering
   fra et fork. Alle krav til korrektur, validering og PR gælder fortsat.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller ophavsretlige
+begrænsninger. Fortsæt med alle selvstændige komplette tekster. Begge
+korrekturer kræves. En sådan import kan afleveres i en mergeklar PR med
+`status="incomplete"` og særskilt opfølgning. Undlad fuld facsimilesynkronisering
+ved rettighedsbegrænsninger. Disse undtagelser går forud for generelle
+færdigkrav. Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

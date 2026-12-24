@@ -33,3 +33,12 @@ describe('indholdsfortegnelsens digternavne', () => {
     expect(markup).not.toContain(' — ');
   });
 });
+
+it('bevarer rækkefølgen uden links til udeladte bidrag', () => {
+  const markup = renderToStaticMarkup(<TOC lang="da" toc={[text,
+    { type: 'missing-text', title: 'Krigerfesten', reason: 'facsimile', pages: '158-159' },
+    { type: 'missing-text', title: 'Efteraar', authorName: 'Digteren', reason: 'copyright' },
+  ]} />);
+  expect(markup.match(/<a /g)).toHaveLength(1);
+  expect(markup).toMatch(/Digt.*Krigerfesten.*Afventer digitalisering af s. 158–159.*Efteraar.*Digteren.*Udeladt af ophavsretlige grunde/s);
+});

@@ -36,7 +36,7 @@ import {
 
 // Rekursiv function som bruges til at bygge værkers indholdsfortegnelse,
 // men også del-indholdstegnelser til de linkbare sektioner som har en id.
-const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
+export const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
   let work = section;
   while (work != null && tagName(work) !== 'kalliopework') {
     work = work.parentNode;
@@ -48,7 +48,15 @@ const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
 
   (getChildren(section) ?? []).forEach((part) => {
     const partName = tagName(part);
-    if (partName === 'text') {
+    if (partName === 'missing-text') {
+      toc.push({
+        type: 'missing-text',
+        reason: safeGetAttr(part, 'reason'),
+        pages: safeGetAttr(part, 'pages'),
+        title: safeGetText(part, 'title'),
+        authorName: safeGetText(part, 'author'),
+      });
+    } else if (partName === 'text') {
       const textId = safeGetAttr(part, 'id');
       const head = getChildByTagName(part, 'head');
       const firstline = extractTitle(head, 'firstline');

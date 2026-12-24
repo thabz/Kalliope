@@ -14,7 +14,7 @@ Løs selv alt, der kan afgøres pålideligt ud fra repositoryets struktur, den
 angivne kilde, klare bibliografiske oplysninger eller maskinel validering.
 Gæt ikke ved redaktionelle eller filologiske tvivlsspørgsmål.
 
-Når kilden er en komplet scannet PDF, skal `$pdf-to-kalliope` også bruges. Dens
+Når kilden er en scannet PDF, skal `$pdf-to-kalliope` også bruges. Dens
 krav styrer PDF-inventar, OCR, transskription, facsimilekontrol og korrektur;
 denne skill styrer den generelle værkindsættelse, PR-checklisten og den tydelige
 overdragelse til brugeren.
@@ -211,3 +211,13 @@ Når opgaven omfatter kunstbilleder, illustrationer eller kunstneriske forsider,
 brug [fælles billedarbejde](../add-kalliope-picture/SKILL.md)
 (`$add-kalliope-picture`). Titelbladsbehandling følger fortsat
 `$prepare-kalliope-titlepage`.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller ophavsretlige
+begrænsninger. Fortsæt med alle selvstændige komplette tekster. Begge
+korrekturer kræves. En sådan import kan afleveres i en mergeklar PR med
+`status="incomplete"` og særskilt opfølgning. Undlad fuld facsimilesynkronisering
+ved rettighedsbegrænsninger. Disse undtagelser går forud for generelle
+færdigkrav. Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

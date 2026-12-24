@@ -545,3 +545,13 @@ et fragment; rå ordkoordinater bevares. Ufordelte ord, ufuldstændig dækning o
 fragmentovergange kræver særskilt visuel afgørelse. Et kolonnehop kan ikke
 måle et strofemellemrum. Indryksbaseline beregnes særskilt for hvert fysisk
 fragment og hver logisk sektion. Et manifest er ikke en korrekturattest.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller ophavsretlige
+begrænsninger. Fortsæt med alle selvstændige komplette tekster. Begge
+korrekturer kræves. En sådan import kan afleveres i en mergeklar PR med
+`status="incomplete"` og særskilt opfølgning. Undlad fuld facsimilesynkronisering
+ved rettighedsbegrænsninger. Disse undtagelser går forud for generelle
+færdigkrav. Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

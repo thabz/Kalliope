@@ -1831,3 +1831,71 @@ på `157.jpg`; dens egne `<pb>` skal gå fremad fra blokkens startfacsimile.
 Start og overgange skal ligge inden for tekstens `facsimile-pages`. En ny
 parallelblok kan genoptage samme fysiske startside uden at flytte notens
 eller hovedtekstens øvrige tekst. Brug ikke kolonnemarkup i noter.
+
+## Udeladte bidrag i ufuldstændige værker
+
+Et værk kan være ufuldstændigt. Hver publiceret tekst skal være fuldstændig.
+Det gælder også lang prosa. Respektér den etablerede bibliografiske afgrænsning.
+Udelad hele novellen, hvis et opslag mangler. Selvstændige breve eller kapitler
+kan publiceres, når de i forvejen behandles som selvstændige tekster.
+Opdel aldrig en tekst for at omgå reglen.
+
+Sæt `status="incomplete"` på værket. Indsæt én `missing-text` på bidragets
+plads i `workbody` eller i en sektions `content`. Brug kildebelagt titel i
+ren tekst og det faktiske opfølgningsissues nummer. Her er to formeksempler.
+
+```xml
+<missing-text reason="facsimile" pages="158-159" issue="1234">
+<title>Krigerfesten</title>
+</missing-text>
+<missing-text reason="copyright" issue="1235" review-year="2032">
+<title>Efteraar</title>
+<author id="digterid">Digternavn</author>
+</missing-text>
+```
+
+Posten har intet tekst-id og vises uden link. Den tæller ikke som en tekst.
+Ved ukendt titel dokumenteres manglen alene i importstatus og opfølgningsissue.
+Gæt aldrig på indholdet. En dokumenteret blankside kræver ingen post.
+
+### Manglende digitalisering
+
+Gennemfør sideinventaret. Kontrollér tekstgrænser, også på nabosiderne.
+Søg de manglende sider i et andet verificeret eksemplar af samme udgave.
+Dokumentér supplerende kilder. Brug aldrig lakuner for skanningsfejl.
+Historisk fragmentariske kilder, skader og ulæseligheder i selve kilden
+kan gengives med tydelig markering efter dokumenteret redaktionel vurdering.
+
+Genbrug eller opret ét issue pr. digitalisering med labelen
+**Afventer reparation**. Angiv kilde, manglende trykte sider (`pages`),
+tilstødende PDF-sider og filnavne, belæg, berørte tekster, eventuel kontakt
+til biblioteket og links til importissue og PR. Ved reparation kontrolleres
+alle ændrede PDF-sidetal, filnavne, sideskift og facsimilehenvisninger.
+
+### Ophavsret
+
+Vurdér hvert bidrag, oversættelser, illustrationer og samlingens øvrige
+materiale før import. Udelad alt, der ikke er rettighedsafklaret, også fra
+OCR-eksport, bilag og offentlige facsimiler. Tilbagehold hele delte sider,
+medmindre en særskilt kontrolleret beskæring kan bruges. Arbejd lokalt med
+kilden. Hold den uden for synkroniseringsmappen. Kontrollér hvert billede,
+og synkronisér kun et særskilt kontrolleret udvalg. Undlad offentlige
+facsimilehenvisninger til tilbageholdte billeder. Hvis værktøjerne kræver en
+komplet serie, udelades den offentlige serie. Bevar korrektur mod lokal kilde.
+
+Genbrug eller opret ét issue pr. antologi med labelen **Afventer ophavsretsudløb**.
+Dokumentér bidrag, forfattere, rettighedsgrundlag og eventuelle genvurderingsår.
+Angiv forfatterens Kalliope-id og navn. `review-year` er valgfrit.
+Kør `node tools/review-copyright.js` fra repositoryets rod for at se forfaldne
+og udaterede poster med fil, år, forfatter, titel og issue. Foretag altid en
+ny vurdering før publicering.
+
+### Aflevering og opfølgning
+
+Gennemfør begge korrekturer og alle normale kvalitetskontroller for de
+inkluderede tekster. Angiv præcist det kontrollerede omfang i importstatus
+og PR. Luk importissuet med `Fixes` og henvis til åbne opfølgningsissues
+uden lukkeord. Erstat ved senere import hver post på stedet med den
+fuldt kontrollerede tekst. Luk først opfølgningsissuet, når alle dets
+mangler er afhjulpet. Foretag normal færdigkontrol af hele værket før
+overgang til `complete`.

@@ -7,6 +7,22 @@ const TOC = ({ toc, lang, indent }) => {
   const renderItems = (items, indent = 0, level = 1) => {
     const rows = items.map((item, i) => {
       const { id, title, type, prefix, level } = item;
+      if (type === 'missing-text') {
+        const pages = item.pages?.replace(/(\d)-(\d)/g, '$1–$2');
+        const explanation = item.reason === 'copyright'
+          ? (lang === 'en' ? 'Omitted for copyright reasons.' : 'Udeladt af ophavsretlige grunde.')
+          : (lang === 'en' ? `Awaiting digitisation of p. ${pages}.` : `Afventer digitalisering af s. ${pages}.`);
+        return (
+          <tr key={i}>
+            <td className="num unlinked" />
+            <td>
+              {title}
+              {item.authorName != null && <span className="author"> — {item.authorName}</span>}
+              <br /><small><em>{explanation}</em></small>
+            </td>
+          </tr>
+        );
+      }
       if (type === 'section') {
         const renderedTitle = <TextContent contentHtml={title} lang={lang} />;
         let shownTitle = null;
