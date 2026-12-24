@@ -127,7 +127,41 @@
       </interleave>
     </element>
   </define>
-  <define name="workbody"><element name="workbody"><ref name="mixed"/></element></define>
+  <define name="missingText">
+    <element name="missing-text">
+      <attribute name="issue"><data type="positiveInteger"/></attribute>
+      <choice>
+        <group>
+          <attribute name="reason"><value>facsimile</value></attribute>
+          <attribute name="pages"><data type="token"><param name="minLength">1</param></data></attribute>
+          <ref name="missingTitle"/>
+        </group>
+        <group>
+          <attribute name="reason"><value>copyright</value></attribute>
+          <optional><attribute name="review-year"><data type="gYear"/></attribute></optional>
+          <ref name="missingTitle"/>
+          <element name="author">
+            <attribute name="id"><data type="token"><param name="minLength">1</param></data></attribute>
+            <data type="token"><param name="minLength">1</param></data>
+          </element>
+        </group>
+      </choice>
+    </element>
+  </define>
+
+  <define name="missingTitle">
+    <element name="title"><data type="token"><param name="minLength">1</param></data></element>
+  </define>
+
+  <define name="workItems">
+    <ref name="mixed"/>
+    <zeroOrMore>
+      <ref name="missingText"/>
+      <ref name="mixed"/>
+    </zeroOrMore>
+  </define>
+
+  <define name="workbody"><element name="workbody"><ref name="workItems"/></element></define>
 
   <define name="errata">
     <element name="errata">
@@ -525,7 +559,7 @@
   </define>
 
   <define name="prosa"><element name="prosa"><ref name="simpleElement"/></element></define>
-  <define name="content"><element name="content"><ref name="simpleElement"/></element></define>
+  <define name="content"><element name="content"><ref name="workItems"/></element></define>
   <define name="head">
     <element name="head">
       <interleave>

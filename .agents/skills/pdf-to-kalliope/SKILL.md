@@ -13,11 +13,8 @@ complete, source-backed and validated Kalliope edition.
 
 ## Scope
 
-The input is always a PDF representing a complete physical publication.
-
-The normal output is a complete Kalliope work XML. If facsimile pages are
-missing, stop the import immediately and deliver a blocked-import PR as
-specified below. Documenting the gap does not permit continued transcription.
+Inventory the entire available PDF, including imperfect scans. For omitted
+contributions follow the exceptions below and docs/xml-work-format.md.
 
 The normal deliverables are:
 
@@ -145,13 +142,22 @@ another edition, an existing transcription, memory, inference, metre or model
 generation. Marking a reconstruction in a note does not make it permissible.
 Record uncertainty without inventing a reading.
 
-### Missing facsimile pages: stop the import and deliver a PR
+### Missing facsimile pages and copyright
 
-As soon as a missing facsimile page or spread is discovered, stop all further
-OCR, transcription and proofreading for the import. This applies at every
-stage, including the initial inventory and final review. Do not continue with
-the remaining pages, fill the gap from another edition or declare the work
-complete. Resume only after the source gap has been resolved.
+Apply docs/xml-work-format.md § Udeladte bidrag i ufuldstændige værker.
+Continue inventory, OCR and both reviews for every publishable independent
+text. Never split a text or publish gaps caused by scanning. Check another
+copy of the same edition. Track unresolved omissions separately.
+
+These exceptions override all later completion, asset and checklist steps:
+deliver a mergeable PR for fully reviewed included texts, retain their quality
+flags and reviewer attestation, but keep the work incomplete. Never attest
+unseen pages. Only the editor identifies copyright restrictions. Do not
+investigate or assess rights. Apply the editor’s explicit exclusions to texts
+and images, including shared pages, uploads, sync and public links.
+Report exclusions, review scope and follow-up issues explicitly.
+
+Only if no independent text can be published, use this blocked handoff:
 
 Preserve the work already done as incomplete and document:
 
@@ -213,8 +219,7 @@ Do not invent a new person or work ID before searching the corpus.
 
 Inspect the entire publication before transcription.
 
-Check for missing pages and spreads. If any are discovered, immediately use
-the blocked-import handoff above instead of continuing the inventory or import.
+Record missing pages and affected texts throughout the inventory.
 
 Create a temporary page inventory covering every PDF page. Record at least:
 
@@ -1475,8 +1480,7 @@ relevant information for the reader, following
 
 Continue processing the rest of the publication after recording a local
 uncertainty. Do not stop the entire import for an isolated doubt that can be
-reviewed manually later. Missing facsimile pages are not a local uncertainty;
-apply the immediate stop and blocked-import PR procedure above.
+reviewed manually later. Apply the missing-page procedure above to affected texts.
 
 Do not use the handoff as a substitute for ordinary research or proofreading.
 
@@ -1904,7 +1908,7 @@ The complete pull request is the final deliverable.
 
 ## Definition of done
 
-For a stopped import with missing facsimile pages, completion of the handoff
+For an import with no publishable independent text, completion of the handoff
 means a draft PR documenting the gap and the preserved incomplete work, as
 specified above. The import itself remains blocked.
 

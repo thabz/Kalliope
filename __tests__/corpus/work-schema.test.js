@@ -633,3 +633,19 @@ describe('kalliopework RELAX NG schema', () => {
     }).toThrow();
   });
 });
+
+describe('missing-text', () => {
+  const validate = item => execFileSync('xmllint',
+    ['--noout', '--relaxng', 'schemas/kalliopework.rng', '-'], {
+      input: `<kalliopework id="1900" author="digter" status="incomplete"><workhead><title>Digte</title></workhead><workbody>${item}</workbody></kalliopework>`,
+      stdio: 'pipe',
+    });
+  it('kræver sider ved manglende digitalisering og forfatter ved ophavsret', () => {
+    const item = '<missing-text reason="facsimile" pages="158-159" issue="12"><title>Krigerfesten</title></missing-text>';
+    expect(() => validate(item)).not.toThrow();
+    expect(() => validate(item.replace(' pages="158-159"', ''))).toThrow();
+    const copyright = item.replace('facsimile" pages="158-159', 'copyright" review-year="2032');
+    expect(() => validate(copyright)).toThrow();
+    expect(() => validate(copyright.replace('</title>', '</title><author id="a">A</author>'))).not.toThrow();
+  });
+});
