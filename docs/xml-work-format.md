@@ -1874,21 +1874,18 @@ alle ændrede PDF-sidetal, filnavne, sideskift og facsimilehenvisninger.
 
 ### Ophavsret
 
-Vurdér hvert bidrag, oversættelser, illustrationer og samlingens øvrige
-materiale før import. Udelad alt, der ikke er rettighedsafklaret, også fra
-OCR-eksport, bilag og offentlige facsimiler. Tilbagehold hele delte sider,
-medmindre en særskilt kontrolleret beskæring kan bruges. Arbejd lokalt med
-kilden. Hold den uden for synkroniseringsmappen. Kontrollér hvert billede,
-og synkronisér kun et særskilt kontrolleret udvalg. Undlad offentlige
-facsimilehenvisninger til tilbageholdte billeder. Hvis værktøjerne kræver en
-komplet serie, udelades den offentlige serie. Bevar korrektur mod lokal kilde.
+Redaktøren alene undersøger og afgør ophavsretten. Agenten foretager ingen
+rettighedskontrol og bruger kun `reason="copyright"` efter redaktørens anvisning.
+Registrér de angivne bidrag med titel, forfatterens Kalliope-id og navn.
+Følg redaktørens anvisninger om udeladelse af tekst og facsimiler, også på
+delte sider. En fuld synkronisering må ikke medtage fravalgte billeder.
 
-Genbrug eller opret ét issue pr. antologi med labelen **Afventer ophavsretsudløb**.
-Dokumentér bidrag, forfattere, rettighedsgrundlag og eventuelle genvurderingsår.
-Angiv forfatterens Kalliope-id og navn. `review-year` er valgfrit.
-Kør `node tools/review-copyright.js` fra repositoryets rod for at se forfaldne
-og udaterede poster med fil, år, forfatter, titel og issue. Foretag altid en
-ny vurdering før publicering.
+Genbrug eller opret ét opfølgningsissue pr. antologi med labelen
+**Afventer ophavsretsudløb**. Angiv kun `review-year`, hvis redaktøren
+har oplyst et genvurderingsår. Redaktøren kan køre
+`node tools/review-copyright.js` fra repositoryets rod for at se forfaldne
+og udaterede poster med fil, år, forfatter, titel og issue. Årstallet
+udløser ingen automatisk publicering.
 
 ### Aflevering og opfølgning
 

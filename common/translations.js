@@ -1,4 +1,10 @@
 const translations = {
+  'en*Afventer digitalisering af s. {pages}.': 'Awaiting digitisation (p. {pages}).',
+  'de*Afventer digitalisering af s. {pages}.': 'Digitalisierung steht noch aus (S. {pages}).',
+  'fr*Afventer digitalisering af s. {pages}.': 'En attente de numérisation (p. {pages}).',
+  'en*Udeladt af ophavsretlige grunde.': 'Omitted for copyright reasons.',
+  'de*Udeladt af ophavsretlige grunde.': 'Aus urheberrechtlichen Gründen ausgelassen.',
+  'fr*Udeladt af ophavsretlige grunde.': 'Omis pour des raisons de droit d’auteur.',
   'en*Fra afsnittet »{section}« i': 'From the section “{section}” in',
   'de*Fra afsnittet »{section}« i': 'Aus dem Abschnitt „{section}“ in',
   'fr*Fra afsnittet »{section}« i': 'Extrait de la section « {section} » de',

@@ -42,3 +42,16 @@ it('bevarer rækkefølgen uden links til udeladte bidrag', () => {
   expect(markup.match(/<a /g)).toHaveLength(1);
   expect(markup).toMatch(/Digt.*Krigerfesten.*Afventer digitalisering af s. 158–159.*Efteraar.*Digteren.*Udeladt af ophavsretlige grunde/s);
 });
+
+it.each([
+  ['en', 'Awaiting digitisation (p. 158–159).', 'Omitted for copyright reasons.'],
+  ['de', 'Digitalisierung steht noch aus (S. 158–159).', 'Aus urheberrechtlichen Gründen ausgelassen.'],
+  ['fr', 'En attente de numérisation (p. 158–159).', 'Omis pour des raisons de droit d’auteur.'],
+])('oversætter begge forklaringer på %s', (lang, pages, copyright) => {
+  const markup = renderToStaticMarkup(<TOC lang={lang} toc={[
+    { type: 'missing-text', title: 'Krigerfesten', reason: 'facsimile', pages: '158-159' },
+    { type: 'missing-text', title: 'Efteraar', authorName: 'Digteren', reason: 'copyright' },
+  ]} />);
+  expect(markup).toContain(pages);
+  expect(markup).toContain(copyright);
+});

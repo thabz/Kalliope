@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import _ from '../common/translations.js';
 import CommonData from '../common/commondata.js';
 import * as Links from './links.js';
 import TextContent from './textcontent.js';
@@ -10,8 +11,8 @@ const TOC = ({ toc, lang, indent }) => {
       if (type === 'missing-text') {
         const pages = item.pages?.replace(/(\d)-(\d)/g, '$1–$2');
         const explanation = item.reason === 'copyright'
-          ? (lang === 'en' ? 'Omitted for copyright reasons.' : 'Udeladt af ophavsretlige grunde.')
-          : (lang === 'en' ? `Awaiting digitisation of p. ${pages}.` : `Afventer digitalisering af s. ${pages}.`);
+          ? _('Udeladt af ophavsretlige grunde.', lang)
+          : _('Afventer digitalisering af s. {pages}.', lang, { pages });
         return (
           <tr key={i}>
             <td className="num unlinked" />

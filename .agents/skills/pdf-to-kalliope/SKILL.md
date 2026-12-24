@@ -152,8 +152,9 @@ copy of the same edition. Track unresolved omissions separately.
 These exceptions override all later completion, asset and checklist steps:
 deliver a mergeable PR for fully reviewed included texts, retain their quality
 flags and reviewer attestation, but keep the work incomplete. Never attest
-unseen pages. Never publish restricted assets, even on shared pages. Skip
-whole-directory generation for upload, sync and public links if unsafe.
+unseen pages. Only the editor identifies copyright restrictions. Do not
+investigate or assess rights. Apply the editor’s explicit exclusions to texts
+and images, including shared pages, uploads, sync and public links.
 Report exclusions, review scope and follow-up issues explicitly.
 
 Only if no independent text can be published, use this blocked handoff:
