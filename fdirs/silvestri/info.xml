@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="silvestri" country="un" nationality="it" lang="la" type="poet">
+  <name>
+    <firstname>Guido Postumo</firstname>
+    <lastname>Silvestri</lastname>
+    <alternative>Guido Posthumus</alternative>
+  </name>
+  <!-- https://www.treccani.it/enciclopedia/guido-postumo-silvestri_%28Dizionario-Biografico%29/ -->
+  <period>
+    <born>
+      <date>1479</date>
+      <place>Pesaro</place>
+    </born>
+    <dead>
+      <date>1521</date>
+      <place>Capranica</place>
+    </dead>
+  </period>
+  <literary-periods>la-nylatinsk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q24284117</wikidata>
+    <viaf>71425589</viaf>
+    <gnd>129072265</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-24">
+    <checked-source id="salmonsen2">Bind XIX og XXI har ingen artikel om digteren under Postumus eller Silvestri. Opslaget Silvestri gælder Orazio.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet navneopslag i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Sp. 4072–4074 går fra Silvanus til Silvretta uden en artikel om Silvestri.</checked-source>
+    <note>Ingen biografi fundet i Salmonsen. Den italienske latindigter har ingen kendt dansk tilknytning, som giver anledning til opslag i de danske personalhistoriske leksika.</note>
+  </biography-status>
+</person>
