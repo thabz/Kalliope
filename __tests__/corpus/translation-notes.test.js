@@ -1,4 +1,4 @@
-import { collectTranslationNoteIssues } from '../../tools/translation-note-validation.js';
+import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
 import { parseWorkXml } from '../../tools/work-validation.js';
 
 const authors = new Map([
@@ -97,5 +97,48 @@ describe('explanatory translation notes', () => {
 
   it('does not enforce translation requirements on other notes or unknown originals', () => {
     expect(inspect('<note>Se <xref poem="original"/>.</note><note unknown-original-by="goethe"/><!-- <note><xref poem="original"/></note> -->')).toEqual([]);
+  });
+});
+
+describe('original text status', () => {
+  const unknown = '<note unknown-original-by="goethe"/>';
+  const linked = '<note>Efter Goethe <xref type="translation" poem="original"/></note>';
+  const bibliography = '<note type="translation-source">Efter Goethe</note>';
+  const check = (date, notes = '') => originalSearchIssue(parseWorkXml(
+    `<text ${date == null ? '' : `original-not-found-on="${date}"`}><head><notes>${notes}</notes></head></text>`,
+  ).documentElement);
+
+  it('allows a search date alone or with unrelated notes', () => {
+    expect(check('2024-02-29')).toBeNull();
+    expect(check('2024-02-29', '<note>Anden note</note>')).toBeNull();
+  });
+
+  it.each(['', '2025-02-29', '2024-2-29', '2024-13-01'])('rejects invalid date %s', date => {
+    expect(check(date)).toContain('YYYY-MM-DD');
+  });
+
+  it.each([unknown, linked, bibliography])('allows %s only without a search date', note => {
+    expect(check(null, note)).toBeNull();
+    expect(check('2024-02-29', note)).toContain('kun én');
+  });
+
+  it.each([linked, bibliography])('rejects unknown-original-by with %s', note => {
+    expect(check(null, unknown + note)).toContain('kun én');
+  });
+
+  it('rejects a bibliographic source alongside a translation link', () => {
+    expect(check(null, bibliography + linked)).toContain('kun én');
+  });
+
+  it('rejects both markers in the same note', () => {
+    expect(check(null, linked.replace('<note>', '<note type="translation-source">'))).toContain('kun én');
+  });
+
+  it('validates nested texts independently', () => {
+    const outer = parseWorkXml(
+      `<text original-not-found-on="2024-01-01"><body><text><head><notes>${linked}${unknown}</notes></head></text></body></text>`,
+    ).documentElement;
+    expect(originalSearchIssue(outer)).toBeNull();
+    expect(originalSearchIssue(outer.getElementsByTagName('text')[0])).toContain('kun én');
   });
 });
