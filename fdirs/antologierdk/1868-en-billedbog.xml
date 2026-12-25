@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1868b" author="richardt" status="complete" type="poetry">
+<kalliopework id="1868-en-billedbog" author="antologierdk" status="complete" type="anthology">
 <workhead>
   <title>En Billedbog</title>
   <subtitle>Fortællinger og Vers</subtitle>
   <year>1868</year>
   <pictures>
-    <picture type="titlepage" src="1868b-p1.jpg" primary="true"><transcription>En Billedbog. // Fortællinger og Vers / ved / Chr. Richardt og G. Rode. // Kjøbenhavn. / Forlagt af den Gyldendalske Boghandel og Th. Lind. / Thieles Bogtrykkeri. / 1868.</transcription></picture>
+    <picture type="titlepage" src="1868-en-billedbog-p1.jpg" primary="true"><transcription>En Billedbog. // Fortællinger og Vers / ved / Chr. Richardt og G. Rode. // Kjøbenhavn. / Forlagt af den Gyldendalske Boghandel og Th. Lind. / Thieles Bogtrykkeri. / 1868.</transcription></picture>
   </pictures>
   <notes>
     <note editorial="true">Illustrationerne er tegnet af Otto Bache, P. B. C. Kyhn, C. Aagaard, V. Rosenstand, Dalsgaard, J. D. Frisch, Marstrand, Neumann og la Cour efter indholdsfortegnelsen i denne udgave.</note>
   </notes>
   <source href="https://www.kb.dk/e-mat/dod/130021591123-color.pdf" facsimile="130021591123_color" facsimile-pages-num="143" facsimile-pages-offset="9">
-    <author id="richardt">Chr. Richardt</author>
-    <author id="rodeg">G. Rode</author>
     <title>En Billedbog. Fortællinger og Vers</title>
+    <editor id="richardt" type="editor">Chr. Richardt</editor>
+    <editor id="rodeg" type="editor">G. Rode</editor>
     <place>Kjøbenhavn</place>
     <publisher>Den Gyldendalske Boghandel og Th. Lind</publisher>
     <printer>Thieles Bogtrykkeri</printer>
@@ -27,7 +27,7 @@
 </workhead>
 <workbody>
 
-<text id="richardt2026121381" variant="richardt20190730134">
+<text id="richardt2026121381" author="richardt" variant="richardt20190730134">
 <head>
   <title>Sædemandens Sang</title>
   <firstline>Flyv ud mit Korn i Mulde</firstline>
@@ -427,7 +427,7 @@ Tøm med Jubel det skummende Bæger!
 </body>
 </text>
 
-<text id="richardt2026121382">
+<text id="richardt2026121382" author="richardt">
 <head>
   <title>I Hønsegaarden</title>
   <firstline>Morgensolen titter i Hønsegaarden ind</firstline>
@@ -580,7 +580,7 @@ Helvedildens Luer vilde.
 </body>
 </text>
 
-<text id="richardt2026121383">
+<text id="richardt2026121383" author="richardt">
 <head>
   <title>Paa Fjorden</title>
   <firstline>Fjorden er tillagt og blank som et Spejl</firstline>
@@ -610,7 +610,7 @@ Og hvem der havde saadan en Hale!
 </body>
 </text>
 
-<text id="richardt2026121384">
+<text id="richardt2026121384" author="richardt">
 <head>
   <title>I Lynghuset</title>
   <firstline>Tøv lidt endnu min egen Ven</firstline>
@@ -776,7 +776,7 @@ Om dette Søuhyre i de norske Fjorde fortælles mange underlige Sagn baade om de
 </body>
 </text>
 
-<text id="richardt2026121385">
+<text id="richardt2026121385" author="richardt">
 <head>
   <title>Drenge-Forelskelse</title>
   <firstline>O var jeg Handsken om din Haand!</firstline>
@@ -797,7 +797,7 @@ O var jeg, smægter han — din Hvalp!
 </body>
 </text>
 
-<text id="richardt2026121386">
+<text id="richardt2026121386" author="richardt">
 <head>
   <title>Vinterskov</title>
   <firstline>Der ligger Sne i Skov og Mark</firstline>
@@ -1129,7 +1129,7 @@ Der var engang et Par Folk, som havde en Hane og en Høne. Saa en Lørdag gik H�
 </text>
 
 <!-- "det det" i "Er det det Hele" står trykt således. -->
-<text id="richardt2026121387" ignore-tests="repeated-adjacent-word">
+<text id="richardt2026121387" author="richardt" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Fra Gaden</title>
   <firstline>Hvilken Iver, spændt og tavs</firstline>
@@ -1164,7 +1164,7 @@ Er en Skilling mer end een.
 </body>
 </text>
 
-<text id="richardt2026121388">
+<text id="richardt2026121388" author="richardt">
 <head>
   <title>I Høsten</title>
   <firstline>Høstens Tid er en dejlig Tid</firstline>
@@ -1194,7 +1194,7 @@ Da ejer hun mer end en Herregaard.
 </body>
 </text>
 
-<text id="richardt2026121389">
+<text id="richardt2026121389" author="richardt">
 <head>
   <title>Konen og Æslet</title>
   <firstline>Hvor kjedeligt her at vente</firstline>
@@ -1326,7 +1326,7 @@ Da stod Han hos dem med aabnet Favn.
 </body>
 </text>
 
-<text id="richardt2026121390">
+<text id="richardt2026121390" author="richardt">
 <head>
   <title>Efter Sygeleiet</title>
   <firstline>Jeg troede aldrig mer</firstline>
@@ -1518,7 +1518,7 @@ Thi ham hører Seiren og Frelsen til.
   <title>Naar Hjertet vaagner</title>
   <subtitle>En Fortælling af Carit Etlar.</subtitle>
   <pictures>
-    <picture type="illustration" src="1868b-naar-hjertet-vaagner.jpg" year="1868" href="https://www.kb.dk/e-mat/dod/130021591123-color.pdf#page=107">
+    <picture type="illustration" src="1868-en-billedbog-naar-hjertet-vaagner.jpg" year="1868" href="https://www.kb.dk/e-mat/dod/130021591123-color.pdf#page=107">
       Skibsangreb ved Samsø. Illustration til »Naar Hjertet vaagner«.
       <!-- PDF-side 107. Billedblad indlagt mellem trykte sider 97 og 99. Teknik, mål og samling er ikke oplyst; indholdsfortegnelsen krediterer Neumann. -->
       <!-- metadata checked: 2026-12-13 -->
@@ -1816,7 +1816,7 @@ Det var i Morgengryet, den femtende Oktober 1813, da der red en gammel Mand lang
 </body>
 </text>
 
-<text id="richardt2026121391">
+<text id="richardt2026121391" author="richardt">
 <head>
   <title>Tabel-Rim</title>
   <firstline>Hos Kromand Bek i Kjelby Kro</firstline>
@@ -1890,7 +1890,7 @@ Værsgod, æd nu hinanden op!
 </body>
 </text>
 
-<text id="richardt2026121392" variant="richardt2019073173">
+<text id="richardt2026121392" author="richardt" variant="richardt2019073173">
 <head>
   <title>Vinterens Begravelse</title>
   <firstline>Det er saa yndig en Foraarsdag</firstline>
