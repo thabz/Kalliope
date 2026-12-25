@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="suenssen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Fanny</firstname>
+    <lastname>Suenssen</lastname>
+    <fullname>Fanny Margrethe Kirstine Suenssen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1832-10-14</date>
+      <place>Tønning</place>
+    </born>
+    <dead>
+      <date>1918-03-29</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="DBL 1. udgave dokumenterer forfattervirksomhed med romaner, fortællinger og artikler om kvindesagen, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <wikidata>Q4981128</wikidata>
+    <wikipedia-da>Fanny Suenssen</wikipedia-da>
+    <wikipedia-en>Fanny Suenssen</wikipedia-en>
+    <viaf>31160483608804990738</viaf>
+    <biografisk-leksikon-lex-dk>Fanny_Suenssen</biografisk-leksikon-lex-dk>
+    <kvindebiografisk-leksikon-lex-dk>Fanny_Suenssen</kvindebiografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>SFannySuenssen</danskforfatterleksikon-dk>
+    <runeberg-org>suensfan</runeberg-org>
+  </identifiers>
+  <!-- Navne og livsdata: Dansk biografisk Lexikon 1. udgave, bind XVI, s. 557-558 (født 14. okt. 1832 i Tønning); Dansk Kvindebiografisk Leksikon og DBL 3. udgave på lex.dk for dødsdato 29. marts 1918 på Frederiksberg. Navneformen Margarethe i DBL 1. udgave, Margrethe i nyere opslag. -->
+</person>
