@@ -1450,6 +1450,10 @@ angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote
 Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
 `author` og `editorial="true"` udelukker hinanden.
 
+Undlad links i `<note>` og `<footnote>` til værkets eller tekstens egen
+PDF i `source/@href`. Det gælder også links til enkelte sider, fx `#page=8`.
+Sidetal kan stå som almindelig tekst.
+
 Attributter paa `<note>`:
 
 - `type`: bruges fx til `credits` og `source`.
