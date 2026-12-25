@@ -564,7 +564,9 @@ Attributter paa `<text>`:
   efter oversættelsens forlæg. Følg [vejledningen om originaltekster](originaltekster-til-oversaettelser.md).
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
 - `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
-- `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
+- `aliases`: kommaseparerede gamle id'er, der bevarer links til denne tekst.
+  Hvis både tekst-id og alias indeholder en gyldig oprettelsesdato, skal
+  datoerne ligge mindst 30 dage fra hinanden.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
