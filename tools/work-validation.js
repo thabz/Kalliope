@@ -138,7 +138,7 @@ const checksForWorkXml = xml => ({
   pageBreaks: /<(?:pagebreaks|pb)\b/.test(xml),
   sourcePolicy: /<(?:note|source)\b/.test(xml),
   sources: /<source\b[^>]*\bpages\s*=/.test(xml),
-  textStructure: /<text\b/.test(xml),
+  textStructure: /<(?:text|missing-text)\b/.test(xml),
 });
 
 const collectBodyLinkIssues = (filename, document) => {
@@ -205,6 +205,18 @@ const collectStandaloneFootnoteIssues = (filename, document) => {
 
 const collectTextStructureIssues = (filename, document) => {
   const issues = Array.from(document.getElementsByTagName('text')).flatMap(text => embeddedTextIssues(text, filename));
+  for (const item of Array.from(document.getElementsByTagName('missing-text'))) {
+    if (document.documentElement.getAttribute('status') !== 'incomplete') {
+      issues.push(filename + ' kræver status="incomplete" ved missing-text');
+    }
+    let container = item.parentNode;
+    while (container?.nodeName === 'content' && container.parentNode?.nodeName === 'section') {
+      container = container.parentNode.parentNode;
+    }
+    if (container?.nodeName !== 'workbody' || container.parentNode !== document.documentElement) {
+      issues.push(filename + ' har missing-text uden for indholdsfortegnelsen');
+    }
+  }
 
   Array.from(document.getElementsByTagName('text')).forEach(text => {
     const head = directChild(text, 'head');

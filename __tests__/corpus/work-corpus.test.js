@@ -1,5 +1,5 @@
 import { hasSortingForLang } from '../../common/sorting.js';
-import { collectTranslationNoteIssues } from '../../tools/translation-note-validation.js';
+import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
 import { discoverPoetFiles } from '../../tools/libs/poet-files.js';
 import { execFileSync } from 'child_process';
 import { existsSync, readFileSync } from 'fs';
@@ -65,6 +65,7 @@ describe('tracked work corpus', () => {
   let filenames;
   const missingSorting = [];
   let translationNoteIssues;
+  const originalSearchIssues = [];
   let bodyLinkIssues;
   let standaloneFootnoteIssues;
   let proseFootnoteIssues;
@@ -221,6 +222,10 @@ describe('tracked work corpus', () => {
         }
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
+        if (text.tagName === 'text') {
+          const issue = originalSearchIssue(text);
+          if (issue != null) originalSearchIssues.push(`${filename}#${text.getAttribute('id')}: ${issue}`);
+        }
         if (text.hasAttribute('id') === false) continue;
         const id = text.getAttribute('id');
         textAuthors.set(id, resolveAuthorId(text, filename.split('/')[1]));
@@ -384,6 +389,10 @@ describe('tracked work corpus', () => {
     translationNoteIssues = referenceDocuments.flatMap(({ filename, document }) =>
       collectTranslationNoteIssues(filename, document, authorForText),
     );
+  });
+
+  it('requires valid dates and mutually exclusive original text statuses', () => {
+    expect(originalSearchIssues).toEqual([]);
   });
 
   it('explains poem references and names translation source authors', () => {
