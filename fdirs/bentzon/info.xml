@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bentzon" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peter Olaf</firstname>
+    <lastname>Bentzon</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1833-11-05</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1873-03-08</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BPOBentzonf1833</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-19">
+    <checked-source id="dbl1">Registeret i bind II har intet opslag om Peter Olaf Bentzon.</checked-source>
+    <checked-source id="dbl2">Navneopslagene i bind II og supplementet i bind XXVII dækker andre personer.</checked-source>
+    <checked-source id="salmonsen2">Bind II omtaler andre medlemmer af slægten Bentzon.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, s. 129 i digitaliseringen har ingen biografi om Peter Olaf Bentzon.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen, Bentzon-opslagene, omhandler andre personer.</checked-source>
+    <checked-source id="erslew">Supplement I (1858), s. 114–115, har kun A. B., J. W. og N. L. C. Bentzon.</checked-source>
+    <note>Ingen af disse opslag passer til lægen og digteren fra 1833. Ehrencron-Müllers leksikon slutter før hans fødsel.</note>
+  </biography-status>
+</person>

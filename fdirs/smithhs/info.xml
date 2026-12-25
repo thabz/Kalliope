@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="smithhs" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Henrik Sophus</firstname>
+    <lastname>Smith</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1831-09-10</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1900-06-29</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-14" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>SHenrikSmithf1831</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

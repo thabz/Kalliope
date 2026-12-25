@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="langej" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan Martin Christian</firstname>
+    <lastname>Lange</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1818-03-20</date>
+      <place>Ødstedgård</place>
+    </born>
+    <dead>
+      <date>1898-04-03</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Johan_Lange</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>
