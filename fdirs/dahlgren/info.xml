@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="dahlgren" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Fredrik August</firstname>
+    <lastname>Dahlgren</lastname>
+    <pseudonym>Fredrek på Rannsätt</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1816-09-20</date>
+      <place>Värmland</place>
+    </born>
+    <dead>
+      <date>1895-02-16</date>
+      <place>Djursholm</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-24" reason="Salmonsen dokumenterer dialektdigtningen, men angiver ingen bestemt litterær retning."/>
+  <identifiers>
+    <wikidata>Q4992658</wikidata>
+    <wikipedia-da>Fredrik August Dahlgren</wikipedia-da>
+    <wikipedia-en>Fredrik August Dahlgren</wikipedia-en>
+    <wikipedia-fr>Fredrik August Dahlgren</wikipedia-fr>
+    <viaf>65189653</viaf>
+    <gnd>133213609</gnd>
+  </identifiers>
+</person>
