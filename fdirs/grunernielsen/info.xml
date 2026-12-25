@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="grunernielsen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hakon</firstname>
+    <lastname>Grüner-Nielsen</lastname>
+    <fullname>Hakon Harald Grüner-Nielsen</fullname>
+  </name>
+  <!-- https://biografiskleksikon.lex.dk/H._Gr%C3%BCner-Nielsen -->
+  <period>
+    <born>
+      <date>1881-07-24</date>
+      <place inon="on">Frederiksberg</place>
+    </born>
+    <dead>
+      <date>1953-02-24</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-25" reason="Dansk Biografisk Leksikon beskriver hans arbejde som folkemindeforsker og udgiver uden at knytte det til en litterær retning."/>
+  <identifiers>
+    <wikidata>Q5774078</wikidata>
+    <viaf>114816354</viaf>
+    <gnd>101530110</gnd>
+  </identifiers>
+</person>
