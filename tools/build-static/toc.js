@@ -48,7 +48,15 @@ const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
 
   (getChildren(section) ?? []).forEach((part) => {
     const partName = tagName(part);
-    if (partName === 'text') {
+    if (partName === 'missing-text') {
+      toc.push({
+        type: 'missing-text',
+        reason: safeGetAttr(part, 'reason'),
+        pages: safeGetAttr(part, 'pages'),
+        title: safeGetText(part, 'title'),
+        authorName: safeGetText(part, 'author'),
+      });
+    } else if (partName === 'text') {
       const textId = safeGetAttr(part, 'id');
       const head = getChildByTagName(part, 'head');
       const firstline = extractTitle(head, 'firstline');

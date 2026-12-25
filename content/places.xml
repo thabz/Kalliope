@@ -36,6 +36,12 @@
     <parent ref="kattegat"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 69. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="acheron">
+    <name>Acheron</name>
+    <type>mythical river</type>
+    <parent ref="greek-underworld"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
+  </place>
   <place id="adriatic-sea">
     <name>Adriaterhavet</name>
     <canonical-name>Adriatic Sea</canonical-name>
@@ -138,6 +144,12 @@
     <wikidata>Q828</wikidata>
     <type>continental region</type>
     <alias>America</alias>
+  </place>
+  <place id="amiens">
+    <name>Amiens</name>
+    <wikidata>Q41604</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="amsterdam">
     <name>Amsterdam</name>
@@ -310,6 +322,11 @@
     <type>palace</type>
     <alias>Augustenborg</alias>
     <parent ref="als"/>
+  </place>
+  <place id="auran">
+    <name>Auran</name>
+    <type>biblical place</type>
+    <!-- Minerva 1789, bind 17, »Paradisets Beskrivelse«, s. 246-250. -->
   </place>
   <place id="austerlitz">
     <name>Austerlitz</name>
@@ -668,6 +685,12 @@
     <alias>Ponte dei Sospiri</alias>
     <parent ref="venice"/>
   </place>
+  <place id="bringstrup">
+    <name>Bringstrup</name>
+    <type>settlement</type>
+    <parent ref="denmark"/>
+    <!-- Minerva 1789, bind 16, »Til Præsten Hr. J. Bindesbøll«, s. 407-412. -->
+  </place>
   <place id="brittany">
     <name>Bretagne</name>
     <type>region</type>
@@ -691,10 +714,15 @@
     <type>town</type>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
   <place id="bruges">
     <name>Brugge</name>
+    <canonical-name>Bruges</canonical-name>
+    <wikidata>Q12994</wikidata>
     <type>city</type>
     <alias>Brügge</alias>
+    <alias>Brygge</alias>
+    <parent ref="flanders"/>
     <!-- Ude og Hjemme, s. 38. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
   <place id="bruttium">
@@ -753,6 +781,12 @@
     <parent ref="italy"/>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
   </place>
+  <place id="cana">
+    <name>Kana</name>
+    <wikidata>Q431382</wikidata>
+    <type>biblical settlement</type>
+    <parent ref="galilee"/>
+  </place>
   <place id="canaan">
     <name>Kanaan</name>
     <canonical-name>Canaan</canonical-name>
@@ -761,7 +795,9 @@
   </place>
   <place id="canton-neuchatel">
     <name>Neuchâtel</name>
+    <wikidata>Q12738</wikidata>
     <type>canton</type>
+    <alias>Kanton Neuchâtel</alias>
     <parent ref="switzerland"/>
   </place>
   <place id="cap-frehel">
@@ -1099,6 +1135,10 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="cuenza">
+    <name>Cuenza</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
+  </place>
   <place id="cumae">
     <name>Cumae</name>
     <wikidata>Q243456</wikidata>
@@ -1126,6 +1166,13 @@
     <type>square</type>
     <parent ref="amsterdam"/>
     <!-- Ude og Hjemme, s. 360-361. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="damietta">
+    <name>Damietta</name>
+    <type>city</type>
+    <alias>Damiata</alias>
+    <parent ref="egypt"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="dangleterre">
     <name>Hotel d’Angleterre</name>
@@ -1273,6 +1320,13 @@
   <place id="ebro">
     <name>Ebro</name>
     <type>river</type>
+  </place>
+  <place id="eckernfoerde-bay">
+    <name>Eckernförde Fjord</name>
+    <wikidata>Q524958</wikidata>
+    <type>fjord</type>
+    <alias>Egernførde Fjord</alias>
+    <parent ref="germany"/>
   </place>
   <place id="eden">
     <name>Eden</name>
@@ -1796,6 +1850,7 @@
   </place>
   <place id="geel">
     <name>Geel</name>
+    <wikidata>Q464454</wikidata>
     <type>town</type>
     <alias>Gheel</alias>
     <parent ref="belgium"/>
@@ -1980,7 +2035,9 @@
   </place>
   <place id="grande-chartreuse">
     <name>Grande Chartreuse</name>
+    <wikidata>Q180709</wikidata>
     <type>monastery</type>
+    <alias>Chartreuse</alias>
     <parent ref="france"/>
   </place>
   <place id="grathe-heath">
@@ -2146,6 +2203,13 @@
     <alias>Hainen</alias>
     <parent ref="goettingen"/>
   </place>
+  <place id="halden">
+    <name>Halden</name>
+    <type>town</type>
+    <alias>Frederikshald</alias>
+    <parent ref="norway"/>
+    <!-- Minerva 1789, bind 17, »Ole Svendsen Bakkes Minde«, s. 398-405. -->
+  </place>
   <place id="halland">
     <name>Halland</name>
     <type>region</type>
@@ -2248,6 +2312,12 @@
     <parent ref="france"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
+  <place id="heaven">
+    <name>Himlen</name>
+    <type>biblical place</type>
+    <alias>Himmerige</alias>
+    <!-- Minerva 1789, bind 17, »Helvedes Beskrivelse«, s. 241-242. -->
+  </place>
   <place id="heidelberg">
     <name>Heidelberg</name>
     <wikidata>Q2966</wikidata>
@@ -2298,6 +2368,11 @@
     <name>Helgoland</name>
     <type>island</type>
     <alias>Hælgoland</alias>
+  </place>
+  <place id="hell">
+    <name>Helvede</name>
+    <type>biblical place</type>
+    <!-- Minerva 1789, bind 17, »Helvedes Beskrivelse«, s. 241-242. -->
   </place>
   <place id="hellebaek">
     <name>Hellebæk</name>
@@ -3078,6 +3153,13 @@
     <type>lake</type>
     <alias>Thunersee</alias>
   </place>
+  <place id="lake-vanern">
+    <name>Vänern</name>
+    <wikidata>Q173596</wikidata>
+    <type>lake</type>
+    <alias>Venern</alias>
+    <parent ref="sweden"/>
+  </place>
   <place id="lake-zurich">
     <name>Zürichsøen</name>
     <canonical-name>Lake Zurich</canonical-name>
@@ -3118,7 +3200,9 @@
   </place>
   <place id="le-locle">
     <name>Le Locle</name>
+    <wikidata>Q64093</wikidata>
     <type>town</type>
+    <alias>Locle</alias>
     <parent ref="canton-neuchatel"/>
   </place>
   <place id="leipzig">
@@ -3132,6 +3216,10 @@
     <type>town</type>
     <alias>Leire</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="leona">
+    <name>Leona</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
   </place>
   <place id="lethe">
     <name>Lethe</name>
@@ -3323,6 +3411,12 @@
     <type>city</type>
     <parent ref="spain"/>
   </place>
+  <place id="magdeburg">
+    <name>Magdeburg</name>
+    <wikidata>Q1733</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="main-river">
     <name>Main</name>
     <wikidata>Q1670</wikidata>
@@ -3431,6 +3525,7 @@
   </place>
   <place id="menton">
     <name>Menton</name>
+    <wikidata>Q180083</wikidata>
     <type>town</type>
     <alias>Mentona</alias>
     <parent ref="france"/>
@@ -3585,6 +3680,11 @@
     <parent ref="denmark"/>
     <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
+  <place id="morven">
+    <name>Morven</name>
+    <type>literary place</type>
+    <!-- Minerva 1789, bind 18, »Til min Lampe«, s. 397-400. -->
+  </place>
   <place id="moscow">
     <name>Moskva</name>
     <type>city</type>
@@ -3626,6 +3726,12 @@
     <name>Karmel</name>
     <type>mountain range</type>
     <alias>Carmel</alias>
+  </place>
+  <place id="mount-casius">
+    <name>Kasius</name>
+    <type>mountain</type>
+    <alias>Mount Casius</alias>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="mount-circeo">
     <name>Monte Circeo</name>
@@ -3723,6 +3829,13 @@
     <type>manor</type>
     <alias>Ræsbyholm</alias>
     <note>Teksten har Næsbyholm; titelvarianten er registreret som alias.</note>
+  </place>
+  <place id="naesbyhoved-castle">
+    <name>Næsbyhoved Slot</name>
+    <type>castle</type>
+    <alias>Næsbyehoveds Slot</alias>
+    <parent ref="odense"/>
+    <!-- Minerva 1789, bind 17, »Tanker«, s. 384-390. -->
   </place>
   <place id="naestved">
     <name>Næstved</name>
@@ -4195,6 +4308,11 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 71-74. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="peru">
+    <name>Peru</name>
+    <type>country</type>
+    <!-- Minerva 1789, bind 16, »Eensomhed og Tungsind«, s. 61-65. -->
+  </place>
   <place id="perugia">
     <name>Perugia</name>
     <wikidata>Q3437</wikidata>
@@ -4207,6 +4325,13 @@
     <alias>St. Pirminsberg</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=42 -->
+  </place>
+  <place id="phlegethon">
+    <name>Flegethon</name>
+    <type>mythical river</type>
+    <alias>Phlegeton</alias>
+    <parent ref="greek-underworld"/>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="piazza-del-popolo">
     <name>Piazza del Popolo</name>
@@ -4435,6 +4560,12 @@
     <name>Ribe</name>
     <type>city</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="ribe-cathedral">
+    <name>Ribe Domkirke</name>
+    <wikidata>Q700070</wikidata>
+    <type>cathedral</type>
+    <parent ref="ribe"/>
   </place>
   <place id="riberhus">
     <name>Riberhus</name>
@@ -4971,6 +5102,17 @@
     <type>fictional</type>
     <!-- Ude og Hjemme, s. 406-411. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="seleucia">
+    <name>Seleucia</name>
+    <type>ancient city</type>
+    <!-- Minerva 1789, bind 17, »Paradisets Beskrivelse«, s. 246-250. -->
+  </place>
+  <place id="sempach">
+    <name>Sempach</name>
+    <wikidata>Q7151</wikidata>
+    <type>town</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="senegal">
     <name>Senegal</name>
     <type>country</type>
@@ -4986,6 +5128,11 @@
     <type>country</type>
     <alias>Serpien</alias>
     <parent ref="balkan"/>
+  </place>
+  <place id="serbonian-bog">
+    <name>Den serboniske sump</name>
+    <type>wetland</type>
+    <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
   <place id="seville">
     <name>Sevilla</name>
@@ -5371,6 +5518,10 @@
     <alias>Île Saint-Pierre</alias>
     <parent ref="lake-biel"/>
   </place>
+  <place id="stachir">
+    <name>Stachir</name>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
+  </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q1614152 -->
   <place id="stavanger">
     <name>Stavanger</name>
@@ -5389,6 +5540,12 @@
     <type>cliff</type>
     <alias>Stevens Klint</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="stige-fjord">
+    <name>Stige Fjord</name>
+    <type>fjord</type>
+    <alias>Stigefiord</alias>
+    <!-- Minerva 1789, bind 17, »Tanker«, s. 384-390. -->
   </place>
   <place id="stiklestad">
     <name>Stiklestad</name>
@@ -5563,6 +5720,13 @@
     <canonical-name>Taygetus</canonical-name>
     <type>mountain range</type>
     <parent ref="greece"/>
+  </place>
+  <place id="tempe-valley">
+    <name>Tempedalen</name>
+    <type>valley</type>
+    <alias>Tempe</alias>
+    <parent ref="thessaly"/>
+    <!-- Minerva 1789, bind 17, »Lighed med Apol«, s. 115. -->
   </place>
   <place id="terni">
     <name>Terni</name>
@@ -5781,6 +5945,12 @@
     <alias>Trondhjem</alias>
     <alias>Nidaros</alias>
     <parent ref="norway"/>
+  </place>
+  <place id="troy">
+    <name>Troja</name>
+    <type>ancient city</type>
+    <alias>Ilium</alias>
+    <!-- Minerva 1789, bind 18, »Til min Lampe«, s. 397-400. -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q43 -->
   <place id="tude-aa">
@@ -6065,6 +6235,12 @@
     <parent ref="switzerland"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="via-appia">
+    <name>Via Appia</name>
+    <wikidata>Q189417</wikidata>
+    <type>road</type>
+    <parent ref="italy"/>
+  </place>
   <place id="via-aurora-rome">
     <name>Via Aurora i Rom</name>
     <canonical-name>Via Aurora</canonical-name>
@@ -6178,6 +6354,11 @@
     <alias>Weichselfloden</alias>
     <parent ref="poland"/>
   </place>
+  <place id="volta-river">
+    <name>Volta</name>
+    <type>river</type>
+    <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
+  </place>
   <place id="volturno">
     <name>Volturno</name>
     <wikidata>Q572191</wikidata>
@@ -6253,6 +6434,12 @@
     <type>town</type>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="weimar">
+    <name>Weimar</name>
+    <wikidata>Q3955</wikidata>
+    <type>city</type>
+    <parent ref="thuringia"/>
+  </place>
   <place id="wendland-baltic">
     <name>Venden</name>
     <type>historical region</type>
@@ -6277,6 +6464,13 @@
     <wikidata>Q1721</wikidata>
     <type>city</type>
     <alias>Wisbaden</alias>
+  </place>
+  <place id="windsor-forest">
+    <name>Windsor Forest</name>
+    <type>forest</type>
+    <alias>Windsors Lunde</alias>
+    <parent ref="england"/>
+    <!-- Minerva 1789, bind 16, »Eensomhed og Tungsind«, s. 61-65. -->
   </place>
   <place id="winkel-rheingau">
     <name>Winkel</name>
