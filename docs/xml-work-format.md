@@ -566,7 +566,8 @@ Attributter paa `<text>`:
 - `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
 - `aliases`: kommaseparerede gamle id'er, der bevarer links til denne tekst.
   Hvis både tekst-id og alias indeholder en gyldig oprettelsesdato, skal
-  datoerne ligge mindst 30 dage fra hinanden.
+  datoerne ligge mindst 30 kalenderdage fra hinanden. Kravet gælder ikke,
+  hvis datoen i aliaset ligger mere end 30 kalenderdage før dags dato i Danmark.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
