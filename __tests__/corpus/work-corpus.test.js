@@ -1,4 +1,5 @@
-import { collectTranslationNoteIssues } from '../../tools/translation-note-validation.js';
+import { hasSortingForLang } from '../../common/sorting.js';
+import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
 import { discoverPoetFiles } from '../../tools/libs/poet-files.js';
 import { execFileSync } from 'child_process';
 import { existsSync, readFileSync } from 'fs';
@@ -13,6 +14,7 @@ import {
   collectPageBreakIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectSourcePolicyIssues,
   collectSourceStructureIssues,
@@ -61,7 +63,9 @@ const hyphenatedCoordinationWords = new Set([
 
 describe('tracked work corpus', () => {
   let filenames;
+  const missingSorting = [];
   let translationNoteIssues;
+  const originalSearchIssues = [];
   let bodyLinkIssues;
   let standaloneFootnoteIssues;
   let proseFootnoteIssues;
@@ -86,6 +90,7 @@ describe('tracked work corpus', () => {
   let textStructureIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
+  let shortTitleBlockIssues;
   let subtitleLinkIssues;
   let errataIssues;
   let unindexedAnthologyTexts;
@@ -125,6 +130,7 @@ describe('tracked work corpus', () => {
     textStructureIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
+    shortTitleBlockIssues = [];
     subtitleLinkIssues = [];
     errataIssues = [];
     unindexedAnthologyTexts = [];
@@ -151,6 +157,7 @@ describe('tracked work corpus', () => {
         if (/^\p{L}+$/u.test(firstname)) names.push(firstname);
         authorCache.set(poetId, {
           id: poetId, names,
+          lang: info.documentElement.getAttribute('lang'),
           anonymous: info.documentElement.getAttribute('type') === 'collection',
         });
       }
@@ -215,7 +222,18 @@ describe('tracked work corpus', () => {
         }
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
-        if (text.hasAttribute('id')) textAuthors.set(text.getAttribute('id'), resolveAuthorId(text, filename.split('/')[1]));
+        if (text.tagName === 'text') {
+          const issue = originalSearchIssue(text);
+          if (issue != null) originalSearchIssues.push(`${filename}#${text.getAttribute('id')}: ${issue}`);
+        }
+        if (text.hasAttribute('id') === false) continue;
+        const id = text.getAttribute('id');
+        textAuthors.set(id, resolveAuthorId(text, filename.split('/')[1]));
+        const author = authorForText(id);
+        const lang = text.hasAttribute('lang') ? text.getAttribute('lang') : author.lang;
+        if (hasSortingForLang(lang) === false) {
+          missingSorting.push(`${filename}#${id}: ${lang}`);
+        }
       }
       const referenceDocument = parseWorkXml('<kalliopework/>');
       for (const note of getElementsByTagNames(workDocument, ['note', 'footnote'])) {
@@ -242,6 +260,9 @@ describe('tracked work corpus', () => {
       }
       singleLineSubtitleIssues.push(
         ...collectSingleLineSubtitleIssues(filename, workDocument),
+      );
+      shortTitleBlockIssues.push(
+        ...collectShortTitleBlockIssues(filename, workDocument),
       );
       subtitleLinkIssues.push(...collectSubtitleLinkIssues(filename, workDocument));
       sourceAuthorIssues.push(...collectSourceAuthorIssues(filename, workDocument));
@@ -370,8 +391,16 @@ describe('tracked work corpus', () => {
     );
   });
 
+  it('requires valid dates and mutually exclusive original text statuses', () => {
+    expect(originalSearchIssues).toEqual([]);
+  });
+
   it('explains poem references and names translation source authors', () => {
     expect(translationNoteIssues).toEqual([]);
+  });
+
+  it('has a sorting rule for every text language', () => {
+    expect(missingSorting).toEqual([]);
   });
 
   it('contains tracked work files', () => {
@@ -472,6 +501,10 @@ describe('tracked work corpus', () => {
 
   it('does not retain text title metadata identical to the title', () => {
     expect(redundantTextTitleMetadataIssues).toEqual([]);
+  });
+
+  it('requires at least three lines across all parts of a title block', () => {
+    expect(shortTitleBlockIssues).toEqual([]);
   });
 
   it('does not wrap a single subtitle line in a line element', () => {

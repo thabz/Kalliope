@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1905" author="larsent" status="incomplete" type="poetry">
+<kalliopework id="1905" author="larsent" status="complete" type="poetry">
 <workhead>
   <title>Dagene</title>
   <year>1905</year>
@@ -10,7 +10,7 @@
     <picture type="titlepage" src="1905-p1.jpg"><transcription>Thøger Larsen / Dagene, / Viser og Digte. / I Kommission hos / Hvidehus Boglade, Vejle. / 1905</transcription></picture>
   </pictures>
   <notes>
-    <note editorial="true">KB-facsimilet mangler s. 58-59. »Kræ-Tammesen i Vorherres Haand« gengives derfor efter Kim Byvalds digitalisering af 1905-udgaven.</note>
+    <!-- KB-facsimilet mangler s. 58-59. »Kræ-Tammesen i Vorherres Haand« gengives derfor efter Kim Byvalds digitalisering af 1905-udgaven. -->
     <note type="credits" editorial="true">Bidrag fra Henrik Nielsen.</note>
   </notes>
   <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122436855805763" facsimile="115308074956_color" facsimile-pages-num="74" facsimile-pages-offset="6">
@@ -30,6 +30,11 @@
     <publisher>Hvidehus Boglade</publisher>
     <year>1905</year>
   </source>
+  <pagebreaks/>
+  <errata status="none"/>
+  <proofreadings>
+    <proofreading model="GPT-6" datetime="2026-12-22T01:14:50+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -56,7 +61,7 @@ Strandvalmue,
 Blomsterlue,
 Blomsterlue paa nøgen Strand!
 Fra grønne Tander
-dit Gule bander
+<pb n="6" facs="011.jpg"/>dit Gule bander
 paa Livets Ret imod Sø og Sand.
 Fjernt fra de fagre,
 fede Agre
@@ -82,7 +87,7 @@ Flyndren glider,
 Krabben bider,
 Krabben bider i Pigens Taa.
 
-Blomsterflamme!
+<pb n="7" facs="012.jpg"/>Blomsterflamme!
 Bølgens Kamme
 hvassere tirres mod Efteraar.
 Frø bliver modne.
@@ -92,7 +97,7 @@ Stormene lange
 omkring din Tange
 slukker dit sidste Blus for i Aar.
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -127,7 +132,7 @@ langs Vejens Ledningstraade
 synger igennem Landet ind
 en ny og navnløs Vaade.
 
-Smaahuse hælder sig mod Skrænt,
+<pb n="9" facs="014.jpg"/>Smaahuse hælder sig mod Skrænt,
 forknyt, i kuldskær Krykken.
 Gaardene ligger indadvendt
 og vender Verden Ryggen.
@@ -152,7 +157,7 @@ fra Dybets Trold-Alkover ...
 Ligger i Muld og mørke Skød
 et Sejersskrig og sover?
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -186,7 +191,7 @@ mens de Uhyrer brødes om Bovbjergs Knolde.
 De stiveste Stenskrig i Øret stak og rev,
 som boret ud af Halsen paa Tolvhestes Trolde.
 
-De Skrig de vækker Minder i Menneskets Bryst
+<pb n="11" facs="016.jpg"/>De Skrig de vækker Minder i Menneskets Bryst
 om en brændende Kamplarm i Tidernes Dagning,
 mellem Kulde og Hede, i Rædsel og Lyst.
 Jeg mærker som en svimlende Solmoder-Dragning.
@@ -196,7 +201,7 @@ der gaar Brandfogs Brænding mod forkullede Kyster.
 Den hvirvler sig endnu om sit himmelske Nav
 som et fraadende Stjernebaal, en Vaade af Lyster.
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -225,7 +230,7 @@ ved Græssets Lugt. Og vævre Katte klavre
 i Hylden op mod Fugletriller favre.
 Og Pigen rødmer for den unge Mand.
 
-To gamle Ægtefolk om Huset stavre.
+<pb n="13" facs="018.jpg"/>To gamle Ægtefolk om Huset stavre.
 De sætte sig paa Sønnesønnens Harv
 med Minders Efterlyst i magtløs Marv
 og ser paa Bondens Sæd og Lokes Havre.
@@ -250,7 +255,7 @@ ligger et Udskud, evig Optimist,
 som, overspændt af Foraarsfryd, tilsidst
 paa Jordens Sundhed drikker sig til Døde.
 
-Vellystig yppigt Æbletræet staar,
+<pb n="14" facs="019.jpg"/>Vellystig yppigt Æbletræet staar,
 de blostertunge Grene døsigt dovne
 og blive daglig mer og mer besovne -
 o hvilket Svangerskab! o hvilken Vaar!
@@ -260,7 +265,7 @@ der gyldent Fjord og Søer sammenkoble.
 Om alting hvælver, spændt af Sol og Drøm,
 sig Himlen som en bristefærdig Boble.
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -270,7 +275,7 @@ sig Himlen som en bristefærdig Boble.
   <title>Stille Midnat</title>
   <firstline>Op af Jorden</firstline>
   <source pages="15-17"/>
-  <quality>korrektur1</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -294,7 +299,7 @@ Himmel forneden.
 Dybt i Skoven
 fra Krat til Krone
 ej Sus, ej Tone,
-ej Vift, ej Trille ...
+<pb n="16" facs="021.jpg"/>ej Vift, ej Trille ...
 Dybt i Skoven
 som Døden stille ...
 
@@ -318,20 +323,19 @@ af Skin og Skygge.
 
 Sindet føler
 det dødsens-tavse
-som flygtig Pavse
+<pb n="17" facs="022.jpg"/>som flygtig Pavse
 i Livets Væren ...
 
 Sindet lytter,
 som om det vented
 fra Firmamentet,
 hvor Verdner vandre
-
 Bane om Bane,
 et Bud saa lønligt,
 saa ingen andre
 maatte det ane.
 
-<nonum>1901</nonum>
+<nonum>  1901</nonum>
 </poetry>
 </body>
 </text>
@@ -340,6 +344,9 @@ maatte det ane.
 <head>
   <title>Ved Fjorden</title>
   <firstline>Jeg elsker de kløftede Bakker</firstline>
+  <dates>
+    <written>1905-10-02</written>
+  </dates>
   <source pages="18-21"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -365,7 +372,7 @@ paa farefuld Færd blandt Fristerens Agn.
 Jeg lytted til Bøndernes sære Sagn,
 der minder om onde Drømme.
 
-Jeg husker vor gamle Vaaning,
+<pb n="19" facs="024.jpg"/>Jeg husker vor gamle Vaaning,
 hvor vilden Malurt groed i Mur.
 Taget var grønnende Skraaning.
 Det Hus var et stenet Stykke Natur.
@@ -390,7 +397,7 @@ leged vi Børn ved det høje Korn.
 Vi sprang paa hærdede Fødder
 blandt Gærdernes Tidsler og Agertorn.
 
-Jeg tænker paa Høstens Tider.
+<pb n="20" facs="025.jpg"/>Jeg tænker paa Høstens Tider.
 Fader førte de buede Hug
 ind imod Agerens Sider.
 Kornet faldt under tørre Suk.
@@ -415,12 +422,12 @@ naar hele Naturen andægtig holdt Mund.
 Kun fjernt i krogede Dale
 vuffed en underjordisk Hund.
 
-Min Sang er en Mindekæde.
+<pb n="21" facs="026.jpg"/>Min Sang er en Mindekæde.
 Jeg gjorde den gerne altfor lang.
 Hvert Vers er en gammel Glæde,
 jeg værner om gennem Tidens Gang.
 
-<nonum>2/10 1905</nonum>
+<nonum>  2/10 1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -429,8 +436,11 @@ jeg værner om gennem Tidens Gang.
 <head>
   <title>Eftersommer</title>
   <firstline>Nu er det sildig Eftersommer</firstline>
+  <dates>
+    <written>1905-10-03</written>
+  </dates>
   <source pages="22"/>
-  <quality>korrektur1</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -455,7 +465,7 @@ Anelser skjarer i Græsset paa Toften.
 Bygerne bærer vel skjult under Koften
 kolde Tordeners dumpe Slagel.
 
-<nonum>3/10 1905</nonum>
+<nonum>  3/10 1905</nonum>
 </poetry>
 </body>
 </text>
@@ -464,6 +474,9 @@ kolde Tordeners dumpe Slagel.
 <head>
   <title>Staden i Østerled</title>
   <firstline>Der er en Stad i Østerled</firstline>
+  <dates>
+    <written>1905-07-10</written>
+  </dates>
   <source pages="23-24"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -486,7 +499,7 @@ dit Gods og Guld for did at naa.
 Der bærer alle Blomster Frugt,
 og alle Rødder glædes.
 Og Græsset med den svale Lugt
-gror frem saa rask, det ædes.
+<pb n="24" facs="029.jpg"/>gror frem saa rask, det ædes.
 Alt Folk og Fæ i alle Land
 maa længes did med vaaden Tand.
 
@@ -504,7 +517,7 @@ Men trøst dig, thi jeg spaaede,
 jeg svor dig til ved Himlens Blaa:
 did skal du aldrig, aldrig naa.
 
-<nonum>10/7 1905</nonum>
+<nonum>  10/7 1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -536,7 +549,7 @@ saasnart vi vel er Jord igen -
 Musikken styrter ud af Horn
 og alskens Instrumenter,
 som Hagelbygers tunge Korn,
-som Vrøvl af Klownens Hals.
+<pb n="26" facs="031.jpg"/>som Vrøvl af Klownens Hals.
 Og Dyr og Daarer, samlet rundt
 paa alle Kontinenter,
 de skabe sig og piskes rundt
@@ -561,7 +574,7 @@ af Luft, der pines gennem Rør,
 af Tarmestreng, der slides mør,
 af Nerver, som den Onde klør.
 
-Nu knalder Pisken haardt.
+<pb n="27" facs="032.jpg"/>Nu knalder Pisken haardt.
 Musikken et andet Tempo faar.
 De fire standser kort.
 De pludselig Nakken i Vejret slaar
@@ -579,7 +592,7 @@ de fire store Profeter. -
   roterer om min Hjerne.
   Hvor er min lille Kerne?
 
-<nonum>  1904</nonum>
+<nonum>    1904.</nonum>
 </poetry>
 </body>
 </text>
@@ -588,6 +601,9 @@ de fire store Profeter. -
 <head>
   <title>Reformatoren</title>
   <firstline>Tys! Sæt dig hos os! Fra et Hul i et Skæg</firstline>
+  <dates>
+    <written>1905-07-10</written>
+  </dates>
   <source pages="28"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -613,7 +629,7 @@ Kom der Spyt paa jer lutherske Mening?
 Tilgiv ham. Han vil, I skal hugge ham ud
 i en overnaturlig Forstening.
 
-<nonum>10/7 1905</nonum>
+<nonum>  10/7 1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -622,6 +638,9 @@ i en overnaturlig Forstening.
 <head>
   <title>Nabostjerner</title>
   <firstline>Her har man alt længe troet</firstline>
+  <dates>
+    <written>1905-08-16</written>
+  </dates>
   <source pages="29"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -641,7 +660,7 @@ med den Motivering - ak ve:
 at der paa dens Overflade
 var intet fornuftigt at se.
 
-<nonum>16/8 1905</nonum>
+<nonum>  16/8 1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -670,7 +689,7 @@ skiftevis i hvert Døgn.
 Blev Sandhed i Langhalm tærsket,
 jubled vi over en Løgn.
 
-Jag af Luner og Briser.
+<pb n="31" facs="036.jpg"/>Jag af Luner og Briser.
 Idelig Bølgegang ...
 Efter de muntre Viser
 gør vi en sørgelig Sang.
@@ -695,7 +714,7 @@ er kun et Halvhundred Aar.
 Des mere kedsomt det falder,
 og trægt og langsomt det gaar.
 
-Han ligger i kalket Kammer,
+<pb n="32" facs="037.jpg"/>Han ligger i kalket Kammer,
 ser med dogrende Hjerne
 ud gennem Rudernes Rammer
 hen i det drivende fjerne.
@@ -720,7 +739,7 @@ sejled for vildfar Vind.
 Hun, som med <w>ham</w> sig nøjede,
 blev en krasbørstig Kvind.
 
-Lad Knægtene knubbes om Glæde,
+<pb n="33" facs="038.jpg"/>Lad Knægtene knubbes om Glæde,
 der vindes i Tøseleg!
 <w>Han</w> har opgivet at æde
 og ligger paa Dydens Vej.
@@ -745,7 +764,7 @@ rejsende op og ned
 ad Væggens hvidtede Tavle.
 En Mus ved Døren bed.
 
-Fra Revnen, vidt forgrenet,
+<pb n="34" facs="039.jpg"/>Fra Revnen, vidt forgrenet,
 i Væggen, ved Hjørneknækket,
 falder Klør-Attenbenet
 ned paa Pudebetrækket.
@@ -770,7 +789,7 @@ Dyrene løb paa hans Mo'r,
 som naar man letter en Fjæl,
 der længe har ligget mod Jord.
 
-Naa jaja. Herre Gud.
+<pb n="35" facs="040.jpg"/>Naa jaja. Herre Gud.
 Kravler det lidt under Uld,
 værre det er med alskens Kravl
 nede i Sengen af Muld.
@@ -795,7 +814,7 @@ Lydens løsagtige Spind
 hilder i Slør og Slummer
 Jens Højbys flakkende Sind.
 
-Han drømmer om Velmagtsdage,
+<pb n="36" facs="041.jpg"/>Han drømmer om Velmagtsdage,
 og det i sit Ansigts Sved.
 Det rokker i Leens Knage,
 saaledes mejer han ned.
@@ -820,7 +839,7 @@ mod kommende Tiders Svøb,
 at skrue Jorden tilbage
 en tredive Solomløb.
 
-Dog hvad ... Den vilde jo rende
+<pb n="37" facs="042.jpg"/>Dog hvad ... Den vilde jo rende
 igen som før af Sted.
 Og naar de Aar var til Ende,
 hvad var da vundet derved?
@@ -845,9 +864,9 @@ og vente paa Frugt og Frø.
 Hele <w>hans</w> Livs-Opgave
 er nu at ligge og dø.
 
-- Med Skrue bag i Skuden
+<pb n="38" facs="043.jpg"/>- Med Skrue bag i Skuden
 styrer et Spyfluejærn
-hovedkulds imod Ruden
+hovedkulds imod Ruden.
 Stop! Du slog nok din Stjern.
 
 Bagved sit stille Garn
@@ -868,9 +887,9 @@ Hun har lidt færre af Aar.
 Jens Højby faar Mælk at drikke.
 Hun sidder paa Sengestok.
 Meget taler de ikke.
-De <w>har</w> jo talt mer end nok.
+De <w>har</w> jo talt mer end nok,
 
-,,Aaja. Nu tænker jeg, Karen,
+<pb n="39" facs="044.jpg"/>,,Aaja. Nu tænker jeg, Karen,
 du snart skal blive mig kvit.
 Du kan, naar du skynder dig lidt,
 nok lokke en anden i Snaren."
@@ -895,7 +914,7 @@ Følsomt forer det Rummet,
 hvor han ensom, forstummet,
 ligger og stirrer forknyt.
 
-Det skjuler Smaadyr i Spræk
+<pb n="40" facs="045.jpg"/>Det skjuler Smaadyr i Spræk
 og dem, som kravler i Krogen.
 Om Huset gaar Nattens Træk,
 en evig Konkyliekogen.
@@ -920,7 +939,7 @@ sluge det hele til Slut. - -
 Uglen sidder paa Mønningen.
 Hør! Den hujer: Herut! -
 
-Jens Højby veed paa en Prik,
+<pb n="41" facs="046.jpg"/>Jens Højby veed paa en Prik,
 hvorledes han nu er faren.
 Mod Døren søger hans Blik.
 Han stønner: ,,Karen! - Aa Karen!"
@@ -945,7 +964,7 @@ De stopper sig Hulningen fuld.
 Ved deres hungrige Stræben
 dannes den gode Muld.
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -974,7 +993,7 @@ mod sin Fremtid skar han Furen,
 Fuglesang hans Øren fyldte,
 fuld af Løfter laa Naturen. -
 
-Dagen led for Jesper Plovmand,
+<pb n="43" facs="048.jpg"/>Dagen led for Jesper Plovmand,
 Mulden klined om hans Fødder,
 Ploven gned mod Grus og Stengrund,
 Ploven skar i Tjørnerødder.
@@ -988,7 +1007,9 @@ Trægt det gik for Jesper Plovmand,
 gold blev Agren, tør blev Engen;
 længe vared det, før Jesper
 fik en Kvinde med i Sengen.
-- - -
+
+<nonum>  — — —</nonum>
+
 Aar gik hen for Jesper Plovmand,
 Marken bar ham Tjørn og Tidsel,
 og med Kvinden kun han avled
@@ -999,17 +1020,19 @@ sled i Marken og i Engen;
 hjemme laa hans varme Kvinde
 med hans Nabo lunt i Sengen.
 
-Furer skares i hans Pande,
+<pb n="44" facs="049.jpg"/>Furer skares i hans Pande,
 fler og fler, af Tidens Rovtand.
 Baade Folk og Fæ og Fanden
 lo i Smug af Jesper Plovmand.
-- - -
+
+<nonum>  — — —</nonum>
+
 Alt blev godt, da Jesper Plovmand
 sent ved Sommer-Aftenrøde
 slog et Hestetøjr om Halsen,
 sukked ,,Herre Gud" - og døde.
 
-<nonum>1901</nonum>
+<nonum>  1901.</nonum>
 </poetry>
 </body>
 </text>
@@ -1019,6 +1042,9 @@ sukked ,,Herre Gud" - og døde.
   <title>Vi bygger</title>
   <subtitle>(Ved Indvielsen af Teknisk Skole i Lemvig 29/9 1901)</subtitle>
   <firstline>Vi lægger Sten paa Sten</firstline>
+  <dates>
+    <event>1901-09-29</event>
+  </dates>
   <source pages="45-46"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1038,7 +1064,7 @@ Een bygger under bedre Kaar
 et vældigt Storsyns-Tempel,
 der staar i tusind Aar.
 
-Een højner Muren stejl
+<pb n="46" facs="051.jpg"/>Een højner Muren stejl
 af Jordens egne Stoffer,
 af Døgnets Kalk og Tegl; -
 han bygger Lykken lune Hjem;
@@ -1055,7 +1081,6 @@ i Verdens Tid og Rum.
 Her Sten paa Sten er lagt,
 til Hus, hvor Kundskab søger
 at være Evners Vagt.
-
 Det Hus er selv en liden Sten
 i Folkevirkets Murværk.
 Vi bygger hver og een.
@@ -1068,12 +1093,15 @@ Vi bygger hver og een.
   <title>Bryllupsviser</title>
   <subtitle>(Ved et Bryllup d. 10/5 1900)</subtitle>
   <firstline>Over Bjærge og Hav, over Ager og Skov</firstline>
+  <dates>
+    <event>1900-05-10</event>
+  </dates>
   <source pages="47-49"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<center>I.</center>
+<nonum><center>I.</center></nonum>
 
 Over Bjærge og Hav, over Ager og Skov
 er der Love, der blæser ad Menneskers Lov.
@@ -1090,7 +1118,7 @@ det sig hændte, at Elskov i Hjerter blev vakt,
 fløj som flammende Tarv gennem Tanker og Marv
 og bar ud i det ny, som ta'r Verden i Arv.
 
-<center>II.</center>
+<pb n="48" facs="053.jpg"/><nonum><center>II.</center></nonum>
 
 Der er en evig Lov
 for alt det Liv, der lever:
@@ -1113,27 +1141,27 @@ Naar Hjerter ømt mod Hjerter slaa,
 har Lykken de begæret
 for evigt at bestaa.
 
-<center>III.</center>
+<pb n="49" facs="054.jpg"/><nonum><center>III.</center></nonum>
 
-  Vore Skæbner er Skum
-  paa det værendes Vugg
+      Vore Skæbner er Skum
+      paa det værendes Vugg
 mellem Mørket og Mørket, det yderste Rum.
-  Dog med Øjet i Dugg
-  og med Øjet i Glød
+      Dog med Øjet i Dugg
+      og med Øjet i Glød
 vil vi takke for Livet fra Dæmring til Død.
 
-  Vi vil juble mod Sky
-  for det Elskovens Værk,
+      Vi vil juble mod Sky
+      for det Elskovens Værk,
 at den evige Barndom i Tiderne bor,
-  det udødeligt ny,
-  hvori Troen er stærk
+      det udødeligt ny,
+      hvori Troen er stærk
 paa en Trolddom af Lykke for Hjerte og Jord.
 
-  Og et Leve for hver
-  som i Dagenes Færd
+      Og et Leve for hver
+      som i Dagenes Færd
 holder Elskovens Farver i Skjold og i Flag!
-  Hil den Ungdommens Glød,
-  som gaar fri for vor Død!
+      Hil den Ungdommens Glød,
+      som gaar fri for vor Død!
 Gid den brænde til Jorderigs yderste Dag!
 </poetry>
 </body>
@@ -1151,8 +1179,8 @@ Gid den brænde til Jorderigs yderste Dag!
 </head>
 <body>
 <poetry>
-<center>Efter <w>Walther von der Vogelweide.</w></center>
-<center>(Walther levede ca. 1170-1230. Dette Digt, som han lægger sin Elskede i Munden, er sandsynligvis skrevet før Aar 1200).</center>
+<nonum><center>Efter <w>Walther von der Vogelweide.</w></center></nonum>
+<nonum><center>(Walther levede ca. 1170—1230. Dette Digt, som han lægger sin Elskede i Munden, er sandsynligvis skrevet før Aar 1200).</center></nonum>
 
 Under de Linde-
 træer hist henne
@@ -1170,7 +1198,7 @@ Der fandt jeg allerede <w>ham</w>.
 Der tog han imod mig
 - høje Frue! -
 saa aldrig jeg sødere Lykke fornam.
-Kyssed han mig? Ja, mangelund!
+<pb n="51" facs="056.jpg"/>Kyssed han mig? Ja, mangelund!
   - Tandaradei! -
 Ser I ikke min røde Mund?
 
@@ -1194,7 +1222,7 @@ og den lille Fugl, vi saa',
   - Tandaradei! -
 den sit Næb vel agter paa.
 
-<nonum>1905</nonum>
+<nonum>  1905.</nonum>
 </poetry>
 </body>
 </text>
@@ -1228,7 +1256,7 @@ rækker sæ høtter aa høtter op,
 som om di trow, te æ Kjahr aa æ Top
 sku aller faa Plads under Buunmands Bjælk!
 
-A ska altid tidle op for aa taahl
+<pb n="53" facs="058.jpg"/>A ska altid tidle op for aa taahl
 te Piger aa Kaahl
 aa sætt dem i Værk.
 Æ Kaahl di gaaver aa puster aa rækker sæ,
@@ -1280,7 +1308,7 @@ haaj hun tygged aa æ Mul' aa war færre me' aa ræpp',
 far hun saah: ,,Ja - no er der kuns jen Ting, a fattes.''
 ,,Er der de'?'' swaard a saa. ,,Hwa' er de' da?'' a spowr. -
 ,,En Tak te' Worherr fræ æ Mand i æ Gaard.'' -
-Men a vil sgu hwerken snevves heller krattes.
+<pb n="55" facs="060.jpg"/>Men a vil sgu hwerken snevves heller krattes.
 A swaard i æ Gall: ,,A ska Sygren knas'mæ
 nok takk Worherr te' den Ti', de ka pass' mæ,
 aa du faar sgu howw, te du er i Bøj.
@@ -1301,21 +1329,21 @@ aa skrusselt a' Ste', aa æ Dar bløw lukked.
 <text id="larsent1905b2">
 <head>
   <title>Kræ-Tammesen fæster Pige</title>
-  <firstline>Hør Søwren! A vil stræv' aa faa mi Ærind'forretted</firstline>
+  <firstline>Hør Søwren! A vil stræv' aa faa mi Ærind' forretted</firstline>
   <source pages="56-57"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<w>Kræ-Tammesen:</w>
+<nonum><center><w>Kræ-Tammesen:</w></center></nonum>
 
-Hør Søwren! A vil stræv' aa faa mi Ærind'forretted:
+Hør Søwren! A vil stræv' aa faa mi Ærind' forretted:
 Vi er lig' i æ Daww kommen av me' wor Piig -
 hun haaj gon aa lusked for møj om æ Nætter
 ve' Hans Peder Plystrups Kalgaard-Diig.
 A vild' knusendes 'jar ha stej di Dætter.
 
-<w>Søwren:</w>
+<nonum><center><w>Søwren:</w></center></nonum>
 
 Vi ka snakk om æ Sager, Kræ-Tammesen! Sæt dæ!
 Naa saa er Kræ-Hansens Trine re'st fræ dæ -
@@ -1323,16 +1351,16 @@ ja, a vidst' no nok, te æ Tøs war tyk,
 men a trow, hun haaj faa't 'ed derned' i æ Bakker
 ve' ham den tovvele Skomagerplyk.
 
-<w>Kræ-Tammesen:</w>
+<nonum><center><w>Kræ-Tammesen:</w></center></nonum>
 
 Nej gu haaj hun ett. Hun haar sjel bekjend',
 te Hans Peder Plystrups Kaal haar rend'
 aa fjanted me' hind, den rø'skjægge Rakker.
-Æ-fø'st vild' hun ett vær' ve'ed, æ sølle Skidt,
+<pb n="57" facs="062.jpg"/>Æ-fø'st vild' hun ett vær' ve'ed, æ sølle Skidt,
 men en Daa, lig' far vi sku te' aa ombygg
 æ Staald, saah a te' hind, frank aa frit:
 ,,Enten er du tyk, heller osse haar du Trommsygg!''
-Hun bløw bleg om æ Nev, aa me' Wand i æ Yww
+Hun bløw bleg om æ Nev, aa mæ' Wand i æ Yww
 swaard hun: ,,Ja de' hjælper wal ett aa lyww!
 De' er osse kywsom, te en ett ka læ vær'
 aa flanni me' di forbannede Knæjtt,
@@ -1349,24 +1377,21 @@ Ka a stee di Dætter te' den fø'st November?
   <title>Kræ-Tammesen i Vorherres Haand</title>
   <firstline>En ka somtid gaa saa sær aa krasel</firstline>
   <source in="byvald" pages="58-59" facsimile-pages="60-61"/>
-  <places>
-    <place ref="basel" relation="mentioned"/>
-  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 En ka somtid gaa saa sær aa krasel,
-men alder haar vi hat en Staahej te wos
+men alder haar vi hat en Staahej te <w>wos</w>
 som den syvend Gaang, mi Koen' gjowd' Basel.
-Ja sikken Molor! — Herre Jessu Køs! —
-A tot, en ku mist' æ Vid ower de' hall.
+Ja sikken Molør! — Herre Jessu Køs! —
+A tøt, en ku mist' æ Vid øwer de' hall.
 Men sikker e' 'ed: En ka vær' lig' ve' aa drown
 i Bekymring aa Skidt aa endda komm forown,
 naar de' er Guds Villi, aa en holder sæ te' ham,
 aa a haar altid, naar de' knev, holdt ve' ham.
 Denn jenn a mi Øg hinner Tænd' war gall,
-den ajn war frewvel aa skawwed o æ Bringg,
+den ajn war frevvel aa skawwed o æ Bringg,
 aa æ Jordmor sku hjunes, menn di ku springg;
 jen Ko war owsind, aa en ajn sku kall,
 aa æ gammel So war begynd' aa faa Griis.
@@ -1378,13 +1403,58 @@ aa laa me' en bitte Piig ve' æ Bryst,
 aa Kal' war der gjowd i den Ko, der war tyrgal.
 
 Aa æ Klokk-e-fir' haaj Worherr velsiggnt mæ
-me' en Dætter aa olle Griis aa en Tyrkal'.
+me' en Dætter aa ølle Griis aa en Tyrkal'.
 </poetry>
 </body>
 </text>
 
 </content>
 </section>
+
+<text id="larsent2026122201">
+<head>
+  <title>Forklaring til jydske Ord og Talemaader</title>
+  <source pages="61-62" facsimile-pages="65-66"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Side 19: <w>Sylden</w> = Underlaget for Husmuren.
+    <w>Tordenskræppe</w> = Burre.
+    <w>Knabret</w> (knavvere) = nubret, ruflet.
+    <w>Dræven</w> = ensformig Stemmelyd, slæbende Stemme.
+    <w>Agertorn</w> = „Krageklo“.
+Side 20: <w>Stryge</w> = Hvæssespaan.
+    „<w>Hæl</w>“ = Tøjrepæl.
+Side 22: <w>Uvejrshatte</w> (specielt Tordenhatte) = den øverste solbeskinnede Del af Klodeskyer.
+    <w>skjare</w> = kaste Skær.
+    <w>Slagel</w> (Slagvol) = Slagtræ (Plejlslagel).
+Side 32: <w>dogrende</w> = sløv, sløret (maaske af dugget).
+    (<w>Dogrehoved</w> = Halvtosse, glemsom Person).
+Side 34: <w>Klør-Attenben</w> = Tusindben.
+    <w>Tvestjært</w> = Ørentvist.
+Side 36: <w>Knage</w> = Haandtag (paa Le).
+<pb n="62" facs="065.jpg"/>Side 52: <w>Kræ-Tammesen</w> = Kristen Thomsen.
+Side 53: <w>skulter</w> = gnider.
+    <w>stalker</w> = stavrer omkring.
+Side 54: <w>Unden</w> = Middagsmad.
+    <w>Klæp</w> = egentlig en stor, fed Aal.
+    <w>ærre</w> = drille.
+Side 55: snevves = næses.
+    <w>i æ Gall</w> = i Hidsighed.
+    <w>Sygren</w> = Surrogat for Djævelens Navn i en Ed, vistnok stammende fra „den slemme Syge“.
+    <w>Gjøw</w> = Givt (af give), Foder.
+    <w>drøw</w> = lysten (om Hunkatte).
+Side 56: <w>stej</w> = stedt, fæstet.
+Side 58: <w>krasel</w> = rode.
+    <w>frevvel</w> = halt (af Krøbling).
+    <w>skawwed</w> = gnedet af Seletøjet, saa Huden er slidt.
+    <w>menn di ku spring</w> = alt, hvad de kunde løbe.
+    <w>owsind</w> = brunstig (Ko).
+Side 59: <w>ølle</w> = elleve.
+</prose>
+</body>
+</text>
 
 </workbody>
 </kalliopework>

@@ -138,7 +138,7 @@ const checksForWorkXml = xml => ({
   pageBreaks: /<(?:pagebreaks|pb)\b/.test(xml),
   sourcePolicy: /<(?:note|source)\b/.test(xml),
   sources: /<source\b[^>]*\bpages\s*=/.test(xml),
-  textStructure: /<text\b/.test(xml),
+  textStructure: /<(?:text|missing-text)\b/.test(xml),
 });
 
 const collectBodyLinkIssues = (filename, document) => {
@@ -205,6 +205,18 @@ const collectStandaloneFootnoteIssues = (filename, document) => {
 
 const collectTextStructureIssues = (filename, document) => {
   const issues = Array.from(document.getElementsByTagName('text')).flatMap(text => embeddedTextIssues(text, filename));
+  for (const item of Array.from(document.getElementsByTagName('missing-text'))) {
+    if (document.documentElement.getAttribute('status') !== 'incomplete') {
+      issues.push(filename + ' kræver status="incomplete" ved missing-text');
+    }
+    let container = item.parentNode;
+    while (container?.nodeName === 'content' && container.parentNode?.nodeName === 'section') {
+      container = container.parentNode.parentNode;
+    }
+    if (container?.nodeName !== 'workbody' || container.parentNode !== document.documentElement) {
+      issues.push(filename + ' har missing-text uden for indholdsfortegnelsen');
+    }
+  }
 
   Array.from(document.getElementsByTagName('text')).forEach(text => {
     const head = directChild(text, 'head');
@@ -269,6 +281,23 @@ const collectSubtitleLinkIssues = (filename, document) => {
     for (const link of getElementsByTagNames(subtitle, ['a', 'xref'])) {
       const ownerId = subtitle.parentNode?.parentNode?.getAttribute('id') ?? '(missing id)';
       issues.push(`${filename}: ${ownerId} has <${link.nodeName}> in <subtitle>; move the link to a note outside the subtitle.`);
+    }
+  }
+  return issues;
+};
+
+const collectShortTitleBlockIssues = (filename, document) => {
+  const issues = [];
+  for (const block of Array.from(document.getElementsByTagName('titleblock'))) {
+    const parts = directChildren(block, 'part');
+    const lineCount = parts.reduce((count, part) =>
+      count + directChildren(part, 'line').length + directChildren(part, 'p').length, 0);
+    if (lineCount < 3) {
+      const head = block.parentNode;
+      const ownerId = head.parentNode.getAttribute('id') ?? '(missing id)';
+      issues.push(
+        `${filename}: ${head.nodeName} ${ownerId} has a <titleblock> with fewer than three lines. Use ordinary title fields.`,
+      );
     }
   }
   return issues;
@@ -823,6 +852,7 @@ export {
   collectAnthologySourceIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,

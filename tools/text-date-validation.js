@@ -1,5 +1,5 @@
 import { extractDates } from './build-static/parsing.js';
-import { textDateEntries } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries } from './build-static/text-dates.js';
 import {
   getChildByTagName,
   getChildren,
@@ -90,6 +90,19 @@ const textDateCandidates = text => {
   return candidates;
 };
 
+const findImpreciseTextDates = ({ file, data }) => {
+  const document = parseXMLFragment(data);
+  const findings = [];
+  for (const text of getElementsByTagName(document, 'text')) {
+    const head = getChildByTagName(text, 'head');
+    for (const { date } of textDateEntries(extractDates(head), ['written'])) {
+      if (fullTextDatePattern.test(date) === true) continue;
+      findings.push({ file, textId: text.getAttribute('id'), date, location: 'written' });
+    }
+  }
+  return findings;
+};
+
 const findMissingTextDates = ({ file, data }) => {
   const document = parseXMLFragment(data);
   const findings = [];
@@ -108,4 +121,9 @@ const findMissingTextDates = ({ file, data }) => {
   return findings;
 };
 
-export { fullDatesInText, textDateCandidates, findMissingTextDates };
+export {
+  fullDatesInText,
+  textDateCandidates,
+  findMissingTextDates,
+  findImpreciseTextDates,
+};

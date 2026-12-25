@@ -50,27 +50,18 @@ const periodPoetListItem = (poet) => {
 };
 
 const groupsByLetter = (poets, lang, country) => {
-  let groups = new Map();
+  const locale = Sorting.localeForCountry(country);
+  const groups = new Map();
 
   poets
     .filter((p) => p.type !== 'person')
     .filter((p) => p.type !== 'artist')
     .forEach((p) => {
-      let key = null;
-      if (p.name.sortname != null) {
-        key = p.name.sortname[0];
-        if (key === 'A' && p.name.sortname.indexOf('Aa') === 0) {
-          key = 'Å';
-        }
-      } else if (p.name.lastname != null) {
-        key = p.name.lastname[0];
-        if (key === 'A' && p.name.lastname.indexOf('Aa') === 0) {
-          key = 'Å';
-        }
-      } else {
-        key = _('Ukendt digter', lang);
-      }
-      let group = groups.get(key) || [];
+      const name = p.name.sortname ?? p.name.lastname;
+      const key = name == null || name.length === 0
+        ? _('Ukendt digter', lang)
+        : Sorting.sectionLetter(name, locale);
+      const group = groups.get(key) ?? [];
       group.push(p);
       groups.set(key, group);
     });
@@ -81,7 +72,7 @@ const groupsByLetter = (poets, lang, country) => {
       items: group.sort(Sorting.poetsByLastnameForCountry(country)),
     });
   });
-  return sortedGroups.sort(Sorting.sectionsByTitle);
+  return sortedGroups.sort(Sorting.sectionsByTitleForLocale(locale));
 };
 
 const poetYearIntervalTitle = (year) => {

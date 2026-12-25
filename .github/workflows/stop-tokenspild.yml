@@ -1,0 +1,47 @@
+name: Stop tokenspild
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  reservation:
+    if: >-
+      github.repository == 'thabz/Kalliope' &&
+      !github.event.issue.pull_request &&
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'Stop tokenspild') &&
+      (github.event.comment.body == '/claim' || github.event.comment.body == '/release')
+    concurrency:
+      group: stop-tokenspild-${{ github.event.issue.number }}
+      queue: max
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        with:
+          script: |
+            const { issue, comment } = context.payload;
+            const command = comment.body;
+            if (issue.pull_request != null || comment.user.type !== 'User' ||
+                !['/claim', '/release'].includes(command)) return;
+
+            // Andre kommentarer kan have ændret tildelingen, mens jobbet ventede.
+            const api = github.rest.issues;
+            const params = { ...context.repo, issue_number: issue.number };
+            const { data: current } = await api.get(params);
+            if (current.state !== 'open' ||
+                !current.labels.some(label => label.name === 'Stop tokenspild')) return;
+
+            const isAuthor = user => user.id === comment.user.id;
+            const request = { ...params, assignees: [comment.user.login] };
+            if (command === '/claim') {
+              if (current.assignees.length > 0) return;
+              const { data } = await api.addAssignees(request);
+              if (!data.assignees.some(isAuthor)) core.setFailed('GitHub afviste tildelingen.');
+            } else if (current.assignees.some(isAuthor)) {
+              const { data } = await api.removeAssignees(request);
+              if (data.assignees.some(isAuthor)) core.setFailed('GitHub afviste frigivelsen.');
+            }

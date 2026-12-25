@@ -13,11 +13,8 @@ complete, source-backed and validated Kalliope edition.
 
 ## Scope
 
-The input is always a PDF representing a complete physical publication.
-
-The normal output is a complete Kalliope work XML. If facsimile pages are
-missing, stop the import immediately and deliver a blocked-import PR as
-specified below. Documenting the gap does not permit continued transcription.
+Inventory the entire available PDF, including imperfect scans. For omitted
+contributions follow the exceptions below and docs/xml-work-format.md.
 
 The normal deliverables are:
 
@@ -145,13 +142,22 @@ another edition, an existing transcription, memory, inference, metre or model
 generation. Marking a reconstruction in a note does not make it permissible.
 Record uncertainty without inventing a reading.
 
-### Missing facsimile pages: stop the import and deliver a PR
+### Missing facsimile pages and copyright
 
-As soon as a missing facsimile page or spread is discovered, stop all further
-OCR, transcription and proofreading for the import. This applies at every
-stage, including the initial inventory and final review. Do not continue with
-the remaining pages, fill the gap from another edition or declare the work
-complete. Resume only after the source gap has been resolved.
+Apply docs/xml-work-format.md § Udeladte bidrag i ufuldstændige værker.
+Continue inventory, OCR and both reviews for every publishable independent
+text. Never split a text or publish gaps caused by scanning. Check another
+copy of the same edition. Track unresolved omissions separately.
+
+These exceptions override all later completion, asset and checklist steps:
+deliver a mergeable PR for fully reviewed included texts, retain their quality
+flags and reviewer attestation, but keep the work incomplete. Never attest
+unseen pages. Only the editor identifies copyright restrictions. Do not
+investigate or assess rights. Apply the editor’s explicit exclusions to texts
+and images, including shared pages, uploads, sync and public links.
+Report exclusions, review scope and follow-up issues explicitly.
+
+Only if no independent text can be published, use this blocked handoff:
 
 Preserve the work already done as incomplete and document:
 
@@ -213,8 +219,7 @@ Do not invent a new person or work ID before searching the corpus.
 
 Inspect the entire publication before transcription.
 
-Check for missing pages and spreads. If any are discovered, immediately use
-the blocked-import handoff above instead of continuing the inventory or import.
+Record missing pages and affected texts throughout the inventory.
 
 Create a temporary page inventory covering every PDF page. Record at least:
 
@@ -455,10 +460,13 @@ The published attestation contains only `model` and an ISO 8601 `datetime`
 with timezone. Do not add a hash, sidecar reference or automatic invalidation
 metadata to it. Preserve older attestations when a later model adds another.
 
-When preparing a proofreading attestation, read
+Before starting the independent review, read
 [Modeloplysninger ved korrekturattestation](references/model-attestation.md)
-to resolve the reviewer's exact model and record its provenance. Follow that
-lookup before declaring the model unavailable.
+and ask the reviewer to report the model and completion time with timezone.
+Use the exact model if available, otherwise the documented model family.
+Use `model="unknown"` if the name is unavailable or cannot be published.
+Missing model details alone must never block attestation or completion.
+Still verify the independent review, its scope, outcome and completion time.
 
 ## 4. Ignore the PDF's existing OCR layer
 
@@ -479,8 +487,15 @@ replace fresh OCR from the page images or direct visual proofreading.
 Follow `docs/facsimile-korrektur.md` when extracting embedded images or
 rendering PDF pages.
 
+Before full OCR, follow `docs/ocr-modelvalg.md` and run
+`tools/select-ocr-model prepare SOURCE.pdf SCRATCH`. Visually transcribe and
+verify the complete sampled pages from the images independently of any OCR.
+Run `select`, then `recognize` with the same PDF and scratch directory.
+Keep the verified report and its inputs until the review checkpoint.
+Never choose a primary engine by name, font, date, confidence or prior use.
+
 For historical Danish Fraktur, use `$prepare-fraktur-ocr` before transcription
-to create a validated scratch bundle with cleaned image variants, distributed
+to create a separate supplementary scratch bundle with cleaned image variants, distributed
 text-dense benchmark pages and separate Tesseract readings. Consume its TXT and
 TSV files as OCR evidence while retaining the bundle's page IDs and hashes. Do
 not copy its sampling heuristic into this skill, infer layout from its TSV
@@ -1340,6 +1355,32 @@ format.
 
 A motto is normally a quotation, not a subtitle.
 
+### Mandatory visual review of every `<nonum>` line
+
+Before final proofreading, list every occurrence in the finished XML, for
+example with `rg -n '<nonum\b' WORK.xml`. Check each line and its neighbours
+against the page image, including lines immediately after a `<pb>`. Also look
+for headings and signatures still counted as verse. Record the checks in the
+page inventory's typography disposition, including spacing decisions.
+
+Check alignment, weight, letterspacing and vertical space independently.
+Keep `<nonum>` outermost, alignment inside it and emphasis on the printed words.
+For a bold, letterspaced heading separated from the surrounding verse, use:
+
+```xml
+Sidste vers før overskriften.
+
+<pb n="62" facs="069.jpg"/><nonum><center><b><w>Recitativ.</w></b></center></nonum>
+
+Første vers efter overskriften.
+```
+
+Check both sides of each block. Keep adjacent headings together when the
+print does. Avoid extra blank lines at the edges of `<poetry>` and keep the
+page marker attached to the first content on the page. Do not infer styling
+from a repeated label alone. Recheck verse numbering, stanza boundaries and
+page transitions after editing.
+
 For centered non-verse lines in poems, use `<nonum><center>…</center></nonum>`.
 Compare each line with the facsimile. Inside `<center>`, use `<b>` for bold
 type, `<small>` for smaller type, `<w>` for letterspacing and `<i>` for italics.
@@ -1439,8 +1480,7 @@ relevant information for the reader, following
 
 Continue processing the rest of the publication after recording a local
 uncertainty. Do not stop the entire import for an isolated doubt that can be
-reviewed manually later. Missing facsimile pages are not a local uncertainty;
-apply the immediate stop and blocked-import PR procedure above.
+reviewed manually later. Apply the missing-page procedure above to affected texts.
 
 Do not use the handoff as a substitute for ordinary research or proofreading.
 
@@ -1773,7 +1813,7 @@ Create and verify the checkpoint with:
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js create \
   /tmp/<work>-checkpoint.json /tmp/<work>-findings.jsonl \
   /tmp/<work>-pages.jsonl /tmp/<work>-review.json \
-  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json
+  fdirs/<poet>/<work>.xml /tmp/<work>-structure.json SOURCE.pdf SCRATCH
 node .agents/skills/pdf-to-kalliope/scripts/review-checkpoint.js verify \
   /tmp/<work>-checkpoint.json
 ```
@@ -1868,7 +1908,7 @@ The complete pull request is the final deliverable.
 
 ## Definition of done
 
-For a stopped import with missing facsimile pages, completion of the handoff
+For an import with no publishable independent text, completion of the handoff
 means a draft PR documenting the gap and the preserved incomplete work, as
 specified above. The import itself remains blocked.
 
@@ -1887,6 +1927,7 @@ For a complete import, all applicable items below must be true:
 - [ ] The findings JSONL register preserves every finding and has no `open` or
       `fixed` status.
 - [ ] The PDF's existing OCR layer was not trusted as the transcription source.
+- [ ] The primary OCR model was selected by verified CER for this PDF.
 - [ ] OCR working images were rendered at 300 DPI.
 - [ ] The generated facsimile was synchronized to the Kalliope server and
       `npm run check-facsimiles` passed against the public `000.jpg`.
@@ -1903,6 +1944,9 @@ For a complete import, all applicable items below must be true:
       is represented in XML; boundaries concealed by a page break were assessed
       as specified in section 9. Editorial spacing before signatures and source
       credits follows section 12.
+- [ ] Every `<nonum>` line and its surroundings were checked against the
+      facsimile for alignment, bold type, letterspacing and blank lines on
+      both sides. The page inventory records the result (section 12).
 - [ ] Every verse line's horizontal position was visually checked; indented
       lines were not converted to stanza breaks or flattened by OCR.
 - [ ] Every relevant page was visually checked for italic, letterspaced and
