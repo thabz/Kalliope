@@ -26,7 +26,8 @@
   <dates><published>1855-01-03</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122610" author="anonym1800dk">
+<!-- at at står i trykket, 010.jpg. -->
+<text id="anonym1800dk2026122610" author="anonym1800dk" ignore-tests="repeated-adjacent-word">
 <head>
   <title>De syv fattige Vandringsmænd,</title>
   <subtitle>et Juletillæg til „Household Words“. I. Den første.</subtitle>
@@ -257,7 +258,8 @@ Aldrig var fra den Time, da Menig Richard Doubledick lod sig hverve i Chatham, e
   <dates><published>1855-01-08</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122613" author="anonym1800dk" series-prev="anonym1800dk2026122612">
+<!-- pCt. står i trykket, 026.jpg. -->
+<text id="anonym1800dk2026122613" author="anonym1800dk" series-prev="anonym1800dk2026122612" ignore-tests="internal-uppercase">
 <head>
   <title>De syv fattige Vandringsmænd,</title>
   <subtitle>et Juletillæg til „Household Words“. IV. Den Anden.</subtitle>
@@ -828,7 +830,8 @@ Som jeg troligt skal holde for hendes Skyld.
   <dates><published>1855-01-15</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122616" author="anonym1800dk" series-prev="anonym1800dk2026122615">
+<!-- det det står i trykket, 051.jpg. -->
+<text id="anonym1800dk2026122616" author="anonym1800dk" series-prev="anonym1800dk2026122615" ignore-tests="repeated-adjacent-word">
 <head>
   <title>De syv fattige Vandringsmænd,</title>
   <subtitle>et Juletillæg til „Household Words“. VII. Den Fjerde.</subtitle>
@@ -990,7 +993,8 @@ Næste Morgen Kl. 7½ listede jeg mig sagte ind i Boots Lukaf. Klæderne bleve b
   <dates><published>1855-01-22</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122620" author="anonym1800dk" series-prev="anonym1800dk2026122618">
+<!-- med med står i trykket, 075.jpg. -->
+<text id="anonym1800dk2026122620" author="anonym1800dk" series-prev="anonym1800dk2026122618" ignore-tests="repeated-adjacent-word">
 <head>
   <title>De syv fattige Vandringsmænd,</title>
   <subtitle>et Juletillæg til „Household Words“. IX. Den Femte.</subtitle>
