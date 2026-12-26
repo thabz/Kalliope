@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="leth" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Andreas Peter Martin</firstname>
+    <lastname>Leth</lastname>
+  </name>
+  <!-- https://biografiskleksikon.lex.dk/Andreas_Leth -->
+  <period>
+    <born>
+      <date>1822-02-01</date>
+      <place>Nyborg</place>
+    </born>
+    <dead>
+      <date>1905-03-06</date>
+      <place>Middelfart</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Dansk biografisk Lexikon beskriver den grundtvigske kirkelige tilknytning, men angiver ingen litterær skole."/>
+  <identifiers>
+    <wikidata>Q12301573</wikidata>
+    <wikipedia-da>Andreas Leth</wikipedia-da>
+    <gravsted-dk>andreasleth</gravsted-dk>
+  </identifiers>
+</person>
