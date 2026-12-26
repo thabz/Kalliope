@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sthyr" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Valdemar</firstname>
+    <lastname>Sthyr</lastname>
+    <fullname>Hans Valdemar Sthyr</fullname>
+  </name>
+  <!-- https://runeberg.org/dbl/16/0425.html og https://www.wikidata.org/wiki/Q6190196 -->
+  <period>
+    <born>
+      <date>1838-10-03</date>
+      <place>Frederikshavn</place>
+    </born>
+    <dead>
+      <date>1905-03-05</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="R. Volfs biografi i Dansk biografisk Lexikon placerer ikke Sthyr litteraturhistorisk."/>
+  <identifiers>
+    <wikidata>Q6190196</wikidata>
+    <wikipedia-da>Hans Valdemar Sthyr</wikipedia-da>
+  </identifiers>
+</person>
