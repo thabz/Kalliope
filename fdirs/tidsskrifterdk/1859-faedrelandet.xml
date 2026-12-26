@@ -67,6 +67,9 @@ Og Du gaae fremad trygt!
     <published>1859-02-11</published>
   </dates>
   <source pages="141" facsimile-pages="146" issue="35" href="https://hdl.handle.net/109.3.1/uuid:98455a4d-356b-4183-8a8f-4572aafec9a2"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -111,6 +114,10 @@ Og aldrig Du døer i Din Rede!
     <published>1859-02-11</published>
   </dates>
   <source pages="141" facsimile-pages="146" issue="35" href="https://hdl.handle.net/109.3.1/uuid:98455a4d-356b-4183-8a8f-4572aafec9a2"/>
+  <places>
+    <place ref="copenhagen" relation="subject" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -193,6 +200,10 @@ Som Fædrene for Kjøbenhavn
     <published>1859-06-18</published>
   </dates>
   <source pages="567" facsimile-pages="572" issue="138" href="https://hdl.handle.net/109.3.1/uuid:0a22a7a5-38b7-4550-b604-56cb16005aa8"/>
+  <places>
+    <place ref="aarhus" relation="setting" primary="true"/>
+    <place ref="jutland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -250,6 +261,10 @@ Ja det er svært!
     <published>1859-06-18</published>
   </dates>
   <source pages="567-568" facsimile-pages="572-573" issue="138" href="https://hdl.handle.net/109.3.1/uuid:0a22a7a5-38b7-4550-b604-56cb16005aa8"/>
+  <places>
+    <place ref="naaege" relation="setting" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -312,6 +327,11 @@ Glad i den skal unge Hjerter slaae!
     <published>1859-06-18</published>
   </dates>
   <source pages="568" facsimile-pages="573" issue="138" href="https://hdl.handle.net/109.3.1/uuid:0a22a7a5-38b7-4550-b604-56cb16005aa8"/>
+  <places>
+    <place ref="himmelbjerget" relation="setting" primary="true"/>
+    <place ref="brocken" relation="mentioned"/>
+    <place ref="himalayas" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -382,6 +402,12 @@ Om Danmarks skjønne Rige!
     <published>1859-07-04</published>
   </dates>
   <source pages="625" facsimile-pages="622" issue="151" href="https://hdl.handle.net/109.3.1/uuid:5c5f9841-4b64-4a7c-bd93-c0149ab15368"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="great-britain" relation="mentioned"/>
+    <place ref="neva" relation="mentioned"/>
+    <place ref="baltic-sea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -453,6 +479,11 @@ Med Ære til sit Maal!
     <published>1859-12-27</published>
   </dates>
   <source pages="1241" facsimile-pages="1238" issue="301" href="https://hdl.handle.net/109.3.1/uuid:d915e5d4-36af-4333-add4-2409b229e33e"/>
+  <places>
+    <place ref="frederiksborg-palace" relation="subject" primary="true"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

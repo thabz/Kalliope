@@ -467,6 +467,12 @@
     <wikidata>Q31</wikidata>
     <type>country</type>
   </place>
+  <place id="bellevue-klampenborg">
+    <name>Bellevue ved Klampenborg</name>
+    <type>locality</type>
+    <alias>Bellevue</alias>
+    <parent ref="klampenborg"/>
+  </place>
   <place id="bellevue-schierensee">
     <name>Bellevue ved Schierensee</name>
     <type>summerhouse</type>
@@ -661,6 +667,11 @@
     <wikidata>Q3432537</wikidata>
     <type>street</type>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="bregenz">
+    <name>Bregenz</name>
+    <type>town</type>
+    <parent ref="austria"/>
   </place>
   <place id="brenner-pass">
     <name>Brennerpasset</name>
@@ -1974,6 +1985,11 @@
     <alias>Golgatha</alias>
     <parent ref="jerusalem"/>
   </place>
+  <place id="gomorrah">
+    <name>Gomorra</name>
+    <type>biblical settlement</type>
+    <alias>Gomorrha</alias>
+  </place>
   <place id="goose-tower">
     <name>Gåsetårnet</name>
     <canonical-name>Goose Tower</canonical-name>
@@ -2885,6 +2901,11 @@
     <type>bay</type>
     <alias>Kjøgebugt</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="kolding">
+    <name>Kolding</name>
+    <type>town</type>
+    <parent ref="jutland"/>
   </place>
   <place id="koldinghus">
     <name>Koldinghus</name>
@@ -3817,6 +3838,11 @@
     <type>town</type>
     <alias>Morat</alias>
     <parent ref="switzerland"/>
+  </place>
+  <place id="naaege">
+    <name>Naaege</name>
+    <type>locality</type>
+    <parent ref="jutland"/>
   </place>
   <place id="nabolos">
     <name>Naboløs</name>
@@ -5070,6 +5096,12 @@
     <type>country</type>
     <parent ref="great-britain"/>
   </place>
+  <place id="sea-of-aland">
+    <name>Ålands Hav</name>
+    <type>sea</type>
+    <alias>Aalands Hav</alias>
+    <parent ref="baltic-sea"/>
+  </place>
   <place id="sea-of-galilee">
     <name>Genesaret Sø</name>
     <type>lake</type>
@@ -5305,6 +5337,10 @@
     <name>Snolderød</name>
     <type>fictional</type>
     <!-- Den fiktive by i Fristrups Snolderød Avis og Vadums Harpe. Se fdirs/fristrup/bio.xml og Vadums Harpe, s. 49–50 og 76–77. -->
+  </place>
+  <place id="sodom">
+    <name>Sodoma</name>
+    <type>biblical settlement</type>
   </place>
   <place id="soebaekhuset">
     <name>Søbækshuset</name>
@@ -5580,6 +5616,12 @@
     <name>Stolp</name>
     <type>city</type>
     <!-- Ude og Hjemme, s. 162-169. https://archive.org/details/ude-og-hjemme-aarg-7 -->
+  </place>
+  <place id="stones-of-mora">
+    <name>Mora Stenar</name>
+    <type>monument</type>
+    <alias>Mora-Sten</alias>
+    <parent ref="sweden"/>
   </place>
   <place id="stormgade">
     <name>Stormgade</name>

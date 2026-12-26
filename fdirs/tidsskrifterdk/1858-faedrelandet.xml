@@ -34,6 +34,9 @@
   <firstline>Lad Fanen brede ud sin Dug</firstline>
   <dates><published>1858-01-14</published></dates>
   <source pages="49" facsimile-pages="54" issue="11" href="https://hdl.handle.net/109.3.1/uuid:bf955d07-9d95-4f53-891b-45e8cca7872e"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -89,6 +92,11 @@ Trods alle Mørkets Magter.
   <firstline>Venner! ak saare tidt vi saae</firstline>
   <dates><published>1858-01-14</published></dates>
   <source pages="49" facsimile-pages="54" issue="11" href="https://hdl.handle.net/109.3.1/uuid:bf955d07-9d95-4f53-891b-45e8cca7872e"/>
+  <places>
+    <place ref="sodom" relation="mentioned"/>
+    <place ref="gomorrah" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -142,6 +150,9 @@ For den evige Ungdom i Sindet!
   <firstline>Vi sang saa høit om Nordens Taarne trende</firstline>
   <dates><published>1858-01-14</published></dates>
   <source pages="49-50" facsimile-pages="54-55" issue="11" href="https://hdl.handle.net/109.3.1/uuid:bf955d07-9d95-4f53-891b-45e8cca7872e"/>
+  <places>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -210,6 +221,13 @@ Der hun boer!
   <firstline>Piber og Cigarer damped</firstline>
   <dates><published>1858-02-13</published></dates>
   <source pages="161-164" facsimile-pages="166-169" issue="37" href="https://hdl.handle.net/109.3.1/uuid:bca368d2-4260-4ee6-877a-3ba0aebf94b1"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="kolding" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="regensen" relation="mentioned"/>
+    <place ref="kronborg-castle" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -580,6 +598,10 @@ Og derpaa — kommer det <w>mørke</w>.
   <firstline>Kongen sagde: syg er jeg</firstline>
   <dates><published>1858-03-16</published></dates>
   <source pages="265" facsimile-pages="270" issue="63" href="https://hdl.handle.net/109.3.1/uuid:fb27c337-a2d1-44ad-a202-d19b09120e95"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -634,6 +656,10 @@ Med Guds Fred jeg frygter ei.
   <firstline>Alle Verdens Riger ældes</firstline>
   <dates><published>1858-03-16</published></dates>
   <source pages="265" facsimile-pages="270" issue="63" href="https://hdl.handle.net/109.3.1/uuid:fb27c337-a2d1-44ad-a202-d19b09120e95"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -841,10 +867,15 @@ rev hendes Moder Vindvet op i Fart:
 <content>
 <text id="anonym1800dk2026122666" author="anonym1800dk">
 <head>
+  <suptitle>Sange ved Festen paa Bellevue den 5te Juni 1858</suptitle>
   <title>For Kongen</title>
   <firstline>Det veed vi om Kong Frederik</firstline>
-  <dates><published>1858-06-07</published></dates>
+  <dates><published>1858-06-07</published><event>1858-06-05</event></dates>
   <source pages="535" facsimile-pages="540" issue="128" href="https://hdl.handle.net/109.3.1/uuid:30990d49-f11e-402e-996e-2f4aaf418cb2"/>
+  <places>
+    <place ref="bellevue-klampenborg" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -894,10 +925,15 @@ At raade vore Runer selv
 
 <text id="plough2026122667" author="plough" variant="plough2018031411">
 <head>
+  <suptitle>Sange ved Festen paa Bellevue den 5te Juni 1858</suptitle>
   <title>For Danmark</title>
   <firstline>Vi har et Hus ved Alfarvei</firstline>
-  <dates><published>1858-06-07</published></dates>
+  <dates><published>1858-06-07</published><event>1858-06-05</event></dates>
   <source pages="535-536" facsimile-pages="540-541" issue="128" href="https://hdl.handle.net/109.3.1/uuid:30990d49-f11e-402e-996e-2f4aaf418cb2"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="bellevue-klampenborg" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -963,10 +999,14 @@ Alt under Vaarens Pude!
 
 <text id="holst2026122668" author="holst">
 <head>
+  <suptitle>Sange ved Festen paa Bellevue den 5te Juni 1858</suptitle>
   <title>Grundlovssang</title>
   <firstline>Hvad nytter det, et Land er smukt</firstline>
-  <dates><published>1858-06-07</published></dates>
+  <dates><published>1858-06-07</published><event>1858-06-05</event></dates>
   <source pages="536" facsimile-pages="541" issue="128" href="https://hdl.handle.net/109.3.1/uuid:30990d49-f11e-402e-996e-2f4aaf418cb2"/>
+  <places>
+    <place ref="bellevue-klampenborg" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1032,10 +1072,16 @@ Vor Frihed vil vi ikke miste!
 
 <text id="anonym1800dk2026122669" author="anonym1800dk">
 <head>
+  <suptitle>Sange ved Festen paa Bellevue den 5te Juni 1858</suptitle>
   <title>Ved Sundet</title>
   <firstline>Som Barn jeg nede ved Stranden laae</firstline>
-  <dates><published>1858-06-07</published></dates>
+  <dates><published>1858-06-07</published><event>1858-06-05</event></dates>
   <source pages="536-537" facsimile-pages="541-542" issue="128" href="https://hdl.handle.net/109.3.1/uuid:30990d49-f11e-402e-996e-2f4aaf418cb2"/>
+  <places>
+    <place ref="oresund" relation="subject" primary="true"/>
+    <place ref="bellevue-klampenborg" relation="setting"/>
+    <place ref="sweden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1125,10 +1171,18 @@ Lad denne Hilsen da gaae vid’re.
 
 <text id="anonym1800dk2026122670" author="anonym1800dk">
 <head>
+  <suptitle>Sange ved Festen paa Bellevue den 5te Juni 1858</suptitle>
   <title>Paa Bellevue</title>
   <firstline>Det er vel sandt nok, at Sky paa Sky</firstline>
-  <dates><published>1858-06-07</published></dates>
+  <dates><published>1858-06-07</published><event>1858-06-05</event></dates>
   <source pages="537-538" facsimile-pages="542-543" issue="128" href="https://hdl.handle.net/109.3.1/uuid:30990d49-f11e-402e-996e-2f4aaf418cb2"/>
+  <places>
+    <place ref="bellevue-klampenborg" relation="subject" primary="true"/>
+    <place ref="klampenborg" relation="mentioned"/>
+    <place ref="ven" relation="mentioned"/>
+    <place ref="frankfurt-am-main" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
