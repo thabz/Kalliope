@@ -1,20 +1,540 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1845-faedrelandet-2078" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1834-1882-faedrelandet">
+<kalliopework id="1845-faedrelandet" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1834-1882-faedrelandet">
 <workhead>
-  <title>Fædrelandet, nr. 2078</title>
-  <toctitle>27. december – nr. 2078</toctitle>
-  <breadcrumbtitle>Nr. 2078, 27. december 1845</breadcrumbtitle>
+  <title>Fædrelandet 1845</title>
+  <breadcrumbtitle>1845</breadcrumbtitle>
   <year>1845</year>
-  <dates>
-    <published>1845-12-27</published>
-  </dates>
-  <source href="https://tekster.kb.dk/text/sks-aev-txt-root">
+  <pagebreaks/>
+  <source facsimile="1845-faedrelandet" facsimile-pages-num="1185">
+    <title>Fædrelandet</title>
+    <volume>6te Aargang</volume>
+    <place>Kjøbenhavn</place>
+    <year>1845</year>
+  </source>
+  <source id="sks" href="https://tekster.kb.dk/text/sks-aev-txt-root">
     <title>Fædrelandet</title>
     <place>Kjøbenhavn</place>
     <year>1845</year>
   </source>
+  <!-- Korrekturen gælder de seks digte. -->
+  <proofreadings>
+    <proofreading model="gpt-6" datetime="2026-12-26T10:40:11+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
+
+<section>
+<head>
+  <title>Nr. 1842, 18. marts 1845.</title>
+  <dates>
+    <published>1845-03-18</published>
+  </dates>
+</head>
+<content>
+<!-- Trykket nummererer spalter. Sideskift følger de fysiske avisbilleder. -->
+<text id="hammerich20261226601" ignore-tests="pagebreak-count" author="hammerich">
+<head>
+  <title>† Henrik Steffens</title>
+  <indextitle>Henrik Steffens</indextitle>
+  <firstline>Saa sank igjen en Heros af de tre</firstline>
+  <dates>
+    <published>1845-03-18</published>
+  </dates>
+  <source pages="14761-14762" facsimile-pages="268" issue="1842" href="https://hdl.handle.net/109.3.1/uuid:7d491111-609b-4dda-8648-bc49995ade00"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa sank igjen en Heros af de tre
+Udødelige, Norden ei skal glemme,
+Mens Jason aander i sit Marmors Sne,
+Og der er Malmkraft i Jarl Hakons Stemme;
+En ildfuld Aand, de dybe Tankers Tolk,
+Et Rodskud af de gamle Heltes Stamme,
+Der vidned høit for alle Verdens Folk,
+At Nordens Frugtbarhed end er den samme.
+
+Rigt var Dit Liv, da som en Dreng Du stod,
+Da Roeskildsdomens Buer Dig omhvalte
+Og om Bisp Axels Færd og Heltemod
+Vidunderlige Sandsagn Dig fortalte,
+Og da Du sanked Sten ved Issefjord,
+Og hver en Sten, som Bølgens Rulling slynged,
+Din Længsel vakte mod det høie Nord,
+Mod Klippelandet, hvor Din Vugge gynged.
+
+Rigt var Dit Liv, naar i Dit vilde Fjeld
+Du gik, af dets Mysterier henrevet,
+Og gransked i den lyse Sommerkveld
+Urverdens Skjæbner, her i Stenskrift skrevet,
+Og naar i Skovnaturens Ensomhed
+Du grebes af al Tilværs dunkle Smerte,
+Og naar i Nordhavs Dyb Du stirred ned
+Og henrykt trykte Blomsten til Dit Hjerte.
+
+Og naar Din stolte Tanke paa sin Flugt
+Til Palmers og Orangers Hjem Dig trylte,
+Naar den, igjennem Fortids Haller vug’t,
+Din Aand med Andagt og Beundring fyldte,
+Og naar den i sit eget Dyb nedsteg,
+Bortvendt fra Tummelen paa Livets Scene,
+Og stred, til Verden for dens Blik bortveg,
+Til den i Alt kun fandt den Evig-Ene.
+
+Rigt var Dit Liv, da Du begeistret saae
+Den nye Tænknings Morgenrød oprinde,
+Da Tankens Knopper, der i Aanden laae,
+Slog ud som Blomsterne for Foraarsvinde;
+I Aandens Skuen fandt Din Tanke Ro,
+Din Livsopgaves Spørgsmaal var besvaret,
+Din Viden var forsonet med Din Tro,
+Alt Livet i et himmelsk Lys forklaret.
+
+Stor var Din Daad, da paa Din Fædrekyst,
+Hvor Folket endnu Døgnets Guder tjente,
+Du stod, en mægtig Aand med Tordenrøst,
+Og <w>da</w> Dit Ord foer ud som Lyn og tændte,
+Og vakte Aander og opildned dem
+Til Daad i Konst, i Videnskab og Kirke,
+Til Daad, der mindes i Din Ungdoms Hjem,
+Saalænge Hjerter slaae og Aander virke.
+
+From var Din Aand; ei blot dengang Du stod
+Ved Smertensleiet hos Din blege Moder,
+Ei blot da Du Din Stemme lyde lod
+Til mandigt Værn om Kirkens dyre Goder;
+From var Din Aand i al Din Id og Færd,
+I Korsets Ord Du fandt Din Visdomslære,
+Og al Din „Skuen som i Speilet“ her,
+Det var en Skuen til den Eviges Ære.
+
+Hernede drømte Du engang en Drøm
+Om Urgestalten, hvor den, gjennembævet
+Af Domsbasunens evige Toners Strøm,
+En hellig Klangfigur, forløst, sig hæved.
+Sov sødt, sov saligt, til den Time slaaer,
+Indtil Dit Støv i Troens Kraft forklaret,
+Vakt af Din Engel, fra Din Grav udgaaer,
+Seer Evighedens Fylde aabenbaret.
+
+<right>Fr. Hammerich.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 1852, 2. april 1845.</title>
+  <dates>
+    <published>1845-04-02</published>
+  </dates>
+</head>
+<content>
+<text id="anonym1800dk20261226602" author="anonym1800dk">
+<head>
+  <title>† Michael Bille</title>
+  <subtitle>(d. 2 April 1845).</subtitle>
+  <indextitle>Michael Bille</indextitle>
+  <firstline>Hvi sukke Kongedybets mørke Vover</firstline>
+  <dates>
+    <published>1845-04-02</published>
+  </dates>
+  <source pages="14841" facsimile-pages="308" issue="1852" href="https://hdl.handle.net/109.3.1/uuid:7ea9d5ec-2354-4f61-a0d9-577c8580e6ca"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvi sukke Kongedybets mørke Vover
+Saa hult og tungt paa Danmarks Høitidsdag,
+Da Mindets Torden ruller stolt derover,
+Og Echo svarer fra de sunkne Brag?
+Hvi sænker tyst og sørgende sig Flaget,
+Som, himmelfaldet, stræbte did igjen,
+Hvis røde Tunge sang igjennem Slaget
+Et mægtigt Drapa om de danske Mænd?
+Hvi aabnes Juels og Wessels stille Hjem?
+Hvem vover nu at fordre Plads hos dem?
+
+En Olding er det, som beskeden vanked
+Sin stille Vei igjennem Livets Larm;
+Men ungdomskjækt engang Hans Hjerte banked,
+Og Manddomsstyrke svulmed i Hans Arm;
+Som ægte Skud af Nordens Kæmpestamme
+Har Han sin Prøve holdt paa „Prøvesten“,
+Og vundet Vidnesbyrd af Fjender gramme,
+At Hans og Danmarks Hædersdag var een;
+Nu slumrer han i Heltebrødres Favn,
+Men evig lever fort med den Hans Navn!
+
+O Danmark, fæld en Taare paa Hans Kiste!
+De gamle Vidner om Din Storhed flye;
+Med Ham til Hvile gange snart de sidste,
+Da er Du fattig — Du har ingen nye.
+— Men løft fra Graven freidig op Dit Hoved:
+Der boer en Spaadomskraft i Mindets Røst,
+En Fremtid holde vil, hvad Fortid loved,
+Bedrifters Udsæd føder daadrig Høst;
+Og stige skal af Kongedybets Ry
+Engang igjen Din Hæders Morgengry!
+
+<right>P. R.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 1923, 27. juni 1845.</title>
+  <dates>
+    <published>1845-06-27</published>
+  </dates>
+</head>
+<content>
+<text id="oehlenschlaeger20261226603" author="oehlenschlaeger">
+<head>
+  <title>Prolog</title>
+  <subtitle>(Fremsagt af Fru <w>Heiberg</w> paa det kgl. Theater den 26de Juni 1845.)</subtitle>
+  <firstline>Velkommen! Velkommen, du Ynglingeflok</firstline>
+  <dates>
+    <performed>1845-06-26</performed>
+    <published>1845-06-27</published>
+  </dates>
+  <source pages="15409" facsimile-pages="574" issue="1923" href="https://hdl.handle.net/109.3.1/uuid:04649e68-76fc-4c5c-ba7d-0880858145ab"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<w>Ydun træder frem.</w> Hendes Hjelm er blomsterkrandset; i den høire Haand har hun et let Spyd, i den venstre Guldkarret med Udødelighedens Æbler. <w>Barmen</w> omspændes af et Staalpandser; en Harpe hænger ved hendes <w>Side.</w> Det brogede Skjørt folder sig fra Midien ned til hendes Fødder.
+</prose>
+<poetry>
+Velkommen! Velkommen, du Ynglingeflok
+Du kjender mig nok;
+Thi skulde Du Ydun fra Valhal ei kjende?
+Livsæblerne tidlig Dig raktes af hende,
+Ved Kilden fra Bjerget, hvor Kundskab udflød,
+Hvor Mimer først Lærlingen velkommen bød.
+
+Velkommen, velkommen i Danmarks Land,
+Paa sjølundske Strand!
+Et Gudehus bygte man Ydun til Ære;
+Men længe hun savned dog Frænderne kjære,
+Og Dansken dem savned, de herlige Brødre,
+Kun een Faders Børn af forskjellige Mødre.
+
+Velkommen Du Fjeldets, Du Dalenes Søn!
+O Dagen er skjøn!
+Ei flokkevis saaledes mødtes de Gamle.
+Her Venskab og Videnskab, Konst Eder samle;
+Før kaldte kun sammen forbittrede Thor
+Det kæmpende Nord;
+Nu vinker Jer Ydun og Freia til Lunden,
+Og Thor er forsonet, skjønt ikke forsvunden.
+
+Naturen sig glæder og smykker som Brud
+I fagreste Skrud.
+Og Konsten sig glæder! Hvad kunde jeg byde
+Til Munterheds Fest; hvad kan muntrere fryde
+End Blomsten af Holberg? Den Digter, som først
+I Dannelsestiden har lædsket Jer Tørst!
+
+Du kjender ham, Sverig! som Barn alt du neppe
+Var ukjendt med Corfitz og Troels og Jeppe;
+Mens Danmark i Tusmørket følte sit Savn,
+I Sverig alt straalede, Holberg! Dit Navn.
+
+Og Norge! Du kjender ham, Norge Du smiler,
+Mens Ynglingeskaren til Danmark iler;
+Ja Norge Du kjender ham, stor er Din Løn,
+Vær stolt af Din Søn.
+
+Han hilser Jer venligt. Og Jeg fra Valhalle,
+Forenede Broderfolk! hilser Jer Alle.
+Jer <w>Sproget</w> og <w>Blodet</w> tilsammen har bragt —
+Alfader velsigne den hellige Pagt!
+
+<right><w>Oehlenschläger.</w></right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 2036, 6. november 1845.</title>
+  <dates>
+    <published>1845-11-06</published>
+  </dates>
+</head>
+<content>
+<text id="hauch20261226604" author="hauch" variant="hauch2019011821">
+<head>
+  <title>† Johannes Reinhardt</title>
+  <indextitle>Johannes Reinhardt</indextitle>
+  <firstline>Saa vandrer ogsaa Du i Dødens Skygger</firstline>
+  <dates>
+    <published>1845-11-06</published>
+  </dates>
+  <source pages="16317" facsimile-pages="998" issue="2036" href="https://hdl.handle.net/109.3.1/uuid:f6edda6f-2386-4527-a318-180eb81a56ae"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa vandrer ogsaa Du i Dødens Skygger,
+Du ædle Forsker, der med trofast Aand
+Har virket stille som Naturens Haand,
+Naar, svøbt i Natten, den sit Tempel bygger.
+
+I dette Tempel søgte Du Din Lykke,
+Naturens Tanker blev Din Laurbærkrands,
+Den viste Du med dyb og sjelden Sands,
+Men aldrig brugte Du den selv som Smykke.
+
+Den Lov, der binder hvad i Lyset leved
+Til det, der er i Dybets Skygger gjemt,
+Du skued grant, men havde blot forglemt,
+At hvad Du saae, Du ogsaa burde skrevet.
+
+Derfor har de, der ikkun Skrifter veied,
+Og der forvexled Tanken med dens Skin,
+Og Mængden, der for Aanden tidt er blind,
+Kun sjelden anet, hvad i Dig vi eied.
+
+Hvad vil da Rygtets stolte Taler sige,
+Naar den, hvis Aand sig hæved høist fra Jord,
+Naar den, der dybest fatted Livets Ord,
+Tidt for et ring’re Navn maa Pladsen vige!
+
+Men Lillien blomstrer selv paa skjulte Steder,
+Om Mængden seer den, det den agter ei,
+Den vender dog sit Blik mod Lysets Vei,
+Og Himlens Engle ved dens Duft sig glæder.
+
+<right>C. Hauch.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 2037, 7. november 1845.</title>
+  <dates>
+    <published>1845-11-07</published>
+  </dates>
+</head>
+<content>
+<text id="sturzenbecker20261226605" author="sturzenbecker" lang="sv">
+<head>
+  <title>En toast för „Föreningen“</title>
+  <subtitle>(I ett litet skandinaviskt lag uti Köpenhamn, den 4de Nov. 1845.)</subtitle>
+  <firstline>Er mitt ord, I norske bröder!</firstline>
+  <dates>
+    <performed>1845-11-04</performed>
+    <published>1845-11-07</published>
+  </dates>
+  <source pages="16325" facsimile-pages="1002" issue="2037" href="https://hdl.handle.net/109.3.1/uuid:4a4322a4-cd5e-41db-ba55-c9c31323ecf8"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Er mitt ord, I norske bröder!
+er mitt hjertas enkla skärf!
+Skål för Norges gamla ära
+och dess unga mandomsvärf!
+
+Skål för dagen, som oss fäste,
+som oss lade hand i hand,
+bjöd oss stå likt tvenne ekar,
+dem en epheu sammanband!
+
+Men en trefald skål i botten
+för det nyare förbund,
+som ej blott två kronor länkar,
+men som går till rot och grund!
+
+Sanningens förbund, som aldrig
+uti tiderna förgicks,
+tvenne unga slägtens handling,
+starkare än Metternichs!
+
+Ett förbund för ljus och frihet,
+ej för tomma kunganamn!
+en traktat af fem och fyrti
+från det ädle Köpenhamn!
+
+Lefve evigt <w>det</w> förbundet,
+detta Skandiens: „jag vill!“
+Skål, vår broder Holger Danske!
+du förstår oss, klinga till!
+
+<right>Orvar Odd.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 2057, 1. december 1845.</title>
+  <dates>
+    <published>1845-12-01</published>
+  </dates>
+</head>
+<content>
+<!-- Fold i sp. 16485-16486. Skjulte ord i strofe 4 og 10 suppleret efter Samlede Digte (1876), s. 107-111, plough2005043001. -->
+<!-- Trykket nummererer spalter. Sideskift følger de fysiske avisbilleder. -->
+<text id="plough20261226606" ignore-tests="pagebreak-count" author="plough" variant="plough2005043001">
+<head>
+  <title>Fostbrødrelaget</title>
+  <subtitle>Prolog, fremsagt af Hr. Instructeur <w>Nielsen</w> ved Aftenunderholdningen paa Hoftheatret i Løverdags Aftes.</subtitle>
+  <firstline>Da Kæmpelivets trodsige Gestalter</firstline>
+  <dates>
+    <performed>1845-11-29</performed>
+    <published>1845-12-01</published>
+  </dates>
+  <source pages="16485-16487" facsimile-pages="1082-1083" issue="2057" href="https://hdl.handle.net/109.3.1/uuid:99e6c874-36f6-4284-872a-1f12ebbe87d8"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Kæmpelivets trodsige Gestalter
+Igjennem Norden skred med tunge Trin,
+Da Blod var Dug paa høie Guders Alter,
+Var Daabens Vand og Nadverbordets Vin,
+Da Bjarkemaalet var de Frommes Psalter,
+Og Rotas Spyd i Himlen lukked ind;
+Da Kamp var Pligt, da Dyd var Leg med Livet,
+Da Magt og Roes den vilde Kraft var givet, —
+
+Da var der dog en Skik, som vidner silde,
+At under Brynjens haarde Plade sprang
+En ædel Følelses frugtbare Kilde;
+Som lokked frem et Bed af Blomster milde
+Paa mangen Kæmpes blodbestænkte Gang,
+Og toner til os med melodisk Klang
+Igjennem Tidens Mulm og Vaabenbraget:
+Og denne Skik det var — <w>Fostbrødrelaget</w>.
+
+Naar tvende Kæmper havde hvilet spæde
+Engang ved samme moderlige Barm,
+Og havde skiftet fælles Barndomsglæde
+Og Fad og Bænk og Arnekrogen varm —
+Naar de som Mænd i Livet skulde træde,
+Saa ridsede de op hinandens Arm,
+Og, som de røde Straaler blandtes sammen,
+De svor at dele Kaar i Sorg og Gammen.
+
+Og denne Ed blev endnu aldrig svegen,
+Saalidt i Ungdoms Vaar og Manddoms Høst,
+Som naar i Vinter Livets Kraft var vegen,
+Saalidt i Hjemmet som paa fremmed Kyst,
+Saalidt i fredlyst Ring som Hildurslegen;
+Ja selv af Døden blev den sjeldent løst:
+De Dødes Troskab var det smukt at hædre,
+Og Sønner den forplanted efter Fædre.
+
+Den blev ei glemt, om deres Veie skiltes,
+Naar stolt den Ene sad i Kongehal,
+Mens fjernt den Anden mellem Folket stiltes;
+Naar sødt i Elskovs Favn den Ene hildtes,
+Imens den Anden fulgte Lurens Gjald;
+Naar høit mod Nord den Ene slog sit Tjald,
+Imens den Anden over Hav og Sunde
+Paa Vikingsnekken fløi mod Sydens Lunde.
+
+Og var den Ene truet af en Fare,
+Og naaede Rygtet til hans Broder hen,
+Da turde han ei Mod, ei Møie spare,
+Før frelst og fri hans Broder var igjen;
+Men blev den Ene dog af Fjende slagen,
+Tilhørte Hævnen kun den anden Ven,
+Og naar med Staal og Lue den var tagen,
+Var broderløst ham Livet Intet værd,
+— Da styrted han sig i sit eget Sværd.
+
+Den Tid forgik, — en anden er oprundet,
+Da Livet styres af en anden Magt,
+Da Aandens Sol udfoldet har sin Pragt,
+Og Styrken er ei meer til Armen bundet:
+Men med den gamle Tid er ei forsvundet,
+Hvad skjøn og herlig Daad den har fuldbragt.
+Nei! — Hvad den handled stort og ædelt tænkte,
+Det Arven er, som Fædrene os skænkte.
+
+Og see, — <w>Fostbrødrelaget</w> er ei slukket
+Af tunge Seclers skjæbnesvangre Storm:
+Fornegtet, glemt, forbrudt og sønderhugget,
+Mens Livet gjæred uden Maal og Norm,
+Dets skjønne Tanke atter er opdukket
+Af Tidens Strømning i en bedre Form:
+Det knytter nu ei Faa, men Millioner,
+Det binder Enkeltmænd ei, men — Nationer.
+
+<w>Os Tre</w> har jo den samme Moder ammet,
+Det ættestore, minderige Nord,
+Hvis høie Isse er af Sneen flammet,
+Hvis Midie svulmer af en Blomsterflor;
+Vor Barndom trykked jo de samme Spor,
+Og samme Livets Kald vi har anammet;
+Vort Blod er blandet alt fra Fødslens Stund,
+Dets Kjendemærke klinger fra vor Mund.
+
+Og paa vor Pagt den nye Aand har trykket
+Sit stærke Indsegl og sin lyse Glands;
+Har En af os for den et Tempel bygget,
+Det er de Andres da saagodtsom hans;
+Har En af os sig vundet Konstens Krands,
+Da er af den de Andres Tinding smykket;
+Og af vor Saga har vi hver sin Deel,
+Men kun som Fælleseie er den heel.
+
+Og kommer til den Ene Nød og Smerte,
+Som nager Sjælen med sin skarpe Tand,
+Da røres ikke blot de Andres Hjerte,
+Men virksom iler Hjælpen over Land:
+<pb n="16487" facs="1082.jpg"/>Og naar da Byrden af en Broder lettes,
+Naar Savn og Hunger af hans Rigdom mættes,
+Da skyder Pagtens Palme Spirer nye,
+Og breder over ufødt Slægt sit Ly.
+
+Men — om det staaer i mørke Norners Villie,
+At Nordens Stjerne dale skal engang,
+Og fremmed Fylking trampe ned dets Tillie, —
+Da skal vi flokkes paa den samme Vang,
+Og da — det veed vi vist — <w>Fostbrødrelaget</w>
+Sin sidste Prøve skal bestaae i Slaget,
+Og det skal vorde meldt i Skrift og Sang:
+At vi var troe i Lykken, som i Nøden,
+At vi var <w>tre</w> i Livet, <w>een</w> i Døden!
+
+<right>P. R.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section>
+<head>
+  <title>Nr. 2078, 27. december 1845.</title>
+  <dates>
+    <published>1845-12-27</published>
+  </dates>
+</head>
+<content>
 <!-- Førstetryk: https://tekster.kb.dk/text/sks-aev-txr-root -->
 <text id="kierkegaard2026121805" author="kierkegaard" first-print="true">
 <head>
@@ -25,7 +545,7 @@
   <notes>
     <note editorial="true"><i>Fædrelandets</i> register for 1845 anfører »En omreisende Æsthetikers Virksomhed« under »Æsthetik« med nummeret 2078. <a href="https://hdl.handle.net/109.3.1/uuid:3d8d2dcc-7ca7-4f17-b380-196779ec4af7">↬</a></note>
   </notes>
-  <source issue="2078" href="https://tekster.kb.dk/text/sks-aev-txt-root"/>
+  <source in="sks" issue="2078" href="https://tekster.kb.dk/text/sks-aev-txt-root"/>
   <keywords>moellerpl,hauch,goldschmidt</keywords>
 </head>
 <body>
@@ -44,6 +564,9 @@ Skjønt de egenlige Nytaarsgratulanter mere og mere udvide Tiden for deres Virks
 </prose>
 </body>
 </text>
+
+</content>
+</section>
 
 </workbody>
 </kalliopework>
