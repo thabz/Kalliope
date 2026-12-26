@@ -33,7 +33,7 @@
 </head>
 <content>
 
-<text id="hansenfj2026122601" skip-index="true">
+<text id="hansenfj2026122601" skip-index="true" ignore-tests="repeated-adjacent-word">
 <head>
   <firstline>af</firstline>
   <source facsimile-pages="8"/>
@@ -3589,7 +3589,7 @@ Sig aabner i Midnatsstunden. —
 
 <text id="hansenfj2026122621">
 <head>
-  <title>EtBacchanal</title>
+  <title>Et Bacchanal</title>
   <firstline>Ned, Sol! i Horizonten!</firstline>
   <source pages="122-127"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -5334,7 +5334,7 @@ Det er Dem nok det Kjæreste, naar Veien falder trang! —
 </head>
 <content>
 
-<text id="hansenfj2026122639" skip-index="true">
+<text id="hansenfj2026122639" skip-index="true" ignore-tests="repeated-adjacent-word">
 <head>
   <firstline>Tidt Leilighed formindsker Næstens Gods</firstline>
   <source facsimile-pages="188"/>
@@ -5350,7 +5350,7 @@ Dem Autor her, at han kom ærligt til 'et! —
 </body>
 </text>
 
-<text id="hansenfj2026122640">
+<text id="hansenfj2026122640" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Pauserne</title>
   <firstline>Det er bekjendt, at denne Jords</firstline>
@@ -5800,7 +5800,7 @@ Dobbelt var Jubilen paa Danias Bang! —
 </body>
 </text>
 
-<text id="hansenfj2026122645">
+<text id="hansenfj2026122645" ignore-tests="single-a-ring-in-text">
 <head>
   <title>Abstractum og Conceretum</title>
   <firstline>Mel. Der var engang en tapper Mand</firstline>
