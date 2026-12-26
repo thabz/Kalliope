@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="preetzmannl" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ludvig</firstname>
+    <lastname>Preetzmann</lastname>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="De to signaturer i Fædrelandet 1869 giver ikke grundlag for en sikker litterær periodetilknytning."/>
+  <!-- Signaturer i Fædrelandet 1869, nr. 182 og 205, facsimileside 730 og 823. -->
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="dbl1">Bind XIII, Pelli–Reravius, har intet opslag om Preetzmann i Projekt Runebergs register.</checked-source>
+    <checked-source id="salmonsen2">Bind XIX har under Preetzmann kun et opslag om malerinden Caspara Preetzmann, https://runeberg.org/salmonsen/2/19/0539.html.</checked-source>
+    <checked-source id="salmonsen-supplement">Registeret i bind XXVI har Preetz, men ingen Ludvig Preetzmann.</checked-source>
+    <checked-source id="erslew">Runebergs registre til andet bind og supplementets andet bind har intet fund på Preetzmann.</checked-source>
+    <note>Kun signaturen Ludvig Preetzmann er sikkert dokumenteret. De tidligere opslag under efternavnet i DBL 2 og Den nye Salmonsen, dokumenteret 2026-11-03 ved Christian Preetzmann, giver ingen sikker identifikation af Ludvig. De to bidrag fra 1869 ligger uden for Ehrencron-Müllers periode.</note>
+  </biography-status>
+</person>
