@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="thue" country="no" lang="no" type="poet">
+  <!-- https://snl.no/Henning_Junghans_Thue -->
+  <name>
+    <firstname>Henning Junghans</firstname>
+    <lastname>Thue</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1815-11-09</date>
+      <place>Grimstad</place>
+    </born>
+    <dead>
+      <date>1851-01-15</date>
+      <place>Stuttgart</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Store norske leksikon beskriver Thues viser og filologiske arbejde uden sikker periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="dbl1">Registeret i bind 17 har Friderich Wilhelm Thue.</checked-source>
+    <checked-source id="dbl2">Bind 24. Intet opslag mellem Thuborg og Thulstrup. https://www.rosekamp.dk/DBL_All/DBL_24_text.pdf</checked-source>
+    <checked-source id="salmonsen2">Bind 23 har Axel og Kristian Thue.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag på Thue i registeret til bind 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag mellem Thuborg og thugs. https://runeberg.org/salmonsen/4/1696.html</checked-source>
+    <note>Ingen biografi om den norske filolog og digter i de undersøgte registre. Store norske leksikon falder uden for de tilladte biografikilder.</note>
+  </biography-status>
+</person>

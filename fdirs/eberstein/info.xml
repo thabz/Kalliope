@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="eberstein" country="se" lang="sv" type="poet">
+  <!-- Navn, livsdata og digtsamlinger: https://runeberg.org/smok/2/0336.html
+       Signaturen Carl Ch. Eberstein: https://sls.finna.fi/Collection/sls.SLSA%2B1104/Details?page=3 -->
+  <name>
+    <firstname>Carl Christian</firstname>
+    <lastname>Eberstein</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1794-03-23</date>
+      <place>Lund</place>
+    </born>
+    <dead>
+      <date>1858-03-16</date>
+      <place>Västra Karup</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Svenska män och kvinnor omtaler Ebersteins satire og humor, men angiver ingen sikker periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="dbl1">Registeret i bind 4 har Ernst Albrecht og Ludvig Albertsen Eberstein.</checked-source>
+    <checked-source id="dbl2">Bind 6. Opslaget om Ernst Albrecht von Eberstein omhandler officeren. https://www.rosekamp.dk/DBL_All/DBL_6_text.pdf</checked-source>
+    <checked-source id="salmonsen2">Registeret i bind 6 har samme to navnebrødre.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag på Eberstein i registeret til bind 26.</checked-source>
+    <checked-source id="salmonsen4">Opslaget om grevskabet omtaler Albrecht og Ludvig. https://runeberg.org/salmonsen/4/0410.html</checked-source>
+    <note>Ingen biografi fundet ved navnesøgning på den svenske præst og digter i de danske opslagsværker. Det verificerede opslag i Svenska män och kvinnor falder uden for de tilladte biografikilder.</note>
+  </biography-status>
+</person>
