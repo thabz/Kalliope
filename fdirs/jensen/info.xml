@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jensen" country="no" lang="no" type="poet">
+  <name>
+    <firstname>P.A.</firstname>
+    <lastname>Jensen</lastname>
+    <fullname>Peter Andreas Jensen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1812-12-22</date>
+      <place>Bergen, Norge</place>
+    </born>
+    <dead>
+      <date>1867-06-15</date>
+      <place>Christiania (nu Oslo)</place>
+    </dead>
+  </period>
+  <literary-periods>no-nationalromantik</literary-periods>
+  <identifiers>
+    <wikidata>Q5882256</wikidata>
+  </identifiers>
+</person>
