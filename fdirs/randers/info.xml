@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="randers" country="no" lang="no" type="poet">
+  <!-- https://snl.no/Kristofer_Randers -->
+  <name>
+    <firstname>Kristofer</firstname>
+    <lastname>Randers</lastname>
+    <fullname>Ole Kristofer Randers</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1851-04-01</date>
+      <place>Aremark</place>
+    </born>
+    <dead>
+      <date>1917-03-15</date>
+      <place>Kristiania</place>
+    </dead>
+  </period>
+  <literary-periods>no-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q1789414</wikidata>
+    <viaf>299229156</viaf>
+    <gnd>1033143723</gnd>
+  </identifiers>
+</person>
