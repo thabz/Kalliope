@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="skavlan" country="no" lang="no" type="poet">
+  <name>
+    <firstname>Sigvald</firstname>
+    <lastname>Skavlan</lastname>
+  </name>
+  <!-- https://nbl.snl.no/Sigvald_Skavlan -->
+  <period>
+    <born>
+      <date>1839-12-27</date>
+      <place>Stranda</place>
+    </born>
+    <dead>
+      <date>1912-11-04</date>
+      <place>Kristiania</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Norsk biografisk leksikon dokumenterer Skavlans salmedigtning uden entydig periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q6179613</wikidata>
+    <viaf>9454021</viaf>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="salmonsen2">Bind 21 har opslag om Olaf Skavlan.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har opslag om Einar Kielland Skavlan.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen, sp. 4102–4104, omtaler Olaf Skavlan.</checked-source>
+    <note>Ingen af disse opslag gælder den norske præst og salmedigter Sigvald Skavlan. DBL er ikke relevant for hans norske virke.</note>
+  </biography-status>
+</person>

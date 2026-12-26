@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="malmstrom" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Bernhard Elis</firstname>
+    <lastname>Malmström</lastname>
+  </name>
+  <!-- https://sv.wikipedia.org/wiki/Bernhard_Elis_Malmstr%C3%B6m -->
+  <period>
+    <born>
+      <date>1816-03-14</date>
+      <place>Tysslinge</place>
+    </born>
+    <dead>
+      <date>1865-06-21</date>
+      <place>Uppsala</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Salmonsen fremhæver ligheden med Tegnér, men henfører ikke Malmström til en bestemt skole."/>
+  <identifiers>
+    <wikidata>Q5974210</wikidata>
+    <viaf>39750337</viaf>
+    <gnd>140909249</gnd>
+  </identifiers>
+</person>
