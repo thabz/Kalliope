@@ -2863,7 +2863,8 @@ Ej savne Fred og Harmoni!
   <dates><published>1880-02-15</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122761" author="anonym1800dk" lang="da">
+<!-- Nr. 398, s. 10, sp. 1 har »Husker De de gamle Dage paa Lolland?«. -->
+<text id="anonym1800dk2026122761" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Bjergene</title>
   <subtitle>Fortælling af <b>B—e.</b></subtitle>
@@ -4426,7 +4427,8 @@ Der brister Stormens Magt og Bølgens Vælde!
   <dates><published>1880-06-06</published></dates>
 </head>
 <content>
-<text id="collettjc2026122701" author="collettjc" lang="da">
+<!-- Nr. 414, s. 10, sp. 1 har svensk »så« i studentens replik. -->
+<text id="collettjc2026122701" author="collettjc" lang="da" ignore-tests="single-a-ring-in-text">
 <head>
   <title>Hvad var det?</title>
   <subtitle>Af <b>Forfatterinden til „Mod Strømmen“.</b></subtitle>
