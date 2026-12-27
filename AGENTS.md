@@ -133,6 +133,12 @@ personer kan dele samme søgeform.
   Henvisninger fra digte, prosa og citatblokke skal ligge i `<note>` eller
   `<footnote>`; links i keywordtekster og biografier er fortsat tilladt.
   Attributlinks som `source/@href` er metadata og berøres ikke af reglen.
+- Henvis altid til digte med interne Kalliope-links. Mangler digtet, skal
+  du opspore og indsætte hele teksten med en verificeret trykt kilde, før
+  du linker til den. Ved citater og uddrag skal linket markere de relevante
+  verslinjer, fx `<xref poem="grundtvig2002042701,9-16"/>`.
+  Brug aldrig et eksternt link til digtet, heller ikke som midlertidig løsning.
+  Link til en digitalisering af den trykte kilde hører til i `source/@href`.
 
 ## Git og GitHub
 
