@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="fischerjg" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Johann Georg</firstname>
+    <lastname>Fischer</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q95751 -->
+  <period>
+    <born>
+      <date>1816-10-25</date>
+      <place>Groß-Süßen</place>
+    </born>
+    <dead>
+      <date>1897-05-04</date>
+      <place>Stuttgart</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-27">
+    <checked-source id="dbl1">Bind V, registret under Fischer.</checked-source>
+    <checked-source id="dbl2">Bind VII, artiklerne om Fischer.</checked-source>
+    <checked-source id="salmonsen2">Bind VIII, register og s. 0144 i den digitale udgave.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, registret under Fischer.</checked-source>
+    <checked-source id="salmonsen4">Sp. 1285–1290, artiklerne om Fischer.</checked-source>
+    <note>Ingen af opslagene omhandler den tyske digter Johann Georg Fischer (1816–1897).</note>
+  </biography-status>
+  <identifiers>
+    <wikidata>Q95751</wikidata>
+    <wikipedia-en>Johann Georg Fischer</wikipedia-en>
+    <wikipedia-de>Johann Georg Fischer (Dichter)</wikipedia-de>
+    <viaf>18016499</viaf>
+    <gnd>118691287</gnd>
+  </identifiers>
+</person>

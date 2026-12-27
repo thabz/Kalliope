@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="roquette" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Otto</firstname>
+    <lastname>Roquette</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q92500 -->
+  <period>
+    <born>
+      <date>1824-04-19</date>
+      <place>Krotoschin</place>
+    </born>
+    <dead>
+      <date>1896-03-18</date>
+      <place>Darmstadt</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q92500</wikidata>
+    <wikipedia-en>Otto Roquette</wikipedia-en>
+    <wikipedia-de>Otto Roquette</wikipedia-de>
+    <viaf>29522912</viaf>
+    <gnd>119034883</gnd>
+    <danskforfatterleksikon-dk>u18380</danskforfatterleksikon-dk>
+    <gutenberg-org>57601</gutenberg-org>
+  </identifiers>
+</person>
