@@ -100,6 +100,21 @@ describe('source digital URL helpers', () => {
     });
   });
 
+  it('uses the owner of the shared scan until a text specifies a different scan', () => {
+    const work = new DOMParser().parseFromString(
+      '<kalliopework><workhead><source facsimile="book" facsimile-poet="other" facsimile-pages-num="60">Book</source></workhead><workbody/></kalliopework>',
+      'text/xml',
+    ).documentElement;
+    const { sources } = buildWorkSourceMetadata(work, {}, 'sample.xml');
+    const resolve = xml => resolveSourceFacsimileForText({
+      sourceNode: parseSource(xml),
+      sourceForText: sources.default,
+    });
+    expect(resolve('<source pages="3"/>').facsimilePoetId).toBe('other');
+    expect(resolve('<source facsimile="local"/>').facsimilePoetId).toBeUndefined();
+    expect(resolve('<source facsimile="second" facsimile-poet="third"/>').facsimilePoetId).toBe('third');
+  });
+
   it('inherits facsimile metadata when the text source does not override it', () => {
     const sourceNode = parseSource('<source pages="7-8"/>');
 

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="thaarupmr" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Mentz Rynning</firstname>
+    <lastname>Thaarup</lastname>
+  </name>
+  <!-- Livsdata: https://slaegtsbibliotek.dk/2024/932490.pdf#page=54, løbenr. 55. -->
+  <period>
+    <born>
+      <date>1802-03-16</date>
+      <place>Lier ved Kongsvinger</place>
+    </born>
+    <dead>
+      <date>1856-12-01</date>
+      <place>Hvidbjerg</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+  <identifiers>
+    <kb-creator>Thaarup Mentz Rynning</kb-creator>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-27">
+    <checked-source id="dbl1">Bind XVII har opslag om Christen, Edvard Ludvig, Frederik og Thomas Thaarup.</checked-source>
+    <checked-source id="salmonsen2">Bind XXIII har ingen artikel om Mentz Rynning Thaarup.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Thaarup i registeret til bind XXVI.</checked-source>
+    <note>Ingen selvstændig artikel fundet i de undersøgte registre på Projekt Runeberg.</note>
+  </biography-status>
+</person>

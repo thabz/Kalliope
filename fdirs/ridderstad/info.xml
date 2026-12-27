@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ridderstad" country="se" lang="sv" type="poet">
+  <!-- https://sv.wikipedia.org/wiki/Carl_Fredrik_Ridderstad og Salmonsens Konversationsleksikon, bind XX, s. 154. -->
+  <name>
+    <firstname>Carl Fredrik</firstname>
+    <lastname>Ridderstad</lastname>
+    <pseudonym>Rdd.</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1807-10-18</date>
+      <place>Riddersholm, Rådmansö</place>
+    </born>
+    <dead>
+      <date>1886-08-12</date>
+      <place>Linköping</place>
+    </dead>
+  </period>
+  <literary-periods>se-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q6071609</wikidata>
+    <wikipedia-de>Carl Fredrik Ridderstad</wikipedia-de>
+  </identifiers>
+</person>
