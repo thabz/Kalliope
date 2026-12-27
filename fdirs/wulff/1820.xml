@@ -24,7 +24,7 @@
     </identifiers>
   </source>
   <notes>
-    <note editorial="true">Oversættelse af Byrons dramatiske digt <i>Manfred</i> (1817). Første og tredje akt findes på engelsk i <a work="byron/1817a">Manfred</a>.</note>
+    <note editorial="true">Oversættelse af Byrons dramatiske digt <a work="byron/1817a">Manfred</a> (1817).</note>
   </notes>
 </workhead>
 <workbody>
@@ -54,24 +54,20 @@
 </front>
 </text>
 
-<section level="1">
-<head>
-  <toctitle>Første Act</toctitle>
-</head>
-<content>
-
 <text id="wulff2026122302">
 <head>
-  <title>Første Scene</title>
+  <title>Første Act</title>
   <firstline>Jeg fylder den med Olie, dog ei Lampen</firstline>
   <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091801"/>.</note>
+    <note>Oversættelse af <xref type="translation" poem="byron2001091801"/> i Byrons <i>Manfred</i>.</note>
   </notes>
-  <source pages="5-22"/>
+  <source pages="5-31"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center><b>Første Scene</b></center></nonum>
+
 <nonum><center><wrap>Manfreds Borg — et gothisk Gallerie — Midnat.</wrap></center></nonum>
 
 <nonum><center><w>Manfred</w> <small>(ene).</small></center></nonum>
@@ -405,22 +401,11 @@ Du kan Skiebnen ei forandre,
 Qval og Rædsler nærme sig.
 Klangløs Kiede skal Dig binde;
 Dommen afsagt er — vi svinde!
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122303">
-<head>
-  <title>Anden Scene</title>
-  <firstline>De Aander, jeg har kaldt forlade mig</firstline>
-  <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091801"/>.</note>
-  </notes>
-  <source pages="22-31"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Anden Scene</b></center></nonum>
+
 <nonum><center><wrap>Jomfrue-Bierget — Morgen —</wrap></center></nonum>
 
 <nonum><center><w>Manfred.</w></center></nonum>
@@ -585,27 +570,20 @@ Du burde været Jæger — Følg mig kun.
 </body>
 </text>
 
-</content>
-</section>
-
-<section level="1">
-<head>
-  <toctitle>Anden Act</toctitle>
-</head>
-<content>
-
 <text id="wulff2026122304">
 <head>
-  <title>Første Scene</title>
+  <title>Anden Act</title>
   <firstline>Nei, nei, bie lidt — Du maae endnu ei gaae</firstline>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
+    <note>Oversættelse af <xref type="translation" poem="byron2026122701"/> i Byrons <i>Manfred</i>.</note>
   </notes>
-  <source pages="32-40"/>
+  <source pages="32-73"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center><b>Første Scene</b></center></nonum>
+
 <nonum><center><wrap>En Hytte imellem Alperne ved Bern.</wrap></center></nonum>
 <nonum><center><wrap>Manfred og Steengied-Jægeren.</wrap></center></nonum>
 
@@ -763,22 +741,11 @@ Ei Ord — jeg er Din Skyldner — følg mig ei —
 Jeg kiender Veien, Faren er forbi —
 <pb n="40" facs="042.jpg"/>Endnu eengang jeg byder: følg mig ei.
 <nonum><center><small>(Manfred gaaer.)</small></center></nonum>
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122305">
-<head>
-  <title>Anden Scene</title>
-  <firstline>Det snart er Middag, Solens Straaler male</firstline>
-  <notes>
-    <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
-  </notes>
-  <source pages="40-54"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Anden Scene</b></center></nonum>
+
 <nonum><center><wrap>En lavere Dal paa Alperne.</wrap></center></nonum>
 <nonum><center><wrap>En Cataract.</wrap></center></nonum>
 
@@ -1049,22 +1016,11 @@ Den klamme Tøe jeg føler her paa Hiertet;
 Men jeg kan handle der hvor meest jeg afskyer,
 Og jordisk Frygt bekæmpe — Dagen hælder.
 <nonum><center><small>(gaaer.)</small></center></nonum>
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122306">
-<head>
-  <title>Tredie Scene</title>
-  <firstline>Sig Maanen reiser bred og rund og lys</firstline>
-  <notes>
-    <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
-  </notes>
-  <source pages="54-59"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Tredie Scene</b></center></nonum>
+
 <nonum><center><wrap>Den øverste Spidse af Jomfrue-Bierget.</wrap></center></nonum>
 
 <nonum><center><w>En af Skiebnens Gudinder.</w></center></nonum>
@@ -1163,22 +1119,11 @@ Thi den var voxet over sine Kræfter,
 Og Dødelige voved selv at see,
 Og veie Kongers Skiebne. Nu herfra!
 Vor Tid er omme. Skyen vi bestige!!
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122307">
-<head>
-  <title>Fierde Scene</title>
-  <firstline>Hil Dig! Du Jordens og Luftkredsens Fyrste</firstline>
-  <notes>
-    <note editorial="true" type="translation-source">Oversættelse af en del af Byrons <i>Manfred</i> (1817), Act II.</note>
-  </notes>
-  <source pages="60-73"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<pb n="60" facs="062.jpg"/><nonum><center><b>Fierde Scene</b></center></nonum>
+
 <nonum><center><wrap>Arimanes’s Hal — Arimanes paa sin Throne: — en Ildkugle; — omringet af Aanderne.</wrap></center></nonum>
 
 <nonum><center><w>Hymne af Aanderne.</w></center></nonum>
@@ -1480,27 +1425,20 @@ Jeg som en Skyldner gaaer; nu far I vel!
 </body>
 </text>
 
-</content>
-</section>
-
-<section level="1">
-<head>
-  <toctitle>Tredie Act</toctitle>
-</head>
-<content>
-
 <text id="wulff2026122308" ignore-tests="repeated-adjacent-word">
 <head>
-  <title>Første Scene</title>
+  <title>Tredie Act</title>
   <firstline>Hvad er nu Klokken</firstline>
   <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
+    <note>Oversættelse af <xref type="translation" poem="byron2001091802"/> i Byrons <i>Manfred</i>.</note>
   </notes>
-  <source pages="74-87"/>
+  <source pages="74-107"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center><b>Første Scene</b></center></nonum>
+
 <nonum><center><wrap>En Sal paa Manfreds Borg.</wrap></center></nonum>
 <nonum><center><wrap>Manfred og Herman.</wrap></center></nonum>
 
@@ -1768,22 +1706,11 @@ Han er Forløsning værd; det er min Pligt
 At vove alt, naar Maalet er retfærdigt.
 Jeg følger ham — forsigtigt, men dog sikkert.
 <nonum><center><small>(Abbeden gaaer.)</small></center></nonum>
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122309">
-<head>
-  <title>Anden Scene</title>
-  <firstline>I bød mig sige Jer naar Soek gaaer ned</firstline>
-  <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
-  </notes>
-  <source pages="87-89"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Anden Scene</b></center></nonum>
+
 <nonum><center><wrap>Et andet Værelse.</wrap></center></nonum>
 <nonum><center><wrap>Manfred og Herman.</wrap></center></nonum>
 
@@ -1820,22 +1747,11 @@ Til Nogen smile skal, hvis Livets Vandring,
 Ved Skiebnens Bud, har været saa uheldig.
 Du gik — jeg følger Dig — —
 <nonum><center><small>(Manfred gaaer).</small></center></nonum>
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122310">
-<head>
-  <title>Tredie Scene</title>
-  <firstline>Besynderligt; i mange Aar hver Nat</firstline>
-  <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
-  </notes>
-  <source pages="89-95"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Tredie Scene</b></center></nonum>
+
 <nonum><center><wrap>Bierge. Manfreds Borg i nogen Afstand. En Terrasse foran et Taarn.</wrap></center></nonum>
 <nonum><center><wrap>Herman, Manuel og flere af Manfreds Tyende.</wrap></center></nonum>
 
@@ -1956,22 +1872,11 @@ Jeg beder: stands!
     Kom denne Vei,
 Og I skal høre Grunden til vor Vægring.
 <nonum><center><small>(De gaae).</small></center></nonum>
-</poetry>
-</body>
-</text>
 
-<text id="wulff2026122311">
-<head>
-  <title>Fierde Scene</title>
-  <firstline>Paa Himmelen staae Stierner; hist forsølves</firstline>
-  <notes>
-    <note>Oversættelse af en del af Byrons <xref type="translation" poem="byron2001091802"/>.</note>
-  </notes>
-  <source pages="95-107"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<poetry>
+---
+
+<nonum><center><b>Fierde Scene</b></center></nonum>
+
 <nonum><center><wrap>Det Indvendige af Taarnet.</wrap></center></nonum>
 
 <nonum><center><w>Manfred</w> <small>ene.</small></center></nonum>
@@ -2223,9 +2128,6 @@ Ved Tankeu gyser jeg — men han er borte. —
 </poetry>
 </body>
 </text>
-
-</content>
-</section>
 
 </workbody>
 </kalliopework>
