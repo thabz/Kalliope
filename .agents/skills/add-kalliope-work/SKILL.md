@@ -115,6 +115,9 @@ node tools/find-variant-candidates.js fdirs/<digter>/<værk>.xml
 
 Værktøjet læser inputværket direkte og søger i det eksisterende JSONL-korpus
 hos hver teksts effektive forfatter, også ved antologier med flere digtere.
+For anonyme bidrag skal du også gennemgå rapportens særskilte par med
+identiske normaliserede førstelinjer hos andre digtere. Sammenhold hele
+teksterne og kontrollér kilderne, før du ændrer ophav eller variantlinks.
 Der kræves intet build. Se `docs/corpus-dataset.md` for søgegrundlag og
 begrænsninger; `--json` giver en maskinlæsbar rapport.
 

@@ -140,6 +140,8 @@ samles kalenderåret i `fdirs/tidsskrifterdk/1847-faedrelandet.xml` med
 - Registrér trykt `source/@issue`, fuld udgivelsesdato i `dates/published`,
   trykte sider og faktiske `facsimile-pages`. Bevar spaltehenvisninger
   efter værkets praksis. Brug aldrig spaltenumre som billedpositioner.
+  Kør `node tools/find-variant-candidates.js VÆRKFIL` på årgangen. Gennemgå
+  også anonyme bidrags træffere hos andre digtere mod hele tekster og kilder.
   Kontrollér ophav, oversætter, genoptryk og varianter. Følg XML-guidens
   id-regler for anonyme bidrag og AGENTS.md for førstetryk og originaler.
 - Følg fortsættelser bagud og fremad, også hen over nytår. Bevar hvert

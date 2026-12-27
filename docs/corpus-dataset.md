@@ -95,7 +95,7 @@ SQLite er ikke del af det offentlige datasæt. Ved lokale, komplekse relationell
 audits kan et valgfrit indeks bygges med `make build-sqlite`; se
 `docs/sqlite-index.md`.
 
-## Værkafgrænset variantkontrol
+## Variantkontrol
 
 Ved værktilføjelse og senere kontrol af et bestemt værk kan kandidater findes
 uden et nyt static-build:
@@ -105,16 +105,37 @@ node tools/find-variant-candidates.js fdirs/antologierdk/1881.xml
 npm run find-variant-candidates -- fdirs/antologierdk/1881.xml --json
 ```
 
-Værkfilen er obligatorisk; værktøjet har ingen global auditfunktion og ændrer
-ingen filer. Inputteksterne læses fra XML med Kalliopes normale forfatterarv.
-Korpusfilen streames én gang, og kun førstelinjer hos de relevante digtere
-bruges, inklusive tekster i antologier. Hvert kandidatpar involverer mindst én
-inputtekst; selvtræffere og gentagne placeringer af samme tekst udelades.
+Værktøjet ændrer ingen filer. Ved værkkontrol læses inputteksterne fra
+XML med Kalliopes normale forfatterarv. Korpusfilen streames én gang.
+For hver tekst søges hos den effektive digter, også i antologier og
+tidsskrifter. For anonyme bidrag (digter-id med præfikset `anonym`) søges
+desuden efter identiske normaliserede førstelinjer hos alle andre digtere.
+Hvert par involverer mindst én inputtekst. Selvtræffere og gentagne
+placeringer af samme tekst udelades.
 Interne kandidatpar i inputværket medtages. `skip-index`-tekster springes over,
 og tekster uden førstelinje tælles særskilt.
 
+Til en samlet kontrol på tværs af digtere bruges et aktuelt static-build og
+
+```sh
+node tools/find-variant-candidates.js --all-anonymous --json
+```
+
+Her er input alle kanoniske `text`-poster under `anonym*` i bulkfilen, uden
+afgrænsning efter sprog, periode eller værktype. Denne kørsel bruger kun
+opslag på identiske normaliserede førstelinjer på tværs af digtere.
+Bulkfilen skelner ikke vers fra prosa og indeholder også poster med
+`skip-index`. Disse medtages på lige fod med andre poster (`skipped: null`).
+Ved optælling af digte og særskilt kontrol af `skip-index` skal id'erne
+derfor sammenholdes med værkernes XML.
+
+Begge kørsler viser nye par og kendte forbindelser på tværs af digtere
+særskilt i `crossAuthor.candidates` og `crossAuthor.alreadyLinked`. Kendte
+oversættelser vises i `crossAuthor.translations` uden at forbinde variantgrupper.
+Kontrollér hele teksterne og kilderne før ændringer af ophav eller varianter.
+
 Søgningen normaliserer Unicode, store/små bogstaver, mellemrum og tegnsætning,
-men rapporten bevarer ordlyden. Kandidater har enten ens normaliserede
+men rapporten bevarer ordlyden. Hos samme digter har kandidater enten ens normaliserede
 førstelinjer, de samme tre indledende ord med mindst 12 bogstaver i begyndelsen,
 eller mindst 85 % lighed efter normaliseret Levenshtein-afstand blandt de to
 efterfølgende naboer i dansk sortering. Nabokontrollen kræver mindst 15
@@ -122,7 +143,7 @@ bogstaver i begge førstelinjer; identiske linjer grupperes inden sorteringen.
 
 Kun kandidaternes konkrete tekst-JSON læses for at kontrollere eksisterende
 variantforbindelser. Indirekte forbindelser medtages sammen med inputværkets
-aktuelle XML-relationer. Allerede forbundne par tælles særskilt og vises ikke
+aktuelle XML-relationer. Hos samme digter tælles allerede forbundne par særskilt og vises ikke
 som udestående kandidater. Manglende data og uløste referencer rapporteres.
 
 Rapporten angiver datasættets buildtid og giver førstelinjer, titler, id'er,

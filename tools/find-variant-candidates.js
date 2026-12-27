@@ -7,7 +7,7 @@ import { createGunzip } from 'node:zlib';
 import { DOMParser, onWarningStopParsing } from '@xmldom/xmldom';
 import { resolveAuthorId } from './build-static/anthologies.js';
 
-const usage = 'Brug: node tools/find-variant-candidates.js VÆRKFIL [--json]';
+const usage = 'Brug: node tools/find-variant-candidates.js (VÆRKFIL | --all-anonymous) [--json]';
 const collator = new Intl.Collator('da-DK', { ignorePunctuation: true });
 const normalizeLine = line =>
   (line.normalize('NFKC').toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu) ?? []).join(' ');
@@ -258,11 +258,32 @@ const localApiPath = (apiUrl, rootDirectory) => {
   return filename;
 };
 
-export const findVariantCandidates = async ({ filename, rootDirectory = process.cwd() }) => {
-  const workFile = path.resolve(rootDirectory, filename);
-  const work = parseWork(workFile);
+const anonymous = id => id.startsWith('anonym');
+
+export const findVariantCandidates = async ({ filename, allAnonymous = false, rootDirectory = process.cwd() }) => {
+  const workFile = allAnonymous === true ? null : path.resolve(rootDirectory, filename);
+  const work = workFile == null ? {
+    texts: [], ids: new Set(), edges: [],
+    counts: { texts: 0, searchable: 0, skipped: null, missingFirstline: 0 },
+  } : parseWork(workFile);
+  const inputs = new Map(work.texts.filter(text => anonymous(text.poetId))
+    .map(text => [text.id, text]));
+  const wanted = new Set(Array.from(inputs.values(), text => normalizeLine(text.firstline)));
+  const byLine = new Map();
+  const index = (text, line) => {
+    const group = byLine.get(line) ?? new Map();
+    if (group.has(text.id) === false || text.recordId === text.id) {
+      group.set(text.id, text);
+    }
+    byLine.set(line, group);
+  };
+  if (inputs.size > 0) {
+    work.texts.forEach(text => index(text, normalizeLine(text.firstline)));
+  }
   const poetIds = new Set(work.texts.map(text => text.poetId));
+  const byPoet = new Map(Array.from(poetIds, id => [id, new Map()]));
   const records = new Map();
+  const names = new Map();
   const corpusIds = new Set();
   const warnings = new Set();
   const datasetDirectory = path.join(rootDirectory, 'public/api/v1');
@@ -281,29 +302,49 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
       throw new Error('Tekstposten mangler id eller poet_id.');
     }
     corpusIds.add(record.id);
-    if (poetIds.has(record.poet_id) === true) {
+    names.set(record.poet_id, record.poet_name ?? record.poet_id);
+    const id = record.canonical_text_id ?? record.id;
+    if (work.ids.has(record.id)) {
       records.set(record.id, record);
-    }
-  });
-  const byPoet = new Map(Array.from(poetIds).map(id => [id, new Map()]));
-  for (const record of records.values()) {
-    const canonicalId = record.canonical_text_id ?? record.id;
-    if (work.ids.has(record.id) === true || work.ids.has(canonicalId) === true ||
-        record.type !== 'text' || typeof record.firstline !== 'string' ||
-        normalizeLine(record.firstline).length === 0) {
-      continue;
+      return;
     }
     const texts = byPoet.get(record.poet_id);
-    // Prefer the canonical placement when both placements are present.
-    if (texts.has(canonicalId) === false || record.id === canonicalId) {
-      texts.set(canonicalId, {
-        id: canonicalId, poetId: record.poet_id, firstline: record.firstline,
-        title: record.title ?? '', workId: record.work_id,
-        canonicalUrl: record.canonical_url, input: false,
-        recordId: record.id,
-      });
+    if (record.type !== 'text' || work.ids.has(id) ||
+        (texts == null && !allAnonymous && wanted.size === 0)) {
+      return;
     }
-  }
+    const auditInput = allAnonymous && anonymous(record.poet_id) && id === record.id;
+    const line = typeof record.firstline === 'string' ? normalizeLine(record.firstline) : '';
+    if (auditInput) {
+      work.counts.texts += 1;
+      if (line.length === 0) {
+        work.counts.missingFirstline += 1;
+      }
+    }
+    const cross = allAnonymous || wanted.has(line);
+    if (line.length === 0 || (texts == null && !cross)) {
+      return;
+    }
+    // Keep only metadata, never the full corpus text.
+    const text = {
+      id, poetId: record.poet_id, firstline: record.firstline, title: record.title ?? '',
+      workId: record.work_id, canonicalUrl: record.canonical_url, recordId: record.id,
+      input: auditInput,
+    };
+    records.set(record.id, {
+      id: record.id, api_url: record.api_url,
+    });
+    if (texts != null && (!texts.has(id) || record.id === id)) {
+      texts.set(id, text);
+    }
+    if (cross) {
+      index(text, line);
+    }
+    if (auditInput) {
+      inputs.set(id, text);
+      work.counts.searchable += 1;
+    }
+  });
   for (const text of work.texts) {
     byPoet.get(text.poetId).set(text.id, text);
   }
@@ -318,7 +359,7 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
   const authors = Array.from(byPoet.entries()).sort(([a], [b]) => collator.compare(a, b))
     .map(([poetId, texts]) => ({
       poetId,
-      poetName: Array.from(records.values()).find(record => record.poet_id === poetId)?.poet_name ?? poetId,
+      poetName: names.get(poetId) ?? poetId,
       inputTexts: Array.from(texts.values()).filter(text => text.input === true).length,
       existingTexts: Array.from(texts.values()).filter(text => text.input !== true).length,
       candidates: candidatePairs(Array.from(texts.values())),
@@ -328,6 +369,21 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
   authors.forEach(author => author.candidates.forEach(pair => {
     [pair.left, pair.right].forEach(text => candidateTexts.set(text.id, text));
   }));
+  const crossAuthor = { candidates: [], alreadyLinked: [], translations: [] };
+  const translations = new Set();
+  const pairKey = (a, b) => [a, b].sort().join('\0');
+  const matches = [];
+  for (const left of inputs.values()) {
+    for (const right of byLine.get(normalizeLine(left.firstline)).values()) {
+      if (left.id === right.id || left.poetId === right.poetId ||
+          (inputs.has(right.id) && left.id > right.id)) {
+        continue;
+      }
+      matches.push({ left, right });
+      candidateTexts.set(left.id, left);
+      candidateTexts.set(right.id, right);
+    }
+  }
   // Read only candidate APIs. Their variants arrays already contain the full
   // connected component; union these with fresh relations from the input XML.
   for (const text of candidateTexts.values()) {
@@ -340,6 +396,10 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
       if (data.text?.id !== record.id || Array.isArray(data.text?.variants) !== true) {
         throw new Error('tekst-JSON har forkert id eller mangler variants');
       }
+      // A translation is a known pair, but must never join variant components.
+      for (const translation of data.text.translations ?? []) {
+        translations.add(pairKey(text.id, translation.id));
+      }
       for (const variant of data.text.variants) {
         if (typeof variant.id !== 'string' || variant.id.length === 0) {
           throw new Error('variantposten mangler id');
@@ -349,6 +409,18 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
     } catch (error) {
       warnings.add(`${text.id}: eksisterende variantforbindelser kunne ikke kontrolleres: ${error.message}`);
     }
+  }
+  const describe = ({ recordId, ...text }) => ({
+    ...text, poetName: names.get(text.poetId) ?? text.poetId,
+  });
+  for (const { left, right } of matches) {
+    let group = crossAuthor.candidates;
+    if (graph.connected(left.id, right.id)) {
+      group = crossAuthor.alreadyLinked;
+    } else if (translations.has(pairKey(left.id, right.id))) {
+      group = crossAuthor.translations;
+    }
+    group.push({ left: describe(left), right: describe(right) });
   }
   for (const author of authors) {
     author.candidates = author.candidates.filter(pair => {
@@ -363,7 +435,7 @@ export const findVariantCandidates = async ({ filename, rootDirectory = process.
     });
   }
   return {
-    workFile: path.relative(rootDirectory, workFile), corpusBuiltAt,
+    workFile: workFile == null ? null : path.relative(rootDirectory, workFile), corpusBuiltAt, crossAuthor,
     inputCounts: work.counts, authors, warnings: Array.from(warnings).sort(),
   };
 };
@@ -377,9 +449,9 @@ const reasonLabels = {
 export const formatVariantReport = report => {
   const counts = report.inputCounts;
   const lines = [
-    `Variantkandidater: ${report.workFile}`,
+    `Variantkandidater: ${report.workFile ?? 'alle anonyme tekster'}`,
     `Korpus bygget: ${report.corpusBuiltAt ?? 'ukendt'}`,
-    `${counts.texts} tekster: ${counts.searchable} med førstelinje, ${counts.skipped} med skip-index, ${counts.missingFirstline} uden førstelinje.`,
+    `${counts.texts} tekster: ${counts.searchable} med førstelinje, ${counts.skipped == null ? 'skip-index ikke særskilt markeret' : counts.skipped + ' med skip-index'}, ${counts.missingFirstline} uden førstelinje.`,
     'Søgegrundlag: eksisterende genereret korpus. Kandidater kræver tekstlig vurdering; stærkt omskrevne begyndelser kan overses.',
   ];
   for (const author of report.authors) {
@@ -391,6 +463,20 @@ export const formatVariantReport = report => {
           `      ${text.title.length > 0 ? text.title : '(uden titel)'} — ${text.workId} — ${text.id}`,
           `      ${text.canonicalUrl}`);
       }
+    }
+  }
+  for (const [label, pairs] of [
+    ['Nye par', report.crossAuthor.candidates],
+    ['Kendte varianter', report.crossAuthor.alreadyLinked],
+    ['Kendte oversættelser', report.crossAuthor.translations],
+  ]) {
+    lines.push('', `${label} på tværs af forfattere (ens førstelinje): ${pairs.length}`);
+    for (const { left, right } of pairs) {
+      for (const text of [left, right]) {
+        lines.push(`  ${text.poetName} (${text.poetId}) — ${text.title.length > 0 ? text.title : '(uden titel)'} — ${text.workId}`,
+          `    ${text.firstline} — ${text.id} — ${text.canonicalUrl}`);
+      }
+      lines.push('');
     }
   }
   if (report.warnings.length > 0) {
@@ -406,11 +492,12 @@ const runCli = async () => {
     console.log(usage);
   } else {
     const filenames = args.filter(argument => argument.startsWith('--') !== true);
-    if (filenames.length !== 1 || args.some(argument =>
-      argument.startsWith('--') === true && argument !== '--json') === true) {
+    const allAnonymous = args.includes('--all-anonymous');
+    if (filenames.length !== (allAnonymous ? 0 : 1) || args.some(argument =>
+      argument.startsWith('--') === true && argument !== '--json' && argument !== '--all-anonymous') === true) {
       throw new Error(usage);
     }
-    const report = await findVariantCandidates({ filename: filenames[0] });
+    const report = await findVariantCandidates({ filename: filenames[0], allAnonymous });
     console.log(args.includes('--json') === true
       ? JSON.stringify(report, null, 2) : formatVariantReport(report));
   }

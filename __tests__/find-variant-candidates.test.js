@@ -212,4 +212,57 @@ describe('work-scoped variant candidates', () => {
     expect(pairs(report)).toEqual([['new', 'old']]);
     expect(formatVariantReport(report)).toContain('Moders Navn er en himmelsk Lyd');
   });
+
+  test('matches anonymous contributors across poets and keeps known links separate', async () => {
+    const rode = 'Da Taagen ruged trindt om Kyst';
+    const hostrup = 'Om det glade Stevne freder';
+    setup(xmlWork(`<section author="anonym1800dk"><content>
+      ${xmlText('paper1', rode + '!')}
+      ${xmlText('paper2', hostrup, 'variant="hostrup2018051319"')}
+      ${xmlText('named', hostrup, 'author="other"')}
+    </content></section>`), [
+      corpusText('rodeg2026111636', 'rodeg', rode.toUpperCase()),
+      corpusText('alias', 'rodeg', rode, { canonical_text_id: 'rodeg2026111636' }),
+      corpusText('hostrup2018051319', 'hostrup', hostrup),
+      corpusText('paper1', 'rodeg', rode),
+    ]);
+    const report = await run();
+    expect(report.crossAuthor.candidates.map(p => [p.left.id, p.right.id])).toEqual([
+      ['paper1', 'rodeg2026111636'], ['paper2', 'named'],
+    ]);
+    expect(report.crossAuthor.alreadyLinked.map(p => p.right.id)).toEqual(['hostrup2018051319']);
+    expect(formatVariantReport(report)).toContain('Navn rodeg (rodeg)');
+    expect(report.warnings).toEqual([]);
+  });
+
+  test('audits anonymous texts in either stream order without inferring identity', async () => {
+    const line = 'Vort Liv ustadigt er og kort';
+    setup(xmlWork(''), [
+      corpusText('pram', 'pram', line, { full_text: line + ', saa ere Glæderne' }),
+      corpusText('charis', 'anonym1700dk', line, { full_text: line + ', Dets Hæld' }),
+      corpusText('blank', 'anonymuk', null),
+      corpusText('another', 'anonymuk', line),
+    ]);
+    apiVariants('another', ['charis']);
+    const report = await findVariantCandidates({ allAnonymous: true, rootDirectory });
+    expect(report.inputCounts).toMatchObject({ texts: 3, searchable: 2, missingFirstline: 1 });
+    expect(report.crossAuthor.candidates.map(p => p.right.id)).toEqual(['pram', 'pram']);
+    expect(report.crossAuthor.alreadyLinked).toHaveLength(1);
+    expect(report.warnings).toEqual([]);
+  });
+
+  test('keeps translations separate from variant components', async () => {
+    setup(xmlWork(''), [
+      corpusText('original', 'anonymuk'), corpusText('translation', 'translator'),
+      corpusText('other', 'another'),
+    ]);
+    write('public/api/texts/fixture/original.json', JSON.stringify({
+      text: { id: 'original', variants: [], translations: [{ id: 'translation' }] },
+    }));
+    apiVariants('translation', ['other']);
+    const { crossAuthor } = await findVariantCandidates({ allAnonymous: true, rootDirectory });
+    expect(crossAuthor.translations.map(pair => pair.right.id)).toEqual(['translation']);
+    expect(crossAuthor.candidates.map(pair => pair.right.id)).toEqual(['other']);
+    expect(crossAuthor.alreadyLinked).toEqual([]);
+  });
 });
