@@ -485,6 +485,7 @@ Attributter:
 
 - `id`: valgfri kilde-id. Uden `id` bliver kilden `default`.
 - `facsimile`: mappe/id for faksimile. `.pdf` fjernes automatisk, hvis det er angivet.
+- `facsimile-poet`: digter-id for billedmappen, når samme skanning genbruges fra en anden digter. Angives sammen med `facsimile`, fx `facsimile-poet="reenberg"` i `anonym1700fr/1769.xml`.
 - `facsimile-pages-num`: antal sider i faksimilen. Paakraeves naar `facsimile` bruges.
 - `facsimile-pages-offset`: tal der laegges til trykte sidetal for at finde faksimilesider.
 - `href`: valgfri URL til en stabil digital udgave af teksten.
