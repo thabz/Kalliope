@@ -82,7 +82,7 @@ const WorkPage = (props) => {
     <Note key={`errata-${index}`} type="errata" editorial>
       {entry.status === 'reviewed' ? '' : 'Teksten er rettet efter '}
       <FacsimileLink
-        poetId={poet.id}
+        poetId={entry.facsimilePoetId ?? poet.id}
         facsimile={entry.facsimile}
         pageCount={entry.facsimilePageCount}
         firstPage={entry.facsimilePages[0]}>
