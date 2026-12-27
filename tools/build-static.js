@@ -482,6 +482,7 @@ const handle_text = async (
     }
     const {
       facsimile,
+      facsimilePoetId = sourcePoetId,
       facsimilePageCount,
       facsimilePagesOffset,
     } = resolveSourceFacsimileForText({
@@ -534,7 +535,7 @@ const handle_text = async (
       facsimilePageCount,
       facsimile,
       facsimilePages,
-      facsimilePoetId: sourcePoetId,
+      facsimilePoetId,
     };
   } else if (workSource != null) {
     // Dette er ikke nødvendigvis en fejl.
