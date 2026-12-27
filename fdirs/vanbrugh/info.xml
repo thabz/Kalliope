@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="vanbrugh" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>John</firstname>
+    <lastname>Vanbrugh</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1664</date>
+    </born>
+    <dead>
+      <date>1726-03-26</date>
+    </dead>
+  </period>
+  <literary-periods>gb-restauration-og-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q333398</wikidata>
+    <wikipedia-en>John Vanbrugh</wikipedia-en>
+    <lex-dk>John_Vanbrugh</lex-dk>
+    <danskforfatterleksikon-dk>u4477</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
