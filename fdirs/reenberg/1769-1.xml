@@ -19,7 +19,7 @@
     </identifiers>
   </source>
   <notes>
-    <note editorial="true">Første bind af <i>Töger Reenbergs Poetiske Skrifter i tvende Deele</i>, udgivet posthumt af forfatterens dattersøn Tøger Reenberg Teilmann. Bindet indeholder Peder Kofod Anchers fortale, den anonymt trykte levnedsbeskrivelse, som Dansk Biografisk Leksikon tilskriver Bolle Willum Luxdorph, og digtene <i>Vers ved adskillige Leiligheder</i>. Fodnoterne under digtene er udgiverens. Indholdsfortegnelsen (facsimile s. 80–86) er ikke transskriberet. Fortekstens sider (s. 3–66) er pagineret for sig. I Det Kgl. Biblioteks skanning mangler bladet med s. 20–21; de to digte til biskop Henrich Gerner, som bladet berører, er derfor udeladt, indtil siderne foreligger. Facsimilesiderne 90–106 svarer til s. 3–19, og fra facsimileside 107 svarer siderne til s. 22–431.</note>
+    <note editorial="true">Siderne 20-21 mangler pt. i digitaliseringen, men skulle være undervejs.</note>
   </notes>
 </workhead>
 <workbody>
@@ -3145,7 +3145,30 @@ Og siger med Sandfærdighed:
 
 <text id="reenberg2026122421" author="reenberg">
 <head>
-  <title>Extractio Radicis Cubicæ<footnote>For Exempel: At udtrække <i>Cubic</i>-Roden af 13824? I. Naar Rodens første Part, eller den til venstre Haand (2) er fundet, og dens <i>Cubus</i> (8) er fratrukken, saa fordobles dens <i>Qvadrat</i> (4) med 300, som giør 1200, hvilket bliver Deeleren af den overblevne Sum 5824. (13824 ÷ 8000) II. Naar <i>Quotus</i> (4), som er Rodens sidste Part, eller den Part til høyre Haand, ved Deelerens Hielp er funden, fordobles den med Deeleren (1200), som giør 4800. III. Rodens første Part (2) fordobles med 30, og denne Sum (60) igien med <i>Qvadraten</i> af Rodens sidste Part (4² = 16), som giør 960. IV. Endelig tillegges Rodens sidste Parts <i>Cubus</i> (64), og disse 3 Summer samlede (4800 + 960 + 64 = 5824) trækkes fra det ovenstaaende.<br/>13│824(24<br/>I. 2³ = 8<br/>5│824<br/>2².300 = 1│200<br/>II. 4.1200 = 4│800<br/>III. 2.30.4² = │960<br/>IV. 4³ = │64<br/>5│824<br/>0<br/><i>a³+3a²b+3ab²+b³(a+b.</i><br/><i>a³</i><br/><i>3a²b+3ab²+b³</i><br/><i>3a²</i><br/><i>3a²b</i><br/><i>+3ab²</i><br/><i>+b³</i><br/><i>3a²b+3ab²+b³</i><br/><i>0</i></footnote></title>
+  <title>Extractio Radicis Cubicæ<footnote>For Exempel: At udtrække <i>Cubic</i>-Roden af 13824? I. Naar Rodens første Part, eller den til venstre Haand (2) er fundet, og dens <i>Cubus</i> (8) er fratrukken, saa fordobles dens <i>Qvadrat</i> (4) med 300, som giør 1200, hvilket bliver Deeleren af den overblevne Sum 5824. (13824 ÷ 8000) II. Naar <i>Quotus</i> (4), som er Rodens sidste Part, eller den Part til høyre Haand, ved Deelerens Hielp er funden, fordobles den med Deeleren (1200), som giør 4800. III. Rodens første Part (2) fordobles med 30, og denne Sum (60) igien med <i>Qvadraten</i> af Rodens sidste Part (4² = 16), som giør 960. IV. Endelig tillegges Rodens sidste Parts <i>Cubus</i> (64), og disse 3 Summer samlede (4800 + 960 + 64 = 5824) trækkes fra det ovenstaaende.
+    <table><tbody>
+      <tr><td></td><td></td><td></td><td>13</td><td>│824</td><td>(24</td></tr>
+      <tr><td>I.</td><td>2³</td><td>=</td><td> 8</td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td> 5</td><td>│824</td><td></td></tr>
+      <tr><td></td><td>2².300</td><td>=</td><td> 1</td><td>│200</td><td></td></tr>
+      <tr><td>II.</td><td>4.1200</td><td>=</td><td> 4</td><td>│800</td><td></td></tr>
+      <tr><td>III.</td><td>2.30.4²</td><td>=</td><td></td><td>│960</td><td></td></tr>
+      <tr><td>IV.</td><td>4³</td><td>=</td><td></td><td>│ 64</td><td></td></tr>
+      <tr><td></td><td></td><td></td><td> 5</td><td>│824</td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td>  0</td><td></td></tr>
+    </tbody></table>
+    <table><tbody>
+      <tr><td><i>a³</i></td><td><i>+3a²b</i></td><td><i>+3ab²</i></td><td><i>+b³</i></td><td><i>(a+b.</i></td></tr>
+      <tr><td><i>a³</i></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td><i>3a²b</i></td><td><i>+3ab²</i></td><td><i>+b³</i></td><td></td></tr>
+      <tr><td></td><td><i>3a²</i></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td><i>3a²b</i></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td><i>+3ab²</i></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td><i>+b³</i></td><td></td></tr>
+      <tr><td></td><td><i>3a²b</i></td><td><i>+3ab²</i></td><td><i>+b³</i></td><td></td></tr>
+      <tr><td></td><td></td><td><i>0</i></td><td></td><td></td></tr>
+    </tbody></table>
+  </footnote></title>
   <subtitle>Pro Divisore.</subtitle>
   <firstline>At Deeleren kand vides ret</firstline>
   <source pages="138-139" facsimile-pages="223-224"/>
@@ -3964,6 +3987,9 @@ Vederqvæge maa sin Tunge,
   <title>Oversættelse</title>
   <subtitle>(Novemb. 1702.)</subtitle>
   <firstline>Kommer, I Philosophister</firstline>
+  <notes>
+    <note editorial="true">Fri oversættelse af den anonyme franske drikkevise <xref type="translation" poem="anonym1700fr2026122701"/>.</note>
+  </notes>
   <source pages="174-177" facsimile-pages="259-262"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5318,6 +5344,9 @@ Skal jeg, ved Leylighed, igien
 <head>
   <title>Oversættelse</title>
   <firstline>Min søde Pibe, Tids-Fordriver</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af den anonyme franske sonet <xref type="translation" poem="anonym1600fr2026122701"/>.</note>
+  </notes>
   <source pages="255" facsimile-pages="340"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -5345,6 +5374,9 @@ At jeg, ved Viinen og min Flaske,
 <head>
   <title>Oversættelse</title>
   <firstline>Rusendes jeg var anden Dags Gaar</firstline>
+  <notes>
+    <note editorial="true">Fri oversættelse af den anonyme franske drikkevise <xref type="translation" poem="anonym1700fr2026122702"/>.</note>
+  </notes>
   <source pages="256" facsimile-pages="341"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -8245,7 +8277,7 @@ Herr <i>Gabel</i>! I fortørnes ey,
     At sig min Pen begiver
 Paa slig en usædvanlig Vey,
     Og her til Eder skriver:
-Saaledes lyder <i>Bordings</i> Brev,<footnote><i>Bordings</i> Poetiske Skrifter, 1 Part. <i>p. 47.</i> Til <i>Christopher Gabel. Ao. 1663.</i></footnote>
+Saaledes lyder <i>Bordings</i> Brev,<footnote><i>Bordings</i> Poetiske Skrifter, 1 Part. <i>p. 47.</i> <a poem="bording2026122701">Til <i>Christopher Gabel.</i></a> <i>Ao. 1663.</i></footnote>
     Som han i fordum Dage
 Til Rentemester <i>Gabel</i> skrev,
     Sin Nød at foredrage.
@@ -9178,6 +9210,10 @@ Velsigne Brudgom med sin Brud
 <head>
   <title>Oversættelse</title>
   <firstline>Lyksalig Den, som i sin Hytte</firstline>
+  <notes>
+    <note editorial="true">Sandsynligvis en fri oversættelse af v. 99–106 i Nicolas Boileaus sjette epistel, <xref type="translation" poem="boileau2026122701"/>.</note>
+    <note editorial="true">De fire første vers stod ifølge <i>Den Danske Atlas</i>, V, 2 (1769), s. 705, over porten til Endrupholm. Her lyder fjerde vers »kun sees af sin bekiendte Ven« <a href="https://chr4.dk/wp-content/uploads/2022/12/dda68.pdf#page=28">↬</a>.</note>
+  </notes>
   <source pages="425" facsimile-pages="510"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
