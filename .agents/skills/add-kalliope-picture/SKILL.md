@@ -49,9 +49,13 @@ ikke kan dokumenteres, notér det i en XML-kommentar; pixelmål er ikke fysiske 
 Bevar eksisterende sikre oplysninger, og gentag ikke museum eller numre, som
 visningen tilføjer fra metadata.
 
-Ved et originalt fotografi vises fotografen som kunstner. Beskriv et dokumenteret
-fotografisk forlæg i billedteksten, inklusive forlægsfotografen. Oplysninger om
-senere affotografering samt rettigheder og licens gemmes i XML-kommentarer,
+Vis kun fotografens navn som kunstner, når selve værket er et fotografi.
+Skriv fx `Frederik Riise: <i>Peter Hansen</i>, 1888–1905, fotografi.`
+Ved affotografering af et maleri eller et andet værk gemmes fotografens
+navn i en XML-kommentar ved billedet. Det samme gælder fotografen bag et
+forlæg. Selve forlægget og dets datering kan beskrives i billedteksten.
+Gem altid inventarnumre i `invnr`, også når museet mangler et id.
+Gem rettigheder og licens i XML-kommentarer,
 aldrig i offentligt viste felter.
 
 Afslut kildegennemgangen med `<!-- metadata checked: YYYY-MM-DD -->` inde i den
