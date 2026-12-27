@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jueltv" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Teckla</firstname>
+    <lastname>Juel</lastname>
+    <fullname>Teckla Violanta Juel</fullname>
+    <christened>Teckla Violanta Suenssen</christened>
+    <pseudonym>Carl Krone</pseudonym>
+    <pseudonym>Thorvald Thure</pseudonym>
+    <pseudonym>Johan Fedder</pseudonym>
+    <pseudonym>Teckla</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1834-05-20</date>
+      <place>Tønning</place>
+    </born>
+    <dead>
+      <date>1904-10-27</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="DBL 1. udgave dokumenterer forfatter- og komponistvirksomhed under flere pseudonymer, men ikke en sikker tilknytning til katalogets konkrete periode-id'er."/>
+  <identifiers>
+    <wikidata>Q4957490</wikidata>
+    <wikipedia-da>Teckla Juel</wikipedia-da>
+    <wikipedia-en>Teckla Juel</wikipedia-en>
+    <biografisk-leksikon-lex-dk>Teckla_Juel</biografisk-leksikon-lex-dk>
+    <kvindebiografisk-leksikon-lex-dk>Teckla_Juel</kvindebiografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>JTecklaJuel</danskforfatterleksikon-dk>
+    <runeberg-org>juelteck</runeberg-org>
+  </identifiers>
+  <!-- Navne og livsdata: Dansk biografisk Lexikon 1. udgave, bind VIII, s. 609-610 (født 20. maj 1834 i Tønning; pseudonymerne J. Fedder, Karl Krone og Teckla); Dansk Kvindebiografisk Leksikon på lex.dk for dødsdato 27. oktober 1904 i København og pseudonymet Thorvald Thure. -->
+</person>
