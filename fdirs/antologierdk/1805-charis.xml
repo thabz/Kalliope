@@ -5,14 +5,14 @@
   <year>1805</year>
   <notes>
     <note editorial="true">Værkets indhold er gengivet i sin helhed med undtagelse af den indledende almanak.</note>
-    <note editorial="true">Facsimilen er udarbejdet af Niels Jensen fra Dansk Forfatterleksikon.</note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1805-charis-p1.jpg" primary="true">
       <transcription>Charis / for / 1805. // Af K. L. Rahbek / Professor // Kiöbenhavn. / trykt og forlagt af Directör J. F. Schultz</transcription>
     </picture>
   </pictures>
-  <source href="https://archive.org/download/charis-1805/Charis_1805.pdf" facsimile="Charis_1805.pdf" facsimile-pages-num="187" facsimile-pages-offset="4">
+  <!-- Faksimile: Dansk Forfatterleksikon, https://kalliope.org/static/facsimiles/antologierdk/Charis_1805/000.jpg -->
+  <source facsimile-by="Niels Jensen" href="https://archive.org/download/charis-1805/Charis_1805.pdf" facsimile="Charis_1805.pdf" facsimile-pages-num="187" facsimile-pages-offset="4">
     <title>Charis for 1805</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <place>Kiöbenhavn</place>

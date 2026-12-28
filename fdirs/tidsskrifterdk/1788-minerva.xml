@@ -22,7 +22,8 @@
       <transcription>Minerva, / et / Maanedskrivt. // October, November og December / 1788. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Universitets Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <source id="bd11" href="https://archive.org/details/minerva-bind-11-1788" facsimile="1788-minerva-11.pdf" facsimile-pages-num="451">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/tidsskrifterdk/1788-minerva-11/000.jpg -->
+  <source facsimile-by="Niels Jensen" id="bd11" href="https://archive.org/details/minerva-bind-11-1788" facsimile="1788-minerva-11.pdf" facsimile-pages-num="451">
     <title>Minerva</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -42,7 +43,8 @@
     <year>1788</year>
   </source>
   <!-- University of Michigan, Google Books Plo3AAAAMAAJ. Farveskanning. S. 102–103 mangler i oktoberhæftet og hører ikke til denne delimport. -->
-  <source id="bd14" facsimile="1788-minerva-14" facsimile-pages-num="406" facsimile-pages-offset="6" href="https://books.google.com/books?id=Plo3AAAAMAAJ">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/tidsskrifterdk/1788-minerva-14/005.jpg -->
+  <source facsimile-by="Google" id="bd14" facsimile="1788-minerva-14" facsimile-pages-num="406" facsimile-pages-offset="6" href="https://books.google.com/books?id=Plo3AAAAMAAJ">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>

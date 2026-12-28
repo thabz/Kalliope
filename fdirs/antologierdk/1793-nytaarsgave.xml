@@ -12,7 +12,8 @@
     <picture type="frontpage" src="1793-nytaarsgave-frontpage.jpg" primary="true"/>
   </pictures>
   <!-- TODO: Opdatér det lokale facsimile, når KB har repareret PDF’ens rækkefølge af siderne 197–200. KB er kontaktet 22/10 2027; afventer svar. Se https://github.com/thabz/Kalliope/issues/2010. -->
-  <source href="https://www.kb.dk/e-mat/dod/115208002918-color.pdf" facsimile="115208002918-color-ordered.pdf" facsimile-pages-num="225">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/antologierdk/115208002918-color-ordered/000.jpg -->
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/115208002918-color.pdf" facsimile="115208002918-color-ordered.pdf" facsimile-pages-num="225">
     <title>Nytaarsgave for Damer 1793</title>
     <editor type="editor">Simon Poulsen</editor>
     <publisher>Simon Poulsen</publisher>

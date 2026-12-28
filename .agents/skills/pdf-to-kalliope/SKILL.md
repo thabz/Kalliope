@@ -11,6 +11,14 @@ required review checkpoint, deliver it as a complete GitHub pull request.
 The task is not merely to extract readable text. The result must be a faithful,
 complete, source-backed and validated Kalliope edition.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Scope
 
 Inventory the entire available PDF, including imperfect scans. For omitted

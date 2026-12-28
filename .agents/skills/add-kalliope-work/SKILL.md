@@ -8,6 +8,14 @@ description: Indsæt et nyt værk på Kalliope, kontrollér struktur, tekst, met
 Indsæt et nyt værk ensartet, kildebaseret og valideret, og gør det resterende
 menneskelige arbejde konkret og let at finde i pull requesten.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Ansvar og afgrænsning
 
 Løs selv alt, der kan afgøres pålideligt ud fra repositoryets struktur, den

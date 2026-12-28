@@ -33,7 +33,8 @@
     </picture>
   </pictures>
   <!-- Bind 63: Facsimilet kombinerer sider fra samme tryk i University of Michigans eksemplar (Google Books) og Nasjonalbibliotekets farveskanninger: 1801-01 https://urn.nb.no/URN:NBN:no-nb_digitidsskrift_2022072880016_001. 112 sider er erstattet med individuelt verificerede farvesider; øvrige sider og den samlede siderækkefølge følger Michigan-eksemplaret. -->
-  <source id="bd63" href="https://books.google.com/books?id=nWA3AAAAMAAJ" facsimile="1801-minerva-63.pdf" facsimile-pages-num="360">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/tidsskrifterdk/1801-minerva-63/005.jpg -->
+  <source facsimile-by="Google" id="bd63" href="https://books.google.com/books?id=nWA3AAAAMAAJ" facsimile="1801-minerva-63.pdf" facsimile-pages-num="360">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>63 (16. årgangs 3. bind)</volume>
@@ -43,7 +44,8 @@
     <year>1801</year>
   </source>
   <!-- Bind 64: Facsimilet kombinerer sider fra samme tryk i University of Michigans eksemplar (Google Books) og Nasjonalbibliotekets farveskanninger: 1801-05 https://urn.nb.no/URN:NBN:no-nb_digitidsskrift_2022072880016_002. 114 sider er erstattet med individuelt verificerede farvesider; øvrige sider og den samlede siderækkefølge følger Michigan-eksemplaret. -->
-  <source id="bd64" href="https://books.google.com/books?id=MmE3AAAAMAAJ" facsimile="1801-minerva-64.pdf" facsimile-pages-num="356">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/tidsskrifterdk/1801-minerva-64/005.jpg -->
+  <source facsimile-by="Google" id="bd64" href="https://books.google.com/books?id=MmE3AAAAMAAJ" facsimile="1801-minerva-64.pdf" facsimile-pages-num="356">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>64 (16. årgangs 4. bind)</volume>
@@ -61,7 +63,8 @@
     <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets Bogtrykker</printer>
     <year>1801</year>
   </source>
-  <source id="bd66" href="https://books.google.dk/books?id=72E3AAAAMAAJ" facsimile="1801-minerva-66" facsimile-pages-num="360">
+  <!-- Faksimile: https://kalliope.org/static/facsimiles/tidsskrifterdk/1801-minerva-66/005.jpg -->
+  <source facsimile-by="Google" id="bd66" href="https://books.google.dk/books?id=72E3AAAAMAAJ" facsimile="1801-minerva-66" facsimile-pages-num="360">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>66 (17. årgangs 2. bind)</volume>
