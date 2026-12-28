@@ -5447,7 +5447,8 @@ skal taust i Lunden tvende Hierter bæve.
 </head>
 <content>
 
-<text id="oehlen2002012301">
+<!-- De Kiörende angiver, hvem der synger. -->
+<text id="oehlen2002012301" ignore-tests="repeated-title">
 <head>
   <title>De Kiörende</title>
   <firstline>Fra qvalmfulde Mure</firstline>
@@ -5571,8 +5572,6 @@ Allons! Allons! Courage! Courage! Courage!
 </head>
 <body>
 <poetry>
-<nonum><center>SPADSEREGANG</center></nonum>
-
 <nonum><center><sc>En Dame.</sc></center></nonum>
 Ih hillemænd, skal vi træffes her?
 

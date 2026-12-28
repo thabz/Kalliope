@@ -12,6 +12,7 @@ import {
   collectBodyLinkIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
+  collectRepeatedTitleIssues,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,
@@ -88,6 +89,7 @@ describe('tracked work corpus', () => {
   let externalSourceLinkIssues;
   let textFollowsNoteIssues;
   let textStructureIssues;
+  let repeatedTitleIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
   let shortTitleBlockIssues;
@@ -128,6 +130,7 @@ describe('tracked work corpus', () => {
     externalSourceLinkIssues = [];
     textFollowsNoteIssues = [];
     textStructureIssues = [];
+    repeatedTitleIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
     shortTitleBlockIssues = [];
@@ -212,6 +215,7 @@ describe('tracked work corpus', () => {
       }
 
       const workDocument = parseWorkXml(xml);
+      repeatedTitleIssues.push(...collectRepeatedTitleIssues(filename, workDocument));
       for (const workhead of getElementsByTagNames(workDocument, ['workhead'])) {
         for (const note of getElementsByTagNames(workhead, ['note'])) {
           // References and images can render content without literal XML text.
@@ -497,6 +501,10 @@ describe('tracked work corpus', () => {
 
   it('does not assign first lines to titled prose-only texts', () => {
     expect(textStructureIssues).toEqual([]);
+  });
+
+  it('does not repeat an explicit title on the opening line', () => {
+    expect(repeatedTitleIssues).toEqual([]);
   });
 
   it('does not retain text title metadata identical to the title', () => {

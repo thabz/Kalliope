@@ -804,6 +804,12 @@ Hvis en tekst ingen trykt overskrift har, angives dens førstelinje i
 `<firstline>`, også ved prosa. Kalliope bruger automatisk førstelinjen som
 titel. Tilføj ikke en redaktionel titel i firkantede klammer.
 
+Gentag ikke en eksplicit `<title>` som første særskilte linje i prosa eller
+vers. Korpustesten ser bort fra forskelle på store og små bogstaver.
+En registreret førstelinje, der også bruges som titel, bevares. Har linjen
+en selvstændig funktion, fx en talerangivelse, kan den konkrete tekst få
+`ignore-tests="repeated-title"` med en begrundelse i en XML-kommentar.
+
 Brug felterne efter den trykte funktion og placering:
 
 - linjer over hovedtitlen skrives i `<suptitle>`
