@@ -8,7 +8,7 @@
   <title>Rejsebilleder fra Nord og Syd</title>
   <year>1905</year>
   <notes>
-    <note>Dedikationsblad: »Venner i Münster og Dülmen tilegnet.« Kilde: https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=11</note>
+    <note>Dedikationsblad: »Venner i Münster og Dülmen tilegnet.«</note>
   </notes>
   <pagebreaks/>
   <pictures>
@@ -30,6 +30,11 @@
   <title>Vadstena</title>
   <nofirstline/>
   <source pages="3-10"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="vadstena" relation="subject" primary="true"/>
+    <place ref="vattern" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -78,11 +83,15 @@ Naar vi Danske rejser, rejser vi helst mod Syd. Nu som for Hundrede Aar siden er
   <title>Das Grosse Vaterland</title>
   <nofirstline/>
   <source pages="13-17"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="germany" relation="subject" primary="true"/>
+    <place ref="muenster" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-DAS GROSSE VATERLAND
 Das grosse Vaterland! Ja, stort er det! Naar man sidder i Toget og lader Blikket opfange de skiftende Landskaber, kan det komme ganske overvældende over En, at nu kan man køre og køre og blive ved at køre, indtil man kommer til de store Bjærge og de gamle Stæder og de mægtige Floder — til Alperne, til Nürnberg, til Rhin og Donau. Man kan sidde og køre gennem det halve Europas Geografi og næstendels gennem det hele Europas Historie. Man er ikke længer i en Udkant af Verden, man er i Midten, i det store, centrale Rige, der i over Tusind Aar har spillet en Hovedrolle i Kristenheden.
     Egenlig begynder „Das grosse Vaterland“ allerede i Gedsertoget, saa snart man vel er kommen ind i sin Kupé, og de rejsende Tyskere rundt om En har gjort Bekendtskab og udvexlet deres Indtryk af Danmark. Det er ganske, som om man hørte danske Rejsende klage over Italien. Tyskerne fortæller hverandre, hvor grueligt de er bleven trukne op i Danmark, hvordan Opvarterne vilde snyde dem i Tivoli, hvordan Hotel<pb n="14" facs="027.jpg"/>regningen i København var talt forkert sammen, „naturligvis i Haab om, at vi i Skyndingen ikke skulde regne efter, men betale den ubeset.“ „Og intet Sted i Verden maa man give saa mange Drikkepenge som i Danmark!“ klager en. „Men Bädecker siger ogsaa,“ forsikrer en anden, „at alle de Personer, som de Rejsende faar at gøre med, moralsk set ikke er meget værd i Danmark!“
     Saaledes gaar Snakken — den samme, som føres hele Verden over blandt alle Landes Rejsende. Tilsidst bliver de hjemvendende Tyskere naturligvis enige om, at der er dog allerbedst i Tyskland.
@@ -99,12 +108,16 @@ Das grosse Vaterland! Ja, stort er det! Naar man sidder i Toget og lader Blikket
   <title>Morgen i Münster</title>
   <firstline>Nu ruster Alléens Blade</firstline>
   <source pages="18-19"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="muenster" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Nu ruster Alléens Blade,
-    det lider mod Høst.
+det lider mod Høst.
 Der kommer en Sorg og tynger
 saa svart paa mit Bryst.
 
@@ -136,6 +149,10 @@ og saa er jeg død.
   <title>Stenbilleder</title>
   <nofirstline/>
   <source pages="20-26"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="muenster" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -143,13 +160,17 @@ og saa er jeg død.
 Men endnu lever jeg, og jeg staar paa Domkirkepladsen i Münster. I Anlæget omkring Domkirken falder Bladene gule fra de store Linde, og det er Solskin, et fint, efteraarsagtigt Solskin i den friske Morgen. Jeg staar og betragter Domkirkens Sideportal, ad hvilken mange Mennesker gaar ud og ind til Messe. Men jeg bliver staaende udenfor, thi der er ved Siden af denne Portal en Statue, som har fanget min Opmærksomhed, og som jeg giver mig til at betragte og granske nøje.
     Det er en St. Mikael, som danner Pendant til en St. Georg paa den anden Side Portalen. Den staar paa en Konsol med romansk Ornamentik, men over den er en gothisk Baldakin. Hovedets Form er meget ædel, Profilen næsten græsk, Hagen kraftig. Et Pandebaand, der fortil bærer et liljeformet Kors, holder det kraftige Haar sammen. Ansigtsudtrykket er kvindelig blidt, Blikket tankefuldt sænket. Den unge, stærke Skikkelse er et Udtryk for hvilende Styrke. Et Panser omgiver Brystet, fra Midjen falder en kort Kjortel ned i naturlige Folder. Benenes Holdning er fri og fast, højre Ben er<pb n="21" facs="034.jpg"/>strakt, venstre let bøjet — en Stilling, der ikke er mindre fri og naturlig end den, hvorfor Donatellos berømte St. Georg prises. Den sænkede Højre holder et Sværd, paa den bøjede venstre Arm, ikke langt fra Albuen, hænger et lille Skjold, og venstre Haand lukker sig om en Lænke, hvormed den overvundne Drage under Engleheltens pansrede Ben og sandalbeskyttede Fødder er bunden. Mikael staar paa Dragens Hoved, og ud mellem det halvaabne Slangegabs Tænder hænger en ormeformet Tunge. Den skællede Krop bugter sig op bag Englen og er sindrigt anvendt til Støtte for Figuren. Ærkeenglens Arme er upansrede, klædte i posede Ærmer, der holdes sammen af et Par Baand og er knappede stramt om Haandleddet. Det er umuligt at tænke sig en samtidig mere yndefuld og kraftig Skikkelse end denne St. Mikael — end ikke den tidlige italienske Renaissance har frembragt noget bedre.
     Dens Pendant, St. Georg, er langt mindre betydelig, mest Harnisk og Klædebon. Under hver af Statuerne er der en Indskrift; den under St. Mikael lyder:
-BEATO | ARCHANGELO | MICHA
-ELI | VRBIS | NOVE | DEFENSORI
-        | PACIFICO |
+
+<center><span lang="la">BEATO | ARCHANGELO | MICHA</span></center>
+<center><span lang="la">ELI | VRBIS | NOVE | DEFENSORI</span></center>
+<center><span lang="la">| PACIFICO |</span></center>
+
 Under St. Georg staar der:
-DIVO | MARTYRI | GEORGIO
-VRBIS | NOVE | PROTECTORI
-        | FORTISSIMO |
+
+<center><span lang="la">DIVO | MARTYRI | GEORGIO</span></center>
+<center><span lang="la">VRBIS | NOVE | PROTECTORI</span></center>
+<center><span lang="la">| FORTISSIMO |</span></center>
+
 <pb n="22" facs="035.jpg"/>    Under St. Mikaels og St. Georgs Beskyttelse er det, at denne nyere Del af Münster, hvori Domkirken ligger, er bleven bygget.
     Gennem Portalen træder jeg omsider ind i den rummelige Forhal, hvorfra en Dobbeltdør fører ind til Kirken. Jeg befinder mig her overfor nye Kunstværker. Rundt Væggene staar som en Frise legemsstore Apostel- og Evangelistskikkelser paa figurbaarne Fodstykker, og der løber hen under dem, hele Rummet omkring, en dekorativ Rundstav med alle Slags Figurer mellem romanske Rankeslyngninger. Og idet jeg nu lader alle disse Figurer virke paa mig én for én, fører deres naive Kunst med al sin af Virkeligheden indsugede Magt mig tilbage til hine primitive og dog saa mangfoldige Aarhundreder, da denne Kirke blev bygget og denne Rundstav hugget af en eller anden omhyggelig og samvittighedsfuld Mester Steinmetz.
     Her ser jeg da Jægere drage ud til Hest, blæsende af fuldt Bryst og muntert Sind i deres Horn. Foran dem springer deres Hunde, slanke Mynder, der halsende og med vidtopspilede Øjne farer hen mellem Ornamentikens Drueranker; en af dem sætter allerede Tand i en usselig Hare, en anden jager en stolt flygtende Hjort.
@@ -177,7 +198,14 @@ VRBIS | NOVE | PROTECTORI
 <head>
   <title>Dülmen</title>
   <nofirstline/>
+  <notes>
+    <note editorial="true">Versene på s. 52 er fra Clemens Brentanos <i>Romanzen vom Rosenkranz</i>, <a poem="brentano2026122801,89-92">XV, v. 89–92</a>. I udgaven ved Alphons Maria von Steinle (1912) står der »Denn« og »Still« for »Herr« og »sanft«.</note>
+  </notes>
   <source pages="27-52"/>
+  <keywords>prosa,brentano</keywords>
+  <places>
+    <place ref="duelmen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -197,12 +225,23 @@ VRBIS | NOVE | PROTECTORI
     „O barmhjærtige Gud! Se hen til din elskede Søns Jesu helligste Hjærte, hvori du har Velbehag, lad dig forsone ved det kostbare Blod, der saa rigelig er udrundet af hans Side for vore Synder, og und os Tilgivelse og Forladelse. Se, vi bede dig ydmygt, at vi herefter maa opfyldes af saa gavnlig Frygt, Skræk og Had overfor al Synd, at vi hellere maa vælge alle optænkelige Lidelser end at begaa en eneste Synd. Det give du os ved Jesum Kristum Vor Herre. Amen.“
     Denne Bøn stod under Billedet, men ovenover var følgende simple Vers, som jeg i al dets Enfoldighed hidsætter paa Tysk:
 </prose>
-<poetry lang="de">
-<pb n="34" facs="047.jpg"/>O Jesu Herz, du willst die Leiden,
+
+<pb n="34" facs="047.jpg"/><text id="anonymde2026122801" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>O Jesu Herz, du willst die Leiden</firstline>
+  <source pages="34"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
+O Jesu Herz, du willst die Leiden,
 und es ist unsrer Sünde Schuld.
 Uns bist du eine Quell der Freuden,
 voll Langmuth, Liebe und Geduld.
 </poetry>
+</body>
+</text>
+
 <prose>
     Jeg havde læst om Anna Katharina Emmerich — hun spiller jo saa stor en Rolle i Clemens Brentanos Liv — men først her gik det op for mig, hvad hun virkelig havde været. Jeg havde læst om hendes Stigmatisation, om hendes Liv i stadig Lidelse, næsten uafbrudt Bøn, brændende Kærlighed til den Korsfæstede og inderlig Længsel efter at omdannes efter hans Billede. Men først her <i>realiserede</i> jeg — som Englænderne siger — hvad jeg havde læst, først her forstod jeg — hvad Clemens Brentano saa uendelig stærkere maa have forstaaet — hvor dybt, dybt forskelligt et Liv som Anna Katharinas, der helt var baaret af enfoldig, urokkelig Tro, er fra en moderne Romantikers af kløgtige Tvivl gennemhullede Livsanskuelse og i megen og mange Slags Blødagtighed nedsænkede Livsførelse. Jeg fatter, hvad der har bevæget sig i den Hjemløseste af alle Hjemløses Hjærte, da han efter et af sine første Besøg ved Anna Katharinas Sygeleje nedskrev følgende Ord: „Denne stakkels uvidende Bondepiges barnlige Uskyld, Fred, Taalmodighed og dybe Visdom i aandelige Ting bringer mig saa levende til at føle mit eget Livs elendige, syndige, forvirrede Tilstand og de fleste Menneskers forkerte Livsførelse og viser mig Værdien af hine tidlig mistede Goder,<pb n="35" facs="048.jpg"/>som jeg nu græder hjærtelige Angerens Taarer efter: Enfold, Tro og Uskyldighed“ . . . Da jeg atter gaar ned ad de Trin, der forbinder Anna Katharinas Stue med det større Værelse, er det, som var ogsaa jeg kommen til at se anderledes paa mig selv, end blot et Øjeblik før.
     Foruden Søsteren, der lukkede mig op, har nu Pater Thomas Wegener, som netop for Øjeblikket opholder sig i Dülmen — han boer ellers i Klostret Münnerstadt i Bayern — indfunden sig og staar foran mig i Augustinermunkenes sorte Ordensdragt, der er os Danske saa kendt fra Billedet af Luther i Worms. Da Pater Wegener hører om min Interesse for Anna Katharina, giver han mig Anvisning til at finde de forskellige ovennævnte Bygninger, hvor hun har haft Bopæl; ligeledes raader han mig til at tage til Koesfeld, en nærliggende By, hvor Anna Katharina opholdt sig som ung, og derfra gaa til hendes Fødeby Flamske.
@@ -231,7 +270,15 @@ voll Langmuth, Liebe und Geduld.
     Længere inde samler Skoven sig tættere om den grønne Græsvej, der bred og lige strækker sig Bakke op og Bakke ned, endeløs til begge Sider. Tilsidst er jeg i høj, smuk Fyrreskov. Vejen er brun af faldne Naale, Luften krydret af røgelseagtig Harpixduft. Mine Skridt er lydløse i det bløde Naaletæppe, jeg hører ingen anden Lyd end det stadige, stille Sus af Vind i Kronerne højt oppe, stigende, synkende, atter stigende. De røde, ranke Stammer rokker svagt til og fra.
 <pb n="45" facs="058.jpg"/>    Og herinde i denne højtidelige Skovensomhed naaer jeg den syvende Korsvejs-Station. Barok-Relieffet, der forestiller Jesu Hudstrygelse, er overbygget med et ottekantet Kapel. Under hvert Stationsbilled er et Vers, som den Korsvejvandrende kan bede; jeg standser og læser her følgende gammeldags Linjer:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122802" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Blosz und nackend angebunden</firstline>
+  <source pages="45"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 Blosz und nackend angebunden
 Wie ein Dieb musz Jesus stehn,
 Ganz zergeiszelt, voller Wunden,
@@ -241,10 +288,21 @@ Will betrachten jederzeit,
 Dasz vergossne Blut bewege
 Jesum zur Barmherzigkeit.
 </poetry>
+</body>
+</text>
+
 <prose>
     Jeg har naaet dette Sted i Løbet af en god Time; Vejen bøjer nu og vender i ret Vinkel tilbage til Koesfeld. Under de høje Naaletræer staar Station efter Station. Her er den ottende, overskrevet „Die Crönung“, Tornekroningen. Verset lyder:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122803" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Ihr Weltkinder, was braviret</firstline>
+  <source pages="45"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 Ihr Weltkinder, was braviret?
 Kombt herbey zu dieser Frist.
 Seht wie Jesus wirt Tractiret
@@ -254,11 +312,22 @@ Jesus Leidet mit Unrecht,
 Dasz hab Ehr und Freud desz Hertzen
 Der so theur erkauffte Knecht.
 </poetry>
+</body>
+</text>
+
 <prose>
     Den niende Station, „Jesus falder med Korset“, er ikke fri for at være noget af et Kunstværk. Jesus griber i Faldet for sig med højre Haand, og der er i<pb n="46" facs="059.jpg"/>hans jødisk formede Ansigt et gribende Udtryk af taalmodig baaren Ydmygelse og stille Kval. Reliefets Baggrund er farvet — man ser Jerusalems røde og blaa Tegltage med Kirkespir og Klokketaarne (o Anakronisme!) Dette Billede er anbragt paa Ydersiden af et stort Kapel, der ligger midt i en frodig Grønsværsplads under stille Linde og susende Popler. Lige overfor er et hyggeligt Værtshus, hvor hvidmalede Borde og Bænke staar paa Murstensfortovet under Lindene foran Huset.
     Herfra til Koesfeld er atter Chaussé, Skoven er forbi. Paa Indvejen passerer jeg endnu en hel Række Stationer — der er endda flere end de almindelige fjorten. Helt inde ved Byen er rejst et mægtigt Stenkrucifix med følgende Strofe hugget ind i Fodstykket:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122804" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Nichts so schrecklich ist gesehen</firstline>
+  <source pages="46"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 Nichts so schrecklich ist gesehen,
 Nie gehört solch Ach und Weh,
 Als an Jesu ist geschehen
@@ -268,6 +337,9 @@ Wann gedenk mich grauset sehr.
 Weil für mich dasz nicht verderbe,
 Am Kreuz stirbt mein Gott und Herr.
 </poetry>
+</body>
+</text>
+
 <prose>
     Der er en Tone i denne Rytme, som uvilkaarligt minder mig om Choralerne i Bachs Passioner, og Versene her paa den Koesfelder-Korsvej er vel ogsaa nok samtidige med den klassiske lutherske Salmesang.
     Jeg har været over to Timer om min Rundgang; Klokken var halvtolv, da jeg gik ud af Süringerthor, og<pb n="47" facs="060.jpg"/>mangler et Kvarter i to, nu jeg kommer ind ad Holtwickerstrasse. Jeg forstaar, at en Kvinde, og ved Nattetid, ikke har kunnet tilbagelægge Vejen meget hurtigere. Og jeg begriber, at denne Koesfelder Korsvej, vandret Gang efter Gang Aar efter Aar — Anna Katharinas Ophold her i Byen varede fra 1786 til 1794 — ikke har kunnet andet end have en mægtig Indflydelse paa den unge Bondepiges aandelige Udvikling. Paa disse lange Vandringer i Nattens Tavshed og Ensomhed, i Maaneskin eller ved Stjærneskær, har hun ret kunnet indleve sig i hin store Tanke, der danner Kristendommens Midtpunkt, og hvorover svundne Aarhundreder uafladelig grublede — den almægtige Gud er aabenbaret i den lidende og korsfæstede Jesus af Nazareth. „<i>Hvo</i> døer paa Korset, <i>hvorfor</i> døer han, <i>for hvem</i> døer han?“ At tænke ret derpaa maa fylde et Menneskehjærte med de største, højtideligste Følelser. Koesfelder-Korsvejen var Anna Katharinas Skole til Indøvelse i Kristendom.
@@ -291,10 +363,14 @@ sanft entschlummert, ohne Schmerzen.
 
 <text id="joergensen2026122806">
 <head>
-  <suptitle>Düsseldorf</suptitle>
   <title>Düsseldorf</title>
   <nofirstline/>
   <source pages="55-59"/>
+  <keywords>prosa,heine</keywords>
+  <places>
+    <place ref="duesseldorf" relation="subject" primary="true"/>
+    <place ref="rhine" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -316,10 +392,15 @@ Allerede Navnet vækker en Misstemning til Live i En. Er det Mindet om Düsseldo
 
 <text id="joergensen2026122807">
 <head>
-  <suptitle>Würzburg</suptitle>
   <title>Würzburg</title>
   <nofirstline/>
+  <!-- Heine-citaterne s. 66–67 svarer til begyndelsen af heine2002020319 i Buch der Lieder (1827). -->
   <source pages="63-67"/>
+  <keywords>prosa,heine</keywords>
+  <places>
+    <place ref="wuerzburg" relation="subject" primary="true"/>
+    <place ref="main-river" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -369,15 +450,18 @@ in diesem Hause wohnte mein Schatz!
 
 <text id="joergensen2026122808">
 <head>
-  <suptitle>Aachen</suptitle>
   <title>Aachen</title>
   <nofirstline/>
   <source pages="71-74"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="aachen" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
-Alle Aachens Klokker ringer, da jeg ved Aftentid staar ud af Iltoget fra Køln og for første Gang befinder mig i den gamle frankiske Kejserstad. Og under Aftenklokkernes rungende Ringen naar jeg Hotellet, hvor et gammelt Vers til Aachens Ære slaar mig i Møde fra Væggen midt for Trappen — et gammelt latinsk Vers, malet med gothiske Bogstaver og snørklede Initialer — URBS AQUENSIS, URBS REGALIS, REGNI SEDES PRINCIPALIS, PRIMA REGUM CURIA. Hastigt søger jeg da ud igen, for inden Sommernatten falder at se den By, som en Gang var det hellige romerske Riges Hovedsæde, Staden ved Kilderne, Karl den Stores Stad . . .
+Alle Aachens Klokker ringer, da jeg ved Aftentid staar ud af Iltoget fra Køln og for første Gang befinder mig i den gamle frankiske Kejserstad. Og under Aftenklokkernes rungende Ringen naar jeg Hotellet, hvor et gammelt Vers til Aachens Ære slaar mig i Møde fra Væggen midt for Trappen — et gammelt latinsk Vers, malet med gothiske Bogstaver og snørklede Initialer — <span lang="la"><sc>Urbs Aquensis, urbs regalis, regni sedes principalis, prima regum curia.</sc></span> Hastigt søger jeg da ud igen, for inden Sommernatten falder at se den By, som en Gang var det hellige romerske Riges Hovedsæde, Staden ved Kilderne, Karl den Stores Stad . . .
     Et Instinkt fører mig opad, gennem gamle, snævre Gader. Midt paa en Hovedgade, jeg gaar over, staar et stort Stenkrucifix, over en Klosterport er en Sta. Clara — og saa staar jeg med ét for Domkirken . . .
     Hvilken urimelig Bygning! Dette ottekantede Midterkapel med sin altfor høje Kuppel. Og saa det gothiske Kor, med sine store, brogede Vinduer, sine Sidekapeller, Fialer, Stenhelgener og Blomsterspir. Endelig paa den anden Side Kuplen et firkantet, nøgternt Taarn, hvortil en lille, romansk Bro fører<pb n="72" facs="085.jpg"/>over — og ved Taarnets Fod lave, barokagtige Udbygninger . . .
     Domkirken er lukket, men fra et lille gothisk Kapel overfor Korslutningen skinner mange Lys ud gennem den aabne Dør. Jeg gaar et Øjeblik ind; der er fuldt til Trængsel af Mennesker; langt borte beder en Gejstlig Rosenkransen for — og nu skyller Menighedens Svar frem, som en Vædske, der med ét koger op: „Heilige Maria, Mutter Gottes, bitt’ für uns arme Sünder, jetzt und in der Stunde unsres Todes. Amen.“ Jeg er i „das schwarze Aachen“, det klerikale Rhinlands mest klerikale By . . .
@@ -398,12 +482,18 @@ Alle Aachens Klokker ringer, da jeg ved Aftentid staar ud af Iltoget fra Køln o
   <title>Dülmen</title>
   <firstline>Paa Vejen fra Køln og til Hamborg</firstline>
   <source pages="77-78"/>
+  <keywords>lyrik,brentano</keywords>
+  <places>
+    <place ref="duelmen" relation="subject" primary="true"/>
+    <place ref="cologne" relation="setting"/>
+    <place ref="hamburg" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Paa Vejen fra Køln og til Hamborg
-    farer jeg Dülmen forbi —
+farer jeg Dülmen forbi —
 Stemplet slaar under Toget
 sin hastige Melodi.
 
@@ -445,6 +535,7 @@ sin rastløse Melodi.
   <title>Borgruin</title>
   <firstline>Solskin over Ruiner</firstline>
   <source pages="78-79"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -487,6 +578,10 @@ og lytte til Fugl og til Brise!
   <title>Säntis</title>
   <firstline>Stille, stille, der rører sig ej</firstline>
   <source pages="80-81"/>
+  <keywords>lyrik,anafor</keywords>
+  <places>
+    <place ref="saentis" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -524,6 +619,7 @@ saa ser jeg dig atter skinne!
   <title>La Sera</title>
   <firstline>Oliven, Cypresser, en Himmel af Guld</firstline>
   <source pages="81-82"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -551,6 +647,7 @@ jeg kan dig aldrig forglemme!
   <title>Klosterhave</title>
   <firstline>Ferskentræerne blomstrer</firstline>
   <source pages="82-83"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -593,12 +690,17 @@ fuldmodne Frugter bære!
   <title>Beuron</title>
   <nofirstline/>
   <source pages="87-94"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="beuron" relation="subject" primary="true"/>
+    <place ref="danube" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<epigraph>
+<epigraph lang="de">
 Ach, Thal von Beuron, wenn ich dein gedenke . . .
-(Ak, Dal ved Beuron, naar paa dig jeg tænker . . .)
+<span lang="da">(Ak, Dal ved Beuron, naar paa dig jeg tænker . . .)</span>
 </epigraph>
 <prose>
 Det er ikke første Gang, at den, der skriver disse Linjer, sætter Pennen til Papiret for at fortælle om Beuron. Det skete første Gang i „Rejsebogen“, som udkom 1895; senere udgav jeg en særlig, lille Bog med Titlen „Beuron“ og i Romanen „Vor Frue af Danmark“ er ogsaa mangt et Træk af Klosterlivet i Beuron benyttet.
@@ -620,7 +722,7 @@ Det er ikke første Gang, at den, der skriver disse Linjer, sætter Pennen til P
     Men først og fremmest har Beuron for mig en inderlig Stemning af <i>Hjem</i>. At komme dertil, som jeg nu er kommen flere Gange siden mit første Besøg — hver Gang at faa det samme Værelse anvist, den samme Gæstecelle, hvor alt staar, som da man for Aaringer siden forlod det — efter et venligt Godnat af Gæstepateren at blive ladt ene — at aabne sit Vindu og føle Beurons vidunderlig dybe Fred og Stilhed stige op om sig fra den nattedunkle Jord, synke ned fra de straalende Stjærner . . .
     Og saa den næste Morgen søge gennem de vante Gange ud i Haven. Maaske har det frossen lidt om Natten, men nu skinner Solen stærkt og foraarsagtigt, Bogfinkerne kvidrer, og Stærene fløjter lange, trilrende Fløjt. Og ligeoverfor staar Bjærgskovene helt røde af Knopper under den lette Morgendis, og er det en Søndag, saa ringer det til Kirke fra Byerne oppe paa Højsletten til begge Sider af Dalen — og da er det, som om Himmeriges Klokker ringede over Ens Hoved . . .
     Men kommer saa atter Aftenen, da samles man med Munkene til Dagens sidste Bøn i den skumrende Kirke. Og naar Bønnen er endt, gaar alle bort i Tavshed — sagte bevæger de sorte, kutteklædte Skikkelser sig gennem de lange Gange, hvor kun her og der en<pb n="94" facs="107.jpg"/>enkelt Lampe brænder . . . Og atter er det Freden, den dybe, dulmende Fred, den læskende, livsalige Stilhed, den milde, kvægende, stjærnestraalende Nat, saa vidunderlig fjærnt fra Verden og de store Stæder ...
-    Ach, Thal von Beuron, wenn ich dein gedenke!
+    <span lang="de">Ach, Thal von Beuron, wenn ich dein gedenke!</span>
 </prose>
 </body>
 </text>
@@ -629,7 +731,22 @@ Det er ikke første Gang, at den, der skriver disse Linjer, sætter Pennen til P
 <head>
   <title>Et Døgn i Überlingen</title>
   <nofirstline/>
+  <pictures>
+    <picture type="illustration" src="1905-suso.jpg" href="https://kdih.badw.de/datenbank/handschrift/36/0/4">
+      Den mystiske vej. Illustration til Heinrich Seuses <i>Das Exemplar</i>, Strasbourg, ca. 1365–1370. Koloreret pennetegning på pergament. Bibliothèque nationale et universitaire de Strasbourg, ms. 2929, bl. 82r. Håndskriftets blade måler 212–215 × 165–168 mm.
+      <!-- KdiH 36.0.4, fig. 80. Tegneren og billedfeltets præcise mål er ikke oplyst. Digitalisering: https://gallica.bnf.fr/ark:/12148/btv1b10224795t -->
+      <!-- Gengivelse fra BNU Strasbourg via Wikimedia Commons, PD-Art, uændret: https://commons.wikimedia.org/wiki/File:Vie_du_bienheureux_Suso_ms_2929_Strasbourg_f_169.jpg -->
+      <!-- metadata checked: 2026-12-28 -->
+    </picture>
+  </pictures>
+  <!-- Versparrene s. 103–104 står på tegningen i Heinrich Seuses Exemplar. Jørgensen henviser til Denifles udgave efter s. 302. Se gengivelsen i Johannes Jørgensen Selskabets Nyhedsbrev 2020, nr. 1, s. 5. https://johannesjoergensenselskabet.dk/3b%20Nyhedsbreve/Nyhedsbreve/Nyhedsbrev%202020.1.pdf#page=5 -->
   <source pages="97-105"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="ueberlingen" relation="subject" primary="true"/>
+    <place ref="lake-constance" relation="setting"/>
+    <place ref="konstanz" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -655,38 +772,93 @@ Jeg havde i min „Rejsebog“ behandlet Überlingen meget ilde. Den gamle, tysk
     Det er den samme Opfattelse af Forholdet mellem den himmelske og den jordiske Kærlighed, som kommer<pb n="103" facs="116.jpg"/>frem i den Tegning, ved hvis Hjælp Suso har villet forklare hele sit mystiske System (gengivet i Denifles Udgave, efter Side 302).
     Her ser man først et Par Elskende, der kærtegner hinanden mellem Blomster. Men over dem staar <i>der tod</i> med Leen, rede til at høste alt, deres Elskov vil saa, og til yderligere Forklaring hedder det i et Vers ved Siden af:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122805" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Das ist der welt minne</firstline>
+  <source pages="103"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 <i>Das ist der welt minne,</i>
 <i>Die nimpt mit iamer ain ende.</i>
 </poetry>
+</body>
+</text>
+
 <prose>
     Derfor ser man ogsaa i det næstfølgende Billed Manden knæle ned, og hans Tanke er udtrykt i Verset under ham:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122806" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Minen ker wil ich zu got nemen</firstline>
+  <source pages="103"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 <i>Minen ker wil ich zu got nemen</i>
 <i>wann dz ist gar ain kurtzes leben.</i>
 </poetry>
+</body>
+</text>
+
 <prose>
     Han vender sig til Gud af den simple Grund, at Livet er kort. I Højde med Manden er en anden Tegning, hvor man ser Kvinden fra før som Nonne. Ogsaa hun beder, og under hende staar:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122807" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Gelassenheit mich beroben wil</firstline>
+  <source pages="103"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 <i>Gelassenheit mich beroben wil</i>
 <i>wa min ie was zevil.</i>
 </poetry>
+</body>
+</text>
+
 <prose>
     Hvad hun har haft for meget og med for stor Vilje og Lyst, det lader hun nu altsammen fare. Højere oppe ser man derfor en ny Nonneskikkelse, der holder et Krucifix i Haanden. Og om hende hedder det:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122808" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Ach lug wie ich muss sterben</firstline>
+  <source pages="103"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 <i>Ach lug wie ich muss sterben</i>
 <i>un mit Cristo gekrutzget werden.</i>
 </poetry>
+</body>
+</text>
+
 <prose>
 <pb n="104" facs="117.jpg"/>    Hun maa, som Apostlen siger, dø og korsfæstes med Kristus. Men naar det er sket, saa antager Mennesket ogsaa Engleskikkelse, en Glorie lyser om dets Hoved, og Sjælen flyver op som en Fugl og bygger sin Rede i Gud Faders Haand:
 </prose>
-<poetry lang="de">
+
+<text id="anonymde2026122809" author="anonymde" lang="de" context-indent="8" context-font-size="small">
+<head>
+  <firstline>Ich bin in got vergangen</firstline>
+  <source pages="104"/>
+  <keywords>lyrik</keywords>
+</head>
+<body>
+<poetry>
 <i>Ich bin in got vergangen</i>
 <i>nieman kan mich erlangen.</i>
 </poetry>
+</body>
+</text>
+
 <prose>
     Saaledes fører Susos Verdensanskuelse, ligesom Dantes, i denne <i>Divina Commedia,</i> der er tegnet med uøvet Haand paa et eneste Blad Pergament, Mennesket til dets Bestemmelse — fra Jorden gennem Lutringen til Paradiset, fra Glæden over en dødelig Kvindes Øjne, som skal briste, og hendes Læber, som skal blegne, til Beskuelsen af den højeste Skønheds Aasyn, som i Evigheders Evighed aldrig skal ældes og dø . . .
     Efter at have forladt Susohaus gaar jeg endnu lidt rundt i Überlingen. Jeg standser udenfor det gamle Lavshus nede ved Stranden, bygget omtrent 1470, og smykket med moderne, men gode Fresker, der i store Træk skildrer Stadens Historie gennem dens berømte Mænd. „Kaiser Friedrich Rothbart war allhier Anno 1187,“ saaledes hedder det under Barbarossas Billed. „Eberhard Rab lægger 1350 Grundstenen til Domkirkens Kor“, lyder Indskriften under den næste Freske. Saa følger Suso i sin Dominikanerkutte, med Bog og Lys, Lægen Andreas Reichlin, hvis Hus jeg igaar Aftes gik forbi oppe ved den øvre Byport, Krønikeskriveren Jakob Reutlinger, død 1611 osv. osv.<pb n="105" facs="118.jpg"/>Midt paa Huset ser man et stort Slagmaleri — det er Überlingens Borgere, som 1634 ved Hellthor slaar Svenskernes Storm paa Byen tilbage. Farven i dette Billed er udmærket, de Kæmpendes ophidsede Ansigtsudtryk fortræffeligt gengivet, og alle Billederne skyldes dog stedlige Kunstnere — <i>Brødrene Mezger, Überlingen,</i> staar der sirlig malet i Hjørnet af det store Slagbillede.
@@ -700,6 +872,10 @@ Jeg havde i min „Rejsebog“ behandlet Überlingen meget ilde. Den gamle, tysk
   <title>Perugia</title>
   <nofirstline/>
   <source pages="109-115"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="perugia" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -769,6 +945,15 @@ Bjærgene farves violette, og Jorden, hvoraf Oliventræerne gror, bliver gyldenb
   <title>Sydpaa!</title>
   <nofirstline/>
   <source pages="119-122"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="munich" relation="setting"/>
+    <place ref="innsbruck" relation="setting"/>
+    <place ref="verona" relation="setting"/>
+    <place ref="bologna" relation="setting"/>
+    <place ref="florence" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -792,13 +977,28 @@ Der er et Sagn om, at man ingen Glæde har af det, man opnaar ved en Troldmands 
   <title>Via di Sette Sale</title>
   <nofirstline/>
   <source pages="123-127"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="via-di-sette-sale" relation="subject" primary="true"/>
+    <place ref="rome" relation="setting"/>
+    <place ref="colosseum" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<prose>
-    I Roma er en Gade,
-</prose>
+<text id="joergensen2026122834">
+<head>
+  <firstline>I Roma er en Gade</firstline>
+  <source pages="123"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="via-di-sette-sale" relation="subject" primary="true"/>
+    <place ref="rome" relation="setting"/>
+  </places>
+</head>
+<body>
 <poetry>
+I Roma er en Gade,
 Via di Sette Sale,
 der hørte jeg en Morgen
 mit Hjærte til mig tale.
@@ -813,6 +1013,9 @@ blandt Blomster og blandt Blade —
 saadan begyndte mit Hjærte
 i denne romerske Gade.
 </poetry>
+</body>
+</text>
+
 <prose>
 Thi noget skønnere end Via di Sette Sale finder man vanskeligt i Rom. Den udspringer ved den nye, brede Via dello Statuto, ikke langt fra den gamle Kirke S. Martino ai Monti. Sit Navn har den af en Ruin, „De syv Sale“, der findes her paa den øverste, endnu ubebyggede Højderyg af Esqvilinerbjærget — Rester, siger man, af de Vandbeholdere, der forsynede Titus’ Thermer med Vand.
     Men det var ikke for de gamle Vandbeholderes Skyld, at mit Hjærte begyndte at klukke i Via di Sette<pb n="124" facs="137.jpg"/>Sale. Det var for Solens Skyld, for Fredens, Ensomhedens og Stilhedens Skyld.
@@ -834,7 +1037,14 @@ Thi noget skønnere end Via di Sette Sale finder man vanskeligt i Rom. Den udspr
 <head>
   <title>Bogen om Brandes</title>
   <nofirstline/>
+  <notes>
+    <note editorial="true">Alfred Ipsens <i>Georg Brandes. En Bog om Ret og Uret</i> udkom i tre bind 1902–1903. Begge citater på s. 131 er fra bind II (1902). »Trods mod Nogen« står på s. 208 <a href="https://www.kb.dk/e-mat/dod/130009869795-bw.pdf#page=405">↬</a> og »Døden« på s. 103–104 <a href="https://www.kb.dk/e-mat/dod/130009869795-bw.pdf#page=300">↬</a>.</note>
+  </notes>
   <source pages="128-132"/>
+  <keywords>essay,ipsen,brandes</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -877,6 +1087,11 @@ Det er efter en Vandring udenfor Roms Porte, at jeg sætter mig til at skrive di
   <title>Romerske Indtryk</title>
   <nofirstline/>
   <source pages="133-136"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="rome" relation="subject" primary="true"/>
+    <place ref="piazza-del-popolo" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -914,6 +1129,10 @@ Der hænger paa en af Hovedgaderne i Rom et stort Kort i et Boghandlervindue, et
   <title>Maria Goretti</title>
   <nofirstline/>
   <source pages="137-142"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="nettuno" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -963,6 +1182,11 @@ Af danske Blade har den, der skriver disse Linjer, erfaret meget om det nylig be
   <title>Ungdom</title>
   <nofirstline/>
   <source pages="143-149"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1019,6 +1243,10 @@ Medens „de Bedste“ i <i>dansk</i> Ungdom — ifølge en Artikel af Valdemar 
   <title>Kultur</title>
   <nofirstline/>
   <source pages="150-154"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="vatican-city" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1055,6 +1283,10 @@ Det hændte mig under et Besøg i Raffaels Loggier ikke at kunne finde ud af et 
   <title>Barbari</title>
   <nofirstline/>
   <source pages="155-159"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1094,12 +1326,15 @@ Der har hjemme i Danmark været afholdt et Diskussionsmøde om følgende Emne: �
   <title>Om at Læse</title>
   <nofirstline/>
   <source pages="160-163"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
----
-
 Der er vistnok i hele den civiliserede Verden faa Lande, hvor der læses mere end i Danmark. Man taler saa ofte om Nordens aandelige Overlegenhed over Syden og vil udlede den større Dannelse under højere Breddegrader af en Overlegenhed i Nationalkarakteren. Men hvorledes hændte det ikke den, der skriver dette, under et Sommerophold i Sverig? Under en Samtale med en Landsmand, en hæderlig Skipper paa en fynsk Skude, kom vi til at drøfte Forholdet mellem dansk og svensk Almueundervisning, Folkeoplysning o. s. v. Og da udbrød min brave Landsmand paa vort fælles Modersmaal:
     „Herovre er de hundre’ Aar tilba’e i Ti’en!“
     Hvilket er ganske rigtigt. De er virkelig i Sverig hundrede Aar tilbage i Tiden. Ellers havde Romaner som Selma Lagerlöfs ikke været mulige.
@@ -1130,6 +1365,12 @@ Der er vistnok i hele den civiliserede Verden faa Lande, hvor der læses mere en
   <title>Cimabue</title>
   <nofirstline/>
   <source pages="164-169"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="florence" relation="mentioned"/>
+    <place ref="siena" relation="mentioned"/>
+    <place ref="pisa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1172,6 +1413,10 @@ Intet er i vore Dage saa fint som at <i>rehabilitere</i>. At bevise, at Lucrezia
   <title>Et Alternativ</title>
   <nofirstline/>
   <source pages="170-175"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1222,6 +1467,10 @@ Fred med Dig — <i>men sluk Din Fakkel ud!</i>
   <title>En Reform</title>
   <nofirstline/>
   <source pages="176-182"/>
+  <keywords>essay,carducci</keywords>
+  <places>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1269,6 +1518,10 @@ Fred med Dig — <i>men sluk Din Fakkel ud!</i>
   <title>Selvhævdelse</title>
   <nofirstline/>
   <source pages="183-190"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1320,6 +1573,10 @@ Der var en Gang — det er forresten ikke saa længe siden — en dansk Forfatte
   <title>I Desclées Læsestue</title>
   <nofirstline/>
   <source pages="191-195"/>
+  <keywords>essay</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1345,6 +1602,12 @@ Et Par Skridt fra Santa Maria sopra Minerva, i Via S. Chiara, ligger det store B
   <title>Afsked</title>
   <nofirstline/>
   <source pages="196-200"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="frascati" relation="mentioned"/>
+    <place ref="rocca-di-papa" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1368,6 +1631,12 @@ Der er kommen Sommerhede over Rom, skønt det endnu kun er midt i Maj, og vi tæ
   <title>Hjemkomst</title>
   <nofirstline/>
   <source pages="201-205"/>
+  <keywords>prosa</keywords>
+  <places>
+    <place ref="denmark" relation="setting" primary="true"/>
+    <place ref="korsor" relation="setting"/>
+    <place ref="great-belt" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1408,6 +1677,12 @@ Hjemkomst — <i>Heimkehr</i> . . .
   <title>Sentimental Pilgrimsfærd</title>
   <nofirstline/>
   <source pages="209-212"/>
+  <keywords>prosa,claussen</keywords>
+  <places>
+    <place ref="nyborg" relation="setting" primary="true"/>
+    <place ref="odense" relation="setting"/>
+    <place ref="svendborg" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
