@@ -126,6 +126,19 @@ ${markers}
     );
   });
 
+  it('counts text title blocks spanning pages before the first verse', () => {
+    const xml = `<kalliopework><workhead><pagebreaks/></workhead><workbody>
+      <text id="a"><head><title>Digt</title>
+        <titleblock><part type="sub"><line>A</line><line>B</line>
+          <line><pb n="2" facs="002.jpg"/>C</line></part></titleblock>
+        <source pages="1-3"/>
+      </head><body><poetry>Vers<pb n="3" facs="003.jpg"/>Slut</poetry></body></text>
+    </workbody></kalliopework>`;
+    expect(collectPageBreakIssues('work.xml', xml)).toEqual([]);
+    expect(collectPageBreakIssues('work.xml', xml.replace('pages="1-3"', 'pages="1-2"')))
+      .toContain('work.xml: text a with pages="1-2" requires 1 <pb> elements, but found 2.');
+  });
+
   it('requires facs filenames on page breaks in declared works', () => {
     const xml = `
       <kalliopework id="1900" author="digter">

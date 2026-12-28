@@ -1839,6 +1839,10 @@ Brug kun `<titleblock>` til komplekse titelopsætninger med flere linjer og
 flere skriftstørrelser i tryk før 1800. Årstallet gælder det tryk, hvis
 titelopsætning gengives, også når den konkrete kilde er en nyere udgave.
 Brug de almindelige titelfelter til øvrige overskrifter.
+Hvis en teksts titelblok går over flere sider, placeres `<pb>` i den
+berørte linje i `<titleblock>`. Sideskiftet tæller med i tekstens sideinterval
+og gentages ikke i `<body>`.
+
 En `<titleblock>` skal have mindst tre linjer i alt på tværs af alle `<part>`.
 Korpustesten tæller hvert direkte `<line>`- eller `<p>`-barn af `<part>`
 som én linje.

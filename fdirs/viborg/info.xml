@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="viborg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Anders</firstname>
+    <lastname>Viborg</lastname>
+  </name>
+  <!-- https://www.kb.dk/e-mat/dod/11530400258E.pdf#page=223 -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-28">
+    <checked-source id="dbl1">Bind XVIII under Viborg, Anders. Ingen sikkert identificeret artikel.</checked-source>
+    <checked-source id="dbl2">Bind XXV og supplementbind XXVII under Viborg, Anders. Ingen sikker træffer.</checked-source>
+    <checked-source id="salmonsen2">Navneregisteret i bind XXIV og supplementet under Viborg, Anders giver ingen sikker identifikation.</checked-source>
+    <checked-source id="salmonsen4">Digitalside 1817 og supplementet er undersøgt uden en brugbar artikel.</checked-source>
+    <note>Bryllupsdigtet til Friderick Hanssøn Poggenbierg og Helena Hans-Daatter i 1669 er trykt under dette navn. Ingen sikker identifikation med en af de biograferede personer.</note>
+  </biography-status>
+</person>

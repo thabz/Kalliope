@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="seckman" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>B.</firstname>
+    <lastname>Seckman</lastname>
+  </name>
+  <!-- https://www.kb.dk/e-mat/dod/11530400258E.pdf#page=52 -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-28">
+    <checked-source id="dbl1">Bind XV under Seckman, Seckmann og Sechmann. Ingen sikkert identificeret artikel.</checked-source>
+    <checked-source id="dbl2">Bind XXI og supplementbind XXVII under Seckman, Seckmann og Sechmann. Ingen sikker træffer.</checked-source>
+    <checked-source id="salmonsen2">Navneregisteret i bind XXI og supplementet under Seckman, Seckmann og Sechmann giver ingen sikker identifikation.</checked-source>
+    <checked-source id="salmonsen4">Digitalside 1481–1485 og supplementet er undersøgt uden en brugbar artikel.</checked-source>
+    <note>Digtet er dateret København den 4. marts 1703. Initialet kan ikke afgøre, om det er Balthasar Seckman (1645–1722) eller Baltzar Sechmann (1680–1746).</note>
+  </biography-status>
+</person>

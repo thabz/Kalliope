@@ -270,8 +270,17 @@ const buildPageInventory = ({ xml, workFile = null, includeExpectedPages = true 
         if (directChild(child, 'head') != null && directChild(child, 'body') != null) child.parentNode?.removeChild(child);
       });
     }
-    const bodyPages = splitBodyPages(orderByText === true ? ownBody : body, { noteNeutral: true, independentNotes: orderByText });
-    const pbs = Array.from(body.getElementsByTagName('pb'));
+    // A title block may span pages before the first verse. Keep ordinary
+    // single-page headings out of the body's first-line anchor.
+    const titleBlock = directChild(head, 'titleblock');
+    let pageStream = ownBody;
+    if (titleBlock != null && /<pb\b/u.test(stripNotes(serializeChildren(titleBlock)))) {
+      pageStream = ownBody.cloneNode(true);
+      pageStream.insertBefore(document.createTextNode('\n'), pageStream.firstChild);
+      pageStream.insertBefore(titleBlock.cloneNode(true), pageStream.firstChild);
+    }
+    const bodyPages = splitBodyPages(pageStream, { noteNeutral: true, independentNotes: orderByText });
+    const pbs = Array.from(pageStream.getElementsByTagName('pb'));
     const nominalFirstPage = interval?.label(interval.from) ?? (pages || null);
     const firstPrintedPage = source?.getAttribute('first-n') ?? nominalFirstPage;
     const firstFacsimile = facsimileBeforeFirstPb(
