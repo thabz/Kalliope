@@ -485,10 +485,31 @@ Attributter:
 
 - `id`: valgfri kilde-id. Uden `id` bliver kilden `default`.
 - `facsimile`: mappe/id for faksimile. `.pdf` fjernes automatisk, hvis det er angivet.
+- `facsimile-by` angiver den person eller institution, der fremstillede
+  faksimilet. Brug fx `facsimile-by="Niels Jensen"`. Værksiden viser
+  »Faksimile fremstillet af Niels Jensen.« efter øvrige noter og rettelsesark.
+  Hvert navn vises kun én gang. Brug også attributten ved eksterne PDF'er
+  uden lokal billedmappe. Skriv ikke en ekstra note i XML.
 - `facsimile-poet`: digter-id for billedmappen, når samme skanning genbruges fra en anden digter. Angives sammen med `facsimile`, fx `facsimile-poet="reenberg"` i `anonym1700fr/1769.xml`.
 - `facsimile-pages-num`: antal sider i faksimilen. Paakraeves naar `facsimile` bruges.
 - `facsimile-pages-offset`: tal der laegges til trykte sidetal for at finde faksimilesider.
 - `href`: valgfri URL til en stabil digital udgave af teksten.
+
+Kontrollér PDF'ens første sider, også før titelbladet, og dokumentér
+ophavet med en offentlig kilde. Undersøg
+eventuelt kolofon, vandmærke og skanningsmetadata. Udelad attributten ved
+tvivl. Et værtsnavn, en uploader eller en programpakke er utilstrækkeligt.
+[Charis 1801](https://archive.org/download/charis-1801/Charis_1801.pdf)
+viser på første side både »Den uforbederlige bibliotekar« og Niels Jensens
+navn. Brug navnet, når signaturen er verificeret på eksemplaret.
+
+Kør `tools/facsimile-credits` fra repositoryets rod for en TSV-oversigt.
+`--pdf-dir` peger på lokale PDF'er under `<digter>/<faksimile>.pdf`.
+`--metadata-dir` kan indeholde svar fra
+`https://archive.org/metadata/<id>/metadata` gemt som `<id>.json`.
+Forslag fra tekstlaget og metadata kræver manuel kontrol. Ved manglende
+tekstlag kontrolleres sidebilledet direkte. Se også
+[opgørelsen over faksimiler](facsimile-credits.md).
 
 Flere kilder kan defineres ved at give dem hver deres `id`:
 

@@ -11,6 +11,14 @@ Læs `AGENTS.md`, `docs/alle-danske-digtere.md`, `docs/style-guide.md`,
 værktøj `tools/ocr-environment`. Følg `$pdf-to-kalliope` for scannede
 PDF'er, inklusive valideret modelvalg, transskription og korrektur.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Afgræns serien før import
 
 Læs både årgangens issue, hovedissuet og kommentarer. Fasthold de bestilte

@@ -352,7 +352,7 @@ describe('work source metadata before output and caching', () => {
     const work = new DOMParser().parseFromString(`
       <kalliopework><workhead>
         <title>Digte</title><identifiers><wikidata>Q123</wikidata></identifiers>
-        <source id="edition" facsimile="scan.pdf" facsimile-pages-num="20" facsimile-pages-offset="2">
+        <source id="edition" facsimile-by="Niels Jensen" facsimile="scan.pdf" facsimile-pages-num="20" facsimile-pages-offset="2">
           <title>Samlede Digte</title><year>1900</year>
           <identifiers><kb-alma>123456</kb-alma></identifiers>
         </source>
@@ -363,7 +363,7 @@ describe('work source metadata before output and caching', () => {
       identifiers: { wikidata: 'Q123' },
       sources: { edition: {
         identifiers: { 'kb-alma': '123456' },
-        facsimile: 'scan', facsimilePageCount: 20, facsimilePagesOffset: 2,
+        facsimile: 'scan', facsimileBy: 'Niels Jensen', facsimilePageCount: 20, facsimilePagesOffset: 2,
       } },
     });
     expect(cached.sources.edition.source).toContain('Samlede Digte');
