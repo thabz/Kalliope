@@ -316,7 +316,7 @@ const get_notes = (head, collected, context = {}, fragmentContext = {}) => {
         replaceContextPlaceholders(safeGetInnerXML(note)),
         collected,
         false,
-        { ...fragmentContext, blockType: 'note' },
+        { ...fragmentContext, blockType: 'note', editorial: safeGetAttr(note, 'editorial') === 'true' },
       ),
     };
     if (safeGetAttr(note, 'editorial') === 'true') {

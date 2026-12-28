@@ -18,6 +18,7 @@ Læs den relevante specialdokumentation før ændringer på området:
   portrætreferencer eller kvadratiske portrætter
 - `docs/titelbladsbilleder.md` ved udtræk, opretning, beskæring eller
   kvalitetskontrol af titelbladsbilleder
+- `docs/reparationsissues.md` ved oprettelse og opdatering af issues om manglende facsimilesider
 - `docs/xml-work-format.md` ved ændringer i XML-værkfiler
 - `docs/xml-biographies-format.md` ved ændringer i `fdirs/<id>/bio.xml`
 - `docs/facsimile-korrektur.md` ved transskription og fuld korrektur af tekst,
@@ -92,11 +93,13 @@ Læs den relevante specialdokumentation før ændringer på området:
   og ramme, når kilden gør det. Hvis målene ikke kan dokumenteres, noteres
   det i en XML-kommentar ved billedet; brug aldrig filens pixelmål som
   erstatning for værkets fysiske mål.
-- Ved et originalt fotografi vises fotografens navn som kunstner. Et
-  fotografisk forlæg, som kunstneren har brugt til at skabe værket, beskrives
-  også i billedteksten, inklusive forlægsfotografens navn. Oplysninger om
-  senere affotograferinger af det færdige kunstværk samt alle
-  rettigheds- og licensoplysninger gemmes i XML-kommentarer direkte ved
+- Vis kun fotografens navn som kunstner, når selve værket er et fotografi.
+  Skriv fx `Frederik Riise: <i>Peter Hansen</i>, 1888–1905, fotografi.`
+  Ved affotografering af et maleri eller et andet værk gemmes fotografens
+  navn i en XML-kommentar ved billedet. Det samme gælder fotografen bag et
+  forlæg. Selve forlægget og dets datering kan beskrives i billedteksten.
+  Gem altid inventarnumre i `invnr`, også når museet mangler et id.
+  Gem alle rettigheds- og licensoplysninger i XML-kommentarer direkte ved
   billedet. De må ikke ligge i billedtekster eller andre felter, der vises i
   grænsefladen. Reglen gælder alle billeder og al kunst i Kalliope, uanset
   hvilken XML-fil billedet er registreret i.

@@ -262,7 +262,7 @@ class ElasticSearchClient {
   }
 
   // Returns the raw JSON as (a promise of) text, not as an object.
-  search(index, type, country, poetId, query, page = 0, keywordIds = []) {
+  search(index, type, country, poetId, query, page = 0, keywordIds = [], inspectQuery) {
     const URL = `${URLPrefix}/${index}/_search`;
     const normalizedQuery = (query ?? '').trim();
     const normalizedKeywordIds = keywordIds
@@ -419,6 +419,7 @@ class ElasticSearchClient {
     };
     const countryFilter =
       country === 'all' ? [] : [{ term: { 'poet.country': country } }];
+    inspectQuery?.(body);
     const inSelectedCountry = searchQuery => {
       if (countryFilter.length === 0) {
         return searchQuery;

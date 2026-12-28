@@ -330,10 +330,11 @@ dekorationer kan være en centreret
 repositoryet; lad ikke en overskrift eller dekoration stå som en almindelig
 verslinje.
 
-Et ornament af adskilte stjerner skal altid normaliseres til den centrerede
-ikke-verslinje `<nonum><center>* * *</center></nonum>`, uanset hvor mange
-mellemrum OCR'en har indsat mellem stjernerne. Der skal være en tom linje både
-før og efter markøren.
+Kontrollér antal og placering i trykket. To rækker med én og to stjerner
+er ét ornament. Brug [trestjernede ornamenter](xml-work-format.md#trestjernede-ornamenter)
+med den trykte variant og præcis én blanklinje på hver side af gruppen.
+Bevar enkeltstjerner, andre antal, signaturer og fodnotetegn. Kontrollér
+lokale afstandsundtagelser mod den angivne facsimile.
 
 Ved dramatik følges også [vejledningen om talere, regi og rollelister](dramatiske-tekster.md).
 
@@ -545,3 +546,14 @@ et fragment; rå ordkoordinater bevares. Ufordelte ord, ufuldstændig dækning o
 fragmentovergange kræver særskilt visuel afgørelse. Et kolonnehop kan ikke
 måle et strofemellemrum. Indryksbaseline beregnes særskilt for hvert fysisk
 fragment og hver logisk sektion. Et manifest er ikke en korrekturattest.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller bidrag,
+som redaktøren har bedt om at udelade. Kun redaktøren afgør ophavsret.
+Agenten skal ikke undersøge rettigheder. Fortsæt med alle øvrige selvstændige,
+komplette tekster. Begge korrekturer kræves. Importen kan afleveres i en
+mergeklar PR med `status="incomplete"` og særskilt opfølgning. Følg redaktørens
+anvisninger om facsimiler frem for generelle krav om fuld synkronisering.
+Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

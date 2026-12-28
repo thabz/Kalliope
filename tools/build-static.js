@@ -9,6 +9,7 @@ import { buildSeries, seriesMetadata } from './build-static/series.js';
 import { changedDateTextIds } from './build-static/related-dates.js';
 import { execSync } from 'child_process';
 import path from 'path';
+import { publishMetadataXml } from './build-static/metadata-xml.js';
 import mkdirp from 'mkdirp';
 import * as Paths from '../common/paths.js';
 import * as CommonData from '../common/commondata.js';
@@ -482,6 +483,7 @@ const handle_text = async (
     }
     const {
       facsimile,
+      facsimilePoetId = sourcePoetId,
       facsimilePageCount,
       facsimilePagesOffset,
     } = resolveSourceFacsimileForText({
@@ -534,7 +536,7 @@ const handle_text = async (
       facsimilePageCount,
       facsimile,
       facsimilePages,
-      facsimilePoetId: sourcePoetId,
+      facsimilePoetId,
     };
   } else if (workSource != null) {
     // Dette er ikke nødvendigvis en fejl.
@@ -1445,6 +1447,9 @@ const build_news = (collected) => {
 const build_redirects_json = (collected) => {
   let redirects = {};
   buildTextAliasRedirects(redirects, collected.texts);
+  supportedLanguages.forEach(lang => {
+    redirects[`/${lang}/work/aasen/1863`] = `/${lang}/work/aasen/1875`;
+  });
   collected.keywords.forEach((keyword, keywordId) => {
     if (keyword.canonicalId != null) {
       supportedLanguages.forEach(lang => {
@@ -1526,9 +1531,10 @@ const main = async () => {
   collected.textrefs = await b('build_textrefs', build_textrefs, collected);
   build_dict_first_pass(collected);
   collected.keywords = await b('build_keywords', build_keywords, collected);
+  await b('publishMetadataXml', publishMetadataXml, collected.poets);
   await b('build_poet_lines_json', build_poet_lines_json, collected);
-  await b('works_second_pass', works_second_pass, collected);
   await b('build_works_toc', build_works_toc, collected);
+  await b('works_second_pass', works_second_pass, collected);
   collected.timeline = await b(
     'buildGlobalTimeline',
     buildGlobalTimeline,

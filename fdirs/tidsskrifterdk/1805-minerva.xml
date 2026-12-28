@@ -37,7 +37,7 @@
     <year>1805</year>
   </source>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. Samme tryks s. 1–112 erstattet af Nasjonalbibliotekets farveskanning: https://www.nb.no/items/532c09e9f648ac4b51ad742bb8a0066d. -->
-  <source id="bd80" href="https://books.google.com/books?id=_WA3AAAAMAAJ" facsimile="1805-minerva-80" facsimile-pages-num="352">
+  <source facsimile-by="Google" id="bd80" href="https://books.google.com/books?id=_WA3AAAAMAAJ" facsimile="1805-minerva-80" facsimile-pages-num="352">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>80 (20. årgangs 4. bind)</volume>
@@ -47,7 +47,7 @@
     <year>1805</year>
   </source>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. -->
-  <source id="bd81" href="https://books.google.com/books?id=M4Q3AAAAMAAJ" facsimile="1805-minerva-81" facsimile-pages-num="356">
+  <source facsimile-by="Google" id="bd81" href="https://books.google.com/books?id=M4Q3AAAAMAAJ" facsimile="1805-minerva-81" facsimile-pages-num="356">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>81 (21. årgangs 1. bind)</volume>
@@ -1105,7 +1105,7 @@ Og vorde selv udødelig derved.
 
 <content>
 
-<text id="moeller2026121402" aliases="moeller2026121401" author="moeller">
+<text id="moeller2026121402" author="moeller">
 <head>
   <title>Sommeren paa Landet</title>
   <subtitle>

@@ -11,13 +11,18 @@ required review checkpoint, deliver it as a complete GitHub pull request.
 The task is not merely to extract readable text. The result must be a faithful,
 complete, source-backed and validated Kalliope edition.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Scope
 
-The input is always a PDF representing a complete physical publication.
-
-The normal output is a complete Kalliope work XML. If facsimile pages are
-missing, stop the import immediately and deliver a blocked-import PR as
-specified below. Documenting the gap does not permit continued transcription.
+Inventory the entire available PDF, including imperfect scans. For omitted
+contributions follow the exceptions below and docs/xml-work-format.md.
 
 The normal deliverables are:
 
@@ -145,13 +150,22 @@ another edition, an existing transcription, memory, inference, metre or model
 generation. Marking a reconstruction in a note does not make it permissible.
 Record uncertainty without inventing a reading.
 
-### Missing facsimile pages: stop the import and deliver a PR
+### Missing facsimile pages and copyright
 
-As soon as a missing facsimile page or spread is discovered, stop all further
-OCR, transcription and proofreading for the import. This applies at every
-stage, including the initial inventory and final review. Do not continue with
-the remaining pages, fill the gap from another edition or declare the work
-complete. Resume only after the source gap has been resolved.
+Apply docs/xml-work-format.md § Udeladte bidrag i ufuldstændige værker.
+Continue inventory, OCR and both reviews for every publishable independent
+text. Never split a text or publish gaps caused by scanning. Check another
+copy of the same edition. Track unresolved omissions separately.
+
+These exceptions override all later completion, asset and checklist steps:
+deliver a mergeable PR for fully reviewed included texts, retain their quality
+flags and reviewer attestation, but keep the work incomplete. Never attest
+unseen pages. Only the editor identifies copyright restrictions. Do not
+investigate or assess rights. Apply the editor’s explicit exclusions to texts
+and images, including shared pages, uploads, sync and public links.
+Report exclusions, review scope and follow-up issues explicitly.
+
+Only if no independent text can be published, use this blocked handoff:
 
 Preserve the work already done as incomplete and document:
 
@@ -213,8 +227,7 @@ Do not invent a new person or work ID before searching the corpus.
 
 Inspect the entire publication before transcription.
 
-Check for missing pages and spreads. If any are discovered, immediately use
-the blocked-import handoff above instead of continuing the inventory or import.
+Record missing pages and affected texts throughout the inventory.
 
 Create a temporary page inventory covering every PDF page. Record at least:
 
@@ -983,9 +996,11 @@ poem. Never transcribe an ornament printed after the poem's final verse; in
 particular, do not add `---` or other ornament markup immediately before
 `</poetry>`.
 
-Always encode a printed row of separated asterisks as the centered non-verse
-line `<nonum><center>* * *</center></nonum>`, with a blank line on both sides.
-Never preserve OCR-dependent spacing between the asterisks.
+Check the scan for a single star, multiple ornaments or a single triangle
+split across OCR lines. Use `<asterism/>` for ⁂ and variant="raised",
+"lowered" or "flat" for spaced triples according to the middle star.
+Keep each group on one line with exactly one blank line on each side.
+Follow docs/xml-work-format.md for local, sourced spacing exceptions.
 
 ### Use stanza structure as a diagnostic
 
@@ -1475,8 +1490,7 @@ relevant information for the reader, following
 
 Continue processing the rest of the publication after recording a local
 uncertainty. Do not stop the entire import for an isolated doubt that can be
-reviewed manually later. Missing facsimile pages are not a local uncertainty;
-apply the immediate stop and blocked-import PR procedure above.
+reviewed manually later. Apply the missing-page procedure above to affected texts.
 
 Do not use the handoff as a substitute for ordinary research or proofreading.
 
@@ -1561,6 +1575,9 @@ node tools/find-variant-candidates.js fdirs/<poet>/<work>.xml
 
 The work file is mandatory. The tool searches only for pairs involving that
 work, under each text's effective author, including anthology occurrences.
+For anonymous contributions also review the separate cross-author matches
+on identical normalized first lines. Check full texts and sources before
+changing attribution or variant links.
 It reads the XML directly and the existing JSONL corpus without a static build.
 See `docs/corpus-dataset.md` for the search rules and dataset limitations;
 `--json` produces a machine-readable report. Do not run a global corpus audit.
@@ -1904,7 +1921,7 @@ The complete pull request is the final deliverable.
 
 ## Definition of done
 
-For a stopped import with missing facsimile pages, completion of the handoff
+For an import with no publishable independent text, completion of the handoff
 means a draft PR documenting the gap and the preserved incomplete work, as
 specified above. The import itself remains blocked.
 

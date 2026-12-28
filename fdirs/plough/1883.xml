@@ -9,7 +9,7 @@
   <pictures>
     <picture src="1883-p1.jpg">Titelbladet til <i>Nye Digte</i> (1883) lyder ,,NYE DIGTE / (1869—83) / AF / CARL PLOUG. // FORLAGSBUREAUET I KJØBENHAVN. / (O. H. DELBANCO.  G. E. C. GAD.  F. HEGEL.  C. C. LOSE.) / TRYKT HOS NIELSEN &amp; LYDICHE. / 1883.''.</picture>
   </pictures>
-  <source facsimile="11530808689D_color.pdf" facsimile-pages-num="280" facsimile-pages-offset="22">Carl Ploug: <i>Nye Digte</i>, Forlagsbureauet i Kjøbenhavn, Kjøbenhavn, 1883.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="11530808689D_color.pdf" facsimile-pages-num="280" facsimile-pages-offset="22">Carl Ploug: <i>Nye Digte</i>, Forlagsbureauet i Kjøbenhavn, Kjøbenhavn, 1883.</source>
 </workhead>
 <workbody>
 
@@ -996,21 +996,25 @@ til fjerne Tider bringe!
 </body>
 </text>
 
-<text id="plough2026080316">
+<section id="plough2026080316">
 <head>
   <title>Ved Afsløringen af Kong Frederik den Syvendes Rytterstatue</title>
   <subtitle>6. Oktober 1873.</subtitle>
+</head>
+<content>
+<text id="plough20261226385">
+<head>
+  <suptitle>Ved Afsløringen af Kong Frederik den Syvendes Rytterstatue</suptitle>
+  <title><num>1.</num>Ti Vintre bruned Skovens grønne Kroner</title>
   <firstline>Ti Vintre bruned Skovens grønne Kroner</firstline>
   <dates>
     <event>1873-10-06</event>
   </dates>
-  <source pages="38-41"/>
+  <source pages="38-39"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>1.</center></nonum>
-
 Ti Vintre bruned Skovens grønne Kroner
          og rev dem af,
 siden vi lagde under Sørgetoner
@@ -1046,9 +1050,23 @@ Slægt efter Slægt at elske det skal lære,
 frede og pleje Sæden, Han har lagt;
          Danmarks Held og Ære
          vise dens Magt!
+</poetry>
+</body>
+</text>
 
-<nonum><center>2.</center></nonum>
-
+<text id="plough20261226386">
+<head>
+  <suptitle>Ved Afsløringen af Kong Frederik den Syvendes Rytterstatue</suptitle>
+  <title><num>2.</num>Nu rider Han igjen</title>
+  <firstline>Nu rider Han igjen</firstline>
+  <dates>
+    <event>1873-10-06</event>
+  </dates>
+  <source pages="40-41"/>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
          Nu rider Han igjen,
          vor Konge og vor Ven,
          igjennem Folkets Skare
@@ -1076,9 +1094,23 @@ om friske Sejerskrandse i Sagas høje Hal,
          om Rigets bedste Skjold,
          trohjertet Sammenhold
          imellem Drot og Folk.
+</poetry>
+</body>
+</text>
 
-<nonum><center>3.</center></nonum>
-
+<text id="plough20261226387">
+<head>
+  <suptitle>Ved Afsløringen af Kong Frederik den Syvendes Rytterstatue</suptitle>
+  <title><num>3.</num>Men skjønt aldrig vi vil glemme</title>
+  <firstline>Men skjønt aldrig vi vil glemme</firstline>
+  <dates>
+    <event>1873-10-06</event>
+  </dates>
+  <source pages="41"/>
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Men skjønt aldrig vi vil glemme
     Kongen lagt i Grav,
 skal ej Mindets bløde Stemme
@@ -1099,6 +1131,9 @@ Gid Du se dit Scepter grønnes
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
 
 <text id="plough2026080317">
 <head>

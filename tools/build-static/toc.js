@@ -1,4 +1,5 @@
 import { isFileModified } from '../libs/caching.js';
+import { facsimileOwner } from './source.js';
 import { facsimileInterval } from '../errata.js';
 import {
   safeMkdir,
@@ -48,7 +49,15 @@ const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
 
   (getChildren(section) ?? []).forEach((part) => {
     const partName = tagName(part);
-    if (partName === 'text') {
+    if (partName === 'missing-text') {
+      toc.push({
+        type: 'missing-text',
+        reason: safeGetAttr(part, 'reason'),
+        pages: safeGetAttr(part, 'pages'),
+        title: safeGetText(part, 'title'),
+        authorName: safeGetText(part, 'author'),
+      });
+    } else if (partName === 'text') {
       const textId = safeGetAttr(part, 'id');
       const head = getChildByTagName(part, 'head');
       const firstline = extractTitle(head, 'firstline');
@@ -179,6 +188,7 @@ const build_works_toc = async (collected) => {
           ...(safeGetAttr(node, 'status') === 'reviewed' ? { status: 'reviewed' } : {}),
           pages: safeGetAttr(node, 'pages'),
           facsimilePages: facsimileInterval(safeGetAttr(node, 'facsimile-pages')),
+          ...facsimileOwner(source),
           facsimile: safeGetAttr(source, 'facsimile')?.replace(/\.pdf$/, ''),
           facsimilePageCount: Number(safeGetAttr(source, 'facsimile-pages-num')),
         };

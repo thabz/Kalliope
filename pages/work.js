@@ -45,6 +45,9 @@ const WorkPage = (props) => {
   }
   const requestPath = `/${lang}/work/${poet.id}/${work.id}`;
 
+  const facsimileCredits = [...new Set(
+    Object.values(work.sources ?? {}).map(source => source.facsimileBy).filter(Boolean)
+  )];
   const sources = Object.entries(work.sources ?? {}).filter(
     ([, source]) =>
       source.errataOnly !== true && (
@@ -82,7 +85,7 @@ const WorkPage = (props) => {
     <Note key={`errata-${index}`} type="errata" editorial>
       {entry.status === 'reviewed' ? '' : 'Teksten er rettet efter '}
       <FacsimileLink
-        poetId={poet.id}
+        poetId={entry.facsimilePoetId ?? poet.id}
         facsimile={entry.facsimile}
         pageCount={entry.facsimilePageCount}
         firstPage={entry.facsimilePages[0]}>
@@ -124,6 +127,7 @@ const WorkPage = (props) => {
     pictures.length > 0 ||
     notes.length > 0 ||
     errata.length > 0 ||
+    facsimileCredits.length > 0 ||
     completedStatus != null ||
     modifiedDate != null
   ) {
@@ -134,6 +138,9 @@ const WorkPage = (props) => {
           {renderedPictures}
           {renderedNotes}
           {renderedErrata}
+          {facsimileCredits.map(name => (
+            <Note key={name} editorial>Faksimile fremstillet af {name}.</Note>
+          ))}
           {completedStatus}
           {modifiedDate}
         </Stack>
@@ -174,6 +181,7 @@ const WorkPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'work' }}
       headTitle={`${workTitleString(work, lang)} - ${poetNameString(
         poet,
         false,

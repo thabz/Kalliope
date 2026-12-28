@@ -138,8 +138,86 @@ const checksForWorkXml = xml => ({
   pageBreaks: /<(?:pagebreaks|pb)\b/.test(xml),
   sourcePolicy: /<(?:note|source)\b/.test(xml),
   sources: /<source\b[^>]*\bpages\s*=/.test(xml),
-  textStructure: /<text\b/.test(xml),
+  textStructure: /<(?:text|missing-text)\b/.test(xml),
 });
+
+export const collectLinkTargetIssues = (filename, doc) => {
+  const issues = [];
+  for (const element of Array.from(doc.getElementsByTagName('*'))) {
+    const report = message => issues.push(`${filename}:${element.lineNumber}: ${message}`);
+    for (const name of ['id', 'poem']) {
+      const id = element.getAttribute(name);
+      if (id != null && /[,?#\s]/u.test(id)) report(`Uren ${name}="${id}". Angiv sider og vers separat.`);
+    }
+    const verses = element.getAttribute('verses');
+    const target = element.getAttribute('target-verses');
+    if (verses == null && target == null) continue;
+    if (element.hasAttribute('poem') === false || ['a', 'xref'].includes(element.tagName) === false) {
+      report('Vershenvisninger kræver et digtlink.');
+    }
+    for (const range of [verses, target]) {
+      if (range == null) continue;
+      const match = /^([1-9]\d*)(?:-([1-9]\d*)|ff)?$/u.exec(range);
+      if (match == null || Number(match[2]) < Number(match[1])) report(`Ugyldigt versinterval ${range}.`);
+    }
+    if (verses === target) report('Udelad target-verses, når det svarer til verses.');
+    if (verses != null) {
+      let note = element.parentNode;
+      while (note != null && ['note', 'footnote'].includes(note.nodeName) === false) note = note.parentNode;
+      if (note?.getAttribute('editorial') !== 'true') report('Brug kun target-verses uden for Kalliope-noter.');
+      if (/^\s*,\s*(vers|linje|v\.)\s+\d/iu.test(element.nextSibling?.nodeValue ?? '')) {
+        report('Dobbelt versangivelse efter digtlink.');
+      }
+    }
+  }
+  return issues;
+};
+
+const hasXrefReason = link => {
+  let previous = link.previousSibling;
+  while (previous?.nodeType === 3 && previous.textContent.trim() === '') {
+    previous = previous.previousSibling;
+  }
+  return previous?.nodeType === 8 && /^\s*xref:\s*\S/u.test(previous.data);
+};
+
+export const collectEditorialTitleIssues = (filename, note) => {
+  if (note.getAttribute('editorial') !== 'true') return [];
+  const issues = [];
+  for (const link of getElementsByTagNames(note, ['a', 'xref'])) {
+    const location = `${filename}:${link.lineNumber}`;
+    const href = link.getAttribute('href') ?? '';
+    // A named fragment can refer to a passage inside a work.
+    if (/^(?:https?:\/\/(?:www\.)?kalliope\.org)?\/[a-z]{2}\/(?:text|poem|work)\/[^#]+$/u.test(href)) {
+      issues.push(`${location}: Brug <xref poem="…"/> eller <a work="…"> til ${href}.`);
+    }
+    if (link.hasAttribute('poem')) {
+      const target = link.getAttribute('poem');
+      if (hasAncestor(link, 'i') || link.getElementsByTagName('i').length > 0) {
+        issues.push(`${location}: Digttitlen ${target} må ikke stå i kursiv.`);
+      }
+      if (/»\s*$/u.test(link.previousSibling?.nodeValue ?? '') &&
+          /^\s*«/u.test(link.nextSibling?.nodeValue ?? '')) {
+        issues.push(`${location}: Fjern ekstra anførselstegn omkring digtlinket ${target}.`);
+      }
+      if (link.tagName === 'a') {
+        if (hasXrefReason(link) === false) {
+          issues.push(`${location}: Brug <xref poem="${target}"/> eller begrund undtagelsen i <!-- xref: ... -->.`);
+        }
+        if (/^»[^»«]*[^»«\s][^»«]*«$/u.test(link.textContent.trim()) === false) {
+          issues.push(`${location}: Sæt titlen på ${target} i »…« og versnumre uden for linket.`);
+        }
+      }
+    }
+    if (link.hasAttribute('work') && hasAncestor(link, 'i') === false) {
+      const title = link.getElementsByTagName('i')[0];
+      if (title == null || title.textContent.trim() === '') {
+        issues.push(`${location}: Sæt værktitlen på ${link.getAttribute('work')} i <i>.`);
+      }
+    }
+  }
+  return issues;
+};
 
 const collectBodyLinkIssues = (filename, document) => {
   const issues = [];
@@ -205,6 +283,18 @@ const collectStandaloneFootnoteIssues = (filename, document) => {
 
 const collectTextStructureIssues = (filename, document) => {
   const issues = Array.from(document.getElementsByTagName('text')).flatMap(text => embeddedTextIssues(text, filename));
+  for (const item of Array.from(document.getElementsByTagName('missing-text'))) {
+    if (document.documentElement.getAttribute('status') !== 'incomplete') {
+      issues.push(filename + ' kræver status="incomplete" ved missing-text');
+    }
+    let container = item.parentNode;
+    while (container?.nodeName === 'content' && container.parentNode?.nodeName === 'section') {
+      container = container.parentNode.parentNode;
+    }
+    if (container?.nodeName !== 'workbody' || container.parentNode !== document.documentElement) {
+      issues.push(filename + ' har missing-text uden for indholdsfortegnelsen');
+    }
+  }
 
   Array.from(document.getElementsByTagName('text')).forEach(text => {
     const head = directChild(text, 'head');
@@ -233,6 +323,35 @@ const collectTextStructureIssues = (filename, document) => {
   });
 
   return issues;
+};
+
+const titleLine = value => value.trim().replace(/\s+/gu, ' ').toLocaleLowerCase('da-DK');
+
+const repeatedTitleIssue = text => {
+  const head = directChild(text, 'head');
+  const body = directChild(text, 'body');
+  if (!head || !body || ignoresTest(text, 'repeated-title')) return null;
+  const title = directChild(head, 'title');
+  if (!title) return null;
+
+  const block = Array.from(body.childNodes).find(node => node.nodeType === 1);
+  if (!block || !['poetry', 'prose'].includes(block.nodeName)) return null;
+  const opening = block.textContent.trimStart().split('\n', 1)[0];
+  const name = titleLine(title.textContent);
+  if (!name || titleLine(opening) !== name) return null;
+
+  // A recorded verse may also serve as the title. Its index form can
+  // omit punctuation or join short lines from the printed page.
+  const firstline = directChild(head, 'firstline');
+  if (firstline) {
+    const words = value => titleLine(value).replace(/[\p{P}\s]+/gu, ' ').trim();
+    const verse = words(firstline.textContent);
+    const heading = words(name);
+    if (heading && verse === heading) return null;
+    if (heading && verse.startsWith(heading + ' ') &&
+        words(block.textContent).startsWith(verse)) return null;
+  }
+  return `repeats <title> on the first line of <${block.nodeName}>: ${opening.trim()}`;
 };
 
 const collectRedundantTextTitleMetadataIssues = (filename, document) => {
@@ -838,6 +957,7 @@ export {
   collectFacsimilePageSourceIssues,
   collectSourceAuthorIssues,
   collectAnthologySourceIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,

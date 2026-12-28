@@ -11,6 +11,14 @@ Læs `AGENTS.md`, `docs/alle-danske-digtere.md`, `docs/style-guide.md`,
 værktøj `tools/ocr-environment`. Følg `$pdf-to-kalliope` for scannede
 PDF'er, inklusive valideret modelvalg, transskription og korrektur.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Afgræns serien før import
 
 Læs både årgangens issue, hovedissuet og kommentarer. Fasthold de bestilte
@@ -140,6 +148,8 @@ samles kalenderåret i `fdirs/tidsskrifterdk/1847-faedrelandet.xml` med
 - Registrér trykt `source/@issue`, fuld udgivelsesdato i `dates/published`,
   trykte sider og faktiske `facsimile-pages`. Bevar spaltehenvisninger
   efter værkets praksis. Brug aldrig spaltenumre som billedpositioner.
+  Kør `node tools/find-variant-candidates.js VÆRKFIL` på årgangen. Gennemgå
+  også anonyme bidrags træffere hos andre digtere mod hele tekster og kilder.
   Kontrollér ophav, oversætter, genoptryk og varianter. Følg XML-guidens
   id-regler for anonyme bidrag og AGENTS.md for førstetryk og originaler.
 - Følg fortsættelser bagud og fremad, også hen over nytår. Bevar hvert

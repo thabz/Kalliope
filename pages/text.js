@@ -676,6 +676,7 @@ const TextPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'text' }}
       headTitle={ogTitle}
       ogTitle={ogTitle}
       ogImage={OpenGraph.poetImage(poet)}

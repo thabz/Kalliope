@@ -11,7 +11,7 @@
   <notes>
     <note editorial="true">Udvalget omfatter digte, noveller og litterære artikler.</note>
   </notes>
-  <source href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
+  <source facsimile-by="Niels Jensen" href="https://archive.org/details/ude-og-hjemme-aarg-5" facsimile="ude-og-hjemme-aarg-5" facsimile-pages-num="663">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
     <editor type="editor">F. Hendriksen</editor>
@@ -462,7 +462,7 @@ langt, langt bort i Skove<footnote>Welhaven: Lokkende Toner.</footnote>.
   <title>V. C. S. Topsøe og »Umyndige i Kjærlighed«</title>
   <dates><published>1881-10-16</published></dates>
   <notes>
-    <note editorial="true">Se også <a poem="bjoernson20261218705">Bjørnstjerne Bjørnsons svar</a> i nr. 214.</note>
+    <note editorial="true">Se også Bjørnstjerne Bjørnsons svar <xref poem="bjoernson20261218705"/> i nr. 214.</note>
   </notes>
   <source pages="25-28" facsimile-pages="33-36"/>
   <keywords>goldschmidt,jacobsen</keywords>
@@ -972,7 +972,7 @@ og Ulykken sket.
   <firstline>Endnu en Gang alene! Heri saa’</firstline>
   <dates><published>1881-11-06</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et udvalg af strofer fra fjerde sang af Byrons <xref type="translation" poem="byron1999040904"/>.</note>
+    <note editorial="true">Oversættelse af et udvalg af strofer fra fjerde sang af Byrons <xref type="translation" poem="byron1999040904"/>.</note>
   </notes>
   <!-- Trykt forfatter/signatur: Byron. Oversættelse af Holger Drachmann. -->
   <source pages="64-65" facsimile-pages="72-73"/>
@@ -2498,7 +2498,9 @@ At læges i Menneskers Drømme.
     Tilsidst gjenvandt Min-to’s Moder Fatningen, efter at hun en Tid havde været som lamslaaet af Forfærdelse over, hvad der tildrog sig med hendes Søn, Jetaen og hendes Svigerdatter. Hun havde hellere sét sin Søn død, end at han skulde blive en Jeta. Hun kastede sig derfor i hæftigt Oprør paa Knæ for Min-to og bad og besvor ham med opløftede Hænder at lade Jetaen fare, rense sig i Havet og som hendes gode og lydige Søn vende tilbage til sin Moders Hus. Men Min-to hørte fuldstændig urørt paa dette, han gav intet Svar og vendte sig tavs for at følge med Ti-so-lis til Jetakvarteret. Men Ni-to-li holdt ham saa fast omsluttet, at han ikke kunde komme et Skridt af Stedet. Han søgte at frigjøre sig for hendes Omfavnelse og slap derfor Ti-so-lis’ Haand. I dette Øjeblik udbrød Folkehoben bagved ham i høje Raab. Jetaen var ganske pludselig sprunget hen imod den; man søgte at skræmme hende tilbage, og da hun bestandig hæftigere trængte ind paa den urolig bølgende Menneskemur, søgte man at holde sig hende fra Livet ved Hjælp af Stokke, og da alt dette Intet hjalp, drog man Sabelen. Bestandig voldsommere, ligegyldig for alle Slag og Saar, borede Ti-so-lis sig ind i den larmende og bølgende Folkehob. Der opstod en fortvivlet Trængsel og Trykken for at komme afvejen; Rædselsskrigene af dem, der kom i Berøring med Jetaen, Raabene af dem, der vare nærved at kvæles, Eder og Forbandelser af dem, der led under Trykket, Varselsraabene af dem, der vilde skaffe Orden i det vilde Kaos — Min-to’s hjærteskærende Raaben, mens han styrtede sig ind i Trængselen efter Ti-so-lis — Min-to’s Moders Graad — Ni-to-lis høje Klager — Bulderet og Braget af sammenstyrtende Huse, — alt dette i Forening frembragte en forvirrende, øredøvende Støj, som atter pludselig blev afløst af forholdsvis Ro. Trængslen var hørt op, Masserne vare pludselig komne i Ligevægt. —
     Kun faa Skridt fra det Sted, hvor Min-to havde staaet, dannede der sig en Aabning i Mængden, og her stod <pb n="162" facs="169.jpg"/>Min-to fuld af Saar, med sønderrevne Klæder, bleg som Døden med tungt Aandedræt foran Liget af Ti-so-lis; for at befri sin Elsker for al denne Skjændsel og frelse hans Liv, der var truet, havde hun søgt og fundet Døden blandt Mængden.
     Bedøvet af usigelig Smerte stod Min-to nogle Minuter foran det blødende Lig af den ædle, skjønne, saa sørgelig omkomne Pige — saa sendte han et forbitret Blik ud over Mængden. Trods Ni-to-lis Hulken og Moderens og Søsterens jamrende Bønner tog han det afsjælede Legeme i sine Arme og skred fast besluttet og alvorlig med sin sørgelige Byrde gjennem Mængden, der sky veg tilbage og gjorde Plads for ham, hen ad Jetakvarteret til.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Langt udenfor Byen, derude i de Udstødtes Kvarter, begravede han selv det dyrebare Lig under en Gruppe af blomstrende Kamelietræer, byggede sig et Sommerhus i Nærheden og anlagde en pragtfuld Blomsterhave, hvis midterste Del var optaget af et vidunderligt farverigt og frodigt Blomstertæppe, der dækkede Ti-so-lis’ Grav. Tæt ved Graven opførte han et Kæmpebur, som han fyldte med de skjønneste og sjældneste Sangfugle; selv tog han Bolig midt i Jetakvarteret. Dér levede han i Stilhed, kun beskjæftiget med Studiet af de østlige Folkeslags Sprog. Gjennem Flyveskrifter under opdigtede Navne søgte han at gjøre sine Landsmænd bekjendte med disse Folkeslags Sæder og Indretninger, deres Videnskaber og Love. Som Jetaernes ivrigste Ven og rigeste Beskytter blev han æret, beundret, næsten tilbedt af dem. Han satte aldrig mere Foden i sin Fødeby.
     Ofte kunde man ved Nattetid eller tidlig før Solopgang se Min-to’s Moder snige sig rundt om det afskyede Jetakvarter for nu og da at se et Glimt af sin Søn. Selv kunde hun ikke bekvemme sig til at betræde Jetakvarteret. Ni-to-li erklærede, at hun vilde strax blive en Jeta, hvis hun turde haabe nogensinde at vinde denne Mands Kjærlighed; men Min-to lod hende sige, at med Ti-so-lis var Alt begravet, hvad han nogensinde havde følt eller kunde føle for en Kvinde. Saaledes levede han endnu i Sommeren 1865 ved Nagasaki, som en Gjenstand for sælsomme, vidunderlige Fortællinger.
 </prose>
@@ -2891,7 +2893,9 @@ dér rinder ej Kilden, dér bygges paa Sand,
     »Mo’er,« hviskede Nelly med en Stemme, der var hæs af Sorg og Forkjølelse, »kan Piller nogensinde hjælpe Folk, naar de er som du?«
     »Det maatte være Vidunderpiller, der skulde hjælpe mig,« svarede Mrs. Hartop med et svagt Smil.
     Nelly sagde ikke et Ord mere; hun kastede sig ned ved Siden af sin Moder, og idet hun løftede hendes Hoved, til det kom til at hvile paa hendes Skulder, vissede hun hende i Søvn, som en Moder, der luller sit Barn til Ro.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Det var Midnat i The Mint. Ude paa den skidne Gade løb endnu pjaltede, barbenede Drenge og Piger legende og hujende. Man hørte raa, støjende Stemmer ovenpaa og nedenunder i de lave Lejehuse, snart var det en Mand, der udstødte en frygtelig Ed, snart var det en Kvinde, der raabte om Naade, i det Øjeblik en knyttet Næve ramte hende i Ansigtet. Ingen standser sin Vandring i The Mint ved Raabet: »Mord!« Ingen nærmer sig for at blande sig i en Strid eller et Slagsmaal. De fleste af de Mennesker, hvis Forretninger eller Fornøjelser føre dem gjennem dette Lastens og Elendighedens Kvarter, have nok at gjøre med deres egne Affærer; Ingen ønsker at belemre sig med sin Nabos ovenikjøbet. I disse forfaldne Kaserner spørger Ingen om sine Medmenneskers Anliggender; det er det Raadeligste at lade det være. To Tredjedele af Befolkningen i disse Rønner høre til Forbryderklassen, og saadan en Ubetydelighed som et Skrig i Værelset ved Siden eller Lyden af et alvorligt Slagsmaal ovenpaa kan ikke paaregne nogen synderlig Opmærksomhed.
     At Folk røve og myrde, er i The Mint en selvfølgelig Sag, og selv den Omstændighed, at man snubler over et Lig, naar man entrer op ad de skrøbelige Trapper til sit eget Tagkammer, volder En ikke nogen større Overraskelse, hvis man da har boet tilstrækkelig længe i The Mint. Husene staa aabne Nat og Dag, og Enhver, som har Lyst, kan gaa indenfor og slaas paa Gangene eller lægge sig til at dø paa Trappen. Der hersker den fuldstændigste Frihed i The Mint<footnote>For nogen Tid siden besøgte jeg et Lejehus i The Mint, Dagen efter at en Kvinde var fundet myrdet i sit Værelse. Beboerne af det tilstødende Værelse bestod af en Mand og en Kone med fire Børn. Da de bleve spurgte, om de havde hørt Noget, svarede de enstemmig ja; men at de havde ikke brudt sig om det. »Hvis vi skulde staa op, hver Gang der bliver raabt Mord i dette Hus,« sagde Manden; »blev det ikke meget Søvn, vi fik, go’e Herre. Det duer ikke at mænge sig med sin Naboes Affærer her i The Mint.«</footnote>.
     Gjennem Gadens talrige Smaagrupper, forbi ravende Mænd og hylende Kvinder skyndte Nelly sig afsted til sit <pb n="185" facs="196.jpg"/>Hjem. Hun holdt i sin Haand det Tryllemiddel, der skulde redde hendes dødssyge Moder.
@@ -2922,7 +2926,9 @@ dér rinder ej Kilden, dér bygges paa Sand,
     Han hørte Nelly fremmumle sit Ønske, de sørgelige Omgivelser gjorde et rystende Indtryk paa ham, han maatte anstrænge sig for at tale.
     »Bliv ikke bange, mit stakkels Barn,« sagde han, da Nelly, der var bange for, at han var kommet for at føre hende i Fængsel, fordi hun havde stjaalet Pillen, skjælvende trak sig tilbage. »Bliv ikke bange. Gud har hørt dit Ønske. Din Moder vil aldrig mere kjende til Sorg eller Smerte. Hun er gaaet til Lysets Rige.«
     Manden saa’, hvad Barnet ikke havde bemærket. Mattie Hartop var sunket tilbage paa sine Pjalter, stiv, kold og — død.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Historien om den lille Pige, der havde bragt en magisk Pille hjem for at helbrede sin syge Moder, gik fra Mund til Mund i Theatret, og Skuespilleren fortalte den godt.
     Der blev sat en Subskription i Gang, den stakkels Moder fik en anstændig Begravelse, og Nelly blev taget fra sin Fader, der var glad ved at slippe for den Byrde, og der blev sørget godt for hendes Opdragelse.
     Men det varede Aar, før hun opgav sin barnlige Tro paa, at hvis hendes Moder var gaaet til Lysets Rige hinsides den jordiske Fortvivlelses Hule, saa skyldtes det Altsammen den magiske Pille.
@@ -3149,7 +3155,9 @@ dér rinder ej Kilden, dér bygges paa Sand,
     Men denne forsonlige Stemning kom for sent. Den offenlige Anklager havde taget Sagen i sin Haand og behandlede den som et overlagt Snigmordsforsøg, og faa Dage efter, at ovenomtalte Samtale havde fundet Sted, indfandt der sig to Gendarmer hos Fader Agosto for at føre hans Datter til Varetægtsarresten i Pisa. Det hjalp ikke, at den Gamle græd og tilbød Alt, hvad han ejede, som Kavtion.
     I den Sløvhedstilstand, hvori hun var, lod Petronella Alt ske med sig; hun gik villig ad Staden til mellem de to Karabinieri, ledsaget af alle Landsbyens gloende Børn til det yderste Hus.
     Varetægtsarresten varede ikke længe; Sagen var klar nok; omtrent fjorten Dage efter, at Pigen var bleven sat fast, kom der en tjenstlig Skrivelse til Landsbyen, som tilsagde Antonio, Mo’r Benigna, Fader Agosto samt nogle Naboer at møde i Pisa ved Rettens Forhandlinger.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     I den kolde Retssal, der ikke havde anden Prydelse end en stor Gibsbuste af Viktor Emanuel i en Nische over det hesteskoformede, grøntbetrukne Dommerbord, sad nu Antonio og Benigna paa Anklagerbænken, Agosto og nogle Naboer paa Vidnernes Bænk.
     Paa et lille Bord, der var betrukket med sort Tøj, laa den ituslaaede Gibsfigur af den hellige Antonius, en Skildvagt med Gevær i Arm stod efter Lovens Bydende ved Siden af for at bevogte dette graverende Mordvaaben.
     Paa Tilskuerpladsen vrimlede det Hoved ved Hoved, og der var en Summen som i en Bikube. Pludselig blev der en lydløs Stilhed; paa et af Dommeren givet Tegn aabnedes en lille jærnbeslaaet Sidedør, og ud af denne kom først en Karabiniero med dragen Sabel, saa Petronella og bagefter hende nok en Karabiniero.
@@ -3217,7 +3225,7 @@ dér rinder ej Kilden, dér bygges paa Sand,
   <subtitle>Goethe. Oversat af P. Hansen. Faust. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
   <dates><published>1882-01-29</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061606"/>.</note>
+    <note editorial="true">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061606"/>.</note>
   </notes>
   <source pages="223" facsimile-pages="235"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3264,7 +3272,7 @@ Sie denken, duckt er da, folgt er uns eben auch.
   <subtitle>Goethe. Oversat af P. Hansen. Mefistofeles, S. 214. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
   <dates><published>1882-01-29</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121381"/>.</note>
+    <note editorial="true">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2026121381"/>.</note>
   </notes>
   <source pages="223" facsimile-pages="235"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3288,7 +3296,7 @@ faar de des lettere med Skroget Bugt.
   <subtitle>Goethe. Oversat af P. Hansen. »Digteren« i »Forspillet«. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
   <dates><published>1882-01-29</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061602b"/>.</note>
+    <note editorial="true">Oversættelse af et uddrag af Goethes <xref type="translation" poem="goethe2001061602b"/>.</note>
   </notes>
   <source pages="223" facsimile-pages="235"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3327,7 +3335,7 @@ giv mig min varme Ungdomssjæl tilbage!</footnote>
   <subtitle>Robert Hamerling. Oversat af Viggo Petersen. Citeret i O. B., »Faust og Ahasverus«.</subtitle>
   <dates><published>1882-01-29</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et uddrag af Robert Hamerlings <xref type="translation" poem="hamerling2026121301"/>.</note>
+    <note editorial="true">Oversættelse af et uddrag af Robert Hamerlings <xref type="translation" poem="hamerling2026121301"/>.</note>
   </notes>
   <source pages="223" facsimile-pages="235"/>
   <places>
@@ -3407,7 +3415,9 @@ giv mig min varme Ungdomssjæl tilbage!
     Intet Menneske mistænkte ham for daarlige Motiver; Alle roste de udmærkede Forældre til de artige og flittige Børn, som skræmte og rystende af Sult altid hilste saa høfligt. De fik grumme lidt Mad: »det er saa sundt«, sagde Faderen, som altid havde agtværdige Motiver for alle sine daarlige Handlinger; de fik elendige Klæder: »Børn skal hærdes,« sagde den hæderlige Fader; de fik ingen Opdragelse, men maatte arbejde som Tjenestefolk; og Alle sagde: »Hvilken fortræffelig Opdragelse, og hovmodig er han sandelig ikke, skjønt han saaledes har slaaet sig op, thi hans Børn maa da gaa som Tjenestefolk!«
     Om de havde vidst, hvor hovmodig han var! Det kogte i ham, at han skulde føle sin Underlegenhed under den fattige Pjalt af en Præst, som han altid søgte at komme i Klammeri med paa Sogneraadsmøderne, men som altid gjorde det af med ham paa saa human en Maade ved af sit Forraad af Kundskaber at meddele en faktisk Oplysning i Sagen. Det sydede i hans lidenskabelige Sind, naar han følte, hvorledes der dog fandtes Noget, som ikke kunde faas for Penge; han, der med sin voxende Velstand havde faaet Agtelse, Hæder, Ære, Anseelse, kunde dog ikke fylde den Afgrund, som laa mellem ham og Præsten. Præsten betjente sig af Ord, som han ikke forstod; Præsten kunde tumle med lige indtil tre Tanker paa én Gang og bruge dem saaledes, at det føltes ligesom en Fangesnare omkring Forstanden; der var bestemt finere Hjul i Præstens Mekanisme; desuden — og det var det Værste — Præsten havde en Søndag rettet et Par Bogstaver, som var faret vild i hans Protokol. Nok sagt, han hadede ham med hele den Styrke, som Nerver, hærdede ved Ploven og Plejlen, kunne udvikle.
     En Aften mønstrede han sin Børneflok og udvalgte med sit Faderblik den svageste blandt Drengene. Han tog ham som af en Hændelse tilside og talede om Upsala, om Studenterfanen, om Sangen, om de hvide Huer og saa fremdeles. Derpaa gav han Sønnen Lov til at studere; men, sagde han, du er en fattig Dreng og maa hjælpe dig selv; jeg kan ikke gjøre Noget for dig, men du maa som andre fattige Drenge arbejde dig frem ved Informationer; bliver du Huslærer i et eller andet fornemt Hus, kan din Lykke være gjort; Sligt har man sét før!
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Drengen kom i Skole og var flittig. Naar Kammeraterne havde fri, maatte han gaa hen og læse Lektier med mindre Børn, og det var ikke morsomt; sine egne Lektier lærte han om Nætterne. Den Smule, han fortjente, lagde Faderen Beslag paa og kjøbte derfor de ældre Brødres aflagte Klæder til ham; »saa bliver Pengene i Huset,« sagde han.
     Imidlertid sled Sønnen sin Ungdom igjennem under Nød og Kamp, men med fast Mod, thi han troede paa Fremtiden. Bliver jeg blot Student! var den Tanke, som holdt ham oppe. Og han blev Student! Han sprang fra Examensbordet og kjøbte for sine sidste Penge en hvid Hue; og saa vandrede han ud af Staden for at komme hjem til sine Forældre; han havde sex Mil at gaa, men det var en Foraarsaften!
     Han gik ud ad den lange forfærdelige Vaksala-Landevej, og han syntes, den var smuk; han sang og han sprang og han skreg for at faa Luft, thi han havde jo Ingen at meddele sig til; han havde Solen i Ryggen, og han saa’ sin Skygge blive længere og længere; men naar han vendte sig om, laa endnu bestandig Byen bagved ham, med Carolina, Slottet og Domkirken; en Gang oppe ved Vaksala Kirke havde han tabt dem af Syne, men saa dukkede de op paany. Da Solen gik ned og Lærkerne vare blevne tavse ude paa de endeløse Marker, følte han sig træt; han havde ingen Penge. Han fortsatte sin Vej og mærkede, at han var sulten, thi han havde ikke spist den hele Dag af lutter Uro. Men han gik til; han sang ikke mere, men han tænkte paa, hvor glade Moder og Søster vilde blive, naar de fik hans hvide Hue at se. Det begyndte at knirke under hans Fødder, thi det frøs paa den endnu fugtige Landevej. Da tog han Mod til sig og gik ind i et Hus. Dér sad tre Bondekarle paa Skorstenskanten og røg Pibe.
@@ -3426,7 +3436,9 @@ giv mig min varme Ungdomssjæl tilbage!
     »Lige saa gjerrig som Faderen! Ikke at have saa megen Æresfølelse — men komme som en Tigger!«
     Da gik han ind i Skoven ved Siden af Vejen og hulkede højt; han vidste ikke, om det var af Harme eller af Sorg eller af Skam; men han følte, at han havde faaet et indre Saar, som blødte og forgiftede hans Blod; thi onde og usunde Tanker opstod hos ham. Han søgte at analysere dem. Han fandt, at det ikke saa meget var Ydmygelsen, thi den Skole havde han gaaet igjennem under sine Informationer; han havde kjørt paa Kuskesædet, var blevet kaldet »han«, havde faaet Strømper og andre <w>nyttige</w> Ting i Julegave, havde faaet sine Penge tilbage, naar han havde maattet spille fjerde Mand i en Whist og havde tabt; Sligt kjendte han godt; nej, det var noget Andet, som føltes dybere; han troede, at han havde mistet Troen paa Faderen, der for ham altid havde staaet som Idealet af Sandhed, Hæder og Retsindighed. — Hvor ofte havde han ikke hørt ham sige: der findes Intet saa foragteligt som Usandhed; jeg hader Intet som Uretfærdighed og deslige.
     Men han blev snart glad igjen, da han nærmede sig Hjemmet; han tænkte sig, hvorledes Søskendene og Moderen vilde staa paa Verandaen og vifte ad ham, naar han kom paa den store Landevej, og saa vilde Søstrene løbe ham i Møde med Tello i Hælene — det Øjeblik skulde erstatte ham Alt!
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Det var op ad Søndag Formiddag, mellem ti og elleve, da han lukkede det sidste Led og fik sit Hjem i Sigte. Han saa’ ikke et menneskeligt Væsen hverken paa Verandaen eller udenfor. Han søgte at tiltrække sig Opmærksomhed ved at synge, men uden Virkning.
     Han gaar ind igjennem Forstuen, stadig syngende, gaar igjennem Barnekammeret og Drengenes Værelse, uden at træffe et Menneske; han gaar ud i Kjøkkenet, ingen Pige; tilsidst træder han ind i Dagligstuen, stadig nynnende paa sin Vise, da han mødes af et dundrende: Hys!
     Han befandt sig midt iblandt sin Familie og Husets Folk, som hørte hans Moder læse en Prædiken op. Der blev en Pavse i Oplæsningen, men blot et Sekund, thi et Blik fra Faderen, og Moderen tog sine Øjne fra Drengen og fortsatte Læsningen.
@@ -3457,14 +3469,18 @@ giv mig min varme Ungdomssjæl tilbage!
     Han havde faaet det samme Mellemværende med Sønnen, som han før havde havt med Præsten; men hans Forfængelighed var større.
     Resultatet blev Parlamenteringer, som strandede paa Sønnens faste Beslutning, om ikke mod sin Samvittighed at paatage sig at forkynde en Lære, som han ikke helt og holdent bekjendte. Moderen blev sendt i Ilden med sine Bønner, men Intet hjalp.
     Saa viste Faderen ham ud af Huset. Gjennem gamle Lærere fik han for Sommeren en Huslærerplads, og med sin opsparede Løn rejste han om Høsten til Upsala og begyndte at læse til anden Examen.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Ved den første Termins Slutning var han aldeles paa det Rene med, at en Examen egenlig er et økonomisk Spørgsmaal, at Universitetets vigtigste Person er Kvæstoren, og at al Tale om Jærnvilje, Flid og deslige er noget Snak. Her fandtes en Mængde uforudsete Udgifter: Indskrivningspenge, Gebyrer, Nationsafgifter<footnote>Ved de svenske Universiteter danne Studenterne fra de forskjellige Landskaber hver sin Nation, der har sit eget Nationshus og i det Hele taget slutter sig tæt sammen. <right>O. A.</right></footnote>, Kollegier og Bøger. Et eneste Lexikon kostede lige saa Meget, som han havde tænkt at skulle leve for hele Terminen. Han boede hos nogle Arbejdsfolk, som havde Børn. Moderen sendte hemmelig en Flaske Mælk om Ugen, som han gjemte bag en Bjælke paa Loftet; naar det var koldt, maatte han hugge en Vaage i Flasken, for at faa hvad han for Øjeblikket skulde bruge.
     Dette fik endda gaa; at han fik Frost i Hænderne ogsaa; at han blev svag og syg af daarlig Føde ligesaa, thi af Sligt tog han ikke Skade paa sin Sjæl; men der var Andet, som var værre.
     Han kunde ikke betale Nationsafgiften; Landsmændene kunde fritage ham derfor ved almindelig Afstemning i <pb n="230" facs="241.jpg"/>Nationen. Han stod i Værelset udenfor Salen, da de læste hans Navn op.
     En Landsmand forlanger Ordet, og da han ikke finder Ansøgeren tilstede, erklærer han, at det kun kan være lav Vindesyge, der har dikteret denne Ansøgning, da Faderen var kjendt som en, mindst sagt, velstaaende Person.
     Ved Afstemningen bevilgedes hans Ansøgning om at blive fritaget for Terminafgiften med tre Stemmers Pluralitet.
     Han trak sig nu aldeles tilbage, og de faa Kammerater, der tidligere havde omgaaedes ham, stødte han fra sig ved sin Mistænksomhed.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Det blev Foraar, og det var en Valborgsaften<footnote>Aftenen før den 1ste Maj.</footnote>. Studenterne samledes som sædvanligt paa Torvet om Aftenen, for med Faner og Sang at drage i Procession op til Slotsbakken.
     Han havde været ude at gaa for at holde sig varm og drejede just om Carolinahjørnet, da han saa’ det lange Tog komme sig i Møde. Han blev forlegen, han blev bange og vilde løbe sin Vej; men han vilde saa gjerne være med; han havde jo Ret dertil; men saa tænkte han paa Afstemningen paa Nationen, og saa holdt han sig tilbage — han havde jo ingen Rettigheder. Nu marscherede de forbi ham, han syntes, at alle de hvide Huer saa’ paa ham; selv ejede han ikke nogen ren Hue, men gik med Hat, og det faldt ham ogsaa for Brystet. Han fulgte alligevel bagefter og blev puffet i Folkemængden; han standsede med de andre Tilskuere oppe paa Bakken; han blev trængt længere og længere frem mod Sangerne; han gjenkjendte gamle Skolekammerater, men han vovede ikke at nærme sig dem. Og nu klang »Vaaren er kommen« saa jublende frisk, og Baalene lyste rundt omkring i Horisonten. Her havde han staaet som Skolediscipel Aaret i Forvejen og drømt om det Øjeblik, da han selv skulde være med, og det stod saa levende for ham, at han glemmer sig selv og falder ind i sin Sangstemme!
     »Aa, hold din Mund, naar Studenterne synger!« raabte en Haandværkssvend og puffede ham i Siden.
@@ -3476,7 +3492,9 @@ giv mig min varme Ungdomssjæl tilbage!
     Og saa skildrede de ham, hvor lystigt det plejer at gaa til; hvorledes hele Byen er paa Benene om Natten, og hvorledes Studenterne om Morgenen ved Solopgang gaa til Slotskilden; og hvor morsomt det vilde blive i Morgen, den første Maj!
     Han gik ind til sig selv og slog Vinduet op. »Syng om Studentens lykkelige Dag!« hørte han. — »Ingen <pb n="231" facs="242.jpg"/><pb n="232" facs="243.jpg"/>Storme end!« »Ingen Storme, ingen Storme,« sagde Basserne, for at gjøre Sagen endnu troværdigere, men han blev saa opbragt, thi han elskede endnu Sandheden, og han fik en hel Hoben onde Tanker om Poeterne, »disse Menneskehedens Smigrere«, mente han.
     Han gik til Sengs, hørte Arbejderens Børn bede deres Aftenbøn, og sov ind i den fulde Overbevisning, at han var et udstødt Menneske.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Otte Dage senere skulde han op paa Nationen for at læse et Opslag om et ledigt Stipendium paa 30 Kroner. Han valgte en Time efter Middagen, da han næsten var sikker paa ikke at træffe Nogen i Lokalet.
     Han fandt Entreen fuld af Overfrakker; han gik igjennem Læseværelset og fandt Døren til Salen lukket, men hørte en Røst, som talte. Han lyttede!
     »Mine Herrer! Da X-lands Nation i Dag har den Ære og Glæde at se sin Inspektor hædre dens simple Bord med sin Nærværelse, er det for os en saa meget des kjærere Anledning til at hilse ham — —«
@@ -3493,7 +3511,9 @@ giv mig min varme Ungdomssjæl tilbage!
     Den Lyttende fjærnede sig og mødte paa Trappen Tjeneren med Fad og Flasker.
     Det var, som om der var gaaet Noget i Baglaas for ham. Han syntes, at alle Mennesker løj; Studenterne i deres Sang, Kuratoren i sin Tale, Inspektoren i sit Svar; men det Værste var, at de sikkert troede paa, hvad de sagde; Inspektoren græd jo! Eller var det Kulsyren? De vare altsaa vildledte! Han havde jo efterhaanden fundet, at Alt i Virkeligheden forholdt sig lige modsat af, hvad der sagdes af Menneskene. Inspektoren havde ikke vist Nationen nogen Velvilje; han var ingen Nestor i Videnskaben, han var jo anset for en stor Middelmaadighed; Inspektoren kjendte ikke alle Landsmændene, han, som aldrig saa’ dem mere end en Gang om Aaret paa Foraarsmiddagen; og Ordet Hjem, det vakte jo hos ham de allerubehageligste Forestillinger; og hans Fader, han arbejdede ikke for Sønnen — det var jo Løgn Altsammen!
     Om Aftenen skrev han til Faderen, at nu vilde han blive Præst, thi han havde skiftet Mening om visse Ting.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     To Aar efter har han taget sin Embedsexamen og er i Færd med Praktikum.
     Hans Levevis og hans Ydre har undergaaet visse Forandringer. Han har gjennemgaaet en aandelig Kamp, som nu er endt. Ansigtet er noget gammelt; Næsen mere fremskudt og markeret; Huden fast, gul, med to mørke Skygger efter Skjægget; visse Muskler omkring Munden (Buccinatorerne) mere bevægelige og udviklede, ligesom bestandig paa Spring; Blikket utilgjængeligt; naar man sér ham i Øjet, kan han trække Pupillen sammen, saa man tror at se en Blind; han er saa bange for det lille mørke Pupilhul, hvorfra Sjælen kigger ud; Panden er højere, men man sér Mærkerne efter den gamle Haargrænse; Hænderne ere visne, men han er bleven fed.
     Hans Studier bestaa i Homiletik og Katheketik.
@@ -3503,7 +3523,9 @@ giv mig min varme Ungdomssjæl tilbage!
     Det var ogsaa faldet ham lidt svært at finde sig i den tyranniske Tone, som Læreren benyttede mod ham, og Tiltaleordet Du føltes som en Tilbageflytning til Skolen; det virkede saa tilintetgjørende, at han imellemstunder troede, det var en Vildfarelse, at han var kommet ud over Barneaarene; han tvivlede om al Udvikling overhovedet.
     Striden havde været haard. Han havde endt sin første Periode i Tvivl, den Gang han besluttede sig til at studere Theologi, men han gik ikke til Bunds i Noget; han kastede sig i Armene paa absolut Stupiditet.
     Han vilde blive Kristen for Alvor, men han kunde ikke; han vilde prøve sig selv gjennem Spægelse, selvforvoldte Lidelser, men han kunde aldrig naa til Extasen. Han slog en Gang en trykt Plakat op paa sin Væg med Ordene: »Kom til Jesus!« Vel led han en Smule Forhaanelse derfor, men det var saa lidet, mod hvad han havde lidt tidligere, at han tog Plakaten ned igjen.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Han præsteviedes i Domkirken i Forældres og Søskendes Paasyn. Faderen tog imod ham i Korsgangen og kyssede <pb n="233" facs="244.jpg"/>ham; Moderen græd og Søstrene ligesaa. Han var som sædvanlig rolig og kold.
     Da Tidens Fylde kom, blev han residerende Kapellan i sit Hjemsogn.
     Nu er han meget afholdt af sin Menighed, er anset som en brav og hæderlig Mand, og det er han ogsaa; men fremmede Folk fra Staden, som have hørt ham i Kirken, sige, at han er »død«.
@@ -3539,26 +3561,36 @@ Jeg har, med alt det Hensyn, jeg, i Betragtning af de mange Aar, Deres Sager hav
     Modtag, min Frue, Forsikringen om den oprigtige Hengivenhed, med hvilken jeg forbliver
 <right>Deres ærbødigste Tjener</right>
 <right>Petitgras.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Hr. Notarius Petitgras, i Paris.</center>
     Hvorledes! De, Hr. Petitgras, en Prydelse for hele Notarstanden i Paris, bevandret i alle juridiske Spidsfindigheder, De kan ikke finde noget Bedre at raade mig, end hvad jeg uden mindste Vanskelighed selv kunde have fundet paa. Det er en meget stor Skuffelse for mig, kjære Hr. Notar, men jeg vil endnu haabe, at Deres sædvanlige Snildhed lader Dem finde et sikkert Middel til at berolige mig. Til hvad Nytte skulde De have siddet og stirret i Lovbøgerne et langt Liv igjennem, om De ikke skulde forstaa at indliste, saa fint, mellem to Kommaer, en net lille Rendeløkke, hvis Traade laa i min Haand. Tror De virkelig, at et Ord er tilstrækkelig bindende? Have vi dog ikke en bedre Udvej? Det Alvor, hvormed jeg fastholder denne Paastand, som Andre sikkert vilde finde latterlig, kan ikke overraske Dem, da jeg véd, at De i lige saa høj Grad som jeg selv beklager denne afskyelige Mode. Respekten for ethvert Sømmelighedshensyn gaar tabt. Fra Indrømmelse til Indrømmelse gaar det smukke franske Selskab, som har været det toneangivende for hele Evropa, lige lukt ned i Pølen. Jeg for min Del vil protestere derimod til mit sidste Aandedræt: jeg har, som De véd, vægtige Grunde dertil. De fortrinlige Egenskaber, afdøde Hr. de Vauglaise besad, have ikke i tredive Aar kunnet udslette det pinlige og modbydelige Indtryk, jeg fik af en Vane, som aldrig én Gang har kunnet opgives for min Skyld. Er det ikke billigt, at jeg, efter denne lange og smertelige Prøvelse, anvender den yderste Omhu for at beskytte min Niece mod samme Gift! Hvorom Alting er, tror jeg dog tilsidst som De, at det eneste rette Middel vil være, faderligt at advare Hr. de Tourmore mod den store Fare, han udsætter sig for, ved at give efter for den almindelige Fristelse. Deres personlige Stilling, de mange Aar, De har været knyttet til vor Familie, gjør Dem til den rette Mellemmand mellem os og den unge Mand, der ifølge alle indhentede Oplysninger skal være et saa fortræffeligt ungt Menneske.
 <right>A. de Vauglaise.</right>
     E. S. De skal ikke frygte for at overdrive, naar De skildrer ham min fixe Idé.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Fru de Vauglaise, i Nogent sur Marne.</center>
         Min naadige Frue.
     Ifølge meget høflig Indbydelse af Hr. Petitgras, Deres Notar, begav jeg mig i <w>egen Person</w> til et Møde i hans private Kabinet, hvortil han havde stævnet mig. Min Notar var ikke tilkaldt til denne fuldkomment fortrolige Sammenkomst, da det denne Gang, heldigvis, ikke gjaldt en Opstilling af disse afskyelige Talrækker. Hr. Petitgras’ mangeaarige Forbindelse med Deres Familie bemyndigede ham fuldeligt, det véd jeg, min Frue, til paa Deres Vegne at gjøre mig en Meddelelse, der synes at ligge noget udenfor hans Stands sædvanlige Opgave. For at gjøre denne Indskriden paa Skriftefaderens Enemærker mere undskyldelig, maaske ogsaa for at undgaa at saare en Ømtaalighed, han kunde frygte for at finde let vakt, troede han sig forpligtet til at bruge de mest gaadefulde Omsvøb. I en halv Time holdt denne Mysticisme mig i den pinligste Spænding. Hvad stod jeg vel i Begreb med at erfare? Om Telefonen havde kunnet meddele Dem alle Hr. Petitgras’ lærde Omveje for at komme til at gjøre mig det simpleste Spørgsmaal i Verden, vilde De have moret Dem meget, er jeg vis paa. Jeg tror ikke, han kunde gaaet forsigtigere tilværks, om jeg havde været sigtet for at have en fremmed Portemonnaie i min Lomme. Da jeg endelig opdagede, hvor han vilde hen, kan De tænke, hvor glad jeg var ved skyndsomst at kunne give ham den meget bestemte Erklæring, som De nu alt maa have modtaget. Jeg haaber, at den er fuldkommen egnet til at berolige Frøken Armande baade med Hensyn til den nærværende Tid og den <w>tilkommende</w>. Med Beklagelse maa jeg tilstaa, at jeg ikke har den lille Fortjeneste at bringe noget Offer, da jeg kan forsikre, at jeg her, saa lidt som i noget af de andre Tilfælde, bryder med nogen Tilbøjelighed.
 <right>G. de la Tourmore.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Hr. René Vasseleu, Souspræfekt i C....</center>
     Endelig kan jeg da meddele dig, at jeg gjør Regning paa din Nærværelse Torsdagen den 24de i denne Maaned, for at være Vidne til, at den høje Gejstlige velsigner min Forening med Frøken Armande de Vauglaise. Det er, min kjære Ven, en Virkeliggjørelse af Idealet, eftersom Kontrakten ikke blot tilsikrer mig en meget anselig Medgift og herlige Fremtidsudsigter, men, hvad mere er, skjænker mig en Kvinde, i hvilken jeg er dødelig forelsket. Jeg føler tilbagevendende <pb n="234" facs="245.jpg"/>Gysninger, naar jeg tænker paa, at en Bagatel, en barnagtig fix Idé hos min Tilkommendes Tante, var nærved at lade Alt glippe. Lad os haabe for din Fremtids Lykke, at ikke noget Lignende i det afgjørende Øjeblik skal hændes dig. Jeg maa endnu, medens jeg skriver dette, spørge mig selv, hvor det er muligt, at Fru de Vauglaise, denne gamle Dame med en saa aristokratisk Holdning og en saa overlegen Aand, kan lægge saa stor Vægt paa, hvad der ikke engang for Gejstlige betragtes som en Forseelse. Jeg kan derimod finde meget naturligt, at hendes unge Niece, der er opdraget efter alle Tantens Principer, nærer samme Afskræk. Nuvel, man vilde have alvorlige Garantier, og man har faaet dem. Jeg skal love for, at du vilde have moret dig, om du, skjult i en lille Krog, kunde have sét mig sidde paa Forundringsstolen i Notarius Petitgras’ Studereværelse; det er en juridisk Skriftefader, jeg maa anbefale dig. Havde jeg, ja eller nej, denne tyranniske Lidenskab, som ikke var kjendt ved Louis Philippes Hof, men hvortil man ofrede i selve Tuilerierne under Napoleon den Tredje? Du har vel alt gjættet hvad? Og jeg sér dig i Tanken gotte dig over, at en saadan Mistanke kunde blive rettet mod din skyldfri
 <right>Gaston.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Hr. Petitgras, Paris.</center>
     Jeg er Dem meget erkjendtlig, kjære Hr. Notar, for at De med saa fuldendt Takt har villet udføre det vanskelige og kjedelige Hverv. Saa er jeg da omsider lettet for en stor Bekymring, som tilsidst blev en ren Plage for mig. Et Brev, jeg modtog fra Hr. de Tourmore, næsten samtidig med Deres, bekræfter yderligere Forsikringen om, at han er uskyldig i den Fejl, jeg saa ubeføjet tillagde ham. Jeg maa tilstaa, at det var en uventet Lykke i vor af slappe Sæder saa fordærvede Tid. Er De ikke af samme Mening? Det er med en barnagtig Fryd, at jeg højt gjentager og her nedskriver de Ord, som for mig have en berusende Velklang: Han <w>ryger ikke! han har aldrig røget!!!</w>
     Heldigvis er min Hjærne ikke saa svag, at jeg skulde bilde mig ind, at Hr. Tourmore, efter til sit sex og tyvende Aar at have modstaaet Fristelsen, nogensinde vil ofre sin Kjærlighed og Agtelsen for sin Hustru paa Tobaksafguderiets Alter. Jeg vilde jo ved et eneste Øjeblik at dvæle ved en saadan Mulighed, vise mig uværdig til den Naade, som den gode Gud har bevist mig, ved at bønhøre mit inderligste Ønske.
 <right>M. de V.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Madame G. de la Tourmore, i Mentona.</center>
     Jeg maatte være den Sidste, kjære Armande, til at bebrejde dig en i dine første Hvedebrødsdage saa undskyldelig Efterladenhed, eftersom jeg selv ifjor gjorde mig skyldig i den samme Forseelse. Du har desuden gjort din Uret god ved at sende mig fire, med din smukke, flydende Haandskrift tæt beskrevne Sider; snart skal du til Gjengjæld faa et rigtig langt Brev fra mig, men denne Gang maa jeg nøjes med at udbede mig en lille Forklaring. Hvorfor saa hemmelighedsfuld overfor mig? Alverden i vor Kreds véd, at en Grille af din Tante, en af de besynderligste Paastande, nær havde ladet dit Ægteskab gaa overstyr. Det lader næsten til, at denne Betingelse, saaledes som den var stillet af Notaren, ikke var skikket til at opmuntre nogen Frier, saa du, min stakkels Armande, stod Fare for at blive gammel Jomfru. Synes du ikke, jeg er vel underrettet?
     At ville finde en ung og indtagende Mand, som aldrig har røget, det var jo at ville plukke Roser under Sne? Og dog har du ved første Færd havt Lykken med dig: — du har jo vundet paa alle fem Tal i Ægteskabets Lotteri. Jeg agter visselig ikke at sige noget Ondt om din fortræffelige Tante, der, som det lader, har gode Grunde til at hade vore Koloniers væsentligste Frembringelse. Jeg finder det endog meget undskyldeligt i hendes Alder at drage til Felts mod Cigarens Indtrængen i vort gode Selskab; men hvorfor da standse paa Halvvejen? Hun kunde jo ligesaa godt have forbudt Moustachen, og med dine skjønne Øjne som den lokkende Belønning fordømt sin tilkommende Neveu til at bære det af Restaurationens <i>dandys</i> saa meget yndede Abeskjæg.
@@ -3566,13 +3598,17 @@ Jeg har, med alt det Hensyn, jeg, i Betragtning af de mange Aar, Deres Sager hav
     Snart skal du faa et rigtig langt Brev fra
 <right>Din hengivne</right>
 <right>Andrea.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Fru de B... i Paris.</center>
     Du er i Sandhed vel underrettet, min kjære Andrea. Ja, det er Alt fuldkomment sandt; men der er Noget, du er hundrede Mile fra at ane. Du spotter meget aandrigt mine Lugtenervers Ømtaalighed; men er du ogsaa vis paa, at jeg er saa langt tilbage for min Tid? Jeg maa benytte mig af denne oratoriske Overgang for at berede dig paa Bekjendelsen af en Hemmelighed af saa alvorlig Natur, at jeg aldrig vilde bestemme mig til at nedskrive den, dersom jeg ikke var forvisset om, at du, paa min Anmodning, vil brænde dette Brev.
     Du har altsaa været godtroende nok til at antage mig for delagtig i min Tantes Korstog mod Tobaksafguderiet? Hvilken latterlig Idé? Ikke blot, kjære Andrea, havde jeg med største Glæde frikjendt min elskede Gaston, om han i dette Tilfælde havde sagt en stor Usandhed, men jeg vilde endog ønske, at han af Kjærlighed til mig havde vist sig meget hyklerisk. Jeg gjøre sur Mine, sætte mig op imod hans Ønske! Jeg havde langt hellere tilkjendt ham en Opmuntringspræmie. Ak! nu véd jeg kun altfor vist, at min ærlige Ægtemand har sagt Sandhed. Han afskyer Tobaksrøg, og jeg elsker den. Kan man tænke sig nogen mere komisk Situation! Er det ikke at vende op og ned paa Alt, hvad man hidtil har ansét for muligt? Og dette er endnu for Intet at regne, naar jeg siger dig, min kjære Veninde, at i Skjul <w>ryger jeg selv!!!</w> Ja, <w>jeg ryger</w>, nu er det sagt. Jeg sér dine smukke, store Øjne blive dobbelt saa store af Forfærdelse. Saa le dog lidt. Ak! jeg Stakkel! hvor Forstillelsen hviler tungt paa mig. Hvor megen List og hvilken Hær af Forsigtighedsregler maa jeg ikke anvende for at undgaa at opdages af min Mand. Hvor jeg iagttager ham, og hvor angst bliver jeg ikke, saasnart jeg ser ham trække sine Næsebor sammen; men naar saa Faren er overstaaet, med hvilken Henrykkelse vender jeg saa ikke tilbage til min kjære Skjødesynd, og hvor jeg nyder denne lifige, forbudne Frugt! Forresten véd jeg heller ikke, hvorfor det skjæggede Kjøn skal have særlig Forret til en behagelig Adspredelse! De spanske Damer rulle jo ganske ugenert deres Cigaretter. Kan da det, som er Ret paa den anden Side af Pyrenæerne, være Vildfarelse paa denne Side? Jeg vil lade min Skriftefader besvare mig dette Spørgsmaal, men vel at mærke saa sent som muligt.
     Nu haaber jeg, du angrer at have bagtalt mig, blot fordi Skinnet var imod. Idetmindste tør jeg vel vente at have gjenvundet din Agtelse.
 <right>Din Armande.</right>
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
 <center>Fra Samme til Samme.</center>
         Kjære Andrea.
     Hvilken uventet Opløsning paa Gaaden! Du maa dog ikke tænke dig noget Tragisk! Nej, tværtimod en lille Scene, som passende kunde afslutte en af Gustave Droz’ smukke Fortællinger.
@@ -4105,7 +4141,7 @@ Jubel mod Himmelens Hvælv!
 </body>
 </text>
 
-<text id="collin2026121501" aliases="anonym1800dk202612134102" author="collin" lang="da">
+<text id="collin2026121501" author="collin" lang="da">
 <head>
   <title>H. C. Andersen i det Collinske Hus</title>
   <subtitle>(Af Etatsraad <b>E. Collin’s</b> »<i>H. C. Andersen og det Collinske Hus</i>«, som i Løbet af næste Maaned udkommer paa C. A. Reitzels Forlag.)</subtitle>
@@ -4165,7 +4201,7 @@ Muss er sich Elend machen.
     I vor Familie spillede Bordsangen en fremtrædende Rolle ved festlige Lejligheder. Fra min Barndom erindrer jeg Viser af Rahbek og Oehlenschläger; senere fik vi Bidrag fra Heiberg, Hertz, Chr. Winther, H. P. Holst o. Fl; men Opfinderen af den egenlige <w>Familievise</w>, med dennes ubundne Skjæmt, var Husets Svigersøn C. J. Boye. I dennes Spor gik, med mer eller mindre Held, Andersen, og senere, da dette ikke kunde forslaa, Andre af Familien, ogsaa jeg. Derfor hedder det i en af disse Viser:
 </prose>
 
-<text id="collin2026121503" aliases="anonym1800dk202612134100" author="collin" lang="da" context-indent="8" context-font-size="small">
+<text id="collin2026121503" author="collin" lang="da" context-indent="8" context-font-size="small">
 <head>
   <firstline>Som Fuglens Sang fra Hækken</firstline>
   <!-- En af det Collinske Hus’ Familieviser. Citeret i E. Collin, »H. C. Andersen i det Collinske Hus«. -->
@@ -4289,7 +4325,9 @@ I gjennembore saa.
     Saa slentrede de langs med de smukke Marker, fornyende deres Løfter om evig, ubrødelig Troskab, indtil Solen, der stod lavt paa Himlen, mindede Slocums Julie, at det var paa Tide at rive sig løs fra Romeo og vende tilbage til den prosaiske Beskjæftigelse at lave gamle Capulets The. Under mange Omfavnelser og med mange inderlige Løfter sagde det unge Par Farvel til hinanden.
     Næste Dag vidste hele Slocum, at dets Tyran, dets første Dagdriver og Slagsbroder, Jack Meadows, var stukken af til Søs.
     Den højtidelige Pagt forblev en Hemmelighed, der var indesluttet i Møllerdatterens og en anden Piges Bryst. Jennys bedste Veninde var Maggie Smith, Smedens Datter; til hende betroede hun den romantiske Begivenhed en Sommeraften i Tusmørket, da de sad og spiste af et Fad Tykmælk.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Fem Aar vare gledne hen over Slocum, som de glide hen over de fleste andre Steder, idet de gradevis forandre den gamle Tingenes Orden. I adskillige Hytters Vinduer var der kommet nye Børneansigter, og mangt et gammelt, rynket Ansigt savnedes paa dets vante Plads. Smaa Piger og Drenge vare voxede op og blevne til unge Piger og Ynglinge, disse vare igjen blevne Koner og Mænd og vare ansvarlige for de før omtalte nye Ansigter. Fem Aar havde ogsaa medført vigtige Forandringer i Sognet. Der var kommen en ny Præst og to nye Butikker. Jack Meadows’ Fader var flyttet til en stor By, Mølleren, Mester Martin, var ligeledes flyttet; men rigtignok til et Land, der ikke findes angivet paa noget Kort, og hvortil alle Slocums Indbyggere fra deres første Aandedræt havde faaet fri Passage.
     Den største Mand i Distriktet var nu John Hodges, som ejede en Gaard tæt ved Møllen, og som — da han havde arvet en gammel Onkel i Nord-Distriktet — havde forbedret Jorderne og truede stærkt med at blive Slocums Rothschild. Men skjønt John var en ganske kjøn Karl, var han meget beregnende og forsigtig og vidste paa en Prik, hvor mange Ærter der gaar paa Skjæppen.
     De Marker, der stødte op til hans, tilhørte Møllen, og da Mester Martin døde, havde Hodges i Sinde at tilbyde Miss Jenny at afkjøbe hende dem.
@@ -4796,7 +4834,7 @@ slaa Slaget for Frihedens store Bedrift
   <firstline>Stedse en Tanke</firstline>
   <dates><published>1882-03-12</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121101"/>.</note>
+    <note editorial="true">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121101"/>.</note>
   </notes>
   <source pages="287-288" facsimile-pages="299-300"/>
   <places>
@@ -5002,7 +5040,7 @@ med Galskab at prise.
   <firstline>Dies iræ! I sin Glorie</firstline>
   <dates><published>1882-03-12</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121102"/>.</note>
+    <note editorial="true">Oversættelse af Giuseppe Giustis <xref type="translation" poem="giusti2026121102"/>.</note>
   </notes>
   <source pages="288-289" facsimile-pages="300-301"/>
   <places>
@@ -5264,7 +5302,7 @@ Qui bien souvent n’ont d’autre excuse.
   <subtitle>Ved N. J. B.</subtitle>
   <dates><published>1882-03-19</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Prosagengivelse af Eugène Chavettes <xref type="translation" poem="chavette2026121395"/>.</note>
+    <note editorial="true">Prosagengivelse af Eugène Chavettes <xref type="translation" poem="chavette2026121395"/>.</note>
   </notes>
   <source pages="305" facsimile-pages="317"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -8584,7 +8622,9 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
 <body>
 <prose>
     Ved den Tid var det, at jeg betoges af et sælsomt Sværmeri. I Riddersalen befandt der sig paa Billedet ovenover Døren noget afsides fra de rigt klædte Børn en Dreng paa omtrent tolv Aar i en tarvelig, brun Trøje. Det var vistnok en Søn af en af Godsets Folk, der plejede at lege med Herskabets Børn; paa Haanden havde han en Spurv, maaske et Symbol paa hans lave Herkomst. De blaa Øjne under det glatkæmmede Haar havde et trodsigt Udtryk; men der var et lidende Træk omkring den sammenpressede Mund. Jeg havde før næppe lagt Mærke til denne ubetydelige Skikkelse; nu blev det pludselig anderledes. Jeg begyndte at gruble over denne Drengs mulige Historie; jeg studerede for hans Skyld hans fornemme Legekammeraters Ansigter. Hvad var der blevet af ham, var han voxet til Mand, og havde han senere hævnet de Krænkelser, der maaske havde fremkaldt det smærtelige Træk omkring hans Læber og det trodsige Udtryk i hans Øjne? — Øjnene saa’ paa mig, som om de vilde tale; men Munden forblev tavs. Mit Hjærte var opfyldt af en ejendommelig Medfølelse, en Medfølelse, som jeg selv godt kunde lide; jeg glemte, at denne ungdommelige Skikkelse ikke var Andet end Sporene af et Menneskeliv, der var forsvundet for Aarhundreder siden. Hver Gang jeg traadte ind i Salen, var jeg tilmode, som om Billedets Øjne hvilede paa mine Øjenlaag, indtil jeg saa’ i Vejret og besvarede Blikket; og om Aftenen, før jeg faldt i Søvn, var det nu ikke saa meget den kjære Guds Aasyn, men snarere Drengens blege Ansigt, der bøjede sig over mit. Da Onkel en Gang var i Marken, kom jeg ud fra hans Værelse, hvor jeg havde givet Natuglen Foder. Medens jeg gik gjennem Salen, vendte jeg Hovedet tilbage og saa’ Billedet ovenover Døren belyst af Eftermiddagssolen, der skinnede gjennem de nærliggende høje Vinduer. Drengens Ansigt traadte derved frem med et Liv, jeg hidtil endnu ikke havde sét, og jeg betoges pludselig af en uimodstaaelig Længsel efter at betragte det i Nærheden. Jeg lyttede efter, om Alt var stille. Saa slæbte jeg med Besvær nogle Borde, der stod ved Væggen, hen foran Onkels <pb n="521" facs="540.jpg"/>Dør og satte dem ovenpaa hinanden, til de befandt sig i Højde med Billedet. Jeg klatrede op med Livsfare, medens jeg en Gang imellem lod et frygtsomt Blik glide langs Væggene henover det tavse Selskab, med hvilket jeg havde lukket mig inde i det store Rum. Da jeg stod deroppe, kom mit Blod saa stærkt i Kog, at jeg kunde høre mit Hjærtes lydelige Banken. Drengens Ansigt var lige foran mit; men Øjnene laa allerede paany i Skyggen; kun de røde, tæt sammenpressede Læber belystes endnu af Solen. Jeg tøvede et Øjeblik, jeg følte, at jeg aandede tungt, og at Blodet steg mig til Hovedet; men jeg vovede det og pressede sagte min Mund mod hans. — Jeg klatrede paany skjælvende ned, som om jeg havde begaaet et Rov, og stillede Bordene tilbage paa deres Pladser.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Alt dette fik pludselig en Ende. Da jeg fyldte fjorten Aar, meddelte min Fader mig, at jeg skulde tilbringe de følgende tre Aar indtil min Konfirmation hos en Tante i en stor Stad. — Og saaledes gik det. Jeg maatte atter, som i min Barndoms første Aar, nøjes med nogle faa Værelser, uden Skov, uden Have, uden nogen Plet, hvor jeg kunde spinde mine Drømme. Jeg skulde lære Alt, hvad jeg hidtil ikke havde lært, jeg blev dresseret indvendig og udvendig, og Tanten, i hvis Nærhed jeg nu maatte dvæle, var en stræng Dame, med hvem jeg ikke paa nogen Maade kunde gaa paa Akkord. Den Eneste, der formaaede Noget over hende, var maaske den lille Rudolf, hvis altfor lidenskabelige Hengivenhed for Øjeblikket begyndte at forurolige mig. Det lykkedes os undertiden ved hans Hjælp at faa Lov til at tage ud i Anlægget udenfor Byen. — Opholdet blev først taaleligt, da jeg fik mere Interesse for Musikundervisningen, og da jeg ved min Lærers Mellemkomst fik Tilladelse til at være Medlem af en Sangforening. Den blev ganske vist kun givet modstræbende, thi Selskabet var blandet — mauvais genre, som Tante plejede at sige med en afværgende Haandbevægelse. Men det brød jeg mig ikke om. Under Pavserne sluttede jeg mig til en Hofdames Søster og en Baronesse, der alt var noget tilaars; de vare begge To lidenskabelige Sangerinder; et Par Linjeofficerer, Løjtnanter, kom hen til os, og vi talte sammen, til Taktstokken atter gav Tegnet. Jeg vilde have ondt ved at anføre de Øvriges Navne. Senere indfandt Tjenerne sig betids for at ledsage os hjem.
     Af og til kom der et kort, formelt Brev fra Fader, hvori han formanede mig til at adlyde Tante i Et og Alt, eller et længere fra Onkel, der næppe indeholdt Andet end det Modsatte heraf, undertiden dog ogsaa med en Beretning om Slottet og Haven, der opfyldte mig med Længsel efter disse ensomme Steder.
     Omsider vare de tre Aar forløbne; Tante Ursula og Fader kom for at hente mig hjem, og Rudolfs Moder overleverede mig til dem som et ikke aldeles mislykket Værk af sin Opdragelse. Min Broder gjorde Rejsen med; han var voxet; men han saa’ bleg og lidende ud, og det skar mig i Hjærtet, da en lille Krykke blev taget ud af Vognen, lige som denne holdt. Vi vare snart gode Venner; paa Hjemvejen sad han mellem mig og Tante og gav ikke Slip paa min Haand.
@@ -8603,7 +8643,9 @@ de skjalv, naar vi hviskede, stak, naar jeg kyssede.
     Da han smilende vendte sig mod os, stod Fader bagved ham; han var ubemærket traadt ind. Den gamle Herre, der saa’ noget sløv ud og ikke havde synderlig Interesse for Musik, tog sig sammen og kom med de sædvanlige, høflige Bemærkninger. »Bravo, min kjære Hr. Arnold!« sagde han, idet han klappede den unge Mand paa Skulderen; »De har faaet Varmen frem paa Damernes Kinder; men nu skulde De ogsaa selv synge lidt for os!«
     Arnold, der endnu stedse havde Haanden paa Tangenterne, satte sig atter og begyndte at synge en af hine italienske Folkeviser, hvori Klagen over den gamle Tids Glans vanker om som en urolig Aand. Fader blev staaende endnu et Øjeblik, saa vendte han sig bort og gik op og ned i Værelset med Hænderne paa Ryggen. Hans Tanker vare alt længst ved andre Ting, maaske ved Kongens Billede, hvilket han, takket være en indflydelsesrig Ven, havde Haab om at modtage som Foræring fra Hans Majestæt. I hans Sted listede den lille Kuno med sin Krykke sig hen til Klaveret og lænede sig tavs op ad sin Lærer. Denne slyngede under Spillet sin Arm omkring ham og sang saaledes Visen til Ende. — »Kan du godt lide at høre det, min Dreng?« spurgte han, og da Drengen nikkede og saa’ op paa ham med et inderligt Blik, tog han ham op paa Skjødet og sang halvhøjt, ret som om kun den lille Dreng skulde høre det, en nydelig Sang om Himlens Stjærner.
     Men, hvad enten det var med eller mod hans Vilje, — den var ogsaa sunget for mig. Senere sang han den endnu ofte for mig, thi fra den Dag kom vi umærkelig til at staa paa en mere venskabelig Fod. Men det var ikke blot Musiken, der førte os sammen; den lille Kuno delte snart sin Kjærlighed mellem mig og sin Lærer og gav os derved Anledning til ofte at være sammen i og udenfor Huset.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     En Dag i Juli vare Onkel, Arnold og jeg tilligemed Kuno tagne til Byen for at se os om efter en Rullestol til den Sidste, thi alt den Gang begyndte han undertiden at have Vanskelighed ved at gaa. Da vor Forretning snart var besørget, begave vi os efter Arnolds Forslag hjem ad en Omvej, der gik langs med en smuk Bøgeskov. Bagved denne lod vi Vognen holde i en Landsby og spaserede ned ad Vejen sammen, midt imellem store, straatækkede Bøndergaarde. Efter en Stunds Forløb drejede Arnold som tilfældig ind paa en Fodsti, der gik mellem to Volde, der vare bevoxede med Nøddetræer og Brombærbuske. Vi Andre fulgte ham; Kuno, der den Dag syntes at have flere Kræfter end ellers, havde kun Sans for Humlebierne og Sommerfuglene, der sværmede omkring Tidslerne i Solskinnet. Det varede imidlertid ikke længe, førend Voldene hørte op paa begge Sider, og foran os laa der en smuk, ensom Bondegaard, omgiven af Buske og Enge. Foran en Bunke Egetræer hævede Bygningen sig med det vældige Straatag, der næsten naaede til Jorden, samt den bruntmalede Gavl, hvorfra de hvidmalede Vinduer venlig tittede frem.
     »I det Hus,« sagde Arnold, »har jeg været mange Gange som Dreng, og da jeg næsten intet Steds i Verden har befundet mig saa vel som dér, saa vilde jeg have, at De ogsaa skulde se det en Gang.«
     Onkel nikkede: »Hvem ejer egenlig den dejlige Gaard?«
@@ -8688,7 +8730,9 @@ strømme din Kjærligheds Flammer.«
     Jeg mindes endnu, hvorledes det den Dag lakkede ad Aften. — Aftenrøden lyste paa Daglistuens Vægge; min lille Broder, der sad ved Bordet i Vinduesnichen og stirrede over Gaarden ud i Haven, vilde gjerne endnu en Gang ud i det Fri; men jeg og »den kjære Arnold« skulde med. Da min Fader var ude, lod Tante sig overtale. Efter at Arnold var kommen ned fra sit Værelse, pakkede vi Drengen i hans Rullestol og lod Tjeneren bringe den ned i Haven. Men saa maatte heller Ingen uden Arnold og jeg røre ved den; og vi skubbede da, hver med en Haand, det lille Kjøretøj op og ned i den brede Lindeallé. Tante gik ved Siden af med sit Filettørklæde omkring Hovedet og trak en Gang imellem Kappen tættere sammen omkring Drengens Fødder. Men der blev næppe vexlet et Ord; der var stille trindt omkring; en Gang imellem sank et Blad sagte til Jorden fra Grenene, og ovenover Trætoppene saas Stjærnernes tavse, rastløse Blinken. Barnet sad sammensunket og drømmende i sine bløde Puder; det rejste sig kun en Gang op og raabte: »Arnold, Anna, der fløj en Guldtorbist, helt oppe ved Stjærnerne!«
     »Det var et Stjærneskud, mit Barn!« sagde Tante Ursula.
     Jeg saa’, at Arnold vendte Hovedet om imod mig; men vi talte ikke; vi følte, tror jeg, begge To, at de samme Tanker rørte sig i vort Indre. Da vi strax efter vendte hjem med det slumrende Barn, stod jeg endnu længe ved Vinduet og stirrede ud i Natten. Der var en Følelse af Fred og Lykke i mit Indre; jeg véd ikke, om det var den ny beskednere Gudstilbedelse, der nu fik Rum i mit Hjærte, eller om den mere tilhørte Jorden, der endnu aldrig var forekommet mig saa smuk.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     I September maatte vi flytte op i den store Malerisal, da der blev gjort i Stand i Stueetagen. Det var en Søndag Formiddag. Inde i Byen skulde om Aftenen Indvielsen af det ny opførte Raadhus fejres med en stor Fest og derpaa følgende Bal. Min Fader, der var i godt Humør, da det Billede af Kongen, han i nogle Dage havde ventet paa, nu virkelig hang i hans Værelse, havde givet Tilsagn om, at vi Allesammen skulde komme med. Overforstmesterens Frue paa det nærliggende Gods, der endnu ikke havde besvaret den Visit, jeg aflagde efter min Tilbagekomst, ventedes til Middag sammen med en Søster, der boede hos hende. Damerne vare ligeledes indbudte til Festen og vilde om Aftenen i Fællesskab kjøre med os til Byen.
     Jeg sad ved Vinduet med et Haandarbejde; Arnold, med hvem jeg lige forinden havde sunget, stod endnu og talte med mig. Han havde lige bedt mig om en Dans paa Ballet, da Tante traadte ind med de ventede Gjæster. Overforstmesterens Frue var en smuk, midaldrende Dame; hendes Øjne vare bestandig halvt tillukkede, som om Verden ikke var hele hendes Blik værd, og jeg tænkte bestandig, at hendes Fødder maatte søndertræde ethvert lille Kryb paa hendes Vej, saa lidet ænsede hun, hvad der laa paa Jorden under hende. Men hendes rynkede Bryn forsvandt, da hun kom henimod mig; hun kyssede mig, hun var henrykt over min friske Teint og Glansen i mine Øjne; skjønt hun talte paa sin sædvanlige matte, ligegyldige Maade, overøste hun mig med Artigheder. Tante nævnede Arnolds Navn for hende, og hun besvarede hans Buk svagt og høflig, medens hun fortsatte Samtalen med mig.
     »Er den unge Mand en Slægtning til Hr. Arnold paa Grøngrøft?« spurgte hun mig efter nogen Tids Forløb.
@@ -8733,7 +8777,9 @@ venligt og blidt!«
     Jeg havde rejst mig; jeg bilder mig ind, at jeg saa’ paa ham med mit strængeste Blik. »De gjør mig Bebrejdelser,» svarede jeg, »men jeg synes, at De selv er den Hovmodige!«
     »Nej, nej!« udbrød han, idet han som afværgende strakte Haanden hen foran sig; »det er jeg ikke; jeg agter Ingen ringe.«
     Vor Samtale blev afbrudt. Damerne kom tilbage, og jeg havde ondt ved at skjule min Ophidselse.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Om Aftenen befandt vi os Allesammen, undtagen Onkel, der aldrig gik i Selskab, i den smukke, vel oplyste Raadhussal i den nærmeste Kjøbstad.
     Der var blevet fremstillet en Række levende Billeder, som skulde anskueliggjøre de forskjellige Epoker i Byens Udvikling. Tilsidst blev Salen ryddet for at gjøre Plads til Dansen; Unge og Gamle stode i Klynger og talte om de nys fremstillede Tableauer. »Charmant, det var virkelig charmant!« hørte jeg min Fader sige; jeg saa’ ham tale snart med denne, snart med hin paa en forbindtlig Maade, han smilede, han bød Herrerne en Pris; overalt syntes der at herske en livlig og utvungen Stemning. Jeg havde lovet Arnold den første Dans; mit Hjærte bankede, thi det var længe siden, jeg havde danset, og aldrig med ham. Min syngende Veninde havde sluttet sig til mig; vi gik Arm i Arm op og ned under den straalende Lysekrone. Medens Musikanterne allerede begyndte at stemme deres Violiner, kom Fader hen til os. Han sagde den unge Dame nogle Komplimenter i Anledning af hendes Medvirkning i Tableauerne og vedblev derpaa ligegyldig: »Du maa gjøre dig færdig, Anna; Vognen er kjørt frem.«
     »Hvad, vil De allerede tage bort? — Anna! Klokken er jo ikke engang Ti!« udbrød den unge Pige.
@@ -8745,7 +8791,9 @@ venligt og blidt!«
     Arnold mødte mig den næste Formiddag, medens jeg, endnu fuldstændig opfyldt af slige Tanker, var gaaet ud i Haven, i Lindealleens bagerste Tværgang. Hans Øjne havde et alvorligt, sørgmodigt Udtryk, da han langsomt kom hen imod mig. Som dreven af en indre Magt, strakte jeg begge Hænder ud imod ham. »Arnold,« udbrød jeg; »det var ikke min Skyld!«
     Han greb dem og saa’ mig længe og alvorligt ind i Øjnene. »Tak, Tak for det Ord,« sagde han, idet alt det Uhyggelige forsvandt fra hans Ansigt; »det har ikke villet hjælpe, at jeg alt selv har sagt mig det Samme tusinde Gange.«
     Saa gik vi atter tavse ved hinandens Side ind i Slottet; jeg havde en Følelse af, at en centnertung Byrde var falden fra mit Bryst, da jeg nu atter traadte ind i Salen til Tante.
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Kort efter blev det en sørgelig, ensom Tid. Den lille Kunos Svaghed tog til i en saadan Grad, at Lægen maatte forbyde al Undervisning i flere Aar. — Som Følge deraf forlod Arnold os; han vilde til Hovedstaden for at uddanne sig til Docent ved det derværende Universitet. Den lille Patient var næsten ikke til at trøste; Arnold maatte love ham, at han vilde komme igjen eller tage ham til sig, saasnart han atter kom til Kræfter. Hvis vi forud havde anet, at den lille Seng vilde staa tom allerede efter en Maaneds Forløb, var han vistnok bleven saa længe.
     En klar Novembereftermiddag holdt vor Vogn nede i Gaarden for at bringe ham til den nærliggende Kjøbstad. Dreven af en smertelig Følelse af Uro var jeg gaaet ned i Haven. Hækken begyndte at blive bar, de sidste gule Blade blæstes ned fra Træerne. Medens jeg gik op og ned i Gangen bag Løvslottet, saa’ jeg Arnold komme ned ad Hovedstien; han stod en Gang imellem stille og saa" sig om; jeg følte godt, at han søgte mig. Men jeg gik ham ikke imøde; en trodsig, vellystig Smerte betog. mig; jeg skulde miste ham for bestandig, saa vilde jeg ogsaa kaste dette sidste, usle Minut fra mig. Jeg listede mig sagte gjennem Buskene ind i Sidealleen og, flygtede som et jaget Vildt nedad Stien. Gjennem en Aabning i Hegnet smuttede jeg ind i det tilgrænsende Krat. Efter at jeg saa noget til Siden havde banet mig Vej mellem Træerne saa langt, at jeg kunde overse Havens Hovedgang, stod jeg stille og slyngede Armen omkring en Træstamme. Jeg saa’ endnu, hvorledes Arnold traadte ud af Haven, hvorledes Jærngitterlaagen faldt i efter ham. Jeg rørte mig ikke. Da jeg efter en Stunds Forløb hørte Vognen rulle hen over Gaardens Stenbro, kastede jeg mig ned paa Jorden og græd bitterlig.
 </prose>
@@ -10543,7 +10591,9 @@ styrted sig ned med susende Hast fra den knejsende Taarntind.
     »Han er død,« hviskede han, idet han holdt Lances Haand i sin og pegede mod Arnestedet.
     »Ja,« sagde Lance med et næppe synligt Smil paa sit dødblege Aasyn, »det gjør Jer vel ondt for Enhver, naar han er død?« Fairley nikkede atter. Lance saa’ paa ham med et Blik, der svævede lige saa langt ud i det Fjærne som den sløve Gamles Blik, trykkede hans Haand og gik saa bort. Ved Døren lagde han sin Revolver forsigtig og med en pralende Mine paa en Stol. Men ude paa Tærskelen blev han staaende og undersøgte ved Lyset, der faldt gjennem den aabne Dør, Laasen paa en lille Derringer-Pistol, som han trak op af Lommen. Han lukkede derpaa Døren og traadte med langsomme, tøvende Fjed ud i Mørket.
     En eneste Tanke besjælede ham — han vilde opsøge et ensomt Sted, et Sted, hvortil ingen menneskelig Fod nogensinde vilde trænge, hvor han kunde finde Hvile, Søvn, Forløsning og Glemsel, og hvor han fremfor Alt vilde blive glemt. Han havde selv før sét Steder — der maatte gives mange af dem — hvor man havde fundet de visne Ben af Mennesker, der ellers ikke havde efterladt noget Spor paa Jorden. Naar han nu blot blev Herre over sine Sanser, saa maatte han kunne finde et saadant Sted; men han maatte i ethvert Tilfælde vise stor Forsigtighed, thi Flips smaa Fødder førte hende jo hen over Alt, og hun maatte ikke gjense ham, ikke levende og ikke død. Og midt i disse Tanker, i Mørket, i Stormen klang en Stemme: »O, Lance, hvor du bliver længe borte!«
-<center>* * *</center>
+
+<asterism variant="lowered"/>
+
     Saasnart den gamle Fairley var alene, hensank han atter i sine Grublerier og stirrede ubevægelig paa den Døde, indtil pludselig et frygteligt Vindstød lig en Lavine kastede sig over Hytten, rev den uaflaasede Dør op, susede ind gjennem den sprukne Kamin, spredte Aske og Gløder omkring i Værelset og fyldte Huset med Røg og Flammer. Fairley sprang i Vejret med et svagt Skrig, og saa krøb han, der besjæledes af en glimtvis Vaagnen af Hukommelseu, hurtig ind under Sengen, tog Gemselæderpungen med de uvurderlige Bjærgkrystaller frem og greb saa Flugten. Den sidste Forskrækkelse havde for saa vidt revet ham ud af hans Apathi, at han paany greb sit Livs fixe Idé, Opdagelsen af den Kunst at lave Diamanter, og derover glemte alt Andet. Det Lidet, som hans rystede Forstand havde bibeholdt af Nattens Begivenheder, den forklædte Lance, hans Søns Historie, endog Mordet, hensank i et Intet; en eneste Tanke forblev virksom: den Pligt hver Nat at holde Vagt ved Diamantmilen. Gammel Vane og Instinkt viste sig stærkere end Mørket eller Stormens Tuden, og hans vaklende Trin bragte ham sikkert til Maalet, over Vandløbene og det omkringliggende Træ. Flammen, der tjente ham til Vejviser, syntes at ville udslukkes. Det forekom ham, at han hørte Stemmer i den nærmeste Nærhed; det var ogsaa tydeligt nok, at Uvedkommende her havde drevet deres Uvæsen — i Savspaanerne saas der tydelig Fodspor. Med et Skrig, der udtrykte hans Raseri og Mistanke, smuttede Fairley ind i Milen og undersøgte den nærmeste <pb n="630" facs="649.jpg"/>Aabning. Hans ophidsede Fantasi fik ham til at tro, at fremmede Hænder havde syslet dér, at hans Hemmelighed var opdaget, og at Frugterne af hans lange Arbejde i denne Nat vare blevne ham berøvede. Med overmenneskelig Kraft rev han Milen fra hinanden, kastede de brændende Favnestykker til Højre og Venstre og lod den kvælende Gasos, der steg op fra de halvt forbrændte, pludselig udslukte Kul, have frit Løb. En Gang imellem trængte Stormvinden Røgen og Gassen tilbage til Milen. Saa faldt den afsindige Mand paa Knæ og skjulte Næse og Mund i den vaade Bark og Savspaanerne. Da hans Anfald af Raseri omsider fik en Ende, hensank han af sig selv i sin gamle Stilling som En, der vaager opmærksomt, den Stilling, som han i saa mange Nætter havde indtaget ved sin Smeltedigel i Skoven. Han forholdt sig tavs i denne Stilling og ventede paa Daggry.
     Morgenen kom og med den en Standsning i Stormen. Med den kom ogsaa blaa Lysglimt mellem de tætte Skyer paa Himlen — Stjærner, der først funklede klart og saa mattere, for tilsidst at forsvinde paa den mørkeblaa Himmel. Morgenstunden lod de blaa Lysglimt udvide sig til umaadelige Søer, til der omsider blev et eneste stort Ocean deraf, hvilket havde mistet den rene blaa Farve, men til Gjengjæld kunde opvise purpurrøde og opalfarvede Striber. Med Morgenstunden kom ogsaa den vaagnende Dags Taageforhæng, der løftede sig svagt ved Skraaningerne og hævede sig langsomt i Vejret, men bestandig opad, saa at Klippetoppene og Piniernes Kroner ragede frem. Med Morgenen kom Smaragdglansen i det unge Græs af de enkelte Græsstraas Diamantglimmer; med den vaagnede den sagte Hvisken i de til nyt Liv vaagnende Skove og de utallige Stemmer paa de banede Veje og Stier.
     Klangen af Stemmer døde hen ved Milen og syntes at have henvendt et Spørgsmaal til den gamle Mand. Han kom ud, lagde sin Finger paa Læberne og tilkjendegav dem, at de skulde være forsigtige. Tre eller fire Mænd steg ned til ham, og han bød dem at følge ham. Medens han gik foran dem, sagde han svagt og usammenhængende, men ud i Et: »Min Dreng — min Søn Robert — kom hjem — omsider hjem — er her med Flip — er begge her — kom og se dem!«

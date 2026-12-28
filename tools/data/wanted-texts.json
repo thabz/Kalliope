@@ -16,6 +16,45 @@
       ]
     },
     {
+      "id": "ausonius-mosella",
+      "poetId": "ausonius",
+      "title": "Mosella",
+      "source": "Salmonsens Konversationsleksikon, 2. udgave, bind II, s. 386. https://runeberg.org/salmonsen/2/2/0414.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/ausonius/bio.xml",
+          "text": "Mosella"
+        }
+      ]
+    },
+    {
+      "id": "dahlgren-a-janta-a-ja",
+      "poetId": "dahlgren",
+      "title": "Å jänta å ja’",
+      "status": "open",
+      "source": "I. F.-H. i Salmonsens Konversationsleksikon, 2. udg., Bd. V, s. 435, opslaget om Fredrik August Dahlgren.",
+      "mentions": [
+        {
+          "file": "fdirs/dahlgren/bio.xml",
+          "text": "Å jänta å ja’"
+        }
+      ]
+    },
+    {
+      "id": "dahlgren-sappho-paa-leukas",
+      "poetId": "dahlgren",
+      "title": "Sappho paa Leukas",
+      "status": "open",
+      "source": "I. F.-H. i Salmonsens Konversationsleksikon, 2. udg., Bd. V, s. 435, opslaget om Fredrik August Dahlgren.",
+      "mentions": [
+        {
+          "file": "fdirs/dahlgren/bio.xml",
+          "text": "Sappho paa Leukas"
+        }
+      ]
+    },
+    {
       "id": "goldsmith-the-traveller",
       "poetId": "goldsmith",
       "title": "The Traveller",
@@ -1003,6 +1042,19 @@
         {
           "file": "fdirs/boyeae/bio.xml",
           "text": "Axel"
+        }
+      ]
+    },
+    {
+      "id": "ueltzen-das-lied-von-der-ruhe",
+      "poetId": "ueltzen",
+      "title": "Das Lied von der Ruhe",
+      "status": "open",
+      "source": "Salmonsens Konversationsleksikon, 2. udg., Bd. XXIV, s. 192, omtaler sangen i opslaget om Ueltzen.",
+      "mentions": [
+        {
+          "file": "fdirs/ueltzen/bio.xml",
+          "text": "Das Lied von der Ruhe"
         }
       ]
     },
@@ -2461,6 +2513,45 @@
         {
           "file": "fdirs/harington/bio.xml",
           "text": "Metamorphosis of Ajax"
+        }
+      ]
+    },
+    {
+      "id": "sturzenbecker-romarskolden",
+      "poetId": "sturzenbecker",
+      "title": "Romarskölden",
+      "source": "O. Th., Salmonsens Konversationsleksikon, 2. udg., bd. XXII, s. 500-501. https://runeberg.org/salmonsen/2/22/0516.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sturzenbecker/bio.xml",
+          "text": "Romarskölden"
+        }
+      ]
+    },
+    {
+      "id": "sturzenbecker-john-faa",
+      "poetId": "sturzenbecker",
+      "title": "John Faa",
+      "source": "O. Th., Salmonsens Konversationsleksikon, 2. udg., bd. XXII, s. 500-501. https://runeberg.org/salmonsen/2/22/0516.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sturzenbecker/bio.xml",
+          "text": "John Faa"
+        }
+      ]
+    },
+    {
+      "id": "sturzenbecker-claus-stortebecker",
+      "poetId": "sturzenbecker",
+      "title": "Claus Störtebecker",
+      "source": "O. Th., Salmonsens Konversationsleksikon, 2. udg., bd. XXII, s. 500-501. https://runeberg.org/salmonsen/2/22/0516.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sturzenbecker/bio.xml",
+          "text": "Claus Störtebecker"
         }
       ]
     }
