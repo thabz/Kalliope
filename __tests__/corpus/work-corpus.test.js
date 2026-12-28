@@ -1,3 +1,4 @@
+import { collectLinkedSourceIssues, sourceUrlLookup } from '../../tools/linked-source-validation.js';
 import { hasSortingForLang } from '../../common/sorting.js';
 import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
 import { discoverPoetFiles } from '../../tools/libs/poet-files.js';
@@ -87,6 +88,7 @@ describe('tracked work corpus', () => {
   let rawAsteriskOrnamentIssues;
   let andreWorkheadSourceIssues;
   let externalSourceLinkIssues;
+  let linkedSourceIssues;
   let textFollowsNoteIssues;
   let textStructureIssues;
   let repeatedTitleIssues;
@@ -140,6 +142,7 @@ describe('tracked work corpus', () => {
     wrappedSeparatorIssues = [];
 
     const textAuthors = new Map();
+    const textSources = new Map();
     const referenceDocuments = [];
     const authorCache = new Map();
     const authorForText = id => {
@@ -178,6 +181,7 @@ describe('tracked work corpus', () => {
       }
 
       const workDocument = parseWorkXml(xml);
+      const sourceUrlFor = sourceUrlLookup(workDocument.documentElement);
       const anthologyDirectory = filename.match(/^fdirs\/(antologier[^/]+)\//);
       if (anthologyDirectory != null) {
         const anthologyId = anthologyDirectory[1];
@@ -231,6 +235,8 @@ describe('tracked work corpus', () => {
         }
         if (text.hasAttribute('id') === false) continue;
         const id = text.getAttribute('id');
+        const url = sourceUrlFor(text);
+        if (url != null) textSources.set(id, url);
         textAuthors.set(id, resolveAuthorId(text, filename.split('/')[1]));
         const author = authorForText(id);
         const lang = text.hasAttribute('lang') ? text.getAttribute('lang') : author.lang;
@@ -388,6 +394,9 @@ describe('tracked work corpus', () => {
         );
       }
     });
+    linkedSourceIssues = referenceDocuments.flatMap(({ filename, document }) =>
+      collectLinkedSourceIssues(filename, document, textSources),
+    );
     translationNoteIssues = referenceDocuments.flatMap(({ filename, document }) =>
       collectTranslationNoteIssues(filename, document, authorForText),
     );
@@ -487,6 +496,10 @@ describe('tracked work corpus', () => {
 
   it('places sources on individual texts in andre.xml', () => {
     expect(andreWorkheadSourceIssues).toEqual([]);
+  });
+
+  it('keeps the digital source of a linked text out of the same note or footnote', () => {
+    expect(linkedSourceIssues).toEqual([]);
   });
 
   it('uses source icons for external references and keeps literary text links internal', () => {

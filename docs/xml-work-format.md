@@ -1469,6 +1469,13 @@ Undlad links i `<note>` og `<footnote>` til værkets eller tekstens egen
 PDF i `source/@href`. Det gælder også links til enkelte sider, fx `#page=8`.
 Sidetal kan stå som almindelig tekst.
 
+Når en note eller fodnote linker til en anden tekst med `<a poem="…">` eller
+`<xref poem="…"/>`, skal den ikke også linke til den teksts digitale kilde.
+Bevar sidetal og versnumre. Et link til samme PDF med et andet sideanker
+eller til en anden side i samme bind hos Google Bøger gentager kilden.
+Et kildeikon til en anden udgave eller et selvstændigt belæg kan godt stå
+i samme note.
+
 Attributter paa `<note>`:
 
 - `type`: bruges fx til `credits` og `source`.
