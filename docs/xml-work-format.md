@@ -1691,6 +1691,30 @@ Almindelige inline-tags:
 - `<two-columns>` med `<column>`
 - `<img src="..." width="..." alt="..."/>`
 
+### Trestjernede ornamenter
+
+Brug kun `<asterism/>` for ⁂. For tre spredte stjerner angiver
+`variant="raised"`, `variant="lowered"` eller `variant="flat"`, om den
+midterste står højere, lavere eller på linje med de to andre. Markøren
+centreres automatisk og tæller ikke som vers. Udelad `center` og `nonum`.
+
+```xml
+Her slutter det foregående afsnit.
+
+<asterism variant="lowered"/>
+
+Her begynder det næste afsnit.
+```
+
+Sæt præcis én tom linje på hver side, også ved afsnitsgrænser og sideskift.
+Et eventuelt `<pb/>` kan stå umiddelbart foran markøren på samme linje.
+Flere ornamenter på samme trykte linje skrives f.eks.
+`<asterism/> <asterism/>` med luft omkring hele gruppen.
+Kun en tungtvejende typografisk grund i trykket kan begrunde afvigende
+afstand. Skriv da en kommentar på den tilstødende linje i formen
+`<!-- asterism-spacing: konkret typografisk grund https://eksempel.dk/side.jpg -->`.
+Kontrollér begrundelsen mod siden ved review.
+
 ## Eksterne kildehenvisninger
 
 Vis eksterne kildehenvisninger med Kalliopes krøllede kildeikon `↬`, aldrig

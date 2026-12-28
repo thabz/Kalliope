@@ -1,3 +1,4 @@
+import { asterismIssues } from '../../tools/asterisms.js';
 import { collectLinkedSourceIssues, sourceUrlLookup } from '../../tools/linked-source-validation.js';
 import { hasSortingForLang } from '../../common/sorting.js';
 import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
@@ -87,8 +88,7 @@ describe('tracked work corpus', () => {
   let sourceHrIssues;
   let sourceAuthorIssues;
   let anthologySourceIssues;
-  let asteriskOrnamentSpacingIssues;
-  let rawAsteriskOrnamentIssues;
+  let ornamentIssues;
   let andreWorkheadSourceIssues;
   let externalSourceLinkIssues;
   let linkedSourceIssues;
@@ -130,8 +130,7 @@ describe('tracked work corpus', () => {
     sourceHrIssues = [];
     sourceAuthorIssues = [];
     anthologySourceIssues = [];
-    asteriskOrnamentSpacingIssues = [];
-    rawAsteriskOrnamentIssues = [];
+    ornamentIssues = [];
     andreWorkheadSourceIssues = [];
     externalSourceLinkIssues = [];
     textFollowsNoteIssues = [];
@@ -306,7 +305,10 @@ describe('tracked work corpus', () => {
         }
       }
 
+      // Ornament spacing is checked separately, including at block boundaries.
       const xmlWithoutOrnamentBoundarySpacing = xml
+        .replace(/(<poetry\b[^>]*>\r?\n)[ \t]*\r?\n(?=(?:<pb\b[^>]*\/>)?<asterism\b)/gu, '$1')
+        .replace(/(<asterism\b[^>]*\/>\r?\n)[ \t]*\r?\n(?=<\/poetry>)/gu, '$1')
         .replace(
           /(<poetry(?:[ \t][^<>]*)?>\r?\n)[ \t]*\r?\n(?=<nonum><center>\*(?: \*){2,}<\/center><\/nonum>)/gu,
           '$1'
@@ -336,21 +338,7 @@ describe('tracked work corpus', () => {
         }
       }
 
-      const xmlLines = xml.replace(/\r\n?/g, '\n').split('\n');
-      xmlLines.forEach((line, index) => {
-        if (
-          !/^<nonum><center>\*(?: \*){2,}<\/center><\/nonum>$/.test(
-            line.trim()
-          )
-        ) return;
-        if (xmlLines[index - 1] !== '' || xmlLines[index + 1] !== '') {
-          asteriskOrnamentSpacingIssues.push(`${filename}:${index + 1}`);
-        }
-      });
-
-      if (/^[ \t]*\*(?:[ \t]+\*){2,}[ \t]*$/m.test(xml)) {
-        rawAsteriskOrnamentIssues.push(filename);
-      }
+      ornamentIssues.push(...asterismIssues(xml, filename));
 
       const checks = checksForWorkXml(xml);
       if (/<(?:errata\b|footnote\b[^>]*\btype="errata")|<!--\s*Rettelsesark\b/iu.test(xml)) {
@@ -460,12 +448,8 @@ describe('tracked work corpus', () => {
     expect(proseWordDivisionIssues).toEqual([]);
   });
 
-  it('keeps a blank line around centered asterisk ornaments', () => {
-    expect(asteriskOrnamentSpacingIssues).toEqual([]);
-  });
-
-  it('requires centered nonum markup for asterisk ornaments', () => {
-    expect(rawAsteriskOrnamentIssues).toEqual([]);
+  it('requires canonical asterisms with one blank line on each side', () => {
+    expect(ornamentIssues).toEqual([]);
   });
 
   it('keeps anthology texts without an identified author out of indexes', () => {
