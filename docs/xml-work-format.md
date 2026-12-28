@@ -523,7 +523,14 @@ Tekstdatoer beskrives nedenfor. De tre sidste samles ogsaa i `caches/collected.d
 - `<prose>`: en ældre form for selvstændige prosatekster. Brug `<text>` ved nye
   eller redigerede tekstforekomster.
 - `<section>`: en gruppe tekster, eventuelt linkbar hvis den har `id`.
-- `<subwork ref="..."/>`: henviser til et andet vaerk hos samme digter.
+- `<subwork ref="..."/>`: henviser til et andet værk hos samme digter.
+  I hovedværker med `type="periodical"` skal årgange og enkeltnumre stå
+  kronologisk efter underværkets `<workhead><year>`. Ved årsspænd bruges
+  startåret. Medtag også numre uden tekster, som vises uden link.
+  Indholdsfortegnelsen følger XML-rækkefølgen. Kontrollér både den foregående
+  og den efterfølgende post ved indsættelse. Korpustesten i
+  `__tests__/corpus/subwork-hierarchy.test.js` kontrollerer årstallene.
+  Kontrollér selv nummerfølgen inden for samme år.
 
 ### Antologitekster og virtuelle indholdsfortegnelser
 
