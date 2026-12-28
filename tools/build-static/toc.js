@@ -12,6 +12,7 @@ import { collect_git_modified_dates } from './git.js';
 import { mapLimit } from './concurrency.js';
 import { createProgressReporter } from './progress.js';
 import {
+  proseChapter,
   extractTitle,
   get_notes,
   get_pictures,
@@ -60,12 +61,13 @@ const build_section_toc = (section, workAuthorId = null, poets = new Map()) => {
     } else if (partName === 'text') {
       const textId = safeGetAttr(part, 'id');
       const head = getChildByTagName(part, 'head');
+      const chapter = proseChapter(head);
       const firstline = extractTitle(head, 'firstline');
       const title =
         extractTitle(head, 'title') ??
         firstline ??
         extractTitle(head, 'linktitle');
-      const toctitle = extractTitle(head, 'toctitle') || title;
+      const toctitle = extractTitle(head, 'toctitle') ?? chapter?.toc ?? title;
       const authorId = resolveAuthorId(part, workAuthorId);
       const poet = poets.get(authorId);
       const authorName = poet?.name != null && poet.type !== 'collection' &&

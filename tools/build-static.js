@@ -76,6 +76,7 @@ import {
   extractDates,
   extractPublicationFlags,
   publicationFlagsForApi,
+  proseChapter,
   extractTitle,
   extractSubtitles,
   get_notes,
@@ -320,9 +321,10 @@ const handle_text = async (
   const head = getChildByTagName(text, 'head');
   const textDates = extractDates(head);
   validateTextDates(textDates, sourcePoetId, sourceWorkId, sourceTextId);
+  const chapter = proseChapter(head);
   const firstline = extractTitle(head, 'firstline');
   const title =
-    extractTitle(head, 'title') ??
+    extractTitle(head, 'title') ?? chapter?.title ??
     firstline ??
     extractTitle(head, 'linktitle');
   const effectiveTitles = effectiveTextTitles({
@@ -588,10 +590,11 @@ const handle_text = async (
       title_block: extractTitleBlock(head, collected, fragmentContext),
       subtitles,
       suptitles,
+      ...(chapter == null ? {} : { chapter: { label: chapter.label, number: chapter.number } }),
       text_type: textType,
       ...(textMeta.parentTextId != null ? {
         parent_text_id: textMeta.parentTextId,
-        parent_context: embeddedContext(text),
+        parent_context: embeddedContext(text, collected.texts.get(textMeta.parentTextId)),
       } : {}),
       has_footnotes,
       footnotes_count,
@@ -649,14 +652,15 @@ const handle_work = async (work) => {
           const textAuthorId = resolveAuthorId(part, poetId);
           const anthologyText = isAnthologyText(textAuthorId, poetId);
           const head = getChildByTagName(part, 'head');
+          const chapter = proseChapter(head);
           const firstline = extractTitle(head, 'firstline');
           const title =
-            extractTitle(head, 'title') ??
+            extractTitle(head, 'title') ?? chapter?.title ??
             firstline ??
             extractTitle(head, 'linktitle');
           const explicitIndexTitle = extractTitle(head, 'indextitle');
           const indextitle = explicitIndexTitle ?? title;
-          const toctitle = extractTitle(head, 'toctitle') || title;
+          const toctitle = extractTitle(head, 'toctitle') ?? chapter?.toc ?? title;
           if (indextitle == null) {
             throw `${textId} mangler førstelinje, indextitle, title og linktitle i ${poetId}/${workId}.xml`;
           }
@@ -1119,8 +1123,9 @@ const works_first_pass = (collected) => {
           if (issues.length > 0) throw new Error(issues.join('\n'));
         }
         const head = getChildByTagName(part, 'head');
+        const chapter = proseChapter(head);
         const firstline = extractTitle(head, 'firstline');
-        const title = extractTitle(head, 'title');
+        const title = extractTitle(head, 'title') ?? chapter?.title;
         const linktitle = extractTitle(head, 'linktitle');
         const indextitle = extractTitle(head, 'indextitle');
         const titleElement = getChildByTagName(head, 'title');
@@ -1172,13 +1177,14 @@ const works_first_pass = (collected) => {
           indexTitle: replaceDashes(titleText(indexTitle)),
           linkTitle: replaceDashes(titleText(linkTitle)),
           tocTitle: replaceDashes(
-            stripTitleNotes(extractTitle(head, 'toctitle') || linkTitle).title
+            stripTitleNotes(extractTitle(head, 'toctitle') ?? chapter?.toc ?? linkTitle).title
           ),
           tocPrefix: replaceDashes(
-            (extractTitle(head, 'toctitle') || linkTitle).prefix
+            (extractTitle(head, 'toctitle') ?? chapter?.toc ?? linkTitle).prefix
           ),
           aliases,
           type: tagName(part),
+          ...(chapter == null ? {} : { numberedProse: true }),
           hasPoetry: getElementsByTagNames(part, ['poetry']).length > 0,
           hasProse: getElementsByTagNames(part, ['prose']).length > 0,
           skipIndex: safeGetAttr(part, 'skip-index') != null,
