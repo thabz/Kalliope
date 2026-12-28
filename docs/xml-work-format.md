@@ -1438,7 +1438,7 @@ Noter paa vaerk- og tekstniveau:
 ```xml
 <notes>
   <note type="credits">Indtastet af ...</note>
-  <note unknown-original-by="heine">Originalen er ikke fundet.</note>
+  <note unknown-original-by="heine"/>
 </notes>
 ```
 
@@ -1471,10 +1471,11 @@ Attributter paa `<note>`:
 - `lang`: sprog for noten; default er `da`.
 - `unknown-original-by`: digter-id. Giver noten typen `unknown-original` og bruges som oversaettelsesreference.
 
-Brug en tom `<note unknown-original-by="..."/>`, naar originalens ophavsmand er
-kendt, men originalteksten ikke findes i Kalliope. Naar originalteksten findes i
-Kalliope, bruges i stedet en `<xref type="translation" poem="..."/>` i en
-almindelig note.
+Brug `<note unknown-original-by="..."/>`, når originalens ophavsmand er kendt,
+men forlægget ikke er identificeret. Noten skal være tom. Skriv eventuelle
+præciseringer i en særskilt note. Brug `<note type="translation-source">` til
+et identificeret forlæg uden for Kalliope og `<xref type="translation" poem="..."/>`
+i en almindelig note, når originalteksten findes i Kalliope.
 
 Kildeproveniens skal angives med `<source>`. Brug ikke en `<note>` med
 formuleringen »Teksten følger ...« som erstatning for en struktureret kilde.

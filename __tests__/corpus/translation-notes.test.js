@@ -95,7 +95,14 @@ describe('explanatory translation notes', () => {
       .toEqual(expect.arrayContaining([expect.stringContaining('mangler digternavn')]));
   });
 
-  it('does not enforce translation requirements on other notes or unknown originals', () => {
+  it.each(['Originalen er ikke fundet.', ' ', '<i/>', '<xref poem="original"/>'])(
+    'rejects content in unknown-original-by notes: %s', content => {
+      expect(inspect(`<note editorial="true" unknown-original-by="goethe">${content}</note>`))
+        .toEqual(['work.xml: translation: en note med unknown-original-by skal være tom.']);
+    },
+  );
+
+  it('allows other notes and empty unknown-original-by notes', () => {
     expect(inspect('<note>Se <xref poem="original"/>.</note><note unknown-original-by="goethe"/><!-- <note><xref poem="original"/></note> -->')).toEqual([]);
   });
 });
