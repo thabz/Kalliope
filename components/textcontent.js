@@ -130,8 +130,9 @@ const renderXmlString = (inputString) => {
       );
     } else if (node.hasAttribute('poem')) {
       const textId = node.getAttribute('poem');
+      const target = node.getAttribute('target-verses') ?? node.getAttribute('verses');
       return handle_link(
-        Links.textURL(lang, textId),
+        Links.textURL(lang, textId, target),
         handle_nodes(node.childNodes)
       );
     } else if (node.hasAttribute('text')) {

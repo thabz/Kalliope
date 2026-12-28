@@ -585,7 +585,10 @@ Anden verslinje
 
 Attributter paa `<text>`:
 
-- `id`: globalt tekst-id. Bruges i URL'er og links.
+- `id`: globalt tekst-id. Bruges i URL'er og links. Alle `id`-attributter
+  skal være rene id’er uden side- og vershenvisninger, komma, mellemrum,
+  spørgsmålstegn eller fragmenttegn. Sæt sidetal i `source/@pages` og
+  eventuelle afvigende facsimilesider i `source/@facsimile-pages`.
 - `author`: valgfrit forfatter-id, hvis teksten har en anden forfatter end værket.
 - `debut="true"`: forfatterens litterære debut.
 - `first-print="true"`: tekstens førstetryk.
@@ -1730,6 +1733,39 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref dict="..."/>.</note>
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
 ```
+
+I Kalliopes egne noter og fodnoter (`editorial="true"`) står værktitler i
+kursiv og digttitler i »…« uden kursiv. Brug `<xref poem="…"/>` til digte.
+Det indsætter selv titlen og anførselstegnene. Hvis en anden
+titelform er nødvendig, skal en XML-kommentar umiddelbart før `<a poem="…">`
+begrunde undtagelsen. Typografien gælder stadig.
+
+```xml
+<note editorial="true">Se <xref poem="horats2026010401" verses="351"/>.</note>
+<footnote editorial="true">Se <a work="liebenberg/1894"><i>Nogle Optegnelser om mit Levned</i></a> (1894).</footnote>
+<note editorial="true">Se <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
+```
+
+**Vershenvisninger.** På både `xref` og `a` indeholder `poem` kun tekstens id.
+Brug aldrig `poem="id,15-16"`. Angiv positive linjenumre som `15`, `15-16`
+eller `15ff` (fra vers 15 og frem).
+
+- I Kalliope-noter tilføjer `verses="15-16"` automatisk `, vers 15–16`
+  efter linket og markerer de samme linjer i målteksten. Skriv selv
+  sætningens tegnsætning. Undgå at gentage versnumrene.
+- Ved afvigende nummerering bruges `verses` til trykkets tal og
+  `target-verses` til Kalliopes linjenumre. Udelad `target-verses`, når tallene er ens.
+- `target-verses` alene markerer linjerne uden at tilføje tekst. Brug denne
+  form i kildenoter, biografier og når versangivelsen allerede indgår i ordlyden.
+
+```xml
+<note editorial="true">Citat fra Goethes <i>Faust II</i>, <xref poem="goethe20000828104" verses="11582" target-verses="629"/>.</note>
+<note>Jvf. <a poem="molbech2026081648" target-verses="46ff">Helv. XIV. 46 flg.</a></note>
+```
+
+Korpustesten kontrollerer interne digt- og værklinks. Titler i fri tekst
+kræver redaktionel gennemgang. I øvrige noter og fodnoter bevares trykkets
+ordlyd og typografi, også når redaktionen har indsat links.
 
 En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
 `type="translation-source"`, så den vises under »Forlæg«. Fjern denne attribut,

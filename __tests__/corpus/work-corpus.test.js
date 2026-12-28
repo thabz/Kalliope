@@ -11,6 +11,8 @@ import {
 import {
   checksForWorkXml,
   collectBodyLinkIssues,
+  collectEditorialTitleIssues,
+  collectLinkTargetIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
   repeatedTitleIssue,
@@ -72,6 +74,7 @@ describe('tracked work corpus', () => {
   let standaloneFootnoteIssues;
   let proseFootnoteIssues;
   let emptyAndreFiles;
+  let editorialTitleIssues;
   let emptyWorkheadNoteIssues;
   let formattingIssues;
   let proseWordDivisionIssues;
@@ -114,6 +117,7 @@ describe('tracked work corpus', () => {
     standaloneFootnoteIssues = [];
     proseFootnoteIssues = [];
     emptyAndreFiles = [];
+    editorialTitleIssues = [];
     emptyWorkheadNoteIssues = [];
     formattingIssues = [];
     proseWordDivisionIssues = [];
@@ -181,6 +185,7 @@ describe('tracked work corpus', () => {
       }
 
       const workDocument = parseWorkXml(xml);
+      editorialTitleIssues.push(...collectLinkTargetIssues(filename, workDocument));
       const sourceUrlFor = sourceUrlLookup(workDocument.documentElement);
       const anthologyDirectory = filename.match(/^fdirs\/(antologier[^/]+)\//);
       if (anthologyDirectory != null) {
@@ -246,6 +251,7 @@ describe('tracked work corpus', () => {
       }
       const referenceDocument = parseWorkXml('<kalliopework/>');
       for (const note of getElementsByTagNames(workDocument, ['note', 'footnote'])) {
+        editorialTitleIssues.push(...collectEditorialTitleIssues(filename, note));
         if (getElementsByTagNames(note, ['a', 'xref']).some(link => link.hasAttribute('poem')) === false) continue;
         let owner = note.parentNode;
         while (owner != null && owner.hasAttribute?.('id') !== true) owner = owner.parentNode;
@@ -416,6 +422,10 @@ describe('tracked work corpus', () => {
 
   it('contains tracked work files', () => {
     expect(filenames.length).toBeGreaterThan(0);
+  });
+
+  it('checks linked titles in editorial notes and footnotes', () => {
+    expect(editorialTitleIssues).toEqual([]);
   });
 
   it('does not contain empty notes in workhead', () => {
