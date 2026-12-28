@@ -361,6 +361,7 @@ const htmlToXml = (html, collected, isPoetry, context) => {
       options.margin = l.match(/<margin>(.*)<\/margin>/)[1];
       l = l.replace(/<margin>(.*)<\/margin>/, '');
     }
+    if (l.includes('<asterism')) options.center = true;
     const centerLine = /^((?:<pb\b[^>]*\/>\s*)*)<center>((?:(?!<\/?center>).)*)<\/center>((?:<br\s*\/>)*)$/.exec(l);
     if (centerLine != null) {
       l = centerLine[1] + centerLine[2] + centerLine[3];
