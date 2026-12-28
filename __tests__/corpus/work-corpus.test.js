@@ -12,7 +12,7 @@ import {
   collectBodyLinkIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
-  collectRepeatedTitleIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,
@@ -215,7 +215,6 @@ describe('tracked work corpus', () => {
       }
 
       const workDocument = parseWorkXml(xml);
-      repeatedTitleIssues.push(...collectRepeatedTitleIssues(filename, workDocument));
       for (const workhead of getElementsByTagNames(workDocument, ['workhead'])) {
         for (const note of getElementsByTagNames(workhead, ['note'])) {
           // References and images can render content without literal XML text.
@@ -227,6 +226,8 @@ describe('tracked work corpus', () => {
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
         if (text.tagName === 'text') {
+          const titleIssue = repeatedTitleIssue(text);
+          if (titleIssue != null) repeatedTitleIssues.push(`${filename}#${text.getAttribute('id')}: ${titleIssue}`);
           const issue = originalSearchIssue(text);
           if (issue != null) originalSearchIssues.push(`${filename}#${text.getAttribute('id')}: ${issue}`);
         }

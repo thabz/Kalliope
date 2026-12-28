@@ -8,7 +8,7 @@ import {
   collectSourceAuthorIssues,
   collectAnthologySourceIssues,
   collectStandaloneFootnoteIssues,
-  collectRepeatedTitleIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,
@@ -210,29 +210,29 @@ describe('work corpus support', () => {
   });
 
   describe('repeated opening titles', () => {
-    const check = (head, body) => collectRepeatedTitleIssues('work.xml', parseWorkXml(
-      `<kalliopework><text id="sample"><head>${head}</head><body>${body}</body></text></kalliopework>`,
-    ));
+    const check = (head, body) => repeatedTitleIssue(parseWorkXml(
+      `<text id="sample"><head>${head}</head><body>${body}</body></text>`,
+    ).documentElement);
     const title = '<title>Das Grosse Vaterland</title>';
 
     it('catches the duplicated heading in Rejsebilleder but allows the opening sentence', () => {
       const sentence = 'Das grosse Vaterland! Ja, stort er det!';
       expect(check(title, `<prose>
 DAS GROSSE VATERLAND
-${sentence}</prose>`)).toHaveLength(1);
-      expect(check(title, `<prose>${sentence}</prose>`)).toEqual([]);
+${sentence}</prose>`)).toContain('repeats <title>');
+      expect(check(title, `<prose>${sentence}</prose>`)).toBeNull();
     });
 
     it('checks formatted verse headings even when the first verse has its own metadata', () => {
       expect(check('<title>Høst</title><firstline>Nu kommer regnen</firstline>',
-        '<poetry><pb n="2"/><center>HØST</center>\nNu kommer regnen</poetry>')).toHaveLength(1);
+        '<poetry><pb n="2"/><center>HØST</center>\nNu kommer regnen</poetry>')).toContain('repeats <title>');
     });
 
     it('allows first lines used as titles and repetitions later in the text', () => {
       const firstline = '<firstline>Høst</firstline>';
-      expect(check(firstline, '<poetry>Høst</poetry>')).toEqual([]);
-      expect(check('<title>Høst!</title>' + firstline, '<poetry>Høst!</poetry>')).toEqual([]);
-      expect(check('<title>Høst</title>', '<poetry>Regn\nHøst</poetry>')).toEqual([]);
+      expect(check(firstline, '<poetry>Høst</poetry>')).toBeNull();
+      expect(check('<title>Høst!</title>' + firstline, '<poetry>Høst!</poetry>')).toBeNull();
+      expect(check('<title>Høst</title>', '<poetry>Regn\nHøst</poetry>')).toBeNull();
     });
   });
 
