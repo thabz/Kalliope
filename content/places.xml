@@ -189,6 +189,11 @@
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 112-116. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="ansbach">
+    <name>Ansbach</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
   <place id="antwerp">
     <name>Antwerpen</name>
     <wikidata>Q12892</wikidata>
@@ -325,6 +330,11 @@
   <place id="atlantic-ocean">
     <name>Atlanterhavet</name>
     <type>ocean</type>
+  </place>
+  <place id="augsburg">
+    <name>Augsburg</name>
+    <type>city</type>
+    <parent ref="germany"/>
   </place>
   <place id="augustenborg-palace">
     <name>Augustenborg Slot</name>
@@ -547,6 +557,11 @@
     <name>Beuron</name>
     <type>village</type>
     <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 87-94. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=101 -->
+  </place>
+  <place id="beuron-abbey">
+    <name>Abtei St. Martin zu Beuron</name>
+    <type>monastery</type>
+    <parent ref="beuron"/>
   </place>
   <place id="biarritz">
     <name>Biarritz</name>
@@ -1285,6 +1300,11 @@
     <alias>Danevang</alias>
     <alias>Danevangen</alias>
   </place>
+  <place id="detwang">
+    <name>Detwang</name>
+    <type>village</type>
+    <parent ref="rothenburg-ob-der-tauber"/>
+  </place>
   <place id="djurgarden">
     <name>Djurgården</name>
     <wikidata>Q831527</wikidata>
@@ -1744,6 +1764,11 @@
     <type>town/comune</type>
     <parent ref="italy"/>
   </place>
+  <place id="frauenkirche-nuremberg">
+    <name>Frauenkirche</name>
+    <type>church</type>
+    <parent ref="nuremberg"/>
+  </place>
   <place id="fraugde-church">
     <name>Fraugde Kirke</name>
     <canonical-name>Fraugde Church</canonical-name>
@@ -2074,6 +2099,11 @@
     <type>castle</type>
     <parent ref="germany"/>
   </place>
+  <place id="goeschenen">
+    <name>Göschenen</name>
+    <type>village</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="goettingen">
     <name>Göttingen</name>
     <wikidata>Q3033</wikidata>
@@ -2283,6 +2313,11 @@
     <type>river</type>
     <parent ref="spain"/>
   </place>
+  <place id="gubbio">
+    <name>Gubbio</name>
+    <type>town</type>
+    <parent ref="umbria"/>
+  </place>
   <place id="gudbrandsdalen">
     <name>Gudbrandsdalen</name>
     <wikidata>Q1292655</wikidata>
@@ -2469,6 +2504,11 @@
     <parent ref="heidelberg"/>
   </place>
   <!-- Kilde: https://trap.lex.dk/Sankt_Helene_Kilde -->
+  <place id="heilsbronn">
+    <name>Heilsbronn</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
   <place id="hekla">
     <name>Hekla</name>
     <type>volcano</type>
@@ -2765,6 +2805,11 @@
     <alias>Issefiorden</alias>
     <alias>Isefiorden</alias>
     <alias>Isefiord</alias>
+  </place>
+  <place id="isola-del-cantone">
+    <name>Isola del Cantone</name>
+    <type>station</type>
+    <!-- Stationsnavn i Rejsebogen, s. 79. Den geografiske identifikation er usikker. -->
   </place>
   <place id="isted">
     <name>Isted</name>
@@ -3598,6 +3643,11 @@
     <wikidata>Q1670</wikidata>
     <type>river</type>
   </place>
+  <place id="mainau">
+    <name>Mainau</name>
+    <type>island</type>
+    <parent ref="lake-constance"/>
+  </place>
   <place id="mainz">
     <name>Mainz</name>
     <wikidata>Q1720</wikidata>
@@ -3846,6 +3896,11 @@
     <alias>Somma</alias>
     <parent ref="italy"/>
   </place>
+  <place id="montefalco">
+    <name>Montefalco</name>
+    <type>town</type>
+    <parent ref="umbria"/>
+  </place>
   <place id="montefiascone">
     <name>Montefiascone</name>
     <type>town</type>
@@ -3998,6 +4053,11 @@
     <type>mountain</type>
     <alias>Timolos</alias>
     <parent ref="lydia"/>
+  </place>
+  <place id="muehlberg-sigmaringen">
+    <name>Mühlberg</name>
+    <type>mountain</type>
+    <parent ref="sigmaringen"/>
   </place>
   <place id="muenster">
     <name>Münster</name>
@@ -4587,6 +4647,11 @@
     <parent ref="rome"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="pilatus">
+    <name>Pilatus</name>
+    <type>mountain</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="pincian-hill">
     <name>Pincio</name>
     <canonical-name>Pincian Hill</canonical-name>
@@ -4707,6 +4772,11 @@
     <type>quarter</type>
     <parent ref="paris"/>
   </place>
+  <place id="radolfzell">
+    <name>Radolfzell</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
   <place id="randbol">
     <name>Randbøl</name>
     <type>village</type>
@@ -4750,6 +4820,11 @@
     <alias>Rendsburg</alias>
     <parent ref="holstein"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
+  <place id="reuss">
+    <name>Reuss</name>
+    <type>river</type>
+    <parent ref="switzerland"/>
   </place>
   <place id="reykjavik">
     <name>Reykjavík</name>
@@ -4952,6 +5027,12 @@
   <place id="rostock">
     <name>Rostock</name>
     <type>city</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="rothenburg-ob-der-tauber">
+    <name>Rothenburg ob der Tauber</name>
+    <type>town</type>
+    <alias>Rothenburg</alias>
     <parent ref="germany"/>
   </place>
   <place id="round-tower-copenhagen">
@@ -5236,6 +5317,12 @@
     <alias>Santa Maria degli Angeli</alias>
     <parent ref="assisi"/>
   </place>
+  <place id="santa-maria-della-rocca-umbria">
+    <name>Santa Maria della Rocca</name>
+    <type>monastery</type>
+    <alias>La Rocca</alias>
+    <parent ref="umbria"/>
+  </place>
   <place id="santa-maria-novella">
     <name>Santa Maria Novella</name>
     <canonical-name>Basilica of Santa Maria Novella</canonical-name>
@@ -5451,6 +5538,16 @@
     <wikidata>Q259552</wikidata>
     <type>parish</type>
     <note>Sognet bruges som stabil entitet for digtets Sigersted.</note>
+  </place>
+  <place id="sigmaringen">
+    <name>Sigmaringen</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="sigmaringendorf">
+    <name>Sigmaringendorf</name>
+    <type>village</type>
+    <parent ref="germany"/>
   </place>
   <place id="sigtuna">
     <name>Sigtuna</name>
@@ -5890,6 +5987,11 @@
     <type>mythical river</type>
     <note>Underverdenens flod i græsk mytologi; ikke en moderne flod af samme navn.</note>
   </place>
+  <place id="subasio">
+    <name>Monte Subasio</name>
+    <type>mountain</type>
+    <parent ref="umbria"/>
+  </place>
   <place id="svaertegade-copenhagen">
     <name>Sværtegade</name>
     <type>street</type>
@@ -5983,6 +6085,11 @@
     <alias>Tangier</alias>
     <parent ref="morocco"/>
   </place>
+  <place id="tauber">
+    <name>Tauber</name>
+    <type>river</type>
+    <parent ref="germany"/>
+  </place>
   <place id="tay">
     <name>Tay</name>
     <type>river</type>
@@ -6074,6 +6181,10 @@
     <name>Tiberen</name>
     <type>river</type>
     <alias>Tiber</alias>
+  </place>
+  <place id="ticino-river">
+    <name>Ticino</name>
+    <type>river</type>
   </place>
   <place id="tigris">
     <name>Tigris</name>
@@ -6243,6 +6354,11 @@
     <alias>Tude Aa</alias>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <place id="tugendbrunnen">
+    <name>Tugendbrunnen</name>
+    <type>fountain</type>
+    <parent ref="nuremberg"/>
+  </place>
   <place id="tula">
     <name>Tula</name>
     <type>city</type>
@@ -6290,6 +6406,11 @@
     <type>palace</type>
     <alias>Ulriksdal</alias>
     <parent ref="stockholm"/>
+  </place>
+  <place id="umbria">
+    <name>Umbrien</name>
+    <type>region</type>
+    <parent ref="italy"/>
   </place>
   <place id="unterwalden">
     <name>Unterwalden</name>
