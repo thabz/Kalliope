@@ -1447,6 +1447,9 @@ const build_news = (collected) => {
 const build_redirects_json = (collected) => {
   let redirects = {};
   buildTextAliasRedirects(redirects, collected.texts);
+  supportedLanguages.forEach(lang => {
+    redirects[`/${lang}/work/aasen/1863`] = `/${lang}/work/aasen/1875`;
+  });
   collected.keywords.forEach((keyword, keywordId) => {
     if (keyword.canonicalId != null) {
       supportedLanguages.forEach(lang => {
