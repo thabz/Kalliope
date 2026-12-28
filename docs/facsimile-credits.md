@@ -18,13 +18,11 @@ med flere forskellige ophav tæller med i hver relevant række.
 Første side blev hentet for alle 937 billedmapper og sammenlignet med
 kendte krediteringssider. For en del af bøgerne kunne et vandmærke på en
 senere side identificere Google. Ved eksterne PDF'er blev også første
-sider og tilgængelige metadata undersøgt. XML-kommentaren ved kilden
-henviser til billedet, PDF'en eller katalogposten.
+sider og tilgængelige metadata undersøgt.
 
 På [første side i Charis 1801](https://archive.org/download/charis-1801/page/n0_w450.jpg)
 står både »Den uforbederlige bibliotekar« og Niels Jensen. Alle ti årgange
-og samleposten krediterer ham. Dansk Forfatterleksikon er nævnt i
-kildekommentarerne.
+og samleposten krediterer ham.
 
 I Internet Archives metadata kan feltet `scanner` angive Google, et
 scanningsapparat eller et uploadprogram. Ved kreditering af Internet

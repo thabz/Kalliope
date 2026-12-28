@@ -496,7 +496,7 @@ Attributter:
 - `href`: valgfri URL til en stabil digital udgave af teksten.
 
 Kontrollér PDF'ens første sider, også før titelbladet, og dokumentér
-ophavet med en offentlig kilde i en XML-kommentar ved kilden. Undersøg
+ophavet med en offentlig kilde. Undersøg
 eventuelt kolofon, vandmærke og skanningsmetadata. Udelad attributten ved
 tvivl. Et værtsnavn, en uploader eller en programpakke er utilstrækkeligt.
 [Charis 1801](https://archive.org/download/charis-1801/Charis_1801.pdf)
