@@ -1565,6 +1565,9 @@ node tools/find-variant-candidates.js fdirs/<poet>/<work>.xml
 
 The work file is mandatory. The tool searches only for pairs involving that
 work, under each text's effective author, including anthology occurrences.
+For anonymous contributions also review the separate cross-author matches
+on identical normalized first lines. Check full texts and sources before
+changing attribution or variant links.
 It reads the XML directly and the existing JSONL corpus without a static build.
 See `docs/corpus-dataset.md` for the search rules and dataset limitations;
 `--json` produces a machine-readable report. Do not run a global corpus audit.

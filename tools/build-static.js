@@ -1528,8 +1528,8 @@ const main = async () => {
   build_dict_first_pass(collected);
   collected.keywords = await b('build_keywords', build_keywords, collected);
   await b('build_poet_lines_json', build_poet_lines_json, collected);
-  await b('works_second_pass', works_second_pass, collected);
   await b('build_works_toc', build_works_toc, collected);
+  await b('works_second_pass', works_second_pass, collected);
   collected.timeline = await b(
     'buildGlobalTimeline',
     buildGlobalTimeline,
