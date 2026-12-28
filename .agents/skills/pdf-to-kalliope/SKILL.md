@@ -996,9 +996,11 @@ poem. Never transcribe an ornament printed after the poem's final verse; in
 particular, do not add `---` or other ornament markup immediately before
 `</poetry>`.
 
-Always encode a printed row of separated asterisks as the centered non-verse
-line `<nonum><center>* * *</center></nonum>`, with a blank line on both sides.
-Never preserve OCR-dependent spacing between the asterisks.
+Check the scan for a single star, multiple ornaments or a single triangle
+split across OCR lines. Use `<asterism/>` for ⁂ and variant="raised",
+"lowered" or "flat" for spaced triples according to the middle star.
+Keep each group on one line with exactly one blank line on each side.
+Follow docs/xml-work-format.md for local, sourced spacing exceptions.
 
 ### Use stanza structure as a diagnostic
 
