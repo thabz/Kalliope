@@ -284,6 +284,7 @@ const BioPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'bio' }}
       headTitle={`${_('Biografi', lang)} - ${poetNameString(poet)} - Kalliope`}
       ogTitle={poetNameString(poet, false, false) + ' ' + _('biografi', lang)}
       ogImage={OpenGraph.poetImage(poet)}

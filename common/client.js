@@ -85,7 +85,7 @@ export const text = async (textId) => {
   return json;
 };
 
-export const search = async (
+export const searchPath = (
   poetId,
   country,
   query = '',
@@ -102,7 +102,11 @@ export const search = async (
   if (keywordIds.length > 0) {
     URL += `&keyword=${encodeURIComponent(keywordIds.join(','))}`;
   }
-  const res = await fetch(createURL(URL));
+  return URL;
+};
+
+export const search = async (...args) => {
+  const res = await fetch(createURL(searchPath(...args)));
   return await res.json();
 };
 

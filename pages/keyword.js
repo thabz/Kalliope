@@ -214,6 +214,7 @@ const KeywordPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'keyword' }}
       headTitle={headTitle}
       ogTitle={ogTitle}
       ogDescription={ogDescription}
