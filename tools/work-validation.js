@@ -247,6 +247,35 @@ const collectTextStructureIssues = (filename, document) => {
   return issues;
 };
 
+const titleLine = value => value.trim().replace(/\s+/gu, ' ').toLocaleLowerCase('da-DK');
+
+const repeatedTitleIssue = text => {
+  const head = directChild(text, 'head');
+  const body = directChild(text, 'body');
+  if (!head || !body || ignoresTest(text, 'repeated-title')) return null;
+  const title = directChild(head, 'title');
+  if (!title) return null;
+
+  const block = Array.from(body.childNodes).find(node => node.nodeType === 1);
+  if (!block || !['poetry', 'prose'].includes(block.nodeName)) return null;
+  const opening = block.textContent.trimStart().split('\n', 1)[0];
+  const name = titleLine(title.textContent);
+  if (!name || titleLine(opening) !== name) return null;
+
+  // A recorded verse may also serve as the title. Its index form can
+  // omit punctuation or join short lines from the printed page.
+  const firstline = directChild(head, 'firstline');
+  if (firstline) {
+    const words = value => titleLine(value).replace(/[\p{P}\s]+/gu, ' ').trim();
+    const verse = words(firstline.textContent);
+    const heading = words(name);
+    if (heading && verse === heading) return null;
+    if (heading && verse.startsWith(heading + ' ') &&
+        words(block.textContent).startsWith(verse)) return null;
+  }
+  return `repeats <title> on the first line of <${block.nodeName}>: ${opening.trim()}`;
+};
+
 const collectRedundantTextTitleMetadataIssues = (filename, document) => {
   const issues = [];
 
@@ -850,6 +879,7 @@ export {
   collectFacsimilePageSourceIssues,
   collectSourceAuthorIssues,
   collectAnthologySourceIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,

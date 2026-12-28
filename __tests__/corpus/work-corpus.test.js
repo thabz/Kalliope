@@ -12,6 +12,7 @@ import {
   collectBodyLinkIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,
@@ -88,6 +89,7 @@ describe('tracked work corpus', () => {
   let externalSourceLinkIssues;
   let textFollowsNoteIssues;
   let textStructureIssues;
+  let repeatedTitleIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
   let shortTitleBlockIssues;
@@ -128,6 +130,7 @@ describe('tracked work corpus', () => {
     externalSourceLinkIssues = [];
     textFollowsNoteIssues = [];
     textStructureIssues = [];
+    repeatedTitleIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
     shortTitleBlockIssues = [];
@@ -223,6 +226,8 @@ describe('tracked work corpus', () => {
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
         if (text.tagName === 'text') {
+          const titleIssue = repeatedTitleIssue(text);
+          if (titleIssue != null) repeatedTitleIssues.push(`${filename}#${text.getAttribute('id')}: ${titleIssue}`);
           const issue = originalSearchIssue(text);
           if (issue != null) originalSearchIssues.push(`${filename}#${text.getAttribute('id')}: ${issue}`);
         }
@@ -497,6 +502,10 @@ describe('tracked work corpus', () => {
 
   it('does not assign first lines to titled prose-only texts', () => {
     expect(textStructureIssues).toEqual([]);
+  });
+
+  it('does not repeat an explicit title on the opening line', () => {
+    expect(repeatedTitleIssues).toEqual([]);
   });
 
   it('does not retain text title metadata identical to the title', () => {
