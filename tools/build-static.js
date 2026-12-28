@@ -9,6 +9,7 @@ import { buildSeries, seriesMetadata } from './build-static/series.js';
 import { changedDateTextIds } from './build-static/related-dates.js';
 import { execSync } from 'child_process';
 import path from 'path';
+import { publishMetadataXml } from './build-static/metadata-xml.js';
 import mkdirp from 'mkdirp';
 import * as Paths from '../common/paths.js';
 import * as CommonData from '../common/commondata.js';
@@ -1527,6 +1528,7 @@ const main = async () => {
   collected.textrefs = await b('build_textrefs', build_textrefs, collected);
   build_dict_first_pass(collected);
   collected.keywords = await b('build_keywords', build_keywords, collected);
+  await b('publishMetadataXml', publishMetadataXml, collected.poets);
   await b('build_poet_lines_json', build_poet_lines_json, collected);
   await b('build_works_toc', build_works_toc, collected);
   await b('works_second_pass', works_second_pass, collected);

@@ -174,6 +174,7 @@ const WorkPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'work' }}
       headTitle={`${workTitleString(work, lang)} - ${poetNameString(
         poet,
         false,
