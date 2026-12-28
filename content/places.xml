@@ -983,6 +983,12 @@
     <alias>Kunsthal Charlottenborg</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="charlottenborg-palace">
+    <name>Charlottenborg Slot</name>
+    <type>palace</type>
+    <parent ref="copenhagen"/>
+    <!-- Kunstakademiet på Charlottenborg. https://lex.dk/Charlottenborg -->
+  </place>
   <place id="charlottenburg">
     <name>Charlottenburg</name>
     <type>district</type>

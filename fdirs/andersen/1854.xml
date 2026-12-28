@@ -15240,7 +15240,18 @@ Hvis ikke gøer jeg af Dig i Bladet.
   <toctitle><num>64</num>Maleren Sonne</toctitle>
   <indextitle>Maleren Sonne</indextitle>
   <firstline>Til Lærredet et Billede Du bandt</firstline>
+  <notes>
+    <note editorial="true">Digtet blev trykt som »Maleren J. Sonne« i <i>Fædrelandet</i> den 6. april 1850, nr. 79, s. 313. <a href="https://andersen.sdu.dk/forskning/bib/bfn/vis.html?p=562">↬</a></note>
+    <note editorial="true">Sonnes maleri af erobringen af skanserne ved vejen til Egum den 6. juli 1849 var nr. 27 på udstillingen på Charlottenborg i 1850. <a href="https://kunstbiblioteket.kb.dk/objekter/udstillingskataloger/Udst_0686.pdf#page=4">↬</a></note>
+  </notes>
+  <pictures>
+    <picture artwork="kunst/sonne-slaget-ved-fredericia-1849" />
+  </pictures>
   <source in="xvi" pages="124"><i>Samlede Skrifter</i>, bind XVI (1854).</source>
+  <places>
+    <place ref="fredericia" relation="subject" primary="true"/>
+    <place ref="charlottenborg-palace" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
