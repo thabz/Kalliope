@@ -149,8 +149,10 @@
   revideres og sikre livsdata eller navnevarianter føres over i metadata.
   -->
   <biography-status status="not-found" checked-on="2026-12-01">
-    <checked-source id="dbl1">Navneindekset i bind III undersøgt for Gerda Christens uden brugbart biografiopslag: https://runeberg.org/dbl/3/.</checked-source>
-    <checked-source id="salmonsen2">Navneindekset i bind IV undersøgt for Gerda Christens uden brugbart biografiopslag: https://runeberg.org/salmonsen/2/4/.</checked-source>
+    <!-- https://runeberg.org/dbl/3/ -->
+    <checked-source id="dbl1">Navneindekset i bind III undersøgt for Gerda Christens uden brugbart biografiopslag.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/4/ -->
+    <checked-source id="salmonsen2">Navneindekset i bind IV undersøgt for Gerda Christens uden brugbart biografiopslag.</checked-source>
     <note>Kun forfatternavnet er sikkert identificeret. Kandidaten Gerda Johanne Tetens er ikke dokumenteret som forfatteren og bruges ikke som biografi. DBL 2, supplementet og 4. udgave er ikke fuldt gennemgået; ingen biografitekst fra reservekilder er indsat.</note>
   </biography-status>
   <identifiers>
