@@ -63,6 +63,7 @@
         <ref name="structure"/>
         <ref name="pagebreaks"/>
         <ref name="errata"/>
+        <ref name="paratext"/>
         <ref name="pictures"/>
         <ref name="picture"/>
         <ref name="transcription"/>
@@ -162,6 +163,28 @@
   </define>
 
   <define name="workbody"><element name="workbody"><ref name="workItems"/></element></define>
+
+  <define name="paratext">
+    <element name="paratext">
+      <attribute name="type">
+        <choice>
+          <value>dedication</value>
+          <value>half-title</value>
+          <value>series-title</value>
+          <value>part-title</value>
+          <value>colophon</value>
+          <value>imprimatur</value>
+          <value>privilege</value>
+          <value>subscribers</value>
+          <value>contents</value>
+        </choice>
+      </attribute>
+      <attribute name="facsimile-pages"><text/></attribute>
+      <optional><attribute name="in"><text/></attribute></optional>
+      <optional><attribute name="lang"><text/></attribute></optional>
+      <optional><ref name="transcription"/></optional>
+    </element>
+  </define>
 
   <define name="errata">
     <element name="errata">

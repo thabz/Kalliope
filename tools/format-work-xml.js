@@ -42,6 +42,7 @@ const metadataFields = [
   'nofirstline',
   'notes',
   'pagebreaks',
+  'paratext',
   'pictures',
   'places',
   'proofreadings',

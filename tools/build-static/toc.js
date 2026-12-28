@@ -1,6 +1,6 @@
 import { isFileModified } from '../libs/caching.js';
 import { facsimileOwner } from './source.js';
-import { facsimileInterval } from '../errata.js';
+import { facsimileReference } from '../errata.js';
 import {
   safeMkdir,
   writeJSON,
@@ -177,20 +177,42 @@ const build_works_toc = async (collected) => {
     const workhead = getChildByTagName(work, 'workhead');
     const notes = get_notes(workhead, collected);
     const sources = getChildrenByTagName(workhead, 'source');
+    const pageData = node => {
+      const { source, interval, count, issue } = facsimileReference(node, sources);
+      if (issue != null) throw new Error(`${poetId}/${workId}: ${node.nodeName} ${issue}`);
+      const volume = getChildrenByTagName(source, 'volume')[0]?.textContent;
+      return {
+        ...(volume == null ? {} : { sourceVolume: volume }),
+        ...facsimileOwner(source),
+        facsimile: safeGetAttr(source, 'facsimile').replace(/\.pdf$/, ''),
+        facsimilePages: interval,
+        facsimilePageCount: count,
+      };
+    };
+    const paratexts = Array.from(work.getElementsByTagName('paratext'), node => {
+      const head = node.parentNode;
+      const section = head.nodeName === 'head' && head.parentNode.nodeName === 'section';
+      if (head !== workhead && section === false) {
+        throw new Error(`${poetId}/${workId}: ugyldig placering af paratext`);
+      }
+      const title = safeGetText(getChildByTagName(head, 'title'))?.trim();
+      if (title == null || title.length === 0) throw new Error(`${workId}: paratext mangler titel`);
+      return {
+        ...pageData(node),
+        type: safeGetAttr(node, 'type'),
+        lang: safeGetAttr(node, 'lang') ?? 'da',
+        title,
+        year: section ? null : safeGetText(getChildByTagName(head, 'year')),
+        transcription: safeGetText(getChildByTagName(node, 'transcription')),
+      };
+    });
     const errata = getChildrenByTagName(workhead, 'errata')
       .filter(node => ['applied', 'reviewed'].includes(safeGetAttr(node, 'status')))
       .map(node => {
-        const sourceId = safeGetAttr(node, 'in') ?? 'default';
-        const source = sources.find(item => (safeGetAttr(item, 'id') ?? 'default') === sourceId);
-        const sourceVolume = getChildrenByTagName(source, 'volume')[0]?.textContent;
         return {
-          ...(sourceVolume == null ? {} : { sourceVolume }),
+          ...pageData(node),
           ...(safeGetAttr(node, 'status') === 'reviewed' ? { status: 'reviewed' } : {}),
           pages: safeGetAttr(node, 'pages'),
-          facsimilePages: facsimileInterval(safeGetAttr(node, 'facsimile-pages')),
-          ...facsimileOwner(source),
-          facsimile: safeGetAttr(source, 'facsimile')?.replace(/\.pdf$/, ''),
-          facsimilePageCount: Number(safeGetAttr(source, 'facsimile-pages-num')),
         };
       });
     const pictures = await get_pictures(
@@ -207,12 +229,13 @@ const build_works_toc = async (collected) => {
         toc: [],
         notes,
         errata,
+        paratexts,
         pictures: [],
       };
     }
     let toc = build_section_toc(workbody, poetId, collected.poets);
     let subworks = extract_subworks(poetId, workbody, collected);
-    return { lines, toc, subworks, notes, pictures, errata };
+    return { lines, toc, subworks, notes, pictures, errata, paratexts };
   };
 
   const siblingCache = new Map();
@@ -308,6 +331,7 @@ const build_works_toc = async (collected) => {
         subworks: work_data.subworks,
         work: collected.works.get(`${poetId}/${workId}`),
         notes: work_data.notes || [],
+        paratexts: work_data.paratexts ?? [],
         errata: work_data.errata || [],
         pictures: work_data.pictures || [],
         modified: getModifiedDates().get(filename),
