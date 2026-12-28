@@ -806,7 +806,16 @@
     </element>
   </define>
   <define name="biblio"><element name="biblio"><ref name="simpleElement"/></element></define>
-  <define name="asterism"><element name="asterism"><ref name="simpleElement"/></element></define>
+  <define name="asterism">
+    <element name="asterism">
+      <optional>
+        <attribute name="variant">
+          <choice><value>raised</value><value>lowered</value><value>flat</value></choice>
+        </attribute>
+      </optional>
+      <empty/>
+    </element>
+  </define>
   <define name="blockquote">
     <element name="blockquote">
       <optional><attribute name="left"><text/></attribute></optional>
