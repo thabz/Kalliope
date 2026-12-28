@@ -5,6 +5,11 @@
     <type>settlement</type>
     <!-- Ude og Hjemme, s. 150-155. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="aachen">
+    <name>Aachen</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 71-74. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=85 -->
+  </place>
   <place id="aarberg">
     <name>Aarberg</name>
     <wikidata>Q64113</wikidata>
@@ -537,6 +542,11 @@
     <canonical-name>Bethlehem</canonical-name>
     <wikidata>Q5776</wikidata>
     <type>city</type>
+  </place>
+  <place id="beuron">
+    <name>Beuron</name>
+    <type>village</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 87-94. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=101 -->
   </place>
   <place id="biarritz">
     <name>Biarritz</name>
@@ -1344,6 +1354,16 @@
     <type>historical region</type>
     <alias>Schleswig</alias>
     <note>Historisk sted-entitet passende til Oehlenschlägers »I Slesvig«.</note>
+  </place>
+  <place id="duelmen">
+    <name>Dülmen</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 27-52. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=41 -->
+  </place>
+  <place id="duesseldorf">
+    <name>Düsseldorf</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 55-59. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=69 -->
   </place>
   <place id="dybbol">
     <name>Dybbøl</name>
@@ -3979,6 +3999,11 @@
     <alias>Timolos</alias>
     <parent ref="lydia"/>
   </place>
+  <place id="muenster">
+    <name>Münster</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 13-26. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=27 -->
+  </place>
   <place id="mugnone">
     <name>Mugnone</name>
     <wikidata>Q913286</wikidata>
@@ -4080,6 +4105,11 @@
     <type>country</type>
     <alias>Holland</alias>
     <parent ref="europe"/>
+  </place>
+  <place id="nettuno">
+    <name>Nettuno</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 137-142. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=151 -->
   </place>
   <place id="neumuenster">
     <name>Neumünster</name>
@@ -5003,6 +5033,11 @@
     <type>river</type>
     <parent ref="germany"/>
   </place>
+  <place id="saentis">
+    <name>Säntis</name>
+    <type>mountain</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 80-81. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=94 -->
+  </place>
   <place id="sahara">
     <name>Sahara</name>
     <wikidata>Q6583</wikidata>
@@ -5200,6 +5235,15 @@
     <type>basilica</type>
     <alias>Santa Maria degli Angeli</alias>
     <parent ref="assisi"/>
+  </place>
+  <place id="santa-maria-novella">
+    <name>Santa Maria Novella</name>
+    <canonical-name>Basilica of Santa Maria Novella</canonical-name>
+    <wikidata>Q51175</wikidata>
+    <type>basilica</type>
+    <alias>S. Maria Novella</alias>
+    <alias>St. Maria Novella</alias>
+    <parent ref="florence"/>
   </place>
   <place id="sardis">
     <name>Sardes</name>
@@ -6227,6 +6271,11 @@
     <wikidata>Q153809</wikidata>
     <type>historical region</type>
   </place>
+  <place id="ueberlingen">
+    <name>Überlingen</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 97-105. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=111 -->
+  </place>
   <place id="ufenau">
     <name>Ufenau</name>
     <wikidata>Q303431</wikidata>
@@ -6280,6 +6329,11 @@
     <alias>Utgard</alias>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q177860 -->
+  <place id="vadstena">
+    <name>Vadstena</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 3-10. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=17 -->
+  </place>
   <place id="valby">
     <name>Valby</name>
     <type>district</type>
@@ -6488,6 +6542,11 @@
     <alias>Via Aurora</alias>
     <parent ref="rome"/>
     <!-- Kilde: Comune di Roma, Dizionario topografico di Roma (1913), https://www.comune.roma.it/web-resources/cms/documents/Dizionario_topografico_di_Roma_1913.pdf. -->
+  </place>
+  <place id="via-di-sette-sale">
+    <name>Via di Sette Sale</name>
+    <type>street</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 123-127. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=137 -->
   </place>
   <place id="via-sacra">
     <name>Via Sacra</name>
@@ -6740,6 +6799,11 @@
     <name>Worms</name>
     <wikidata>Q3852</wikidata>
     <type>city</type>
+  </place>
+  <place id="wuerzburg">
+    <name>Würzburg</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 63-67. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=77 -->
   </place>
   <place id="yvorne">
     <name>Yvorne</name>

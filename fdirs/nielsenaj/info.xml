@@ -20,9 +20,12 @@
   <!-- Første biografisøgning 2026-12-04. -->
   <biography-status status="not-found" checked-on="2026-12-16">
     <checked-source id="dbl1">Nielsen-registeret og henvisningen Julius Nielsen er undersøgt. Henvisningen gælder Georg Julius Wilhelm Nielsen, død 1891, ikke Philippus.</checked-source>
-    <checked-source id="dbl2">Bind XVII, s. 108, har Julius Alexander Nielsen, født 12. april i Ribe. Intet opslag om Andreas Julius Nielsen eller Philippus. https://www.rosekamp.dk/DBL_All/DBL_17_text.pdf#page=108</checked-source>
-    <checked-source id="salmonsen2">Julius Nielsen i bind XVII er politikeren fra Ribe, født 12. april 1848. https://runeberg.org/salmonsen/2/17/0974.html</checked-source>
-    <checked-source id="salmonsen-supplement">A. Nielsen var landmand. Ingen Julius Nielsen eller Philippus i registret. https://runeberg.org/salmonsen/2/26/0801.html</checked-source>
+    <!-- https://www.rosekamp.dk/DBL_All/DBL_17_text.pdf#page=108 -->
+    <checked-source id="dbl2">Bind XVII, s. 108, har Julius Alexander Nielsen, født 12. april i Ribe. Intet opslag om Andreas Julius Nielsen eller Philippus.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/17/0974.html -->
+    <checked-source id="salmonsen2">Julius Nielsen i bind XVII er politikeren fra Ribe, født 12. april 1848.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/26/0801.html -->
+    <checked-source id="salmonsen-supplement">A. Nielsen var landmand. Ingen Julius Nielsen eller Philippus i registret.</checked-source>
     <checked-source id="salmonsen4">Navnebroren Julius Nielsen, 1848–1920, er politikeren i Vojens og ikke denne person, der levede på Frederiksberg i 1924.</checked-source>
     <note>Identiteten Philippus og fødselsdatoen er dokumenteret i Studenterne fra 1884, tillæg 1924, s. 40. Ingen sikker historisk leksikonbiografi er fundet. Erslew og Ehrencron-Müller dækker ikke hans aktive forfatterperiode. Ingen dødsdato eller portræt er overført fra navnebroren.</note>
   </biography-status>
