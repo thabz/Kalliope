@@ -187,6 +187,12 @@ describe('helpers', () => {
       expect(lineTexts('A &amp; B')).toEqual(['A &amp; B']);
     });
 
+    it('quotes the registered poem title and preserves the verse range', () => {
+      const texts = new Map([['id', { title: 'Digt' }]]);
+      const lines = htmlToXml('Se <xref poem="id,3-5"/>, vers 3–5.', { ...collected, texts });
+      expect(lines[0][0]).toBe('Se <a poem="id,3-5">»Digt«</a>, vers 3–5.');
+    });
+
     it('renders Bible xrefs as links', () => {
       expect(
         lineTexts('Se <xref bible="bibelmatt13,45-46"/>.')

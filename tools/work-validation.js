@@ -141,6 +141,52 @@ const checksForWorkXml = xml => ({
   textStructure: /<(?:text|missing-text)\b/.test(xml),
 });
 
+const hasXrefReason = link => {
+  let previous = link.previousSibling;
+  while (previous?.nodeType === 3 && previous.textContent.trim() === '') {
+    previous = previous.previousSibling;
+  }
+  return previous?.nodeType === 8 && /^\s*xref:\s*\S/u.test(previous.data);
+};
+
+export const collectEditorialTitleIssues = (filename, note) => {
+  if (note.getAttribute('editorial') !== 'true') return [];
+  const issues = [];
+  for (const link of getElementsByTagNames(note, ['a', 'xref'])) {
+    const location = `${filename}:${link.lineNumber}`;
+    const href = link.getAttribute('href') ?? '';
+    // A named fragment can refer to a passage inside a work.
+    if (/^(?:https?:\/\/(?:www\.)?kalliope\.org)?\/[a-z]{2}\/(?:text|poem|work)\/[^#]+$/u.test(href)) {
+      issues.push(`${location}: Brug <xref poem="…"/> eller <a work="…"> til ${href}.`);
+    }
+    if (link.hasAttribute('poem')) {
+      const target = link.getAttribute('poem');
+      if (hasAncestor(link, 'i') || link.getElementsByTagName('i').length > 0) {
+        issues.push(`${location}: Digttitlen ${target} må ikke stå i kursiv.`);
+      }
+      if (/»\s*$/u.test(link.previousSibling?.nodeValue ?? '') &&
+          /^\s*«/u.test(link.nextSibling?.nodeValue ?? '')) {
+        issues.push(`${location}: Fjern ekstra anførselstegn omkring digtlinket ${target}.`);
+      }
+      if (link.tagName === 'a') {
+        if (hasXrefReason(link) === false) {
+          issues.push(`${location}: Brug <xref poem="${target}"/> eller begrund undtagelsen i <!-- xref: ... -->.`);
+        }
+        if (/^»[^»«]*[^»«\s][^»«]*«$/u.test(link.textContent.trim()) === false) {
+          issues.push(`${location}: Sæt titlen på ${target} i »…« og versnumre uden for linket.`);
+        }
+      }
+    }
+    if (link.hasAttribute('work') && hasAncestor(link, 'i') === false) {
+      const title = link.getElementsByTagName('i')[0];
+      if (title == null || title.textContent.trim() === '') {
+        issues.push(`${location}: Sæt værktitlen på ${link.getAttribute('work')} i <i>.`);
+      }
+    }
+  }
+  return issues;
+};
+
 const collectBodyLinkIssues = (filename, document) => {
   const issues = [];
 

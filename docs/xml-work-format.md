@@ -1703,6 +1703,23 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
 ```
 
+I Kalliopes egne noter og fodnoter (`editorial="true"`) står værktitler i
+kursiv og digttitler i »…« uden kursiv. Brug `<xref poem="…"/>` til digte.
+Det indsætter selv titlen og anførselstegnene. Bevar versintervallet i
+linkmålet og skriv en synlig versangivelse efter linket. Hvis en anden
+titelform er nødvendig, skal en XML-kommentar umiddelbart før `<a poem="…">`
+begrunde undtagelsen. Typografien gælder stadig.
+
+```xml
+<note editorial="true">Se <xref poem="horats2026010401,351"/>, vers 351.</note>
+<footnote editorial="true">Se <a work="liebenberg/1894"><i>Nogle Optegnelser om mit Levned</i></a> (1894).</footnote>
+<note editorial="true">Se <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
+```
+
+Korpustesten kontrollerer interne digt- og værklinks. Titler i fri tekst
+kræver redaktionel gennemgang. I øvrige noter og fodnoter bevares trykkets
+ordlyd og typografi, også når redaktionen har indsat links.
+
 En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
 `type="translation-source"`, så den vises under »Forlæg«. Fjern denne attribut,
 når noten får et oversættelseslink. Følg reglerne om de fire gensidigt
