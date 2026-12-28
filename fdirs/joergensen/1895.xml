@@ -11,11 +11,11 @@
   </proofreadings>
   <notes>
     <note>Dedikationsblad til Tyske Dage: »Til min Ven Mogens Ballin«</note>
-    <note>Delvis oversat fra Arnim og Brentanos »Des Knaben Wunderhorn« og fra Fioretti di San Francesco.</note>
+    <note>Dedikationsblad til En umbrisk Krønike: <span lang="la"><i>REVERENDO PATRI<br/>FELICI<br/>ORDINIS MINORUM CONVENTUALIUM<br/>SERAPHICI PATRIS<br/>FRANCISCI<br/>LIBELLUS HIC<br/>DEDICATUR</i></span></note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1895-p1.jpg" primary="true"><transcription>JOHANNES JØRGENSEN // REJSEBOGEN / SKILDRINGER // KØBENHAVN / ERNST BOJESENS FORLAG / 1895</transcription></picture>
-    <picture type="frontpage" src="1895-p2.jpg">Illustreret smudstitelblad med italiensk by, cypreser og drikkekar. <!-- Det Kgl. Bibliotek, 112808023380-color, PDF-side 6. Signeret «Ch. Th.» og «Chr. I. Carer lith. Flbg.»; kunstner og fysiske mål er ikke fastslået. --><!-- metadata checked: 2026-12-25 --></picture>
+    <picture type="frontpage" src="1895-p2.jpg">Smudsforside til <i>Rejsebogen</i> (1895) <!-- Det Kgl. Bibliotek, 112808023380-color, PDF-side 6. Signeret «Ch. Th.» og «Chr. I. Carer lith. Flbg.»; kunstner og fysiske mål er ikke fastslået. --><!-- metadata checked: 2026-12-25 --></picture>
   </pictures>
   <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99128274747705763" facsimile="112808023380-color" facsimile-pages-num="195" facsimile-pages-offset="15">
     <author id="joergensen">Johannes Jørgensen</author>
@@ -33,6 +33,11 @@
   <title>Forord</title>
   <nofirstline/>
   <source facsimile-pages="12-14"/>
+  <places>
+    <place ref="assisi" relation="mentioned"/>
+    <place ref="florence" relation="mentioned"/>
+    <place ref="santa-maria-degli-angeli-assisi" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -100,6 +105,9 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <source pages="8-10"/>
   <places>
     <place ref="nuremberg" relation="setting"/>
+    <place ref="bethlehem" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="gethsemane" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -127,6 +135,8 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <source pages="11-12"/>
   <places>
     <place ref="nuremberg" relation="setting"/>
+    <place ref="tugendbrunnen" relation="subject"/>
+    <place ref="augsburg" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -152,6 +162,7 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <source pages="13-15"/>
   <places>
     <place ref="nuremberg" relation="setting"/>
+    <place ref="tugendbrunnen" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -179,6 +190,9 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <places>
     <place ref="nuremberg" relation="setting"/>
     <place ref="cologne" relation="mentioned"/>
+    <place ref="frauenkirche-nuremberg" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="heilsbronn" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -223,6 +237,7 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <places>
     <place ref="nuremberg" relation="setting"/>
     <place ref="berlin" relation="mentioned"/>
+    <place ref="frauenkirche-nuremberg" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -244,6 +259,11 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <suptitle><num>VII</num></suptitle>
   <firstline>Naar man fra Nürnberg kører til Rothenburg ob der Tauber, venter man en Time i Ansbach</firstline>
   <source pages="23"/>
+  <places>
+    <place ref="ansbach" relation="setting"/>
+    <place ref="nuremberg" relation="mentioned"/>
+    <place ref="rothenburg-ob-der-tauber" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -262,6 +282,11 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
   <suptitle><num>VIII</num></suptitle>
   <firstline>I Ansbach begyndte det at smaaregne, og inden jeg kom til Rothenburg, strømmede den stride Regn</firstline>
   <source pages="24-25"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="setting"/>
+    <place ref="ansbach" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -278,11 +303,16 @@ Se den gamle, udskejende Maane, hvor den er gusten i Ansigtet, mens den vakler h
 
 <text id="joergensen2026122534">
 <head>
-  <title><num>IX</num>Rothenburger-Dagbog</title>
+  <suptitle>IX</suptitle>
+  <title>Rothenburger-Dagbog</title>
+  <toctitle><num>IX</num>Rothenburger-Dagbog</toctitle>
   <firstline>Der er en lille gammel Bog — en lille tyk Bog, hvis Papir er gulnet i Randene — en Bog, jeg har ført med mig fra min tidligste Ungdom og som nu ogsaa har fulgt mig til Rothenburg ob der Tauber</firstline>
   <source pages="26-31"/>
   <places>
     <place ref="nuremberg" relation="mentioned"/>
+    <place ref="rothenburg-ob-der-tauber" relation="setting"/>
+    <place ref="tauber" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -300,6 +330,20 @@ der mache sich von dannen.»
    Og i Kamrets usikre Dæmring lyser Damens gothiske Ansigt i en Glorie af svært og gyldent Haar, og bleg, med lukkede Øjne, lader hun sig kysse til Farvel.
    . . . Dette er Middelalderen, som den rører sig udenfor Kirkerne og Klostrene. Men ikke blot Elskovs Lyst, ogsaa Kærligheds Sorg kender disse Viser — Kærligheds Sorg og dens Brøde. Idag, mens det regnede og jeg fra mine Vinduer kun saae et graat, drivende Flor ud over den grønne Tauberdal, oversatte jeg disse Digte:
 </prose>
+
+<text id="joergensen2026122801" variant="joergensen2026112236">
+<head>
+  <firstline>Der nede paa den grønne Eng</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af folkevisen <xref type="translation" poem="anonym1700de2026112236"/>.</note>
+  </notes>
+  <source pages="27-28"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Der nede paa den grønne Eng
 der er et lille Sted.
@@ -336,9 +380,26 @@ min Krop til Jord blir ført.
 De sorte Ravne æde
 ham, som har mig forført!
 </poetry>
+</body>
+</text>
+
 <prose>
    Dette er Tonen, vi kender fra Tysklands senere sentimentale Ballader. Men ren og rørende er Lyriken i et Digt som dette:
 </prose>
+
+<text id="joergensen2026122802" variant="joergensen2026112234">
+<head>
+  <firstline>Jeg hørte Leen hvisle</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af folkevisen <xref type="translation" poem="anonym1700de2026112234"/>.</note>
+  </notes>
+  <source pages="28-29"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Jeg hørte Leen hvisle
 igennem Græs og Straa;
@@ -365,9 +426,26 @@ jeg véd ej, hvad jeg vil.
 De Bække evigt rinde
 og ingen farer vild.
 </poetry>
+</body>
+</text>
+
 <prose>
    Lystigere og med lykkeligere Udgang er Elskovskviden i følgende Vise:
 </prose>
+
+<text id="joergensen2026122803" variant="joergensen2026112235">
+<head>
+  <firstline>Idag endnu og imorgen</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af folkevisen <xref type="translation" poem="anonym1700de2026112235"/>.</note>
+  </notes>
+  <source pages="29-30"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Idag endnu og imorgen
 saa bliver jeg hos dig,
@@ -414,6 +492,9 @@ sin Elsktes Hus og Hegn.
 Da sneede det røde Roser,
 da faldt der Vin som Regn.
 </poetry>
+</body>
+</text>
+
 <prose>
 <pb n="31" facs="045.jpg"/>   Hvor yndefuldt et Skælmeri er der ikke i denne spøgende Løsning af den elegiske Mislyd! Og hvor nydeligt toner ikke, i alle disse Underhornets Sange, det lille syngende Ord, hvormed den forelskede Yngling kærtegner sin Pige — Ordet <i>Feinsliebchen.</i> Intet andet Sprog har Mage dertil, saa ømt formet er det over alt skønt i Kvinden — det Fine, det Kærlige, det Barnlige — alt det, der fremkalder Mandens Beundring, Mandens Hengivenhed, Mandens Trang til at beskytte.
    Feinsliebchen!
@@ -429,6 +510,11 @@ da faldt der Vin som Regn.
   <suptitle><num>X</num></suptitle>
   <firstline>Saa langt var jeg kommen med min Regnvejrsdagbog, da en Strime Sol brød ind over Bord og Bøger og fik mig til at aabne Vinduet</firstline>
   <source pages="32-35"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="setting"/>
+    <place ref="detwang" relation="setting"/>
+    <place ref="tauber" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -463,6 +549,9 @@ da faldt der Vin som Regn.
   <source pages="36-39"/>
   <places>
     <place ref="copenhagen" relation="mentioned"/>
+    <place ref="rothenburg-ob-der-tauber" relation="setting"/>
+    <place ref="florence" relation="mentioned"/>
+    <place ref="rhine" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -499,6 +588,11 @@ da ist's uns allen wohl und gut . . .
   <suptitle><num>XII</num></suptitle>
   <firstline>Jeg kommer fra Würzburg, fortæller han</firstline>
   <source pages="40-44"/>
+  <places>
+    <place ref="rothenburg-ob-der-tauber" relation="setting"/>
+    <place ref="wuerzburg" relation="setting"/>
+    <place ref="black-forest" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -548,7 +642,14 @@ da ist's uns allen wohl und gut . . .
   <source pages="45-57"/>
   <places>
     <place ref="danube" relation="mentioned"/>
-    <place ref="nuremberg" relation="mentioned"/>
+    <place ref="beuron-abbey" relation="setting"/>
+    <place ref="beuron" relation="setting"/>
+    <place ref="sigmaringen" relation="mentioned"/>
+    <place ref="belgium" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="rothenburg-ob-der-tauber" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -679,8 +780,9 @@ og Nattens Syner fare hen . . .
   <firstline>Den næste Morgen vækkedes jeg af min Ven, som smed et Hæfte ind paa Sengen til mig, sigende</firstline>
   <source pages="58-64"/>
   <places>
-    <place ref="danube" relation="mentioned"/>
-    <place ref="nuremberg" relation="mentioned"/>
+    <place ref="danube" relation="setting"/>
+    <place ref="beuron-abbey" relation="setting"/>
+    <place ref="sigmaringen" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -749,7 +851,9 @@ og Nattens Syner fare hen . . .
   <source pages="65-68"/>
   <places>
     <place ref="danube" relation="mentioned"/>
-    <place ref="nuremberg" relation="mentioned"/>
+    <place ref="muehlberg-sigmaringen" relation="setting"/>
+    <place ref="sigmaringen" relation="mentioned"/>
+    <place ref="sigmaringendorf" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -759,6 +863,18 @@ og Nattens Syner fare hen . . .
    Og saa skete det, at jeg ogsaa begyndte at synge — som Træerne og de grønne Græshopper.
    Det sang i mig:
 </prose>
+
+<text id="joergensen2026122804" variant="joergensen2026072205">
+<head>
+  <firstline>Jeg sidder i Fyrreskygger</firstline>
+  <source pages="65-67"/>
+  <places>
+    <place ref="muehlberg-sigmaringen" relation="writtenAt"/>
+    <place ref="danube" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Jeg sidder i Fyrreskygger
 højt paa det græsklædte Bjærg.
@@ -825,11 +941,25 @@ i Bjærgurters Røgelseduft,
 lover jeg Verdens Mester
 og Jordens liflige Luft.
 </poetry>
+</body>
+</text>
+
 <prose>
    Saaledes sang det, da det var Middag.
    Men henad Aften sad jeg atter paa Mühlberg. Det var sollyst og stille udover den lille By og det grønne Land, og langt borte saae jeg Kirkespiret i Sigmaringendorf. Svalerne <pb n="68" facs="082.jpg"/>kvidrede i den blaa Luft, og en Drossel sang bag mig i Granskoven.
    Og da Solen sank, og Angelusklokkerne ringede, og Svaling faldt over By og Land, digtedes disse Linier:
 </prose>
+
+<text id="joergensen2026122805" variant="joergensen2026072206">
+<head>
+  <firstline>Der rødmer Skyer langt ude</firstline>
+  <source pages="68"/>
+  <places>
+    <place ref="muehlberg-sigmaringen" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Der rødmer Skyer langt ude,
 hvor Solen gik ned;
@@ -854,6 +984,9 @@ min Sjæl er vendt.
 </body>
 </text>
 
+</body>
+</text>
+
 <text id="joergensen2026122541">
 <head>
   <suptitle><num>XVI.</num></suptitle>
@@ -863,6 +996,13 @@ min Sjæl er vendt.
     <place ref="konstanz" relation="setting"/>
     <place ref="zurich" relation="mentioned"/>
     <place ref="munich" relation="mentioned"/>
+    <place ref="radolfzell" relation="setting"/>
+    <place ref="lake-constance" relation="setting"/>
+    <place ref="sigmaringen" relation="mentioned"/>
+    <place ref="switzerland" relation="mentioned"/>
+    <place ref="lucerne" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="gotthard-pass" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -903,9 +1043,23 @@ min Sjæl er vendt.
   <source pages="75-80"/>
   <places>
     <place ref="konstanz" relation="setting"/>
-    <place ref="lucerne" relation="mentioned"/>
-    <place ref="zurich" relation="mentioned"/>
+    <place ref="lucerne" relation="setting"/>
+    <place ref="zurich" relation="setting"/>
     <place ref="italy" relation="mentioned"/>
+    <place ref="lake-constance" relation="setting"/>
+    <place ref="mainau" relation="setting"/>
+    <place ref="switzerland" relation="setting"/>
+    <place ref="gotthard-rail-tunnel" relation="setting"/>
+    <place ref="goeschenen" relation="setting"/>
+    <place ref="isola-del-cantone" relation="setting"/>
+    <place ref="rhine" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="pilatus" relation="mentioned"/>
+    <place ref="reuss" relation="mentioned"/>
+    <place ref="lake-lucerne" relation="mentioned"/>
+    <place ref="ticino-river" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -944,6 +1098,17 @@ min Sjæl er vendt.
    Og medens vi holder ved en lille Station med det klingende Navn Isola del Cantone, ser jeg tilbage mod de forladte Snetinder — mod de sidste Gletschere, som trækker sig længer og længer tilbage. Det er Tyskland, som ligger dér bag denne store Stenmur med Isbræ-Kreneluren — det store, brede Tyskland — Tyskland, som strækker sig fra Passau til Nassau, fra Regensburg til Strassburg, fra Bremen til Bøhmen — Tyskland, som er fuldt af Øl og Vin, Lindeduft og Folkeviser, Pølser og Knejper, Kunst og Tro, Søer og Stæder. Nu viger det altsammen bag mig — mine tyske Dage viger med de svindende Alpetinder . . .
    Forvirret, næsten opløst af den uvante Hede, fortumlet af det ukendte Sprog, digter jeg, medens Toget holder, og <pb n="80" facs="094.jpg"/>Ticino bruser forbi som kogende Sølv, et Par Vers, en Grænsehilsen og Grænseafsked:
 </prose>
+
+<text id="joergensen2026122806" variant="joergensen2026072207">
+<head>
+  <firstline>Den evige Sne, den evige Sne</firstline>
+  <source pages="80"/>
+  <places>
+    <place ref="isola-del-cantone" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Den evige Sne, den evige Sne
 højt over de vingrønne Bjærge —
@@ -963,15 +1128,15 @@ som Skumring og Aftensvale.
 </body>
 </text>
 
+</body>
+</text>
+
 </content>
 </section>
 
 <section>
 <head>
   <title>En umbrisk Krønike</title>
-  <notes>
-    <note><span lang="la"><i>REVERENDO PATRI<br/>FELICI<br/>ORDINIS MINORUM CONVENTUALIUM<br/>SERAPHICI PATRIS<br/>FRANCISCI<br/>LIBELLUS HIC<br/>DEDICATUR</i></span></note>
-  </notes>
 </head>
 <content>
 
@@ -984,6 +1149,8 @@ som Skumring og Aftensvale.
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="umbria" relation="mentioned"/>
+    <place ref="santa-maria-degli-angeli-assisi" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1071,6 +1238,8 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="gubbio" relation="mentioned"/>
+    <place ref="santa-maria-degli-angeli-assisi" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1133,6 +1302,7 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
     <place ref="santa-maria-degli-angeli-assisi" relation="setting"/>
+    <place ref="apennines" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1189,6 +1359,11 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
     <place ref="assisi" relation="setting"/>
     <place ref="santa-maria-degli-angeli-assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="lombardy" relation="mentioned"/>
+    <place ref="tuscany" relation="mentioned"/>
+    <place ref="sicily" relation="mentioned"/>
+    <place ref="naples" relation="mentioned"/>
+    <place ref="subasio" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1248,6 +1423,7 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <places>
     <place ref="santa-maria-degli-angeli-assisi" relation="setting"/>
     <place ref="assisi" relation="mentioned"/>
+    <place ref="naples" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1282,6 +1458,7 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <source pages="117-120"/>
   <places>
     <place ref="assisi" relation="setting"/>
+    <place ref="santa-maria-degli-angeli-assisi" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1316,6 +1493,8 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
+    <place ref="umbria" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1351,8 +1530,10 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <firstline>Giovanni sad alene, ude mellem Bjærgene</firstline>
   <source pages="125-128"/>
   <places>
-    <place ref="assisi" relation="setting"/>
-    <place ref="perugia" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
+    <place ref="umbria" relation="mentioned"/>
+    <place ref="nazareth" relation="mentioned"/>
+    <place ref="loreto" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1385,7 +1566,8 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <firstline>Efter Middagen, i de hede Timer, sad Giovanni inde i sin Celle — Klostrets største og stadseligste</firstline>
   <source pages="129-133"/>
   <places>
-    <place ref="assisi" relation="setting"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
+    <place ref="rome" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1415,8 +1597,8 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <firstline>Langs Klostrets øvre Stokværk, hvor Francesco og Giovanni boede, løb der ud mod Gaarden en hvidkalket Buegang med Gulv af gule Mursten</firstline>
   <source pages="134-139"/>
   <places>
-    <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1449,9 +1631,12 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <firstline>Det var Lørdag Aften</firstline>
   <source pages="140-145"/>
   <places>
-    <place ref="assisi" relation="setting"/>
     <place ref="belgium" relation="mentioned"/>
     <place ref="marseille" relation="mentioned"/>
+    <place ref="assisi" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="germany" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1493,7 +1678,8 @@ Der var et Menneske, som rejste bort fra sit Land. Og bag sig lod han et sammens
   <firstline>Der blev banket haardt paa Giovannis Dør, og Eugenios Stemme raabte udenfor</firstline>
   <source pages="146-149"/>
   <places>
-    <place ref="assisi" relation="setting"/>
+    <place ref="assisi" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1542,8 +1728,9 @@ Amen!»
   <firstline>Ja, men saa maatte det jo blive til Alvor med ham — saa maatte han jo virkelig søge Optagelse i Kirken, henvende sig til Pater Felix, skrifte for ham, erholde Absolution</firstline>
   <source pages="150-154"/>
   <places>
-    <place ref="assisi" relation="setting"/>
     <place ref="lucerne" relation="mentioned"/>
+    <place ref="assisi" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1590,6 +1777,11 @@ Amen!»
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
+    <place ref="umbria" relation="mentioned"/>
+    <place ref="montefalco" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="apennines" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1622,6 +1814,9 @@ Amen!»
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="montefalco" relation="setting"/>
+    <place ref="subasio" relation="mentioned"/>
+    <place ref="umbria" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1659,6 +1854,18 @@ Amen!»
 
    Da han den Nat var bleven alene i Assisi, fandt han Lindring i følgende Linjer:
 </prose>
+
+<text id="joergensen2026122807" variant="joergensen2026072208">
+<head>
+  <firstline>Det er i de sorte Nætter</firstline>
+  <source pages="163-164"/>
+  <places>
+    <place ref="assisi" relation="writtenAt"/>
+    <place ref="umbria" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <poetry>
 Det er i de sorte Nætter
 en sildig, slumrende Stund.
@@ -1703,6 +1910,9 @@ tier og lytter dertil.
 </body>
 </text>
 
+</body>
+</text>
+
 <text id="joergensen2026122561">
 <head>
   <suptitle><num>XIX</num></suptitle>
@@ -1710,6 +1920,7 @@ tier og lytter dertil.
   <source pages="165-169"/>
   <places>
     <place ref="assisi" relation="setting"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1720,9 +1931,19 @@ tier og lytter dertil.
    Thi han følte ingen Ro ved nogen Ting. Og engang imellem kom det over ham paany, at Troen var den eneste Frelse. Det var Oktober nu, og Rosenkransen blev hver Aften bedt højt i La Roccas lille Kirke. Giovanni prøvede at gaa derind — at forsone sig med denne Bønnemaskine, dette thibetanske Bedehjul, som han kaldte den. Men det <pb n="166" facs="180.jpg"/>blev forgæves. Han vistes tilbage til sin gamle, naturlige, sørgelige Verden, hvor Regnen regnede, og Solen skinnede.
    I denne Oktober opstod følgende Vers:
 </prose>
-<poetry>
-<nonum><center>En Dag</center></nonum>
 
+<text id="joergensen2026122808" variant="joergensen2026072209" context-heading="true">
+<head>
+  <title>En Dag</title>
+  <firstline>Paa Bjærgets Held et susende Hegn</firstline>
+  <source pages="166-167"/>
+  <places>
+    <place ref="santa-maria-della-rocca-umbria" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
     Paa Bjærgets Held et susende Hegn
 af Ege og Ener og Tamarint
 Og Skyr, som er røde af Sol og Regn,
@@ -1749,9 +1970,22 @@ en høstkølig Vind, en Efteraarsblæst.
 Mit Hjærte kæmper — en Fakkel i Regn —
 men fjærnt bag den flade og mørke Egn
 staar Bjærgenes lysende Solskinsfest.
+</poetry>
+</body>
+</text>
 
-<nonum><center>En Nat</center></nonum>
-
+<text id="joergensen2026122809" variant="joergensen2026072210" context-heading="true">
+<head>
+  <title>En Nat</title>
+  <firstline>Der falder mange Stjærneskud i Nat</firstline>
+  <source pages="167-168"/>
+  <places>
+    <place ref="santa-maria-della-rocca-umbria" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Der falder mange Stjærneskud i Nat . . .
 Jeg sidder i min Klostergang og stirrer,
 og Flaggermus forbi mit Hoved svirrer.
@@ -1786,9 +2020,22 @@ De sidste Stjærner slukkes i mit Hjærte.
 Jeg hører Nogen i min Sjæl, som græder.
 Imorgen andre Veje, andre Stæder . . .
 Og foran lyser intet Gensyns Kærte.
+</poetry>
+</body>
+</text>
 
-<nonum><center>Dobbeltlys</center></nonum>
-
+<text id="joergensen2026122810" variant="joergensen2026072211" context-heading="true">
+<head>
+  <title>Dobbeltlys</title>
+  <firstline>Den hedenske Morgen, naar Sjælen hvælver</firstline>
+  <source pages="168-169"/>
+  <places>
+    <place ref="santa-maria-della-rocca-umbria" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
    Den hedenske Morgen, naar Sjælen hvælver
 sin Himmel over en frugtbar Jord . . .
    Den christne Aften, naar Hjærtet skælver,
@@ -1822,6 +2069,9 @@ en Stjærne mod Nat, og kun Gud er stor . . .
 </body>
 </text>
 
+</body>
+</text>
+
 <text id="joergensen2026122562">
 <head>
   <suptitle><num>XX</num></suptitle>
@@ -1830,6 +2080,7 @@ en Stjærne mod Nat, og kun Gud er stor . . .
   <places>
     <place ref="assisi" relation="setting"/>
     <place ref="perugia" relation="mentioned"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="setting"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1905,6 +2156,9 @@ en Stjærne mod Nat, og kun Gud er stor . . .
   <places>
     <place ref="assisi" relation="mentioned"/>
     <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="santa-maria-della-rocca-umbria" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="montefalco" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
