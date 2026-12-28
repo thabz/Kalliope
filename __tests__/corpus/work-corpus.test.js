@@ -177,11 +177,11 @@ describe('tracked work corpus', () => {
         });
       }
 
+      const workDocument = parseWorkXml(xml);
       const anthologyDirectory = filename.match(/^fdirs\/(antologier[^/]+)\//);
       if (anthologyDirectory != null) {
         const anthologyId = anthologyDirectory[1];
-        const document = parseWorkXml(xml);
-        getElementsByTagNames(document, ['text']).forEach((text) => {
+        getElementsByTagNames(workDocument, ['text']).forEach((text) => {
           if (
             resolveAuthorId(text, anthologyId) === anthologyId &&
             text.getAttribute('skip-index') !== 'true'
@@ -194,8 +194,7 @@ describe('tracked work corpus', () => {
       }
 
       if (filename.endsWith('/andre.xml')) {
-        const document = parseWorkXml(xml);
-        const workBody = getElementByTagName(document, 'workbody');
+        const workBody = getElementByTagName(workDocument, 'workbody');
         const contents = getElementsByTagNames(workBody, [
           'text',
           'prose',
@@ -214,7 +213,6 @@ describe('tracked work corpus', () => {
         formattingIssues.push(filename);
       }
 
-      const workDocument = parseWorkXml(xml);
       for (const workhead of getElementsByTagNames(workDocument, ['workhead'])) {
         for (const note of getElementsByTagNames(workhead, ['note'])) {
           // References and images can render content without literal XML text.
@@ -344,10 +342,10 @@ describe('tracked work corpus', () => {
 
       const checks = checksForWorkXml(xml);
       if (/<(?:errata\b|footnote\b[^>]*\btype="errata")|<!--\s*Rettelsesark\b/iu.test(xml)) {
-        errataIssues.push(...validateErrata(parseWorkXml(xml).documentElement, filename));
+        errataIssues.push(...validateErrata(workDocument.documentElement, filename));
       }
       redundantTextTitleMetadataIssues.push(
-        ...collectRedundantTextTitleMetadataIssues(filename, parseWorkXml(xml)),
+        ...collectRedundantTextTitleMetadataIssues(filename, workDocument),
       );
       if (
         checkFootnotes !== true &&
@@ -360,34 +358,33 @@ describe('tracked work corpus', () => {
         return;
       }
 
-      const document = parseWorkXml(xml);
       if (checkFootnotes === true) {
         standaloneFootnoteIssues.push(
-          ...collectStandaloneFootnoteIssues(filename, document)
+          ...collectStandaloneFootnoteIssues(filename, workDocument)
         );
       }
-      const sourcePolicyIssues = collectSourcePolicyIssues(filename, document);
+      const sourcePolicyIssues = collectSourcePolicyIssues(filename, workDocument);
       andreWorkheadSourceIssues.push(
         ...sourcePolicyIssues.andreWorkheadSources
       );
       externalSourceLinkIssues.push(...sourcePolicyIssues.externalSourceLinks);
       textFollowsNoteIssues.push(...sourcePolicyIssues.textFollowsNotes);
       if (checks.bodyLinks === true) {
-        bodyLinkIssues.push(...collectBodyLinkIssues(filename, document));
+        bodyLinkIssues.push(...collectBodyLinkIssues(filename, workDocument));
       }
       if (checks.textStructure === true) {
         textStructureIssues.push(
-          ...collectTextStructureIssues(filename, document)
+          ...collectTextStructureIssues(filename, workDocument)
         );
       }
       if (checks.sources === true) {
-        const sourceIssues = collectSourceStructureIssues(filename, document);
+        const sourceIssues = collectSourceStructureIssues(filename, workDocument);
         pageIntervalIssues.push(...sourceIssues.pageIntervals);
         pageOnlySourceIssues.push(...sourceIssues.pageOnlySources);
       }
       if (checks.pageBreaks === true) {
         pageBreakIssues.push(
-          ...collectPageBreakIssues(filename, xml, document)
+          ...collectPageBreakIssues(filename, xml, workDocument)
         );
       }
     });
