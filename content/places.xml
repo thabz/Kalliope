@@ -5236,6 +5236,14 @@
     <alias>Santa Maria degli Angeli</alias>
     <parent ref="assisi"/>
   </place>
+  <place id="santa-maria-novella">
+    <name>Santa Maria Novella</name>
+    <canonical-name>Basilica of Santa Maria Novella</canonical-name>
+    <wikidata>Q51175</wikidata>
+    <type>basilica</type>
+    <alias>S. Maria Novella</alias>
+    <parent ref="florence"/>
+  </place>
   <place id="sardis">
     <name>Sardes</name>
     <type>ancient city</type>
