@@ -1368,6 +1368,12 @@
     <parent ref="germany"/>
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="eidsvoll">
+    <name>Eidsvoll</name>
+    <type>town</type>
+    <alias>Eidsvold</alias>
+    <parent ref="norway"/>
+  </place>
   <place id="eiger">
     <name>Eiger</name>
     <wikidata>Q4425</wikidata>
@@ -1561,6 +1567,18 @@
     <name>Flandern</name>
     <wikidata>Q234</wikidata>
     <type>region</type>
+  </place>
+  <place id="flensburg">
+    <name>Flensborg</name>
+    <canonical-name>Flensburg</canonical-name>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="flensburg-fjord">
+    <name>Flensborg Fjord</name>
+    <canonical-name>Flensburg Fjord</canonical-name>
+    <type>fjord</type>
+    <parent ref="baltic-sea"/>
   </place>
   <place id="florence">
     <name>Firenze</name>
@@ -3875,6 +3893,11 @@
     <parent ref="japan"/>
     <!-- Ude og Hjemme, s. 136-140. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="nakskov">
+    <name>Nakskov</name>
+    <type>town</type>
+    <parent ref="lolland"/>
+  </place>
   <place id="naples">
     <name>Neapel</name>
     <canonical-name>Naples</canonical-name>
@@ -4014,6 +4037,12 @@
     <wikidata>Q52062</wikidata>
     <type>region</type>
   </place>
+  <place id="nordmandsdalen">
+    <name>Nordmandsdalen</name>
+    <type>garden</type>
+    <alias>Normandsdal</alias>
+    <parent ref="fredensborg-palace-gardens"/>
+  </place>
   <place id="normandy">
     <name>Normandiet</name>
     <type>region</type>
@@ -4063,6 +4092,12 @@
     <name>Nordamerika</name>
     <type>continent</type>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="north-cape">
+    <name>Nordkap</name>
+    <type>cape</type>
+    <alias>Nordcap</alias>
+    <parent ref="norway"/>
   </place>
   <place id="north-pole">
     <name>Nordpolen</name>
@@ -4702,6 +4737,11 @@
     <wikidata>Q177695</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="ronhave-barracks">
+    <name>Rønhave Barakker</name>
+    <type>barracks</type>
+    <parent ref="als"/>
   </place>
   <place id="rorschach">
     <name>Rorschach</name>
@@ -5807,6 +5847,11 @@
     <alias>Krisjans Borg</alias>
     <parent ref="copenhagen"/>
     <!-- Byggeriet 1906–1928 er beskrevet af Folketinget: https://www.ft.dk/folkestyret/folketinget-og-christiansborg/christiansborgs-historie -->
+  </place>
+  <place id="thisted">
+    <name>Thisted</name>
+    <type>town</type>
+    <parent ref="jutland"/>
   </place>
   <place id="thorvaldsen-museum">
     <name>Thorvaldsens Museum</name>
