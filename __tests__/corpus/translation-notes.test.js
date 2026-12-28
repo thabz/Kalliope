@@ -55,7 +55,7 @@ describe('explanatory translation notes', () => {
   });
 
   it('accepts line-specific references', () => {
-    expect(inspect('<note>Efter Goethe <xref type="translation" poem="original,2-8"/>.</note>')).toEqual([]);
+    expect(inspect('<note>Efter Goethe <xref type="translation" poem="original" verses="2-8"/>.</note>')).toEqual([]);
   });
 
   it('allows explanatory references to anonymous originals without inventing an author', () => {

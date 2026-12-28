@@ -11,6 +11,7 @@ import {
   checksForWorkXml,
   collectBodyLinkIssues,
   collectEditorialTitleIssues,
+  collectLinkTargetIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
   repeatedTitleIssue,
@@ -181,6 +182,7 @@ describe('tracked work corpus', () => {
       }
 
       const workDocument = parseWorkXml(xml);
+      editorialTitleIssues.push(...collectLinkTargetIssues(filename, workDocument));
       const anthologyDirectory = filename.match(/^fdirs\/(antologier[^/]+)\//);
       if (anthologyDirectory != null) {
         const anthologyId = anthologyDirectory[1];

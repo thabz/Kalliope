@@ -260,17 +260,13 @@ const htmlToXml = (html, collected, isPoetry, context) => {
   while (decoded.match(regexp)) {
     decoded = decoded.replace(regexp, (_, type, id) => {
       if (type === 'poem') {
-        const originalAttribute = `${id}`;
-        let highlight = id.match(/,(.*)$/);
-        if (highlight != null) {
-          id = id.replace(',' + highlight[1], '');
-        }
+        const ranges = _.match(/\s(?:target-)?verses="[^"]+"/g) ?? [];
         const meta = collected.texts.get(id);
         if (meta == null) {
           const error = `xref dead poem link: ${id}`;
           throw error;
         } else {
-          return `<a ${type}="${originalAttribute}">»${meta.title}«</a>`;
+          return `<a poem="${id}"${ranges.join('')}>»${meta.title}«</a>`;
         }
       } else if (type === 'keyword') {
         const meta = collected.keywords.get(id);
@@ -316,6 +312,20 @@ const htmlToXml = (html, collected, isPoetry, context) => {
         }
       }
     });
+  }
+
+  // Keep the verse label outside the anchor and preserve source typography.
+  const labelVerses = fragment => fragment.replace(
+    /<a\b(?=[^>]*\spoem=")[^>]*\sverses="([^"]+)"[^>]*>[\s\S]*?<\/a>/gu,
+    (anchor, verses) => `${anchor}, vers ${verses.replace('-', '–').replace(/ff$/u, ' ff.')}`,
+  );
+  if (context?.editorial === true) {
+    decoded = labelVerses(decoded);
+  } else if (decoded.includes(' verses=')) {
+    decoded = decoded.replace(
+      /<(note|footnote)\b[^>]*\seditorial="true"[^>]*>[\s\S]*?<\/\1>/gu,
+      labelVerses,
+    );
   }
 
   // Hvis teksten har sine egne linjenummeringer (f.eks. til Aarestrups strofenumre,

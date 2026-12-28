@@ -1,11 +1,11 @@
-import { collectEditorialTitleIssues, parseWorkXml } from '../../tools/work-validation.js';
+import { collectEditorialTitleIssues, collectLinkTargetIssues, parseWorkXml } from '../../tools/work-validation.js';
 
 const inspect = xml => collectEditorialTitleIssues('work.xml', parseWorkXml(xml).documentElement);
 const reason = '<!-- xref: Titlen citeres med førsteudgavens stavemåde. -->';
 
 describe('linked titles in Kalliope notes', () => {
   it.each([
-    '<note editorial="true"><xref poem="id,3-5"/>, vers 3–5</note>',
+    '<note editorial="true"><xref poem="id" verses="3-5"/></note>',
     '<footnote editorial="true"><a work="a/b"><i>Bog</i> (1894)</a></footnote>',
     '<note editorial="true"><i><a work="a/b">Bog</a></i></note>',
     `<note editorial="true">${reason} <a poem="id">»Digt«</a></note>`,
@@ -30,4 +30,14 @@ describe('linked titles in Kalliope notes', () => {
   ])('rejects %s in editorial footnotes', link => {
     expect(inspect(`<footnote editorial="true">${link}</footnote>`)).toHaveLength(1);
   });
+});
+
+it.each([
+  '<text id="id,42"/>', '<text id="id#page=42"/>', '<xref poem="id,2"/>',
+  '<a poem="id" target-verses="5-3"/>', '<xref poem="id" verses="0"/>',
+  '<xref poem="id" verses="1" target-verses="1"/>', '<a work="a/b" target-verses="3"/>',
+  '<xref poem="id" verses="2"/>, vers 2',
+])('rejects invalid targets in %s', xml => {
+  const doc = parseWorkXml(`<note editorial="true">${xml}</note>`);
+  expect(collectLinkTargetIssues('work.xml', doc)).toHaveLength(1);
 });

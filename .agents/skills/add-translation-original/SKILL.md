@@ -63,6 +63,10 @@ med kildeikonet. Dette gælder også originaltekster til oversættelser.
    »Schiller« og »Goethe« er tilstrækkeligt; brug mere af navnet, når et
    efternavn som »Møller« kan pege på flere personer.
    Digttitlen kommer fra linkets mål; visningen sætter selv »…« omkring den.
+   Ved uddrag bruges fx `<xref type="translation" poem="id" verses="15-16"/>`
+   i en note med `editorial="true"`. Hold id’et rent. Tilføj kun
+   `target-verses` ved afvigende linjenumre, eller brug det alene, hvis
+   versene allerede er nævnt. Se afsnittet om vershenvisninger i `docs/xml-work-format.md`.
    Skriv digternavnet som almindelig tekst, aldrig som person- eller digterlink.
    Kun digtlinks på formen `<xref poem="..."/>` må være klikbare i forlægsnoten.
    Forlægsnoten beskriver relationen. Måltekstens registrerede udgave, kilde og

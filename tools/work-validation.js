@@ -141,6 +141,38 @@ const checksForWorkXml = xml => ({
   textStructure: /<(?:text|missing-text)\b/.test(xml),
 });
 
+export const collectLinkTargetIssues = (filename, doc) => {
+  const issues = [];
+  for (const element of Array.from(doc.getElementsByTagName('*'))) {
+    const report = message => issues.push(`${filename}:${element.lineNumber}: ${message}`);
+    for (const name of ['id', 'poem']) {
+      const id = element.getAttribute(name);
+      if (id != null && /[,?#\s]/u.test(id)) report(`Uren ${name}="${id}". Angiv sider og vers separat.`);
+    }
+    const verses = element.getAttribute('verses');
+    const target = element.getAttribute('target-verses');
+    if (verses == null && target == null) continue;
+    if (element.hasAttribute('poem') === false || ['a', 'xref'].includes(element.tagName) === false) {
+      report('Vershenvisninger kræver et digtlink.');
+    }
+    for (const range of [verses, target]) {
+      if (range == null) continue;
+      const match = /^([1-9]\d*)(?:-([1-9]\d*)|ff)?$/u.exec(range);
+      if (match == null || Number(match[2]) < Number(match[1])) report(`Ugyldigt versinterval ${range}.`);
+    }
+    if (verses === target) report('Udelad target-verses, når det svarer til verses.');
+    if (verses != null) {
+      let note = element.parentNode;
+      while (note != null && ['note', 'footnote'].includes(note.nodeName) === false) note = note.parentNode;
+      if (note?.getAttribute('editorial') !== 'true') report('Brug kun target-verses uden for Kalliope-noter.');
+      if (/^\s*,\s*(vers|linje|v\.)\s+\d/iu.test(element.nextSibling?.nodeValue ?? '')) {
+        report('Dobbelt versangivelse efter digtlink.');
+      }
+    }
+  }
+  return issues;
+};
+
 const hasXrefReason = link => {
   let previous = link.previousSibling;
   while (previous?.nodeType === 3 && previous.textContent.trim() === '') {

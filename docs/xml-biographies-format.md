@@ -121,3 +121,8 @@ redaktionel markør, som fjernes ved rendering uden at ændre indholdet.
 Tilladte biografikilder er de ovennævnte leksika efter den angivne
 prioritering. Andre kræver brugerens godkendelse. Eksisterende biografier gennemgås ved bearbejdning,
 ikke som en automatisk global omskrivning.
+
+### Vershenvisninger i biografier
+
+Bevar kildens linktekst. Brug fx `<a poem="id" target-verses="15-16">V. 15–16</a>`.
+Hold `id` og `poem` fri for side- og versangivelser. Brug kun `verses` i Kalliope-noter.
