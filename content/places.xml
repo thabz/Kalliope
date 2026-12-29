@@ -3601,6 +3601,11 @@
     <parent ref="greece"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
+  <place id="mariager">
+    <name>Mariager</name>
+    <type>city</type>
+    <parent ref="denmark"/>
+  </place>
   <place id="maribo">
     <name>Maribo</name>
     <wikidata>Q386402</wikidata>
@@ -4888,6 +4893,11 @@
     <wikidata>Q177695</wikidata>
     <type>town/comune</type>
     <parent ref="italy"/>
+  </place>
+  <place id="ronne">
+    <name>Rønne</name>
+    <type>city</type>
+    <parent ref="bornholm"/>
   </place>
   <place id="rorschach">
     <name>Rorschach</name>
