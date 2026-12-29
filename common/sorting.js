@@ -1,6 +1,7 @@
 const daDK = 'da-DK';
 
 const localesByLang = {
+  ar: 'ar',
   cs: 'cs',
   da: daDK,
   de: 'de',
@@ -11,6 +12,7 @@ const localesByLang = {
   fo: 'fo',
   fr: 'fr-FR',
   grc: 'el',
+  he: 'he',
   hu: 'hu',
   is: 'is',
   it: 'it-IT',

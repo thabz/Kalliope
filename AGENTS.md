@@ -43,9 +43,10 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   OCR-behandles eller transskriberes. I den arbejdsgang styrer
   `$pdf-to-kalliope` selve PDF-, transskriptions- og korrekturarbejdet, mens
   `$add-kalliope-work` styrer PR-checklisten og overdragelsen til brugeren.
-- Brug `$prepare-kalliope-titlepage`, når et titelblad skal rettes op,
+- Brug `$prepare-kalliope-titlepage`, når et titelblad eller en anden
+  scannet helside på værksiden skal rettes op,
   beskæres eller kvalitetskontrolleres. `$pdf-to-kalliope` bruger denne skill
-  som sit faste billedbehandlingstrin for `p1`.
+  som sit faste billedbehandlingstrin for `p1`, `p2` og øvrige scannede helsider på værksiden.
 - Brug `$add-translation-original`, når en originaltekst til en oversættelse
   skal opspores, udvælges, indsættes eller forbindes med oversættelsen. Brug
   også `$add-kalliope-work`, når originalen oprettes som et selvstændigt værk.

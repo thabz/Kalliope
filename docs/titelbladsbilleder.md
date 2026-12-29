@@ -4,6 +4,20 @@ Denne vejledning er den autoritative billedstandard for titelblade i Kalliope.
 Den gælder selve billedbehandlingen; filnavne og XML-markup er beskrevet i
 `docs/xml-work-format.md` og PDF-importens repository-skill.
 
+## Andre grafikker på værksiden
+
+Brug samme opretning, beskæring og kvalitetskontrol på hver scannet helside
+i værkets billedgalleri, herunder grafiske forsider (`p2`), illustrerede
+smudstitler og plancher. Kør `$prepare-kalliope-titlepage` for hvert billede
+med dets eget filnavn og billedtype. Kontrollér retningen ud fra sats eller
+trykt ramme. Bevar bevidst skrå motiver, signaturer, kanter og papirmarginer.
+Kontrollér kandidaten visuelt før den maskinelle godkendelse og udskiftning.
+Ved usikker retning eller risiko for tab af motivet bevares originalen.
+
+Behandlingen gælder visningskopien ved import. Facsimiler, portrætter og
+selvstændige kunstfiler ændres ikke. Undtagelsen for biblioteksstempler
+gælder kun selve titelbladet.
+
 ## Formål
 
 Et titelbladsbillede skal vise den trykte bogside trofast og rent. Tekstlinjerne
