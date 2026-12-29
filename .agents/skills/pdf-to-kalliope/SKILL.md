@@ -382,7 +382,11 @@ save it at:
 public/images/<poet-id>/<work-id>-p2.jpg
 ```
 
-Preserve colour when the source is coloured.
+Preserve colour when the source is coloured. For `p2` and every other scanned
+full-page graphic shown on the work page, run `$prepare-kalliope-titlepage`
+separately as for `p1`. Check the design visually and promote only on QA
+`pass`, using each image's own destination. Never remove stamps from these
+graphics.
 
 Reference it from the work header using the current Kalliope image format. The
 established type for a front cover is `frontpage`:
@@ -392,6 +396,10 @@ established type for a front cover is `frontpage`:
   ...
 </picture>
 ```
+
+Editorial captions may contain verified facts only. Omit descriptions and
+interpretations of the image. Leave the caption empty when there are no
+additional facts to record.
 
 Do not create `p2` merely because the PDF contains an additional preliminary
 page. It must be a genuine cover or a clearly distinct graphic presentation of
@@ -2008,6 +2016,8 @@ For a complete import, all applicable items below must be true:
       `$prepare-kalliope-titlepage`, and its final QA status is `pass`.
 - [ ] A genuine separate graphic front cover, when present, was extracted as
       `public/images/<poet-id>/<work-id>-p2.jpg`.
+- [ ] Each additional scanned work-page graphic, including `p2`, passed the
+      same geometry checks and visual inspection before promotion.
 - [ ] `p1` is the title page and `p2` is the optional front cover regardless of
       their order in the PDF.
 - [ ] The XML references the correct image basenames and current image types.

@@ -1631,6 +1631,11 @@ En billedtekst er valgfri og bruges kun til oplysninger, som transskriptionen
 ikke allerede giver. Korpustesten håndhæver feltets tilstedeværelse; korrekt
 ordlyd skal kontrolleres mod billedet.
 
+Redaktionelle billedtekster må kun give dokumenterede fakta. Undlad
+beskrivelser og fortolkninger af billedet, også i `description`. Ved en
+forside uden yderligere fakta er `<picture type="frontpage" src="x.jpg"/>`
+tilstrækkeligt for selve visningen. Bevar kilde- og metadatakommentarer.
+
 For lokale billeder kan billedteksten enten vaere direkte indhold:
 
 ```xml
