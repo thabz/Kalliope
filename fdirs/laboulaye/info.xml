@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="laboulaye" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Édouard</firstname>
+    <lastname>Laboulaye</lastname>
+    <fullname>Édouard René Lefebvre de Laboulaye</fullname>
+    <pseudonym>René Lefebvre</pseudonym>
+  </name>
+  <!-- https://runeberg.org/salmonsen/2/15/0220.html og https://www.wikidata.org/wiki/Q274429 -->
+  <period>
+    <born>
+      <date>1811-01-18</date>
+    </born>
+    <dead>
+      <date>1883-05-25</date>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q274429</wikidata>
+    <viaf>4992487</viaf>
+  </identifiers>
+</person>
