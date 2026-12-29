@@ -203,7 +203,8 @@ da aabnes Brystet: man kan græde, synge.
 </body>
 </text>
 
-<text id="claussen2026122904">
+<!-- Trykket har »Théâtre français«. -->
+<text id="claussen2026122904" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Kogleriet i Boulogneskoven</title>
   <source pages="17-22"/>
@@ -315,7 +316,8 @@ og Skyblaat og Murgraat og alt det . . . .
 </body>
 </text>
 
-<text id="claussen2026122906">
+<!-- De to »en« er adskilt af »billet de correspondance«. -->
+<text id="claussen2026122906" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Obeliskerne, Palmen og Fyrretræet</title>
   <source pages="27-38"/>
@@ -432,7 +434,8 @@ til idel Sort-paa-Hvidt og Hvidt-paa-Sort . . .
 </body>
 </text>
 
-<text id="claussen2026122908">
+<!-- Begge spørgsmål har »det det hele« i trykket. -->
+<text id="claussen2026122908" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Den Nysgærrige</title>
   <subtitle>(Samtale mellem Antonius i Paris og en nysgærrig Kvinde i Danmark. Af en Brevveksling mellem samme Mand og samme Kvinde.)</subtitle>
@@ -551,7 +554,8 @@ og rakte mig sit Skørt, den Gang jeg frøs.
 </body>
 </text>
 
-<text id="claussen2026122910">
+<!-- Trykket har »sætter sig sig« på s. 60. -->
+<text id="claussen2026122910" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Blødende Rose</title>
   <source pages="53-63"/>
@@ -740,7 +744,8 @@ Saa raaber jeg i Natten stolt til Sinds:
 </body>
 </text>
 
-<text id="claussen2026122914" variant="claussen20261015134">
+<!-- Trykket har »Châblis«. -->
+<text id="claussen2026122914" variant="claussen20261015134" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Alliance</title>
   <firstline>Vi har faret paa alskens Omnibus-Tage</firstline>
@@ -1556,7 +1561,8 @@ Je vous ai répondu: »C’est dit!«
 </body>
 </text>
 
-<text id="claussen2026122928">
+<!-- Trykket har »Châblis«. -->
+<text id="claussen2026122928" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>De to Søstre paa Montmartre</title>
   <subtitle lang="fr">(Conte cruel)</subtitle>
@@ -1743,7 +1749,8 @@ Gaa dog og se, om de kommer!
 </text>
 
 <!-- Trykket har »Solen . .?« på s. 207. -->
-<text id="claussen2026122929" ignore-tests="period-space">
+<!-- Trykket har »Théâtre Français«. -->
+<text id="claussen2026122929" ignore-tests="period-space,single-circumflex-a-in-text">
 <head>
   <title>Antonius og Ladislas</title>
   <source pages="189-216"/>
