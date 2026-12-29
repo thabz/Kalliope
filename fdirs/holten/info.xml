@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="holten" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl Valentin</firstname>
+    <lastname>Holten</lastname>
+    <pseudonym>Jeronimus Knagholt</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1818-05-18</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1886-12-01</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="De undersøgte kilder dokumenterer ikke en sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>C._Holten</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>HCHolten</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

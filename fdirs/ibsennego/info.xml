@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ibsennego" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Eugen</firstname>
+    <lastname>Ibsen</lastname>
+    <fullname>Napoleon Eugen Georg Otto Ibsen</fullname>
+  </name>
+  <!-- Navn, livsdata og frivillig ved Dybbøl i 1864: https://skolehistorie.dk/710541.pdf#page=16
+       Kaldenavn: https://slaegtsbibliotek.dk/2024/943310.pdf#page=4 -->
+  <period>
+    <born>
+      <date>1834-12-27</date>
+      <place>Odense</place>
+    </born>
+    <dead>
+      <date>1902-04-24</date>
+      <place>Sorø</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Lærerhistorien for Sorø dokumenterer Ibsens virke som overlærer uden at placere hans forfatterskab i en litterær periode."/>
+  <biography-status status="not-found" checked-on="2026-12-29">
+    <checked-source id="dbl1">Bind VIII har under Ibsen et opslag om anatomen Ib Pedersen Ibsen og en henvisning til Ipsen.</checked-source>
+    <checked-source id="dbl2">Bind XI har opslag om Aage Rolf, Carl Ludvig og Ib Pedersen Ibsen samt en henvisning for Paul Ibsen.</checked-source>
+    <checked-source id="salmonsen2">Registret til bind XII har ingen artikel om Eugen Ibsen.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har under Ibsen kun S. Ibsen.</checked-source>
+    <checked-source id="salmonsen4">Spalterne om Ibsen omfatter Bergliot, Henrik, Immanuel, Lillebil og Sigurd.</checked-source>
+    <note>Ingen af opslagene gælder overlæreren i Sorø. Han er født efter Ehrencron-Müllers dækningsperiode, og bidraget i 1866 udkom efter Erslews supplement.</note>
+  </biography-status>
+</person>

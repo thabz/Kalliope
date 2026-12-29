@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="colline" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Edgar</firstname>
+    <lastname>Collin</lastname>
+  </name>
+  <!-- 26. oktober ifølge https://runeberg.org/dbl/4/0063.html og https://biografiskleksikon.lex.dk/Edgar_Collin (Wikidata angiver 28. oktober). -->
+  <period>
+    <born>
+      <date>1836-10-26</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1906-06-30</date>
+      <place>Charlottenlund</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-18" reason="Leksikonets omtale af teaterhistorie og journalistik dokumenterer ingen bestemt litterær periode."/>
+  <identifiers>
+    <wikidata>Q12309347</wikidata>
+    <wikipedia-da>Edgar Collin</wikipedia-da>
+    <viaf>70325646</viaf>
+    <biografisk-leksikon-lex-dk>Edgar_Collin</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>
