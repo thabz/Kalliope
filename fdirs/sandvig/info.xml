@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sandvig" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Bertel Christian</firstname>
+    <lastname>Sandvig</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1752-12-05</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1786-03-12</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q12303303</wikidata>
+    <wikipedia-da>Bertel Christian Sandvig</wikipedia-da>
+    <gravsted-dk>bcsandvig</gravsted-dk>
+    <viaf>6145970324332252463</viaf>
+    <gnd>132873133</gnd>
+    <biografisk-leksikon-lex-dk>B.C._Sandvig</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>SBCSandvig</danskforfatterleksikon-dk>
+    <kb-creator>Sandvig Bertel Christian</kb-creator>
+    <kb-creator>Sandvig Berthel Chr</kb-creator>
+    <kb-creator>Sandvig B C</kb-creator>
+  </identifiers>
+</person>
