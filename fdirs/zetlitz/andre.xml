@@ -97,7 +97,13 @@ Og Handelen blomstre ved Frihed og Fred.
     <note editorial="true">Trykt i <i>Samling af Club-Sange</i>, 1787. Her gengivet str. 1-2.</note>
     <note editorial="true" type="credits">Bidrag fra Sven Sørensen.</note>
   </notes>
-  <source><i>Fest-Sange</i>, udg. af Arthur Arnholtz, Karl Clausen og Finn Viderø, 1947.</source>
+  <source>
+    <title>Fest-Sange</title>
+    <editor>Arthur Arnholtz</editor>
+    <editor>Karl Clausen</editor>
+    <editor>Finn Viderø</editor>
+    <year>1947</year>
+  </source>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -127,7 +133,13 @@ og værer glad.
 <head>
   <title>Hvad jeg synger</title>
   <firstline>Jeg synger gjerne om Kongers Magt</firstline>
-  <source pages="21-23">Jens Zetlitz: <i>Udvalg af Jens Zetlitz' Digte</i>, Gyldendalske Boghandel, København, 1886.</source>
+  <source pages="21-23">
+    <author>Jens Zetlitz</author>
+    <title>Udvalg af Jens Zetlitz' Digte</title>
+    <place>København</place>
+    <publisher>Gyldendalske Boghandel</publisher>
+    <year>1886</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>

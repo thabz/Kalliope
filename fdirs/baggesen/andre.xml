@@ -72,7 +72,15 @@ Og altsaa Billioner Tak!
   <notes>
     <note editorial="true" type="credits">Bidrag fra Svend Olav Andersen.</note>
   </notes>
-  <source>Jens Baggesen: <i>Komiske Fortællinger og Æventyr</i>, bd. I, udgivet af E. Rørdam, Wilhelm Priors Hofboghandel, København, 1899.</source>
+  <source>
+    <author>Jens Baggesen</author>
+    <title>Komiske Fortællinger og Æventyr</title>
+    <editor>E. Rørdam</editor>
+    <volume>I</volume>
+    <place>København</place>
+    <publisher>Wilhelm Priors Hofboghandel</publisher>
+    <year>1899</year>
+  </source>
   <places>
     <place ref="denmark" relation="mentioned"/>
   </places>

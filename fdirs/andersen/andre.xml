@@ -124,7 +124,10 @@ Hjertets Sorg bliver Sang.
   <title>Vandring i Skoven</title>
   <subtitle>(Langelandsk Folkemelodi)</subtitle>
   <firstline>Min søde Brud, min unge Viv</firstline>
-  <source>Trykt i <i>Nodehefte med langelandsk Folkemelodi</i>, 1852.</source>
+  <source>
+    <title>Nodehefte med langelandsk Folkemelodi</title>
+    <year>1852</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -163,7 +166,11 @@ Min Kjærlighed, mit Liv!
 <head>
   <title>Min lille Fugl, hvor flyver Du?</title>
   <firstline>Min lille Fugl, hvor flyver Du</firstline>
-  <source>Trykt i <i>Poesie og Prosa</i>, udgivet af P.N. Jørgensen, 1844.</source>
+  <source>
+    <title>Poesie og Prosa</title>
+    <editor>P.N. Jørgensen</editor>
+    <year>1844</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -193,7 +200,10 @@ Ak, ingen elsker Dig som jeg!
 <head>
   <title>Lille Viggo</title>
   <firstline>Lille Viggo, vil Du ride Ranke?</firstline>
-  <source>Trykt i <i>Nyeste Repertorium for Moerskabslæsning</i>, 1832.</source>
+  <source>
+    <title>Nyeste Repertorium for Moerskabslæsning</title>
+    <year>1832</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -277,7 +287,10 @@ Kom altid Frelse og Hjælp fra Gud.
 <head>
   <title>Psalme</title>
   <firstline>Som Bladet der fra Træet falder</firstline>
-  <source>Trykt i <i>Danske Kirketidende</i>, 1853.</source>
+  <source>
+    <title>Danske Kirketidende</title>
+    <year>1853</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -794,7 +807,11 @@ En smuk Skik fra gamle Dage.
 <head>
   <title>Agnetes Vuggevise</title>
   <firstline>Sol deroppe ganger under Lide</firstline>
-  <source>Af: <i>Agnete og Havmanden,</i> 1834.</source>
+  <source>
+    <author>Af</author>
+    <title>Agnete og Havmanden</title>
+    <year>1834</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -832,7 +849,10 @@ Hvem mon dig da Moder være vil!
   <notes>
     <note editorial="true">Holger Stampe (1822-1904) var søn af baronesse Christine Stampe (1797-1868). Sangen er skrevet på Nysø gods ved Præstø til Holgers fødselsdag, 27. august 1840.</note>
   </notes>
-  <source>Trykt første gang i <i>Baronesse Stampes erindringer om Thorvaldsen,</i> (1912), side 72-73.</source>
+  <source pages="72-73">
+    <title>Baronesse Stampes erindringer om Thorvaldsen</title>
+    <year>1912</year>
+  </source>
   <quality>korrektur1</quality>
 </head>
 <body>
@@ -1019,7 +1039,13 @@ Det Lysets Fædreland!
     <note editorial="true">Digtet blev første gang offentliggjort som lejlighedstryk i 1850.</note>
     <note editorial="true">Sunget da Oehlenschlägers ligtog fra Frue Kirke til Frederiksberg Kirkegård passerede hans fødested på nuværende Vesterbrogade.</note>
   </notes>
-  <source pages="92">J.P. Trap: <i>Fra fire Kongers Tid</i>, DSL, 1966, bd. 2.</source>
+  <source pages="92">
+    <author>J.P. Trap</author>
+    <title>Fra fire Kongers Tid</title>
+    <volume>2</volume>
+    <publisher>DSL</publisher>
+    <year>1966</year>
+  </source>
   <keywords>oehlenschlaeger</keywords>
   <quality>korrektur1</quality>
 </head>

@@ -9,7 +9,11 @@
 <head>
   <title>The Barefooted Friar</title>
   <firstline>I’ll give thee, good fellow, a twelvemonth or twain</firstline>
-  <source href="https://www.gutenberg.org/files/82/82-h/82-h.htm">Walter Scott: <i>Ivanhoe</i>, 1819.</source>
+  <source href="https://www.gutenberg.org/files/82/82-h/82-h.htm">
+    <author>Walter Scott</author>
+    <title>Ivanhoe</title>
+    <year>1819</year>
+  </source>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -57,7 +61,14 @@ Is granted alone to the Barefooted Friar.
   <title>The Resolve</title>
   <subtitle>In Imitation of an Old English Poem.—1809</subtitle>
   <firstline>My wayward fate I needs must plain</firstline>
-  <source pages="342-344">Walter Scott: <i>The Poetical Works</i>, Bd. I, Lea &amp; Blanchard, Philadelphia, 1839.</source>
+  <source pages="342-344">
+    <author>Walter Scott</author>
+    <title>The Poetical Works</title>
+    <volume>I</volume>
+    <place>Philadelphia</place>
+    <publisher>Lea &amp; Blanchard</publisher>
+    <year>1839</year>
+  </source>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -329,7 +340,13 @@ The Palmer welter'd there.
 <head>
   <title>The Violet<footnote>[This and the following piece appeared in the “English Minstrelsy,” vol. ii. Edinburgh: 1810.]</footnote></title>
   <firstline>The violet in her green-wood bower</firstline>
-  <source href="https://upload.wikimedia.org/wikipedia/commons/4/4a/The_poetical_works_of_Sir_Walter_Scott_%28IA_aaw4795.0007.001.umich.edu%29.pdf#page=21">Walter Scott: <i>The Poetical Works of Sir Walter Scott</i>, bd. VII, Boston, 1857, s. 7.</source>
+  <source href="https://upload.wikimedia.org/wikipedia/commons/4/4a/The_poetical_works_of_Sir_Walter_Scott_%28IA_aaw4795.0007.001.umich.edu%29.pdf#page=21" pages="7">
+    <author>Walter Scott</author>
+    <title>The Poetical Works of Sir Walter Scott</title>
+    <volume>VII</volume>
+    <place>Boston</place>
+    <year>1857</year>
+  </source>
   <keywords>lyrik</keywords>
 </head>
 <body>

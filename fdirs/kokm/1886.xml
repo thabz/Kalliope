@@ -6,7 +6,14 @@
   <pictures>
     <picture src="1886-p1.jpg">Titelbladet til <i>Kokarden</i> (1886) lyder ,,Kokarden. / Et Blad fra Dybbøldagene. / af / Martin Kok. // Kjøbenhavn. / J. L. Wisbechs Forlag. / 1886.''.</picture>
   </pictures>
-  <source facsimile-by="Det Kgl. Bibliotek" facsimile="11530807304C" facsimile-pages-num="26" facsimile-pages-offset="10">Martin Kok: <i>Kokarden</i>, 2. opl., J. L. Wisbechs Forlag, Kbh., 1886.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="11530807304C" facsimile-pages-num="26" facsimile-pages-offset="10">
+    <author>Martin Kok</author>
+    <title>Kokarden</title>
+    <edition>2. opl.</edition>
+    <place>Kbh.</place>
+    <publisher>J. L. Wisbechs Forlag</publisher>
+    <year>1886</year>
+  </source>
   <pagebreaks/>
   <proofreadings>
     <proofreading model="gpt-5" datetime="2026-09-07T05:45:00+02:00"/>

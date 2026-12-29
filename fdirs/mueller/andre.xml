@@ -842,7 +842,14 @@ Der fører ind i Paradisets Have.
     <note editorial="true"><year>1838</year></note>
     <note editorial="true" type="credits">Bidrag fra Anders Overgaard Pedersen.</note>
   </notes>
-  <source>Paludan-Müller: <i>Poetiske Skrifter i Udvalg</i>, 1. bd., ved Carl S. Petersen, Gyldendal, 1909.</source>
+  <source>
+    <author>Paludan-Müller</author>
+    <title>Poetiske Skrifter i Udvalg</title>
+    <editor>Carl S. Petersen</editor>
+    <volume>1</volume>
+    <publisher>Gyldendal</publisher>
+    <year>1909</year>
+  </source>
   <places>
     <place ref="tiber" relation="setting"/>
   </places>

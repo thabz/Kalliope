@@ -8,7 +8,13 @@
   <proofreadings>
     <proofreading model="gpt-6" datetime="2026-09-13T20:26:50.853120+00:00"/>
   </proofreadings>
-  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/11530806043C-color.pdf" facsimile="11530806043C-color" facsimile-pages-num="35" facsimile-pages-offset="5">Johan Ludvig Heiberg: <i>Ny A-B-C-Bog</i>. Kjøbenhavn, 1817. Trykt i Thieles Bogtrykkerie.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/11530806043C-color.pdf" facsimile="11530806043C-color" facsimile-pages-num="35" facsimile-pages-offset="5">
+    <author>Johan Ludvig Heiberg</author>
+    <title>Ny A-B-C-Bog</title>
+    <place>Kjøbenhavn</place>
+    <printer>Thieles Bogtrykkerie</printer>
+    <year>1817</year>
+  </source>
   <pictures>
     <picture type="titlepage" src="1817a-p1.jpg"><transcription>Ny / A-B-C-Bog / i en Times Underviisning / til Ære, Nytte og Fornøielse / for / den unge Grundtvig. // Et pædagogisk Forsøg / af / Johan Ludvig Heiberg. // En Gedebuk er stolt af Skjægget, / Og er til Vrede let opægget. / Den gamle ABC. // Kjøbenhavn, 1817. / Trykt i Thieles Bogtrykkerie.</transcription></picture>
     <picture type="frontpage" src="1817a-p2.jpg">Den grafiske forside med alfabet og vers.</picture>

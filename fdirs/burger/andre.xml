@@ -10,7 +10,14 @@
 <head>
   <title>Trost</title>
   <firstline>Wenn dich die Lästerzunge sticht</firstline>
-  <source pages="126">Gottfried August Bürger: <i>Gedichte</i>, Bd. II, Bauer, Wien, 1816.</source>
+  <source pages="126">
+    <author>Gottfried August Bürger</author>
+    <title>Gedichte</title>
+    <volume>II</volume>
+    <place>Wien</place>
+    <publisher>Bauer</publisher>
+    <year>1816</year>
+  </source>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -30,7 +37,13 @@ Woran die Wespen nagen.
   <notes>
     <note editorial="true">Skrevet 1773 og udgivet 1774 i tidsskriftet <i>Göttinger Musenalmanach</i>.</note>
   </notes>
-  <source pages="68-83">Gottfried August Bürger: <i>Gedichte</i>, Dieterichsche Buchhandlung, Göttingen, 1817.</source>
+  <source pages="68-83">
+    <author>Gottfried August Bürger</author>
+    <title>Gedichte</title>
+    <place>Göttingen</place>
+    <publisher>Dieterichsche Buchhandlung</publisher>
+    <year>1817</year>
+  </source>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -9,7 +9,13 @@
   <pictures>
     <picture src="1872-p1.jpg">Titelbladet til <i>Sange og Digte fra tredive År</i> (1872) lyder ,,Sang og Digte / fra tredive År / af / C. Hostrup. // København. / F. H. Eibes Forlag. / Louise Kleins Bogtrykkeri. / 1872.''</picture>
   </pictures>
-  <source facsimile="115308066108_color" facsimile-pages-num="430" facsimile-pages-offset="52">C. Hostrup: <i>Sange og Digte fra tredive År</i>, F. H. Eibes Forlag, Kbh., 1872.</source>
+  <source facsimile="115308066108_color" facsimile-pages-num="430" facsimile-pages-offset="52">
+    <author>C. Hostrup</author>
+    <title>Sange og Digte fra tredive År</title>
+    <place>Kbh.</place>
+    <publisher>F. H. Eibes Forlag</publisher>
+    <year>1872</year>
+  </source>
   <!-- pdf'en har fejlagtigt et antal sider gentaget i begyndelse, derfor det høje offset ovenfor. -->
 </workhead>
 <workbody>

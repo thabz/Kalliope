@@ -10,7 +10,12 @@
 <head>
   <title>Liebslied an die Weinflasche</title>
   <firstline>O Flasche, voll vom Saft der rheinschen Traube</firstline>
-  <source href="http://www.zeno.org/nid/20005164966">Ewald Christian von Kleist: <i>Sämtliche Werke</i>, Stuttgart, 1971, pp. 97-98.</source>
+  <source href="http://www.zeno.org/nid/20005164966" pages="97-98">
+    <author>Ewald Christian von Kleist</author>
+    <title>Sämtliche Werke</title>
+    <place>Stuttgart</place>
+    <year>1971</year>
+  </source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -97,7 +102,14 @@ Und seufzten: Lalage!
   <title>Die Unzufriedenheit der Menschen</title>
   <subtitle>An Herrn P. Sulzer</subtitle>
   <firstline>Ja Freund! oft trinket der Mensch die Lust in Strömen und dürstet</firstline>
-  <source href="https://www.textgridrep.org/browse/r08q.0" pages="57-60">Ewald Christian von Kleist: <i>Sämtliche Werke</i>, udg. Jürgen Stenzel, Reclam, Stuttgart, 1971.</source>
+  <source href="https://www.textgridrep.org/browse/r08q.0" pages="57-60">
+    <author>Ewald Christian von Kleist</author>
+    <title>Sämtliche Werke</title>
+    <editor>Jürgen Stenzel</editor>
+    <place>Stuttgart</place>
+    <publisher>Reclam</publisher>
+    <year>1971</year>
+  </source>
   <places>
     <place ref="ganges" relation="mentioned"/>
   </places>
