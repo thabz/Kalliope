@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="friisj" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan</firstname>
+    <lastname>Friis</lastname>
+  </name>
+  <!-- Fødselsdato efter https://biografiskleksikon.lex.dk/Johan_Friis (Wikidata har 20. december). -->
+  <period>
+    <born>
+      <date>1494-02-20</date>
+      <place inon="on">Lundbygård</place>
+    </born>
+    <dead>
+      <date>1570-12-05</date>
+      <place>Køge</place>
+    </dead>
+  </period>
+  <literary-periods>dk-renaessance-og-reformation</literary-periods>
+  <identifiers>
+    <wikidata>Q5744621</wikidata>
+    <wikipedia-da>Johan Friis</wikipedia-da>
+    <wikipedia-en>Johan Friis</wikipedia-en>
+    <viaf>257194817</viaf>
+  </identifiers>
+</person>
