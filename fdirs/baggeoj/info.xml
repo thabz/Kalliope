@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="baggeoj" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ole</firstname>
+    <lastname>Bagge</lastname>
+    <fullname>Oluf Jørgensen Bagge</fullname>
+  </name>
+  <!-- https://www.kb.dk/e-mat/dod/11530400258E.pdf#page=61 -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-28">
+    <checked-source id="dbl1">Bind I under Bagge, Ole og Oluf. Ingen sikkert identificeret artikel.</checked-source>
+    <checked-source id="dbl2">Bind I og supplementbind XXVII under Bagge, Ole og Oluf. Ingen sikker træffer.</checked-source>
+    <checked-source id="salmonsen2">Navneregisteret i bind II og supplementet under Bagge, Ole og Oluf giver ingen sikker identifikation.</checked-source>
+    <checked-source id="salmonsen4">Digitalside 129 og supplementet er undersøgt uden en brugbar artikel.</checked-source>
+    <note>Præsten i Ondløse er Oluf Jørgensen Bagge, sognepræst i Undløse 1703–1722. Se https://slaegtsbibliotek.dk/910781.pdf#page=39 og https://www.brejl.dk/holbekgejst.html (skifte nr. 19). Kobberstikkeren Oluf Olufsen Bagge var født i 1780.</note>
+  </biography-status>
+</person>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hoeyelse" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peder</firstname>
+    <lastname>Høyelse</lastname>
+  </name>
+  <!-- https://runeberg.org/dbl/8/0256.html -->
+  <period>
+    <born>
+      <date>ca. 1654</date>
+      <place>Højelse</place>
+    </born>
+    <dead>
+      <date>1704-04-13</date>
+      <place>Nykøbing Falster</place>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q110222797</wikidata>
+    <viaf>72493459</viaf>
+    <gnd>13021311X</gnd>
+  </identifiers>
+</person>

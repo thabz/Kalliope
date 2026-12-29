@@ -1273,3 +1273,31 @@ describe('findings registry and frozen checkpoint', () => {
     })).toThrow('test bestod ikke');
   });
 });
+
+describe('sideskift i titelblokke', () => {
+  const inventory = marker => buildPageInventory({
+    xml: `<kalliopework><workhead><pagebreaks/></workhead><workbody>
+      <text id="probe"><head><title>Brudevers</title>
+      <titleblock><part type="main">
+        <line>Brudevers</line>
+        <line>Til brudgommen</line>
+        <line>${marker}Og bruden</line>
+      </part></titleblock><source pages="467-469" facsimile-pages="854-856"/></head>
+      <body><poetry>Første vers
+<pb n="469" facs="855.jpg"/>Sidste vers</poetry></body></text>
+    </workbody></kalliopework>`,
+    includeExpectedPages: false,
+  });
+
+  it('følger titelblokkens sideskift frem til første vers', () => {
+    expect(inventory('<pb n="468" facs="854.jpg"/>')).toMatchObject([
+      { facsimile: '853.jpg', first_line: 'Brudevers', last_line: 'Til brudgommen' },
+      { facsimile: '854.jpg', first_line: 'Og bruden', last_line: 'Første vers' },
+      { facsimile: '855.jpg', first_line: 'Sidste vers' },
+    ]);
+  });
+
+  it('bevarer første vers som anker ved en udelt titel', () => {
+    expect(inventory('')[0].first_line).toBe('Første vers');
+  });
+});

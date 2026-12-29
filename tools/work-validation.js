@@ -743,7 +743,10 @@ const collectPageBreakIssues = (
       hasAncestor(pageBreak, 'section') === true) &&
       hasAncestor(pageBreak, 'head') === true &&
       hasAncestor(pageBreak, 'footnote') === true;
-    if (hasAncestor(pageBreak, 'body') !== true && hasAncestor(pageBreak, 'front') !== true && inHeadingFootnote !== true) {
+    const inTextTitleBlock = hasAncestor(pageBreak, 'titleblock') &&
+      hasAncestor(pageBreak, 'head') && hasAncestor(pageBreak, 'text');
+    if (!hasAncestor(pageBreak, 'body') && !hasAncestor(pageBreak, 'front') &&
+        !inHeadingFootnote && !inTextTitleBlock) {
       issues.push(`${filename}: <pb> must occur inside a text body.`);
     }
   });
@@ -866,7 +869,8 @@ const collectPageBreakIssues = (
     const facsimilePages = source?.getAttribute('facsimile-pages') ?? null;
     const body = directChild(text, 'body');
     const front = directChild(text, 'front');
-    const physicalTransitions = [front, body].flatMap(node =>
+    const titleBlock = head == null ? null : directChild(head, 'titleblock');
+    const physicalTransitions = [titleBlock, front, body].flatMap(node =>
       node == null ? [] : Array.from(node.getElementsByTagName('pb')));
     const pageBreakCount = new Set(physicalTransitions.map(pageBreak => {
       const facs = pageBreak.getAttribute('facs');

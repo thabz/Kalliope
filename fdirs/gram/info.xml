@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gram" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hans</firstname>
+    <lastname>Gram</lastname>
+  </name>
+  <!-- https://runeberg.org/dbl/6/0169.html -->
+  <period>
+    <born>
+      <date>1685-10-28</date>
+      <place>Bjergby</place>
+    </born>
+    <dead>
+      <date>1748-02-19</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q1579898</wikidata>
+    <wikipedia-da>Hans_Gram</wikipedia-da>
+    <wikipedia-en>Hans_Gram_(historian)</wikipedia-en>
+    <wikipedia-de>Hans_Gram</wikipedia-de>
+    <viaf>24741952</viaf>
+    <gnd>122844416</gnd>
+    <danskforfatterleksikon-dk>GHansGram</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

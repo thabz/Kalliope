@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hansent" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Terkel</firstname>
+    <lastname>Hansen</lastname>
+  </name>
+  <!-- https://www.kb.dk/e-mat/dod/11530400258E.pdf#page=61 -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-28">
+    <checked-source id="dbl1">Bind VII under Hansen, Terkel. Ingen sikkert identificeret artikel.</checked-source>
+    <checked-source id="dbl2">Bind IX og supplementbind XXVII under Hansen, Terkel. Ingen sikker træffer.</checked-source>
+    <checked-source id="salmonsen2">Navneregisteret i bind X og supplementet under Hansen, Terkel giver ingen sikker identifikation.</checked-source>
+    <checked-source id="salmonsen4">Digitalside 684–686 og supplementet er undersøgt uden en brugbar artikel.</checked-source>
+    <note>Digtet er dateret Nørre Jernløse den 9. november 1706. Ingen biografi kan knyttes til underskriften.</note>
+  </biography-status>
+</person>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="terpager" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Peder</firstname>
+    <lastname>Terpager</lastname>
+  </name>
+  <!-- https://runeberg.org/dbl/17/0135.html -->
+  <period>
+    <born>
+      <date>1654-05-22</date>
+      <place>Ribe</place>
+    </born>
+    <dead>
+      <date>1738-01-05</date>
+      <place>Ribe</place>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q6206243</wikidata>
+    <viaf>78766915</viaf>
+    <gnd>1018527702</gnd>
+    <danskforfatterleksikon-dk>TPederTerpager</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="brinck" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Iver</firstname>
+    <lastname>Brinck</lastname>
+  </name>
+  <!-- https://runeberg.org/dbl/3/0061.html -->
+  <period>
+    <born>
+      <date>1665-11-19</date>
+      <place>Valderhavg</place>
+    </born>
+    <dead>
+      <date>1728-06-25</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q5586486</wikidata>
+    <viaf>224458740</viaf>
+    <gnd>1019361433</gnd>
+  </identifiers>
+</person>
