@@ -73,11 +73,24 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="aix-en-provence">
+    <name>Aix-en-Provence</name>
+    <wikidata>Q47465</wikidata>
+    <type>city</type>
+    <alias>Aix</alias>
+    <parent ref="france"/>
+  </place>
   <place id="albano-laziale">
     <name>Albano Laziale</name>
     <wikidata>Q191115</wikidata>
     <type>town</type>
     <alias>Albano</alias>
+  </place>
+  <place id="alexandria">
+    <name>Alexandria</name>
+    <wikidata>Q87</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="algiers">
     <name>Algier</name>
@@ -107,6 +120,12 @@
     <alias>Bad Pfäfers</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="altona">
+    <name>Altona</name>
+    <wikidata>Q1630</wikidata>
+    <type>district</type>
+    <parent ref="hamburg"/>
   </place>
   <place id="amager">
     <name>Amager</name>
@@ -156,6 +175,12 @@
     <type>city</type>
     <parent ref="netherlands"/>
     <!-- Ude og Hjemme, s. 333-334. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="anacapri">
+    <name>Anacapri</name>
+    <wikidata>Q71617</wikidata>
+    <type>municipality</type>
+    <parent ref="capri"/>
   </place>
   <place id="ancient-corinth">
     <name>Det antikke Korinth</name>
@@ -584,6 +609,12 @@
     <alias>Bøhmens</alias>
     <!-- Identifikation: https://www.wikidata.org/wiki/Q39193 ; omtalt i Minerva 1790, s. 365 og 367. -->
   </place>
+  <place id="bois-de-boulogne">
+    <name>Bois de Boulogne</name>
+    <wikidata>Q209626</wikidata>
+    <type>park</type>
+    <parent ref="paris"/>
+  </place>
   <place id="bois-de-la-batie">
     <name>Bois de la Bâtie</name>
     <type>wooded hill</type>
@@ -715,6 +746,12 @@
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
+  <place id="brooklyn">
+    <name>Brooklyn</name>
+    <wikidata>Q18419</wikidata>
+    <type>borough</type>
+    <parent ref="new-york-city"/>
+  </place>
   <place id="bruges">
     <name>Brugge</name>
     <canonical-name>Bruges</canonical-name>
@@ -768,6 +805,12 @@
     <type>city</type>
     <alias>Cadiz</alias>
     <parent ref="spain"/>
+  </place>
+  <place id="calais">
+    <name>Calais</name>
+    <wikidata>Q6454</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="california">
     <name>Californien</name>
@@ -913,6 +956,13 @@
     <type>mountain range</type>
     <parent ref="france"/>
   </place>
+  <place id="chalons-en-champagne">
+    <name>Châlons-en-Champagne</name>
+    <wikidata>Q47135</wikidata>
+    <type>city</type>
+    <alias>Châlons</alias>
+    <parent ref="france"/>
+  </place>
   <place id="chambord">
     <name>Château de Chambord</name>
     <type>castle</type>
@@ -933,6 +983,12 @@
     <name>Charlottenborg Udstillingsbygning</name>
     <type>building</type>
     <alias>Kunsthal Charlottenborg</alias>
+    <parent ref="copenhagen"/>
+  </place>
+  <place id="charlottenborg-palace">
+    <name>Charlottenborg</name>
+    <wikidata>Q1280223</wikidata>
+    <type>palace</type>
     <parent ref="copenhagen"/>
   </place>
   <place id="charlottenburg">
@@ -1708,6 +1764,13 @@
     <type>town</type>
     <!-- Ude og Hjemme, s. 45-49. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="freiburg-im-breisgau">
+    <name>Freiburg im Breisgau</name>
+    <wikidata>Q2833</wikidata>
+    <type>city</type>
+    <alias>Freiburg</alias>
+    <parent ref="germany"/>
+  </place>
   <place id="frejus-rail-tunnel">
     <name>Mont-Cenis-tunnelen</name>
     <wikidata>Q537800</wikidata>
@@ -1760,6 +1823,12 @@
     <type>river</type>
     <alias>Fyrisaaen</alias>
     <parent ref="uppsala"/>
+  </place>
+  <place id="gaeta">
+    <name>Gaeta</name>
+    <wikidata>Q128089</wikidata>
+    <type>city</type>
+    <parent ref="italy"/>
   </place>
   <place id="galdhopiggen">
     <name>Galdhøpiggen</name>
@@ -1817,6 +1886,13 @@
     <alias>Lyonerbanegaarden</alias>
     <parent ref="paris"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="gare-saint-lazare">
+    <name>Gare Saint-Lazare</name>
+    <wikidata>Q747506</wikidata>
+    <type>railway station</type>
+    <alias>Vestbanegaarden</alias>
+    <parent ref="paris"/>
   </place>
   <place id="garigliano-river">
     <name>Garigliano</name>
@@ -2569,6 +2645,11 @@
     <alias>Indieland</alias>
     <parent ref="asia"/>
   </place>
+  <place id="indian-ocean">
+    <name>Det Indiske Ocean</name>
+    <wikidata>Q1239</wikidata>
+    <type>ocean</type>
+  </place>
   <place id="ingelheim-am-rhein">
     <name>Ingelheim am Rhein</name>
     <wikidata>Q159548</wikidata>
@@ -2981,6 +3062,13 @@
     <type>village</type>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
+  <place id="l-estaque">
+    <name>L’Estaque</name>
+    <wikidata>Q1229951</wikidata>
+    <type>district</type>
+    <alias>Estaque</alias>
+    <parent ref="marseille"/>
+  </place>
   <place id="la-scala">
     <name>Teatro alla Scala</name>
     <canonical-name>La Scala</canonical-name>
@@ -3271,6 +3359,12 @@
     <type>strait</type>
     <alias>det lille Bælt</alias>
   </place>
+  <place id="liverpool">
+    <name>Liverpool</name>
+    <wikidata>Q24826</wikidata>
+    <type>city</type>
+    <parent ref="england"/>
+  </place>
   <place id="livorno">
     <name>Livorno</name>
     <wikidata>Q6761</wikidata>
@@ -3325,6 +3419,19 @@
     <type>town</type>
     <alias>Loretto</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="lorraine">
+    <name>Lothringen</name>
+    <wikidata>Q1137</wikidata>
+    <type>region</type>
+    <alias>Lorraine</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="louvre">
+    <name>Louvre</name>
+    <wikidata>Q19675</wikidata>
+    <type>museum</type>
+    <parent ref="paris"/>
   </place>
   <place id="lovstakken">
     <name>Løvstakken</name>
@@ -3629,6 +3736,12 @@
     <type>mountain</type>
     <alias>Albanerbjerg</alias>
   </place>
+  <place id="monte-solaro">
+    <name>Monte Solaro</name>
+    <wikidata>Q3322117</wikidata>
+    <type>mountain</type>
+    <parent ref="capri"/>
+  </place>
   <place id="monte-somma">
     <name>Monte Somma</name>
     <type>mountain</type>
@@ -3903,6 +4016,12 @@
     <name>New Jersey</name>
     <type>state</type>
     <!-- Ude og Hjemme, s. 270-271. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="new-york-city">
+    <name>New York</name>
+    <wikidata>Q60</wikidata>
+    <type>city</type>
+    <alias>New-York</alias>
   </place>
   <place id="newport-isle-of-wight">
     <name>Newport (Isle of Wight)</name>
@@ -4387,6 +4506,12 @@
     <alias>Grevepladsen</alias>
     <parent ref="paris"/>
   </place>
+  <place id="place-de-la-concorde">
+    <name>Place de la Concorde</name>
+    <wikidata>Q189503</wikidata>
+    <type>square</type>
+    <parent ref="paris"/>
+  </place>
   <place id="poland">
     <name>Polen</name>
     <wikidata>Q36</wikidata>
@@ -4713,6 +4838,12 @@
     <alias>Roeskilde-Domkirke</alias>
     <parent ref="roskilde"/>
   </place>
+  <place id="rostock">
+    <name>Rostock</name>
+    <wikidata>Q2861</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="round-tower-copenhagen">
     <name>Rundetårn</name>
     <canonical-name>Rundetaarn</canonical-name>
@@ -4792,6 +4923,19 @@
     <type>river</type>
     <parent ref="germany"/>
   </place>
+  <place id="sabine-mountains">
+    <name>Sabinerbjergene</name>
+    <wikidata>Q3861847</wikidata>
+    <type>mountain range</type>
+    <alias>Monti Sabini</alias>
+    <parent ref="italy"/>
+  </place>
+  <place id="sacramento">
+    <name>Sacramento</name>
+    <wikidata>Q18013</wikidata>
+    <type>city</type>
+    <parent ref="california"/>
+  </place>
   <place id="sahara">
     <name>Sahara</name>
     <wikidata>Q6583</wikidata>
@@ -4860,6 +5004,13 @@
     <type>island</type>
     <alias>St. Thomas</alias>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="sainte-menehould">
+    <name>Sainte-Menehould</name>
+    <wikidata>Q213307</wikidata>
+    <type>city</type>
+    <alias>St. Menehould</alias>
+    <parent ref="france"/>
   </place>
   <place id="saksogade">
     <name>Saxogade</name>
@@ -4956,6 +5107,13 @@
     <type>square</type>
     <parent ref="copenhagen"/>
     <!-- Kilde: https://tidsskrift.dk/fundogforskning/article/download/41221/46993/92518 -->
+  </place>
+  <place id="sankt-maergen">
+    <name>Sankt Märgen</name>
+    <wikidata>Q550625</wikidata>
+    <type>municipality</type>
+    <alias>Sanct Märgen</alias>
+    <parent ref="black-forest"/>
   </place>
   <place id="sanremo">
     <name>Sanremo</name>
@@ -5946,6 +6104,13 @@
     <alias>Nidaros</alias>
     <parent ref="norway"/>
   </place>
+  <place id="trouville-sur-mer">
+    <name>Trouville-sur-Mer</name>
+    <wikidata>Q272320</wikidata>
+    <type>municipality</type>
+    <alias>Trouville</alias>
+    <parent ref="france"/>
+  </place>
   <place id="troy">
     <name>Troja</name>
     <type>ancient city</type>
@@ -5958,6 +6123,13 @@
     <type>river</type>
     <alias>Tude Aa</alias>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="tuileries-garden">
+    <name>Tuilerihaven</name>
+    <wikidata>Q818517</wikidata>
+    <type>garden</type>
+    <alias>Tuileriehaven</alias>
+    <parent ref="paris"/>
   </place>
   <place id="tula">
     <name>Tula</name>
@@ -6479,6 +6651,12 @@
     <type>district</type>
     <alias>Winkeln</alias>
     <note>Den historiske kommune Winkel; siden 1972 bydel i Oestrich-Winkel.</note>
+  </place>
+  <place id="wismar">
+    <name>Wismar</name>
+    <wikidata>Q7030</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
   </place>
   <place id="wittenberg">
     <name>Wittenberg</name>
