@@ -402,8 +402,13 @@
       </optional>
       <optional><attribute name="type"><text/></attribute></optional>
       <optional><attribute name="lang"><text/></attribute></optional>
-      <optional><attribute name="unknown-original-by"><text/></attribute></optional>
-      <ref name="noteContent"/>
+      <choice>
+        <group>
+          <attribute name="unknown-original-by"><text/></attribute>
+          <empty/>
+        </group>
+        <ref name="noteContent"/>
+      </choice>
     </element>
   </define>
 

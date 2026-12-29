@@ -24,13 +24,47 @@ Indsæt digtet på Kalliope og link internt, eller giv en bibliografisk henvisni
 til en trykt kilde. Et link til digitaliseringen af den trykte kilde må vises
 med kildeikonet. Dette gælder også originaltekster til oversættelser.
 
+## Afstem alle oversættelser i det aftalte udvalg
+
+Lav en arbejdsliste pr. tekst-id ud fra trykkets overskrifter, signaturer,
+indledninger, indholdsfortegnelse og noter. Medtag også mulige bearbejdelser
+og tekster uden forlægsnote. Registrér oversatte mottoer særskilt, så et
+fund til et motto ikke tæller som fund til et digt.
+
+1. Gruppér efter originalforfatter. Efter opslag i Kalliope gennemgås
+   relevante digitaliserede samlinger, indholdsfortegnelser og registre.
+   Afprøv en fundet samling på alle resterende tekster af samme digter.
+2. Gennemgå hver uløst tekst igen med en anden metode. Skift fx fra
+   titelsøgning til sjældne ordpar i originalens sprog, parallelle udgaver
+   eller gennemgang af sidebilleder. Ved dårlig fraktur-OCR skal relevante
+   registre og sider kontrolleres visuelt. Et tomt OCR-resultat udelukker
+   ikke teksten. Følg konkrete spor, så længe de kan afprøves.
+3. Notér for hver uløst tekst de undersøgte udgaver med links, søgeord
+   eller gennemgåede sider, hvorfor eventuelle kandidater blev fravalgt,
+   og næste spor eller konkret adgangshindring. Saml fælles kilder pr.
+   digter og angiv de berørte tekst-id’er. Hold søgeloggen uden for XML.
+4. Afstem arbejdslisten mod de faktiske relationer efter build. Opgiv i
+   overdragelsen og en eventuel PR, hvor mange der allerede var forbundet,
+   hvor mange der nu er forbundet, og hvilke der stadig er uafklarede.
+   Redegør særskilt for afkræftede formodninger og identificerede originaler,
+   der endnu mangler at blive indsat. En uundersøgt tekst må aldrig tælles
+   som en forgæves søgning.
+
 ## Arbejdsgang
 
 1. Identificér oversættelsen, dens oversætter, den oplyste originalforfatter og
    alle spor om titel, førstelinje, sprog, datering og benyttet udgave. Søg først
    efter personer, værker og tekstforekomster i Kalliope.
+   Prøv også en anden ordstilling i titlen. Petersens »Aand og Hjerte«
+   hedder fx »Herz und Geist« hos Emil Rittershaus. Søg på særprægede
+   vendinger og omkvæd i hele samlingen, også i nummererede deldigte
+   uden egen titel.
 2. Sammenlign kandidater tekstligt. Opret kun relationen ved et sikkert match;
-   titel eller forfatter alene er utilstrækkeligt. Bevar
+   titel eller forfatter alene er utilstrækkeligt. Sammenhold stroferne
+   enkeltvis og i rækkefølge. Undersøg, om oversættelsen gengiver et
+   deldigt eller et udvalg af strofer. Angiv i forlægsnoten, hvilke dele
+   der er oversat, når det kan fastslås. Petersen gengiver fx strofe 1,
+   2 og 4 af Julius Sturms »Sonntag« i »Søndag«. Bevar
    `note/@unknown-original-by`, hvis forfatteren kendes, men den konkrete
    original ikke kan identificeres.
    Ved forgæves søgning med ukendt originalforfatter sætter eller opdaterer du `original-not-found-on`
