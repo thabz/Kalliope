@@ -372,6 +372,7 @@ const SearchPage = (props) => {
   const [error, setError] = useState(null);
   const [hits, setHits] = useState([]);
   const [isFetchingMore, setFetchingMore] = useState(false);
+  const [debugResponse, setDebugResponse] = useState(null);
   const [totalHits, setTotalHits] = useState(null);
   const [resultPage, setResultPage] = useState(0);
   const [redirectURL, setRedirectURL] = useState(null);
@@ -393,6 +394,7 @@ const SearchPage = (props) => {
       keywordIds
     );
     setFetchingMore(false);
+    setDebugResponse({ took: result.took, query: result.debugQuery });
     if (result.error != null) {
       setError(result.error);
     } else {
@@ -439,6 +441,7 @@ const SearchPage = (props) => {
         setError(null);
         setResultPage(0);
         setHits([]);
+        setDebugResponse(null);
         setTotalHits(0);
         setRedirectURL(null);
         return;
@@ -450,6 +453,7 @@ const SearchPage = (props) => {
         0,
         keywordIds
       );
+      setDebugResponse({ took: result.took, query: result.debugQuery });
       if (result.error != null) {
         setError(result.error);
       } else {
@@ -500,6 +504,7 @@ const SearchPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'search', totalHits, resultPage, response: debugResponse, error }}
       headTitle={headTitle}
       requestPath={Links.searchURL(
         lang,

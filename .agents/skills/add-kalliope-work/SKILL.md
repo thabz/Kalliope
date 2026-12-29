@@ -8,6 +8,14 @@ description: Indsæt et nyt værk på Kalliope, kontrollér struktur, tekst, met
 Indsæt et nyt værk ensartet, kildebaseret og valideret, og gør det resterende
 menneskelige arbejde konkret og let at finde i pull requesten.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Ansvar og afgrænsning
 
 Løs selv alt, der kan afgøres pålideligt ud fra repositoryets struktur, den
@@ -19,8 +27,9 @@ krav styrer PDF-inventar, OCR, transskription, facsimilekontrol og korrektur;
 denne skill styrer den generelle værkindsættelse, PR-checklisten og den tydelige
 overdragelse til brugeren.
 
-Når værket oprettes for at indsætte en konkret originaltekst til en
-oversættelse, skal `$add-translation-original` også bruges. Dens krav styrer
+Brug `$add-translation-original`, så snart et bidrag kan være oversat eller
+bearbejdet, og når en originaltekst indsættes. Afstem alle kandidater og
+redegør for uløste tekster efter skillens tjekliste. Dens krav styrer
 identifikation, versionsvalg, kildeprioritering og den præcise
 oversættelsesrelation.
 

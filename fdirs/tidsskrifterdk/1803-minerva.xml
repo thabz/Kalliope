@@ -26,7 +26,7 @@
       <transcription>Maanedskriftet / Minerva. // October, November og December / 1803. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <source id="bd71" href="https://books.google.dk/books?id=_WI3AAAAMAAJ" facsimile="1803-minerva-71" facsimile-pages-num="370">
+  <source facsimile-by="Google" id="bd71" href="https://books.google.dk/books?id=_WI3AAAAMAAJ" facsimile="1803-minerva-71" facsimile-pages-num="370">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>18. årgangs 3. bind</volume>
@@ -36,7 +36,7 @@
     <year>1803</year>
   </source>
   <!-- Faksimilens sider 127 og 128 er redaktionelt indsatte markører for trykkets s. 119 og 120, der mangler i University of Michigans digitalisering. -->
-  <source id="bd72" href="https://books.google.dk/books?id=X2M3AAAAMAAJ" facsimile="1803-minerva-72" facsimile-pages-num="368">
+  <source facsimile-by="Google" id="bd72" href="https://books.google.dk/books?id=X2M3AAAAMAAJ" facsimile="1803-minerva-72" facsimile-pages-num="368">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>18. årgangs 4. bind</volume>
@@ -45,7 +45,7 @@
     <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1803</year>
   </source>
-  <source id="bd73" href="https://books.google.dk/books?id=xWM3AAAAMAAJ" facsimile="1803-minerva-73" facsimile-pages-num="356">
+  <source facsimile-by="Google" id="bd73" href="https://books.google.dk/books?id=xWM3AAAAMAAJ" facsimile="1803-minerva-73" facsimile-pages-num="356">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>19. årgangs 1. bind</volume>
@@ -54,7 +54,7 @@
     <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1803</year>
   </source>
-  <source id="bd74" href="https://books.google.dk/books?id=h103AAAAMAAJ" facsimile="1803-minerva-74" facsimile-pages-num="348">
+  <source facsimile-by="Google" id="bd74" href="https://books.google.dk/books?id=h103AAAAMAAJ" facsimile="1803-minerva-74" facsimile-pages-num="348">
     <title>Maanedskriftet Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>19. årgangs 2. bind</volume>
@@ -399,7 +399,7 @@ V. 77 i Texten findes atter Idyll. 9de V. og kan neppe her staae paa sit rette S
 Παυει δ’ αργαλεης ἔριδος Χολον ἐστι δ’ ὑπ’ αυτου
   Παντα κατ’ ανθρωπους αρτια και πινυτα.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 Οὐδεποτ’ οὐδε θανων ἀπολεις κλεος, οὐδε γε λησεις
   Ἄφθιτον ανθρωποις αιεν εχων ὀνομα.
@@ -2155,7 +2155,7 @@ Den Kiødet æder, hver Been den slikker. —
 De Parter ynkelig omkom;
 Saa fældet blev den vise Dom.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
     Den Fabel skal, Herr Ven! dig lære,
 Forsigtig i dit Valg at være,

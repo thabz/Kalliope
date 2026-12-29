@@ -28,6 +28,10 @@ export const buildWorkSourceMetadata = (work, poets, filename) => {
         `${filename} has source with no title.`
       );
     }
+    const facsimileBy = safeGetAttr(sourceNode, 'facsimile-by')?.trim();
+    if (facsimileBy) {
+      source.facsimileBy = facsimileBy;
+    }
     source.digitalUrl = collectSourceDigitalUrl(sourceNode);
     const sourceId = safeGetAttr(sourceNode, 'id') ?? 'default';
     const isErrataSource = getChildrenByTagName(head, 'errata').some(

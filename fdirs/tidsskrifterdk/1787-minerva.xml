@@ -23,7 +23,7 @@
     </picture>
   </pictures>
   <!-- University of Michigan, mdp.39015065142732. Farveskanning. Indlagte plancher er fravalgt efter brugerens beslutning; billedsekvensen er bevaret. -->
-  <source id="bd07" href="https://books.google.dk/books?id=dGE3AAAAMAAJ" facsimile="1787-minerva-07" facsimile-pages-num="440">
+  <source facsimile-by="Google" id="bd07" href="https://books.google.dk/books?id=dGE3AAAAMAAJ" facsimile="1787-minerva-07" facsimile-pages-num="440">
     <title>Minerva, et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -43,7 +43,7 @@
     <year>1787</year>
   </source>
   <!-- University of Michigan, mdp.39015065142724. Farveskanning. Indlagte plancher er fravalgt efter brugerens beslutning; billedsekvensen er bevaret. -->
-  <source id="bd09" href="https://books.google.dk/books?id=slc3AAAAMAAJ" facsimile="1787-minerva-09" facsimile-pages-num="384">
+  <source facsimile-by="Google" id="bd09" href="https://books.google.dk/books?id=slc3AAAAMAAJ" facsimile="1787-minerva-09" facsimile-pages-num="384">
     <title>Minerva, et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -53,7 +53,7 @@
     <year>1787</year>
   </source>
   <!-- University of Michigan, mdp.39015065142948. Farveskanning. Indlagte plancher er fravalgt efter brugerens beslutning; billedsekvensen er bevaret. -->
-  <source id="bd10" href="https://books.google.dk/books?id=OVk3AAAAMAAJ" facsimile="1787-minerva-10" facsimile-pages-num="470">
+  <source facsimile-by="Google" id="bd10" href="https://books.google.dk/books?id=OVk3AAAAMAAJ" facsimile="1787-minerva-10" facsimile-pages-num="470">
     <title>Minerva, et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -4204,7 +4204,7 @@ Thi dette kun Fortale var,
 Som nu tilsidst fik Ende,
 Og som maaskee for længe kiedet har.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
     Den Tid Stavanger var i Flor,
 Og det er meget længe siden,

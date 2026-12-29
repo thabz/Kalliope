@@ -130,8 +130,9 @@ const renderXmlString = (inputString) => {
       );
     } else if (node.hasAttribute('poem')) {
       const textId = node.getAttribute('poem');
+      const target = node.getAttribute('target-verses') ?? node.getAttribute('verses');
       return handle_link(
-        Links.textURL(lang, textId),
+        Links.textURL(lang, textId, target),
         handle_nodes(node.childNodes)
       );
     } else if (node.hasAttribute('text')) {
@@ -246,11 +247,12 @@ const renderXmlString = (inputString) => {
       case 'resetnum':
         return handle_nodes(node.childNodes);
       case 'asterism': {
-        const glyph = '\u2042';
+        const variant = node.getAttribute('variant');
+        if (variant == null || variant === '') return <span key={keySeq++}>⁂</span>;
         return (
-          <center key={keySeq++} style={{ display: 'block', width: '100%' }}>
-            {glyph}
-          </center>
+          <span key={keySeq++} className={`asterism ${variant}`} aria-label="⁂">
+            *<span>*</span>*
+          </span>
         );
       }
       case 'block-center':
@@ -896,6 +898,18 @@ const TextContent = (props) => {
           width: 100%;
           text-indent: 0;
           margin-left: 0;
+        }
+        :global(.asterism) {
+          display: inline-flex;
+          justify-content: space-between;
+          width: 5em;
+          vertical-align: middle;
+        }
+        :global(.asterism.raised > span) {
+          transform: translateY(-0.3em);
+        }
+        :global(.asterism.lowered > span) {
+          transform: translateY(0.3em);
         }
         :global(.centered-text) {
           text-align: center;

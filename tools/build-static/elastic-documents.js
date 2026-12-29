@@ -47,7 +47,8 @@ function* iterateElasticsearchTextEntryDocuments(collected, entry, onParse = () 
       safeGetInnerXML(getChildByTagName(head, 'title')),
       safeGetInnerXML(getChildByTagName(head, 'firstline')),
     ].find(value => value != null && value.length > 0) ?? '').replace(/<num>.*<\/num>/, '');
-    const title = headingText(titleXml);
+    const metadata = collected.texts?.get(textId);
+    const title = metadata?.numberedProse === true ? metadata.linkTitle : headingText(titleXml);
     const keywords = safeGetText(head, 'keywords');
     let subtitles = null;
     const subtitle = getChildByTagName(head, 'subtitle');

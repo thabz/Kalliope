@@ -46,7 +46,10 @@ export const mentionsURL = (lang = 'da', poetId) => {
   return `/${lang}/mentions/${poetId}`;
 };
 
-export const textURL = (lang = 'da', textId) => {
+export const textURL = (lang = 'da', textId, targetVerses) => {
+  if (targetVerses != null && targetVerses !== '') {
+    return `/${lang}/text/${textId}?highlight=${targetVerses}#h`;
+  }
   const highlight = textId.match(/,(.*)$/);
   if (highlight != null) {
     textId = textId.replace(',' + highlight[1], '');

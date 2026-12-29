@@ -316,7 +316,7 @@ const get_notes = (head, collected, context = {}, fragmentContext = {}) => {
         replaceContextPlaceholders(safeGetInnerXML(note)),
         collected,
         false,
-        { ...fragmentContext, blockType: 'note' },
+        { ...fragmentContext, blockType: 'note', editorial: safeGetAttr(note, 'editorial') === 'true' },
       ),
     };
     if (safeGetAttr(note, 'editorial') === 'true') {
@@ -420,3 +420,32 @@ export const extractTitleBlock = (head, collected, context = {}) => {
     })),
   }));
 };
+
+// Keep the full first line for indexing. Only the contents use an excerpt.
+export function proseChapter(head) {
+  const part = head?.parentNode;
+  if (part?.nodeName !== 'text' || getChildByTagName(head, 'title') != null ||
+      getChildByTagName(head, 'titleblock') != null ||
+      getChildrenByTagName(head, 'suptitle')?.length !== 1) return null;
+  const match = safeGetInnerXML(getChildByTagName(head, 'suptitle'))
+    ?.trim().match(/^<num>\s*([IVXLCDM]+|[0-9]+)\.?\s*<\/num>$/i);
+  if (match == null || getChildByTagName(getChildByTagName(part, 'body'), 'prose') == null) return null;
+  const line = titleText(extractTitle(head, 'firstline'))?.trim().replace(/\s+/g, ' ');
+  if (line == null || line.length === 0) return null;
+  for (let node = part.parentNode; node != null; node = node.parentNode) {
+    const work = node.nodeName === 'kalliopework';
+    if (node.nodeName !== 'section' && work === false) continue;
+    const container = getChildByTagName(node, work ? 'workhead' : 'head');
+    const label = titleText(extractTitle(container, 'title'))?.trim();
+    if (label == null || label.length === 0) continue;
+    const number = match[1];
+    const excerpt = line.length <= 45 ? line :
+      (line.slice(0, 46).replace(/\s+\S*$/, '').slice(0, 45).trimEnd() + '\u00a0…');
+    return {
+      label, number,
+      title: { title: escapeXml(label + ' ' + number) },
+      toc: { prefix: number, title: '<i>' + escapeXml(excerpt) + '</i>' },
+    };
+  }
+  return null;
+}

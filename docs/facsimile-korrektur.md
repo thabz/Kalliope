@@ -330,10 +330,11 @@ dekorationer kan være en centreret
 repositoryet; lad ikke en overskrift eller dekoration stå som en almindelig
 verslinje.
 
-Et ornament af adskilte stjerner skal altid normaliseres til den centrerede
-ikke-verslinje `<nonum><center>* * *</center></nonum>`, uanset hvor mange
-mellemrum OCR'en har indsat mellem stjernerne. Der skal være en tom linje både
-før og efter markøren.
+Kontrollér antal og placering i trykket. To rækker med én og to stjerner
+er ét ornament. Brug [trestjernede ornamenter](xml-work-format.md#trestjernede-ornamenter)
+med den trykte variant og præcis én blanklinje på hver side af gruppen.
+Bevar enkeltstjerner, andre antal, signaturer og fodnotetegn. Kontrollér
+lokale afstandsundtagelser mod den angivne facsimile.
 
 Ved dramatik følges også [vejledningen om talere, regi og rollelister](dramatiske-tekster.md).
 

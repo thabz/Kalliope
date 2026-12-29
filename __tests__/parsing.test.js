@@ -4,6 +4,7 @@ jest.mock('../tools/build-static/image.js', () => ({
 }));
 import {
   countHeadingFootnotes,
+  proseChapter,
   effectiveTextTitles,
   extractSubtitles,
   extractTitle,
@@ -173,4 +174,34 @@ it('counts and preserves overtitling footnotes alongside title and subtitle note
   expect(countHeadingFootnotes(doc.documentElement)).toBe(3);
   expect(extractSubtitles(doc.documentElement, 'suptitle', {})[0][0][0])
     .toContain('<footnote>Overtitelnote.</footnote>');
+});
+
+describe('numbered prose', () => {
+  const chapterFor = (extra = '', body = 'prose', section = 'Tyske Dage', number = 'III') => {
+    const doc = new DOMParser().parseFromString(`
+      <kalliopework><workhead><title>Rejsebogen</title></workhead>
+        <section><head><title>${section}</title></head><content>
+          <text><head><suptitle><num>${number}</num></suptitle>${extra}
+            <firstline>Tre Skridt fra St. Lorenskirche ligger Tugendbrunnen</firstline>
+          </head><body><${body}/></body></text>
+        </content></section>
+      </kalliopework>`, 'text/xml');
+    return proseChapter(doc.getElementsByTagName('head')[1]);
+  };
+
+  test('uses the section or work title and cuts at word boundaries', () => {
+    expect(chapterFor('', 'prose', 'Tyske Dage', 'XIV.').number).toBe('XIV');
+    expect(chapterFor().title.title).toBe('Tyske Dage III');
+    expect(chapterFor().toc).toEqual({ prefix: 'III', title: '<i>Tre Skridt fra St. Lorenskirche ligger\u00a0…</i>' });
+    expect(chapterFor('', 'prose', '').title.title).toBe('Rejsebogen III');
+  });
+
+  test('respects titles, verse and editorial overrides', () => {
+    expect(chapterFor('<title>Rothenburger-Dagbog</title>')).toBeNull();
+    expect(chapterFor('', 'poetry')).toBeNull();
+    const indextitle = { title: 'Register' };
+    const linktitle = { title: 'Henvisning' };
+    expect(effectiveTextTitles({ title: chapterFor().title, indextitle, linktitle }))
+      .toEqual({ indexTitle: indextitle, linkTitle: linktitle });
+  });
 });

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="usteri" country="un" nationality="ch" lang="de" type="poet">
+  <name>
+    <firstname>Johann Martin</firstname>
+    <lastname>Usteri</lastname>
+  </name>
+  <!-- Livsdata efter https://hls-dhs-dss.ch/de/articles/012362/2013-11-19/ og Wikidata. Salmonsen har 14. februar i stedet for 12. april. -->
+  <period>
+    <born>
+      <date>1763-04-12</date>
+      <place>Zürich</place>
+    </born>
+    <dead>
+      <date>1827-07-29</date>
+      <place>Rapperswil</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-15" reason="Historisches Lexikon der Schweiz og Salmonsen beskriver Usteris dialektdigtning uden en sikker tilknytning til katalogets perioder."/>
+  <identifiers>
+    <wikidata>Q118932</wikidata>
+    <wikipedia-en>Johann Martin Usteri</wikipedia-en>
+    <wikipedia-de>Johann Martin Usteri</wikipedia-de>
+    <viaf>8184035</viaf>
+    <gnd>11880362X</gnd>
+  </identifiers>
+</person>
