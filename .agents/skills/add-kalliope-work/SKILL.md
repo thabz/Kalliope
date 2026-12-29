@@ -27,8 +27,9 @@ krav styrer PDF-inventar, OCR, transskription, facsimilekontrol og korrektur;
 denne skill styrer den generelle værkindsættelse, PR-checklisten og den tydelige
 overdragelse til brugeren.
 
-Når værket oprettes for at indsætte en konkret originaltekst til en
-oversættelse, skal `$add-translation-original` også bruges. Dens krav styrer
+Brug `$add-translation-original`, så snart et bidrag kan være oversat eller
+bearbejdet, og når en originaltekst indsættes. Afstem alle kandidater og
+redegør for uløste tekster efter skillens tjekliste. Dens krav styrer
 identifikation, versionsvalg, kildeprioritering og den præcise
 oversættelsesrelation.
 

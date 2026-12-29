@@ -21,6 +21,14 @@ uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
 
 ## Scope
 
+For an issue-based import, read the issue and its comments before deciding
+what to include. Check both the GitHub parent relationship and links in the
+description for a parent issue. Read the parent and its comments even when
+the user supplied only the subissue. Record the issue numbers and the rules
+that affect selection, identifiers, facsimiles and continuations in the
+working checklist. If the issues conflict, flag the specific discrepancy
+before processing the affected material.
+
 Inventory the entire available PDF, including imperfect scans. For omitted
 contributions follow the exceptions below and docs/xml-work-format.md.
 
@@ -1549,9 +1557,9 @@ not after every build.
 
 ## 17. Investigate translations and originals
 
-When the task includes inserting an identified original text for a translation,
-also use `$add-translation-original`; its rules govern version selection,
-source priority and the exact translation relation.
+Use `$add-translation-original` as soon as a possible translation or
+adaptation is discovered, even if the original is unknown. Follow its
+per-text inventory, second search for unresolved texts and final accounting.
 
 When a text appears to be translated, adapted or based on another work,
 actively investigate:
