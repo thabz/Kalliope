@@ -8,6 +8,14 @@ description: Indsæt et nyt værk på Kalliope, kontrollér struktur, tekst, met
 Indsæt et nyt værk ensartet, kildebaseret og valideret, og gør det resterende
 menneskelige arbejde konkret og let at finde i pull requesten.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Ansvar og afgrænsning
 
 Løs selv alt, der kan afgøres pålideligt ud fra repositoryets struktur, den
@@ -115,6 +123,9 @@ node tools/find-variant-candidates.js fdirs/<digter>/<værk>.xml
 
 Værktøjet læser inputværket direkte og søger i det eksisterende JSONL-korpus
 hos hver teksts effektive forfatter, også ved antologier med flere digtere.
+For anonyme bidrag skal du også gennemgå rapportens særskilte par med
+identiske normaliserede førstelinjer hos andre digtere. Sammenhold hele
+teksterne og kontrollér kilderne, før du ændrer ophav eller variantlinks.
 Der kræves intet build. Se `docs/corpus-dataset.md` for søgegrundlag og
 begrænsninger; `--json` giver en maskinlæsbar rapport.
 

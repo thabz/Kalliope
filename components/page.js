@@ -3,6 +3,7 @@ import KalliopeIconContext from '../common/KalliopeIconContext.js';
 import CommonData from '../common/commondata.js';
 import LangContext from '../common/LangContext.js';
 import Breadcrumbs, { Paging } from './breadcrumbs.js';
+import DebugBar, { DebugContext } from './debug-bar.js';
 import Head from './head.js';
 import LangSelect from './langselect.js';
 import Main from './main.js';
@@ -164,6 +165,7 @@ const Page = (props) => {
         canonicalPath={canonicalPath}
         noIndex={noIndex}
       />
+      {props.debug != null ? <DebugBar {...props.debug} /> : null}
       <Main>
         <Breadcrumbs lang={lang} crumbs={crumbs} rightSide={pagingRendered} />
         <Heading
@@ -182,7 +184,7 @@ const Page = (props) => {
           lang={lang}
           requestPath={requestPath}
         />
-        {children}
+        <DebugContext.Provider value={props.debug}>{children}</DebugContext.Provider>
         <LangSelect lang={lang} path={requestPath} />
         <style jsx>{`
           :global(body) {

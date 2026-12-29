@@ -78,7 +78,8 @@ const findFacsimileReferences = (workFiles, baseUrl = defaultBaseUrl) => {
           return;
         }
 
-        const urls = facsimileAssetUrls(baseUrl, poetId, facsimile);
+        const owner = source.getAttribute('facsimile-poet') || poetId;
+        const urls = facsimileAssetUrls(baseUrl, owner, facsimile);
         const pageUrl = urls[0];
         if (referencesByUrl.has(pageUrl) === false) {
           referencesByUrl.set(pageUrl, {

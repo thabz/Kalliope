@@ -18,7 +18,7 @@
       <transcription>Minerva, / et / Maanedsskrift. // Andet Bind. // Kiøbenhavn, / trykt hos Johan Frederik Schultz. / 1785.</transcription>
     </picture>
   </pictures>
-  <source id="bd01" href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015065142955" facsimile="1785-minerva-01.pdf" facsimile-pages-num="361">
+  <source facsimile-by="Google" id="bd01" href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015065142955" facsimile="1785-minerva-01.pdf" facsimile-pages-num="361">
     <title>Minerva</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -27,7 +27,7 @@
     <printer>Johan Frederik Schultz</printer>
     <year>1785</year>
   </source>
-  <source id="bd02" href="https://archive.org/details/nyminervavolume04unkngoog" facsimile="1785-minerva-02.pdf" facsimile-pages-num="422">
+  <source facsimile-by="Google" id="bd02" href="https://archive.org/details/nyminervavolume04unkngoog" facsimile="1785-minerva-02.pdf" facsimile-pages-num="422">
     <title>Minerva</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -1555,7 +1555,7 @@ Ras Himmel! lad din Lynild slaae!
   <firstline>Saurin, en af de ædle, gode Hyrder</firstline>
   <notes>
     <note editorial="true">Gendigtning af Friedrich Leopold Graf zu Stolbergs <xref type="translation" poem="stolbergf2026090401"/>.</note>
-    <note editorial="true">Mottoet er fra Horats’ <xref poem="horats2026102701,19-20"/>, vers 19–20.</note>
+    <note editorial="true">Mottoet er fra Horats’ <xref poem="horats2026102701" verses="19-20"/>.</note>
   </notes>
   <source in="bd01" pages="77-80" facsimile-pages="194-197"/>
   <quality>korrektur1,kilde,side</quality>
@@ -1740,7 +1740,7 @@ Han for den megen Søvn bør spæde noget til<footnote>Jo sieldnere, og jo mere 
   <firstline>Paa Yderdeelen bør man ingen troe</firstline>
   <notes>
     <note editorial="true">Skanningen gentager siderne 62–63 mellem side 55 og 56. Dubletterne er udeladt her. Side 55 er fejltrykt som 51.</note>
-    <note editorial="true">Polyphemus-episoden i Theokrits <xref poem="theokrit2026112511,7-8"/> (linje 7–8) og <xref poem="theokrit2026112511,17-18"/> (linje 17–18).</note>
+    <note editorial="true">Polyphemus-episoden i Theokrits <xref poem="theokrit2026112511" verses="7-8"/> og <xref poem="theokrit2026112511" verses="17-18"/>.</note>
   </notes>
   <source in="bd01" pages="48-70" facsimile-pages="281-305"/>
   <quality>korrektur1,kilde,side</quality>
@@ -2386,7 +2386,7 @@ Sit sidste Suk: Gud! du er Kierlighed.
   <subtitle>Tilegnet mine Venner i Danmark.</subtitle>
   <firstline>Den synker alt blandt Vester Havets Bølger</firstline>
   <notes>
-    <note editorial="true">Mottoet er fra Ovids <xref poem="ovid2026102701,65-68"/>, vers 65–68.</note>
+    <note editorial="true">Mottoet er fra Ovids <xref poem="ovid2026102701" verses="65-68"/>.</note>
   </notes>
   <source in="bd01" pages="72-81" facsimile-pages="307-316"/>
   <quality>korrektur1,kilde,side</quality>

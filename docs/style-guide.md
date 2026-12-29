@@ -69,6 +69,11 @@ Læs den relevante specialdokumentation før ændringer på området:
 
 ## Billeder
 
+- Redaktionelle billedtekster må kun indeholde dokumenterede fakta, fx
+  ophav, årstal, teknik, mål og samling. Undlad motivbeskrivelser og
+  fortolkninger. Udelad billedteksten helt, hvis der ikke er fakta at tilføje.
+  Bevar kildens egne trykte billedtekster og transskriptioner.
+
 - Nye kunstværker, portrætter og kunstneriske illustrationer skal gennemgås mod
   museum, Wikidata eller anden dokumenteret kilde. Kontrollér identitet, ophav,
   datering, teknik, fysiske mål, samling og identifikatorer; indarbejd alle sikre
@@ -93,11 +98,13 @@ Læs den relevante specialdokumentation før ændringer på området:
   og ramme, når kilden gør det. Hvis målene ikke kan dokumenteres, noteres
   det i en XML-kommentar ved billedet; brug aldrig filens pixelmål som
   erstatning for værkets fysiske mål.
-- Ved et originalt fotografi vises fotografens navn som kunstner. Et
-  fotografisk forlæg, som kunstneren har brugt til at skabe værket, beskrives
-  også i billedteksten, inklusive forlægsfotografens navn. Oplysninger om
-  senere affotograferinger af det færdige kunstværk samt alle
-  rettigheds- og licensoplysninger gemmes i XML-kommentarer direkte ved
+- Vis kun fotografens navn som kunstner, når selve værket er et fotografi.
+  Skriv fx `Frederik Riise: <i>Peter Hansen</i>, 1888–1905, fotografi.`
+  Ved affotografering af et maleri eller et andet værk gemmes fotografens
+  navn i en XML-kommentar ved billedet. Det samme gælder fotografen bag et
+  forlæg. Selve forlægget og dets datering kan beskrives i billedteksten.
+  Gem altid inventarnumre i `invnr`, også når museet mangler et id.
+  Gem alle rettigheds- og licensoplysninger i XML-kommentarer direkte ved
   billedet. De må ikke ligge i billedtekster eller andre felter, der vises i
   grænsefladen. Reglen gælder alle billeder og al kunst i Kalliope, uanset
   hvilken XML-fil billedet er registreret i.

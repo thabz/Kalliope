@@ -165,6 +165,7 @@ const WorksPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'works' }}
       headTitle={poetNameString(poet, false, false) + ' - Kalliope'}
       ogTitle={poetNameString(poet, false, false)}
       ogImage={OpenGraph.poetImage(poet)}

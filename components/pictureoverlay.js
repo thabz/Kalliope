@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import DebugBar from './debug-bar.js';
 import CommonData from '../common/commondata.js';
 import * as ImagePaths from '../common/imagepaths.js';
 import { pictureCrop } from '../common/picture-crop.js';
@@ -149,9 +150,10 @@ const PictureOverlay = ({ pictures, startIndex, closeCallback }) => {
     e.stopPropagation();
   };
 
-  const onKeyUp = (e) => {
+  const onKeyDown = (e) => {
     if (
       e.defaultPrevented === true ||
+      e.repeat === true ||
       e.metaKey === true ||
       e.ctrlKey === true ||
       e.altKey === true ||
@@ -175,9 +177,9 @@ const PictureOverlay = ({ pictures, startIndex, closeCallback }) => {
   };
 
   useEffect(() => {
-    document.addEventListener('keyup', onKeyUp, true);
+    document.addEventListener('keydown', onKeyDown, true);
     return () => {
-      document.removeEventListener('keyup', onKeyUp, true);
+      document.removeEventListener('keydown', onKeyDown, true);
     };
   });
 
@@ -238,10 +240,25 @@ const PictureOverlay = ({ pictures, startIndex, closeCallback }) => {
   );
   return (
     <div className="overlay-background" onClick={hideOverlay}>
+      <div className="picture-debug" onClick={eatClick}>
+        <DebugBar kind="picture" picture={picture} />
+      </div>
       <div className="overlay-container" onClick={eatClick}>
         <BiggerPicture picture={picture} controls={controls} />
       </div>
       <style jsx>{`
+        .overlay-background:has(.picture-debug:not(:empty)) {
+          display: flex;
+          flex-direction: column;
+        }
+        .overlay-background .picture-debug:not(:empty) + .overlay-container {
+          position: relative;
+          left: auto;
+          top: auto;
+          transform: none;
+          margin: auto;
+          padding: 24px 0;
+        }
         .overlay-background {
           position: fixed;
           left: 0;

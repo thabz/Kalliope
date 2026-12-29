@@ -100,6 +100,21 @@ describe('source digital URL helpers', () => {
     });
   });
 
+  it('uses the owner of the shared scan until a text specifies a different scan', () => {
+    const work = new DOMParser().parseFromString(
+      '<kalliopework><workhead><source facsimile="book" facsimile-poet="other" facsimile-pages-num="60">Book</source></workhead><workbody/></kalliopework>',
+      'text/xml',
+    ).documentElement;
+    const { sources } = buildWorkSourceMetadata(work, {}, 'sample.xml');
+    const resolve = xml => resolveSourceFacsimileForText({
+      sourceNode: parseSource(xml),
+      sourceForText: sources.default,
+    });
+    expect(resolve('<source pages="3"/>').facsimilePoetId).toBe('other');
+    expect(resolve('<source facsimile="local"/>').facsimilePoetId).toBeUndefined();
+    expect(resolve('<source facsimile="second" facsimile-poet="third"/>').facsimilePoetId).toBe('third');
+  });
+
   it('inherits facsimile metadata when the text source does not override it', () => {
     const sourceNode = parseSource('<source pages="7-8"/>');
 
@@ -337,7 +352,7 @@ describe('work source metadata before output and caching', () => {
     const work = new DOMParser().parseFromString(`
       <kalliopework><workhead>
         <title>Digte</title><identifiers><wikidata>Q123</wikidata></identifiers>
-        <source id="edition" facsimile="scan.pdf" facsimile-pages-num="20" facsimile-pages-offset="2">
+        <source id="edition" facsimile-by="Niels Jensen" facsimile="scan.pdf" facsimile-pages-num="20" facsimile-pages-offset="2">
           <title>Samlede Digte</title><year>1900</year>
           <identifiers><kb-alma>123456</kb-alma></identifiers>
         </source>
@@ -348,7 +363,7 @@ describe('work source metadata before output and caching', () => {
       identifiers: { wikidata: 'Q123' },
       sources: { edition: {
         identifiers: { 'kb-alma': '123456' },
-        facsimile: 'scan', facsimilePageCount: 20, facsimilePagesOffset: 2,
+        facsimile: 'scan', facsimileBy: 'Niels Jensen', facsimilePageCount: 20, facsimilePagesOffset: 2,
       } },
     });
     expect(cached.sources.edition.source).toContain('Samlede Digte');
