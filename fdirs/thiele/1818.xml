@@ -12,7 +12,7 @@
   <errata status="applied" pages="200" facsimile-pages="225"/>
   <proofreadings>
     <proofreading model="gpt-6" datetime="2026-12-27T19:14:34Z"/>
-    <proofreading model="gpt-6" datetime="2026-12-29T13:29:11Z"/>
+    <proofreading model="gpt-6" datetime="2026-12-29T13:37:30Z"/>
   </proofreadings>
   <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/130022039459-color.pdf" facsimile="130022039459_color" facsimile-pages-num="399" facsimile-pages-offset="25">J. M. Thiele (samler): <i>Danske Folkesagn. Første Samling</i>, Kjøbenhavn, Brødrene Thiele, 1818.</source>
 </workhead>
@@ -1110,7 +1110,8 @@ Altartavlen i Sorøe Kirke forestiller den hellige Nadvere. Det var først beste
 </body>
 </text>
 
-<text id="thiele20261229130">
+<!-- Trykket har »til til« over linjeskiftet på s. 65 (PDF-s. 90). -->
+<text id="thiele20261229130" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Maleriet i Sorøe Kirke</title>
   <source pages="65" facsimile-pages="90"/>
@@ -2842,7 +2843,7 @@ Og ingen Dannemand mere til Meen!”
 <w>Hr. Ebbes Døttre</w>, Pag. 39. (Mundtligt.) Syvs Viser, udgivne af Nyrup og Rahbek, <i>II.</i> 273. <i>Pontopp. Theat. dan.</i> Pag. 110. Hofm. Fund. <i>VIII.</i> 250. Danske Atl. <i>II.</i> 401. <i>ibid.</i> Pag. 396 siges: ”Imellem Byerne Steenstrup og Lumsaas, sees to Trækors staaende et Bøsseskud fra hverandre og vedligeholdte af Bønderne.” Antiqvar. Ann. <i>II.</i> 281. Om et lignende Sagn i Vrads-Herred i Aarhuus Stift tales i Hofm. Fund. <i>IV. suplem.</i> 761, hvor der siges: ”Them, ved Brand har været en Kirke, som blev øde ved et Drab, at to Junkere besov to Jomfruer, og ei vilde tage dem, hvorover den ene Søster med et Sværd fældede dem begge i Kirken.” see Kiæmpe-Viiser: ”Hr. Ebbis Døttre paa Qvist, de droge til høie Messe vist,” &amp;c. <i>vide</i> Altdänische Heldenlieder, übers. von Carl Wilhelm Grimm. Heidelb. 1811. Pag. 526.
 <pb n="173" facs="197.jpg"/><w>Svend Fælling i Oddsherred</w>, Pag. 40. (Mundtligt.) Om denne Helt findes endnu intet fuldstændigt samlet. Af en Altertavles Beskrivelse i Hofm. Fundat. <i>IV.</i> Pag. 613, sees, hvor vidtløftig hans Historie maa være. ”I Kirken (Vorberg Kirke i Ribe Stift) er en anseelig forgyldt Altertavle med Allabastes Billede, og forestiller den i den danske Krønike bekiendte <i>Sven Feldings</i> Historie, saasom Kæmpen, der ei vilde have andet end Fruer og Jomfruer. Den stærke danske Hest, som kunde bære 15 Skpd. Korn, som Mølleren flyde <i>Sven Felding</i> at ride i Strid med. Risens Hoved, som <i>Sven Felding</i> huggede af. Jomfruerne, som vævede den tykke Sadelgjord. Præsten, som afløser <i>Sven Felding</i> af sine Synder, førend han gaaer i Striden.” <i>ibid.</i> Pag. 758. ”I Seillev Kirke (Framløv Herred) menes forvist, at <i>Sven Felding</i> er begravet; thi <i>Anders Veille</i> i Fortalen til sin Historie melder, at i Seillev Kirke var en gammel latinsk Bog; deri stod, at <i>Sven Felding</i> døde <i>Matthiæ</i> Dag og Hustrue <i>Aase</i> paa <i>Mikkels</i> Dag, og der begravet.” <i>ibid.</i> Pag. 761. ”En Miil fra Byen (Nør-Snede i Vrads Herred) ligger Hampersøen, hvor <i>Sven Felding</i> lod vande sin Hest Blak daglig.” <i>vide</i> Dansk Minerva, 1818, Pag. 260.
 <w>Rørvig Kirke</w>, Pag. 41. (Mundtligt.) I <i>Marmora dan. I.</i> 213, fortælles en Tildragelse, hvorlunde een af de Svende, der havde været med at begrave ham, dræbte sin Kjæreste, fordi han fryg<pb n="174" facs="198.jpg"/>tede, hun skulde røbe, hvor Marsk Stig var begravet. Om denne Kirke fortælles samme Sagn, som om Høibye Kirke, at den er flyttet en halv Miil af Troldene. See Pag. 38.
-<w>Holmerstenen</w>, Pag. 42. Hofm. Fund. <i>VIII.</i> 311. Conf. Grimms Sagen Pag. 206. Gottsch. VolksS. <i>I.</i> 137.
+<w>Holmerstenen</w>, Pag. 42. Hofm. Fund. <i>VIII.</i> 311. Conf. Grimms Sagen Pag. 206. Gottsch. Volkss. <i>I.</i> 137.
 <w>Kirkeklokken paa Seierøe</w>, Pag. 42. Hofm. Fundat. <i>VIII.</i> 227. I danske Atlas <i>II.</i> 402, findes Slutningen af det Brev, Præsten i Gottenborg lod følge med Klokken, da han sendte den tilbage. Det lyder saaledes: ”Enskandes, at sasom han tilforna hafwar ringæt for sig sielf, then her efter mange lange Ahr, fredeligen made lathe ringæ til Guds Tienstans Forrettende. Brevet skal findes <i>in Originali</i> hos Conferentz-Raad <i>Rostgaards</i> Arvinger, saasom Eiere af Øen.”
 <w>Troldenes Udvandring af Landet</w>, Pag. 42. Det er en almindelig Tro, at der ei er flere Trolde i Landet, men at de alle ere fordrevne af Klokkerne, hvormed dagligen ringes. I Arnkiels cimbr. Heiden-Bekehrung Pag. 181 findes: ”<span lang="de">Er hat auch über dem bewilliget, in den Kirchen Glocken zu haben, welches vor dem, bey den Heyden abscheulich war.</span>” I <i>P. Kalms Vestgoth. ock Bah. Resa pag.</i> 146 fortælles: ”<span lang="sv"><i>Botna är et Annex til Quill, litet fraan Kyrkan; derstädas skal vara et högt berg, hvaruti i fordna dagar sades hafva bodt et Troll eller en <pb n="175" facs="199.jpg"/>Jätte, ungefär vid den Tiden daa de först fingo Klaucka vid Botna-Kyrka; daa denne fik höra Klauckljudet, skal han hafva sagt:</i></span>
 </prose>
