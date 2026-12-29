@@ -1,17 +1,3322 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1826" author="thaarupmr" status="incomplete" type="poetry">
+<kalliopework id="1826" author="thaarupmr" status="complete" type="poetry">
 <workhead>
   <title>Phædri Æsopiske Fabler</title>
   <year>1826</year>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125698447905763">
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T18:20:57+01:00"/>
+  </proofreadings>
+  <errata status="none"/>
+  <pictures>
+    <picture type="titlepage" src="1826-p1.jpg" primary="true">
+      <transcription>Phædri / Æsopiske Fabler, / metrisk oversatte, / med / en historisk Indledning / af / M. R. Thaarup. // Kjøbenhavn, 1826. / Forlagt af H. Soldin, Pilestræde No. 117. / Trykt i L. J. Jacobsens Bogtrykkeri.</transcription>
+    </picture>
+  </pictures>
+  <paratext type="dedication" facsimile-pages="8"><transcription>Min / Broder, Lærer, Ven, / Christen Thaarup, / taknemmeligen / helliget.</transcription></paratext>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="1826" facsimile-pages-num="109" facsimile-pages-offset="35" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125698447905763">
     <author id="phaedrus">Phædrus</author>
     <title>Phædri Æsopiske Fabler, metrisk oversatte, med en historisk Indledning</title>
     <translator id="thaarupmr">M. R. Thaarup</translator>
     <place>Kjøbenhavn</place>
     <publisher>H. Soldin</publisher>
+    <printer>L. J. Jacobsens Bogtrykkeri</printer>
     <year>1826</year>
     <identifiers><kb-alma>99125698447905763</kb-alma></identifiers>
   </source>
 </workhead>
-<workbody/>
+<workbody>
+<text id="thaarupmr2026122901">
+<head>
+  <firstline>Phædri Fabler vare længe ubekjendte i den lærde</firstline>
+  <source pages="I-XXVI" facsimile-pages="10-35"/>
+  <keywords>phaedrus,reenberg,suhm,martial</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Phædri Fabler vare længe ubekjendte i den lærde Verden, indtil Franskmanden <w>Peter Pithou</w> i Aaret 1596 udgav dem efter et Haandskrift, som hans Broder <w>Frants Pithou</w> havde fundet; hvor? vides ikke, thi begge Brødrene iagttoge desangaaende den dybeste Tavshed<footnote>Dog fremsætter den lærde <w>Adry</w> i sine <span lang="fr">Remarques sur l’Edition des Fables de Phèdre, donnée par Gabr. Brotier</span>, som findes i <w>Millins</w> <span lang="fr">Magasin encyclopédique, VI Année</span> (d. e. 1800), Tom. II., en meget interessant og sandsynlig Conjectur, som her meddeles Læserne. ”<span lang="fr">Les Calvinistes,</span> hedder det p. anf. St. S. 445, <span lang="fr">avoient pillé, en 1562, la riche bibliothèque de S. Benoît-sur-Loire. Pierre Daniel, avocat d’Orléans et bailli de cette abbaye, avoit garanti du naufrage des manuscrits très-précieux et d’autres livres qui étoient dans cette bibliothèque, et il en racheta d’autres à vil prix. — — — MM. Pithou étoient très-liés avec Daniel, et ils l’étoient avec plusieurs Protestans. Ils étoient <span lang="la"><w>Helluones librorum</w></span>; et, comme on le dit dans le <w>Scaligerana</w>, ils sentoient les livres comme le chat les souris. Ils achetoient tous les manuscrits qu’ils pouvoient trouver, et sans doute ils ne négligèrent pas une si belle occasion d’enrichir leur <w>librairie</w> (c’étoit le terme), que celle que leur offroit <pb n="II" facs="010.jpg"/>la dispersion des livres de la bibliothèque de S. Benoît et de plusieurs autres bibliothèques. Il est à présumer que le vendeur, dont les titres n’étoient pas merveilleusement constatés, exigea des acheteurs un silence qu’ils lui gardèrent fidèlement.</span>” — <w>Brotier</w> vil vide, at at den pithoeiske Codex blev funden i Lothringen af den berømte <w>Sirmond</w>, som, siger han, sendte den til sin Ven <w>Fr. Pithou</w>; men saavel <w>Desbillons</w>, som især <w>Adry</w> have viist det ugrundede i denne Paastand, og hvad der har givet Anledning til den.</footnote>. Dette Haandskrift, bekjendt under Navn af Codex Pithoei, var af temmelig høj Alder. <w>Gudius</w> antog det for at være skrevet mellem det 5te og 10de Aarhundrede, <w>Brotier</w>, den sidste, der har seet det omtrent 1780, meente, at det vel kunde være en 900 Aar gammelt, og desuden <pb n="II" facs="010.jpg"/>have <w>Pet. Pithou</w>, en stor Kjender af haandskrevne Bøger, <w>Rigault</w>, der benyttede det til sin første Udgave af Phædrus 1599, og den lærde <w>Pet. Burmann</w> bevidnet dets Ælde. Den 5te Bogs 10de Fabel var den sidste i Haandskriftet. Den gik heelt ned paa bageste Side, uden at der fandtes noget Tegn til Ende. Ved Slutningen af den Afskrift, som <w>Pithou</w> tog, da Phædrus første Gang skulde trykkes, anmærkede han: <span lang="la">In V. C. abscissum erat folium.</span> Af disse <w>Pithous</w> Ord har man villet formode, at Manuskriptet ikke var heelt, og at endeel af Phædri Fabler vare tabte. Men paa det afskaarne Blad har vel intet andet været skrevet end dette Par Ord: <span lang="la">Phædri Aug. liberti liber quintus explicit;</span> thi ikke heller i den remensiske Codex, hvorom siden skal tales mere, var der efter 5te Bogs 10de Fabel skrevet andet end: <span lang="la">Phædri Aug. liberti liber quintus explicit feliciter</span>, og Benediktineren <w>Vincent</w>, som har samlet Varianter af sidstnævnte Codex, beretter om samme: <span lang="fr">il n’y a point de feuillet perdu qui puisse faire juger, que d’autres fables aient été aussi perdues. Les feuillets ne sont point separés et le tout fait suite. Les cinq fables qu’on ajoute ne sont point dans notre MS.</span> Iøvrigt var Cod. Pith. paa adskillige Steder corrigeret af en nyere Haand. Senere vidste man ikke ret, hvor dette vigtige Manuskript var blevet af; mange, og blandt dem <w>Lessing</w>, troede, at det tilligemed de øvrige Codices af Phædrus var gaaet tabt. Dog endnu ikke saa. Den ulykkelige parisiske Parlamentspræsident <w>le Pelletier de <pb n="III" facs="011.jpg"/>Rozambo</w>, som paa Mødreneside nedstammede fra <w>Pet. Pithou</w>, var ved Arv i Besiddelse deraf, og lod <w>Brotier</w> benytte det til hans Udgave af Phædrus 1783. Det blev seet i denne Præsidents Bibliothek, da der lagdes Beslag paa hans Ejendomme; men da disse siden bleve hans Familie tilbagegivne, var dette herlige Oldtidsminde forsvundet (cfr. <w>Adry</w> p. anf. St. S. 444). Den berømte <w>Millin</w> anstillede, efter <w>Schwabes</w> Anmodning, i Begyndelsen af dette Aarhundrede Undersøgelse desangaaende i Paris, men den pithoeiske Codex var og blev borte. Om den i de nyeste Tider muligen er kommen til Syne igjen, veed jeg ikke.
+    Et andet mærkeligt Haandskrift af Phædri Fabler var det, der omtrent 1608 blev fundet af <w>Jac. Sirmond</w> i et Bibliothek i Reims og derfor sædvanlig kaldes Codex Remensis. Det benyttedes først af <w>Nic. Rigault</w> i hans (2den) Udgave af 1617. <w>Pluche</w> gav i 7de Tome af <span lang="fr">Spectacle de la Nature</span> S. 244 en Prøve af Skriften i denne Codex, nemlig 1ste Bogs 7de Fabel tilligemed Overskriften: <span lang="la">Vulpis ad personam tragicam</span>, og meente, at den var fra 9de eller 10de Sæculum. Det samme troede <w>Desbillons</w>; hvorfor <w>Vincent</w> uden Tvivl fejlede i at henføre den til 7de eller 8de Aarhundrede. <w>Bentley</w>, som ogsaa har sysselsat sig med vor Fabeldigter, var af den ikke usandsynlige Mening, at begge Codices, saavel Pithoei, som den remensiske, vare skjødesløse Afskrifter af een og samme ældre. Bemældte Skriftprøve er af saa meget desto større Vigtighed, som den remensiske Codex i Aaret 1774 blev fortæret af de Luer, der ødelagde Bibliotheket, hvori den opbevaredes.
+    Disse tvende Haandskrifter vare de eneste bekjendte, der indeholdt den hele Samling af phædriske Fabler, saadan som den findes i alle Editioner. Vel gives eller gaves der et tredie, der citeres under adskillige Navne, saasom: Cod. Danielis, Vetus Danielis charta, Cod. Petauianus, Schedæ regiæ, Cod. Vossii; men det indeholdt kun et Fragment, nemlig <pb n="IV" facs="012.jpg"/>de 21 første Fabler i første Bog. Af denne Codex, som menes at være fra det 11te eller 12te Aarhundrede, var <w>Pet. Daniel</w> paa ovenanførte af <w>Adry</w> fortalte Maade kommen i Besiddelse. Efter <w>Daniels</w> Død kjøbte <w>Paul Petau</w> den, og paa Auctionen efter sidstnævnte lod Dronning <w>Christine</w> af Sverrig sig den tilstaae. Af hende fik den berømte <w>Gerh. Joh. Voß</w> den til Laans. Man seer heraf, hvorledes dens forskjellige Navne ere opkomne. Siden blev den med Dronning <w>Christines</w> øvrige Haandskrifter indlemmet i Vatikaner-Bibliotheket. Om den er der nu, er vanskeligt at sige; i alt Fald har den vel gjort en Tour til Paris.
+    Endelig er der endnu en fjerde, meget mærkværdig Codex at omtale, nemlig Codex Perotti. Paa sin lærde Rejse i Italien 1727 saae Franskmanden <w>Jac. Phil. d’Orville</w> dette Haandskrift i Parma og sendte Excerpter<footnote><w>Adry</w>, p. anf. St. S. 452, kalder det en <span lang="fr">copie exacte du manuscrit de Pérot</span>, som <w>d’Orville</w> sendte <w>Burmann</w>, og S. 454 har han følgende: ”<span lang="fr"><w>Philippe</w>, ou plutôt <w>Valart</w>, dans le Phèdre de Paris, 1747 (rettere 1748), cite quelques leçons tirées d’un MS. <w>Par.</w>; il falloit dire <w>Per.</w>, puisque ce sont des variantes du manuscrit de Pérot; et il n’a jamais existé un manuscrit de Phèdre <w>Parisiensis</w>, à moins qu’on n’entende parler de <w>cette copie de d’Orville</w> (car j’ai peine à croire qu’il soit ici question de l’original), <w>qui se trouvoit à cette époque dans la bibliothèque de Louis-le-Grand; de là cette copie</w> (ou original) <w>a passé au P. Brotier, et <pb n="V" facs="013.jpg"/>ensuite à son neveu.</w> Ici la chaine est encor interrompue par une fatalité qui semble attachée à toue les manuscrits de Phèdre.”</span> Heraf sees de d’Orvillske Excerpters Skæbne; kun maa man ikke lade sig forvilde af Udtrykket <span lang="fr">copie exacte</span> og mene, at <w>d’Orville</w> har afskrevet hele den perottiske Codex, som det lader til at den lærde <w>Schwabe</w> har troet, naar han i sin Udgave af Phædrus 1806, Vol. I. p. 589 siger: ”<span lang="la">Apographum Codicis Perotti, cura d’Orvillii, quondam erat ornamentum Bibliothecæ Ludovici magni, Gallorum regis</span>”, og derpaa citerer dette Sted af <w>Adry</w>. <w>Burmann</w> selv taler paa ovenanførte Sted kun om Excerpter.</footnote> deraf til <w>Burmann</w>, som i Fortalen til sin Qvartudgave af Phædrus s. A. gav Efterretninger derom og indrykkede den første Fabel om Aben og Ræven. Haandskriftet var meget medtaget af Ælde, Fugtighed og slet Behandling; dertil var det skrevet med en Slags Blæk, der i Tidens Løb havde tabt den oprindelige Farve, saa at Bogstaverne deels vare blevne blege og grønagtige, deels saa ganske vare bortsvundne, at de paa ingen Maade kunde læses. <w>Fortalen</w>, hvoraf dog næppe Halvparten var læselig, berettede, at <w>Perottus</w> som Yngling havde <pb n="V" facs="013.jpg"/>nedskrevet disse Fabler, blandede med andre poetiske Stykker, og siden i en modnere Alder besluttet at udgive dem. Efter Fortalen læstes: <span lang="la"><w>Nicolai Perotti</w> Pontificis Sypontini Epitome fabellarum ad <w>Pyrrhum Perottum</w> fratris filium. Index incipit feliciter.</span> Denne Index indeholdt de Overskrifter, som i Bogen selv vare anbragte over Fablerne, hvorved <w>Burmann</w> bemærkede, at <w>Perottus</w> havde bortkastet alle Promythier og Epimythier, men af dem gjort Indholdsangivelser og foran selve Fablerne sat Overskrifter i ganske ubunden Stil, hvori man dog kunde see Spor af de phædriske Vers. Han havde ladet Rum tilbage, for at kunne inføre flere Fabler i sin Index, om han senere maaskee skulde skrive nogen. Derpaa fulgte hele Verkets Titel, saaledes lydende: <span lang="la"><w>Nicolai Perotti</w> Epitome fabularum Æsopi, Avieni et Phædri, ad <w>Pyrrhum Perottum</w> fratris filium, adolescentem svavissimum. Incipit feliciter.</span> Derefter kom en Prolog til denne <w>Pyrrhus</w>, hvilken vel var noget lemlæstet, men dog tydelig viste, at <w>Perottus</w> maa have haft en Codex af vor Phædrus, hvoraf han har taget og anvendt en god Deel til sin Brug. Da denne Prolog ikke kan være uden Interesse for nogen, som ynder Phædrus, ville vi her gjøre dens Bekjendtskab.
+</prose>
+<poetry lang="la">
+Non sunt hi mei, qvos putas, versiculi,
+Sed Æsopi sunt, et Avieni et Phædri,
+<pb n="VI" facs="014.jpg"/>Quos collegi, ut essent, Pyrrhe utiles tibi,
+Tuaqve caussa legeret posteritas,
+Quas edidissent viri docti fabulas,
+Honori et meritis dicavi illas tuis,
+Sæpe versiculos interponens meos,
+Quasdam tuis quasi insidias auribus,
+Solet quippe juvare ista varietas.
+Hos si leges, lætabor: sin autem minus,
+Habebunt certe, quo se oblectent posteri.
+Nunc — — — — — — — — —
+Brevi — — — — — — — — —
+Quia quæ v — — — — — — —
+Affectus prope — — — — — —
+Calumniamque fictis — — — — —
+Redeo unde discessi — — — — —
+Hunc obtrectare si volet malig — —
+Imitari dum non possit, obtrectet licet.
+Mihi magna laus est, qvod tu, quod similes —
+Labores libenter legant usque meos
+Dignosque longa judicent memoria.
+Semper fugatæ plus vetustati favet
+Invidia mordax, quam bonis præsentibus.
+</poetry>
+<prose>
+  Enhver i Phædrus bevandret Læser, siger <w>Burmann</w>, seer let, hvad <w>Perottus</w> heri af Prologerne til 3die og 4de Bog har benyttet til sit Øjemed. Efter ovenstaaende Prolog kom Fablen om Aben og Ræven, derpaa tre Disticher i elegiske Vers, og endelig de øvrige Fabler blandede med endeel Epigrammer og andre Smaastykker. Om Fablerne siger <w>Burmann</w>, at de deels ere os bekjendte af Phædrus og Avianus, deels tagne af den phædriske Codex, som <w>Perottus</w> maa have haft, eller ”andenstedsfra.” Af vor Phædrus var der 31 Fabler, nemlig: 2den Bogs 6te, 7de og 8de samt desuden Epilogen; hele 3die Bog med Undtagelse af Prologen, Epilogen og 9de Fabel; 4de Bogs 19de, 20de, 21de, 23de og 24de Fabel, samt 5te Bogs 5 første Fabler.
+    Denne saaledes af <w>Burmann</w> i bemældte Fortale beskrevne Codex skal siden med andre, det farnesiske Huus tilhørende Bøger være kommen til Nea<pb n="VII" facs="015.jpg"/>pel og der have ligget skjult i et Skrin, indtil den neapelitanske Bibliothekar <w>Andres</w> omtrent 1808 fandt den og erkjendte den for den samme, som <w>d’Orville</w> opdagede paa sin italienske Rejse. Saalunde beretter den lærde <w>Janelli</w> denne Sag, og rimeligviis har han Ret, uagtet han paa det heftigste modsiges af <w>Cassitto</w>, der gjør sig selv til Opdager. Haandskriftet indeholder foruden de ovenanførte gamle phædriske Fabler, endnu 31 andre, samt et Brudstykke af en Epilogus, hvilke man nu ogsaa tilskrev Phædrus og udgav som <w>ny opdagede phædriske Fabler</w>. <span lang="la">Editio princeps</span> af <w>Cassitto</w> er trykt i Neapel 1808. <w>Janellis</w> 1ste Udgave er af 1809; den 2den, med kritisk behandlet Text og en udførlig Commentar, der vidner om Forfatterens store Lærdom, af 1811, begge ligeledes trykte i Neapel. Men disse nye Fabler bør næppe tilskrives Phædrus. Den i Paris 1812 udkomne <span lang="fr">Examen des nouvelles fables de Phèdre</span> frakjender ham dem, og holder dem for et senere Produkt paa Grund af, at de ere langt fra den phædriske Korthed og Elegants. Ligeledes den berømte <w>Heyne</w>, der i et Brev til <w>Cassitto</w> siger: <span lang="la">de ipso autem fortunæ munere ita statuo, profectum qvidem illud esse ab aliqvo viro docto ex superioribus ætatibus, Phædri qvidem æmulo, ingenio tamen et sermonis castitate, proprietate et elegantia multum inferiore, fabulæ qvoqve Æsopiæ non satis perspectam habente indolem.</span> Mig forekommer det naturligst at antage, at de saakaldte nye phædriske Fabler ere, om ikke alle <span lang="la">quoad materiam</span>, saa dog <span lang="la">quoad formam</span>, af <w>Perottus</w>. Jeg seer intet, som gjør denne Mening usandsynlig, tværtimod adskilligt, som bekræfter den. Her er ikke Stedet til nærmere at udvikle Grundene for og imod, kun vil jeg tillade mig at bemærke, at det skulde være højst besynderligt, om der i hele Samlingen ikke skulde findes een eneste <w>Fabel</w> af <w>Perottus</w>, der dog udtrykkelig i ovenanførte Prolog siger:
+</prose>
+<poetry lang="la">
+<w>Sæpe</w> versiculos interponens meos,
+</poetry>
+<prose>
+ved hvilke <span lang="la">versiculis</span> han næppe har kunnet mene de faa Epigrammer alene, saa meget mindre, som han <pb n="VIII" facs="016.jpg"/>lidt ovenfor ogsaa kalder de æsopiske, avieniske og phædriske <w>Fabler</w>: <span lang="la">versiculos.</span>
+    Vi ville nu indtil videre lade <w>Perottus</w> være i Fred og imidlertid see os om efter Phædrus, som vi for Ærkebispen af Manfredonias Skyld nær havde glemt.
+    Den første Udgave af vor Fabeldigter vakte stor Sensation. <w>Vavasseur</w> (<span lang="la">de ludicra dictione</span> p. 205.) beretter, at <w>Sirmond</w> engang fortalte ham, at han under sit Ophold i Rom fik et Exemplar af den nylig første Gang udgivne Phædrus, tilsendt af <w>Pithou</w>; de Lærde i Rom forundredes i Førstningen højligen over, at en saa gammel Autor var kommen <w>saa seent</w> for Dagen, og eftersom Romerne ere et Folk
+</prose>
+<poetry lang="la">
+                 — — emunctæ naris,
+Natura nunqvam verba cui potuit dare,
+</poetry>
+<prose>
+fattede de strax Mistanke om et eller andet Bedrag, men siden, da de havde læst og atter læst denne Autor med stor Opmærksomhed, gjenkjendte de hos ham den augustiske Tidsalders Smag og Stil.
+    Ikke mange Autores ere blevne udgivne saa tit som Phædrus; Antallet af Udgaverne overstiger langt 300, og det i et Tidsrum af kun 230 Aar. Man kan med <w>Schwabe</w> bekvemt inddele dem i tre ætates nemlig Pithoeana, Rigaltina, Gudiana, eller rettere Gudio-Burmanniana. En fjerde Tidsalder bliver at regne fra <w>Schwabe</w> selv, som med sin Udgave 1806 gjorde Epoche i den phædriske Literaturs Historie.
+    Den første eller <w>pithoeiske</w> Tidsalder gaaer fra 1596 til 1617. I førstnævnte Aar udgav nemlig <w>P. Pithou</w> vor hidtil ubekjendte Phædrus. Denne <span lang="la">editio princeps</span> er en stor Sjeldenhed; dens fuldstændige Titel lyder saaledes: <span lang="la">Phædri Aug. Liberti Fabularum Æsopiarum libri V. nunc primum in lucem editi. Augustobonæ Tricassium excudebat Io. Odotius, typographus regius. Anno 1596, cum privilegio.</span> Den er i lille Duodesformat og har 67 Sider foruden Varianterne og en Extract af Pri<pb n="IX" facs="017.jpg"/>vilegiet. Foran læses nogle ret smukke Vers af Q. Sept. Florens Christianus til <w>P. Pithou</w>, <span lang="la">antiqvitatis vindici</span>, hvilke uden Grund ere udeladte i næsten alle følgende Udgaver. Derpaa kommer et Brev af <w>P. Pithou</w> til hans Broder <w>Frants</w>, og to Udtog, det ene af Avian, det andet af Priscian (cfr. <w>Adry</w>, p. anf. St. S. 446-447). <w>Pithou</w> har i øvrigt ingen anden Fortjeneste af Phædrus, end den at være første Udgiver. Han gav ikke sit Haandskrifts Text med Troskab; mange Steder afveg han uden Grund derfra, og meget, som aabenbar var corrupt, prøvede han ikke engang paa at emendere. Dette forsøgte derimod Cunradus Rittershusius i sin Udgave, som er den næste (Lugd. Bat. 1598. 8.) og meget sjelden. Den indeholdt foruden Phædri Fabler og <span lang="la">Casp. Schoppii in easdem fabulas spicilegium</span>, endnu adskilligt andet, os her uvedkommende. I denne Tidsalder gjorde ogsaa <w>Nic. Rigault</w> og <w>Is. Nic. Nevelet</w>, <w>Pithous</w> Søstersøn, sig fortjente af den phædriske Text; de benyttede begge saavel den pithoeiske Codex, som Cod. Danielis, og vare Skriften mere troe end <w>Pithou</w>. <w>Meursius</w> derimod gav en splinterny men saare uheldig Recension.
+    Den 2den eller <w>rigaltinske</w> Tidsalder begynder med Aaret 1617 og gaaer til 1698. Det er den remensiske Codex, som her gjør Epoche. Denne Codex var nu bleven funden og benyttedes første Gang af <w>Rigault</w> i hans 2den Udgave (Paris 1617. 4.). Af denne Tidsalders øvrige Editioner ere <w>Tanaqvil Fabers</w> (Salmurii, 1657. 4.), <w>Joh. Henr. Ursins</w> (Ratisbon. 1657. 8.), <w>Joh. Ludv. Prasch’es</w> (Gissæ, 1660. 8.), <w>Alex. Arn. Pagenstechers</w> (Duisb. ad Rhen. 1662. 8.), <w>Joh. Scheffers</w> med <w>Fr. Guyets</w> hidtil ikke udgivne Noter (Upsal. 1663. 8.), <w>Joh. Freinsheims</w> (Argentor. 1664. 8.), <w>Joh. Laurentii</w> (Amstel. 1667. 8.), <w>Christoph. Wases</w> (Londin. 1668. 8.), <w>P. Arens</w> (Hamb. 1671. 8.), <w>P. Danets</w> (Paris. 1675. 4.), <w>J. F. Koebers</w> (Jen. 1685. 12.) og <w>Dan. Hartnacks</w> (Rudolphistad. 1696. 8.), som for største Delen ofte bleve gjentagne i nye Oplag, <pb n="X" facs="018.jpg"/>de mærkeligste og brugbareste. Især ere <w>Scheffers</w> Noter og <w>Guyets</w> kritiske Castigationer noget af det fortrinligste, der i denne Periode blev præsteret.
+    Den tredie Tidsalder, fra 1698 til 1806, har <w>Schwabe</w> med Ret kaldet Gudio-Burmanniana; thi hvor store Fortjenester <w>Gudius</w> end har af Phædrus, saa ere dog <w>Burmanns</w> ikke mindre. <w>Gudius</w> recenserede vor Digters Text ikke alene efter de tre i hans Tid bekjendte phædriske Codices, men brugte ogsaa et gammelt Haandskrift, sandsynligviis fra det 12te Sæc., der er bekjendt under Navn af Cod. Divionensis, og som foruden Plinii Hist. Nat. tillige indeholdt <w>Romuli</w> i latinsk Prosa skrevne Fabler, blandt hvilke der var mange af Phædri, som denne Romulus havde omsat i ubunden Stil, dog ikke anderledes, end at man let kunde opdage Stykker og Stumper, ja undertiden endog hele Vers af Phædrus, kort sagt <span lang="la">disjecti membra poëtæ.</span> Disse Romuli Fabler var det, som Gudius heldigen benyttede til den Recension af Phædri Text, han vilde have udgivet, om Døden ikke havde bortrevet ham fra Arbejdet († 1689). Sine Annotationer havde han henkastet paa smaa løse Stykker Papir, som efter hans Død fandtes deels forrevne og itu, deels saa fordærvede af Fugtighed, at de næppe viste Spor af Bogstaver; mange Tanker havde han optegnet i Randen af sine forskjellige Udgaver af Phædrus, og ofte vare hans Bemærkninger de samme med andre Ord, ofte endog forskjellige og hverandre modsigende, saa at man let kan begribe, hvor megen Umage det maa have kostet <w>Burmann</w> at bringe Orden i dette lærde Chaos. Dog, det lønnede Umagen; thi disse smaa Papirsstumper og disse forvirrende Randglosser indeholdt den fortræffelige Commentar, hvormed <w>Burmann</w> prydede sin første Udgave af Phædrus (Amstel. 1698. 8. maj.) Ogsaa <w>Nic. Heinsii</w> Noter bleve her første Gang bekjendtgjorte. Desforuden ledsagedes denne Udgave af <w>Rittershusens</w>, <w>Rigaults</w>, <w>Scheffers</w> og <w>Prasch’es</w> Commentarier, samt Excerpter af andres. Sin 2den Udgave (Hagæ Comitum, 1718. 8. maj.) forøgede <w>Burmann</w> med <pb n="XI" facs="019.jpg"/>en Catalogus Editt. Phædri og <w>Nevelets</w> Noter, samt med et Anhang, indeholdende 34 Fabler, for største Delen af ovennævnte Romulus, men her bragte i Vers. I de 5 første, saaledes som de fandtes i den dijonske Codex, havde nemlig <w>Gudius</w> troet at finde Spor af Phædrus, fordi de med liden Forandring let lode sig bringe i Jamber, hvilket han da havde gjort; og de øvrige 29 ere af <w>Burmann</w> selv udsatte paa Senarier. Foruden disse større haves ogsaa mindre Udgaver af <w>Burmann</w>, uden Noter (den første: Hagæ-Comitum, 1719. 12.).
+    Imidlertid havde ogsaa andre Mænd syslet med Phædrus og Frugterne af deres Flid tør vi ikke lade upaaskjønnede. <w>Dav. van Hoogstratens</w> (Amstel. 1699. 12.), <w>Thom. Johnsens</w> (Londin. 1701. 8.), begge <w>Gronoviernes</w> (Amstel. 1703. 12.), <w>Sam. Hoadly’s</w> (Londin. 1703. 8), <w>Joh. Christoph. Wolffs</w> (Flensburg. 1709. 8.), <w>Joh. Ge. Walchs</w> (ad mod. Minell. Lips. 1713. 12.) og <w>Gottfr. Richters</w> (Jen. 1718. 12.) Udgaver fortjene endnu stedse Opmærksomhed. Som den i typographisk Henseende skjønneste af alle Phædri Udgaver maa jeg anføre endnu een af <w>Hoogstraten</w> (<span lang="la">in us. Ser. Principis Nassavii</span>, Amstel. 1701. 4. maj.), der maaskee er een af de pragtfuldeste Bøger i Verden. Den er trykt paa udmærket fiint Papir, med nydelige Typer, og prydet med overmaade dejlige Kobbere. <w>Hoogstraten</w> har desuden den Fortjeneste, at han anvendte megen Umage paa vor Digters Senarier, som før ham vare forsømte; han satte dette Metrum i dets rette Lys og viste det urimelige i <w>Scioppii</w>, <w>Danets</w> og andres Paastand, at Phædrus skulde have været uvidende om Trimetrets Love.
+    Vi forlode <w>Burmann</w> ved Aaret 1719. Denne Lærde tænkte den Gang maaskee ikke paa, at han snart igjen skulde fremtræde paa den phædriske Literaturs Skueplads, og det oven i Kjøbet for at forsvare sin haardt betrængte Text. Englænderen <w>Rich. Bentley</w>, dette subtile kritiske Genie, som allevegne vilde see, og tit ogsaa virkelig saae Mangler og <pb n="XII" facs="020.jpg"/>Fejl, hvor andre ikke kunde øjne dem, recenserede, eller rettere gjennemheglede nu ogsaa Phædri vulgare Text paa sin sædvanlige Maneer, saaledes at han næppe skaanede mere end tre eller fire Fabler for sine Interpolationer, hvortil han, bydende nok, angav Grunden i Noterne. Det er bekjendt, hvormegen Modstand <w>Bentley</w> paadrog sig ved sin alt for fri, hvorvel højst ingeniøse og interessante Behandling af de gamle Classikere. Heller ikke her undlod man at løfte Røsten imod ham. Næppe var hans Udgave af Phædrus (i Forening med Terents, Cantabrig. 1726. 4. maj.) bleven bekjendt, før <w>Fr. Hare</w>, ligeledes en Englænder, i et kritisk Brev (Londin. 1726. 4.) underkastede den en stræng Examen. Men <w>Hare</w> gik paa den anden Side ogsaa for vidt. Næsten ikke een eneste af <w>Bentleys</w> nye Læsemaader lod han uantastet; han forkastede dem, spottede dem paa det bittreste, foreslog andre ligesaa dristige i deres Sted, eller om een hist og her syntes ham antagelig, paastod han, at han selv for længe siden havde tænkt paa den samme og skrevet den i Randen af sit Haandexemplar. Ved alt dette kunde <w>Burmann</w> umulig være en rolig Tilskuer; at see, hvorledes baade <w>Hare</w> og <w>Bentley</w>, uden at bryde sig det mindste hverken om Haandskrifter eller trykte Udgaver, efter eget Tykke vendte op og ned paa den Text, der havde kostet ham saamegen Umage at constituere, bestyrke og forsvare, maatte højligen fortryde ham. Han opbød derfor al sin Lærdom, alt sit Kjendskab til den classiske Literatur, for af den at oplyse, stadfæste og bekræfte de gamle Læsemaader. Dette er Hovedtendentsen af den nye Commentar til Phædrus, som han nu tilligemed Texten udgav (Leidæ, 1727. 4.) Dog afviger han undertiden fra den ældre Text, foreslaaer hist og her uden Nødvendighed nye Læsemaader, og ikke sjælden roser han saavel <w>Bentleys</w> og <w>Hares</w>, som andres Emendationer. Ej uden Grund har man beskyldt <w>Burmann</w> for en alt for stor og unyttig Vidtløftighed i denne Commentar; men, siger <w>Schwabe</w>, om man rettelig betænker Alt, vil man ikke tvivle paa, at den jo dog fortjener en sjælden og udmærket Ros, at denne burmannske Udgave <pb n="XIII" facs="021.jpg"/>er den fortrinligste af alle, og at enhver Ynder af den kritiske Kunst af dens Læsning kan høste største Nytte. Fortalen handler, med Sideblik til <w>Bentley</w>, om Kritiken og den Beskedenhed, som ved sammes Udøvelse bør iagttages. Ved dens Slutning gives Efterretninger om den nylig fundne perottiske Codex, samt Varianter deraf, hvilke ofte stadfæste Emendationer af <w>Heinsius</w>, <w>Gudius</w> og andre. Til Bogen er føjet et Aftryk af <w>Hares</w> ovenomtalte <span lang="la">Epistola critica</span>, som er udeladt i et senere Oplag af denne Udgave (Mitaviæ, 1773. 8. maj.)
+    En Mængde af de fra 1727 til 1806 udkomne Editioner af Phædrus have <w>Burmanns</w> Text til Basis, kun have enkelte Udgivere emenderet efter det perottiske Haandskrifts Varianter. De vigtigste af dette Tidsløbs Udgaver ere følgende: <w>Joh. Dav. Leonhards</w> (Jen. 1727. 12.), <w>Joh. Nic. Funcks</w> (Rintel. 1738. 8.), <w>Joh. Mich. Heusingers</w> (Isenac. 1740. 8. det nyeste Opl. 1800.), <w>Steph. And. Philippes</w> (Lutet. Paris. 1748. 12. c. figg. cfr. ovenfor S. IV. Not.), <w>Alex. Cuninghams</w> (Edinburgi, 1751. 8.), <w>J. P. Millers</w> (Berolin. 1753. 8.), <w>Joh. Gottl. Sam. Schwabes</w> (<span lang="la">ex recens. P. Burmanni.</span> Halæ, 1779-81. 3 voll. 8.), <w>Gabr. Brotiers</w> (Paris. 1783. 12. c. figg. cfr. <w>Adry</w>), det <w>bipontinske</w> Selskabs (Bip. 1784. 8. maj. it. 1796.), <w>Fr. Jos. Desbillons’s</w> (Manhem. 1786. 8.), <w>K. H. Tzschuckes</w> (Misen. 1790. 12.), <w>Wilh. Langes</w> (med fortrinlige tydske Anmærkninger, <w>Halle</w>, 1799. 8.), <w>Joh. Joach. Bellermanns</w> (Erford. 1802. 8.), <w>Fred. Henr. Bothes</w> (c. Not. integr. Rich. Bentleji, etc. Lips. 1803. 8.) og <w>Fr. Nic. Titzes</w> (Lincii, 1804. 8.). Det maa anmærkes, at Rummet ikke har tilladt allevegne at anføre Udgavernes fornyede Oplag, og at det i Almindelighed kun er første Oplag, man her finder betegnet.
+    Den <w>fjerde</w> Tidsalder mener jeg at torde regne fra 1806. I dette Aar udgav nemlig <w>Schwabe</w>, som man med Hensyn til Phædrus maaskee ikke upassende kunde kalde vor Tids <w>Burmann</w>, en Recen<pb n="XIV" facs="022.jpg"/>sion, der er over min Ros og hvis Fortrinlighed blandt andet derved er beviist, at Texten i næsten alle senere Udgaver af Phædrus er et simpelt Aftryk af den schwabiske, og virkelig har <w>Schwabe</w> ved denne Udgave (Brunsvigæ, 1806. 2 voll. 8. maj. c. figg.) gjort det hartad umuligt at præstere noget bedre. ”Min største Omhu, siger han i Fortalen S. IV., har jeg anvendt paa at give Texten saa renset og reen som muligt. Thi skjønt den burmannske Recension, hidtil reciperet af mange, syntes at frarive de øvrige Hæderens Palme; var jeg dog overbeviist om, at <w>Burmann</w> ikke sjelden uden Nødvendighed havde forladt de almindelige Læsemaader og i deres Sted sat andre, hist og her endog mere elegante. Men da jeg mener, at man aldrig uden trykkende Nødvendighed bør afvige fra Haandskrifternes almindelig optagne Læsemaader, og at en Kritiker skal rette sin Autors Text, ikke sin Autor selv, saa har jeg allevegne, hvor <w>Burmann</w> syntes uden Grund at have afveget fra den almindelige Læsemaade, igjen optaget denne, hvori nyere Udgivere have foregaaet mig med deres Exempel.” Det perottiske Haandskrifts Varianter, som <w>Schwabe</w> allerede i sin forrige Udgave heldigen havde benyttet, har han heller ikke i denne ladet være ubrugte. Et andet Sted i Fortalen (S. XIII.) hedder det: ”Det var min Hensigt at levere en nogenlunde fuldstændig Udgave af denne elegante Digter, i hvilken intet skulde savnes, som nu i 300 Aar og derover af lærde Mænd er skrevet og tænkt over Phædrus og hans Fabler, forsaavidt det nemlig var af nogen Vigtighed og i en eller anden Henseende syntes nyttigt.” Man finder ogsaa her et herligt og vel ordnet Forraad af alt det gode og solide, som lige fra <w>Pithous</w> Tid er præsteret for vor Fabeldigter. Saavidt om <w>Schwabe</w>, hvem det ikke vil angre nogen at stifte nærmere Bekjendtskab med.
+    Af de senere Udgaver ere ikke mange meget mærkværdige; dog maa jeg anføre: <span lang="la">Phædri Fab. novæ et veteres cum sel. Schwabe.</span> Paris. 1813. 8. En ret net lille Haandudgave af <w>Lünemann</w> (Gotting. 1823. 8.) fortjener og at nævnes. Den nye<pb n="XV" facs="023.jpg"/>ste er følgende: <span lang="la">Phædri, Aug. Lib. Fab. Æsop. libr. V. cum Appendice duplici. Accedunt et Aviani et Faerni Fabulæ. Accurate ed. ictibusqve metr. instr. <w>C. H. Weise</w>. Ed. stereotyp.</span> Lips. 1826. 16.). Det ene Appendix indeholder de 34 Fabler, som <w>Burmann</w> vedføjede sin Udgave af 1718, og det andet de saakaldte nye phædriske Fabler.
+    I vort Fædreland have følgende leveret Udgaver af Phædrus: <w>Fr. Chr. Schønau</w> (Havn. 1750. 12.), <w>Philomusus</w> d. e. <w>Nic. Jonge</w> (ibid. 1756. 8.), <w>Jac. Baden</w> (ibid. 1777. 8. it. 1784; jeg erindrer og at have seet een med: Lipsiæ. 1793.) og <w>Jac. Chr. Lindberg</w> (Havn. 1823. 8. min.).
+    Ligesom de mangfoldige Udgaver, saaledes vidne og de talrige <w>Oversættelser</w> af Phædrus, om hvor yndet denne Digter har været blandt alle civiliserede Nationer, til enhver Tid. Af <w>tyske</w> Oversættelser gives en heel Deel; den ældste er af <w>Dan. Hartnack</w> (Frankf. og Leipz. 1696, 8.), og de bedste nyere af <w>J. G. Gerike</w> (Bresl. 1788.), <w>J. F. Schlotterbeck</w> (<span lang="de">nach Phädrus u. in eigner Manier.</span> Stuttg. 1790.), <w>X. Weinzierl</w> (München, 1797.), <w>Joh. Jos. Pracht</w> (Nürnberg, 1798.) <w>Joh. Paul Sattler</w> (ibid. eod.), <w>E. F. C. Oertel</w> (Ansbach, 1802.) og <w>C. A. Vogelsang</w> (2te Aufl. Leipz. 1824.). — Paa <w>hollandsk</w> gives der blandt andre Oversættelser ogsaa en af <w>Dav. van Hoogstraten</w> (Amst. 1704. 4. m. Kobb.). — Gode <w>italienske</w> Versioner ere <w>Trombetti’s</w> (<span lang="it">in versi volgari.</span> Venezia, 1735. 8. o. oft.) <w>Malaspina’s</w> (<span lang="it">in Verso Tosc.</span> Napoli, 1765. 4. maj) og <w>Zappalà’s</w> (<span lang="it">in volgar Prosa Tosc.</span> Catania, 1766. 8 o. oft. i 12.); de have alle tre den latinske Text ved Siden. — Den første <w>franske</w> Oversættelse gav <w>Aldinus</w> (St. Aubin, d. e. <w>Is. le Maitre de Sacy</w>) under Titel: <span lang="fr">Les Fables de Phèdre traduites en François avec le Latin à coté</span> (Paris 1646. 12. og siden meget ofte, især i <w>Scheffers</w> og <w>Tan. Fabers</w> Editioner af Phædrus). Blandt de øvrige franske Oversættere, som næsten alle ligeledes ledsagede deres Versioner med Latinen, ville vi mærke: <w>Rob. <pb n="XVI" facs="024.jpg"/>Prevost</w> (Paris, 1702. 12.), <w>L. Tranquille Denise</w> (ibid. 1708. 8.), <w>Lallemant de Maupas</w> (Rouen, 1758. 12.) og <w>J. B. Gail</w> (Par. 1796. 8.) — <w>Engelske</w> Oversættelser har man af <w>Thom. Dyche</w> (Lond. 1715. 12. o. oft.), <w>Joh. Stirling</w> (Edinb. 1728. 8. o. oft.) og flere. Den bedste er: <span lang="en">A poetical Translation of the Fables of Phædrus, and an accurate Edition of the Original on the opposite page. By</span> <w>Christopher Smart</w> Lond. 1765. 12. — Paa <w>spansk</w> haves den ældste bekjendte Oversættelse af Phædrus: <span lang="es">Fabulas Latinas de Phedro, con notas y traduccion en Castellano; por el Doctor <w>Juan de Serres</w>, etc. Con privilegio (dat. 1632) en Madrid, etc.</span> (255 S. 12. uden Angivelse af Trykkestedet.). Blandt et Par andre spanske Oversættelser udmærker sig: <span lang="es">Fabulas de Fedro, Liberto de Augusto, traduzidas al Castillano en Verso y Prosa par D. <w>Rodrigo de Oviedo</w>.</span> Madr. 1801. — Ogsaa paa <w>portugisisk</w> er Phædrus oversat: <span lang="pt">Fabulas de Phedro, traduzidas em Verso Portuguez, por <w>Manuel de Moraes Soares</w>.</span> Lisb. 1785. 8. — Paa <w>polsk</w> findes ikke faa af <w>Phædri</w> Fabler oversatte i: <span lang="pl">Ezop w wesolym humorze</span> (<span lang="fr">Esope en belle humeur</span>). Warschau, 1770. 2 Dele. Ligeledes i: <span lang="de">Aesopi des Phrygiers auserlesene Fabeln, mit beygefügten Moralen und Versen; desgleichen die besten Fabeln des Phädrus und Philelphus, Deutsch, Polnisch und Französ.</span> Warschau, 1780. 8. — Af <w>svenske</w> Oversættelser anfører <w>Schwabe</w>, som her er fulgt, ingen; heller ikke i <w>Lüdekes</w> <span lang="de">Allg. Schwed. Gelehrsamkeits-Archiv</span>, som indbefatter Aarene 1772-1792 findes nogen saadan omtalt.
+    Paa <w>dansk</w> er Phædrus oversat af <w>T. Reenberg</w> (paa Vers og frit bearbejdet; først trykt i ”Samling af smukke danske Vers og Miscellanea,” Khvn. 1742, 1ste til 6te B., siden i hans poetiske Skrifter, 1769. 2den Deel); endvidere af <w>Pet. Fred. Suhm</w> (tilligemed Pythagoræ gyldne Vers etc. 1750.), <w>Joh. Grundtvig</w> (1785.), <w>Joh. Henr. Lehnert</w> (s. A.) samt af en Unævnt (1797.).
+<pb n="XVII" facs="025.jpg"/>    Af de saakaldte nye phædriske Fabler haves, foruden de allerede omtalte, endnu adskillige andre Udgaver, af hvilke jeg blot anfører: <span lang="la">Jul. Phædri Fabulæ nuper publicatæ in Italia. Ed. animadv. instr.</span> <w>F. H. Bothe</w>. Heidelb. 1822. 12. Hvad den lærde Udgiver mener om disse Fabler, skal jeg lade være usagt, da jeg ikke har seet hans Edition og altsaa heller ikke veed, hvorfra Navnet <w>Julius Phædrus</w> skriver sig. Dog vel aldrig fra <w>Cassitto</w>, der skal vide Beskeed om, at vor Phædrus slet ikke har heddet saaledes, men derimod <w>Julius Polybius</w> (!) og været Kejser <w>Claudii</w> Frigivne, ja oven i Kjøbet den samme, som den Polybius, til hvem <w>Seneca</w> skrev sin Bog <span lang="la">De consolatione</span> (cfr. <w>C. A. v. Grubers</w> <span lang="de">Neu entdeckte Fabeln des Phädrus.</span> Wien 1815. Pag. 74-75.). For Resten ere disse Fabler oversatte i italienske Vers af <w>Petroni</w>, i fransk Prosa af <w>Biagoli</w> (begge tilligemed Latinen trykte af <w>Didot</w>, Paris, 1812. 12.) og i tysk Prosa af nysnævnte <w>Gruber</w> (ligeledes med Latinen, samt med tyske Anmærkn.).
+    Om <w>Phædri Levnet</w> og <w>Tidsalder</w><footnote>De Forfattere, der have skrevet over Phædri Levnet, blandt hvilke <w>Scheffer</w>, <w>Tan. Faber</w> og <w>Crusius</w> ere de fortrinligste, opregnes af <w>Schwabe</w> (Edit. 1806. Vol. I. p. 186-187.) Til den kan føjes <w>Schwabe</w> selv (foran i anf. Udg.) og <w>Janelli</w> (<span lang="la">De Phædri vita Dissert.</span> i hans 2den Udg. af det perottiske Haandskrifts Fabler, S. 1-62.)</footnote> vide vi slet intet uden det lidet, han selv hist og her i sit Verk, især Prologen til tredie Bog, lejlighedsviis har meddeelt os. Da nu disse adspredte og ofte omtvistelige Ytringer af andre ere drøftede saa udførlig og saa tit, at det vilde være overflødigt her at anstille nogen ny Undersøgelse desangaaende; vil jeg kun i al Korthed fremsætte Resultaterne af lærdere Arbejder, end mit kunde blive.
+    <w>Phædrus</w>, af Herkomst en <w>Thracer</w><footnote>Pierien laa ustridig i Macedonien. Vil man derfor kalde ham en Macedonier, saa er dette vel i og for <pb n="XVIII" facs="026.jpg"/>sig ikke urigtigt; men da han selv (Prol. Lib. III. 54-57) udtrykkelig regner sig til den thraciske Nation, er det upaatvivlelig rimeligst at kalde ham en Thracer. <w>Janelli</w> (l. c. p. 8. sqq.) viser udførlig saavel det ugrundede i den nyere Fortolkning af dette Sted hos Phædrus, som hvorledes den ældre meget godt lader sig forene med hans Fødsel i Pierien.</footnote>, fød<pb n="XVIII" facs="026.jpg"/>tes i Landskabet Pierien ved den thermaiske Bugt. I sin tidlige Ungdom blev han som Træl ført til Rom, og fik der i Kejser <w>August</w> en mild Herre, som, da han bemærkede hans redelige Tænkemaade og lyse Hoved, fik ham kjær og lod ham omhyggelig undervise i det latinske Sprog og studere dets Digtere, samt siden skjenkede ham Friheden. Han nærede derfor ogsaa et taknemmeligt Sind mod sin høje Velgjører, hvis Minde stedse var ham helligt. Under <w>Tiberii</w> Regjering, da <w>Sejan</w> rasede i Rom, blev ogsaa Phædrus heftigen forfulgt af denne Voldsmand, hvis Had han ved at udgive de to første Bøger af sine Fabler havde paadraget sig. Det er ikke utroligt, at han i 1ste Bogs 6te Fabel ved Solen, som vilde gifte sig, har tænkt paa <w>Sejan</w>, og i samme Bogs 2den Fabel ved Bjælken, Frøernes uvirksomme, lade og foragtede Konge, sigter til <w>Tiberius</w>, som den Tid sølede sig i Vellyster paa Øen Capri, men ved Vandsnogen atter til <w>Sejan</w>, et endnu grummere Uhyre end hin. Endog efter <w>Sejans</w> Død (A. 31 e. Chr.) vedvarede Phædri Trængsel; ogsaa andre Mægtige følte sig fornærmede ved hans Fabler og søgte at hævne sig. Klog af Skade udgav han ikke sine øvrige Bøger, men vilde først efter sin Død have dem offentliggjorte, og meddeelte dem kun til faa Venner og Velyndere. Saaledes er den 3die Bog dediceret til <w>Eutychus</w>, formodentlig den samme, som <w>Josephus</w> (Ant. Jud. Libr. 19. C. 4.) omtaler som en rig og mægtig Mand ved <w>Caligulas</w> Hof; den fjerde Bog til <w>Particulo</w> og den femte til <w>Philetus</w>. Begge sidstnævnte vare maaskee Kejser <w>Claudii</w> Frigivne, og de to til dem skrevne Bøger have desuden Præg af <pb n="XIX" facs="027.jpg"/>en senere Tid, end de tre første. At Phædrus har opnaaet en høj Alderdom, er af adskillige Ytringer (see f. Ex. 3die Bogs 1ste, og 5te Bogs 10de Fabel) meget sandsynligt. Om han paa sine gamle Dage havde Ro, vides ikke; dog er det rimeligt, at hans Venner toge sig af ham. Naar han døde, er ligeledes uvist; men det er antageligt, at hans Liv endtes under <w>Claudii</w> Regjering.
+    Kun tvende af Alderdommens Autores nævne Fabeldigteren Phædrus, nemlig <w>Martial</w> og <w>Avian</w>. Stedet hos den første (Lib. III. Epig. 20.) lyder saaledes:
+</prose>
+<poetry lang="la">
+Dic, Musa, quid agat Canius meus Rufus?
+Utrumne chartis tradit ille victuris
+Legenda temporum acta Claudianorum?
+An quæ Neroni falsus adstruit scriptor?
+<w>An æmulatur improbi jocos Phædri?</w>
+Lascivus elegis, an severus herois?
+An in cothurnis horridus Sophocleis?
+An otiosus in schola poëtarum
+Lepore tinctos Attico sales narrat?
+</poetry>
+<prose>
+Og <w>Avian</w> i det Brev til Theodosius, som findes foran hans Fabler, siger: <span lang="la">Phædrus etiam partem aliquam (fabularum) quinque in libellos resoluit.</span>
+    Her bør ogsaa et gammelt Marmor anføres, som <w>Gruterus</w> (Corp. Inscriptt. p. 898 n. 16) omtaler saaledes: ”I Staden Weißenburg i Siebenbürgen sees en Steen med denne Indskrift over to Afdødes Billeder:
+</prose>
+<poetry lang="la">
+Nisi utile est, quod facimus, stulta est gloria.”
+</poetry>
+<prose>
+Dette er et Vers af Phædrus, nemlig det 12te i 3die Bogs 17de Fabel, ved hvilket Sted <w>Gudius</w>, henvisende til <w>Joh. Trosters</w> Daciæ Nov. Antiqu. Lib. IV. Cap. 31, anmærker, at denne Steen og Indskrift endnu i hans Tid var til, og at ogsaa <w>Opitz</w> har seet den.
+    Indtil i Aaret 1618 var Phædri Fablers Authenti uanfægtet, ingen havde offentlig ytret mindste Tvivl om deres Ægthed, og det var almindelig antaget, at de vare skrevne i det første Aarhundrede e. Chr. Men nu fremkom <w>Pet. Scriver</w> <pb n="XX" facs="028.jpg"/>i sin Udgave af Martial (Lugd. Bat. 1618. 12), i Anmærkningen til det nys anførte Sted af denne Epigramdigter, med en Indvending, som han meente med eet skulde kuldkaste vor Fabeldigters Anseelse. <w>Perottus</w>, den ovenomtalte Ærkebisp af Manfredonia, annoterer nemlig i sit Cornu copiæ d. e. Commentar til Martial, ved Lib. I. Epig. 76 (77), i Anledning af de Ord: <span lang="la">Palladis arbor</span>, følgende; <span lang="la">Olea Palladi sacra. Allusit ad fabulam, quam nos ex Avieno in fabellas nostras adolescentes jambico carmine transtulimus</span>, og derpaa anfører han med faa Forandringer hele den Fabel om Træerne under Gudernes Beskyttelse, som vi læse hos Phædrus (Lib. III. Fab. 17.) og som slet ikke findes hos Avian. Heraf meente <w>Scriver</w> at have Grund til at frakjende Oldtiden de Fabler, der gaae under Phædri Navn, og tilskrive <w>Perottus</w> dem. Denne Paastand, hvis Urimelighed, uagtet den perottiske Codex da endnu ikke kjendtes, var indlysende, blev gjendreven af <w>Casp. Barth</w> (Advers. L. 35. C. 21), som derimod med Sandsynlighed for den Tid beskyldte <w>Perottus</w> for Plagiat. Vi som kjende <w>Perotti</w> <span lang="la">Epitome fabellarum</span> og vide, at han selv tilstaaer:
+</prose>
+<poetry lang="la">
+Non sunt hi mei, quos putas, versiculi,
+Sed Aesopi sunt, et Avieni et Phædri.
+</poetry>
+<prose>
+indsee let, at han ganske bør frikjendes for denne Beskyldning, og forklare os det anførte Sted af hans Cornu copiæ ret vel ved at antage en <span lang="la">lapsus memoriæ</span>, da <w>Perottus</w> i en højere Alder gjerne kunde have glemt, hvilke af de Fabler, han i sin Ungdom havde optaget i sin Samling, vare af Phædrus, og hvilke af Avian.
+    <w>Scrivers</w> Mening om <w>Perottus</w> som Forfatter af Phædri Fabler opkaagtes i det 18de Aarhundrede af <w>Joh. Fred. Christ</w> (<span lang="la">De Phædro ejusque fabulis.</span> Prolus. Lips. 1746. 4.) og af <w>P. Steph. Marchesello</w> (i en Opsats, som findes i <span lang="it">Nuova Raccolta d’Opusculi scientifici e filologici.</span> T. XXIII. Ven. 1772. 12.). I vore Dage har <w>Fredr. Hülsemann</w> (<span lang="la">De Codice Fabularum Aviani Lunensi.</span> Gotting. 1807. 8.) bekjendt sig til sam<pb n="XXI" facs="029.jpg"/>me Tro. <w>Christs</w> mere speciose end grundede Indvendinger mod Phædrus bleve heldigen besvarede af <w>Joh. Nic. Funck</w> (<span lang="la">Apologia pro Phædro ejusque fabulis.</span> Lips. et Rintel. 1747. 8.). Ogsaa <w>Schwabe</w> (<span lang="la">De Phædro Antiquitatis scriptore Disput.</span>, i hans Phædr. af 1806. Vol. I. p. 197-229.) har værdiget dem sin prøvende Opmærksomhed. <w>Marchesello</w> træder for det meste i <w>Christs</w> Fodspor, uden dog at nævne ham, og til hvilke Urimeligheder denne i øvrigt lærde Italiener henfaldt ved at ville begrunde en yndet Hypothese, kan man see af den Prøve paa hans Raisonnement, som <w>Schwabe</w> (l. c. p. 227 sqq.) giver og ender med det Udraab: <span lang="la">ohe jamsatis est!</span> En liden Mundsmag er følgende: ”Med dette pieriske Bjerg (Prol. lib. III. 17.) vil han (Perottus) sige saa meget som: jeg er af Huset Perotto, hvilket klinger næsten som <w>Pieriotto</w> (en af de den Tid hyppige Hentydninger, ligesom man af Piero gjorde <w>Pierio</w>) og født blandt Muserne eller for Muserne, fordi min Fader og Bedstefader, hvilket virkelig forholder sig saa, vare meget lærde Mænd.” Jeg haaber, at Læseren er mæt! — <w>Hülsemanns</w> skeptisk-kritiske (han har til sin lille Piece paa 44 Sider ikke mindre end to Mottoer af <w>Bentley</w>) men for Resten ubetydelige Ytringer, som oven i Kjøbet ere skrevne paa en Tid, da <w>Schwabes</w> anførte ypperlige Afhandling kunde og burde været ham bekjendt, fortjene næsten ikke at tages Notice af.
+    Vi ville for Morskabs Skyld lade nogle af disse mod Phædri Ægthed gjorte Indvendinger passere Revue, og <w>Christ</w>, som Høvidsmanden, bliver da den, der skal præsentere os dette lette Troppecorps.
+    Stedet i Perotti Cornu copiæ er ogsaa <w>Christs</w> Hovedgrund. Han drager deraf den smukke Slutning, at, om hin ene Fabel er af <w>Perottus</w>, saa har denne ogsaa skrevet de øvrige. Alle den latinske Literaturs Skribenter, mener han fremdeles, tie bomstille om Fabeldigteren Phædrus. Den Phædrus, som <w>Martial</w> (l. c.) nævner, kan altsaa ikke være den, vi bilde os ind, men er græsk epicureisk Philosoph, som Cicero undertiden omtaler, og som, fortæller <w>Christ</w>, havde en lystig Maneer i at gjendrive <pb n="XXII" facs="030.jpg"/>Stoikerne og andre Philosopher<footnote><w>Hülsemann</w> (l. c. p. 10.) har, vor Herre veed hvorfra, faaet at vide, at Martials <span lang="la">improbus Phædrus</span> var en <w>Vaudevilleskriver</w> (<span lang="la">mimographus</span>). Skjønt nok i Sandhed, naar det bare var vist!</footnote>. Men betragte vi Martials Udtryk: <span lang="la">improbi jocos Phædri</span>, noget nøjere, saa see vi dog, at de passe langt bedre paa vor Fabeldigter, end paa nogensomhelst anden: Phædrus selv kalder ofte sine Fabler jocos (<span lang="la">narrantis jocus</span>, Prol. Lib. II v. 5; <span lang="la">jocorum genus</span>, IV. Fab. 7. v. 2; <span lang="la">joculare</span>, IV. Fab. I. v. 12; <span lang="la">jocari fabulis</span>, Prol. Lib. I. v. 7), og Tillægsordet improbus brugt om vor Phædrus er, naar det tages i den oftere forekommende Betydning af <w>slem</w> d. e. <w>satirisk, skjelmsk</w>, meget træffende og charakteristisk. Ogsaa <w>Avians</w> Vidnesbyrd vil <w>Christ</w> gjøre til intet. Fortalen til Avians Fabler er ham, om han end ikke ligefrem tør erklære den for uægte, dog mistænkelig, usammenhængende og mutileret (?), og den deri omtalte Phædrus kan i alt Fald atter ingen anden være, end velbemældte Epicuræer, som altsaa, besynderligt nok, ogsaa maa have skrevet just <w>fem</w> Bøger æsopiske Fabler!!
+    <w>Christs</w> stærkeste Modgrund er følgende Ytring af <w>Seneca</w> (Consol. ad. Polybium, C. 27.): <span lang="la">non audeo te usque eo perducere, ut fabellas quoque et Æsopios Logos, <w>intentatum Romanis ingeniis opus</w>, solita tibi venustate connectas.</span> Disse Ord ere skrevne omtrent i Kejser <w>Claudii</w> tredie Regjeringsaar (cfr. <w>Lipsius</w> ad. h. l.), og naar nu Phædrus, som vi mene, allerede i Sejans Levetid havde udgivet nogle af sine Fabler, hvorledes rimer da Senecas Udsagn sig hermed? <w>Christ</w> benytter sig naturligviis med Glæde af et for hans Sag saa herligt Argument og slutter frisk væk, at Phædri Fabler paa Senecas Tid endnu ikke vare til, og altsaa ere uægte. Andre Lærde, som ingenlunde betvivle vore Fablers Ægthed, f. Ex. <w>Lipsius</w> (l. c.) og <w>Gerh. Joh. Voß</w> (De poët. lat. c. 2. p. 38), sige, at Seneca ikke har villet regne Phædrus, en <pb n="XXIII" facs="031.jpg"/><w>Thracer</w>, til de <w>romerske</w> Genier; men denne Conjectur er saare uheldig, uagtet <w>Janelli</w> (l. c. p. 39.) søger at forsvare den. Andre, og blandt dem <w>Bayle</w>, troe, at Seneca ikke har kjendt Phædri Fabler, fordi Digteren kun meddeelte dem til faa Venner og ej udgav dem offentlig; hvilket ligeledes, som vi ret strax skulle see, ikke kan holde Stik. Atter andre (cfr. <w>Funck</w>, Apolog. p. 160-161.) mene paa Grund af et Sted hos Quinctilian (Instit. or. L. X. c. I. extr.), at Seneca af Misundelse med Villie har ignoreret Phædrus, hvilket dog <w>Vavasseur</w> (De ludicra dict. p. 207-209.) benægter, men antager, at Phædri Fabler tilligemed deres Forfatter under Tibers og de følgende Kejseres Regjering ere blevne undertrykte, hvoraf ogsaa det ringe Antal Codices af Phædrus lader sig forklare. Men herimod indvender atter <w>Funck</w>, at for en saa lærd Mand som Seneca kunde Phædrus, om end kun meget faa Exemplarer af ham fandtes, ikke være ubekjendt. <w>Desbillons</w> (foran i Udg. af Phædr. 1786. p. XII.) finder det rimeligst, at Phædri Fabler slet ikke ere udgivne før Claudii tredie Aar, og at Seneca paa denne Maade har kunnet kalde æsopiske Fabler et af romerske Digtere uforsøgt Arbejde. Dog ikke engang herved løses Knuden; thi da der i Prologen til Phædri 3die Bog findes tydelige Spor til, at samme, hvorvel endnu ikke udgiven, dog er skreven medens Sejan levede og forfulgte Fabeldigteren (V. 41-44.), og man endvidere af V. 29:
+</prose>
+<poetry lang="la">
+Librum exarabo <w>tertium</w> Æsopi stylo,
+</poetry>
+<prose>
+med Vished kan slutte, at tvende Bøger æsopiske Fabler da allerede vare ikke alene skrevne, men, som den Omstændighed, at Digteren ved sine Fabler var falden i Sejans Unaade, klarligen viser, ogsaa <w>udgivne</w>; saa kan heller ikke den Hypothese, <w>Desbillons</w> fremsætter, i sin fulde Udstrækning indrømmes. Skjønt nu de hidtil fremsatte Fortolkninger af dette vexate Sted ikke i alle Henseender ere tilfredsstillende, have de dog ikke ganske forfejlet deres Øjemed; thi enhver af dem lærer, at der af Senecas Ord aldeles ikke med Bestemthed kan paastaaes, hvad <pb n="XXIV" facs="032.jpg"/><w>Christ</w> vil, nemlig at Phædri Fabler ere uægte. Men endnu gives der en Fortolkningsmaade, som hæver alle Vanskeligheder, og den skylde vi <w>C. F. Gellert</w>. Denne lige saa lærde, som beskedne og sindige Mand fremsætter i sin Dissertation: <span lang="la">De Poësi Apologorum eorumque scriptoribus.</span> Lips. 1773, S. 32, den Mening, at Seneca, omendskjønt Phædri Arbejder ikke vare ham ubekjendte, dog ret vel kunde kalde Fablernes Digtart <span lang="la">intentatum Romanis ingeniis</span>, fordi han betragtede Phædrus kun som Oversætter og Bearbejder af Æsops græske Fabler, ikke som Opfinder af egne. Denne Formodning, siger <w>Schwabe</w> (l. c. p. 209.), bliver saa meget desto mere sandsynlig, som Seneca, dengang han skrev Consol. ad Polybium, rimeligviis blot har kjendt de to første Bøger af Phædri Fabler, der for største Delen kun indeholde <w>æsopiske</w> Fabler, af Phædrus udsatte paa Senarier. At nemlig de tre sidste Bøger, som indeholde ikke faa Fabler af Phædri egen Opfindelse, hvilket især gjælder om den 5te, først bleve offentlig udgivne efter Digterens Død under Claudii Regjering, er ovenfor blevet bemærket.
+    Ogsaa <w>Haandskrifternes</w> Ælde (see ovenfor) angreb <w>Christ</w>. Han indsaae, at om <w>Perottus</w>, der blomstrede i Midten af det 15de Aarhundrede († 1480), skulde være Forfatter af Phædri Fabler, saa maatte Haandskrifterne ikke være fem til sex hundrede Aar ældre, og det forsikrede man jo. Ligefrem vovede han dog ikke at modsige saa kyndige og troværdige Mænds Vidnesbyrd; men hvad man ikke kan komme til paa lige Veje, det kan opnaaes paa krogede. Haandskrifterne, sagde han, have vel Udseendet af den Alder, man tillægger dem; men denne tilsyneladende Ælde er, ligesaa vel som Fablerne selv, et Kunstverk af <w>Perottus</w> (!).
+    Vi have nu mønstret <w>Christs</w> vigtigste Argumenter og seet, hvor svage og vaklende, for ikke at sige urimelige, de ere; han har ikke kunnet fravriste vor Fabeldigter <w>Martials</w> og <w>Avians</w> Vidnesbyrd, ikke heller mægtet at nedbryde de gamle Haandskrifters Ælde, og Stedet hos <w>Seneca</w>, som han <pb n="XXV" facs="033.jpg"/>saa højrøstet beraaber sig paa, beviser aldeles intet mod Phædri Ægthed.
+    Endnu haves vel adskillige andre men mindre vigtige Beviser for, at Phædri Fabler maae være langt ældre end <w>Perottus</w> (cfr. <w>Schwabe</w> l. c. p. 222 sqq.), hvoriblandt da ogsaa det, der kan hentes fra <w>Romuli</w> Fabler, hvilke, som vi ovenfor (S. X) have seet og som <w>Schwabe</w> (vol. I. p. 168.) har beviist, ere skrevne i det 12te Aarhundrede; men da Hovedbeviserne ere urokkede og evidente, behøves det ikke at dvæle ved Smaating, og det saameget desmindre, som Resultatet alligevel bliver det samme, nemlig at <w>Perottus umulig kan være de phædriske Fablers Forfatter</w>.
+<pb n="XXVI" facs="034.jpg"/>    (<w>Schwabes</w> Recension af den latinske Text er naturligviis lagt til Grund for nærværende Oversættelse, og kun een eller to Gange har jeg afveget derfra. At endeel Fabler, nemlig: den 18de og 29de i første Bog, den 3die i tredie Bog, den 13de og 14de i fjerde Bog, af visse bekjendte Aarsager ere udeladte, vil vel ingen misbillige.)
+</prose>
+</body>
+</text>
+
+<section level="1">
+<head>
+  <title>Første Bog</title>
+</head>
+<content>
+
+<text id="thaarupmr2026122902">
+<head>
+  <title>Prologus</title>
+  <firstline>Det Æmne, som Æsopus først opfandt, det har</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122701"/>.</note>
+  </notes>
+  <source pages="1"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det Æmne, som Æsopus først opfandt, det har
+Jeg pyntet lidt og udsat paa Senarier.
+Min lille Bog har dobbelt Udstyr: Latter den
+Opvække kan, og give kloge Leveraad.
+Men dersom nogen finder det urimeligt,
+At Træer tale, ikke Dyr alene, han
+Erindre maa, at digtet Fabel Skæmt kun er.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122903">
+<head>
+  <title><num>I.</num>Ulven og Lammet</title>
+  <firstline>Til samme Bæk kom Ulven, saa og Lammet hen</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122702"/>.</note>
+  </notes>
+  <source pages="1-2"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til samme Bæk kom Ulven, saa og Lammet hen,
+For deres Tørst at slukke; øverst Ulven stod,
+Langt længer nede Lammet. Blodtørst ægged da
+Hin Røver til at yppe Klammeri: Hvi gjør
+Du, sagde han, mig Vandet, som jeg drikker, rørt?
+O, kjære Ulv! gjensvared Lammet angst, hvor kan
+Jeg gjøre det, du er saa vred for? Strømmen jo
+Fra dig deroppe rinder ned til mine Drag!
+<pb n="2" facs="036.jpg"/>Tilbageviist af Sandheds Kraft han sagde da:
+Du mig ifjor bagtaled. Lammet svarede:
+Ifjor var jeg end ikke født. Da har saamænd
+Din Fader, skreg han, bagtalt mig, og saa han tog
+Det fat, og søndersled det; o, et skændigt Mord!
+    Til det Slags Folk er denne Fabel skreven, som
+Med falske Paaskud undertrykke Uskyld selv.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122904">
+<head>
+  <title><num>II.</num>Frøerne, som bade om en Konge</title>
+  <firstline>Athenen blomstred, lige Ret hver Borger nød</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122703"/>.</note>
+  </notes>
+  <source pages="2-3"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Athenen blomstred, lige Ret hver Borger nød;
+men ublu Frihed Statens Ro forstyrred, og
+Ubændigheden kasted alle Tøjler af.
+Imens Partier stiftedes, bemægtiger
+Voldsherskeren Pisistratus sig Byens Slot.
+Da Attikerne haarden Trældom nu begræd,
+— Grum var han ej, men hvadsomhelst der lægges paa
+En uvant Ryg vil synes tungt — og klaged sig;
+Æsopus saadan Fabel da fortalte dem.
+    Da Frøerne sig tumled frie i deres Kær,
+Til Jupiter de ivrigt om en Konge skreg,
+Hvis Magt dog kunde hæmme Sædernes Fordærv.
+Da smiled Guders høje Fader, og dem gav
+En liden bitte Bjælke; pludselig den faldt
+I Vandet, pladsk! og skræmmed frygtsomt Mosefolk.
+Da de en Stund i Dyndet havde ligget skjult’,
+Saa stikker een, men ganske tavs, sit Hoved frem
+Af Dammen, seer paa Kongen, kalder alle til.
+Nu uden Frygt de svømme frisk omkaps derhen,
+<pb n="3" facs="037.jpg"/>Ja op paa Bjælken springer kaad den hele Flok,
+Og søler stygt med al Slags Spot og Skam den til.
+Derpaa de atter sende Bud til Jupiter,
+For om en anden Konge ham at bede; thi
+Den, som de havde faaet, duede intet jo.
+Da sendte han en Vandsnog, som med skarpen Tand
+Strax snapped een, og derpaa een, og atter een.
+Forgæves flye fejge Dyr nu hid og did,
+Frygt binder Tungen; derfor ganske hemmeligt
+Merkur de give Ærinde til Jupiter,
+Om Hjælp i Nøden. Men han svared: Eftersom
+I ej det Gode vilde taale, skulle I
+Det Onde taale. — Ogsaa I, o Borgere!
+Tilføjer nu Æsopus, finder eder dog
+I dette Onde; let et værre komme kan.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122905">
+<head>
+  <title><num>III.</num>Den stolte Allik</title>
+  <firstline>At ej til Pral med fremmed Gods vi skal faae Lyst</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122704"/>.</note>
+  </notes>
+  <source pages="3-4"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+At ej til Pral med fremmed Gods vi skal faae Lyst,
+Men leve heller veltilfreds med egne Kaar,
+Derfor Æsop os denne Fabel har fortalt.
+    En Allik, som af ussel Stolthed svulmede,
+De Fjær, en Paafugl havde tabt, opsanked, og
+Sig pynted dermed. Herpaa den, foragtende
+Sin egen Slægt, indblander sig i hines Flok;
+Men disse prægtige Fugle plukke Fjærene
+Af dette uforskammed’ Kræ, og jage det
+Med deres Næb. Heel ilde tilredt Alliken
+<pb n="4" facs="038.jpg"/>Igjen sig vendte grædende til egen Art,
+Men bort blev viist, og maatte døje bitter Spot.
+Da sagde en af disse før Foragtede:
+Om du til Takke havde taget med vor Stand,
+Og villet finde dig i det, Naturen gav;
+Hin Tort du hverken havde lidt, og heller ej
+Du i din Nød var bleven saa af os forstødt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122906">
+<head>
+  <title><num>IV.</num>Hunden</title>
+  <firstline>Hvo Andres attraaer mister Sit, og det med Ret</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122705"/>.</note>
+  </notes>
+  <source pages="4"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo Andres attraaer mister Sit, og det med Ret.
+    En Hund, som bar et Stykke Kjød og svømmed i
+En Flod dermed, sit Billed saae i Bølgens Spejl,
+Og i den Tro, at anden Hund og anden Fangst
+Det var, han vilde snappe det; men narret blev
+Hans Graadighed; thi baade tabte han den Mad,
+Han holdt i Munden, og alligevel ej fik
+Den, som han saa begjerlig eftertragtede.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122907">
+<head>
+  <title><num>V.</num>Koen, Geden, Faaret og Løven</title>
+  <firstline>Hvor sandt det er, at Forbund med den Mægtige</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122706"/>.</note>
+  </notes>
+  <source pages="4-5"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor sandt det er, at Forbund med den Mægtige
+Var aldrig trygt, skal denne Fabel lære os.
+    Den unge Ko, og Geden, og det fromme Faar
+Som Løvens Bundsforvandte gik paa Jagt med ham,
+Og da man havde fanget en uhyre Hjort,
+Og Byttet deelt i fire, taled Løven saa:
+Den første Part jeg tager, thi jeg Løve er,
+<pb n="5" facs="039.jpg"/>Den anden skal I give mig, jeg er saa kjek;
+Den tredie vil jeg have som den Stærkeste,
+Og dødsens den, som rører blot den fjerde, er.
+Saa gik den Frække ene af med al den Fangst.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122908">
+<head>
+  <title><num>VI.</num>Frøerne og Solen</title>
+  <firstline>Tyvagtig Naboes stadselige Bryllup saae</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122707"/>.</note>
+  </notes>
+  <source pages="5"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Tyvagtig Naboes stadselige Bryllup saae
+Æsopus, og begyndte at fortælle strax:
+    Da Solen var med Giftermaal ifærd engang,
+Et Skrig opløfted Frøerne i vilden Sky.
+Urolig ved den Larmen spørger Jupiter,
+Hvad Grunden var til slig en Sorg. Da svared ham
+En Dambeboerinde saa: Den ene Sol
+Alt nu udbrænder alle Kær, og nøder os
+Til i vor tørre Bolig ynkeligt at døe;
+Hvad vil der da vel blive af, naar Børn den faaer?
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122909">
+<head>
+  <title><num>VII.</num>Ræven og Masken</title>
+  <firstline>En tragisk Maske Ræven saa tilfældigviis</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122708"/>.</note>
+  </notes>
+  <source pages="5"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En tragisk Maske Ræven saa tilfældigviis:
+O, hvilken Skjønhed, raabte han, er hjerneløs!
+    Et Ord til dem, som Lykken har forlenet med
+Berømmelse og Ære, nægtet sund Forstand.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122910">
+<head>
+  <title><num>VIII.</num>Ulven og Tranen</title>
+  <firstline>Den, som af Onde venter skyldig Tak, forseer</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122709"/>.</note>
+  </notes>
+  <source pages="6"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som af Onde venter skyldig Tak, forseer
+Sig dobbelt; thi først hjælper han Uværdige,
+Og dernæst ej han slipper skadesløs derfra.
+    I Ulvens Hals et nedslugt Been sad fast, og af
+Den store Smerte overvunden, logred han
+For alle Dyr, og loved dem Betaling, om
+Det slemme Been de vilde trække ud. Tilsidst
+Sig Tranen af hans Eder daare lod, og trygt
+Sin lange Hals betroede Ulvens Svælg, og snart
+Fik gjort den farefulde Kur. Men da den saa
+Belønningen forlangte, som betinget var,
+Da skreg han: Uskadt, Utaknemmelige! har
+Du i mit Gab dit Hoved haft, og fordrer Løn!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122911">
+<head>
+  <title><num>IX.</num>Spurven og Haren</title>
+  <firstline>Den Daarlighed, at vogte ej sig selv, og dog</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122710"/>.</note>
+  </notes>
+  <source pages="6"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den Daarlighed, at vogte ej sig selv, og dog
+At raade Andre, kortelig jeg skildre vil.
+    I Ørnens Klo sig Haren vaanded ynkeligt;
+Men Spurven spotted: Hvorfor løb du ej din Vej?
+Du har din ellers rappe Fod nok hjemme glemt?
+Saa taler den, men pludselig slaaer Høgen ned,
+Og, ændsende dens Jamren ej, fortærer den.
+Da trøstede sig Haren end i Dødens Stund
+Med disse Ord: Saa sikker nys du mig beloe,
+Og nu begræder samme Skæbne du, som jeg.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122912">
+<head>
+  <title><num>X.</num>Ulven og Ræven for Abens Domstol</title>
+  <firstline>Hvo een Gang blev for hæslig Svigelyst bekjendt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122711"/>.</note>
+  </notes>
+  <source pages="7"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo een Gang blev for hæslig Svigelyst bekjendt,
+Om Sandhed end han siger, ingen troer ham dog;
+Æsopus i en liden Fabel viser det.
+    For Tyveri beskyldte Ulven Ræven, men
+Han sagde: Slig Ugjerning være langt fra mig!
+Og Aben blev til Dommer sat imellem dem.
+Da begge Parter havde talet hver sin Sag,
+Skal Aben have afsagt saadan Kjendelse:
+Du har vel næppe mistet, hvad du søger om;
+Du stjal nok, troer jeg, hvad saa snildt du nægte kan.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122913">
+<head>
+  <title><num>XI.</num>Æslet og Løven paa Jagt</title>
+  <firstline>En Nidding, som med Pralen maler sin Bedrift</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122712"/>.</note>
+  </notes>
+  <source pages="7-8"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Nidding, som med Pralen maler sin Bedrift,
+Kan Fremmede kun skuffe, Andre lee ham ud.
+    Paa Jagt engang med Æslet vilde Løven gaae,
+Og skjulte det i Krattet og befaled det,
+Med uvant Røst at skræmme Skovens Dyr; den selv
+Det bange Vildt i Flugten vil optage. Nu
+Langøre flux af alle Kræfter skraaler, og
+Med aldrig hørte Toner skrækker Dyrene,
+Som bævende til deres vante Skjul hentye,
+Men rammes brat af Løvens frygtelige Klør.
+Af Myrden træt han kalder Æslet frem igjen,
+Og byder det at tie; det indbildske Dyr
+Da spør: Nu, var min Stemmes Tjeneste ej god?
+<pb n="8" facs="042.jpg"/>O, ypperlig! var Løvens Svar, saa, kjendte jeg
+Dig og dit Mod ej, var og jeg af Angst bortflyet.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122914">
+<head>
+  <title><num>XII.</num>Hjorten ved Kilden</title>
+  <firstline>At det, du har foragtet, ofte bedre er</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122713"/>.</note>
+  </notes>
+  <source pages="8"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+At det, du har foragtet, ofte bedre er
+End det, du gav dit Bifald, viser Fablen dig.
+    Ved Kilden, hvor den havde drukket, Hjorten stod
+Og saae udi det klare Vand sit Billede.
+Imens den der de grenefulde Takker med
+Beundring roser, dadler derimod de alt
+For spinkle Been; forfærdet pludselig den blier
+Ved Jægres Raab, og flygter over Sletten hen,
+Og gjekker Hundeskaren ved sit lette Løb.
+Nu modtog Skoven ængstet Dyr, men Træerne
+Her grebe fat i Viret, saa den standset blev
+Og sønderslidt med glubske Bid af Hundene.
+Da skal den i sin sidste Stund end have sagt:
+O, jeg Ulykkelige! nu indseer jeg først,
+Hvor nyttigt det, jeg ringeagtede, mig var,
+Og det, jeg roste, hvilken Jammer det har voldt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122915">
+<head>
+  <title><num>XIII.</num>Ræven og Ravnen</title>
+  <firstline>De Folk, som gjerne høre sledske Tungers Ros</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122714" verses="1-12"/>.</note>
+  </notes>
+  <source pages="8-9"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+De Folk, som gjerne høre sledske Tungers Ros,
+For seent, naar haanlig Straf de lide, angre det.
+    Ud af et Vindve napsed Ravnen sig en Ost,
+Og for i Ro at æde den han satte sig
+<pb n="9" facs="043.jpg"/>Op i et Træ. Det havde Ræven seet, og strax
+Han udbrød: O, hvor dejlig er din Vinges Glands,
+Hvor yndig, Ravn, din Mine, og din Anstand peen!
+Besad du Stemme, ingen Fugl var da som du.
+Nu vilde Tossen ogsaa Stemmen vise, men
+Idet den Næbbet lukked op, faldt Osten ned,
+Som snedig Ræv med graadig Tand i Hast fik fat.
+Da først med Suk bedragne Ravn sin Dumhed saae.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122916">
+<head>
+  <title><num>XIV.</num>Skomageren, som blev Læge</title>
+  <firstline>En daarlig Sko- og Støvlemager, hvem det var</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122715"/>.</note>
+  </notes>
+  <source pages="9-10"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En daarlig Sko- og Støvlemager, hvem det var
+Tilagters gaaet, praktiserede nu paa
+Et fremmed Sted som Læge, hvor han under Navn
+Af Modgift falskeligen solgte noget Snavs,
+Men kom ved Markedskrigeri i Udraab dog.
+Borgmesteren i denne Stad laa farligt syg,
+Og for at prøve Mandens Kunst forlanger han
+Et Glas, hvori han hælder Vand, men ladende
+Som havde han i denne Modgift blandet Gift,
+Befaler han nu Manden selv at drikke det,
+Og lover Løn desuden. Da bekjender hin
+I Dødsens Angst, at ikke mindste Kyndighed
+I Lægens Kunst, blot Pøblens Dumhed havde gjort
+Ham saa berømt. Borgmesteren lod Folket nu
+Forsamle, og kundgjorde følgende: Hvor stor
+Er dog jer Galskab, mene I, som uden al
+Betænkning eders Hoveder betroe til Een,
+Hvem Ingen sine Fødder turde lade skoe?
+<pb n="10" facs="044.jpg"/>    Her sigtes, kan jeg sige, og med Grund, til dem
+Hvis Taablighed er ublu Menneskers Gevinst.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122917">
+<head>
+  <title><num>XV.</num>Æslet og den gamle Hyrde</title>
+  <firstline>Ved Herreskifte fattig’ Folk kun Herrens Navn</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122716"/>.</note>
+  </notes>
+  <source pages="10"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ved Herreskifte fattig’ Folk kun Herrens Navn
+Forandre, og som oftest intet videre;
+At det er sandt, en liden Fabel vise skal.
+    En frygtsom Olding græssede sit Æsel paa
+En Eng. Forfærdet pludselig af Fjenders Skrig
+Sit Dyr til Flugt han raader, for at fanges ej.
+Det lade Bæst omsider mæled: Mener du,
+Den Sejrende med dobbelt Byrde vil min Ryg
+Betynge? Nej, var Mandens Svar. Ih ja! ja saa!
+Mig er det lige meget, hvem jeg tjener end,
+Naar jeg min Byrde bære skal alligevel.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122918">
+<head>
+  <title><num>XVI.</num>Hjorten og Faaret</title>
+  <firstline>Naar en Bedrager stiller slet Kaution, saa vil</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122717"/>.</note>
+  </notes>
+  <source pages="10"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Naar en Bedrager stiller slet Kaution, saa vil
+Han ikke gjøre Tingen klar, men svige kun.
+    En Skjeppe Korn bad Hjorten Faaret laane sig
+Paa Ulvens Borgen. Forud Svig alt anende
+Det svared: Ulvens Vane var det stedse, at
+Bortrapse, hvad han kunde, og saa løbe bort;
+Og du af Syne flyver, før man seer sig for:
+Hvor skal jeg vel, naar Dagen kommer, finde jer?
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122919">
+<head>
+  <title><num>XVII.</num>Faaret, Hunden og Ulven</title>
+  <firstline>Som oftest faaer en Løgner Straf, og velforskyldt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122718"/>.</note>
+  </notes>
+  <source pages="11"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Som oftest faaer en Løgner Straf, og velforskyldt.
+    En Hund, der gjorde Haandværk af Lovtrækkeri,
+Et Brød af Faaret kræved, som han foregav
+At have laant det. Ulven skulde Vidne staae,
+Og gjorde Eed for Retten, at ej eet, men ti
+Det skyldig var. Ved dette falske Vidnesbyrd
+Nu Faaret tabte Sagen, og blev dømt til at
+Betale, hvad det ikke skyldte. Nogen Tid
+Derefter saae det Ulven ligge i en Grav,
+Og tænkte da: Saa lønner Himlen Falsk og Svig.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122920">
+<head>
+  <title><num>XIX.</num>Hunden, som skulde kaste Hvalpe</title>
+  <firstline>Vogt for de Ondes Smiger dig; den har ej Godt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122720"/>.</note>
+  </notes>
+  <source pages="11"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vogt for de Ondes Smiger dig; den har ej Godt
+Bag Øret, som du lære kan af disse Vers.
+    En Hund, som skulde kaste, bad en anden om
+Forlov at lægge Hvalpene udi dens Huus,
+Og fik sin Bøn med Villighed opfyldt; men da
+Den anden kom og krævede sit Sted igjen,
+Saa bønfaldt hun og tigged om en liden Frist,
+Til Hvalpene lidt større blev og kunde gaae.
+Da ogsaa den udløben var, med mere Fynd
+Hin fordrede sit Leje; men fik da til Svar:
+Om nu med mig du kan faae Bugt, og med min Flok,
+Saa vil jeg vige Pladsen, Ven! men ikke før.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122921">
+<head>
+  <title><num>XX.</num>De forsultne Hunde</title>
+  <firstline>Et daarligt Anslag ikke blot forgæves er</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122721"/>.</note>
+  </notes>
+  <source pages="12"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Et daarligt Anslag ikke blot forgæves er,
+Men og for dem, der fatte det, fordærveligt.
+    En i en Flod nedsænket Hud saae Hundene,
+Og, for at faae den bedre op og æde den,
+Begyndte de at drikke Vandet ud; men før
+De deres Hensigt naaede, revned de ihjel.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122922">
+<head>
+  <title><num>XXI.</num>Den gamle Løve, Vildsvinet, Tyren og Æslet</title>
+  <firstline>Den, som sin fordums Værdighed har mistet, er</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122722"/>.</note>
+  </notes>
+  <source pages="12"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som sin fordums Værdighed har mistet, er
+Til Spot endog for Niddinger i Modgangs Stund.
+    Da Løven, svag af Ælde, af sin Kraft forladt,
+Laa kæmpende med Døden i de sidste Drag,
+Kom Ornen med de lynildsnare Huggerter
+Og over gammel Uret hævned sig paa ham.
+Kort efter bored Tyren sine vrede Horn
+Udi sin Fjendes Legem. Som nu Æslet saae,
+At han sig lod ustraffet krænke, sparked det
+Med Hælene ham Panden ind. Den Døende
+Da sagde: Ondt de Tapres Haan vel gjorde mig;
+Men at jeg dig, Naturens Skændsel, tvinges til
+At taale, det mig visselig er dobbelt Død.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122923">
+<head>
+  <title><num>XXII.</num>Væslen og Manden</title>
+  <firstline>Da Væslen, som en Mand just greb, den nære Død</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122723"/>.</note>
+  </notes>
+  <source pages="12-13"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Væslen, som en Mand just greb, den nære Død
+<pb n="13" facs="047.jpg"/>At slippe søgte, raabte den: Ak, spar mit Liv!
+Jeg renser dig jo Huset for de slemme Muus.
+Om du for min Skyld gjorde det, han svarede,
+Da vilde jeg dig takke og benaade, men
+Nu, da du stræber baade det at nyde, som
+De gnave i, og dertil sluger ned dem selv,
+Saa skriv en tom Velgjerning ej mig paa mit Brædt.
+Saa taled han, og dræbte dette onde Dyr.
+    De Folk til Hjerte burde tage disse Ord,
+Hvis Egennytte tjener kun dem selv, og som
+For Taaber brovte dog af tomme Tjenester.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122924">
+<head>
+  <title><num>XXIII.</num>Den troe Hund</title>
+  <firstline>For Daaren kun uventet Gavmildhed er kjær</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122724"/>.</note>
+  </notes>
+  <source pages="13"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+For Daaren kun uventet Gavmildhed er kjær,
+Men den Erfarne mærker snart de skjulte Garn.
+    En Nattetyv et Stykke Brød til Hunden smed,
+Og tænkte den ved Æde at besnære; men
+Den raabte: Hvad! du Munden stoppe vil paa mig,
+At ikke for min Huusbonds Gods jeg skulde gjøe?
+Hvor tager du dog storlig fejl! din Rundhed just
+Som kom mig alt for hovedkulds, befaler mig
+At vaage, at min Brøde ej din Fordeel blier.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122925">
+<head>
+  <title><num>XXIV.</num>Den rævnede Frø og Oxen</title>
+  <firstline>Med fattig Mand, som leger rig, er det forbi</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122725"/>.</note>
+  </notes>
+  <source pages="13-14"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med fattig Mand, som leger rig, er det forbi.
+    Engang blev Frøen Oxen vaer, som gik paa Græs,
+Og rørt af Avindsyge, for han var saa stor,
+<pb n="14" facs="048.jpg"/>Gav hun sig til at puste op sin skrumpne Hud,
+Og spurgte sine Unger saa, om større hun
+End Oxen var. De svared: Nej. Da spiled hun
+Med større Stræben Skindet ud, og spurgte nok
+En Gang: Hvo er den største? Oxen, sagde de.
+Tilsidst, i det hun harmfuld sig end stærkere
+Vil puste ud, saa laa hun der med rævnet Krop.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122926">
+<head>
+  <title><num>XXV.</num>Hunden og Krokodilen</title>
+  <firstline>Hvo prøver paa at give klog Mand hule Raad</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122726"/>.</note>
+  </notes>
+  <source pages="14"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo prøver paa at give klog Mand hule Raad,
+Sin Møje ej blot spilder, men udlees til.
+    I fulde Spring, saa siges, drikke Hundene
+Af Nilens Flod, af Frygt for Krokodilens Tand.
+Da nu en Hund, saaledes springende, engang
+Af Floden drak, saa mæled Krokodilen sledsk:
+Lab kun i Ro saa meget, du har Lyst, min Ven!
+Hav ingen Frygt. Men Hunden gav den dette Svar:
+Ved Herkules! jeg gjorde det, ifald jeg ej
+Var med din Lyst til Hundesteg saa godt bekjendt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122927">
+<head>
+  <title><num>XXVI.</num>Ræven og Storken</title>
+  <firstline>Krænk Ingen; men om Nogen dig fornærmet har</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122727"/>.</note>
+  </notes>
+  <source pages="14-15"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Krænk Ingen; men om Nogen dig fornærmet har,
+Saa gjør kun — lærer Fablen — du ham lige Skjel.
+    Til Gjæst, man siger, indbød Ræven Storken først,
+Og i en flad Talerken bragte Suppe frem,
+Saa at det var umuligt for den sultne Stork
+<pb n="15" facs="049.jpg"/>At faae det allermindste smagt. Til Gjengjæld nu
+Indbød den Ræven, satte Finker frem i en
+Smalhalset Flaske, hvori selv den stak sit Næb
+Og mættedes, mens Gjæstens Tarme peb af Sult.
+Idet han nu forgæves slikked Flaskens Hals,
+Da taled efter Sagnet saa den fremmed Fugl:
+Hvad gjort man har mod Andre, bør man lide selv.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122928">
+<head>
+  <title><num>XXVII.</num>Hunden, Skatten og Gribben</title>
+  <firstline>Paa Gjerrige kan denne Fabel passe sig</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122728"/>.</note>
+  </notes>
+  <source pages="15"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa Gjerrige kan denne Fabel passe sig,
+Saa og paa dem, der, fødte udi ringe Kaar,
+Heel gjerne ville gjælde dog for rige Folk.
+    Idet en Hund af Graven opgrov Mennesk’been,
+Han fandt en Skat; men eftersom han havde grumt
+Den Dødes Skygge krænket, blev ham Gjerrighed
+Paalagt, thi Helligdommens Guder fordred Straf.
+Mens han nu ruged over Guldet, glemte han
+At æde og hensmægted reent af Sult. En Grib
+Sig paa hans Aadsel satte ned og taled saa:
+Her, Hund, du ligger velforskyldt, thi i en Fart
+Du fik til kongelige Midler Lyst, endskjønt
+Du fødtes paa en Møgdyng’, voxte op i Skarn.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122929">
+<head>
+  <title><num>XXVIII.</num>Ræven og Ørnen</title>
+  <firstline>Hvor højt du er paa Straa, dog for den Ringe frygt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122729"/>.</note>
+  </notes>
+  <source pages="15-16"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor højt du er paa Straa, dog for den Ringe frygt;
+Lærvillig Kløgt til Hævnen let kan finde Vej.
+<pb n="16" facs="050.jpg"/>    Engang tog Ørnen nogle Ræveunger bort
+Bar dem til Mad for sine Smaa i Reden op,
+Og brød sig ej om Moderen, som efter løb
+Og bad den, ej at volde sig slig Hjertesorg —
+Thi paa sin Redes sikre Plads den stoled trygt.
+En Brand da snapped Ræven fra et Alters Ild
+Og trindt med Flammer hele Træets Fod omgav,
+Med Fjendens Smerte lindrende sit eget Tab.
+Nu Ørnen, for at frelse sine Ungers Liv,
+Gav Ræven ydmygt alle dens uskadt’ igjen.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122930">
+<head>
+  <title><num>XXX.</num>Frøerne, som blive bange over Tyrens Slagsmaal</title>
+  <firstline>Ved Stormænds Kiv den Ringe tit i Fare er</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122731"/>.</note>
+  </notes>
+  <source pages="16"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ved Stormænds Kiv den Ringe tit i Fare er.
+    Udi sit Kær saae Frøen tvende Tyres Kamp
+Og skreg: Ak, hvilken Jammer forestaaer os dog!
+En Anden spurgte, hvorfor saa den talede,
+Da hine dog om Hjordens Herskab strede kun,
+Og Kvæget jo desuden leved langt fra dem.
+Vel deres Bolig, svared hin, er langt fra vor,
+De ere og en ganske anden Art end vi;
+Men den, som bort fra Krattets Kongedom maa flye,
+Vil her i Kæret søge sig et Skjulested,
+Og træder os da sønder reent med haarden Klov.
+Saaledes hines Raseri vort Liv angaaer.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122931">
+<head>
+  <title><num>XXXI.</num>Glenten og Duen</title>
+  <firstline>Den, som i Ondes Varetægt hengiver sig</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122732"/>.</note>
+  </notes>
+  <source pages="17"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som i Ondes Varetægt hengiver sig,
+Vil finde, hvor han søger Hjælp, sin Undergang.
+    Da ofte ved den snare Vinge Duerne
+Fra blodig Død i Glentens Klør sig havde frelst,
+Saa greb nu denne Snaphans til at bruge List,
+Og sveg de værgeløse Dyr med saadan Snak:
+Hvi vil I dog henslide al jer Tid i Frygt?
+Udvælger mig til Konge, og jeg slutter Fred;
+Mod alle Farer eder trygt jeg skjerme skal.
+De troede det — til Glenten overgav de sig!
+Men næppe fik han Riget, før han Duer aad
+Til hverdags Kost, og øved med de grumme Klør
+Et rædsomt Herredømme blandt dem. En af dem,
+Der blev tilovers sukked da: Os skeer vor Ret.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Anden Bog</title>
+</head>
+<content>
+
+<text id="thaarupmr2026122932">
+<head>
+  <title>Forfatteren</title>
+  <firstline>Æsops Maneer i Smaafortællinger bestaaer</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122733"/>.</note>
+  </notes>
+  <source pages="18"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Æsops Maneer i Smaafortællinger bestaaer,
+Og ikke har hans Fabler anden Hensigt, end
+At bedre Menneskenes Daarlighed og Brøst,
+Og give Eftertanken Stof til Skærpelse.
+Ihvordan end den Spøg da er, som blier fortalt,
+Fornøjer den blot Øret, naaer sit Maal, da gjør
+Dens eget Indhold, ikke Autors Navn den god.
+Jeg nøje skal den Gamles Maade blive tro;
+Men om af Mit jeg stundum fletter noget ind,
+Thi lidt Forandring Sindet jo forlyste kan,
+Da beder jeg Dig, Læser, synes godt derom!
+Saa vil Du og, om denne Gunst opvejes kan
+Med Korthed, der i mange Ord ej roses vil,
+Thi mærk: hvorlunde Du den Lystne nægte skal,
+Hvad den Beskedne uanmodet gives bør.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122933">
+<head>
+  <title><num>I.</num>Tyren, Løven og Røveren</title>
+  <firstline>Paa Oxens Krop, den nylig fælded, Løven stod</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122734"/>.</note>
+  </notes>
+  <source pages="18-19"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa Oxens Krop, den nylig fælded, Løven stod;
+Da kom en ublu Røver, fordred Part deri.
+Du skulde faae den, svared Løven, plejed du
+<pb n="19" facs="053.jpg"/>Ej tage selv, og dermed jog han Knægten bort.
+Tilfældigviis en skyldfri Vandringsmand og kom
+Ad samme Vej, saae Dyret og tilbage foer.
+Men Løven sagde venligt til ham: Kom kun hid
+Og tag kun dristig, uden Frygt den Part, som din
+Beskedenhed fortjener; deelte Bradden saa
+Og søgte Skoven, for at give Manden Mod.
+    Et saare skjønt Exempel, og priisværdigt; dog
+Er den Beskedne fattig, rig den Graadige.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122934">
+<head>
+  <title><num>II.</num>Den gamle Kone og den unge Pige, som vare forelskede i en midaldrende Mand</title>
+  <firstline>At Damerne os Mandfolk stedse plyndred ud</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122735"/>.</note>
+  </notes>
+  <source pages="19"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+At Damerne os Mandfolk stedse plyndred ud,
+Hvad enten selv de elsked, eller elskedes,
+Det skal vi nu af Fabler lære, kan jeg troe.
+    En Mand af middel Alder falden var udi
+En snedig gammel Kones Garn, som vidste godt
+Med smagfuld Pynt at lægge Skjul paa sine Aar.
+Den sammes Hjerte og et dejligt Pigebarn
+Indtaget havde. Begge vilde holdes for
+Hans Jævninge i Alder; skiftedes da til
+At nappe Manden Haaret bort af Hovedet.
+Imedens han nu troede at friseres smukt
+Af Damerne, han skaldet fandt sig pludselig;
+Thi reent og bart ham Kjellingen de sorte Haar
+Udrykket havde, Pigen derimod de graae.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122935">
+<head>
+  <title><num>III.</num>Manden og Hunden</title>
+  <firstline>En arrig Hund ret hæsligt havde bidt en Mand</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122736"/>.</note>
+  </notes>
+  <source pages="20"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En arrig Hund ret hæsligt havde bidt en Mand;
+Han Brød i Blodet dypped og til Dyret smed,
+Fordi etsteds han havde hørt, at det var godt
+Mod slige Saar. Æsopus sagde da: Min Ven,
+Gjør aldrig det i flere Hundes Paasyn, at
+De ej os skulle æde levende, ifald
+De mærkede, at Arrighed fik saadan Løn.
+    De Ondes gode Lykke lokker flere til.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122936">
+<head>
+  <title><num>IV.</num>Ørnen, Katten og Vildsvinet</title>
+  <firstline>Sin Rede havde Ørnen bygt i Toppen af</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122737"/>.</note>
+  </notes>
+  <source pages="20-21"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Sin Rede havde Ørnen bygt i Toppen af
+En Eeg; i Træets Midte Katten fandt et Hul,
+Hvori den kasted Killinger; den vilde So
+Ved Roden laa og havde født en Griseflok.
+Men sligt tilfældigt Naboskab af Katten blev
+Ved List og skændig Ondskab nu forstyrret saa:
+Den op til Ørnens Rede steg: Der pønses paa
+Din Undergang, den mæler; ogsaa min maaskee
+Er nær, jeg Stakkel! Seer du ej den lumske So,
+Hvorledes Jorden dagligen hun roder op
+Om Træet? Hun at styrte det i Sinde har,
+For ned at vore Unger faae og dræbe dem.
+Da her den havde udbredt Frygt og Rædsel, krøb
+Den ned, hvor Soen havde lagt sin børsted’ Krop,
+Og taled saa: Stor Fare truer dine Børn;
+<pb n="21" facs="055.jpg"/>Thi naar du gaaer i Skoven med din spæde Flok,
+Vil Ørnen bort dig snappe alle Grisene.
+Da fyldt den havde ogsaa dette Sted med Skræk,
+Den sneg sig lumsk tilbage i sit sikre Hul.
+Om Natten den med lette Trin sig listed ud,
+Forsyned sig og sine Unger vel med Mad,
+Men, som af Angst, paa Udkig hele Dagen laa.
+Af Frygt for Faldet Ørnen Reden ej forlod,
+Af Angst for Rovet Soen ej af Stedet gaaer;
+Kort sagt, ihjel med deres Børn de sultede,
+Og tjente Kattens Unger til heel fed en Smaus.
+    Hvor meget Ondt tvetunget Mund forvolde kan,
+Advares her Godtroenhed og Letsind om.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122937">
+<head>
+  <title><num>V.</num>Kejseren og Slaven</title>
+  <firstline>I Rom der er en ganske egen Art af Folk</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122738"/>.</note>
+  </notes>
+  <source pages="21-22"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Rom der er en ganske egen Art af Folk,
+Som vimse rask i flittig Dovenskab omkring,
+Som stønne, puste, have meget travlt og dog
+Bestille ingen Verdens Ting, en Byrde for
+Sig selv, og saare ilde lidt af andre Folk;
+Dem vil jeg, er det muligt, bedre med en sand
+Fortælling, som fortjener al Opmærksomhed.
+    Kejser Tiberius var, paa en Rejse til
+Neapolis, ankommen til sit Lystslot ved
+Misenum. Af Lukullus dette Sted er bygt
+Paa Bjergets Top; til Venstre i det Fjærne sees
+Sikulisk Hav, til Højre det tyrrheniske.
+Her hændte det sig, at en af de Slaver, som
+<pb n="22" facs="056.jpg"/>I Forgemakket pleje staae opkiltede,
+Iført en Kjortel af pelusisk Bomuldstøj,
+Der slutted tæt til Kroppen og med Fryndser var
+Besat, som hang og dingled — medens Kejseren
+Spadsered i de skjønne Lystkvarterer: tog —
+En Kande, gav sig dermed til at stænke Vand
+Paa Jorden, som var meget hed og støvet just,
+Ej lidt af saadan Høflighed sig brystende.
+Man leer ham ud. Han derpaa til en ny Allee
+Ad kjendte Gange løber, stiller der og Støv.
+Nu Kejseren gjenkjender ham, forstaaer den Ting,
+Og Fyren alt indbilder sig, hvo veed hvad rart.
+Hør! raaber Fyrsten. Hurtig kom han springende,
+Oplivet af det sikre Haab om gavmild Gunst.
+Da nedlod sig den høje Kejser til en Spøg:
+Du fik ej stort udrettet, og din Flid er spildt;
+Hos mig et Ørefigen koster meget meer<footnote>Et Ørefigen da til Rom<br/>Var nok saa højt i Ære,<br/>Og vel saa stor en Lykke, som<br/>Assessor nu at være.<br/><w><!-- xref: Trykket angiver kun digterens navn. --><a poem="reenberg2026122546">Tøger Reenberg</a>.</w></footnote>.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122938">
+<head>
+  <title><num>VI.</num>Ørnen, Kragen og Skildpadden</title>
+  <firstline>Mod Mægtige er Ingen sikker nok, men om</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122739"/>.</note>
+  </notes>
+  <source pages="22-23"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Mod Mægtige er Ingen sikker nok, men om
+En Øretuder ogsaa med i Spillet er,
+Da styrter Alt, hvad Vold og Ondskab fælde vil.
+    I Vejret løfted Ørnen højt Skildpadden op,
+Men denne skjulte Kroppen i sit horned’ Huus,
+Og i saa trygt et Gjemme led den ingen Nød.
+<pb n="23" facs="057.jpg"/>Men Kragen kom igjennem Luften flyvende:
+Der snapped du med dine Klør heel fed en Steg,
+Den mæled; men om ikke jeg dig viste, hvad
+Her gjøres maa, forgæves da den Byrde dig
+Udmatte vil. Den Løfte fik om Part og gav
+Det Raad, at højt fra Stjernerne den haarde Skal
+Imod en Steen den skulde kaste; knustes den,
+Da blev det let at æde Kjødet. Ørnen fandt
+Den Tale god og gjorde det, som raadedes,
+Og nød med Lærerinden saa en herlig Smaus.
+Saaledes omkom ynkeligt det arme Dyr;
+Ej hjalp det, at Naturen gav den sikkert Skjold,
+Mod tvende ej den mægted at forsvare sig.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122939">
+<head>
+  <title><num>VII.</num>Muuldyrene og Røverne</title>
+  <firstline>To Muler gik med Byrder svært bepakkede</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122740"/>.</note>
+  </notes>
+  <source pages="23-24"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+To Muler gik med Byrder svært bepakkede;
+Den ene Vidiekurve bar med Penge i,
+Og Sække bar den anden, struttende af Korn.
+Hin med den rige Byrde løfted Næsen højt,
+Og klingled stolt med Bjælden, der om Halsen hang;
+Dens Følgesvend med jævne, sagte Skridt gik frem.
+Flux Røvere fra deres Baghold styrte ud,
+Og under Kampen ogsaa Mulen faaer et Saar.
+De Guldet tage, agte ej det ringe Korn.
+Nu jamred sig den Plyndrede, begræd sin Nød,
+Den Anden sagde derimod: Mig glæder det,
+At man mig ringeagted, thi jeg derved slap
+For Plyndring ej alene fri, men og for Saar.
+<pb n="24" facs="058.jpg"/>    Heraf kan sees, at Fattigdom er stedse tryg,
+Mens megen Rigdom Fare underkastet er.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122940">
+<head>
+  <title><num>VIII.</num>Hjorten og Køerne</title>
+  <firstline>Angst fra sit Skjul i Skovens Krat foer Hjorten op</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122741"/>.</note>
+  </notes>
+  <source pages="24-25"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Angst fra sit Skjul i Skovens Krat foer Hjorten op,
+Thi Jægere den hørte, vilde Døden flye,
+Og blind af Frygt til næste Landgaard iled hen,
+Hvor i den aabne Kostald hurtig ind den sprang
+Og skjulte sig. Ulykkelige! sagde da
+En Ko, hvad tænker du dog paa? Din visse Død
+Du jo imøde løber, naar du Mennesker
+Betroer dit Liv. Men Hjorten svared bedende:
+O, røber I mig ikke! seer jeg kun mit Snit,
+Kan snart igjen jeg smutte ud. Imidlertid
+Faldt Mørket paa, og Natten løste Dagen af.
+Med Foder kommer Røgteren, men seer den ej,
+Og ind og ud gaae Folkene, men ikke Een
+Den bliver vaer. Forvalteren nu ogsaa gaaer
+Igjennem Stalden — mærker heller ingen Ting.
+Heel glad begyndte Dyret alt de tavse Køer
+At takke for Herberget, som i Nødens Tid
+Hos dem den fandt. Da svared Een: Vi ønske vel
+At du maa slippe uskadt bort; men kommer han,
+Som haver hundred Øjne, da er du fortabt.
+Fra Aftensbordet Herren i det samme kom,
+Og da han nylig havde Kvæget magert seet,
+Saa gaaer han op til Baasen: Hvorfor er her dog
+Saa lidet Foder? ingen Strøelse? Det var
+Vel alt for stor Ulejlighed, den Spindelvæv
+<pb n="25" facs="059.jpg"/>At feje bort? Imedens Alt han efterseer,
+Han og paa Hjortens høje Horn et Øje faaer.
+Strax kalder han paa Folkene, befaler dem
+At dræbe den, og egner sig det Bytte til.
+    At Herren ene bedre seer sin Fordeel, end
+Alt Tyendet tilsammen, viser Fablen os.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122941">
+<head>
+  <title>Epilogus</title>
+  <firstline>Athen en Støtte rejste for Æsops Genie</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122742"/>.</note>
+  </notes>
+  <source pages="25"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Athen en Støtte rejste for Æsops Genie
+Og satte paa et evigt Postament en Træl;
+Man skulde see, at Ærens Vej staaer aaben for
+Enhver, at Ros bør ydes ikke Byrd, men Dyd.
+Han forekom mig, at jeg ej den Første blev,
+Thi har jeg søgt, at ikke dog den Eneste
+Han skulde være, hvilket blev tilbage kun.
+Ej dette er Misundelse, men Kappelyst.
+Om Latium mit Arbejd Yndest skjenke vil
+Man flere har at sætte da mod Grækenland.
+Vil Avind end forringe mig min Flid, ej skal
+Den røve mig Bevidsthed om Fortjeneste.
+Dersom min Stræben kommer Dig for Øje, og
+Du finder disse Fabler digtede med Kunst,
+Da skal min Lykke rydde alle Klager bort.
+Men om mit lærde Arbejd skulde møde Folk,
+Der fødtes frem til Lyset paa en ublid Dag,
+Der due ej til andet end at hakke paa
+De Mennesker, som ere bedre end de selv,
+Da vil jeg hærde Hjertet imod Skæbnens Slag,
+Indtil Fortuna skammer ved sin Uret sig.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Tredie Bog</title>
+</head>
+<content>
+
+<text id="thaarupmr2026122942">
+<head>
+  <title>Prolog til Eutychus</title>
+  <firstline>Om Du har Lyst til Phædri Skrifters Læsning, da</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122743"/>.</note>
+  </notes>
+  <source pages="26-28"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Om Du har Lyst til Phædri Skrifters Læsning, da,
+Min Eutychus, tilsidesæt al anden Sag,
+At Tanken fri kan føle Fablens skjulte Fynd.
+Men dine Aandsprodukter, siger Du, dog ej
+Fortjene, at for deres Skyld jeg spilde skal
+Et Øjeblik fra mine Pligters Øvelse.
+Da har Du heller ingen Grund til, i Din Haand
+At tage, hvad til travle Øren ej blev sagt.
+Kanskee Du svarer: Muligt kan jeg Stunder faae,
+Da lettes Sindet, føler og til Læsning Lyst.
+Men, kjære Ven, mon dumme Poesier Du
+Da heller læse vil, end tænke paa Dit Huus,
+Besøge Dine Venner, underholde med
+Din Kone Dig, forfriske Sindet, hvile ud
+Dit Legem, at Du siden gaaer med større Lyst
+Igjen til vante Dont? Nej! saadan Leveviis
+Maa plat forandres, dersom Du vil træde ind
+I Musernes det hellige Tempel. Jeg, som dog
+Saae Dagens Lys paa Toppen af pierisk Bjerg,
+Hvor høje Mnemosyne ni Gang’ svanger blev
+<pb n="27" facs="061.jpg"/>Med Sangens Chor ved Tordneren, ved Jupiter —
+Ja jeg, som fødtes næsten udi Skolen selv,
+Som Havesygen ganske ud af Hjertet rev,
+Som hengav mig med megen Ros til dette Liv:
+Jeg sættes desuagtet knapt blandt Digterne!
+Hvad mener Du da, saadan Een vil blive til,
+Som ene Penge dynger op af al sin Magt,
+Som heller smager sød Profit, end spilder Tid
+Med nogen aandlig Sysselsættelse? Men hvad
+Der end vil skee, som Sinon sagde, da han blev
+Ført frem for Trojas Konge; er jeg dog til Sinds,
+Den tredie Bog at skrive i Æsops Maneer,
+Og vil den Dig tilegne, værdige og højt
+Fortjente Mand! Hvis læse den Du vil, da skal
+Det glæde mig; hvis ikke — Efterverdenen
+Dog i det mindste finder Moro i mit Verk.
+    Nu skal jeg ganske kortelig fortælle Dig,
+Hvorfore Fablens Digtart blev opfunden. Da
+Æsopus i sin Trældom voved ikke frit
+At sige, hvad han vilde, saa indklædte han
+I Fabler sine Følelser; ved sindrig Skæmt
+Han undgik altsaa onde Tunger. Jeg hans Sti
+Til Vej har banet, digtet fleer endnu, end han
+Sig efterlod, og nogle til Ulykke for
+Mig selv. Ja, havde jeg en anden Klager, end
+Sejan, et andet Vidne, derpaa endelig
+En anden Dommer, vilde jeg bekjende, at
+Jeg havde alt det meget Ondt fortjent, og ej
+Jeg lindred da med denne Medicin min Sorg!
+<pb n="28" facs="062.jpg"/>    Om nogen af Mistænksomhed vil tage fejl
+Og troe, at det, som Alle sagdes, gjælder ham;
+Han daarlig den Bevidsthed blotter, at det traf.
+Ej desto mindre vil jeg og for saadan Een
+Mig vide undskyldt; thi min Hensigt ikke er
+At gjennemhegle nogen vis Person, men kun
+At skildre Menneskenes Liv og Sæder tro.
+Maaskee man siger, noget svært jeg paatog mig.
+Har Phrygeren Æsopus, Scythen Anachars
+Ved Vid dog kunnet stifte sig et evigt Navn,
+Hvi skulde jeg da, som det lærde Grækerland
+Er nærmere, ved søvnig Dorskhed svigte vel
+Mit Fædrelands Berømmelse? Kan Thracernes
+Nation jo dog opregne sine Digtere!
+En Søn af Digterguden selv jo Linus var,
+Og af en Muse fødtes Orpheus jo, som ved
+Sin Sang bevæged Stene, tæmmed vilde Dyr,
+Mens Hebrus’ Bølger standsed henrykt ved hans Spil.
+Bort derfor, gusten Avind! spildt er hvert dit Suk,
+Thi ogsaa mig tilkommer Plads blandt Digterne!
+    Bevæget Dig til Læsning har jeg da, og nu
+Jeg beder, fæld med vante Sandheds Sind din Dom.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122943">
+<head>
+  <title><num>I.</num>Kjellingen og Vinkarret</title>
+  <firstline>En Kjelling saae et udtømt Vinkar liggende</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122744"/>.</note>
+  </notes>
+  <source pages="28-29"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Kjelling saae et udtømt Vinkar liggende,
+Som af falernisk Bærme fra sit ædle Leer
+End rundt omkring en yndig Lugt udspredede.
+Den snused hun begjerlig op i Næsen, og
+<pb n="29" facs="063.jpg"/>Udraabte: O, du søde Duft! hvad rart har dog
+Ej været her, mens Lævningen end saadan er!
+    Hvad her jeg mener, sige den, som kjender mig.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122944">
+<head>
+  <title><num>II.</num>Pantheren og Hyrderne</title>
+  <firstline>Foragtet Mand som oftest Gjengjæld gjøre kan</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122745"/>.</note>
+  </notes>
+  <source pages="29"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Foragtet Mand som oftest Gjengjæld gjøre kan.
+    En Panther af Vanvare faldt ned i en Grav.
+Det saae paa Marken Bønderne; endeel af dem
+Med Knipler slog det arme Dyr, endeel med Steen
+Belæssed det; men andre Medynk følte dog,
+Den omkom jo, om ogsaa Ingen skaded den,
+Og kasted Brød til Livets Ophold for den ned.
+Det bliver Nat. Enhver gaaer rolig hjem til Sit,
+I Tanke, næste Morgen død at finde den.
+Men da den fik de matte Kræfter hvilet ud,
+Befrier den med et hurtigt Spring af Grøften sig,
+Og iler til sit Leje saa med snare Skridt.
+Faa Dage efter rasende den flyver frem
+Og dræber Kvæget, myrder dem, som vogte det,
+Og i sin Harme ødelægger Rub og Stub.
+Da bade de, som havde skaanet Dyret før,
+I Angsten kun om deres Liv, ej ændsende
+Alt andet Tab; men Pantheren dem svarede:
+Jeg husker nok, hvo kasted Steen paa mig, saa og
+Hvo gav mig Brød; thi frygter ikke I! kun dem,
+Som mig fornærmed, kommer jeg som Fjende nu.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122945">
+<head>
+  <title><num>IV.</num>Abehovedet</title>
+  <firstline>Een saae en Abe hænge hos en Slagter blandt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122747"/>.</note>
+  </notes>
+  <source pages="30"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Een saae en Abe hænge hos en Slagter blandt
+De andre Sulevare: Hvordan smager den?
+Han spør. Da siger Slagteren for Løjers Skyld:
+Jeg svarer for, at Smagen er som Hovedet.
+    Meer latterligt er dette Svar, troer jeg, end sandt.
+Thi mange fandt jeg smukke vel, men onde dog,
+Og mange stygge kjendte jeg, men brave Folk.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122946">
+<head>
+  <title><num>V.</num>Æsopus og Gadestrygeren</title>
+  <firstline>Af Medgang mange føres i Fordærvelse</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122748"/>.</note>
+  </notes>
+  <source pages="30"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Af Medgang mange føres i Fordærvelse.
+    En Gadestryger kasted paa Æsop en Steen.
+Godt truffet! sagde denne, gav en Skilling ham;
+Jeg har saamænd ej mere, vedblev han, dog vil
+Jeg vise dig, hvor du kan faae; her kommer just
+En rig og fornem Herre. Kast nu og paa ham
+En Steen; han vil vist bedre kunne lønne dig.
+Hin lod sig overtale til at gjøre saa;
+Men Haabet skuffed denne Gang hans Ubluhed,
+Thi strax man greb den gode Karl og hængte ham.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122947">
+<head>
+  <title><num>VI.</num>Fluen og Muuldyret</title>
+  <firstline>Paa Vognens Stang sad Fluen, skjeldte Mulen ud</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122749"/>.</note>
+  </notes>
+  <source pages="30-31"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa Vognens Stang sad Fluen, skjeldte Mulen ud,
+Som trak: Hvor er du seen dog, vilt du ikke gaae!
+<pb n="31" facs="065.jpg"/>Vogt dig, at jeg ej stikker dig paa Halsen med
+Min Braad. Men Mulen svared: Ej om dine Ord
+Jeg bryder mig; ham frygter jeg, som sidder paa
+Det første Sæde, styrer med sin sejge Pidsk
+Det Aag, jeg bær, og rykker mig i Bidslet, saa
+Det hvide Skum af Munden løber mig. Thi hold
+Du op kun med dit dumme Pral; fuld vel jeg veed
+Naar der skal sagte gaaes, naar der løbes skal.
+    Med rette jeg i denne Fabel leer af dem,
+Som grueligt med Trusler kaste om sig, men
+Ej mægte at udføre deres store Ord.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122948">
+<head>
+  <title><num>VII.</num>Hunden og Ulven</title>
+  <firstline>Hvor sødt det er at være fri, jeg vise vil</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122750"/>.</note>
+  </notes>
+  <source pages="31-32"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor sødt det er at være fri, jeg vise vil.
+    En mager og forsulten Ulv tilfældigviis
+Engang med Hunden mødtes, som var tyk og fed.
+Man hilser, bliver staaende, begynder paa
+En Pasiar: Hvor kommer det, Hr. Ven, du er
+Saa trivelig? Hvor henter du dig saadan en
+Borgmestermave, medens jeg, den større dog
+Og stærkere, kreperer næsten reent af Sult?
+Du, siger Hunden ærlig, faaer og samme Kost,
+Ifald du gjør min Herre lige Tjeneste.
+Og hvad for een? Du passe skal paa Dørene
+Og jage Tyve fra vort Huus ved Nattetid.
+Det vil jeg nok; nu maa jeg døje Kuld og Slud,
+Og føre et elendigt Liv i Skovene.
+<pb n="32" facs="066.jpg"/>Hvor mageligt, at leve under Tag og ej
+Behøve Møje for at mættes rigeligt!
+Saa kom da med. Imens de gaae, blier Ulven vaer,
+At Hundens Hals er ganske bar af Lænkens Slid.
+Hvoraf er det, min søde Ven? Af ingen Ting.
+Mig kan du sagtens sige det. Fordi jeg er
+En Smule hidsig bindes jeg om Dagen, at
+Jeg sove skal, og vaage naar det bliver mørkt.
+Mod Aften løser man mig, og jeg gaaer, hvorhen
+Jeg lyster. Uanmodet Brød man bringer mig,
+Og Herren fra sit eget Bord mig giver Been,
+Og Husets Folk mig store Stumper slænge hen,
+Ja, alt det Suul, de ikke gide spise selv.
+Saaledes faaer jeg uden Møje fyldt min Bug.
+Men, har du Lov at løbe frit, hvorhen du vil?
+Nej ej saa ganske. Da, mit gode Hund, behold
+Kun for dig selv den Lykke, som du priser saa.
+Jeg ej endog for Kongenavn vil være Træl!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122949">
+<head>
+  <title><num>VIII.</num>Broderen og Søsteren</title>
+  <firstline>Lyd Fablens Raad og ofte see dig selv i Spejl</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122751"/>.</note>
+  </notes>
+  <source pages="32-33"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Lyd Fablens Raad og ofte see dig selv i Spejl!
+    En Mand en Datter havde, som var meget styg,
+Men havde og en saare smuk og dejlig Søn.
+Engang, da begge leged, saae de sig udi
+Et Spejl, som laa paa deres Moders Sofa just.
+Han gjør sig af Skjønhed til, hun bliver vred,
+Og kan ej udstaae Broderens indbildske Skæmt,
+<pb n="33" facs="067.jpg"/>Men tager Alt (hvad andet vel?) for bare Spot.
+For nu igjen at ærgre ham, til Faderen
+Hun løber hen og klager meget iversyg
+Paa Sønnen, som, uagtet han et Mandfolk var,
+Befatted sig med Fruentimmersager dog.
+Men han omfavned begge to og kyssed dem,
+Sin Kjærlighed imellem begge delende,
+Og sagde: Spejler eder daglig, mine Børn,
+Du, at din Skjønhed plettes ej af Lasterne;
+Du, at ved Dyd dit Ansigt du forskjønne kan.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122950">
+<head>
+  <title><num>IX.</num>Sokrates til sine Venner</title>
+  <firstline>Kun Navn af Ven er hyppigt, sjælden er en Ven</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122752"/>.</note>
+  </notes>
+  <source pages="33"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Kun Navn af Ven er hyppigt, sjælden er en Ven.
+    Da Sokrates et lidet Huus sig bygge lod
+(At døe som han jeg frygted ej, for samme Ros,
+Og veg for Had, frikjendte man min Aske kun);
+Da sagde, som det plejer gaae, af Mængden Een,
+Jeg veed ej hvem: Du store Mand vil bygge dig
+Saa trangt et Huus? Men Sokrates ham svarede:
+Gid jeg med sande Venner kunde fylde det.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122951">
+<head>
+  <title><num>X.</num>Digteren om at troe og ikke troe</title>
+  <firstline>At troe er farligt, ligeledes ej at troe</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122753"/>.</note>
+  </notes>
+  <source pages="33-36"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+At troe er farligt, ligeledes ej at troe.
+Exempler jeg paa begge Dele vise skal.
+<pb n="34" facs="068.jpg"/>Man troede Phædra, derfor omkom Hippolyt;
+Kassandra ej blev troet, thi faldt og Ilium.
+Man Sandhed altsaa nøje bør udgrandske, før
+Man overilet fælder nogen uret Dom.
+Men at du, naar fra fabelfulde Oldtid jeg
+Beviset henter, ej skal tvivle, vil jeg dig
+Fortælle noget, som jeg selv oplevet har.
+    En Mand, der ømt sin Hustru elsked, og sin Søn
+Beredte alt de Voxnes Toga, blev af sin
+Frigivne Træl i Eenrum henført; denne Karl,
+Som haabed, at han efter Sønnen Arving var,
+Nu løj om Drengen meget Ondt, men mere om
+Den kyske Kones Troløshed, og lagde til,
+Hvad godt han vidste smerted mest den Elskende,
+At tit der kom en Boler ind til hende, samt
+At om hans Huus en lumpen Snak i Omløb var.
+Af Harm optændt ved saadan falsk Anklage, lod
+Nu Manden som han rejste til sit Landsted, men
+I Byen blev dog hemmeligt. Om Natten traad
+Han ind ad Døren pludselig, gik lige til
+Sin Kones Sovekammer, hvor just Moderen
+For Sønnen havde Anstalt gjort, at der han sov;
+Thi nu hun vaagent Øje holdt med Ynglingen.
+Mens efter Lys man leder, løber hid og did,
+Kan i sin vilde Harme han ej styre sig,
+I Mørke hen til Sengen farer, finder der
+Det kortafskaarne Hovedhaar, og jager saa
+I Sønnens Bryst det skarpe Staal, hævntørstende.
+Der bringes Lys. Han kjender nu sin Søn og seer
+<pb n="35" facs="069.jpg"/>Sin kyske Hustru sovende i Værelset,
+Thi i det første dybe Blund hun mærked ej,
+Hvad foregik; og straffer da sig selv paa Stand
+Og styrter i det Sværd sig, som lettroende
+Han havde draget. Konen blev anklaget nu,
+Indstævnet, slæbt for Centumvirerne i Rom.
+Den onde Træl fik hende, den Uskyldige
+Mistænkt, at hun det havde gjort, for Midlerne
+Til sig at bringe. Dog Beskyttere hun fandt,
+Som kraftigt af den skyldfri Kvindes Sag sig tog.
+Kejser Augustus bades da af Dommerne
+Om Hjælp, thi dem ej deres Eed tillod i slig
+En Uvished at fælde nogen Dom; de selv
+Af denne Vilderede ej formaaede
+At slippe ud. Han Lys i Løgnens Mørke saae,
+Og fandt den sikre Sandheds Kilde: Slaven er
+Ulykkens Aarsag, taled han; han lide Straf.
+Thi hun, berøvet ikke blot sin Søn, men og
+Sin Huusbond, til vor Medynk trænger snarere,
+End til at blive domfældt, mener jeg; og om
+Slig løs Beskyldning Manden havde undersøgt
+Og taget Masken af den Løgners Ansigt, ej
+Han da ved saa bedrøvelig en Daad sit Huus
+I Bund og Grund dog skulde have ødelagt.
+    Foragt, o Øre, Intet, men dog troe ej strax!
+Thi ogsaa den kan være ond, som bedst du troer,
+Imedens Svig bekæmper den Uskyldige.
+    Tillige lære dette den Enfoldige,
+<pb n="36" facs="070.jpg"/>At andres Mening ej hans Dom bestemme bør;
+Thi Menneskenes Egenkjærlighed, som dog
+Er stedse ueens, følger enten kun sin Gunst,
+Hvad heller og sin Misgunst. Derfor ikkun den
+Du mene ret at kjende, som du prøvet har.
+    Jeg noget meer vidtløftigt dette har udført,
+Thi ved min vante Korthed har jeg somme stødt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122952">
+<head>
+  <title><num>XI.</num>Gildingen og Spotteren</title>
+  <firstline>En Gilding med en Spotter trættedes engang</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122754"/>.</note>
+  </notes>
+  <source pages="36"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Gilding med en Spotter trættedes engang,
+Som, ej at tale om anden løse Snak
+Samt overgivne Skjeldsord, og bebrejded ham
+Hans legemlige Mangel. Ja, der traf du just,
+Hin svarer, det, som smerter mest mig, efterdi
+Jeg Vidner paa, at Uret du mig gjør, ej har.
+    Hvi laster du, o Daare! mig for Skæbnens Skyld?
+Kun det, som selv man paadrog sig, kan kaldes Skam.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122953">
+<head>
+  <title><num>XII.</num>Kyllingen og Perlen</title>
+  <firstline>Idet en Hanekylling paa en Møgdyng’ om</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122755"/>.</note>
+  </notes>
+  <source pages="36-37"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Idet en Hanekylling paa en Møgdyng’ om
+En Smule Æde søgte, den en Perle fandt.
+O, hvorfor blev, saa udbrød den, slig prægtig Ting
+Saa slet henslængt? Ja, havde dig en Kjender seet,
+Da straaled du alt længe i din fordums Glands.
+Hvi skulde jeg dig finde? Mig langt kjærere
+<pb n="37" facs="071.jpg"/>Lidt Æde havde været. Hverken jeg kan dig,
+Ej heller du mig gjøre allermindste Gavn.
+    Jeg dette dem fortæller, som mig ej forstaae.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122954">
+<head>
+  <title><num>XIII.</num>Bierne og Humlerne for Gedehamsens Domstol</title>
+  <firstline>Da Bierne i Stammen af et Egetræ</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122756"/>.</note>
+  </notes>
+  <source pages="37"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Bierne i Stammen af et Egetræ
+Sig havde Honningkager lagt, fremstode de
+Uduelige Humler, gjorde Paastand paa,
+At det var deres. Sagen kom og til Proces.
+I Retten Gedehamsen præsiderede,
+Som var med begge Arter saare vel bekjendt.
+Den saadant Vilkaar foreslog de Stridende:
+Ej ulig er jer Skikkelse, og Farven eens,
+Den Sag er derfor ogsaa højst betænkelig,
+Men for at jeg ej uforsigtig synde skal
+Imod min Eed, saa henter tvende Kuber hid
+Og gyder Honning udi Voxet, at man dog
+Af Smagen og af Kagens Form kan faae at see,
+Hvo disse vel, om hvilke Striden er, har gjort.
+Det Forslag syntes Humlerne heel ilde om,
+Men Bierne antoge det, og fældtes da
+Af Gedehamsen denne Dom: Man seer nu klart,
+Hvo ej kan gjøre saadant Arbejd, og hvo kan;
+Jeg Bierne tilkjender derfor deres Verk.
+    Jeg skulde denne Fabel have forbigaaet,
+Om Humlerne det givne Vilkaar havde holdt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122955">
+<head>
+  <title><num>XIV.</num>Den legende Æsopus</title>
+  <firstline>Æsop med Nødder leged i en Drengeflok</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122757"/>.</note>
+  </notes>
+  <source pages="38"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Æsop med Nødder leged i en Drengeflok.
+En Attiker, som dette saae, blev staaende
+Og loe ham ud som halvgal. Da han mærked det
+Den Gamle, som med større Grund af andre Folk
+Dog kunde lee, end blive selv udleet, tog
+Han frem en Bue, slapped Strængen, lagde den
+Paa Gaden ud og sagde: Hør, du Kloge! gæt,
+Hvad dette skal betyde. Folk omstimler dem.
+Hin længe staaer og piner sig, men kan dog ej
+Den givne Gaade løse, giver tabt tilsidst.
+Den overlægne Viismand lærte ham det da:
+Om Buen stedse holdes spændt, den brister let,
+Men slappes den, da nytter den dig, naar du vil.
+    Saa bør man stundom muntre Sindet lidt ved Leg,
+Det bliver bedre oplagt til at tænke da.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122956">
+<head>
+  <title><num>XV.</num>Hunden og Lammet</title>
+  <firstline>Iblandt en Flok af Geder Lammet brægede</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122758"/>.</note>
+  </notes>
+  <source pages="38-39"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Iblandt en Flok af Geder Lammet brægede.
+Da sagde Hunden: Lille Nar! du tager fejl,
+Din Moder er jo ikke her, og peged hen
+Paa nogle Faar, som græssed fjernt og for sig selv.
+Ej efter hende leder jeg, var Svaret, som
+Undfanged da hun følte Lyst, bar derpaa den
+Ukjendte Byrde, indtil Fødselstiden kom,
+<pb n="39" facs="073.jpg"/>Og gav saa paa det modne Foster Slip tilsidst;
+Men hende, som mig rækker sine Yvre frem,
+Ernærer mig med deres Mælk og stjæler den
+Fra sine egne, for at jeg ej mangle skal.
+Dog hende, som dig fødte, bør du elske mest.
+Nej, ikke saa! Hvor vidste hun, om sort jeg blev
+Hvad heller hvid? Men sæt og, at hun vidste det,
+Da var det vist en meget stor Velgjerning, at
+Et Væderlam jeg fødtes og nu vente maa
+Paa Slagteren hvert Øjeblik! Hvi skal dog hun,
+Som andet, end at føde mig, ej mægtede,
+Mig være mere kjær, end hun, som ynkedes,
+Da hjælpeløs jeg henslængt laa, og viser mig
+Saa megen Ømhed, tvungen ej, men af sig selv?
+Thi Godhed kun, og ikke Blodet, Mødre gjør.
+    Forfatteren ved disse Vers bevise vil,
+At tit imodstaaer Mennesket Naturens Lov,
+Men derimod kan vindes ved Velgjerninger.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122957">
+<head>
+  <title><num>XVI.</num>Græshoppen og Natuglen</title>
+  <firstline>Hvo ikke efter andre Folk sig rette vil</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122759" verses="1-18"/>.</note>
+  </notes>
+  <source pages="39-40"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo ikke efter andre Folk sig rette vil,
+Maa for det meste lide for sin Stolthed Straf.
+    Græshoppen ved sin Støjen højst besværlig var
+For Uglen, som i Mørket henter sig sin Kost,
+Og hele Dagen sover i sin hule Green.
+Den bades om at tie, men skreg meget meer
+End før, og da den nok en Gang anmodedes,
+<pb n="40" facs="074.jpg"/>Saa blev det blot end værre. Uglen, da den saae,
+At intet hjalp, og at dens Ord foragtedes,
+Med denne Krigslist Sladrersken i Flanken faldt:
+Da jeg kan ikke sove for din Syngen, som
+Man skulde troe var Toner fra Apollos Luth,
+Vil jeg den Nektar drikke, som mig Pallas nys
+Har givet. Kan den smage dig, saa kom og gjør
+Mig Selskab. Hin, som brændte just af Tørst, fik ej
+Saasnart sin Stemme høre rost, før strax den sprang
+Begjerlig til; men Uglen af sit Hul udfoer,
+Fik fat paa denne Skraalehals, og dræbte den.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122958">
+<head>
+  <title><num>XVII.</num>Træerne under Gudernes Beskyttelse</title>
+  <firstline>Engang udvalgte Guderne de Træer, som</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122760"/>.</note>
+  </notes>
+  <source pages="40-41"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Engang udvalgte Guderne de Træer, som
+De havde Lyst at tage i Beskyttelse.
+I Egen Zeus, i Myrten Venus fandt Behag,
+I Laurbærtræet Phøbus, og Cybebe i
+Den ranke Gran, i højen Poppel Herkules.
+Minerva med Forundring spurgte, hvi de dog
+Kun toge Ufrugtbare? Zeus tog Ordet da
+Og gav til Grund: Det ellers vilde synes som
+Om vi for Frugten saalgte denne Ære bort.
+For mig man kan, i Sandhed, sige, hvad man vil;
+For Frugtens Skyld mig Olietræet kjærest er.
+Da sagde Guders høje Fader: O, mit Barn!
+<pb n="41" facs="075.jpg"/>Med Rette blier du kaldet viis af alle; thi
+Om det, vi gjøre, nytter ej, hvad er vor Ros?
+    Gjør intet, lærer Fablen, som ej gavne kan.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122959">
+<head>
+  <title><num>XVIII.</num>Paafuglen til Juno</title>
+  <firstline>Paafuglen kom til Juno heel fortrydelig</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122761"/>.</note>
+  </notes>
+  <source pages="41"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paafuglen kom til Juno heel fortrydelig,
+Fordi hun Nattergalens Toner gav den ej:
+Dens Sang fortryller alles Øren, medens man,
+Ad mig, saasnart jeg Næbbet lukker op, kun leer.
+Gudinden, for at trøste den, gjensvarede:
+Men du i Skabning Prisen vandt, i Størrelse;
+Smaragdens Glands gjenstraaler fra din skjønne Hals,
+Og du jo kan en Hale folde ud, hvis Fjær
+Med alle Diamantens Farver maledes.
+Jomænd! den stumme Skjønhed hjælper mig vel stort,
+Naar jeg i Stemmen tabe maae. Det Skæbnen er,
+Som eder har forskjellig Rolle givet; du
+Fik Skjønhed, Ørnen Styrke, Nattergalen Sang,
+Og Kragen gode Varsler, Ravnen Spaadomskraft;
+Enhver af disse med sin Lod fornøjet er.
+    Tragt ikke efter, hvad der ej blev givet dig,
+At skuffet Haab til Klage ej nedsynke skal.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122960">
+<head>
+  <title><num>XIX.</num>Æsopus til Snakkeren</title>
+  <firstline>Æsop, hvis Herre havde ikke andre Folk</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122762"/>.</note>
+  </notes>
+  <source pages="41-42"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Æsop, hvis Herre havde ikke andre Folk,
+Befaling fik at lave Maden tidligt til.
+<pb n="42" facs="076.jpg"/>For Ild at faae i flere Huse han gik ind,
+Og fik sin Lampe endelig etsteds dog tændt.
+Den lange Vej, han havde haft, mens han gik om,
+Forkorted han, og over Torvet Gjenvej skjød.
+En Snakker mellem Folket der tilraabte ham:
+Hvad vil du midt paa Dagen dog med Lys, Æsop?
+Et Menneske jeg søger, svared han og gik
+Saa hjem i Hast. Hvis Spørgeren sig disse Ord
+Til Hjerte tog, han sandelig fik vide, at
+Den Gamle holdt ham ikke for et Menneske,
+Fordi han kom saa ubetids med Spøg til Een,
+Han kunde see, ej havde til at gantes Tid.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122961">
+<head>
+  <title>Epilogus</title>
+  <firstline>Endnu endeel jeg havde vel at skrive, men</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122763"/>.</note>
+  </notes>
+  <source pages="42-43"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Endnu endeel jeg havde vel at skrive, men
+Med Flid jeg lader være, først fordi jeg ej
+Dig til Besvær vil falde, da Dit Sind jo dog
+Adspredes af saa mange Slags Forretninger;
+Dernæst for, om en anden sig forsøge vil
+I samme Digtart, at der da en Smule dog
+Til ham kan være; hvorvel Aaren er saa rig,
+At Jernet før vil fattes Smed, end Smeden Jern.
+Giv nu, jeg beder, Lønnen, som Du loved for
+Min Korthed mig, i Gjerningen nu viis Dit Ord!
+Thi daglig kommer Livet Døden mere nær —
+Jo længere Du altsaa skyder Tiden ud,
+Jo mere den fortærer af Velgjerningen,
+Desmindre faaer jeg. Derimod om Tingen snart
+<pb n="43" facs="077.jpg"/>Du afgjør, bliver Nytten mere varig, og
+Jo før begyndt, deslængere jeg nyde kan.
+Imedens end en liden Rest tilovers er
+Af mit ej lykkelige Liv, er Tid til Hjælp:
+Men bliver jeg af Alder kraftesløs engang,
+Forgæves kun Din Godhed da vil staae mig bi,
+Ej da formaae Velgjerninger at gavne mig;
+Den nære Død da kommer, kræver ind sin Gjæld. —
+Dog daarligt var det, længer at anraabe Dig,
+Du af Dig selv er ynksom og medlidende.
+En aabenbar Forbryder tit jo Naade fik,
+Hvor meget mere billigt, at en skyldfri Mand
+Den faaer? Det før var andres Tour, nu er det Din,
+Og til en anden kommer Raden saa igjen.
+Afgjør min Sag da som Samvittighed og Eed
+Tilstæder det, og glædes lad mig ved din Dom!
+Jeg overskrider Maalet, som jeg satte mig;
+Men vanskeligt et oprørt Sind sig styre kan,
+Som er sig sin Uskyldighed bevidst og dog
+Af skadelystne Fjender lider Overlast.
+Af hvilke? spør Du. Tidens Løb vil vise det.
+Som Barn engang jeg læste den Sentents: Det er
+En rædsom Synd, om ringe Mand tør mukke lydt.
+Den husker jeg, saa længe min Forstand jeg har.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Fjerde Bog</title>
+</head>
+<content>
+
+<text id="thaarupmr2026122962">
+<head>
+  <title>Prologus til Particulo</title>
+  <firstline>Mit Verk at ende havde jeg besluttet, i</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122764"/>.</note>
+  </notes>
+  <source pages="44-45"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Mit Verk at ende havde jeg besluttet, i
+Den Hensigt, at og andre kunde have Stof;
+Men hos mig selv jeg saadan Plan forkastet har,
+Thi om en anden bejle vil til samme Ros,
+Hvor skulde han udfinde, hvad jeg gik forbi,
+At Lyst han fik, til dette just at give ud?
+Enhver sin egen Tankegang desuden har,
+Sit eget Anstrøg; altsaa ej Letsindighed
+Bevæged mig, men modent Overlæg, til nu
+Igjen at skrive. Og da Du, Particulo!
+Behag i disse Fabler finder (dem jeg ej
+Æsopi kalder, men æsopiske; kun faa
+Har han os givet, flere jeg fortæller, vel
+I hans Maneer, men deres Indhold er dog nyt):
+Saa læs, naar Du faaer Stunder, denne fjerde Bog.
+Vil end misundelige Folk beklikke den,
+Saa lad dem kun, de gjøre mig ej efter dog.
+Mig er det meer end Ros nok, at dog Du og de,
+Der ligne Dig, optegne lade mine Ord,
+<pb n="45" facs="079.jpg"/>Og til en lang Erindring værdig dømme mig;
+Thi om Ulærdes Bifald skjøtter jeg ej stort.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122963">
+<head>
+  <title><num>I.</num>Æslet og Cybebes Præster</title>
+  <firstline>Hvo fødtes i usalig Stund, tilbringer ej</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122765"/>.</note>
+  </notes>
+  <source pages="45"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo fødtes i usalig Stund, tilbringer ej
+Et sorgfuldt Liv alene, men endogsaa død
+Forfølger den ubøjelige Skæbne ham.
+    Cybebes Præster plejed, naar de drog omkring
+Paa Tiggeri, at føre med et Æsel, som
+Var deres Pakkenilleker. Da dette Dyr
+Af Slid og Slæb og dertil Prygl hendøde, trak
+De Huden af og gjorde Trommer sig deraf.
+Da Een kort efter spurgte dem: Hvor har I gjort
+Af eders Yndling? taled de paa denne Viis:
+Han tænkte vist, at efter Døden slap han fri,
+Men see! han dog, kun paa en ny Maneer, faaer Prygl.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122964">
+<head>
+  <firstline>Du synes, at jeg skæmter; ganske rigtigt: thi</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122766"/>.</note>
+  </notes>
+  <source pages="45-46"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+    Du synes, at jeg skæmter; ganske rigtigt: thi
+Naar intet bedre haves, lidt jeg leger med
+Min Pen. Men dog betragte du lidt nøjere
+Min Smule Spas, og hvilken Lære seer du da
+Ej skjult derunder! Ikke altid er det saa,
+Som man vil synes; første Indtryk skuffer let;
+Et øvet Blik kun bliver vaer, hvad der med Flid
+Udi de indre Kroge gjemtes. At man nu
+Ej mene skal, jeg sagde sligt for ingen Ting,
+Saa vil en liden Fabel jeg fortælle om
+Hvorledes Væslen bar sig ad med Musene.
+<pb n="46" facs="080.jpg"/><nonum><center>II.</center></nonum>
+<nonum><center>Væslen og Musene.</center></nonum>
+Af Aar og Alder kraftesløs ej Væslen meer
+De rappe Muus indhente kunde; derfor han
+I Meel sig vælted, slængte derpaa skjødesløst
+Sig hen et Sted, hvor mørkt det var. Nu kom en Muus
+Og tænkte, det var Æde, sprang derhen, men faldt
+I Snaren og led Døden. Ligeledes blev
+En anden myrdet, derpaa og en tredie.
+Dem fulgte flere; endelig en vindtør Muus,
+Som ofte havde undflyet Musefælderne,
+Og langt fra saae den snilde Fjendes List, udbrød:
+Gak han, Hr. Ven, ad Pokker til, for Meel han er!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122965">
+<head>
+  <title><num>III.</num>Ræven og Druen</title>
+  <firstline>Af Sult opmuntret Ræven sprang af al sin Magt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122767"/>.</note>
+  </notes>
+  <source pages="46"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Af Sult opmuntret Ræven sprang af al sin Magt
+Op til en Drue, hvilken højt paa Ranken sad.
+Da han ej kunde naae den, gik han, sigende:
+Endnu den ej er moden, smager altsaa suurt.
+    Den, som forringer, hvad han ikke kan opnaae,
+Hvor gjerne han end vilde, see sig her i Spejl!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122966">
+<head>
+  <title><num>IV.</num>Hesten og Vildsvinet</title>
+  <firstline>Hvor Hesten ellers plejed at faae stilt sin Tørst</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122768"/>.</note>
+  </notes>
+  <source pages="46-47"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor Hesten ellers plejed at faae stilt sin Tørst,
+Der vælted sig et Vildsviin, gjorde Vandet rørt.
+<pb n="47" facs="081.jpg"/>Herover rejstes Trætte. Opbragt Stamperen
+Bad Mennesket at hjælpe sig, tog op det paa
+Sin Ryg og løb tilbage til sin Fjende. Da
+Nu Rytteren med Spydkast havde denne dræbt,
+Skal saa han have talet: Glad jeg er, at jeg
+Dig paa din Bøn om Bistand hjalp; thi ikke blot
+Jeg Bytte fik, men lærte, hvad du duer til.
+Og saa han tvang til Bidslet den Modstræbende.
+Da sukked den bedrøvet: For en ringe Ting
+Jeg ledte daarlig efter Hævn og Trældom fandt.
+    Af denne Fabel lære den Vredagtige:
+At lide en Fornærmelse uhævnet, er
+Dog bedre, end at falde i en andens Haand.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122967">
+<head>
+  <title><num>V.</num>Digteren</title>
+  <firstline>At ofte Een er bedre end en Flok, det vil</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122769"/>.</note>
+  </notes>
+  <source pages="47-49"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+At ofte Een er bedre end en Flok, det vil
+Jeg i en kort Fortælling lære Verdens Børn.
+    En Mand, som døde, efterlod sig Døtre tre:
+Een smuk, hvis Øjne efter Mandfolk foer paa Jagt;
+Den anden landlig, tarvelig, en Spinderske;
+Til Drik forfalden, hæslig, grim den tredie.
+Den Gamle havde Moderen til Arving sat
+Paa Vilkaar, at hun skulde dele Godset blandt
+De tre i lige Parter; men paa saadan Viis,
+At ej de maatte have eller nyde det,
+Som gaves dem, og siden, naar de ikke meer
+Besad de Ting, de havde faaet, skulde hver
+<pb n="48" facs="082.jpg"/>Eet Tusind Daler rede ud til Moderen.
+Athenen med det Rygte fyldes. Moderen
+Omhyggelig raadspørger de Lovkyndige;
+Men ikke een forklare kan, hvorledes de
+Ej have maae det Givne eller bruge det,
+Og heller ej, hvorlunde de betale kan
+Naar de i Arv slet intet faae. Lang Tid henløb;
+Og som nu ingen Testamentets Mening fandt,
+Saa brød hun sig ej mere om, hvad Ret var, men
+Beslutted efter Billighed at handle, og
+Bestemte til Koketten Klædningsstykker, Pynt,
+Sølvvaskefade, unge Slaver, Gildinger;
+Til Spindersken en Landgaard, Jorder, Arbejdsfolk
+Og Heste, Køer og Faar, samt Alvsredskab og sligt;
+Til Drankersken en Kjelder fuld af Ankere
+Med gamle Vine, dertil og et herligt Huus
+Med nydelige Haver til. Nu vilde hun
+Saaledes dele Arven mellem Døtrene,
+Og Folket, som dem kjendte bifaldt hendes Plan.
+Da rejste sig Æsopus uformodentlig
+Midt i Forsamlingen: O, om den døde Mand
+End kunde sandse, vendte han i Graven sig
+Af Ærgrelse, at Attikerne bedre ej
+Forstaae hans sidste Villie. Han blev spurgt, og nu
+Oplod han alles Øjne: Huset, Møblerne,
+De skjønne Haver samt de gamle Vine bør
+Uldspindersken tilstilles; Klædningsstykker, Stads
+Og Perler samt Lakajer, og saa videre,
+Lad hende faae, som døser hen sit Liv i Drik;
+<pb n="49" facs="083.jpg"/>Og Herregaardens Marker, Viinavl, Hyrder, Kvæg
+Bør gives til Koketten. Ingen af dem vil
+Sig finde i at eje det, som strider saa
+Mod hendes Lyst. Den Grimme Stadsen sælge vil,
+For Viin at faae; Koketten Gaarden smider bort,
+For Pynt at faae; men hun, som fryder sig ved Kvæg
+Og Rok, for Spotpriis giver hen det Pragtens Huus.
+Saaledes ingen, hvad hun fik, beholde vil,
+Og dog enhver for Prisen af de saalgte Ting
+Kan Moderen betale den bestemte Sum.
+    Een Mand ved sin Skarpsindighed saaledes fandt
+Den Sammenhæng, som undgik mange Taabers Blik.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122968">
+<head>
+  <title><num>VI.</num>Musenes og Væslernes Krig</title>
+  <firstline>Da de af Væselhæren overvundne Muus</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122770"/>.</note>
+  </notes>
+  <source pages="49-50"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da de af Væselhæren overvundne Muus
+(Man seer den Sag afmalet smukt i Kroerne)
+Paa Flugten ved de trange Huller tripped om,
+Saa slap de kun besværligt ind, dog frelstes de.
+Men deres Officerer, som sig havde Horn
+Paa Hovederne bundet, at et synligt Tegn
+I Slagets Larm Soldaten kunde have til
+Sin Efterretning, bleve alle hængende
+Udi den snævre Indgang fast og fangedes.
+Dem ofred Sejerherren med begjerlig Tand
+Og sendte dem til Helved brat i sorten Vom.
+    Hos hvilket Folk end Krigens Ufald sørgeligt
+<pb n="50" facs="084.jpg"/>Maa blive, er de Store stedse i Betryk,
+Mens let de Smaa kan finde Skjul og Sikkerhed.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122969">
+<head>
+  <title><num>VII.</num>Digteren</title>
+  <firstline>Du Kloge, som igjenemhegler saa min Bog</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122771"/>.</note>
+  </notes>
+  <source pages="50-51"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du Kloge, som igjenemhegler saa min Bog,
+Og væmmes ved at læse Spøg og munter Skæmt,
+Taalmodighed en liden Stund dog hav, ret nu
+Din vrede Pandes Rynker skal jeg glatte ud;
+Thi see, Æsopus træder paa Kothurnen frem!
+    O, gid dog ej thessalisk Gran paa Pelions
+Skovkrandste Top for Øxens Hug var falden! Gid
+Dog aldrig Argus havde Hjælp hos Pallas nydt,
+Hvormed han hint forvovne Middel bygged til
+Den visse Død, det Skib, som aabned første Gang
+Til ugjæstmilde Pontus Vej, for Græker og
+Barbarer eens fordærveligt! Thi ikke nok,
+At Kong Aetes’ stolte Huus med Sorg blev fyldt,
+Men og fra Thronen Pelias nedstyrtedes
+I Graven, ved Medeas Ondskab ene; hun
+Sit grumme Sind indhylled paa adskillig Viis:
+Hist med sin Broders Lemmer skaffed hun sig Flugt,
+Her farvede hun Datterhaand med Faderblod.
+    Hvad synes Dig? Og dette vandigt er og flaut,
+Du siger, Løgn desuden; Minos havde jo
+Alt længe før betvunget Archipelet med
+Sin Flaade, tugtet Voldsmænd med retfærdig Straf.
+Hvad skal jeg, strænge Cato! gjøre med Dig da,
+<pb n="51" facs="085.jpg"/>Naar Fabler ej, Tragødier ej heller kan
+Fornøje Dig? Men ikke vær dog alt for slem
+Mod os Poeter, ellers let vi hævne os.
+    Mærk dette I, som taabeligen vrage alt,
+Og, for at synes kloge, laste Himlen selv.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122970">
+<head>
+  <title><num>VIII.</num>Øglen og Filen</title>
+  <firstline>Den, som forvoven bide vil en mere Bidsk</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122772"/>.</note>
+  </notes>
+  <source pages="51"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som forvoven bide vil en mere Bidsk,
+Kan sig i disse Linier afmalet see.
+    Ind i en Smedie Øglen kom engang, og da
+Den prøved, om der intet var at æde, bed
+Den i en Fiil. Men denne sagde trodsende:
+Du er jo gal, at ville slaae din Tand i mig,
+Hvis Vane er at gnave al Slags Jern itu.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122971">
+<head>
+  <title><num>IX.</num>Ræven og Bukken</title>
+  <firstline>Saasnart et snedigt Menneske i Fare er</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122773"/>.</note>
+  </notes>
+  <source pages="51-52"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saasnart et snedigt Menneske i Fare er,
+Vil han med andres Undergang sig frelse selv.
+    Da Ræven af Uagtsomhed nedplumpet var
+Udi en Brønd og nødtes af den høje Rand
+Til smukt at blive, kom og Bukken tørstig til
+Det samme Sted, og spurgte strax: Er Vandet godt
+Og rigeligt? Hin svared lumsk: O, kom herned,
+Min kjære Ven, thi Vandet er saa kosteligt,
+At jeg min Lyst ej styret faaer. Ned sprang Mads Buk.
+<pb n="52" facs="086.jpg"/>Nu Ræven paa de store Horn traad op, slap ud
+Af Brønden og lod Bukken sidde i dens Dynd.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122972">
+<head>
+  <title><num>X.</num>Om Menneskenes Fejl</title>
+  <firstline>To Poser Zeus paalagde os; den ene, som</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122774"/>.</note>
+  </notes>
+  <source pages="52"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+To Poser Zeus paalagde os; den ene, som
+Er fuld af vore egne Fejl, paa Ryggen han
+Os hængte, men den anden, tung af Næstens Fejl,
+Han gav os for paa Brystet. Derfor er det, vi
+Vor egen Brøst ej blive vaer, men strax, naar sig
+En anden blot forløber, strængt bedømme ham.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122973">
+<head>
+  <title><num>XI.</num>Tyven, som stjal af Alteret</title>
+  <firstline>En Tyv ved Jovis Alter tændte an sit Lys</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122775"/>.</note>
+  </notes>
+  <source pages="52-53"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Tyv ved Jovis Alter tændte an sit Lys
+Og ham bestjal ved Skinnet af hans egen Ild.
+Men da han gik med Tempelran belæsset, saa
+Udsendte Helligdommen pludselig en Røst:
+Endskjønt Ugudeliges Gaver kun det er,
+Du tog, og som jeg hader, hvorfor det mig ej
+Gjør ondt, at bort de ranes, du, Forvorpne! dog
+Med Livet for din Udaad skal undgjælde, naar
+Den alt til Hævn udseete Time slaaer. Men at
+Den Ild hvormed de høje Guder dyrkes af
+De Fromme, ej skal lyse for de Ondes Færd,
+Forbyder jeg sligt Fællesskab af Ild. Thi maa
+Man ikke nu om Stunder ved et Alters Ild
+Sit Lys antænde, heller ej det tilladt er,
+<pb n="53" facs="087.jpg"/>At noget Offer tændes an ved Ild af Lys.
+    Hvor mangen nyttig Lære denne Fabel har,
+Kan ingen bedre sige end Opfinderen.
+Først sees, at den, du gjorde godt, tit blive kan
+Din værste Fjende; dernæst, at ej Guderne
+Forbrydelsen i Vrede straffe, men det skeer
+Paa<!-- Paa] P a --> den af Skæbnen forud alt bestemte Tid;
+Og endelig advares her den Gode, at
+Han ingen Ting tilfælles med den Onde har.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122974">
+<head>
+  <title><num>XII.</num>Herkulus og Plutus</title>
+  <firstline>Med Rette hades Rigdom af den Tapre; thi</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122776"/>.</note>
+  </notes>
+  <source pages="53"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med Rette hades Rigdom af den Tapre; thi
+De fyldte Poser stjæle ham hans Hæder fra.
+    Da Herkules i Himlen var optagen for
+Sin Tapperhed, og havde hilset Guderne,
+Som ham imodtog med Lykønskninger; saa kom
+Og Plutus, Fru Fortunas rige Søn; men ham
+Han vendte Ryggen. Jupiter om Grunden spør.
+Jeg hader ham, var Svaret, thi kun Ondes Ven,
+Forfører med sit lumpne Guld han alle Folk.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122975">
+<head>
+  <title><num>XV.</num>Geden og Bukken</title>
+  <firstline>Da Geden havde faaet Skæg af Jupiter</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122780"/>.</note>
+  </notes>
+  <source pages="53-54"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Geden havde faaet Skæg af Jupiter,
+Besværed sig med Harme Bukken, over at
+Hans Kone nu saae ligesaa ærværdig ud,
+Som han. Men Guden sagde: Misund hende ej
+<pb n="54" facs="088.jpg"/>At frydes ved den tomme Ære; thi hvad gjør
+Det vel, at hun din Manddoms Smykke bær, imens
+Hun aldrig blier din Lige dog i Kraft og Mod?
+    I denne Fabel læres, at vi taale bør,
+At andre i det ydre ligne os, naar ej
+I gode Egenskaber de os overgaae.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122976">
+<head>
+  <title><num>XVI.</num>Styrmanden og Skibsfolkene</title>
+  <firstline>Da over Skæbnens Haardhed Een beklaged sig</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122781"/>.</note>
+  </notes>
+  <source pages="54"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da over Skæbnens Haardhed Een beklaged sig,
+Saa digted denne Fabel til hans Trøst Æsop:
+    Af gruelige Storme tumledes et Skib;
+Men pludselig, midt under Passagerernes
+Dødsfrygt og Graad, blev Vejret godt og Luften klar,
+Og Skibet hen med gunstig Vind ad Bølgen gled.
+Skibsfolket nu sig overgav til alt for stor
+En Glæde; men erfaren Styrmand taled saa:
+Man bør med Maade fryde sig, ej klage lydt,
+Thi Livet er en Blanding kun af Sorg og Fryd.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122977">
+<head>
+  <title><num>XVII.</num>Hundenes Gesandter til Jupiter</title>
+  <firstline>Til Jupiter Gesandter fordum Hundene</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122782"/>.</note>
+  </notes>
+  <source pages="54-56"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til Jupiter Gesandter fordum Hundene
+Afsendte, for om bedre Kaar at bede ham:
+Han skulde dem fra Menneskenes Haan befrie,
+Thi disse Brød dem gave, som var fuldt af Klid,
+Og stilled deres store Sult med hæsligt Skarn.
+<pb n="55" facs="089.jpg"/>Paa Rejsen sig Gesandterne forhasted ej,
+Idet de i hver Møgdyng’ roded, som de traf.
+De kaldes frem, men svare ej. Merkur tilsidst
+Dem finder dog og slæber ind forstyrrede.
+Men næppe de den store Konges Aasyn saae,
+Før strax af Angst de gjorde hele Salen fuld.
+Med Knipler man dem prygler fort, de fare ud,
+Paa Jupiters Befaling arresteres de.
+De andre undre over, at Gesandterne
+Ej komme hjem; de mene, noget slemt er skeet,
+Og skride efter nogen Tid til andres Valg.
+Imidlertid fortalte Rygtet om hvordan
+Det gaaet var de Forrige; thi putte de,
+Af Frygt, at noget lignende skal hænde sig,
+Nu disse Rumpen dygtig fuld med Røgelse.
+De faae Instrux, affærdiges og rejse strax,
+Begjere Audience, som og gives dem
+Paa Øjeblikket. Guders store Fader paa
+Sin Throne sidder og udslynger Lyn paa Lyn.
+At skjælve Alt begynder; Hundene af Angst,
+Fordi der pludseligen kom et Tordenbrag,
+Flux give fra sig baade fæl og dejlig Lugt.
+At sligt bør hævnes, raabe alle Guderne.
+Dog sagde førend Straffen til dem Jupiter:
+Gesandter ej at slippe, er ej kongeligt,
+Ej heller er det vanskeligt at tugte jer.
+I rejse maae, men plages skulle I af Sult,
+Indtil den Kunst at holde tæt I have lært,
+Og denne Naade vil jeg lade gaae for Ret.
+<pb n="56" facs="090.jpg"/>Men de, som sendte eder, I Uhøviske!
+Skal aldrig undgaae Menneskets Foragt og Spot.
+    Thi venter Hundeslægten end den Dag i Dag
+Gesandternes Igjenkomst, og enhver, som seer
+En fremmed komme, lugter ham i Rumpen strax.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122978">
+<head>
+  <title><num>XVIII.</num>Manden og Slangen</title>
+  <firstline>Hvo Hjælp den Onde yder, siden angrer det</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122783"/>.</note>
+  </notes>
+  <source pages="56"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo Hjælp den Onde yder, siden angrer det.
+    En Mand tog op en Slange, som var stiv af Frost,
+Og varmed den i Barmen, dumt medlidende;
+Thi da den kom sig, stak den Manden strax ihjel.
+Om Grunden til slig Udaad spurgt, den gav til Svar:
+Saa lære man, mod Skurke ej at gjøre vel.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122979">
+<head>
+  <title><num>XIX.</num>Ræven og Dragen</title>
+  <firstline>Da Ræven grov et Leje, skrabed Jorden op</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122784"/>.</note>
+  </notes>
+  <source pages="56-57"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Ræven grov et Leje, skrabed Jorden op
+Og stedse flere Gange drog, og dybere;
+Saa kom han til en Drages indre Hule ned,
+Hvor denne laae og vogted en forborgen Skat.
+Saasnart han saae den, sagde han: Jeg beder, at
+Du først min Uforsigtighed tilgiver mig;
+Dernæst, at du, da saare vel du mærke kan,
+Hvorlidet jeg behøver Guld, med min Natur,
+Vil uden Vrede sige mig, hvad Nytte du
+Vel har af dette Arbejd, og hvad Løn du faaer,
+Som er det værd, at mangle Søvn og leve saa
+<pb n="57" facs="091.jpg"/>I Mørke steds. Slet ingen, sagde Dragen, men
+Mig dette af den store Zeus beskikkedes.
+Du altsaa hverken tager selv, ej heller gier
+En anden noget? Skæbnen saa har villet det.
+Forlad mig, at min Mening jeg udtaler frit:
+I Guders Vrede fødtes den, der ligner dig.
+    Du, som skal gaae didhen, hvor dine Fædre gik,
+Hvi piner du forblindet dog din arme Sjæl?
+Dig mener jeg, du Gnier, du din Arvings Fryd,
+Som Guderne ej Virak gier, dig selv ej Mad,
+Som græmmes ved at høre lifligt Citharspil,
+Som bliver mager over Fløjtens Tryllelyd,
+Hvem Kjødets Taxt af Brystet presser dybe Suk,
+Som, mens du dynger Styvre til din Fædrearv,
+Udmatter med forvorpen Meened Himmelen,
+Ja, som beskær Begravelsens Omkostninger,
+At ej af Dit Liigbærerkassen rig skal blie!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122980">
+<head>
+  <title><num>XX.</num>Phædrus</title>
+  <firstline>Hvad gustent Nid i Sinde har at dømme, seer</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122785"/>.</note>
+  </notes>
+  <source pages="57"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvad gustent Nid i Sinde har at dømme, seer
+Jeg skjønt det sig forstille vil, kun alt for vel.
+Alt, hvad man troer fortjener at bevares, skal
+Æsopus havde digtet; er der noget, som
+Behager ej, saa svær man paa, at mit det er.
+Sligt, mener jeg, gjendrives bedst ved dette Svar:
+Hvad enten Verket dadles eller roses bør,
+Saa er Æsop Opfinder, jeg Forbedrer kun.
+Dog lad os ej afbryde den begyndte Plan.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122981">
+<head>
+  <title><num>XXI.</num>Simonides’s Skibbrud</title>
+  <firstline>Den vise Mand har stedse Rigdom i sig selv</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122786"/>.</note>
+  </notes>
+  <source pages="58-59"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den vise Mand har stedse Rigdom i sig selv.
+    Simonides, som digted mangen herlig Sang,
+Berejste, for at hjælpe paa sin Fattigdom,
+Forasiens berømte Stæder og besang
+For Penge dem, der sejred udi Kampens Leg.
+Da han ved saadan Næringsvej var bleven rig,
+Saa vilde han hjemsejle til sit Fædreland
+(Paa Øen Cea siges han at være født).
+Han gik om Bord, men Skibet ved en rædsom Storm
+I aaben Sø forliste, gammelt var det og.
+Her redder een sin Pengepung, en anden hist
+Kostbare Ting til Livsophold; men een og spør
+Med alt for stor Deeltagelse: Simonides,
+Hvi tager du af dine Sager intet med?
+Alt Mit er med mig, svarer han. Kun ganske faa
+Ved Svømning frelse Livet; thi de fleste af
+Den svære Byrde tyngedes og druknede.
+Nu kommer noget Kjeltringpak, berøver dem,
+Hvad hver fik frelst, og plyndrer dem til Skjorten ud.
+Til Lykke er den gamle Stad Clazomenæ
+Ej langt derfra; den tyede de Skibbrudne til.
+Her tog en Mand, som ynded Videnskab og Kunst,
+Som havde læst Simonideses Digte tit
+Og, skjønt han aldrig saae ham, højt beundred ham,
+Saasnart han af hans Tale kjendte Digteren,
+Ham i sit Huus med Glæde og forsyned ham
+<pb n="59" facs="093.jpg"/>Med Klæder, Penge, Tjenerskab. De Øvrige
+Omkring med deres Tavler gaae og betle Brød.
+Simonides, som møder dem og dette seer,
+Udbryder da: Jeg sagde eder jo, at alt
+Mit med mig var; det, I tog til jer, borte er.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122982">
+<head>
+  <title><num>XXII.</num>Bjerget i Barnsnød</title>
+  <firstline>Et Bjerg, som var i Barnsnød, frygtelige Skrig</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122787"/>.</note>
+  </notes>
+  <source pages="59"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Et Bjerg, som var i Barnsnød, frygtelige Skrig
+Udgav; i spændt Forventning var den hele Jord.
+Da kom en Muus til Verden. Dette er til dig,
+Som, skjønt du truer store Ting, slet intet gjør.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122983">
+<head>
+  <title><num>XXIII.</num>Myren og Fluen</title>
+  <firstline>Med Myren Fluen tappert stred, om hvo af dem</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122788"/>.</note>
+  </notes>
+  <source pages="59-60"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med Myren Fluen tappert stred, om hvo af dem
+Vel var den bedste; Fluen først begyndte saa:
+    Kan du i Ligning sætte med min Hæder dig?
+Naar ofres, smager allerførst jeg Guders Mad,
+Imellem Altre dvæler jeg, hver Tempelhal
+Jeg mønstrer, paa en Konges Hoved sidder jeg,
+Naar Lyst jeg faaer, og nyder kyske Koners Kys,
+Arbejder ej og lever dog i Herlighed.
+Blev noget saadant dig til Lod, dit Bondedrog!
+  At være Gjæst hos Guder er vel ærefuldt,
+Men for den budne, ej for den, der er forhadt.
+Og du besøger Altre, du! man jager dig
+Jo bort, hvorhen du kommer. Konger nævner du
+<pb n="60" facs="094.jpg"/>Og Koners Kys, ja praler af de Ting, som helst
+Du burde skjule. Intet du bestiller, har
+Derfor ej heller noget, naar du trænger mest.
+Naar flittig jeg indsamler Korn til Vinteren,
+Saa seer jeg dig at slikke Snavs af Murene.
+Om Somren du besværer mig, men naar ad Juul
+Det lakker, smukt du tier. Naar af Kulde du
+Indskrumpet maa krepere, frisk og uden Meen
+Jeg i et vel forsynet Huus kan drage ind.
+Nu jeg din Stolthed spæget har, og det tilgavns.
+  Slig Fabel skjelner mellem deres Karakteer,
+Som pynter sig med falske Æresfortrin ud,
+Og deres, som ved Dyder vinde ægte Ros.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122984">
+<head>
+  <title><num>XXIV.</num>Simonides, frelst af Guderne</title>
+  <firstline>Hvor meget Lærdom gjælde kan blandt Mennesker</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122789"/>.</note>
+  </notes>
+  <source pages="60-61"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvor meget Lærdom gjælde kan blandt Mennesker,
+Er før fortalt; hvor megen Ære Guderne
+Tildele samme, agter jeg at vise nu.
+  Simonides, den samme, som vi kjende alt,
+Et Sejersdigt at skrive til en Fægters Ros,
+Imod en vis Betaling sig forpligtede.
+Han søgte altsaa Eensomhed. Da Aandens Flugt
+Blev af det magre Æmne holdt i Tømme, han
+Af en sædvanlig Digterfrihed gjorde Brug,
+Og fletted Ledas Tvillingstjerner ind som et
+Exempel paa, hvor herlig slig en Ære var.
+Hans Digt var godt, men ikkun Trediedelen af
+<pb n="61" facs="095.jpg"/>Sin Løn han fik. Da Resten han forlangte, saa
+Lød Svaret: lad de andre to, som rost du har,
+Betale den. At ikke dog jeg skal dig see
+Gaae bort i Vrede, lov mig, at i Aften du
+Min Gjæst vil være. Mine Frænder jeg i Dag
+Traktere vil; blandt deres Tal jeg regner dig.
+Uagtet han bedraget var og krænket, gav
+Han, for ej reent at bryde med ham, dog sit Ord.
+Han kom igjen til rette Tid; man satte sig
+Til Bords, og muntert blinked alt de fulde Glas,
+Og hele Huset gjenlød af den glade Støj:
+Da hastig tvende Ynglinger, bedækkede
+Med Støv, i Sved henflydende, af Legeme
+Langt over Menneskestatur, befale en
+Betjent at kalde ud til dem Simonides,
+Hans eget Bedste taaler ej Opsættelse.
+Bestyrtet Karlen skynder paa Simonides,
+Som næppe fik den ene Fod af Salen ud
+Før Hvælvingen nedstyrter paa de Øvrige;
+Men ingen hine Ynglinger ved Døren fandt.
+Da, som den her fortaltes, Sagen blev bekjendt,
+Saae alle, at to Guders Nærvær havde frelst
+Vor Digters Liv og dermed ham hans Sang betalt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122985">
+<head>
+  <title>Epilogus</title>
+  <firstline>End meget er tilbage, som jeg skrive kan</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122790"/>.</note>
+  </notes>
+  <source pages="61-62"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+End meget er tilbage, som jeg skrive kan,
+Og stor er den Mangfoldighed, mit Æmne har;
+Men ikkun maadeholden Skæmt behager, mens
+<pb n="62" facs="096.jpg"/>For megen støder. Derfor, min Particulo,
+Du ædle Mand, hvis Navn skal leve i mit Skrift,
+Saalænge det latinske Sprog beholder Værd,
+Bifald, om ikke mit Genie, min Korthed dog,
+Der sig saa meget mere anbefaler, som
+Man bliver piint og plaget af Poeterne.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Femte Bog</title>
+</head>
+<content>
+
+<text id="thaarupmr2026122986">
+<head>
+  <title>Prologus</title>
+  <firstline>Saa ofte jeg Æsopi Navn indfletter, hvem</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122791"/>.</note>
+  </notes>
+  <source pages="63"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa ofte jeg Æsopi Navn indfletter, hvem
+Jeg dog forlængst tilbage har betalt min Gjæld,
+Da vid, jeg for at skaffe mig Kredit, det gjør.
+Saaledes handle mange vor Tids Kunstnere,
+Der faae for deres Verker meget større Priis,
+Naar paa det nye Marmor de Praxiteles,
+Paa Sølvet Myron skrive. Stedse ynder jo
+Den bidske Avind Gammelt meer end Nyt og Godt.
+Men i en Fabel saadant jeg bevise vil.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122987">
+<head>
+  <title><num>I.</num>Demetrius og Menander</title>
+  <firstline>Demetrius, med Tilnavn den Phaleriske</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122792" verses="1-17"/>.</note>
+  </notes>
+  <source pages="63-64"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Demetrius, med Tilnavn den Phaleriske,
+Bemestred sig Athenen med ulovlig Vold;
+Om Kaps henstimler Pøblen, som dens Vane er,
+Og skraaler: længe leve! Selv de Ædlere
+Den Haand, hvormed de undertrykkes, kysse, skjønt
+I Stilhed over Skæbnens Luner sukkende.
+<pb n="64" facs="098.jpg"/>Ja, Folk endog som ellers gjerne hjemme blev
+I Ro og Mag, hans Vrede frygte, om de ej
+Indfinde sig, og krybe blandt de sidste frem.
+Saa gjorde og Menander, Lystspildigteren,
+Hvis Stykker læst Demetrius vel havde, og
+Poetens Vid beundret, men ham selv ej seet.
+Med Salver indsmurt, Kjortlen om sig flagrende,
+Kom han med nydelige og afmaalte Trin.
+Da ham Tyrannen sidst i Toget bliver vaer,
+Han spør: Hvem er vel denne Laps, som komme for
+Mit Aasyn vover? Svaret gav de Nærmeste:
+Det er Menander, Digteren. Forandret strax.....
+<nonum><right>(Resten af denne Fortælling er tabt.)</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122988">
+<head>
+  <title><num>II.</num>Vandrerne og Røveren</title>
+  <firstline>Da to Soldater stødte paa en Røver, tog</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122793"/>.</note>
+  </notes>
+  <source pages="64-65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da to Soldater stødte paa en Røver, tog
+Den ene Flugten, hvorimod den anden blev,
+Og værged med den tapre højre Haand sit Liv.
+Da Røveren var fældet, løber hin Kujon
+Derhen igjen og drager Sværdet, Kappen om
+Paa Ryggen kaster, raaber: lad mig paa den Knægt
+Faae fat; nu skal jeg lære ham, hvad Folk han har
+Antastet. Den, som Kampen udholdt, siger da:
+Jeg var tilfreds, du havde hjulpet nys mig blot
+Med slige Ord, jeg havde da holdt bedre Stand,
+I Tanke, at du talte sandt. Nu Sværdet stik,
+Og Tungen, ind, de due begge lige lidt.
+<pb n="65" facs="099.jpg"/>Du andre, som dig ikke kjende, narre kan;
+Jeg, som har seet, hvor drabelig du Haser smør,
+Veed, at man ej skal stole paa din Tapperhed.
+    Slig Anekdot fortælles bør til saadan Een,
+Som er i Medgang tapper, men i Fare fejg.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122989">
+<head>
+  <title><num>III.</num>Den Skaldede og Fluen</title>
+  <firstline>En Flue bed en skaldet Mand i Hovedet</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122794"/>.</note>
+  </notes>
+  <source pages="65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Flue bed en skaldet Mand i Hovedet;
+Da han ihjel den vilde slaae, saa gav han sig
+Et vældigt Ørefigen. Fluen loe ham ud:
+Naar du med Døden Stikket af en liden Fugl
+Vil straffe, siig, hvad tænker du at gjøre da
+Vel med dig selv, som føjet har til Skaden Skam?
+Han svared: let jeg bliver med mig selv forligt,
+Jeg veed, at jeg i Sinde mig at skade ej
+Har haft, men dig, foragtelige, lumpne Kræ,
+Som frydes ved at drikke Blod af Mennesker,
+Dig kunde jeg vel have Lyst at slaae ihjel,
+Om mig endog langt større Vanheld skulde skee!
+    Her læres, at man gjerne tilgier den, der mod
+Sin Villie fejler, medens den, hvis Forsæt er
+At krænke, agtes værdig til al mulig Straf.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122990">
+<head>
+  <title><num>IV.</num>Manden og Æslet</title>
+  <firstline>En Mand en Orne ofred Guden Herkules</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122795"/>.</note>
+  </notes>
+  <source pages="65-66"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Mand en Orne ofred Guden Herkules,
+Hvem sligt han lovet havde for sit frelste Liv.
+<pb n="66" facs="100.jpg"/>Sit Æsel lod han derpaa give Byggets Rest,
+Men Dyret vraged dette Foder, sigende:
+Med saare megen Appetit din Kost jeg nød,
+Om den, som dermed fededes, ej slagtet var.
+    Advaret ved hvad denne Fabel viser, har
+Jeg stedse Rigdoms Farlighed heel vel betænkt.
+Men, siger du, hvo Skatte raner, har dem dog.
+Velan da, tæl de grebne, der led voldsom Død,
+Saa vil du finde talrigst dem, der straffedes;
+Faa baader, mange skader slig Forvovenhed.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122991">
+<head>
+  <title><num>V.</num>Gøgleren og Bonden</title>
+  <firstline>Forkeert Partiskhed blænder ofte Jordens Børn</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122796"/>.</note>
+  </notes>
+  <source pages="66-67"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Forkeert Partiskhed blænder ofte Jordens Børn,
+Og, naar de ivrigst deres Dom forfægte, tit
+Et klart Beviis dem nøder til Fortrydelse.
+    En rig og fornem Adelsmand et Skuespil
+Anstille lod og indbød for en udsat Priis
+Enhver, som havde noget Nyt at lade see.
+Der kom, for Ros at vinde, mange Kunstnere,
+Blandt hvilke og en Gøgler, for sit Vid bekjendt;
+Han sagde, at en morsom Kunst han vidste, som
+Var aldrig paa Theatret forhen bleven seet.
+Ry gik af Tingen, Staden kom paa Benene,
+De nys saa tomme Bænke rumme Mængden ej.
+Og da han nu paa Scenen ganske ene stod,
+Uforberedt og uden allermindste Hjælp,
+Saa blev af bar Forventning Alt heel tavst og tyst.
+Han hurtig ned mod Barmen bøjer Hovedet,
+<pb n="67" facs="101.jpg"/>Og efterligner Svinets Røst saa godt med sin,
+At alle troe, i Kappen er et virkeligt,
+Og fordre, den skal eftersees. Det skeer, og da
+Man intet finder, overvældes han med Ros,
+Og tusind Hænders Bifaldsklap belønne ham.
+Sligt saae en Bonde. Han, min Sandten! ikke mig
+Skal overvinde, sagde han, og loved strax
+At gjøre det langt bedre næste Dag. Der blier
+Nu større Tilløb. Forud man indtaget er,
+Ej for at see man sætter sig, kun for at lee.
+Frem træde begge; Gøgleren, som grynter først,
+Erholder Klap og lydelige Bravoraab.
+Derpaa vor Bonde lader, som i Klæderne
+En Griis han gjemte, (hvilket og han gjorde, men
+Da intet hos den første fandtes, uformærkt).
+Han kniber denne skjulte Griis i Øret og
+Naturens Lyd med Smerten presser af den ud,
+Alt Folket raaber, Gøgleren langt ligere
+Har gjort det, og forlanger Bonden kastet ud.
+Men han da tager Grisen selv af Barmen frem,
+Og godtgjør dem den grove Bommert klarligen:
+See, denne viser, hvad I er for Dommere!
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122992">
+<head>
+  <title><num>VI.</num>De to Skaldede</title>
+  <firstline>En skaldet Mand paa Gaden fandt engang en Kam</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122797"/>.</note>
+  </notes>
+  <source pages="67-68"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En skaldet Mand paa Gaden fandt engang en Kam;
+En anden kom, der ligeledes haarløs var,
+Ej! sagde han, vi dele halvt, hvad det saa er.
+Hin viste ham det Fundne og tilføjede:
+<pb n="68" facs="102.jpg"/>Vel Guderne os vilde; men ved Skæbnens Had
+Vi fandt, hvad og et Ordsprog siger, Kul for Guld.
+    For den, hvem Haabet skuffet har, slig Klage er.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122993">
+<head>
+  <title><num>VII.</num>Fløjtespilleren Keyser</title>
+  <firstline>Naar, daaret af ustadig Gunst, sig Indbildskhed</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122798"/>.</note>
+  </notes>
+  <source pages="68-69"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Naar, daaret af ustadig Gunst, sig Indbildskhed
+Med alt for overdreven Selvtillid beteer,
+Saa bliver let slig ussel Dumhed latterlig.
+    En Fløjtespiller Keyser var ret vel bekjendt,
+Som den, der tit paa Scenen stod Bathyllus bi.
+Han i et Stykke (ej jeg husker, hvad for et),
+Idet Maskinen ændres, uformodet faldt
+Saa slemt, at han det venstre Skinn’beens Pibe brak,
+Skjønt han de tvende højre heller havde mist’.
+Man op ham løfter, ynkeligt sig jamrende
+Hjembæres han. Der hengaae nogle Maaneder,
+Før Kuren ham hans Helbred skaffer ret igjen.
+Som det nu gaaer Tilskuernes den flinke Slægt,
+Begynder snart den Mand at savnes, ved hvis Spil
+Hin Dandsers Raskhed plejed faae fornyet Liv.
+En fornem Mand et Skuespil vil give, og
+Paa Benet kan nu Keyser atter træde. Hin
+For gode Ord og Penge faaer ham til, at blot
+Paa selve Skuespillets Dag han viser sig.
+Da denne kom, en Mumlen gaaer Theatret rundt
+Om Fløjtenisten; nogle paastaae, han er død,
+Og andre, at han kommer frem paa Scenen strax.
+Forhænget viger, Tordenen henruller, og
+<pb n="69" facs="103.jpg"/>Paa vanlig Viis optræde Guder talende.
+Da skuffedes den nys Tilbagevendte af
+En Chorsang, som han kjendte ej, hvis Indhold var:
+Din Kejser lever, glæd dig lykkelige Rom!
+Man rejser sig og klapper. Fløjtespilleren
+Med Kys paa Haanden takker i den Tro, at ham
+Hans Venner vil lykønske. Ridderstanden, som
+Den taabelige Misforstand bemærker, strax
+Med megen Latter fordrer Sangen nok en Gang.
+Det skeer. Da kaster Mennesket, saa lang han er,
+Sig ned paa Gulvet; Ridderskabet bliver ved
+At klappe, for at spotte ham, og Folket troer,
+At Fyren vil om Krandsen bede. Men saasnart
+Som alle Bænke Tingen fik at vide, blev
+Hr. Keyser med de hvide Baand omkring sit Been,
+Samt med sin hvide Klædning, sine hvide Sko,
+Fordi han tiltog Fyrstehusets Ære sig,
+Med alles Bifald hovedkulds paa Døren smidt.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122994">
+<head>
+  <title><num>VIII.</num>Lejligheden afmalet</title>
+  <firstline>En Skaldet, som med haarrig Pande, nøgen Krop</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus2026122799"/>.</note>
+  </notes>
+  <source pages="69"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Skaldet, som med haarrig Pande, nøgen Krop,
+Paa Æggen af en Ragekniv i hurtig Flugt
+Henfarer, har du grebet ham, saa hold ham fast,
+Thi een Gang sluppen, ikke selve Jupiter
+Kan faae ham fat, betegner korten Lejlighed.
+    At Seenhed ej vor Virken skal forspilde, gav
+De Gamle os hint Billed paa den rette Tid.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122995">
+<head>
+  <title><num>IX.</num>Tyren og Kalven</title>
+  <firstline>Da Tyren ved en snæver Dør med Hornene</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus20261227100"/>.</note>
+  </notes>
+  <source pages="70"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Tyren ved en snæver Dør med Hornene
+Brød paa, og ej i Baasen kunde komme ind,
+Saa vilde Kalven lære ham at bukke sig.
+Tie, sagde han, det vidste jeg, før du blev født.
+    Det er til den, der mestre vil en Klogere.
+</poetry>
+</body>
+</text>
+
+<text id="thaarupmr2026122996">
+<head>
+  <title><num>X.</num>Jægeren og Hunden</title>
+  <firstline>En Hund, som havde været gram mod Skovens Vildt</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Phædrus’ <xref type="translation" poem="phaedrus20261227101"/>.</note>
+  </notes>
+  <source pages="70"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Hund, som havde været gram mod Skovens Vildt,
+Og hidtil steds sin Herres Villie fyldestgjort,
+Begyndte nu at svækkes af de tunge Aar.
+Engang, da han blev hidset paa et Vildsviin, greb
+Han det i Øret; men hans skøre Tænder gav
+Paa Byttet Slip. Herover Jægeren blev vred
+Og skændte slemt. Den gamle Stakkel bjeffed da:
+Ej Villien har dig svigtet, ikkun Kræfterne;
+Du, hvad jeg var, berømmer, laster, hvad jeg er.
+    Hvi jeg, Philetus, dette skrev, heel vel Du veed.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</workbody>
 </kalliopework>
