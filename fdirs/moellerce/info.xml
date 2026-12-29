@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="moellerce" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl</firstname>
+    <lastname>Møller</lastname>
+    <fullname>Carl Emanuel Møller</fullname>
+    <pseudonym>Peter Sørensen</pseudonym>
+  </name>
+  <!-- https://gravsted.dk/person.php?navn=carlemanuelmoeller -->
+  <period>
+    <born>
+      <date>1844-04-03</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1898-05-03</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="De undersøgte leksikonartikler dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q12305327</wikidata>
+    <wikipedia-da>Carl Møller (forfatter)</wikipedia-da>
+    <gravsted-dk>carlemanuelmoeller</gravsted-dk>
+    <viaf>53879031</viaf>
+    <gnd>140843086</gnd>
+    <danskforfatterleksikon-dk>MCarlMoeller</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

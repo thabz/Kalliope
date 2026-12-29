@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="maglekildepetersen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Carl</firstname>
+    <lastname>Maglekilde-Petersen</lastname>
+    <fullname>Carl Christopher Maglekilde-Petersen</fullname>
+    <alternative>Carl Christopher Petersen</alternative>
+  </name>
+  <!-- https://gravsted.dk/person.php?navn=carlmaglekilde-petersen -->
+  <period>
+    <born>
+      <date>1843-03-25</date>
+      <place>Ruds Vedby</place>
+    </born>
+    <dead>
+      <date>1908-01-29</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="De undersøgte leksikonartikler dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <wikidata>Q28167568</wikidata>
+    <wikipedia-da>Carl Maglekilde-Petersen</wikipedia-da>
+    <gravsted-dk>carlmaglekilde-petersen</gravsted-dk>
+    <danskforfatterleksikon-dk>MCarlMaglekildePetersen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

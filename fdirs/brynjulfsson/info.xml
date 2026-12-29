@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="brynjulfsson" country="is" lang="is" type="poet">
+  <name>
+    <firstname>Gísli</firstname>
+    <lastname>Brynjúlfsson</lastname>
+  </name>
+  <!-- https://www.althingi.is/altext/cv/?nfaerslunr=165 -->
+  <period>
+    <born>
+      <date>1827-09-03</date>
+      <place>Hólmar, Reyðarfjörður</place>
+    </born>
+    <dead>
+      <date>1888-05-29</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>is-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q1559097</wikidata>
+    <wikipedia-de>Gísli Brynjúlfsson</wikipedia-de>
+    <gravsted-dk>gislibrynjulfsson</gravsted-dk>
+    <viaf>3637474</viaf>
+    <gnd>132567520</gnd>
+    <biografisk-leksikon-lex-dk>Gísli_Brynjúlfsson</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>BGisliBrynjulfssonf1827</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
