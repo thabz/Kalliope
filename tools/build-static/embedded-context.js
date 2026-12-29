@@ -20,8 +20,16 @@ const division = title => {
 const titleOf = node => {
   const head = getChildByTagName(node, 'head');
   for (const name of ['title', 'toctitle', 'linktitle', 'firstline']) {
-    const title = safeGetText(getChildByTagName(head, name));
-    if (title != null && title.trim().length > 0) return title.trim().replace(/\s+/g, ' ');
+    const element = getChildByTagName(head, name);
+    if (element == null) continue;
+    const title = Array.from(element.childNodes, child =>
+      child.nodeName === 'num' ? child.textContent + ' ' : child.textContent
+    ).join('');
+    if (title.trim().length === 0) continue;
+    const number = safeGetText(getChildByTagName(head, 'suptitle'))?.trim();
+    const prefix = name === 'title' && /^(?:[IVXLCDM]+|[0-9]+)\.?$/.test(number ?? '') &&
+      getChildByTagName(element, 'num') == null ? number + ' ' : '';
+    return prefix + title.trim().replace(/\s+/g, ' ');
   }
   return null;
 };
@@ -48,7 +56,7 @@ const precedingScene = (body, text) => {
   return scene;
 };
 
-export const embeddedContext = text => {
+export const embeddedContext = (text, parentMetadata) => {
   const parent = parentText(text);
   if (parent == null) return null;
   const ancestors = [];
@@ -60,7 +68,7 @@ export const embeddedContext = text => {
   if (node == null) return null;
   let title = safeGetText(getChildByTagName(getChildByTagName(node, 'workhead'), 'title'))?.trim();
   if (node.getAttribute('type') === 'prose') {
-    const section = titleOf(parent);
+    const section = parentMetadata?.numberedProse === true ? parentMetadata.linkTitle : titleOf(parent);
     return { title, parts: section == null ? [] : [{ title: section }] };
   }
   let parts = [];
