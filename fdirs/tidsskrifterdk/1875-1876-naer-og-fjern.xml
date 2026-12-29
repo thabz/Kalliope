@@ -1,11 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="andre" author="rosenfeld" status="incomplete" type="poetry">
+<kalliopework id="1875-1876-naer-og-fjern" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1872-1880-naer-og-fjern">
 <workhead>
-  <title>Andre digte</title>
+  <title>Nær og Fjern, femte bind</title>
+  <subtitle>Nr. 170–221</subtitle>
+  <breadcrumbtitle>Femte bind</breadcrumbtitle>
+  <year>1875-1876</year>
+  <pictures>
+    <picture type="titlepage" src="1875-1876-naer-og-fjern-p1.jpg" primary="true"><transcription>Nær og Fjern. // Et Ugeblad, // redigeret af P. Hansen. // Femte Bind. / (Nr. 170—221). // Kjøbenhavn 1876. / C. A. Reitzel.     Otto B. Wroblewsky.</transcription></picture>
+  </pictures>
+  <source href="https://books.google.dk/books?id=5fFiuvDw4P0C" facsimile="1875-1876-naer-og-fjern" facsimile-pages-num="863">
+    <title>Nær og Fjern. Et Ugeblad</title>
+    <editor id="hansenhcp" type="editor">P. Hansen</editor>
+    <volume>5</volume>
+    <place>Kjøbenhavn</place>
+    <publisher>C. A. Reitzel og Otto B. Wroblewsky</publisher>
+    <year>1876</year>
+  </source>
+  <pagebreaks/>
 </workhead>
 <workbody>
 
-<text id="rosenfeld2026072001">
+<section>
+<head>
+  <title>Nr. 203, 21. maj 1876.</title>
+  <dates><published>1876-05-21</published></dates>
+</head>
+<content>
+
+<section>
+<head>
+  <title>To Digte af Heinrich Heine.</title>
+  <subtitle>Oversatte af <w>Rosalie Rosenfeld</w>.</subtitle>
+</head>
+<content>
+<text id="rosenfeld2026072001" author="rosenfeld">
 <head>
   <title>Mit Barn, vi vare Børn, ak ja</title>
   <firstline>Mit Barn, vi vare Børn, ak ja</firstline>
@@ -18,6 +46,7 @@
   <pictures>
     <picture artwork="kunst/rosenfeld-heine-oversaettelser-1876-p13"/>
   </pictures>
+  <source issue="203" pages="13" facsimile-pages="566"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -65,7 +94,7 @@ Troskab og Kjærlighed med.
 </body>
 </text>
 
-<text id="rosenfeld2026072002">
+<text id="rosenfeld2026072002" author="rosenfeld">
 <head>
   <title>Visnede Violer, støvede Lokker</title>
   <firstline>Visnede Violer, støvede Lokker</firstline>
@@ -78,14 +107,15 @@ Troskab og Kjærlighed med.
   <pictures>
     <picture artwork="kunst/rosenfeld-heine-oversaettelser-1876-p13"/>
   </pictures>
+  <source issue="203" pages="13" facsimile-pages="566"/>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Visnede Violer, støvede Lokker,
 Falmede Baand, mangt et Elskovspant,
-Store, halvt udviskede Billetter,
-Længst forvitret, svundet Elskovstand —
+Sløre, halvt udviskede Billetter,
+Længst forvitret, svundet Elskovstant —
 
 Alt i Kaminens Flammer jeg kaster,
 Livet tyktes mig Spot og Spe,
@@ -94,7 +124,7 @@ Af min svundne Fryd og svundne Ve.
 
 Flagrende Løfter, brudte Elskovseder
 Vildt i den flammende Lue jeg seer
-Stige til Veirs, og i Asken jeg synes
+Stige til Vejrs, og i Asken jeg synes
 At den lille Gud usynlig leer.
 
 Drømmende ved Kaminen jeg sidder,
@@ -104,6 +134,12 @@ Nu svandt de sidste, Godnat, Farvel!
 </poetry>
 </body>
 </text>
+
+</content>
+</section>
+
+</content>
+</section>
 
 </workbody>
 </kalliopework>
