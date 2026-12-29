@@ -36,7 +36,8 @@ Opmuntret af det gunstige Bifald, som det ærede Publikum har skienket mit førs
 </body>
 </text>
 
-<text id="folkeviser2026122901" author="folkeviser" variant="ebbe-skammelsoen">
+<!-- S. 2 har »Fæsted’ han han stolten Adeluds«. -->
+<text id="folkeviser2026122901" ignore-tests="repeated-adjacent-word" author="folkeviser" variant="ebbe-skammelsoen">
 <head>
   <title><num>1.</num>Ebbe Skammelsen</title>
   <subtitle>en jydsk Ballade.</subtitle>
@@ -847,7 +848,8 @@ Jeg troer de samles aldrig igien..
 </body>
 </text>
 
-<text id="folkeviser2026122906" author="folkeviser" variant="folkeviser2018041012">
+<!-- S. 37 har »Saa tændte de de Kierter op«. -->
+<text id="folkeviser2026122906" ignore-tests="repeated-adjacent-word" author="folkeviser" variant="folkeviser2018041012">
 <head>
   <title><num>6.</num>Habors ulykkelige Elskov</title>
   <firstline>Habor Konge og Sigar Konge</firstline>
