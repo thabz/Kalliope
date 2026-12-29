@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bauditzffc" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Ferdinand</firstname>
+    <lastname>Bauditz</lastname>
+    <fullname>Ferdinand Frederik Christian Bauditz</fullname>
+    <pseudonym>F.Bz.</pseudonym>
+    <pseudonym>Pathelin</pseudonym>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="De undersøgte kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- https://www.danskforfatterleksikon.dk/1850/BFerdinandBauditzf1846.htm -->
+  <period>
+    <born>
+      <date>1846-11-05</date>
+      <place>Aarhus</place>
+    </born>
+    <dead>
+      <date>1912-03-23</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q12311208</wikidata>
+    <wikipedia-da>Ferdinand Bauditz (redaktør)</wikipedia-da>
+    <danskforfatterleksikon-dk>BFerdinandBauditzf1846</danskforfatterleksikon-dk>
+  </identifiers>
+  <!-- Datoer også bekræftet i Danmarks Adels Aarbog 1914, s. 42, https://runeberg.org/adelaarbog/1914/0070.html -->
+  <biography-status status="not-found" checked-on="2026-12-29">
+    <checked-source id="dbl1">Bind 1, opslag under Bauditz. Ferdinand Carl Adolph Bauditz (1811–1866) var officer.</checked-source>
+    <checked-source id="dbl2">Bind 2, s. 242–250. Intet selvstændigt opslag om redaktøren Ferdinand Bauditz.</checked-source>
+    <checked-source id="salmonsen2">Bind 2, registeret under Bauditz og Baudissin. Ingen artikel om redaktøren født i 1846.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har opslag om S. G. Bauditz.</checked-source>
+    <checked-source id="salmonsen4">Sp. 352–353 har opslag om Sophus Bauditz.</checked-source>
+    <note>De biograferede officerer og forfatteren Sophus Bauditz er andre medlemmer af slægten. Reserveleksikaene dækker ikke forfatterskabet fra 1870’erne og frem.</note>
+  </biography-status>
+</person>
