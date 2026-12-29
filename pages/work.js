@@ -1,3 +1,4 @@
+import Paratext from '../components/paratext.js';
 import TitleBlock from '../components/titleblock.js';
 import * as Client from '../common/client.js';
 import * as OpenGraph from '../common/opengraph.js';
@@ -30,6 +31,7 @@ const WorkPage = (props) => {
     poet,
     work,
     notes,
+    paratexts = [],
     errata = [],
     pictures,
     toc,
@@ -126,6 +128,7 @@ const WorkPage = (props) => {
     renderedSources != null ||
     pictures.length > 0 ||
     notes.length > 0 ||
+    paratexts.length > 0 ||
     errata.length > 0 ||
     facsimileCredits.length > 0 ||
     completedStatus != null ||
@@ -136,6 +139,9 @@ const WorkPage = (props) => {
         <Stack spacing="20px">
           {renderedSources}
           {renderedPictures}
+          {paratexts.map((entry, index) => (
+            <Paratext key={index} entry={entry} poetId={poet.id} />
+          ))}
           {renderedNotes}
           {renderedErrata}
           {facsimileCredits.map(name => (
@@ -234,6 +240,7 @@ WorkPage.getInitialProps = async ({ query: { lang, poetId, workId } }) => {
     toc: json.toc,
     subworks: json.subworks,
     notes: json.notes,
+    paratexts: json.paratexts ?? [],
     errata: json.errata,
     pictures: json.pictures,
     modified: json.modified,

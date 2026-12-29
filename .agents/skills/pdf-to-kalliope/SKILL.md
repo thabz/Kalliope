@@ -285,6 +285,11 @@ Do not create Kalliope text entries for:
 - advertisements
 - the table of contents
 
+Record original contents pages and subscriber lists as facsimile links
+using `paratext` in the work or section head. Check the printed pages and
+transcribe other eligible leaves according to `docs/xml-work-format.md`.
+Keep literary dedications that are complete poems as texts.
+
 The table of contents may be used as supporting evidence for titles, ordering,
 authorship and completeness, but it is not itself included as a text.
 

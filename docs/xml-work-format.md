@@ -2011,3 +2011,21 @@ uden lukkeord. Erstat ved senere import hver post på stedet med den
 fuldt kontrollerede tekst. Luk først opfølgningsissuet, når alle dets
 mangler er afhjulpet. Foretag normal færdigkontrol af hele værket før
 overgang til `complete`.
+
+## Paratekster på værksiden
+
+Placér `<paratext>` direkte i `workhead` eller i den pågældende sektions
+`head`. Brug rækkefølgen i trykket. Kontrollér bladene mod facsimilet.
+`facsimile-pages` tælles fra 1 og kan være et interval. Brug `in` til
+kildens id ved flere bind. `lang` gælder transskriptionen.
+
+```xml
+<paratext type="dedication" facsimile-pages="18"><transcription>Til min Ven / MOGENS BALLIN</transcription></paratext>
+<paratext type="contents" facsimile-pages="11-14"/>
+```
+
+Brug titelbladets transskriptionsregler med / og //. Transskription kræves
+for dedication, half-title, series-title, part-title, colophon, imprimatur
+og privilege. For subscribers og contents kan den udelades. Paratekster
+vises i sidebaren uden tekst-id. Bevar særskilt registrering af titelblade,
+rettelsesblade, litterære mottoer og illustrationer.
