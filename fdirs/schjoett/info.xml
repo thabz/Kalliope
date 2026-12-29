@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schjoett" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Frits</firstname>
+    <lastname>Schjøtt</lastname>
+    <fullname>Frederik Viggo Erik Frisenberg Thorup Schjøtt</fullname>
+  </name>
+  <!-- https://runeberg.org/dbl/15/0165.html og https://rosekamp.dk/Grohshenning_web_OK/Grohshenning_1_All/grohthenning_M_text.pdf#page=33 -->
+  <period>
+    <born>
+      <date>1839-11-12</date>
+      <place>Odense</place>
+    </born>
+    <dead>
+      <date>1898-10-04</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-28" reason="Dansk biografisk Lexikon omtaler teologisk forfatterskab uden litterær periodetilknytning."/>
+</person>
