@@ -37,3 +37,13 @@ describe('automatic embedded poem context', () => {
     expect(embeddedContext(named(doc, 'poem')).parts.at(-1)).toEqual({ number: 3, unit: 'scene' });
   });
 });
+
+it('links embedded poems back to the numbered prose chapter', () => {
+  const doc = parse(`<kalliopework type="prose"><workhead><title>Bogen</title></workhead>
+    <workbody><text><head><suptitle>IX</suptitle><title>Dagbog</title></head>
+    <body><text id="poem"/></body></text></workbody></kalliopework>`);
+  const poem = named(doc, 'poem');
+  expect(embeddedContext(poem).parts).toEqual([{ title: 'IX Dagbog' }]);
+  expect(embeddedContext(poem, { numberedProse: true, linkTitle: 'Del IX' }))
+    .toEqual({ title: 'Bogen', parts: [{ title: 'Del IX' }] });
+});

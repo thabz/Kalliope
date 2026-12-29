@@ -259,7 +259,8 @@ const RelatedDateTexts = ({ texts, lang }) => {
 
 const TextHeading = ({ text }) => {
   if (text.title_block != null) return <TitleBlock parts={text.title_block} lang={text.content_lang} />;
-  let className = 'text-heading';
+  const chapter = text.chapter;
+  const className = chapter == null ? 'text-heading' : 'text-heading chapter';
 
   const subtitles = (text.subtitles || []).map((t, i) => {
     return (
@@ -279,13 +280,25 @@ const TextHeading = ({ text }) => {
   return (
     <div className={className}>
       <Stack spacing="15px">
-        <WrapNonEmpty>{suptitles}</WrapNonEmpty>
+        {chapter == null ? <WrapNonEmpty>{suptitles}</WrapNonEmpty> :
+          <div className="chapter-label">{chapter.label}</div>}
         <h2>
-          <TextName text={text} renderMarkup />
+          {chapter == null ? <TextName text={text} renderMarkup /> : chapter.number}
         </h2>
         <WrapNonEmpty>{subtitles}</WrapNonEmpty>
       </Stack>
       <style jsx>{`
+        .chapter {
+          text-align: center;
+        }
+        .chapter-label {
+          font-size: 0.8em;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+        }
+        .text-heading.chapter :global(h2) {
+          font-style: normal;
+        }
         .text-heading :global(h2) {
           line-height: 1.6;
           font-size: 1.4em;
@@ -676,6 +689,7 @@ const TextPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'text' }}
       headTitle={ogTitle}
       ogTitle={ogTitle}
       ogImage={OpenGraph.poetImage(poet)}
@@ -701,7 +715,7 @@ const TextPage = (props) => {
               <div
                 className="text-content"
                 style={{
-                  marginLeft: shouldIndentTitle ? '1.5em' : 0,
+                  marginLeft: shouldIndentTitle && text.chapter == null ? '1.5em' : 0,
                 }}>
                 <TextHeading text={text} />
               </div>

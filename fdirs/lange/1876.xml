@@ -8,7 +8,7 @@
     <picture src="1876-p2.jpg">Titelbladet til <i>Fra fremmede Lande</i> (1876) lyder ,,Fra fremmede Lande / Digte / oversatte og efterlignede / af / Thor Lange. / Kjøbenhavn. /''.</picture>
   </pictures>
   <!-- TODO: Opret note som viser afsnittenes mottoer. -->
-  <source facsimile="115308000074" facsimile-pages-num="104" facsimile-pages-offset="14">Thor Lange: <i>Fra fremmede Lande</i>, Gyldendalske Boghandel, Kbh., 1876.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115308000074" facsimile-pages-num="104" facsimile-pages-offset="14">Thor Lange: <i>Fra fremmede Lande</i>, Gyldendalske Boghandel, Kbh., 1876.</source>
 </workhead>
 <workbody>
 
@@ -23,7 +23,7 @@
   <title>Hymne</title>
   <firstline>Min Himmels Engleskarer!</firstline>
   <notes>
-    <note editorial="true">Gendigtning af Miltons <xref type="translation" poem="milton1999063013,343-415"/>.</note>
+    <note editorial="true">Gendigtning af Miltons <xref type="translation" poem="milton1999063013" verses="343-415"/>.</note>
   </notes>
   <source pages="3-7"/>
   <quality>korrektur1,kilde,side</quality>
@@ -428,7 +428,7 @@ Rustet med Ægis ethvert straalende Visdommens Ord.
   <title>Havet</title>
   <firstline>Himmelafspejlende, maalløse Hav</firstline>
   <notes>
-    <note editorial="true">Mottoet er fra J.L. Heibergs <xref poem="heiberg2002011324,5-6"/>.</note>
+    <note editorial="true">Mottoet er fra J.L. Heibergs <xref poem="heiberg2002011324" verses="5-6"/>.</note>
   </notes>
   <source pages="25-26"/>
   <quality>korrektur1,kilde,side</quality>
@@ -508,7 +508,7 @@ Her er forenet til Et: Blomst og den blussende Frugt!
   <title>Kvindens Skabelse</title>
   <firstline>Nu bringer jeg Dig, Adam, al din Glæde</firstline>
   <notes>
-    <note editorial="true">Gendigtning af del af Miltons <xref type="translation" poem="milton1999063017,1086-1157"/> fra <i>Paradise Lost</i> (1667).</note>
+    <note editorial="true">Gendigtning af del af Miltons <xref type="translation" poem="milton1999063017" verses="1086-1157"/> fra <i>Paradise Lost</i> (1667).</note>
   </notes>
   <source pages="29-32"/>
   <quality>korrektur1,kilde,side</quality>

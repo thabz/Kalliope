@@ -11,6 +11,14 @@ required review checkpoint, deliver it as a complete GitHub pull request.
 The task is not merely to extract readable text. The result must be a faithful,
 complete, source-backed and validated Kalliope edition.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Scope
 
 Inventory the entire available PDF, including imperfect scans. For omitted
@@ -277,6 +285,11 @@ Do not create Kalliope text entries for:
 - advertisements
 - the table of contents
 
+Record original contents pages and subscriber lists as facsimile links
+using `paratext` in the work or section head. Check the printed pages and
+transcribe other eligible leaves according to `docs/xml-work-format.md`.
+Keep literary dedications that are complete poems as texts.
+
 The table of contents may be used as supporting evidence for titles, ordering,
 authorship and completeness, but it is not itself included as a text.
 
@@ -374,7 +387,11 @@ save it at:
 public/images/<poet-id>/<work-id>-p2.jpg
 ```
 
-Preserve colour when the source is coloured.
+Preserve colour when the source is coloured. For `p2` and every other scanned
+full-page graphic shown on the work page, run `$prepare-kalliope-titlepage`
+separately as for `p1`. Check the design visually and promote only on QA
+`pass`, using each image's own destination. Never remove stamps from these
+graphics.
 
 Reference it from the work header using the current Kalliope image format. The
 established type for a front cover is `frontpage`:
@@ -384,6 +401,10 @@ established type for a front cover is `frontpage`:
   ...
 </picture>
 ```
+
+Editorial captions may contain verified facts only. Omit descriptions and
+interpretations of the image. Leave the caption empty when there are no
+additional facts to record.
 
 Do not create `p2` merely because the PDF contains an additional preliminary
 page. It must be a genuine cover or a clearly distinct graphic presentation of
@@ -988,9 +1009,11 @@ poem. Never transcribe an ornament printed after the poem's final verse; in
 particular, do not add `---` or other ornament markup immediately before
 `</poetry>`.
 
-Always encode a printed row of separated asterisks as the centered non-verse
-line `<nonum><center>* * *</center></nonum>`, with a blank line on both sides.
-Never preserve OCR-dependent spacing between the asterisks.
+Check the scan for a single star, multiple ornaments or a single triangle
+split across OCR lines. Use `<asterism/>` for ⁂ and variant="raised",
+"lowered" or "flat" for spaced triples according to the middle star.
+Keep each group on one line with exactly one blank line on each side.
+Follow docs/xml-work-format.md for local, sourced spacing exceptions.
 
 ### Use stanza structure as a diagnostic
 
@@ -1998,6 +2021,8 @@ For a complete import, all applicable items below must be true:
       `$prepare-kalliope-titlepage`, and its final QA status is `pass`.
 - [ ] A genuine separate graphic front cover, when present, was extracted as
       `public/images/<poet-id>/<work-id>-p2.jpg`.
+- [ ] Each additional scanned work-page graphic, including `p2`, passed the
+      same geometry checks and visual inspection before promotion.
 - [ ] `p1` is the title page and `p2` is the optional front cover regardless of
       their order in the PDF.
 - [ ] The XML references the correct image basenames and current image types.
