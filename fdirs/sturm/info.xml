@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sturm" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Julius</firstname>
+    <lastname>Sturm</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q78269 -->
+  <period>
+    <born>
+      <date>1816-07-21</date>
+      <place>Köstritz</place>
+    </born>
+    <dead>
+      <date>1896-05-02</date>
+      <place>Leipzig</place>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q78269</wikidata>
+    <wikipedia-da>Julius Sturm</wikipedia-da>
+    <wikipedia-en>Julius Sturm</wikipedia-en>
+    <wikipedia-fr>Julius Sturm</wikipedia-fr>
+    <wikipedia-de>Julius Sturm</wikipedia-de>
+    <viaf>808044</viaf>
+    <gnd>118757601</gnd>
+  </identifiers>
+</person>

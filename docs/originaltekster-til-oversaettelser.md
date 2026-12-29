@@ -22,6 +22,10 @@ er kendt. Opret ikke en omtrentlig relation til et beslægtet værk.
 En tekst må højst have én af disse fire markeringer.
 
 - Ved et forlæg i Kalliope bruges en note med `<xref type="translation" poem="..."/>`.
+   Ved uddrag bruges fx `<xref type="translation" poem="id" verses="15-16"/>`
+   i en note med `editorial="true"`. Hold id’et rent. Tilføj kun
+   `target-verses` ved afvigende linjenumre, eller brug det alene, hvis
+   versene allerede er nævnt. Se afsnittet om vershenvisninger i `docs/xml-work-format.md`.
 - Ved et identificeret forlæg uden for Kalliope bruges en bibliografisk `<note type="translation-source">` uden internt link.
 - Ved kendt originalforfatter og uidentificeret forlæg bruges `unknown-original-by`.
 - Ved forgæves søgning uden kendt originalforfatter angives den faktiske

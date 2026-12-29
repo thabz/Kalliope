@@ -81,18 +81,50 @@ describe('text page breadcrumbs', () => {
     expect(render(null)).not.toContain('Fortsættelse');
   });
 
-  it('labels only the original printing in the source or other editions', () => {
-    const flags = { debut: true, first_print: true };
-    const render = changes => renderToStaticMarkup(
-      <LangContext.Provider value="da">
-        <TextPage {...textData} text={{ ...textData.text, ...changes }} lang="da" />
-      </LangContext.Provider>
-    ).replace(/<[^>]+>/g, '');
-    expect(render(flags)).toContain('KildeLitterær debut · Førstetryk');
-    const reprint = render({ variants: [{ id: 'orig', citation: 'Avisen.', ...flags }] });
-    expect(reprint).toContain('Andre udgaverAvisen.Litterær debut · Førstetryk');
-    expect(reprint).not.toContain('KildeLitterær debut');
-    expect(render({})).not.toContain('Førstetryk');
+  const renderPublication = (changes, lang = 'da') => renderToStaticMarkup(
+    <LangContext.Provider value={lang}>
+      <TextPage {...textData} text={{ ...textData.text, ...changes }} lang={lang} />
+    </LangContext.Provider>
+  );
+
+  it.each([
+    ['da', 'Førstetryk', 'Debut'],
+    ['en', 'First printing', 'Debut'],
+    ['de', 'Erstdruck', 'Debüt'],
+    ['fr', 'Première impression', 'Débuts'],
+  ])('puts both labels after the source link in %s', (lang, first, debut) => {
+    const html = renderPublication({
+      source: { source: '<i>Avisen</i>.', pages: '2-3', digitalUrl: 'https://example.org/scan' },
+      debut: true, first_print: true,
+    }, lang);
+    expect(html).toContain('href="https://example.org/scan"');
+    expect(html.replace(/<[^>]+>/g, '')).toContain(`Avisen, s. 2–3. ↬ ${first} ${debut}`);
+    expect(html.match(/inline-label/g)).toHaveLength(2);
+    expect(html).toMatch(/↬<\/a><\/span> <span class="[^"]*inline-label">/);
+  });
+
+  it('labels only the corresponding edition after its linked citation', () => {
+    const html = renderPublication({
+      source: { source: 'Samling.' },
+      variants: [
+        { id: 'orig', citation: '<a poem="orig">»Sang«</a>, i: Avisen.', first_print: true },
+        { id: 'later', citation: 'Genoptryk.' },
+      ],
+    });
+    expect(html).toContain('href="/da/text/orig"');
+    expect(html.replace(/<[^>]+>/g, '')).toContain(
+      'KildeSamling.Andre udgaver»Sang«, i: Avisen. FørstetrykGenoptryk.'
+    );
+    expect(html.match(/inline-label/g)).toHaveLength(1);
+    expect(renderPublication({ source: { source: 'Samling.' } })).not.toContain('inline-label');
+  });
+
+  it('keeps debut independent of first printing and supports missing citations', () => {
+    const html = renderPublication({
+      debut: true,
+      variants: [{ id: 'orig', poetId: poet.id, title: 'Sang', work: 'Bog', first_print: true }],
+    });
+    expect(html.replace(/<[^>]+>/g, '')).toContain('Kilde DebutAndre udgaver»Sang«Bog Førstetryk');
   });
 
   it('keeps one full blank line around a rule at a block boundary', () => {

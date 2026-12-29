@@ -1,11 +1,14 @@
 ---
 name: prepare-kalliope-titlepage
-description: Straighten, crop and verify a scanned Kalliope title page without altering its printed content. Use for title-page JPEGs and during PDF-to-Kalliope imports, with optional localized removal of library stamps from verified KB title pages. Do not use for graphic front covers, portraits or general restoration.
+description: Straighten, crop and verify scanned Kalliope title pages and other full-page graphics shown on work pages without altering their printed content. Use for title-page JPEGs and during PDF-to-Kalliope imports, with optional localized removal of library stamps from verified KB title pages. Includes graphic covers (p2) and illustrated half-titles. Excludes portraits and general restoration.
 ---
 
 # Prepare a Kalliope title page
 
-Create a faithful `p1` image from the actual printed title page. Read
+Apply the geometry workflow separately to every scanned full-page graphic on
+the work page. Keep the existing picture type and destination, including
+`p1` for the title page and `p2` for a graphic cover. Only title pages qualify
+for the stamp exception. Read
 `docs/titelbladsbilleder.md` before processing the image.
 
 ## Optional KB library-stamp removal
@@ -25,8 +28,10 @@ the geometry-only workflow below.
 
 ## Workflow
 
-1. Verify visually that the source is the title page rather than a half-title,
-   cover or other preliminary page. Replace a wrong or low-resolution source
+1. Verify visually that the source matches its intended role. Distinguish the
+   title page from a half-title, cover or other preliminary page. For graphics,
+   check the orientation against printed lettering or a straight frame. Never
+   straighten an intentionally angled design. Replace a wrong or low-resolution source
    from the PDF instead of trying to repair it.
 2. Work in a dedicated scratch directory outside the repository. Run:
 
@@ -53,6 +58,9 @@ the geometry-only workflow below.
      --promote public/images/POET/WORK-p1.jpg
    ```
 
+   For other graphics, substitute the actual destination for `WORK-p1.jpg`.
+   Inspect the scratch candidate before promotion to ensure that no part of
+   the design, attribution, border or original margins has been lost.
    This may replace the destination only when the machine checks return
    `pass`. Continue the surrounding import workflow without showing a preview
    or comparison to the user. If analysis or QA returns `manual-review`, leave
@@ -83,7 +91,6 @@ as dark edge artifacts.
 - This v1 does not correct keystone perspective, curved pages or locally wavy
   baselines. Leave the candidate in scratch and report `manual-review` when a
   single rotation cannot make the text horizontal.
-- Do not use this skill for the optional graphic front cover `p2`.
 - Do not commit analysis reports or other scratch files.
 
 When changing or forward-testing this skill, read

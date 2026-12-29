@@ -254,6 +254,23 @@ app.prepare().then(() => {
     const { pathname } = requestUrl;
     const query = Object.fromEntries(requestUrl.searchParams);
     setCacheHeaders(pathname, res);
+    const localDebug = dev === true && /^localhost(:\d+)?$/i.test(req.headers.host ?? '') &&
+      ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
+    // Picture rights are editorial XML comments, never part of the public JSON.
+    if (localDebug === true && /^\/debug-picture\/(fdirs\/[\w-]+\/(artwork|portraits)|content\/artwork)\.xml$/.test(pathname)) {
+      const file = resolve(__dirname, pathname.slice('/debug-picture/'.length));
+      res.setHeader('X-Debug-Root', encodeURIComponent(__dirname));
+      res.setHeader('Cache-Control', 'no-store');
+      res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+      res.setHeader('Content-Security-Policy', "default-src 'none'; sandbox");
+      createReadStream(file, { flags: fs.constants.O_NOFOLLOW })
+        .on('error', () => { res.writeHead(404); res.end(); })
+        .pipe(res);
+      return;
+    }
+    if (localDebug === true && pathname.startsWith('/api/') && pathname.endsWith('.xml')) {
+      res.setHeader('X-Debug-Root', encodeURIComponent(__dirname));
+    }
 
     if (pathname.indexOf('/static/') === 0) {
       const location = req.url.replace(/^\/static/, '');
@@ -303,6 +320,7 @@ app.prepare().then(() => {
       }
     }
     if (pathname.indexOf('/search') === 0) {
+      let debugQuery;
       elasticSearchClient
         .search(
           'kalliope',
@@ -314,11 +332,12 @@ app.prepare().then(() => {
           (query.keyword ?? '')
             .split(',')
             .map(keywordId => keywordId.trim())
-            .filter(keywordId => keywordId.length > 0)
+            .filter(keywordId => keywordId.length > 0),
+          localDebug === true ? body => { debugQuery = body; } : undefined
         )
         .then(result => {
           res.writeHead(200, { 'Content-Type': 'application/json' });
-          res.write(result);
+          res.write(debugQuery == null ? result : JSON.stringify({ ...JSON.parse(result), debugQuery }));
           res.end();
         })
         .catch(err => {
