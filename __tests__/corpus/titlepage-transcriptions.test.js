@@ -13,9 +13,19 @@ const directChildren = (element, name) => Array.from(element.childNodes).filter(
 
 const titlepageIssues = (filename, document) => {
   const issues = [];
-  Array.from(document.getElementsByTagName('picture'))
-    .filter(picture => picture.getAttribute('type') === 'titlepage')
-    .forEach(picture => {
+  const paratexts = Array.from(document.getElementsByTagName('paratext'));
+  const pictures = Array.from(document.getElementsByTagName('picture'))
+    .filter(picture => picture.getAttribute('type') === 'titlepage');
+  for (const node of paratexts) {
+    const parent = node.parentNode;
+    if (parent.nodeName !== 'workhead' &&
+        !(parent.nodeName === 'head' && parent.parentNode.nodeName === 'section')) {
+      issues.push(`${filename}: ugyldig placering af paratext`);
+    }
+    if (directChildren(node, 'transcription').length > 0 ||
+        !['contents', 'subscribers'].includes(node.getAttribute('type'))) pictures.push(node);
+  }
+  pictures.forEach(picture => {
       const label = picture.getAttribute('src') ?? '(uden src)';
       const transcriptions = directChildren(picture, 'transcription');
       if (transcriptions.length !== 1 ||
@@ -35,6 +45,11 @@ const titlepageIssues = (filename, document) => {
 };
 
 describe('titelbladstransskriptioner', () => {
+  it('requires a transcription for dedications but allows a facsimile-only contents list', () => {
+    const doc = parse('<workhead><paratext type="dedication"/><paratext type="contents"/></workhead>');
+    expect(titlepageIssues('work.xml', doc)).toHaveLength(1);
+  });
+
   it('requires a nonempty transcription for each title page', () => {
     const document = parse(`
       <workhead><pictures>

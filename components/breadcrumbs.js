@@ -14,9 +14,10 @@ import WorkName from './workname.js';
 export const Paging = (props) => {
   const { prev, next } = props;
 
-  const onKeyUp = (e) => {
+  const onKeyDown = (e) => {
     if (
       e.defaultPrevented === true ||
+      e.repeat === true ||
       e.metaKey === true ||
       e.ctrlKey === true ||
       e.altKey === true ||
@@ -46,9 +47,9 @@ export const Paging = (props) => {
       document.body != null &&
       document.body.classList != null
     ) {
-      document.addEventListener('keyup', onKeyUp);
+      document.addEventListener('keydown', onKeyDown);
       return () => {
-        document.removeEventListener('keyup', onKeyUp);
+        document.removeEventListener('keydown', onKeyDown);
       };
     }
   });

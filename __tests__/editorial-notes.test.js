@@ -119,6 +119,25 @@ describe('editorial note provenance', () => {
     expect(html).toContain('href="#note-3"');
   });
 
+  it('credits each facsimile maker once after the correction sheet', () => {
+    const sources = {
+      first: { facsimileBy: 'Niels Jensen' },
+      second: { facsimileBy: 'Niels Jensen' },
+      third: { facsimileBy: 'A & B' },
+      fourth: { source: 'Trykt kilde.' },
+    };
+    const html = renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <WorkPage lang="da" poet={{ id: 'test', country: 'dk', name: { firstname: 'Test' } }}
+          work={{ id: '1900', title: 'Test', year: '1900', sources }}
+          notes={[]} pictures={[]} toc={[]}
+          errata={[{ status: 'reviewed', facsimile: 'scan', facsimilePageCount: 10, facsimilePages: [9], pages: '8' }]} />
+      </LangContext.Provider>
+    );
+    expect(html.match(/Faksimile fremstillet af/g)).toHaveLength(2);
+    expect(html).toMatch(/Rettelseslisten.*Faksimile fremstillet af Niels Jensen\..*Faksimile fremstillet af A &amp; B\./s);
+  });
+
   it.each(['applied', 'reviewed'])('labels the generated correction-sheet explanation (%s)', status => {
     const html = renderToStaticMarkup(
       <LangContext.Provider value="da">

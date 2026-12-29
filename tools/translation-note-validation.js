@@ -38,13 +38,17 @@ export const collectTranslationNoteIssues = (filename, document, authorForText) 
   for (const note of Array.from(document.getElementsByTagName('*')).filter(
     node => ['note', 'footnote'].includes(node.tagName),
   )) {
-    if (note.hasAttribute('unknown-original-by')) continue;
+    const unknown = note.hasAttribute('unknown-original-by');
     const links = linksIn(note);
     const poemLinks = links.filter(link => link.hasAttribute('poem'));
-    if (poemLinks.length === 0) continue;
+    if (!unknown && poemLinks.length === 0) continue;
     let owner = note.parentNode;
     while (owner != null && owner.hasAttribute?.('id') !== true) owner = owner.parentNode;
     const location = `${filename}: ${owner?.getAttribute('id') ?? 'work'}: `;
+    if (unknown) {
+      if (note.hasChildNodes()) issues.push(`${location}en note med unknown-original-by skal være tom.`);
+      continue;
+    }
     const prose = note.cloneNode(true);
     for (const link of linksIn(prose).filter(link => link.hasAttribute('poem'))) link.parentNode.removeChild(link);
     if (/\p{L}/u.test(prose.textContent) === false && poemLinks.every(link => link.textContent.trim().length === 0)) {

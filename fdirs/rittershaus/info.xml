@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rittershaus" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Emil</firstname>
+    <lastname>Rittershaus</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q214537 -->
+  <period>
+    <born>
+      <date>1834-04-03</date>
+      <place>Barmen</place>
+    </born>
+    <dead>
+      <date>1897-03-08</date>
+      <place>Barmen</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q214537</wikidata>
+    <wikipedia-en>Emil Rittershaus</wikipedia-en>
+    <wikipedia-de>Emil Rittershaus (Dichter)</wikipedia-de>
+    <viaf>72148671</viaf>
+    <gnd>116573627</gnd>
+    <danskforfatterleksikon-dk>u18379</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

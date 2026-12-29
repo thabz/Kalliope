@@ -37,6 +37,17 @@ npm run dev
 
 Appen kører på http://localhost:3000/.
 
+På `localhost` kan du folde **DEBUG** ud på tekst-, værk-, biografi-,
+værkliste-, nøgleords- og søgesider samt i billedviseren. Klik på et id for
+at kopiere det. Genindlæs siden efter et build for at hente en ny XML-kopi.
+Ved lokal udvikling med `npm run dev` kan du også åbne kilden i VS Code,
+se Elasticsearch-forespørgslen og læse billedkommentarer fra lokale
+portræt- og kunstfiler.
+
+Buildet publicerer XML-filerne uændret, inklusive kommentarer, under
+`/api/<digter>/<værk>.xml`, `/api/<digter>/info.xml` og
+`/api/keywords/<nøgleord>.xml` på samme måde som de tilhørende JSON-data.
+
 Når du ændrer XML-filer i `fdirs/` eller `content/`, skal de statiske data bygges
 igen:
 

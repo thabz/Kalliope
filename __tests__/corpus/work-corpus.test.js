@@ -1,3 +1,5 @@
+import { asterismIssues } from '../../tools/asterisms.js';
+import { collectLinkedSourceIssues, sourceUrlLookup } from '../../tools/linked-source-validation.js';
 import { hasSortingForLang } from '../../common/sorting.js';
 import { collectTranslationNoteIssues, originalSearchIssue } from '../../tools/translation-note-validation.js';
 import { discoverPoetFiles } from '../../tools/libs/poet-files.js';
@@ -10,8 +12,11 @@ import {
 import {
   checksForWorkXml,
   collectBodyLinkIssues,
+  collectEditorialTitleIssues,
+  collectLinkTargetIssues,
   collectStandaloneFootnoteIssues,
   collectPageBreakIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
   collectShortTitleBlockIssues,
@@ -70,6 +75,7 @@ describe('tracked work corpus', () => {
   let standaloneFootnoteIssues;
   let proseFootnoteIssues;
   let emptyAndreFiles;
+  let editorialTitleIssues;
   let emptyWorkheadNoteIssues;
   let formattingIssues;
   let proseWordDivisionIssues;
@@ -82,12 +88,13 @@ describe('tracked work corpus', () => {
   let sourceHrIssues;
   let sourceAuthorIssues;
   let anthologySourceIssues;
-  let asteriskOrnamentSpacingIssues;
-  let rawAsteriskOrnamentIssues;
+  let ornamentIssues;
   let andreWorkheadSourceIssues;
   let externalSourceLinkIssues;
+  let linkedSourceIssues;
   let textFollowsNoteIssues;
   let textStructureIssues;
+  let repeatedTitleIssues;
   let redundantTextTitleMetadataIssues;
   let singleLineSubtitleIssues;
   let shortTitleBlockIssues;
@@ -110,6 +117,7 @@ describe('tracked work corpus', () => {
     standaloneFootnoteIssues = [];
     proseFootnoteIssues = [];
     emptyAndreFiles = [];
+    editorialTitleIssues = [];
     emptyWorkheadNoteIssues = [];
     formattingIssues = [];
     proseWordDivisionIssues = [];
@@ -122,12 +130,12 @@ describe('tracked work corpus', () => {
     sourceHrIssues = [];
     sourceAuthorIssues = [];
     anthologySourceIssues = [];
-    asteriskOrnamentSpacingIssues = [];
-    rawAsteriskOrnamentIssues = [];
+    ornamentIssues = [];
     andreWorkheadSourceIssues = [];
     externalSourceLinkIssues = [];
     textFollowsNoteIssues = [];
     textStructureIssues = [];
+    repeatedTitleIssues = [];
     redundantTextTitleMetadataIssues = [];
     singleLineSubtitleIssues = [];
     shortTitleBlockIssues = [];
@@ -137,6 +145,7 @@ describe('tracked work corpus', () => {
     wrappedSeparatorIssues = [];
 
     const textAuthors = new Map();
+    const textSources = new Map();
     const referenceDocuments = [];
     const authorCache = new Map();
     const authorForText = id => {
@@ -174,11 +183,13 @@ describe('tracked work corpus', () => {
         });
       }
 
+      const workDocument = parseWorkXml(xml);
+      editorialTitleIssues.push(...collectLinkTargetIssues(filename, workDocument));
+      const sourceUrlFor = sourceUrlLookup(workDocument.documentElement);
       const anthologyDirectory = filename.match(/^fdirs\/(antologier[^/]+)\//);
       if (anthologyDirectory != null) {
         const anthologyId = anthologyDirectory[1];
-        const document = parseWorkXml(xml);
-        getElementsByTagNames(document, ['text']).forEach((text) => {
+        getElementsByTagNames(workDocument, ['text']).forEach((text) => {
           if (
             resolveAuthorId(text, anthologyId) === anthologyId &&
             text.getAttribute('skip-index') !== 'true'
@@ -191,8 +202,7 @@ describe('tracked work corpus', () => {
       }
 
       if (filename.endsWith('/andre.xml')) {
-        const document = parseWorkXml(xml);
-        const workBody = getElementByTagName(document, 'workbody');
+        const workBody = getElementByTagName(workDocument, 'workbody');
         const contents = getElementsByTagNames(workBody, [
           'text',
           'prose',
@@ -211,7 +221,6 @@ describe('tracked work corpus', () => {
         formattingIssues.push(filename);
       }
 
-      const workDocument = parseWorkXml(xml);
       for (const workhead of getElementsByTagNames(workDocument, ['workhead'])) {
         for (const note of getElementsByTagNames(workhead, ['note'])) {
           // References and images can render content without literal XML text.
@@ -223,11 +232,15 @@ describe('tracked work corpus', () => {
       }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
         if (text.tagName === 'text') {
+          const titleIssue = repeatedTitleIssue(text);
+          if (titleIssue != null) repeatedTitleIssues.push(`${filename}#${text.getAttribute('id')}: ${titleIssue}`);
           const issue = originalSearchIssue(text);
           if (issue != null) originalSearchIssues.push(`${filename}#${text.getAttribute('id')}: ${issue}`);
         }
         if (text.hasAttribute('id') === false) continue;
         const id = text.getAttribute('id');
+        const url = sourceUrlFor(text);
+        if (url != null) textSources.set(id, url);
         textAuthors.set(id, resolveAuthorId(text, filename.split('/')[1]));
         const author = authorForText(id);
         const lang = text.hasAttribute('lang') ? text.getAttribute('lang') : author.lang;
@@ -237,7 +250,9 @@ describe('tracked work corpus', () => {
       }
       const referenceDocument = parseWorkXml('<kalliopework/>');
       for (const note of getElementsByTagNames(workDocument, ['note', 'footnote'])) {
-        if (getElementsByTagNames(note, ['a', 'xref']).some(link => link.hasAttribute('poem')) === false) continue;
+        editorialTitleIssues.push(...collectEditorialTitleIssues(filename, note));
+        if (!note.hasAttribute('unknown-original-by') &&
+            !getElementsByTagNames(note, ['a', 'xref']).some(link => link.hasAttribute('poem'))) continue;
         let owner = note.parentNode;
         while (owner != null && owner.hasAttribute?.('id') !== true) owner = owner.parentNode;
         const entry = referenceDocument.createElement('text');
@@ -291,7 +306,10 @@ describe('tracked work corpus', () => {
         }
       }
 
+      // Ornament spacing is checked separately, including at block boundaries.
       const xmlWithoutOrnamentBoundarySpacing = xml
+        .replace(/(<poetry\b[^>]*>\r?\n)[ \t]*\r?\n(?=(?:<pb\b[^>]*\/>)?<asterism\b)/gu, '$1')
+        .replace(/(<asterism\b[^>]*\/>\r?\n)[ \t]*\r?\n(?=<\/poetry>)/gu, '$1')
         .replace(
           /(<poetry(?:[ \t][^<>]*)?>\r?\n)[ \t]*\r?\n(?=<nonum><center>\*(?: \*){2,}<\/center><\/nonum>)/gu,
           '$1'
@@ -321,28 +339,14 @@ describe('tracked work corpus', () => {
         }
       }
 
-      const xmlLines = xml.replace(/\r\n?/g, '\n').split('\n');
-      xmlLines.forEach((line, index) => {
-        if (
-          !/^<nonum><center>\*(?: \*){2,}<\/center><\/nonum>$/.test(
-            line.trim()
-          )
-        ) return;
-        if (xmlLines[index - 1] !== '' || xmlLines[index + 1] !== '') {
-          asteriskOrnamentSpacingIssues.push(`${filename}:${index + 1}`);
-        }
-      });
-
-      if (/^[ \t]*\*(?:[ \t]+\*){2,}[ \t]*$/m.test(xml)) {
-        rawAsteriskOrnamentIssues.push(filename);
-      }
+      ornamentIssues.push(...asterismIssues(xml, filename));
 
       const checks = checksForWorkXml(xml);
       if (/<(?:errata\b|footnote\b[^>]*\btype="errata")|<!--\s*Rettelsesark\b/iu.test(xml)) {
-        errataIssues.push(...validateErrata(parseWorkXml(xml).documentElement, filename));
+        errataIssues.push(...validateErrata(workDocument.documentElement, filename));
       }
       redundantTextTitleMetadataIssues.push(
-        ...collectRedundantTextTitleMetadataIssues(filename, parseWorkXml(xml)),
+        ...collectRedundantTextTitleMetadataIssues(filename, workDocument),
       );
       if (
         checkFootnotes !== true &&
@@ -355,37 +359,39 @@ describe('tracked work corpus', () => {
         return;
       }
 
-      const document = parseWorkXml(xml);
       if (checkFootnotes === true) {
         standaloneFootnoteIssues.push(
-          ...collectStandaloneFootnoteIssues(filename, document)
+          ...collectStandaloneFootnoteIssues(filename, workDocument)
         );
       }
-      const sourcePolicyIssues = collectSourcePolicyIssues(filename, document);
+      const sourcePolicyIssues = collectSourcePolicyIssues(filename, workDocument);
       andreWorkheadSourceIssues.push(
         ...sourcePolicyIssues.andreWorkheadSources
       );
       externalSourceLinkIssues.push(...sourcePolicyIssues.externalSourceLinks);
       textFollowsNoteIssues.push(...sourcePolicyIssues.textFollowsNotes);
       if (checks.bodyLinks === true) {
-        bodyLinkIssues.push(...collectBodyLinkIssues(filename, document));
+        bodyLinkIssues.push(...collectBodyLinkIssues(filename, workDocument));
       }
       if (checks.textStructure === true) {
         textStructureIssues.push(
-          ...collectTextStructureIssues(filename, document)
+          ...collectTextStructureIssues(filename, workDocument)
         );
       }
       if (checks.sources === true) {
-        const sourceIssues = collectSourceStructureIssues(filename, document);
+        const sourceIssues = collectSourceStructureIssues(filename, workDocument);
         pageIntervalIssues.push(...sourceIssues.pageIntervals);
         pageOnlySourceIssues.push(...sourceIssues.pageOnlySources);
       }
       if (checks.pageBreaks === true) {
         pageBreakIssues.push(
-          ...collectPageBreakIssues(filename, xml, document)
+          ...collectPageBreakIssues(filename, xml, workDocument)
         );
       }
     });
+    linkedSourceIssues = referenceDocuments.flatMap(({ filename, document }) =>
+      collectLinkedSourceIssues(filename, document, textSources),
+    );
     translationNoteIssues = referenceDocuments.flatMap(({ filename, document }) =>
       collectTranslationNoteIssues(filename, document, authorForText),
     );
@@ -395,7 +401,7 @@ describe('tracked work corpus', () => {
     expect(originalSearchIssues).toEqual([]);
   });
 
-  it('explains poem references and names translation source authors', () => {
+  it('requires empty unknown-original-by notes and explained poem references with translation authors', () => {
     expect(translationNoteIssues).toEqual([]);
   });
 
@@ -405,6 +411,10 @@ describe('tracked work corpus', () => {
 
   it('contains tracked work files', () => {
     expect(filenames.length).toBeGreaterThan(0);
+  });
+
+  it('checks linked titles in editorial notes and footnotes', () => {
+    expect(editorialTitleIssues).toEqual([]);
   });
 
   it('does not contain empty notes in workhead', () => {
@@ -439,12 +449,8 @@ describe('tracked work corpus', () => {
     expect(proseWordDivisionIssues).toEqual([]);
   });
 
-  it('keeps a blank line around centered asterisk ornaments', () => {
-    expect(asteriskOrnamentSpacingIssues).toEqual([]);
-  });
-
-  it('requires centered nonum markup for asterisk ornaments', () => {
-    expect(rawAsteriskOrnamentIssues).toEqual([]);
+  it('requires canonical asterisms with one blank line on each side', () => {
+    expect(ornamentIssues).toEqual([]);
   });
 
   it('keeps anthology texts without an identified author out of indexes', () => {
@@ -487,6 +493,10 @@ describe('tracked work corpus', () => {
     expect(andreWorkheadSourceIssues).toEqual([]);
   });
 
+  it('keeps the digital source of a linked text out of the same note or footnote', () => {
+    expect(linkedSourceIssues).toEqual([]);
+  });
+
   it('uses source icons for external references and keeps literary text links internal', () => {
     expect(externalSourceLinkIssues).toEqual([]);
   });
@@ -497,6 +507,10 @@ describe('tracked work corpus', () => {
 
   it('does not assign first lines to titled prose-only texts', () => {
     expect(textStructureIssues).toEqual([]);
+  });
+
+  it('does not repeat an explicit title on the opening line', () => {
+    expect(repeatedTitleIssues).toEqual([]);
   });
 
   it('does not retain text title metadata identical to the title', () => {

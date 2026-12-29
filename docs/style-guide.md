@@ -69,6 +69,11 @@ Læs den relevante specialdokumentation før ændringer på området:
 
 ## Billeder
 
+- Redaktionelle billedtekster må kun indeholde dokumenterede fakta, fx
+  ophav, årstal, teknik, mål og samling. Undlad motivbeskrivelser og
+  fortolkninger. Udelad billedteksten helt, hvis der ikke er fakta at tilføje.
+  Bevar kildens egne trykte billedtekster og transskriptioner.
+
 - Nye kunstværker, portrætter og kunstneriske illustrationer skal gennemgås mod
   museum, Wikidata eller anden dokumenteret kilde. Kontrollér identitet, ophav,
   datering, teknik, fysiske mål, samling og identifikatorer; indarbejd alle sikre

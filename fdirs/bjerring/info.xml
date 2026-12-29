@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bjerring" country="dk" lang="da" type="poet">
+  <!-- Navn, fødested og livsdata: https://danskforfatterleksikon.dk/1850/BViggoBjerring.htm
+       Madvigsangen med samme førstelinje er registreret under Viggo Bierring, nr. 119:
+       https://slaegtsbibliotek.dk/922283.pdf#page=35 -->
+  <name>
+    <firstname>Viggo</firstname>
+    <lastname>Bjerring</lastname>
+    <christened>Viggo Martin Bierring</christened>
+  </name>
+  <period>
+    <born>
+      <date>1856-09-24</date>
+      <place>Randers</place>
+    </born>
+    <dead>
+      <date>1924-07-07</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Madvigsangen fra 1879 og Dansk Forfatterleksikons oplysninger dokumenterer ingen sikker litterær periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BViggoBjerring</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="dbl1">Bind 2 på Projekt Runeberg har Niels Christian og Vilhelm Jakob Bjerring, men ingen Viggo Bjerring eller Bierring.</checked-source>
+    <checked-source id="dbl2">Ingen af de to navneformer for Viggo i registeret https://www.litteraturpriser.dk/hbog/dblb.htm.</checked-source>
+    <checked-source id="salmonsen2">Bind 3 på Projekt Runeberg har Vilhelm Jakob Bjerring, ikke Viggo.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 på Projekt Runeberg har Bjerringbro, intet opslag om Viggo Bjerring eller Bierring.</checked-source>
+    <checked-source id="salmonsen4">Websøgning på Den nye Salmonsen og begge efternavne gav intet sikkert personopslag.</checked-source>
+    <note>Ingen brugbar biografi om rigsdagsstenografen født i Randers i 1856. Hans forfatterskab ligger efter reserveleksikaenes dækningsperioder.</note>
+  </biography-status>
+</person>

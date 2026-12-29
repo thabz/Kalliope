@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jungersen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Fredrik</firstname>
+    <lastname>Jungersen</lastname>
+  </name>
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Signaturen under En Vagtnat i Fædrelandet 1864 dokumenterer ingen sikker litterær periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2026-12-26">
+    <checked-source id="dbl1">Bind VIII, s. 620, https://runeberg.org/dbl/8/0622.html. Frederik Olfert Jungersen deltog i krigen i 1864, men opslaget nævner ikke En Vagtnat.</checked-source>
+    <checked-source id="dbl2">Bind XII, s. 144–145, https://www.rosekamp.dk/DBL_All/DBL_12_text.pdf. Heller ikke omtalen af valgmenighedspræstens forfatterskab knytter ham til digtet.</checked-source>
+    <checked-source id="salmonsen2">https://runeberg.org/salmonsen/2/13/0251.html omtaler Frederik Olfert og Hector Frederik Estrup Jungersen uden at identificere digtets forfatter.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Jungersen i registret til bind XXVI på Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen4">https://runeberg.org/salmonsen/4/0847.html omtaler zoologen Hector Frederik Estrup Jungersen.</checked-source>
+    <note>Navnet er gengivet efter underskriften under En Vagtnat i Fædrelandet 1864, facsimile 1140. Identiteten med præsten Frederik Olfert Jungersen (1836–1912) er ikke dokumenteret.</note>
+  </biography-status>
+</person>

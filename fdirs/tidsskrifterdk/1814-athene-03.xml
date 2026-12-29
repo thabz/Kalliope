@@ -16,7 +16,7 @@
   <pictures>
     <picture src="1814-athene-03-p1.jpg" type="titlepage" primary="true"><transcription>Athene / et Maanedsskrift / udgivet / af / Christian Molbech. // Tredie Bind. / Julius — December 1814. // Kiøbenhavn. / Trykt paa den Gyldendalske Boghandlings / Forlag hos P. D. Kiøpping.</transcription></picture>
   </pictures>
-  <source href="https://www.kb.dk/e-mat/dod/130020878070.pdf" facsimile="1814-athene-03" facsimile-pages-num="593" facsimile-pages-offset="11">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/130020878070.pdf" facsimile="1814-athene-03" facsimile-pages-num="593" facsimile-pages-offset="11">
     <title>Athene. Et Maanedsskrift</title>
     <editor id="molbechsr">Christian Molbech</editor>
     <volume>III</volume>
@@ -1800,7 +1800,7 @@ Og den Trættes dybe Slummer
   <firstline>Henrul, o Elv, og bruus om Luthas Slette</firstline>
   <notes>
     <note editorial="true">Fri gendigtning af indledningen og slutningen af James Macphersons <xref type="translation" poem="macpherson2026101836"/>.</note>
-    <note editorial="true">Jævnfør de tilsvarende passager i Steen Steensen Blichers oversættelse <a poem="blicher2026101744">Ossians sidste Sang</a> i <i>Ossians Digte</i> (1807-1809), bd. II: indledningen, s. 226-229, fra »Bøj dit blaae Løb, o Elv«, og slutningen, s. 239-242, fra »Led, o Alpins Søn«.</note>
+    <note editorial="true">Jævnfør de tilsvarende passager i Steen Steensen Blichers oversættelse <xref poem="blicher2026101744"/> i <i>Ossians Digte</i> (1807-1809), bd. II: indledningen, s. 226-229, fra »Bøj dit blaae Løb, o Elv«, og slutningen, s. 239-242, fra »Led, o Alpins Søn«.</note>
   </notes>
   <source pages="559-564" facsimile-pages="570-575"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
