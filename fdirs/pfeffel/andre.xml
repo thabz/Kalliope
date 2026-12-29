@@ -100,7 +100,13 @@ Ein freier, freier Mann!
   <title>Epistel an Phöbe</title>
   <subtitle>auf Ihrem vierzehnten Geburtstag</subtitle>
   <firstline>Heut vierzehn Jahre; theures Kind!</firstline>
-  <source href="https://www.zeno.org/nid/20005478227">Gottlieb Konrad Pfeffel: <i>Poetische Versuche</i>, Erster bis Dritter Theil, Band 2, Tübingen, 1802, pp. 157-173.</source>
+  <source href="https://www.zeno.org/nid/20005478227" pages="157-173">
+    <author>Gottlieb Konrad Pfeffel</author>
+    <title>Poetische Versuche</title>
+    <volume>2</volume>
+    <place>Tübingen</place>
+    <year>1802</year>
+  </source>
 </head>
 <body>
 <poetry>
@@ -470,7 +476,14 @@ In mein und meiner Doris Grab.
 <head>
   <title>Der Bramine</title>
   <firstline>Ein Brame schlich an seinem Stabe</firstline>
-  <source href="https://archive.org/details/11941004bsb/page/n170/mode/2up" pages="169-171">Gottlieb Konrad Pfeffel: <i>Poetische Versuche</i>, bind 4, Tübingen, Cotta, 1802.</source>
+  <source href="https://archive.org/details/11941004bsb/page/n170/mode/2up" pages="169-171">
+    <author>Gottlieb Konrad Pfeffel</author>
+    <title>Poetische Versuche</title>
+    <volume>4</volume>
+    <place>Tübingen</place>
+    <publisher>Cotta</publisher>
+    <year>1802</year>
+  </source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -546,7 +559,14 @@ Der mehr für ihn als Taufe war.
 <head>
   <title>Apotheose</title>
   <firstline>Gorgor, ein brittischer Despot</firstline>
-  <source href="https://textgridrep.org/browse/t11z.0" pages="168">Gottlieb Konrad Pfeffel: <i>Poetische Versuche</i>, bind 1, Cotta, Tübingen, 1802.</source>
+  <source href="https://textgridrep.org/browse/t11z.0" pages="168">
+    <author>Gottlieb Konrad Pfeffel</author>
+    <title>Poetische Versuche</title>
+    <volume>1</volume>
+    <place>Tübingen</place>
+    <publisher>Cotta</publisher>
+    <year>1802</year>
+  </source>
   <places>
     <place ref="styx" relation="mentioned"/>
   </places>

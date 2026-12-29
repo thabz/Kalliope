@@ -17,7 +17,13 @@
     <picture src="tennyson2001081301-p2.jpg">Manuskript fra University of Virginia Special Collections, ll.18-38.</picture>
     <picture src="tennyson2001081301-p3.jpg">Manuskript fra University of Virginia Special Collections, ll.39-55.</picture>
   </pictures>
-  <source pages="1280-1281"><i>The Norton Anthology of English Literature</i>, 7th edn, W.W. Norton &amp; Company 2000, Vol. 2.</source>
+  <source pages="1280-1281">
+    <title>The Norton Anthology of English Literature</title>
+    <edition>7th edn</edition>
+    <volume>2</volume>
+    <publisher>W.W. Norton &amp; Company</publisher>
+    <year>2000</year>
+  </source>
   <quality>korrektur1,kilde,side</quality>
 </head>
 <body>
@@ -2173,7 +2179,11 @@ Would start and tremble under her feet,
 <head>
   <title>The May Queen</title>
   <firstline>You must wake and call me early, call me early, mother dear</firstline>
-  <source href="https://en.wikisource.org/wiki/Poems_(Tennyson,_1833)/The_May_Queen">Alfred Tennyson, <i>Poems</i>, 1833.</source>
+  <source href="https://en.wikisource.org/wiki/Poems_(Tennyson,_1833)/The_May_Queen">
+    <author>Alfred Tennyson</author>
+    <title>Poems</title>
+    <year>1833</year>
+  </source>
 </head>
 <body>
 <poetry>
@@ -2250,7 +2260,11 @@ For I'm to be Queen o' the May, mother, I'm to be Queen o' the May.
 <head>
   <title>Sweet and Low</title>
   <firstline>Sweet and low, sweet and low</firstline>
-  <source href="https://rpo.library.utoronto.ca/content/princess-sweet-and-low">Alfred Tennyson, <i>The Princess</i>, 1850.</source>
+  <source href="https://rpo.library.utoronto.ca/content/princess-sweet-and-low">
+    <author>Alfred Tennyson</author>
+    <title>The Princess</title>
+    <year>1850</year>
+  </source>
 </head>
 <body>
 <poetry>

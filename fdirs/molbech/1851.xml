@@ -11,9 +11,33 @@
     <picture type="titlepage" src="1851-p2.jpg"><transcription>Dante Alighieris / Guddommelige Komedie. // Oversat / af / Chr. K. F. Molbech. // Skærsilden. // Kjøbenhavn. / I den Gyldendalske Boghandling. / Thieles Bogtrykkeri. / 1855.</transcription></picture>
     <picture type="titlepage" src="1851-p3.jpg"><transcription>Dante Alighieris / Guddommelige Komedie. // Oversat / af / Chr. K. F. Molbech. // Paradiset. // Kjøbenhavn. / I den Gyldendalske Boghandling. / Thieles Bogtrykkeri. / 1862.</transcription></picture>
   </pictures>
-  <source facsimile-by="Det Kgl. Bibliotek" id="helvede" facsimile="130016730948_color" facsimile-pages-num="346" facsimile-pages-offset="114">Dante Alighieri: <i>Dante Alighieris Guddommelige Komedie. Helvede</i>, oversat af Chr. K. F. Molbech, I den Gyldendalske Boghandling, Kbh., 1851.</source>
-  <source facsimile-by="Det Kgl. Bibliotek" id="skaersilden" facsimile="130016730964_color" facsimile-pages-num="254" facsimile-pages-offset="10">Dante Alighieri: <i>Dante Alighieris Guddommelige Komedie. Skærsilden</i>, oversat af Chr. K. F. Molbech, I den Gyldendalske Boghandling, Kbh., 1855.</source>
-  <source facsimile-by="Det Kgl. Bibliotek" id="paradiset" facsimile="130016730956_color" facsimile-pages-num="290" facsimile-pages-offset="10">Dante Alighieri: <i>Dante Alighieris Guddommelige Komedie. Paradiset</i>, oversat af Chr. K. F. Molbech, I den Gyldendalske Boghandling, Kbh., 1862.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" id="helvede" facsimile="130016730948_color" facsimile-pages-num="346" facsimile-pages-offset="114">
+    <author>Dante Alighieri</author>
+    <title>Dante Alighieris Guddommelige Komedie. Helvede</title>
+    <translator>Chr. K. F. Molbech</translator>
+    <place>Kbh.</place>
+    <publisher>I den Gyldendalske Boghandling</publisher>
+    <printer>Thieles Bogtrykkeri</printer>
+    <year>1851</year>
+  </source>
+  <source facsimile-by="Det Kgl. Bibliotek" id="skaersilden" facsimile="130016730964_color" facsimile-pages-num="254" facsimile-pages-offset="10">
+    <author>Dante Alighieri</author>
+    <title>Dante Alighieris Guddommelige Komedie. Skærsilden</title>
+    <translator>Chr. K. F. Molbech</translator>
+    <place>Kbh.</place>
+    <publisher>I den Gyldendalske Boghandling</publisher>
+    <printer>Thieles Bogtrykkeri</printer>
+    <year>1855</year>
+  </source>
+  <source facsimile-by="Det Kgl. Bibliotek" id="paradiset" facsimile="130016730956_color" facsimile-pages-num="290" facsimile-pages-offset="10">
+    <author>Dante Alighieri</author>
+    <title>Dante Alighieris Guddommelige Komedie. Paradiset</title>
+    <translator>Chr. K. F. Molbech</translator>
+    <place>Kbh.</place>
+    <publisher>I den Gyldendalske Boghandling</publisher>
+    <printer>Thieles Bogtrykkeri</printer>
+    <year>1862</year>
+  </source>
   <quality>korrektur1,kilde,side</quality>
   <pagebreaks/>
 </workhead>

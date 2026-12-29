@@ -17,7 +17,13 @@
 <head>
   <title>Meine Liebste sagt auf alle</title>
   <firstline>Meine Liebste sagt auf alle</firstline>
-  <source href="https://books.google.de/books?id=SvY6AAAAcAAJ">Rückert: <i>Oestliche Rosen</i>, F.A. Brockhaus, Leipzig, 1822, pp. 230-232.</source>
+  <source href="https://books.google.de/books?id=SvY6AAAAcAAJ" pages="230-232">
+    <author>Rückert</author>
+    <title>Oestliche Rosen</title>
+    <place>Leipzig</place>
+    <publisher>F.A. Brockhaus</publisher>
+    <year>1822</year>
+  </source>
 </head>
 <body>
 <poetry>

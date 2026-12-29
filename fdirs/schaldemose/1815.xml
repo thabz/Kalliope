@@ -6,7 +6,14 @@
   <pictures>
     <picture type="titlepage" src="1815-p1.jpg"><transcription>Smaadigte / af / Frederik Schaldemose. // Kiøbenhavn, 1815. / Trykt og forlagt hos Andreas Seidelin.</transcription></picture>
   </pictures>
-  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115408004853-color.pdf" facsimile-pages-num="251" facsimile-pages-offset="15">Frederik Schaldemose: <i>Smaadigte</i>, Andreas Seidelin, Kiøbenhavn, 1815.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115408004853-color.pdf" facsimile-pages-num="251" facsimile-pages-offset="15">
+    <author>Frederik Schaldemose</author>
+    <title>Smaadigte</title>
+    <place>Kiøbenhavn</place>
+    <publisher>Andreas Seidelin</publisher>
+    <printer>Andreas Seidelin</printer>
+    <year>1815</year>
+  </source>
   <pagebreaks/>
   <proofreadings>
     <proofreading model="gpt-5" datetime="2026-09-06T02:25:35+02:00"/>
