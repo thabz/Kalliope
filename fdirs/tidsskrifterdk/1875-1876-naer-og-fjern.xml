@@ -619,7 +619,8 @@ Krakes unge Ætt!
   <dates><published>1875-10-31</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122906" author="anonym1800dk" lang="da">
+<!-- Gentagelsen »paalægge den den mindste Gene« står i trykket på PDF-side 86. -->
+<text id="anonym1800dk2026122906" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Edmée</title>
   <subtitle>Af <b>Henri Rivière.</b></subtitle>
@@ -3350,7 +3351,8 @@ i Horisonten staaer.
   <dates><published>1876-07-09</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122927" author="anonym1800dk" lang="da">
+<!-- Gentagelsen »er det det?« står i trykket på PDF-side 677. -->
+<text id="anonym1800dk2026122927" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word">
 <head>
   <title>En Spillerskes Historie</title>
   <subtitle>Af <b>Louis Ulbach.</b></subtitle>
@@ -3611,7 +3613,8 @@ i Horisonten staaer.
   <dates><published>1876-07-23</published></dates>
 </head>
 <content>
-<text id="anonym1800dk2026122929" author="anonym1800dk" series-prev="anonym1800dk2026122928" lang="da">
+<!-- Gentagelsen »erstatte Dem dem« står i trykket på PDF-side 710. -->
+<text id="anonym1800dk2026122929" author="anonym1800dk" series-prev="anonym1800dk2026122928" lang="da" ignore-tests="repeated-adjacent-word">
 <head>
   <title>En Spillerskes Historie</title>
   <subtitle>Af <b>Louis Ulbach.</b> Fortsat.</subtitle>
@@ -3949,7 +3952,8 @@ i Horisonten staaer.
 </head>
 <content>
 <!-- Trykket s. 9 har to adskilte punktummer efter »hviskede han«. -->
-<text id="anonym1800dk2026122932" author="anonym1800dk" series-prev="anonym1800dk2026122931" ignore-tests="period-space" lang="da">
+<!-- Gentagelsen »lave til til Sabbathen« står i trykket på PDF-side 769. -->
+<text id="anonym1800dk2026122932" author="anonym1800dk" series-prev="anonym1800dk2026122931" ignore-tests="period-space,repeated-adjacent-word" lang="da">
 <head>
   <title>Efter den højere Lov</title>
   <subtitle>
@@ -4603,7 +4607,8 @@ Man vandrende paa hver en Vej.
 </body>
 </text>
 
-<text id="anonym1800dk2026122936" author="anonym1800dk" lang="da">
+<!-- Gentagelsen »tra la la« står i trykket på PDF-side 804. -->
+<text id="anonym1800dk2026122936" author="anonym1800dk" lang="da" ignore-tests="repeated-adjacent-word">
 <head>
   <title><num>IV.</num>Zigeunerliv</title>
   <dates><published>1876-09-03</published></dates>
