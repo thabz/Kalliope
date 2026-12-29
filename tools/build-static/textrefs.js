@@ -117,7 +117,7 @@ const build_textrefs = collected => {
           const body = getChildByTagName(text, 'body');
           const front = getChildByTagName(text, 'front');
           const notes = [
-            ...getElementsByTagNames(head, ['note']),
+            ...getElementsByTagNames(head, ['note', 'footnote']),
             ...getElementsByTagNames(front, ['note', 'footnote']),
             ...getElementsByTagNames(body, ['note', 'footnote']),
           ];

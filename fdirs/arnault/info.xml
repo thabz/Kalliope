@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="arnault" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Antoine-Vincent</firstname>
+    <lastname>Arnault</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1766-01-01</date>
+    </born>
+    <dead>
+      <date>1834-09-16</date>
+    </dead>
+  </period>
+  <literary-periods>fr-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q585558</wikidata>
+  </identifiers>
+</person>

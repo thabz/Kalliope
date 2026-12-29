@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ausonius" country="ancrom" nationality="fr" lang="la" type="poet">
+  <name>
+    <lastname>Ausonius</lastname>
+    <fullname>Decimus Magnus Ausonius</fullname>
+  </name>
+  <!-- Livsdata: https://runeberg.org/salmonsen/2/2/0414.html -->
+  <period>
+    <born>
+      <date>ca. 0310</date>
+      <place>Bordeaux</place>
+    </born>
+    <dead>
+      <date>ca. 0395</date>
+    </dead>
+  </period>
+  <literary-periods>la-romersk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q234593</wikidata>
+    <viaf>109786483</viaf>
+    <gnd>118505165</gnd>
+  </identifiers>
+</person>

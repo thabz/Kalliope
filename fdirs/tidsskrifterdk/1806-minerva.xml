@@ -27,7 +27,7 @@
     </picture>
   </pictures>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. -->
-  <source id="bd83" href="https://books.google.com/books?id=_YQ3AAAAMAAJ" facsimile="1806-minerva-83" facsimile-pages-num="356">
+  <source facsimile-by="Google" id="bd83" href="https://books.google.com/books?id=_YQ3AAAAMAAJ" facsimile="1806-minerva-83" facsimile-pages-num="356">
     <title>Maanedskriftet Ny Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>83 (21. årgangs 3. bind)</volume>
@@ -37,7 +37,7 @@
     <year>1806</year>
   </source>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. -->
-  <source id="bd84" href="https://books.google.com/books?id=ZoU3AAAAMAAJ" facsimile="1806-minerva-84" facsimile-pages-num="360">
+  <source facsimile-by="Google" id="bd84" href="https://books.google.com/books?id=ZoU3AAAAMAAJ" facsimile="1806-minerva-84" facsimile-pages-num="360">
     <title>Maanedskriftet Ny Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>84 (21. årgangs 4. bind)</volume>
@@ -47,7 +47,7 @@
     <year>1806</year>
   </source>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. Samme tryks s. 225–332, titelblad og indhold erstattet af Nasjonalbibliotekets farveskanning: https://www.nb.no/items/f6281d1ad4d153a6a76999d9d8c3fcb3. -->
-  <source id="bd85" href="https://books.google.com/books?id=poU3AAAAMAAJ" facsimile="1806-minerva-85" facsimile-pages-num="344">
+  <source facsimile-by="Google" id="bd85" href="https://books.google.com/books?id=poU3AAAAMAAJ" facsimile="1806-minerva-85" facsimile-pages-num="344">
     <title>Maanedskriftet Ny Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>85 (22. årgangs 1. bind)</volume>
@@ -57,7 +57,7 @@
     <year>1806</year>
   </source>
   <!-- Michigan/Google Books; oprindelig billedrækkefølge bevaret. Samme tryks s. 1–112 erstattet af Nasjonalbibliotekets farveskanning: https://www.nb.no/items/0cf9962d00b8a15269325b7daa1b1b44. Samme tryks s. 113–224 erstattet af Nasjonalbibliotekets farveskanning: https://www.nb.no/items/591d3b587eaa7ad893ef3fdd11f8f9cf. Samme tryks s. 225–344, titelblad og indhold erstattet af Nasjonalbibliotekets farveskanning: https://www.nb.no/items/393f9fce035bb0aa0f05233053c524bc. -->
-  <source id="bd86" href="https://books.google.com/books?id=F4Y3AAAAMAAJ" facsimile="1806-minerva-86" facsimile-pages-num="356">
+  <source facsimile-by="Google" id="bd86" href="https://books.google.com/books?id=F4Y3AAAAMAAJ" facsimile="1806-minerva-86" facsimile-pages-num="356">
     <title>Maanedskriftet Ny Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>86 (22. årgangs 2. bind)</volume>
@@ -1470,7 +1470,7 @@ R. R.
   <linktitle>Det menneskelige Liv, Første Sang</linktitle>
   <firstline>Hvorfra, hvorfor, hvortil er jeg</firstline>
   <notes>
-    <note editorial="true">Se også <xref poem="martini2026121302"/>.</note>
+    <note editorial="true">Næste sang: <xref poem="martini2026121302"/></note>
   </notes>
   <source in="bd86" pages="84-97" facsimile-pages="92-105"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1482,6 +1482,7 @@ The proper study of Mankind is Man.
 </epigraph>
 <poetry>
 <nonum><center>Første Sang.</center></nonum>
+
 Hvorfra, hvorfor, hvortil er jeg?
 Hvorhen gaaer Livets krumme Vei?
 Hvad kan, hvad bør et Væsen giøre,

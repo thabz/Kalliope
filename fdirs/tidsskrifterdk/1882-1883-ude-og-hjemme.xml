@@ -11,7 +11,7 @@
   <notes>
     <note editorial="true">Udvalget omfatter digte, noveller og litterære artikler.</note>
   </notes>
-  <source href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
+  <source facsimile-by="Niels Jensen" href="https://archive.org/details/ude-og-hjemme-aarg-6" facsimile="ude-og-hjemme-aarg-6" facsimile-pages-num="680">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor id="borchsenius" type="editor">Otto Borchsenius</editor>
     <editor type="editor">F. Hendriksen</editor>
@@ -46,9 +46,6 @@
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 1</toctitle>
   <dates><published>1882-10-01</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Føljetonen fortsættes i <a poem="schandorph2026121333">nr. 262</a>.</note>
-  </notes>
   <source pages="1-4" facsimile-pages="9-12"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -155,9 +152,6 @@ Sposarme voi con vù.
   <subtitle>Novellette af Jacques Normand. Ved N. J. B. Med Billeder efter Georges Clairin.</subtitle>
   <toctitle>Onkels Kat, 1</toctitle>
   <dates><published>1882-10-01</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134090">nr. 262</a>.</note>
-  </notes>
   <source pages="4-8" facsimile-pages="12-16"/>
   <places>
     <place ref="normandy" relation="mentioned"/>
@@ -315,15 +309,12 @@ Lynghedens Sanger, med dig og dit Kvad
 </body>
 </text>
 
-<text id="anonym1800dk202612134090" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134090" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134089">
 <head>
   <title>Onkels Kat</title>
   <subtitle>Novellette af Jacques Normand. Ved N. J. B. Med Billeder efter Georges Clairin. (Sluttet.)</subtitle>
   <toctitle>Onkels Kat, 2</toctitle>
   <dates><published>1882-10-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134089">nr. 261</a>.</note>
-  </notes>
   <source pages="17-20" facsimile-pages="25-28"/>
   <places>
     <place ref="france" relation="mentioned"/>
@@ -369,15 +360,12 @@ Lynghedens Sanger, med dig og dit Kvad
 </body>
 </text>
 
-<text id="schandorph2026121333" author="schandorph" lang="da">
+<text id="schandorph2026121333" author="schandorph" lang="da" series-prev="schandorph2026121332">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 2</toctitle>
   <dates><published>1882-10-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121332">nr. 261</a>. Næste afsnit: <a poem="schandorph2026121334">nr. 263</a>.</note>
-  </notes>
   <source pages="20-22" facsimile-pages="28-30"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -569,15 +557,12 @@ og glohed Graad har standset . . . . .«
 </body>
 </text>
 
-<text id="schandorph2026121334" author="schandorph" lang="da">
+<text id="schandorph2026121334" author="schandorph" lang="da" series-prev="schandorph2026121333">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 3</toctitle>
   <dates><published>1882-10-15</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121333">nr. 262</a>. Næste afsnit: <a poem="schandorph2026121335">nr. 264</a>.</note>
-  </notes>
   <source pages="28-34" facsimile-pages="36-42"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -801,15 +786,12 @@ saa let ej Kærren vælter.
 </body>
 </text>
 
-<text id="schandorph2026121335" author="schandorph" lang="da">
+<text id="schandorph2026121335" author="schandorph" lang="da" series-prev="schandorph2026121334">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 4</toctitle>
   <dates><published>1882-10-22</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121334">nr. 263</a>. Næste afsnit: <a poem="schandorph2026121336">nr. 265</a>.</note>
-  </notes>
   <source pages="41-46" facsimile-pages="49-54"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -1091,15 +1073,12 @@ da ej Reklame, men din Kunst os trak —
 </body>
 </text>
 
-<text id="schandorph2026121336" author="schandorph" lang="da">
+<text id="schandorph2026121336" author="schandorph" lang="da" series-prev="schandorph2026121335">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 5</toctitle>
   <dates><published>1882-10-29</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121335">nr. 264</a>. Næste afsnit: <a poem="schandorph2026121337">nr. 266</a>.</note>
-  </notes>
   <source pages="52-56" facsimile-pages="60-64"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -1300,15 +1279,12 @@ Se <w>stort</w> paa Livet! og af Livet skal
 </body>
 </text>
 
-<text id="schandorph2026121337" author="schandorph" lang="da">
+<text id="schandorph2026121337" author="schandorph" lang="da" series-prev="schandorph2026121336">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 6</toctitle>
   <dates><published>1882-11-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121336">nr. 265</a>. Næste afsnit: <a poem="schandorph2026121338">nr. 267</a>.</note>
-  </notes>
   <source pages="62-65" facsimile-pages="70-73"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -1649,15 +1625,12 @@ og hvad vi gjør godt — at gjøre bedre!
 </body>
 </text>
 
-<text id="schandorph2026121338" author="schandorph" lang="da">
+<text id="schandorph2026121338" author="schandorph" lang="da" series-prev="schandorph2026121337">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 7</toctitle>
   <dates><published>1882-11-12</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121337">nr. 266</a>. Næste afsnit: <a poem="schandorph2026121339">nr. 268</a>.</note>
-  </notes>
   <source pages="76-81" facsimile-pages="84-89"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -1829,15 +1802,12 @@ Naar Lidenskabens Ild mig gjennemgløder.«?
   <dates><published>1882-11-19</published></dates>
 </head>
 <content>
-<text id="schandorph2026121339" author="schandorph" lang="da">
+<text id="schandorph2026121339" author="schandorph" lang="da" series-prev="schandorph2026121338">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 8</toctitle>
   <dates><published>1882-11-19</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121338">nr. 267</a>. Næste afsnit: <a poem="schandorph2026121340">nr. 269</a>.</note>
-  </notes>
   <source pages="90-94" facsimile-pages="98-102"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -2023,15 +1993,12 @@ os til at glemme, at vi selv er til.
 </body>
 </text>
 
-<text id="schandorph2026121340" author="schandorph" lang="da">
+<text id="schandorph2026121340" author="schandorph" lang="da" series-prev="schandorph2026121339">
 <head>
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 9</toctitle>
   <dates><published>1882-11-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Forrige afsnit: <a poem="schandorph2026121339">nr. 268</a>. Næste afsnit: <a poem="schandorph2026121341">nr. 270</a>.</note>
-  </notes>
   <source pages="101-105" facsimile-pages="109-113"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -2152,16 +2119,13 @@ gaar Tiden fra dig,
   <dates><published>1882-12-03</published></dates>
 </head>
 <content>
-<text ignore-tests="repeated-adjacent-word" id="schandorph2026121341" author="schandorph" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="schandorph2026121341" author="schandorph" lang="da" series-prev="schandorph2026121340">
 <head>
   <!-- Trykt »de de«, kontrolleret mod facsimilet. -->
   <title>Carlo Gozzi i Sacchis Trup</title>
   <subtitle>Af S. Schandorph.</subtitle>
   <toctitle>Carlo Gozzi i Sacchis Trup, 10</toctitle>
   <dates><published>1882-12-03</published></dates>
-  <notes>
-    <note editorial="true">Der er 10 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="schandorph2026121340">nr. 269</a>.</note>
-  </notes>
   <source pages="110-113" facsimile-pages="118-121"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -2505,9 +2469,6 @@ Paa den haarde Banke!
   <toctitle>Den stærke Pankrats og den lille Eva, 1</toctitle>
   <!-- En Landsbyhistorie af Anzengruber. Paa Dansk ved Johannes Magnussen. -->
   <dates><published>1882-12-17</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen2026121337">nr. 275</a>.</note>
-  </notes>
   <source pages="133-136" facsimile-pages="141-144"/>
   <keywords>goethe,hansenhcp</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2552,7 +2513,9 @@ volder selvsamme Lyst.«
 volder selvsamme Lyst.«
 </poetry>
 <prose>
-<center>*     *     *</center>
+
+<asterism variant="lowered"/>
+
     Da Skovhuggerne næste Dag holdt Middagshvile, sad den stærke Pankrats afsides paa en fældet Træstamme og sysselsatte sig med at rense nogle høje Græsstraa, der stod ved hans Fod, for Biller, som han skrabede af og søndertraadte paa Stenene. »Jeg skal lære jer, I Utøj,« mumlede han, »som om der ikke i Forvejen var nok af jer i Verden!« Solen brændte saa stærkt, at Sveden stod i klare Draaber paa hans Pande; han ænsede det imidlertid ikke, men fortsatte sin Ødelæggelseskrig og blev mere og mere ivrig.
     Da lød der pludselig en høj Latter bag ham. Blodet for ham op i Ansigtet, han vendte sig om og saa’ en ung Pige, hvis kulsorte Øjne lynede ham muntert imøde, medens Munden lod se nogle blændende hvide, smukt formede Tænder; ellers var der ikke noget Smukt ved hendes Ansigt, som var solbrændt ligesom hendes Hænder og Fødder. Pankrats kjendte godt den Lille; hendes Moder var en fattig Kone, der boede i den nærmeste Landsby; han havde i mange Aar sét hende løbe omkring i Skoven som Barn; nu var hun just bleven voxen, den stærkt udviklede Buste og de runde Former faldt endnu mere i Øjnene ved den tarvelige Dragt, hun bar; thi foruden en grov Særk og et ikke mindre grovt Skjørt havde hun ikke Noget paa.
     Derfor sagde ogsaa Pankrats, da han havde overvundet den ubehagelige Fornemmelse, som Overraskelsen voldte ham: »Synes du, det er passende at rende saadan omkring i Skoven?«
@@ -2614,9 +2577,6 @@ jert Selskab og min Arm jer byde?«<footnote>Goethes Faust i P. Hansens Oversæt
   <subtitle>Af John Paulsen.</subtitle>
   <toctitle>Hunde-Jomfruen, 1</toctitle>
   <dates><published>1882-12-17</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="paulsen2026121332">nr. 273</a>.</note>
-  </notes>
   <source pages="137-139" facsimile-pages="145-147"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2778,9 +2738,6 @@ alle Juleklokkerne kime.
   <subtitle>Naturstudie af Holger Drachmann. Med Tegning efter Arthur Hopkins.</subtitle>
   <toctitle>Hun kommer ikke mere igjen, 1</toctitle>
   <dates><published>1882-12-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="drachmann2026121341">nr. 274</a>.</note>
-  </notes>
   <source pages="150-158" facsimile-pages="158-166"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -2929,15 +2886,12 @@ alle Juleklokkerne kime.
 </body>
 </text>
 
-<text id="paulsen2026121332" author="paulsen" lang="no">
+<text id="paulsen2026121332" author="paulsen" lang="no" series-prev="paulsen2026121331">
 <head>
   <title>Hunde-Jomfruen</title>
   <subtitle>Af John Paulsen. (Sluttet.)</subtitle>
   <toctitle>Hunde-Jomfruen, 2</toctitle>
   <dates><published>1882-12-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="paulsen2026121331">nr. 272</a>.</note>
-  </notes>
   <source pages="158-159" facsimile-pages="166-167"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -2998,15 +2952,12 @@ alle Juleklokkerne kime.
   <dates><published>1882-12-31</published></dates>
 </head>
 <content>
-<text id="drachmann2026121341" author="drachmann" lang="da">
+<text id="drachmann2026121341" author="drachmann" lang="da" series-prev="drachmann2026121340">
 <head>
   <title>Hun kommer ikke mere igjen</title>
   <subtitle>Naturstudie af Holger Drachmann. (Sluttet.)</subtitle>
   <toctitle>Hun kommer ikke mere igjen, 2</toctitle>
   <dates><published>1882-12-31</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="drachmann2026121340">nr. 273</a>.</note>
-  </notes>
   <source pages="170-174" facsimile-pages="178-182"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -3112,7 +3063,7 @@ alle Juleklokkerne kime.
   <subtitle>Af Iwàn Turgjènjew. Oversatte fra Originalsproget af Thor Lange.</subtitle>
   <dates><published>1882-12-31</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121301"/>.</note>
+    <note editorial="true">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121301"/>.</note>
   </notes>
   <source pages="174-175" facsimile-pages="182-183"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3143,7 +3094,7 @@ alle Juleklokkerne kime.
   <subtitle>Af Iwàn Turgjènjew. Oversatte fra Originalsproget af Thor Lange.</subtitle>
   <dates><published>1882-12-31</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121305"/>.</note>
+    <note editorial="true">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121305"/>.</note>
   </notes>
   <source pages="175" facsimile-pages="183"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3171,7 +3122,7 @@ alle Juleklokkerne kime.
   <subtitle>Af Iwàn Turgjènjew. Oversatte fra Originalsproget af Thor Lange.</subtitle>
   <dates><published>1882-12-31</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121303"/>.</note>
+    <note editorial="true">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121303"/>.</note>
   </notes>
   <source pages="175" facsimile-pages="183"/>
   <places>
@@ -3335,7 +3286,7 @@ alle Juleklokkerne kime.
   <subtitle>Af Iwàn Turgjènjew. Oversatte fra Originalsproget af Thor Lange.</subtitle>
   <dates><published>1883-01-07</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121302"/>.</note>
+    <note editorial="true">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121302"/>.</note>
   </notes>
   <source pages="180" facsimile-pages="192"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3366,7 +3317,7 @@ alle Juleklokkerne kime.
   <linktitle>Hvor favre var de friske Roser røde</linktitle>
   <dates><published>1883-01-07</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121304"/>.</note>
+    <note editorial="true">Oversættelse af Ivan Turgenevs <xref type="translation" poem="turgenev2026121304"/>.</note>
   </notes>
   <source pages="180-181" facsimile-pages="192-193"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3390,16 +3341,13 @@ alle Juleklokkerne kime.
 </body>
 </text>
 
-<text ignore-tests="repeated-adjacent-word" id="magnussen2026121337" author="magnussen" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="magnussen2026121337" author="magnussen" lang="da" series-prev="magnussen2026121336">
 <head>
   <!-- Trykt »han han«, kontrolleret mod facsimilet. -->
   <title>Den stærke Pankrats og den lille Eva</title>
   <subtitle>En Landsbyhistorie af Anzengruber. Paa Dansk ved Johannes Magnussen. (Fortsat.)</subtitle>
   <toctitle>Den stærke Pankrats og den lille Eva, 2</toctitle>
   <dates><published>1883-01-07</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121336">nr. 272</a>. Næste afsnit: <a poem="magnussen2026121338">nr. 276</a>.</note>
-  </notes>
   <source pages="181-184" facsimile-pages="193-196"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3489,7 +3437,7 @@ Chor. Af Piger, af Piger, af Piger og Matroner.
   <firstline>Ene ud paa en Planke vover</firstline>
   <dates><published>1883-01-14</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121301"/>.</note>
+    <note editorial="true">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121301"/>.</note>
   </notes>
   <source pages="191" facsimile-pages="203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3512,7 +3460,7 @@ og i Dybet bor, som i Himlen, Gud.
   <firstline>Gaar os Verden imod</firstline>
   <dates><published>1883-01-14</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121302"/>.</note>
+    <note editorial="true">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121302"/>.</note>
   </notes>
   <source pages="191" facsimile-pages="203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3544,7 +3492,7 @@ det gaar tilsidst dog, som det bør.
   <firstline>Landmanden saâr i Mulden den mørke</firstline>
   <dates><published>1883-01-14</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121331"/>.</note>
+    <note editorial="true">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2026121331"/>.</note>
   </notes>
   <source pages="191" facsimile-pages="203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3569,7 +3517,7 @@ han tror som jeg paa Sol og Vaar.
   <!-- Af Erik Gustaf Geijer. -->
   <dates><published>1883-01-14</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2020011202"/>.</note>
+    <note editorial="true">Oversættelse af Erik Gustaf Geijers <xref type="translation" poem="geijer2020011202"/>.</note>
   </notes>
   <source pages="192-193" facsimile-pages="204-205"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3666,7 +3614,7 @@ for Fædre, for Hjem vi slaas.
 Og kjender ej Rygtet vort dunkle Navn,
 Sverigs Konger, de kjender os.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 Saa synger glad ved knitrende Baal
 i den kolde Vinterkvæld
@@ -3681,15 +3629,12 @@ men vort Land det staar som hans Værk.
 </body>
 </text>
 
-<text id="magnussen2026121338" author="magnussen" lang="da">
+<text id="magnussen2026121338" author="magnussen" lang="da" series-prev="magnussen2026121337">
 <head>
   <title>Den stærke Pankrats og den lille Eva</title>
   <subtitle>En Landsbyhistorie af Anzengruber. Paa Dansk ved Johannes Magnussen. (Fortsat.)</subtitle>
   <toctitle>Den stærke Pankrats og den lille Eva, 3</toctitle>
   <dates><published>1883-01-14</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121337">nr. 275</a>. Næste afsnit: <a poem="magnussen2026121339">nr. 277</a>.</note>
-  </notes>
   <source pages="193-196" facsimile-pages="205-208"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4347,15 +4292,12 @@ saa dør vi ej — thi det gjør ej <w>de Stærke</w>.
 </body>
 </text>
 
-<text id="magnussen2026121339" author="magnussen" lang="da">
+<text id="magnussen2026121339" author="magnussen" lang="da" series-prev="magnussen2026121338">
 <head>
   <title>Den stærke Pankrats og den lille Eva</title>
   <subtitle>En Landsbyhistorie af Anzengruber. Paa Dansk ved Johannes Magnussen. (Sluttet.)</subtitle>
   <toctitle>Den stærke Pankrats og den lille Eva, 4</toctitle>
   <dates><published>1883-01-21</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen2026121338">nr. 276</a>.</note>
-  </notes>
   <source pages="209-211" facsimile-pages="221-223"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -4425,7 +4367,7 @@ har du hende paa Halsen!«
 </head>
 <content>
 <!-- E. Drachmann identificeret i Dansk Forfatterleksikon, som henviser til nr. 278, s. 221–222: https://danskforfatterleksikon.dk/1850bib/DEmmyDrachmann.htm#titelnr68066 -->
-<text id="drachmanne2026121501" author="drachmanne" lang="da" aliases="anonym1800dk202612134075">
+<text id="drachmanne2026121501" author="drachmanne" lang="da">
 <head>
   <title>Ridtet gjennem Skoven</title>
   <subtitle>Af Gottfried Kellers: <i>Den grønne Henriks Roman</i>.<footnote>Ovenstaaende Afsnit — hvis handlende Personer her ere Børn imellem 15 og 16 Aar — er taget af den berømte Schweizerdigters Roman: »Der grüne Heinrich«, som i Løbet af Foraaret vil udkomme paa Schubothes Forlag i Oversættelse af <w>E. Drachmann</w> med et Forord af Holger Drachmann.</footnote></subtitle>
@@ -4469,7 +4411,7 @@ har du hende paa Halsen!«
 </head>
 <content>
 <!-- H.L. Hansen og forlæg ifølge https://danskforfatterleksikon.dk/1850bib/HHLHansen.htm#titelnr70278 -->
-<text id="hansen2026121501" author="hansen" lang="da" aliases="anonym1800dk202612134074">
+<text id="hansen2026121501" author="hansen" lang="da">
 <head>
   <title>En Historie om et Gjækkebrev</title>
   <subtitle>Af Edward Eggleston. Oversat af H. L. Hansen.</subtitle>
@@ -4629,9 +4571,6 @@ vel er det, man har Haab at flytte.«
   <subtitle>Af William Black.</subtitle>
   <toctitle>Mark Aurels Elev, 1</toctitle>
   <dates><published>1883-02-11</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134087">nr. 282</a>.</note>
-  </notes>
   <source pages="238-244" facsimile-pages="250-256"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -5007,16 +4946,13 @@ Et sois le plus vaillant!«
   <dates><published>1883-02-25</published></dates>
 </head>
 <content>
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134087" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134087" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134086">
 <head>
   <!-- Trykt »og og«, kontrolleret mod facsimilet. -->
   <title>Mark Aurels Elev</title>
   <subtitle>Af William Black. (Fortsat.)</subtitle>
   <toctitle>Mark Aurels Elev, 2</toctitle>
   <dates><published>1883-02-25</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134086">nr. 280</a>. Næste afsnit: <a poem="anonym1800dk202612134088">nr. 283</a>.</note>
-  </notes>
   <source pages="265-269" facsimile-pages="277-281"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -5130,15 +5066,12 @@ han hvisker sødt: »<span lang="fr">on reviendra</span>
   <dates><published>1883-03-04</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134088" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134088" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134087">
 <head>
   <title>Mark Aurels Elev</title>
   <subtitle>Af William Black. (Sluttet.)</subtitle>
   <toctitle>Mark Aurels Elev, 3</toctitle>
   <dates><published>1883-03-04</published></dates>
-  <notes>
-    <note editorial="true">Der er 3 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134087">nr. 282</a>.</note>
-  </notes>
   <source pages="281-282" facsimile-pages="293-294"/>
   <places>
     <place ref="london" relation="setting" primary="true"/>
@@ -5197,9 +5130,6 @@ han hvisker sødt: »<span lang="fr">on reviendra</span>
   <subtitle>Af G. de Cherville. Ved H. W.</subtitle>
   <toctitle>En Mester i sit Fag, 1</toctitle>
   <dates><published>1883-03-11</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134096">nr. 285</a>.</note>
-  </notes>
   <source pages="285-290" facsimile-pages="297-302"/>
   <places>
     <place ref="seine" relation="setting" primary="true"/>
@@ -5394,15 +5324,12 @@ han hvisker sødt: »<span lang="fr">on reviendra</span>
 </body>
 </text>
 
-<text id="anonym1800dk202612134096" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134096" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134095">
 <head>
   <title>En Mester i sit Fag</title>
   <subtitle>Af G. de Cherville. Ved H. W. (Sluttet.)</subtitle>
   <toctitle>En Mester i sit Fag, 2</toctitle>
   <dates><published>1883-03-18</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134095">nr. 284</a>.</note>
-  </notes>
   <source pages="304-307" facsimile-pages="316-319"/>
   <places>
     <place ref="marne" relation="setting" primary="true"/>
@@ -5597,7 +5524,7 @@ paaregne <w>Deres</w> . . .
 </text>
 
 <!-- H.L. Hansen og forlæg ifølge https://danskforfatterleksikon.dk/1850bib/HHLHansen.htm#titelnr55215 -->
-<text id="hansen2026121502" author="hansen" lang="da" aliases="anonym1800dk202612134085">
+<text id="hansen2026121502" author="hansen" lang="da">
 <head>
   <title>Ben</title>
   <subtitle>Af Edward Eggleston. Oversat af H. L. Hansen.</subtitle>
@@ -5780,9 +5707,6 @@ hvor Kunstnerblikket havde Linjen fundet.
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th.</subtitle>
   <toctitle>Bulderbassen, 1</toctitle>
   <dates><published>1883-04-01</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134069">nr. 288</a>.</note>
-  </notes>
   <source pages="325-329" facsimile-pages="341-345"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -5828,15 +5752,12 @@ hvor Kunstnerblikket havde Linjen fundet.
   <dates><published>1883-04-08</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134069" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134069" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134068">
 <head>
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Bulderbassen, 2</toctitle>
   <dates><published>1883-04-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134068">nr. 287</a>. Næste afsnit: <a poem="anonym1800dk202612134070">nr. 289</a>.</note>
-  </notes>
   <source pages="335-341" facsimile-pages="351-357"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -5870,7 +5791,7 @@ hvor Kunstnerblikket havde Linjen fundet.
     Medens Gjæstgiveren instinktmæssig begav sig til dette langt borte liggende Maal ad den nærmeste Vej, rettede han sine Skridt mod Dansegulvets Midte, men han havde næppe betraadt det, førend han vendte sig om, som om disse Glædens Brædder brændte ham gjennem Skosaalerne og han gik udenom hen imod Haven, hvis Dørklinke han forsigtig løftede.
     Den Gamle maatte være hensunken i dybe Tanker, siden han endnu en Gang havde løftet det ene Ben op paa sit eget Dansegulv; thi han havde med de dyreste Eder svoret paa, at han aldrig vilde gjøre det.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Hvorfor hadede den gamle Kromand i den Grad sin egen Dansebod? Og hvorfor havde han forsvoret det saa højt og dyrt?
     Jeg skal fortælle eder det, jeg skal nu fortælle eder alt det, der med Lynets Hurtighed fór gjennem hans brændende Hjerne, da han med Skuldrene trukne i Vejret og knyttede Hænder begav sig udenom Danseboden og med forsigtige Fjed gik til sin afsondrede lille Have.
@@ -6399,15 +6320,12 @@ saa kan vi vel tro paa vort lille Land
 </body>
 </text>
 
-<text id="anonym1800dk202612134070" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134070" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134069">
 <head>
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Bulderbassen, 3</toctitle>
   <dates><published>1883-04-15</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134069">nr. 288</a>. Næste afsnit: <a poem="anonym1800dk202612134077">nr. 290</a>.</note>
-  </notes>
   <source pages="352-354" facsimile-pages="368-370"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -6525,7 +6443,7 @@ saa kan vi vel tro paa vort lille Land
 </body>
 </text>
 
-<text id="lange2026121331" author="lange" lang="da">
+<text id="lange2026121331" author="lange" lang="da" original-not-found-on="2026-12-13">
 <head>
   <title>Den kloge Mand</title>
   <firstline>Uden stærke Sving og Svajen</firstline>
@@ -6574,16 +6492,13 @@ Alles Velfærd tro jeg tjener
 </body>
 </text>
 
-<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134077" author="anonym1800dk" lang="da">
+<text ignore-tests="repeated-adjacent-word" id="anonym1800dk202612134077" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134070">
 <head>
   <!-- Trykt »og og«, kontrolleret mod facsimilet. -->
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Bulderbassen, 4</toctitle>
   <dates><published>1883-04-22</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134070">nr. 289</a>. Næste afsnit: <a poem="anonym1800dk202612134078">nr. 291</a>.</note>
-  </notes>
   <source pages="359-365" facsimile-pages="375-381"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -6662,7 +6577,7 @@ Alles Velfærd tro jeg tjener
     Hans Blik dvælede allersidst ved, hvad han havde lige for sine Øjne, men saasnart han kom til at se derhen, vedblev han at stirre længe og forbitret i samme Retning. Dér stod den gamle Spillekant med sin Basviol paa den gamle Plads, men hans Udseende var ikke det samme som tidligere; det var fuldstændig forandret. Der var Liv i hans ellers saa mumieagtige, ubevægelige Træk, og han lod fornøjet sit Blik fare omkring; de ellers saa mekanisk <pb n="365" facs="380.jpg"/>rolige Albuer huserede med sand virtuosmæssig Uvornhed frem og tilbage paa det vældige Instrument, der brummede af Forundring derover og udstødte de besynderligste Toner. Paa Musikantens Hoved havde en splinterny, nøddebrun Paryk indtaget den ærværdige Plads, som den gamle Forgænger havde beklædt i et fjerdedels Aarhundrede; lig en Sejrskrans saa’ den med sine kokette Proptrækkerkrøller vigtig og udfordrende ned paa Verden.
     Bulderbassens Blik mønstrede længe denne gamle Bekjendt; han syntes som i Drømme at mindes Mangt og og Meget; da borede begge de Gamle deres Øjne ind i hinanden, og Bulderbassen vaagnede af sine Drømme. Der var ligesom en grønlig skinnende Ild i den gamle Musikants stikkende Øjne; Skadefryd lyste ud af alle hans Træk, og det overraskede Bulderbassen saa stærkt, at han vendte sit Blik bort, rejste sig efter at have taget en ny god Slurk af sit Krus og forlod Dansepladsen.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Det var for fem Aar siden.
     Selv om Gjæsterne støjede nok saa meget eller kom i Slagsmaal, havde Bulderbassen siden hin Eftermiddag ingensinde sat sin Fod paa Dansepladsen og havde overholdt dette lige til den Dag, da han, ude af sig selv af Harme, glemte sig selv et Øjeblik. Alt det, som vi her bagefter have fortalt fra gammel Tid, og vistnok endnu meget Andet fløj med Lynets Hurtighed gjennem hans oprørte Sind, medens han nu, med Skuldrene i Vejret og knyttede Hænder begav sig udenom Dansepladsen og med forsigtige Skridt ilede hen mod sin lille afsondrede Have.
@@ -6763,15 +6678,12 @@ Alles Velfærd tro jeg tjener
 </body>
 </text>
 
-<text id="anonym1800dk202612134078" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134078" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134077">
 <head>
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Bulderbassen, 5</toctitle>
   <dates><published>1883-04-29</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134077">nr. 290</a>. Næste afsnit: <a poem="anonym1800dk202612134079">nr. 292</a>.</note>
-  </notes>
   <source pages="372-376" facsimile-pages="388-392"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -6863,7 +6775,7 @@ Fædrenes værdige Sønner.
   <!-- Af Alexander Maikoff ved Thor Lange. -->
   <dates><published>1883-05-06</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121303"/>.</note>
+    <note editorial="true">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121303"/>.</note>
   </notes>
   <source pages="382" facsimile-pages="398"/>
   <keywords>balladestrofe</keywords>
@@ -6902,7 +6814,7 @@ jeg selv har skabt af Stemmens Klang?
   <firstline>Langt inde mellem Fyr og El</firstline>
   <dates><published>1883-05-06</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121302"/>.</note>
+    <note editorial="true">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121302"/>.</note>
   </notes>
   <source pages="382" facsimile-pages="398"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -6949,7 +6861,7 @@ er selv jeg tavs og ikke tryg.
   <firstline>Solen, Solen kommer!</firstline>
   <dates><published>1883-05-06</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121301"/>.</note>
+    <note editorial="true">Gendigtning af Apollon Majkovs <xref type="translation" poem="majkov2026121301"/>.</note>
   </notes>
   <source pages="382" facsimile-pages="398"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -6980,15 +6892,12 @@ og Barmens Omrids bløde.
 </body>
 </text>
 
-<text id="anonym1800dk202612134079" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134079" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134078">
 <head>
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Fortsat.)</subtitle>
   <toctitle>Bulderbassen, 6</toctitle>
   <dates><published>1883-05-06</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134078">nr. 291</a>. Næste afsnit: <a poem="anonym1800dk202612134080">nr. 293</a>.</note>
-  </notes>
   <source pages="384-390" facsimile-pages="400-406"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -7126,15 +7035,12 @@ Med det Haab vi ende vil vor Sang.
 </body>
 </text>
 
-<text id="anonym1800dk202612134080" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134080" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134079">
 <head>
   <title>Bulderbassen</title>
   <subtitle>En Landsbyhistorie fra Bayern af Hans Hopfen. Oversat af J. Th. (Sluttet.)</subtitle>
   <toctitle>Bulderbassen, 7</toctitle>
   <dates><published>1883-05-13</published></dates>
-  <notes>
-    <note editorial="true">Der er 7 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134079">nr. 292</a>.</note>
-  </notes>
   <source pages="397-402" facsimile-pages="413-418"/>
   <places>
     <place ref="bavaria" relation="setting" primary="true"/>
@@ -7416,9 +7322,6 @@ fik lært at holde Pulsens Slag i Tømme —
   <subtitle>Af Enrico Castelnuovo.</subtitle>
   <toctitle>Ved Vinduet, 1</toctitle>
   <dates><published>1883-05-20</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134082">nr. 295</a>.</note>
-  </notes>
   <source pages="411-413" facsimile-pages="427-429"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -7457,7 +7360,7 @@ fik lært at holde Pulsens Slag i Tømme —
   <!-- William Shakespeare. Citeret af Edvard Brandes i »August Lindbergs Gjæsteforestillinger«. -->
   <dates><published>1883-05-20</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af et uddrag af William Shakespeares <xref type="translation" poem="shakespeare2026121301"/>.</note>
+    <note editorial="true">Oversættelse af et uddrag af William Shakespeares <xref type="translation" poem="shakespeare2026121301"/>.</note>
   </notes>
   <source pages="413" facsimile-pages="429"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -7482,15 +7385,12 @@ hvis ej den Frygt for Noget efter Døden —
   <dates><published>1883-05-27</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134082" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134082" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134081">
 <head>
   <title>Ved Vinduet</title>
   <subtitle>Af Enrico Castelnuovo. (Fortsat.)</subtitle>
   <toctitle>Ved Vinduet, 2</toctitle>
   <dates><published>1883-05-27</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134081">nr. 294</a>. Næste afsnit: <a poem="anonym1800dk202612134083">nr. 296</a>.</note>
-  </notes>
   <source pages="424-426" facsimile-pages="440-442"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -7592,15 +7492,12 @@ hvis ej den Frygt for Noget efter Døden —
   <dates><published>1883-06-03</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134083" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134083" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134082">
 <head>
   <title>Ved Vinduet</title>
   <subtitle>Af Enrico Castelnuovo. (Fortsat.)</subtitle>
   <toctitle>Ved Vinduet, 3</toctitle>
   <dates><published>1883-06-03</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134082">nr. 295</a>. Næste afsnit: <a poem="anonym1800dk202612134084">nr. 297</a>.</note>
-  </notes>
   <source pages="429-436" facsimile-pages="445-452"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -7767,7 +7664,7 @@ hvis ej den Frygt for Noget efter Døden —
   <!-- Af Alfred Tennyson. Oversat af Adolf Hansen. -->
   <dates><published>1883-06-03</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2019091102"/>.</note>
+    <note editorial="true">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2019091102"/>.</note>
   </notes>
   <source pages="436-437" facsimile-pages="452-453"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -7959,15 +7856,12 @@ jeg ta’r ikke en Dryp af hans Blod, end ikke for Sallys Bro’r.
   <dates><published>1883-06-10</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134084" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134084" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134083">
 <head>
   <title>Ved Vinduet</title>
   <subtitle>Af Enrico Castelnuovo. (Sluttet.)</subtitle>
   <toctitle>Ved Vinduet, 4</toctitle>
   <dates><published>1883-06-10</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134083">nr. 296</a>.</note>
-  </notes>
   <source pages="443-448" facsimile-pages="459-464"/>
   <places>
     <place ref="venice" relation="setting" primary="true"/>
@@ -8194,7 +8088,7 @@ jeg ta’r ikke en Dryp af hans Blod, end ikke for Sallys Bro’r.
   <!-- Digt af Alfred Tennyson ved Thor Lange. -->
   <dates><published>1883-06-17</published></dates>
   <notes>
-    <note editorial="true" type="translation-source">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2017101901"/>.</note>
+    <note editorial="true">Oversættelse af Alfred Tennysons <xref type="translation" poem="tennyson2017101901"/>.</note>
   </notes>
   <source pages="455" facsimile-pages="471"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -8252,9 +8146,6 @@ Der sukker en Blæst gjennem Vinduets Bue.
   <subtitle>Sydtysk Landsbyhistorie af Anzengruber. Avtoriseret Oversættelse ved Johannes Magnussen.</subtitle>
   <toctitle>Den Ensomme, 1</toctitle>
   <dates><published>1883-06-17</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen2026121332">nr. 299</a>.</note>
-  </notes>
   <source pages="455-461" facsimile-pages="471-477"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -8452,15 +8343,12 @@ le monde est un théâtre où toi seul est l’actrice.
   <dates><published>1883-06-24</published></dates>
 </head>
 <content>
-<text id="magnussen2026121332" author="magnussen" lang="da">
+<text id="magnussen2026121332" author="magnussen" lang="da" series-prev="magnussen2026121331">
 <head>
   <title>Den Ensomme</title>
   <subtitle>Sydtysk Landsbyhistorie af Anzengruber. Avtoriseret Oversættelse ved Johannes Magnussen. (Fortsat.)</subtitle>
   <toctitle>Den Ensomme, 2</toctitle>
   <dates><published>1883-06-24</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121331">nr. 298</a>. Næste afsnit: <a poem="magnussen2026121333">nr. 301</a>.</note>
-  </notes>
   <source pages="469-473" facsimile-pages="485-489"/>
   <places>
     <place ref="africa" relation="mentioned"/>
@@ -8937,9 +8825,6 @@ Føler dit Hjerte hans tryllende Bud?
   <subtitle>Af Henrik Pontoppidan.</subtitle>
   <toctitle>En Kjærlighedshistorie, 1</toctitle>
   <dates><published>1883-07-01</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonen fortsættes i <a poem="pontoppidan2026121333">nr. 301</a>.</note>
-  </notes>
   <source pages="485-487" facsimile-pages="505-507"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9029,15 +8914,12 @@ Føler dit Hjerte hans tryllende Bud?
   <dates><published>1883-07-08</published></dates>
 </head>
 <content>
-<text id="pontoppidan2026121333" author="pontoppidan" lang="da">
+<text id="pontoppidan2026121333" author="pontoppidan" lang="da" series-prev="pontoppidan2026121332">
 <head>
   <title>En Kjærlighedshistorie</title>
   <subtitle>Af Henrik Pontoppidan. (Sluttet.)</subtitle>
   <toctitle>En Kjærlighedshistorie, 2</toctitle>
   <dates><published>1883-07-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 2 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="pontoppidan2026121332">nr. 300</a>.</note>
-  </notes>
   <source pages="490-492" facsimile-pages="510-512"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9108,7 +8990,7 @@ Føler dit Hjerte hans tryllende Bud?
     Lidt efter saa’ Ellen-Lisbeth, der havde holdt Øje ved Vinduet, at Lyset blev slukket i de Nygiftes Hjem. Hun lukkede Vinduet og gik til Sengs.
     Næste Formiddag skulde hun rejse til Faderens nye Kald og ikke vende tilbage.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Der gik fem Aar.
     Saa hændte det en Sommerdag, at en elegant Dame til Alles Forbavselse spaserede om i Byen og saa’ saa underlig bekjendt til alle Ting — til Kirken, til Præstegaardshaven og Skoven. Endelig opdagede man, at det maatte være gamle Pastor Rudes Datter, der — som man vidste — var bleven gift for et Par Aar siden.
@@ -9139,15 +9021,12 @@ Føler dit Hjerte hans tryllende Bud?
 </body>
 </text>
 
-<text id="magnussen2026121333" author="magnussen" lang="da">
+<text id="magnussen2026121333" author="magnussen" lang="da" series-prev="magnussen2026121332">
 <head>
   <title>Den Ensomme</title>
   <subtitle>Sydtysk Landsbyhistorie af Anzengruber. Avtoriseret Oversættelse ved Johannes Magnussen. (Fortsat.)</subtitle>
   <toctitle>Den Ensomme, 3</toctitle>
   <dates><published>1883-07-08</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121332">nr. 299</a>. Næste afsnit: <a poem="magnussen2026121334">nr. 302</a>.</note>
-  </notes>
   <source pages="497-499" facsimile-pages="517-519"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9326,15 +9205,12 @@ Føler dit Hjerte hans tryllende Bud?
 </body>
 </text>
 
-<text id="magnussen2026121334" author="magnussen" lang="da">
+<text id="magnussen2026121334" author="magnussen" lang="da" series-prev="magnussen2026121333">
 <head>
   <title>Den Ensomme</title>
   <subtitle>Sydtysk Landsbyhistorie af Anzengruber. Avtoriseret Oversættelse ved Johannes Magnussen. (Fortsat.)</subtitle>
   <toctitle>Den Ensomme, 4</toctitle>
   <dates><published>1883-07-15</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121333">nr. 301</a>. Næste afsnit: <a poem="magnussen2026121335">nr. 303</a>.</note>
-  </notes>
   <source pages="508-509" facsimile-pages="528-529"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9433,15 +9309,12 @@ Men bygga upp? Det är förskräckligt!«
   <dates><published>1883-07-22</published></dates>
 </head>
 <content>
-<text id="magnussen2026121335" author="magnussen" lang="da">
+<text id="magnussen2026121335" author="magnussen" lang="da" series-prev="magnussen2026121334">
 <head>
   <title>Den Ensomme</title>
   <subtitle>Sydtysk Landsbyhistorie af Anzengruber. Avtoriseret Oversættelse ved Johannes Magnussen. (Sluttet).</subtitle>
   <toctitle>Den Ensomme, 5</toctitle>
   <dates><published>1883-07-22</published></dates>
-  <notes>
-    <note editorial="true">Der er 5 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen2026121334">nr. 302</a>.</note>
-  </notes>
   <source pages="517-521" facsimile-pages="537-541"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -9591,9 +9464,6 @@ Da vi sés i Fredens Havn!
   <subtitle>Bret Hartes nyeste Novelle.</subtitle>
   <toctitle>Paa San Carmels Mission, 1</toctitle>
   <dates><published>1883-07-29</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="anonym1800dk202612134092">nr. 305</a>.</note>
-  </notes>
   <source pages="529-534" facsimile-pages="549-554"/>
   <places>
     <place ref="california" relation="setting" primary="true"/>
@@ -9715,15 +9585,12 @@ Prolog.
   <dates><published>1883-08-05</published></dates>
 </head>
 <content>
-<text id="anonym1800dk202612134092" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134092" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134091">
 <head>
   <title>Paa San Carmels Mission</title>
   <subtitle>Bret Hartes nyeste Novelle. (Fortsat.)</subtitle>
   <toctitle>Paa San Carmels Mission, 2</toctitle>
   <dates><published>1883-08-05</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134091">nr. 304</a>. Næste afsnit: <a poem="anonym1800dk202612134093">nr. 306</a>.</note>
-  </notes>
   <source pages="545-547" facsimile-pages="565-567"/>
   <places>
     <place ref="california" relation="setting" primary="true"/>
@@ -9883,15 +9750,12 @@ så kan hvar en gå för sig.«
 </body>
 </text>
 
-<text id="anonym1800dk202612134093" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134093" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134092">
 <head>
   <title>Paa San Carmels Mission</title>
   <subtitle>Bret Hartes nyeste Novelle. (Fortsat.)</subtitle>
   <toctitle>Paa San Carmels Mission, 3</toctitle>
   <dates><published>1883-08-12</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="anonym1800dk202612134092">nr. 305</a>. Næste afsnit: <a poem="anonym1800dk202612134094">nr. 307</a>.</note>
-  </notes>
   <source pages="551-557" facsimile-pages="571-577"/>
   <places>
     <place ref="california" relation="setting" primary="true"/>
@@ -10073,15 +9937,12 @@ så kan hvar en gå för sig.«
 </body>
 </text>
 
-<text id="anonym1800dk202612134094" author="anonym1800dk" lang="da">
+<text id="anonym1800dk202612134094" author="anonym1800dk" lang="da" series-prev="anonym1800dk202612134093">
 <head>
   <title>Paa San Carmels Mission</title>
   <subtitle>Bret Hartes nyeste Novelle. (Sluttet.)</subtitle>
   <toctitle>Paa San Carmels Mission, 4</toctitle>
   <dates><published>1883-08-19</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="anonym1800dk202612134093">nr. 306</a>.</note>
-  </notes>
   <source pages="568-569" facsimile-pages="588-589"/>
   <places>
     <place ref="california" relation="setting" primary="true"/>
@@ -10159,9 +10020,6 @@ så kan hvar en gå för sig.«
   <indextitle>Skovfryd og Aalyst</indextitle>
   <linktitle>Skovfryd og Aalyst</linktitle>
   <dates><published>1883-08-26</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonen fortsættes i <a poem="magnussen2026121341">nr. 311</a>.</note>
-  </notes>
   <source pages="577-582" facsimile-pages="597-602"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -10216,7 +10074,7 @@ Ja Scheiden und Meiden thut weh!«
     Kætti var alene. Hun satte sig ved Vinduet, aandede paa sine smaa Fingre, støttede derpaa Hovedet paa Gitarens Hals og saa’ grublende ud paa Grenene af det store Valnøddetræ, som stod i Gaarden, og i hvilket hendes graa Kat »Knurremurre« var sysselsat med at jage Spurve. Hvad kunde det Altsammen hjælpe! Det huslige Uvejr var rigtignok trukket bort; men nu maatte hun jo dog møde hver Eftermiddag i den dumme Skole; og udenfor Skoletimerne — naar kunde hun da være sikker paa ikke at blive overfaldet af Gymnasiasten? — Pludselig viste der sig et bestemt Træk ved hendes smukke Mund; men da hun ligesom for at give sig nyt Mod tog den ene efter den anden af de Akkorder, hun havde lært sig selv, lød der unge mandlige Stemmer nedefra og nu allerede paa Trappegangen.
     I et Nu hang Gitaren paa Væggen, og Kætti var ligesom blæst bort.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Et Par Timer senere sad den smukke Gymnasiast — han hed Volf Fedders — i fuld Arbejdsvirksomhed ved sit Bord. Foran sig havde han Døren til det store Loft staaende paa vid Gab, formodentlig kun, fordi det lukkede Rum indsnævrede hans Aand; thi han saa’ ikke derud, men var ivrigt sysselsat med sin tyske Stil, til hvilken han nedskrev en Række Perioder, som han lige havde formet i Tankerne, medens han havde gjort en Spaseretur. Under hans Arbejde foresvævede den gamle Rektors ellers saa vrantne Ansigt ham i et ganske mildt Skjær; han havde i Dag nikket saa velvilligt til ham, medens han oversatte Thukydid; Volf Fedders saa’ allerede ganske tydeligt dette Nik gjentage sig ved Overleveringen af Stilen. Og den unge Discipels Pen arbejdede fornøjeligt videre.
     Da han saa’ op, stod Kætti lige over for ham; det var ejendommeligt for hende, at hun pludselig kunde være til Stede, uden at man havde hørt hende komme.
@@ -10240,7 +10098,7 @@ Ja Scheiden und Meiden thut weh!«
     »Naa saaledes! Ja, Frøken Kætti, jeg er til Tjeneste med, hvad jeg formaar!«
     Rødmende og skjælvende af Glæde fulgte Barnet ham med sine mørke Øjne, da han nu lagde Bøgerne til Side og tog Gitaren ned.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Og saaledes fuldendtes den første lille Ring som Led i en fin, usynlig Kjæde.
     De fandt ligesom ganske af sig selv de Timer, i hvilke de uforstyrrede kunde hengive sig til deres musikalske Samkvem; Kætti forsømte ikke at møde, og Volf Fedders saa’ ogsaa undertiden fra sine Bøger ud gjennem den halvt aabnede Dør for at se, om det lille brune Hoved endnu ikke kiggede gjennem Sprækkerne. Naar hun da traadte ind, havde han ofte Besvær med at vende sine beundrende Øjne bort, for at Barnet ikke skulde blive forfængeligt — som han advarende sagde til sig selv. Han havde jo ikke set, at hun kort i Forvejen knælede ved en aaben Skuffe for at tage én af sine bedste Kraver eller et andet Stykke Pynt; han havde ikke en Gang lagt Mærke til, at der først i de sidste Dage var anbragt en rød Silkesløjfe paa hendes sorte Haar ganske ligesom en Sommerfugl, som var kommen flyvende og havde sat sig der.
@@ -10273,7 +10131,7 @@ de blomstre Dag og Nat.«
     Man kaldte forgjæves paa Kætti; først da Lyden af den bortrullende Vogn drønede i Huset, smuttede hun frem fra et mørkt Siderum paa Loftet.
     Alt var ryddet ud af Gavlstuen; kun Gitaren hang endnu paa Væggen; der var stukket en Seddel ind mellem Strængene, paa hvilken der stod »Til Kætti«. Nu blev Døren sagte aabnet, og Barnet listede sig ind paa Tæerne, som om hun endnu frygtede for at blive overrasket. Da hun havde læst Ordene paa Papirsstrimlen, trykkede hun sine Læber imod den og gav sig til at hulke ganske højt.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Indenfor Byens Retsomraade, men rigeligt en Mil mod Syd laa der en stor Landsby; bag den var der Bøge- og Granskove og foran som et bredt Sølvbaand en Aa, der gjennemstrømmede en stor engrig Dal. Paa et fremspringende Sted ovenfor Vandet stod Sognekroen med med sit gamle vejrslagne Straatag; i Mands Minde havde stedse Sønnen overtaget den efter sin endnu raske Fader. Avlsbrug og Gjæstgiveri gik Haand i Haand med hinanden; foruden landlig Hygge fandt Gjæsterne billige Priser, frisk Smør til det hjemmebagte Brød og guldgul Fløde til den vel kogte og klarede Kaffe.
     Nedenfor Haven, der skraanede næsten helt ned til Flodbredden, laa Aftægtshuset, hvor indtil for ganske nylig den sidste Værts Fader havde boet. Han havde jo rigtignok ogsaa ligesom hans Forfædre aftraadt Hovedgaarden med alle Rettigheder til sin Søn; men paa Søn- og Helligdage, naar der kom Gjæster til Lands og til Vands fra de nærliggende Steder, gik han i fuld Stads op til sin gamle Bolig for at staa for Udskjænkningen i den lille Gjæstestue og derhos fortælle sine Historier fra sytten Hundrede og Hvidkaal. Og selv Stamgjæsterne holdt nok af igjen at høre om, hvorledes han derovre i Skoven havde jaget den store vilde Orne bort fra sin Faders gule Svin, eller om hvorledes han nede ved Floden havde luret paa Odderne, der i maanelyse Nætter svømmede forbi Landsbyen. Men disse Bønder havde solgt Hus og Have og bosat sig paa Landet langt borte fra Landsbyen; og med dem forsvandt foruden de gamle Historier ogsaa de billige Priser, den guldgule Fløde og det frisk kjærnede Smør. Den nye Vært var Hr. Zippel. Det syntes utroligt alt det, han præsterede, og endnu mere alt det, han vilde præstere. Hans Haar, der nu allerede var temmelig graat, befandt sig stadig i en Tilstand af den største Ophidselse; han vilde vise, hvad han kunde faa ud af denne Plet Jord, som hans dumme Forgængere saa længe havde ladet gaa fra Haand til Haand som en død Kapital; de havde ikke en Gang kunnet finde paa et Navn til deres »Etablissement«. Det skulde rigtignok blive ganske anderledes! Han havde allerede ladet Dansesalen, der laa bag Gjæstestuen, gjennembryde ud imod Flodsiden og ladet bygge en stor Veranda, som førte ud til Haven. Paa Toppen af denne vare Tømmersvendene netop i Færd med at fastgjøre et tungt Skilt, hvis store Guldbogstaver paa blaa Grund sendte en straalende Indskrift ud i Verden. Hr. Zippel stod selv som Tilskuer lige overfor Verandaen ved Siden af en gammel Bonde fra Nabolaget. Den Gamle smøgede med Velbehag sin korte Pibe; Hr. Zippel, der for fem Minutter siden havde tændt en Cigar, havde allerede tygget den saadan til, at man slet ikke mere kunde se, hvad det var: hans Øjne lyste, hans Fingre spillede uroligt omkring i Luften; men da nu endelig det sidste Hammerslag gjenlød derovre fra, læste han halv højt, med en Stemme, der skjælvede af Sindsbevægelse: »Herman Tobias Zippels Skovfryd og Aalyst«. Saa nikkede han ligesom bekræftende med Hovedet, greb sin Nabos Arm og pegede ned ad mod Aaen, hvor den samme Inskription fandtes paa to nye, hvidt og grønt malede Baade, der laa og gyngede paa Vandet. »Ja, ja, Nabo,« sagde Bonden, »det koster Noget!« og saa nikkede han ogsaa og røg roligt videre. Hr. Zippel saa’ næsten forfærdet paa ham. »Det koster Noget, si’er I? — Det indbringer Noget, min kjære Ven! Det indbringer Noget!« Og han klappede den Gamle paa Skuldren, kjærligt, men med begejstret Overlegenhed. »Det forstaar I Jer ikke paa,« vedblev han, da den Anden hostede et Par Gange i Stedet for at svare; »men det er der da heller Ingen, der forlanger af Jer!« Med disse Ord førte han den stadigt dampende Bonde gjennem den aabne Veranda ind i Dansesalen og blev staaende ved et Pianino, hvis Laag han slog tilbage med behændig Haand. »Hm:« sagde den Gamle, efter at han en Stund havde set paa Tingene. »Naa?« udbrød Hr. Zippel. Og endelig kom det attraaede Spørgsmaal, om da hans Datter, »den bitte Tøs«, spillede paa den Tingest. Men nu var Hr. Zippel paa sin Boldgade. Hans Barn, Geniet, hvilket hun allerede havde været, da hun endnu gik i sine smaa røde, fem Tommer lange Sko! Hans uudtømmelige Thema var kommet paa Bane. Hans gamle Nabo betragtede imidlertid en Indretning, der var anbragt paa den ene Side af Salen; det var en Estrade med en lille Bænk og en bevægelig Nodepult, Alt smukt egetræsmalet og ferniseret.
@@ -10787,7 +10645,7 @@ og Norden ingen flere!
   <dates><published>1883-09-16</published></dates>
 </head>
 <content>
-<text id="magnussen2026121341" author="magnussen" lang="da">
+<text id="magnussen2026121341" author="magnussen" lang="da" series-prev="magnussen2026121340">
 <head>
   <title>»Skovfryd og Aalyst«</title>
   <subtitle>Fortælling af Theodor Storm. Avtoriseret Oversættelse ved Johannes Magnussen. (Fortsat.)</subtitle>
@@ -10795,9 +10653,6 @@ og Norden ingen flere!
   <indextitle>Skovfryd og Aalyst</indextitle>
   <linktitle>Skovfryd og Aalyst</linktitle>
   <dates><published>1883-09-16</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121340">nr. 308</a>. Næste afsnit: <a poem="magnussen2026121342">nr. 312</a>.</note>
-  </notes>
   <source pages="613-616" facsimile-pages="633-636"/>
   <places>
     <place ref="vienna" relation="setting" primary="true"/>
@@ -10971,7 +10826,7 @@ i Danmarks Kirkeklokke!
 </body>
 </text>
 
-<text id="magnussen2026121342" author="magnussen" lang="da">
+<text id="magnussen2026121342" author="magnussen" lang="da" series-prev="magnussen2026121341">
 <head>
   <title>»Skovfryd og Aalyst«</title>
   <subtitle>Fortælling af Theodor Storm. Avtoriseret Oversættelse ved Johannes Magnussen. (Fortsat.)</subtitle>
@@ -10979,9 +10834,6 @@ i Danmarks Kirkeklokke!
   <indextitle>Skovfryd og Aalyst</indextitle>
   <linktitle>Skovfryd og Aalyst</linktitle>
   <dates><published>1883-09-23</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Forrige afsnit: <a poem="magnussen2026121341">nr. 311</a>. Næste afsnit: <a poem="magnussen2026121343">nr. 313</a>.</note>
-  </notes>
   <source pages="623-628" facsimile-pages="643-648"/>
   <places>
     <place ref="germany" relation="mentioned"/>
@@ -11024,7 +10876,7 @@ i Danmarks Kirkeklokke!
     Volf mistede et Øjeblik sin sædvanlige Besindighed; et vredt Ord, et Slag med Stokken var det øjeblikkelige Svar. Men Slaget ramte ikke, hvor det skulde; Kætti, som under de hæftige Ord var fløjet hen til ham, sank med blødende Pande om i hans Arme.
     Den unge Vagabond, en bredskuldret, muskelstærk Skikkelse, var sprungét op bag ved sit Bord. Han hævede allerede truende sin Næve, af hvilken han havde ladet Violinen falde; men det kom ikke dertil, han syntes at betænke sig, den Strid forekom ham dog at være noget uheldig. »Herren kan gjærne beholde den Frøken, hvis hun for Resten endnu kan kureres,« raabte han haanligt; »der løber nok af den Slags Tøse omkring!«
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Det let flydende, jomfruelige Blod gjorde imidlertid, at Sagen saa’ værre ud, end den var. Det lille Strejfsaar var uden Betydning, og Skrækken var ogsaa snart forbi; men Doktoren følte det endnu klarere som en Pligt at tage sig af den forladte Pige, og allerede næste Eftermiddag ankom de Begge i god Behold til »Skovfryd og Aalyst«.
     Den tykke Pige, der i sin Egenskab som perfekt Kokkepige var bleven taget med til den nye Bolig, slog Hænderne sammen over Hovedet, da hun saa pludselig saa’ sin gamle Latiner staa ud af Vognen med Husets forsvundne Datter. For Resten afholdt hun sig fra al unyttig Tale, og da Doktoren spurgte, efter Husets Herre, pegede hun hen imod Floden og sagde: »Jeg har kun med Køkkenet at gjøre; men gaa De bare rolig derned.«
@@ -11037,7 +10889,7 @@ i Danmarks Kirkeklokke!
     Kætti sprang forskrækket op fra sin Stol, »Er han forsvunden? Er han aldrig senere kommen tilbage?«
     »Nej endnu ikke. Men, Død og Pine, jeg maa ud og se til Folkene!«
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Doktoren, som havde besluttet sig til at nyde sin Sommerferie her, fik et Par Værelser i Aftægtshuset nede ved Flodbredden, hvor man allerede havde begyndt at arrangere sig paa de fremtidige Badegjæster. Kætti havde overtaget Opvartningen høs ham, og hun gjorde Alt med en saa stille, utrættelig Opmærksomhed, at han ofte forundret betragtede den ellers saa flygtige Pige; selv da han et Par Dage senere fik Kassen med sine Bøger og Papirer, hjalp hun ham saa tænksomt med Ordningen af disse, at man skulde tro, hun vidste af sig selv, hvorledes han ønskede Alt anbragt.
     »Hvor det klæder dig, Kættil« sagde han spøgende. »Du løber ikke mere ud i den vide Verden, vel?«
@@ -11054,7 +10906,7 @@ i Danmarks Kirkeklokke!
     Hun vilde falde paa Knæ for den unge Mand; men saa rystede han de Drømme, han havde bragt med fra Byen, ud af sit blonde Haar og holdt hende tilbage med begge Arme. »Kætti! Kætti! Fat dig dog! Hvad hedder Manden? Jeg skal nok skaffe ham hans Violin igjen!«
     Han var ganske betagen af den stumme Taknemmelighedsild, der strømmede ham i Møde fra hendes mørke Mjne, indtil hun pludselig var borte. Men da han kort efter sad alene ved sit Arbejdsbord, bebrejdede han sig det og søgte at bringe sine Tanker tilbage til Vejen til Byen.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Han gik selv ind til Byen allerede den næste Dag og blev der ogsaa den følgende; da han endelig kom tilbage den tredje, syntes han med Forsæt at undgaa Kættis Nærværelse. Krænket og grublende gik det unge Barn omkring. Hvad havde hun gjort ham? Hun forlangte jo ikke Andet end et venligt »Goddag« og »Farvel«!
     Da hændtes det en Eftermiddag, at Hr. Zippel savnede sin Vagtelhund. Dyret havde allerede været borte siden den foregaaende Dag, og Kætti løb fra Hus til Hus for at søge efter det; thi det var næsten opvoxet med hende. Men hun fik ikke noget Bestemt at vide; der var kun et Barn, som paastod, at det havde sét den lange Trine, som boede derovre bag Skoven, paa Vejen med en sort og hvid plettet Hund.
@@ -11130,7 +10982,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
 </body>
 </text>
 
-<text id="magnussen2026121343" author="magnussen" lang="da">
+<text id="magnussen2026121343" author="magnussen" lang="da" series-prev="magnussen2026121342">
 <head>
   <title>»Skovfryd og Aalyst«</title>
   <subtitle>Fortælling af Theodor Storm. Avtoriseret Oversættelse ved Johannes Magnussen. (Sluttet.)</subtitle>
@@ -11138,9 +10990,6 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
   <indextitle>Skovfryd og Aalyst</indextitle>
   <linktitle>Skovfryd og Aalyst</linktitle>
   <dates><published>1883-09-30</published></dates>
-  <notes>
-    <note editorial="true">Der er 4 afsnit i alt. Føljetonens sidste afsnit. Forrige afsnit: <a poem="magnussen2026121342">nr. 312</a>.</note>
-  </notes>
   <source pages="637-645" facsimile-pages="657-665"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -11162,7 +11011,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Hun begravede atter Hovedet i sine Hænder. Da hørte hun Nogen oppe fra Haven komme her ned ad, og snart skjelnede hun en Klimpren paa Strænge og den lille Musikers ujævne Trin. Han vandrede sikkert omkring med sin Violin under Armen for at søge efter hende. Men hun rørte sig ikke, og Trinene fjærnede sig atter. En Gang gav det et Sæt i hende, og det var, som om hendes Hjærteslag pludselig standsede — mon ikke han, han selv vilde savne hende? — Men der kom Ingen mere. I Stedet for det hørte hun snart Larm af Dans, Violinstrøg og munter Latter.
     Det var kvalfulde Timer. Endelig blev det stille, og Vognen kjørte bort. Kætti smuttede frem fra sit Skjul, lod endnu et Øjeblik den fugtige Nattevind omvifte sine Kinder og listede sig saa skjult af Mørket op paa sit Kammer.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Næste Dag, medens den friske Morgenvind endnu strøg op fra Floden, kom Kætti som sædvanligt ned til Aftægtshuset med Doktorens Frokost, som bestod af Brød og Mælk; men hun nølede ved Døren og trak et Par Gange Vejret dybt. Hun saa noget bleg og anderledes ud end ellers; den mørkerøde Sløjfe sad vel endnu i det skinnende sorte Haar; men de lange Fletninger vare stukne sammen i en Knude paa Baghovedet. Hun vilde ikke længer staa som et Barn lige overfor ham.
     Da hun traadte ind, stod Doktoren ved en udtrukken Skuffe og rodede mellem sit rene Tøj, men han drejede sit Hoved, da han hørte Døren blive lukket op, og saa’ meget forbavset paa hende. »Men Kætti! Frøken Rosalie!« udbrød han spøgende. »Du er jo ganske forvand<pb n="639" facs="658.jpg"/>let. I hvilken forhexet Krog skjulte du dig for os i Gaar?«
@@ -11190,7 +11039,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Gniddergnadder kastede et Blik paa sin Violin, som heldigvis atter hang paa Væggen. »Ak ja, lille Jomfru,« sagde han glad, »den er af den store Mozart; det er saa længe siden, vi har spillet den! — Ja,« vedblev han, »nu har De jo rigtignok ogsaa Meget at bestille; De maa sørge for den gode unge Herre dernede —.«
     Han fulgte hende sukkende med Øjnene, da hun nu forlod ham med et venligt Nik. Han kunde endnu bestandig ikke ganske undertrykke en misundelig Fornemmelse ved Tanken om, at den fornemme unge Herre saadan uden nogensomhelst Ulejlighed havde samlet den unge Pige op paa Vejen. Men hans Hjærtes medfødte Taknemmelighed sejrede. »Fy! Fy!« sagde han til selv. Saa haltede han hen til Væggen, tog Violin og Bue ned fra Krogen, og snart gjenlød den lave Stue af den mozartske Sonates yndigste Passager i rene og klare Toner.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Da Klokken i Kirketaarnet havde slaaet elleve denne
     Aften, rejste Doktoren sig fra sit Arbejde og satte sig paa den store Sten udenfor Husets Dør for at nyde Aftenens Kølighed og for endnu en Stund, inden han gik i Seng, at hengive sig til de lyse Tanker, der saa ofte findes hos den fremtidsrige Ungdom. Kun et Øjeblik hvilede hans Øje paa Landskabet, som udbredte sig for ham i hensvindende Omrids; hvad der ellers var skilt ad, Verden i hans Indre og den der udenfor, mødtes fortroligt i Nattens skjærmende Dæmring og sammenvævedes til Et. Som talende i Drømme brusede Aaen mod sine Bredder, mens alt Andet var stille, og i Stjærnehimlens sølvklare Lys steg den blonde, blaaøjede Piges Skikkelse op af Bølgen som Anadyomene. Han saa’ hende tydelig for sig; kun Sømmen af hendes hvide Klædning hang ned i Vandet; hun smilede til ham med hin bløde, fornemme Hovednejen, og i Sivets Hvislen skjelnede han tydeligt hendes Røst: »<i>Vraiment, une petite princesse dans son genre!</i>« Men nu var hun ikke længere ude paa Vandet; hun vandrede ved hans Side; de stode foran Verandaens Søjler; hun hviskede Noget; men han forstod det ikke.
@@ -11206,7 +11055,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Hun stirrede paa ham, indtil hendes Øjne fyldtes med Taarer. »Jeg véd ikke,« stammede hun forvirret, »men maa jeg komme igjen med mine Stile?«
     Da han havde givet hende Lov til det, tog hun sin Bog og forlod hurtigt Værelset.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 <pb n="641" facs="660.jpg"/><pb n="642" facs="661.jpg"/>    G-Strængen paa Gniddergnadders Violin var sprungen den foregaaende Dag; nu kom han hen imod Middag tilbage fra Byen, hvor han havde kjøbt sig en ny. Skjønt han var træt, drejede han dog fra Vejen til Landsbyen ind paa den anden, som førte til »Skovfryd og Aalyst«, og vilde netop gaa ned ad den stejle Klippetrappe til Floden, da han mødte Kætti.«
     »Hvis jeg ikke gjør Dem altfor megen Ulejlighed, lille Jomfru,« sagde han og lettede paa sin store, tallerkenrunde Hue, »saa kunde De, siden De dog kommer ned til Hr. Doktoren, bringe ham en Besked, som jeg har faaet til ham nede i Byen!«
@@ -11284,7 +11133,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Volf Fedders var Søn af en højere Embedsmand, hvem en Dame af fornem Slægt havde ægtet, da hun havde naaet en modnere Alder; det gik her som i de fleste saadanne Ægteskaber: da Hustruen ikke kunde Andet end dele sin Mands borgerlige Stand, saa søgte hun i det Mindste at holde fast ved saa meget af den fordums »Exklusivitet«, som hendes smaa Hænder i det Hele formaaede. Den heraf gjennemsivede Atmosfære i Huset havde ikke været uden Indflydelse paa Sønnen, der nærede tilbørlig Højagtelse for sin Moder; til Trods for hans gode Vilje var det ham for det Meste vanskeligt, ja næsten umuligt at vurdere et Menneske uden Hensyn til hans Oprindelse eller den ham medfødte Fortid. Saaledes vilde han gjærne være en betydelig Retslærer, en stor Statsmand; men skulde han til Gjengjæld have været Søn af en Staldkarl og have maattet tage et saadant Barns Ungdom med i Kjøbet som sin Fortid, saa vilde han dog have betænkt sig længe.
     Nu sad han dér i den ensomme Nat, stille forfærdet over Eftermiddagens Begivenheder, som med paatrængende Tydelighed stod ham for Øje. Det var Kætti selv, som havde holdt ham tilbage fra at binde sig til hende for bestandig; og Volf Fedders var ikke den Mand, som ikke med alle Ofre vilde have opfyldt en Forpligtelse, han tydeligt var gaaet ind paa. Men det farlige Øjeblik var forbi og kunde aldrig vende tilbage. »Herman Tobias Zippels Svigersøn!« Han rystede sig lidt, ligesom Kætti en Gang havde gjort lige overfor den stakkels Hjælpelærer; saa rejste han sig langsomt og gik ind i sit Kammer.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Et Par Dage efter hændtes der Kætti noget Lykkeligt, som hun rigtignok for Øjeblikket næppe vidste at værdsætte. I Følge hendes afdøde Gudmoders Testamente blev der ikke blot overrakt hende en Pung, som var spækket med Guld- og Sølv-Skuepenge, men der var ogsaa udsat en ikke ubetydelig Sum for hende, hvilken til Hr. Zippels store Indignation ikke skulde administreres af ham, hendes naturlige Formynder, men derimod af en tredje Mand, indtil hun selv var myndig.
     Og, ret som om der ingen Ende var paa Lykken, Hjælpelæreren, der var bleven borte efter sin frugtesløse Bejlen, begyndte atter at indfinde sig paa »Skovfryd og Aalyst«. Da han havde sikker Udsigt til en god Ansættelse i Byen, søgte han med al Slags Samtale igjen at nærme sig til Husets Datter og fik efterhaanden et ganske muntert og selvtillidsfuldt Væsen. Da Volf Fedders en Gang stødte sammen med ham, var det kun i første Øjeblik, som om en Bondelømmel vilde gaa ind i hans Blomsterbede, og paa hans Læber var der allerede et overlegent Ord mod det unge Menneske. Men han betænkte sig; hvad kom det ham ved? Han vilde jo ikke have nogen Ret til denne Blomst. Han gik sin Vej, og Kætti saa’ efter ham med store Øjne, medens Skolemesterens Tale gik forbi hendes Øre som intetsigende Bølgebrusen.
@@ -11313,7 +11162,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Doktoren lod sig ikke saa let forvirre. Han omfavnede paany sin Elskede og kyssede hende. »Du drømmer,« sagde han omt; »vi er alene; hvem skulde ogsaa le ad, at du er bleven min?«
     Men usét bag den mørke Sivskov var der et blegnende ungt Ansigt, som i, dette Øjeblik var sunket ned mod Baadens Rand. — Aftenrøden straalede paa Himlen og svandt, Duggen forsølvede den skjønne Piges sorte Haar, og Kjærlighedens Stjærne funklede paa den lyse, blaa Himmel. Da først rejste Kætti sig. Hun saa’ længe paa den rolige Stjærnes milde Glans; saa betragtede hun opmærksomt sine Hænder, sine smaa Fødder; hun løste sit smukke Haar og lod det glide gjennem Fingrene, saa udstrakte hun pludselig sine Arme og greb med begge Hænder efter Aarerne. »Kun Værtens Datter!« udbrød hun. »Datteren fra »Skovfryd og Aalyst«!« Et bittert Smil fløj over hendes Læber; maaske lo hun atter højt; men Ingen hørte det; det Fartøj, som havde de to lykkelige unge Mennesker om Bord, var for længe siden drevet ned ad Strømmen.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Samme Nat havde Doktoren ladet sit Dagligstuevindue staa aabent, hvilket han ofte gjorde for Kølighedens Skyld. Da han næste Morgen lod sit Blik glide hen imod Vindueskarmen, saa’ han sit franske Lexikon, som Kætti hin Morgen havde bedt saa indtrængende om. Hun havde altsaa bragt det tilbage i al Stilhed og vilde ikke benytte det mere.
     Da han tøvende tog Bogen, som var ganske fugtig af Nattedug, faldt en Seddel ud af den. Det var Kættis smaa Bogstaver, han saa paa den.
@@ -11343,7 +11192,7 @@ Gottfr. Keller: Der grüne Heinrich. III Band.
     Volf Fedders betragtede hende med et mørkt Blik. »Skal vi ikke hellere tale om noget Andet end om den stakkels Pige?«
     Den unge Dame glattede omhyggeligt sin Kjole og satte sig tilrette i sin Stol. »Hun interesserede mig,« sagde hun, »hvorfor, det vidste jeg ikke; men efter denne Historie er jeg paa det Rene med det! Hun havde saadan nogle rastløse Øjne, ikke sandt? Det var et rigtigt Vagabondansigt!«
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Der er gaaet fem og tyve Aar siden den Tid. »Skovfryd og Aalyst« blev efter Hr. Zippels Fallit kjøbt af den tidligere Ejer, som gav det til sin ældste Søn, og med ham holdt det gamle patriarkalske Bondegjæstgiveri, de billige Priser og Gjæster atter deres Indtog. — Ved Aftægtshuset nede ved Floden ligger endnu bestandig den store Sten, paa hvilken Volf Fedders en Gang overvandt sit Anfald af ungdommeligt Drømmeri.
     I Stedet for ham kunde man for et Par Aar siden endnu se en lille Mand, som var tinget i Kost hos en af de Arbejderfamilier, der boede i Huset. Undertiden, paa milde Sommeraftener, naar Husets Beboere vare gaaede til Ro, og Floden kun gav Gjenskin af de stille Stjærner, lød de klare Violintoner over Skov og Eng. Den, der var vaagen og lyttede opmærksomt, kunde maaske gjenkjende enkelte Passager af en mozartsk Adagio, af og til kom der ogsaa en længselsfuld Melodi, som døde hen og atter kom tilbage, indtil Violinspillet holdt op — ofte meget sent.

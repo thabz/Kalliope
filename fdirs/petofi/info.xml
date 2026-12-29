@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="petofi" country="un" nationality="hu" lang="hu" type="poet">
+  <name>
+    <firstname>Sándor</firstname>
+    <lastname>Petőfi</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1823-01-01</date>
+      <place>Kiskőrös</place>
+    </born>
+    <dead>
+      <date>1849-07-31</date>
+      <place>Segesvár</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-23" reason="Salmonsen placerer Petőfi i ungarsk digtning, som ikke har en periode i Kalliopes katalog."/>
+  <identifiers>
+    <wikidata>Q81219</wikidata>
+    <wikipedia-en>Sándor Petőfi</wikipedia-en>
+    <viaf>59087691</viaf>
+  </identifiers>
+</person>

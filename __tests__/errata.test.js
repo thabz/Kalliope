@@ -1,5 +1,5 @@
 import { DOMParser } from '@xmldom/xmldom';
-import { validateErrata } from '../tools/errata.js';
+import { facsimileReference, validateErrata } from '../tools/errata.js';
 
 const work = ({ declarations = '<errata status="none"/>', comments = '' } = {}) =>
   new DOMParser().parseFromString(`
@@ -108,4 +108,22 @@ describe('errata declarations and comments', () => {
     expect(validateErrata(node, 'test.xml')).toEqual([]);
   });
 
+});
+
+describe('paratext facsimiles', () => {
+  it('resolves a specific volume and rejects out-of-range leaves', () => {
+    const doc = new DOMParser().parseFromString(`<workhead>
+      <source id="one" facsimile="a" facsimile-pages-num="60"/>
+      <source id="two" facsimile="b" facsimile-pages-num="10"/>
+      <paratext type="contents" in="two" facsimile-pages="8-10"/>
+    </workhead>`, 'text/xml');
+    const leaf = doc.getElementsByTagName('paratext')[0];
+    const sources = Array.from(doc.getElementsByTagName('source'));
+    const resolve = () => facsimileReference(leaf, sources);
+    expect(resolve()).toMatchObject({ interval: [8, 10], count: 10, issue: null });
+    leaf.setAttribute('facsimile-pages', '11');
+    expect(resolve().issue).toMatch(/uden for/);
+    leaf.setAttribute('in', 'three');
+    expect(resolve().issue).toMatch(/kilde/);
+  });
 });

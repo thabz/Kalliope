@@ -1,3 +1,4 @@
+import PageTranscription from './pagetranscription.js';
 import Link from 'next/link';
 import { useContext, useState } from 'react';
 import CommonData from '../common/commondata.js';
@@ -99,12 +100,10 @@ const FigCaption = (props) => {
           {museumRendered}
           {remoteLink}
         </div> : null}
-        {hasTranscription === true ? <div className="titlepage-transcription">
-          {titlepageLabel}
-          {picture.titlepageWorkTitle != null ? <> til <i>{picture.titlepageWorkTitle}</i></> : null}
-          {picture.titlepageWorkYear != null ? ` (${picture.titlepageWorkYear})` : null}
-          {' lyder ,,'}{picture.transcription}{"''."}
-        </div> : null}
+        {hasTranscription === true ? (
+          <PageTranscription label={titlepageLabel} title={picture.titlepageWorkTitle}
+            year={picture.titlepageWorkYear} transcription={picture.transcription} />
+        ) : null}
         {noteRendered}
       </Stack>
       <style jsx>{`
@@ -118,11 +117,6 @@ const FigCaption = (props) => {
         }
         figcaption :global(a.remote-picture-link) {
           text-decoration: none !important;
-        }
-        .titlepage-transcription {
-          color: #000;
-          text-decoration: none;
-          white-space: pre-wrap;
         }
       `}</style>
     </figcaption>

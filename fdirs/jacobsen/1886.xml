@@ -15,7 +15,7 @@
     <picture type="titlepage" src="1886-p1.jpg" primary="true"><transcription>Digte og Udkast / af / J. P. Jacobsen. // Kjøbenhavn. / Gyldendalske Boghandels Forlag (F. Hegel &amp; Søn). / Fr. Bagges Bogtrykkeri. / 1886.</transcription></picture>
     <picture portrait="jacobsen/p2"/>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125158127305763" facsimile="115208033475-color" facsimile-pages-num="227" facsimile-pages-offset="19">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99125158127305763" facsimile="115208033475-color" facsimile-pages-num="227" facsimile-pages-offset="19">
     <author id="jacobsen">J. P. Jacobsen</author>
     <editor>Edvard Brandes</editor>
     <editor id="moellerv">Vilhelm Møller</editor>
@@ -2353,7 +2353,7 @@ Indskriften; saa, nu skuer du klart:
 <head>
   <firstline>Alle de voksende Skygger</firstline>
   <notes>
-    <note editorial="true">De otte verslinjer indgår også som første strofe i <a poem="jacobsen2002092152">Ved Asalis Grav</a>.</note>
+    <note editorial="true">De otte verslinjer indgår også som første strofe i <xref poem="jacobsen2002092152"/>.</note>
   </notes>
   <source pages="127" facsimile-pages="146"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -3255,7 +3255,7 @@ Du lade dem kristeligen bede!
     <written>1875-03-02</written>
   </dates>
   <notes>
-    <note editorial="true">Trykt i Borchsenius' og Hendriksens "<a poem="jacobsen2026120301">Ude og Hjemme</a>", 25/12 1881</note>
+    <note editorial="true">Trykt i Borchsenius' og Hendriksens <i>Ude og Hjemme</i>, 25/12 1881. Se <xref poem="jacobsen2026120301"/>.</note>
   </notes>
   <source pages="166-167" facsimile-pages="185-186"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

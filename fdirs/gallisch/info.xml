@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gallisch" country="de" lang="de" type="poet">
+  <!-- https://www.carolineschelling.com/dramatis-personae/persons-g/#GallischFriedrichAndreas -->
+  <name>
+    <firstname>Friedrich Andreas</firstname>
+    <lastname>Gallisch</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1754-08-12</date>
+    </born>
+    <dead>
+      <date>1783-02-15</date>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <biography-status status="not-found" checked-on="2026-12-23">
+    <checked-source id="salmonsen2">Bd. IX, s. 373, under Gallis-.</checked-source>
+    <checked-source id="salmonsen-supplement">Bd. XXVI, opslag mellem Gallipolis og Gallitzen.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen, opslag under Galli- (https://runeberg.org/salmonsen/4/0595.html).</checked-source>
+    <note>Ingen af de tre udgaver har et opslag om Friedrich Andreas Gallisch.</note>
+  </biography-status>
+</person>

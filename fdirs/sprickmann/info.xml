@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sprickmann" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Anton Matthias</firstname>
+    <lastname>Sprickmann</lastname>
+    <alternative>Anton Mathias Sprickmann</alternative>
+  </name>
+  <!-- https://de.wikipedia.org/wiki/Anton_Matthias_Sprickmann og https://www.wikidata.org/wiki/Q215042 -->
+  <period>
+    <born>
+      <date>1749-09-07</date>
+      <place>Münster</place>
+    </born>
+    <dead>
+      <date>1833-11-22</date>
+      <place>Münster</place>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q215042</wikidata>
+    <viaf>5070007</viaf>
+    <gnd>118798316</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-24">
+    <checked-source id="salmonsen2">Intet opslag mellem Sprenger og Spring i registret til bind XXII.</checked-source>
+    <checked-source id="salmonsen-supplement">Navnet findes ikke i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Sp. 4258–4260 går fra Sprengtporten til spring uden en artikel om Sprickmann.</checked-source>
+    <note>Ingen biografi fundet i Salmonsen. Der er ikke fundet dansk biografisk tilknytning for den tyske digter og jurist, så danske personalhistoriske leksika er fravalgt.</note>
+  </biography-status>
+</person>

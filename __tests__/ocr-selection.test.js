@@ -25,15 +25,37 @@ describe('OCR model selection', () => {
     expect(() => discoverModels(new Set(), [], { tesseract: ['missing'] })).toThrow(/missing/u);
   });
 
-  it('uses the available text pages in short PDFs and supports larger samples', () => {
-    const pages = Array.from({ length: 20 }, (_, index) => ({
-      pdf_page: index + 1, scout: { character_count: index },
-    }));
-    expect(samplePages(pages.slice(0, 4))).toEqual(pages.slice(1, 4));
-    expect(samplePages(pages).map(page => page.pdf_page)).toEqual([8, 11, 14, 17, 20]);
-    expect(samplePages(pages, 8)).toHaveLength(8);
-    expect(() => samplePages(pages, 1)).toThrow();
-    expect(() => samplePages(pages.slice(0, 1))).toThrow();
+  const page = (number, characters = 50) => ({ pdf_page: number, scout: { character_count: characters } });
+
+  it('scouts five pages per interval and retries only the sparse interval', async () => {
+    const seen = [];
+    const sample = await samplePages(546, 'seed', n => {
+      seen.push(n);
+      return page(n, n);
+    });
+    expect(seen).toHaveLength(25);
+    expect(sample.selected.map(p => p.pdf_page)).toEqual(sample.draws.map(group => Math.max(...group)));
+    const bounds = [6, 114, 222, 330, 438, 547];
+    sample.draws.forEach((group, i) => {
+      expect(group).toHaveLength(5);
+      expect(group.every(n => n >= bounds[i] && n < bounds[i + 1])).toBe(true);
+    });
+    expect(await samplePages(546, 'seed', n => page(n, n))).toEqual(sample);
+
+    const retry = await samplePages(546, 'seed', n => page(n, sample.draws[2].includes(n) ? 49 : 50));
+    expect(new Set(retry.draws.flat()).size).toBe(30);
+    expect(retry.draws[3].every(n => n >= 222 && n < 330)).toBe(true);
+    expect(retry.selected).toHaveLength(5);
+  });
+
+  it('uses spare pages before the opening pages and handles short books', async () => {
+    const sparse = await samplePages(55, 'seed', n => page(n, n <= 15 ? 0 : 50));
+    expect(sparse.selected).toHaveLength(5);
+    expect(sparse.draws.flat().every(n => n > 5)).toBe(true);
+    expect((await samplePages(3, 'seed', page)).selected).toHaveLength(3);
+    expect((await samplePages(20, 'seed', page, 8)).selected).toHaveLength(8);
+    await expect(samplePages(20, 'seed', page, 1)).rejects.toThrow();
+    await expect(samplePages(20, 'seed', n => page(n, 0))).rejects.toThrow();
   });
 
   it('weights by reference length and compares NFC code points including punctuation', () => {
@@ -58,9 +80,9 @@ case "$1" in
   *) echo "$4" ;;
 esac`);
     fs.chmodSync(file('tesseract'), 0o755);
-    json('bundle.json', { source: { kind: 'file', sha256: sha256File(pdf) }, dpi: 300, page_count: 1 });
+    json('bundle.json', { source: { kind: 'file', sha256: sha256File(pdf) }, dpi: 300, page_count: 1, draws: [[1]], selected: [1], sample_size: 5 });
     json('pages.jsonl', {
-      pdf_page: 1, page_id: 'page-0001', scout: { character_count: 3 },
+      pdf_page: 1, page_id: 'page-0001', scout: { character_count: 50 },
       variants: { original: { path: 'image.png', sha256: sha256File(file('image.png')) } },
     });
     const run = command => spawnSync(process.execPath, ['tools/select-ocr-model', command, pdf, root], {

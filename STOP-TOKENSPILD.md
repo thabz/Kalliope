@@ -15,8 +15,9 @@ Du må ikke merge. Giv mig linket til resultatet.
 ```
 
 Til scannede bøger skal du også have Tesseract med
-dansk (`dan`), sideretning (`osd`) og to frakturmodeller (`frk` og enten
-`script/Fraktur` eller `Fraktur`). Du skal også have Poppler og ImageMagick 7.
+dansk (`dan`), sideretning (`osd`) og tre frakturmodeller
+(`dan_frak`, `frk` og enten `script/Fraktur` eller `Fraktur`). Du skal også have
+Poppler og ImageMagick 7.
 Kraken er valgfrit, men ovenstående prompt hjælper dig på vej.
 
 ## Installation til scannede bøger
@@ -31,13 +32,42 @@ På Linux med apt (Debian eller Ubuntu) kan du bruge følgende kommandoer.
 
 ```sh
 sudo apt update
-sudo apt install tesseract-ocr tesseract-ocr-dan tesseract-ocr-osd tesseract-ocr-frk \
+sudo apt install curl tesseract-ocr tesseract-ocr-dan tesseract-ocr-osd tesseract-ocr-frk \
   tesseract-ocr-script-frak poppler-utils imagemagick
 ```
 
 Kontrollér med `magick -version`, at du har ImageMagick 7. Hvis apt kun
 tilbyder version 6, kan du hente [ImageMagick 7 til Linux](https://imagemagick.org/script/download.php#linux).
 Sørg for, at agenten kan køre `magick` fra terminalen.
+
+### Dansk fraktur på macOS og Linux
+
+Kør `tesseract --list-langs`. Hvis `dan_frak` mangler, skal du hente modellen
+separat fra Tesseracts modelarkiv. Brug den mappe, der står i første linje
+af modellisten. Vælg den kommando nedenfor, der passer til din installation.
+
+På macOS med Homebrew kan du finde mappen med `brew --prefix`.
+
+```sh
+tessdata="$(brew --prefix)/share/tessdata"
+```
+
+På Debian og Ubuntu med Tesseract 5 ligger modellerne typisk her.
+
+```sh
+tessdata=/usr/share/tesseract-ocr/5/tessdata
+```
+
+Hent og installér derefter modellen i den valgte mappe.
+Brug `sudo install` i stedet for `install`, hvis mappen kræver administratorrettigheder.
+
+```sh
+model=$(mktemp) &&
+  curl -fsSL https://raw.githubusercontent.com/tesseract-ocr/tessdata/3.04.00/dan_frak.traineddata -o "$model" &&
+  install -m 644 "$model" "$tessdata/dan_frak.traineddata" &&
+  rm "$model"
+tesseract --list-langs
+```
 
 ## Til agenten
 
@@ -78,7 +108,7 @@ tools/ocr-environment --check
 
 Send kun `/claim` for en scannet bog, hvis kontrollen afslutter med kode 0.
 Den kontrollerer `pdftoppm`, `pdftotext`, ImageMagick 7 og Tesseract med
-`dan`, `osd`, `frk` og enten `script/Fraktur` eller `Fraktur`. Ved fejl skal
+`dan`, `osd`, `dan_frak`, `frk` og enten `script/Fraktur` eller `Fraktur`. Ved fejl skal
 du fortælle brugeren, hvad der mangler, og vise den relevante
 installationskommando ovenfor. Følg stadig [vejledningen om modelvalg](docs/ocr-modelvalg.md)
 ved importen.
@@ -111,6 +141,9 @@ du stoppe og oplyse issue-linket, så du ikke får to reservationer.
   Læs filerne direkte, også hvis din agent ikke understøtter skills.
   Hent om nødvendigt korpusfilerne fra [manifestet](https://kalliope.org/api/manifest.json)
   efter [datasætvejledningen](docs/corpus-dataset.md), og kontrollér checksummene.
+- Ved avisårgange og rækker af avis- eller ugebladsnumre skal du også følge
+  [årgangsvejledningen](.agents/skills/add-kalliope-newspaper-year/SKILL.md).
+  Saml som standard numrene i én årgangsfil, også ved separate scanninger.
 - Brug issuets udgave og id'er. Kontrollér den offentlige
   `https://kalliope.org/facsimiles/<digterid>/<værkid>/000.jpg` mod kilden
   og brug den faktiske sti fra `source/@facsimile`. Ved afvigelser kontakt

@@ -1,11 +1,12 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import {
   commandVersion, exactNormalize, frakturLanguage,
-  levenshtein, prepareBundle, readJson, readJsonLines, runCommand, scoutPage,
-  selectDensePages, sha256File, writeJson,
+  levenshtein, preparePageImage, readJson, readJsonLines, runCommand, scoutPage,
+  sha256File, writeJson,
 } from '../.agents/skills/prepare-fraktur-ocr/scripts/fraktur-ocr.js';
 
 export const reportName = 'ocr-selection.json';
@@ -72,13 +73,63 @@ const candidates = root => {
   return models;
 };
 
-export const samplePages = (pages, size = 5) => {
+const minimumCharacters = 50;
+
+export const samplePages = async (count, seed, scout, size = 5) => {
   if (Number.isInteger(size) === false || size < 5) throw new Error('sample_size skal være mindst 5.');
-  const eligible = pages.filter(page => page.scout.character_count > 0);
-  const skip = eligible.filter(page => page.pdf_page > 5).length >= size ? 5 : 0;
-  const sample = selectDensePages(eligible, size, skip);
-  if (sample.selected.length === 0) throw new Error('Ingen tekstsider fundet.');
-  return sample.selected.map(record => pages[record.pdf_page - 1]);
+  const draws = [];
+  const selected = [];
+  const spare = [];
+  const denseFirst = (a, b) => b.scout.character_count - a.scout.character_count;
+
+  const draw = async pool => {
+    const numbers = pool.splice(0, 5);
+    draws.push(numbers);
+    const usable = [];
+    for (const number of numbers) {
+      const page = await scout(number);
+      if (page.scout.character_count >= minimumCharacters) usable.push(page);
+    }
+    return usable.sort(denseFirst);
+  };
+
+  // Randomize once per interval so retries never repeat a page.
+  const body = Math.max(0, count - 5);
+  const remaining = [];
+  const parts = Math.min(size, body);
+  for (let i = 0; i < parts; i += 1) {
+    const start = Math.floor(i * body / parts);
+    const end = Math.floor((i + 1) * body / parts);
+    const pool = Array.from({ length: end - start }, (_, j) => start + j + 6)
+      .map(number => ({ number, key: createHash('sha256').update(`${seed}:${number}`).digest('hex') }))
+      .sort((a, b) => a.key.localeCompare(b.key))
+      .map(entry => entry.number);
+    while (pool.length > 0) {
+      const usable = await draw(pool);
+      if (usable.length > 0) {
+        selected.push(usable.shift());
+        spare.push(...usable);
+        break;
+      }
+    }
+    remaining.push(...pool);
+  }
+
+  for (const pool of [remaining, Array.from({ length: Math.min(count, 5) }, (_, i) => i + 1)]) {
+    while (selected.length + spare.length < size && pool.length > 0) spare.push(...await draw(pool));
+    selected.push(...spare.sort(denseFirst).splice(0, size - selected.length));
+  }
+  if (selected.length === 0) throw new Error('Ingen tekstsider fundet.');
+  return { draws, selected: selected.sort((a, b) => a.pdf_page - b.pdf_page) };
+};
+
+const renderPage = async (pdf, root, number) => {
+  const id = `page-${String(number).padStart(4, '0')}`;
+  const prefix = path.join(root, '.render');
+  runCommand('pdftoppm', ['-f', String(number), '-singlefile', '-r', '300', '-png', pdf, prefix]);
+  const page = await preparePageImage(prefix + '.png', root, id, { dpi: 300 });
+  fs.unlinkSync(prefix + '.png');
+  return { ...page, pdf_page: number };
 };
 
 const imageFile = (root, page) => path.join(root, page.variants.original.path);
@@ -128,14 +179,23 @@ const loadPages = (pdf, root) => {
     throw new Error('PDF eller opløsning afviger fra det forberedte grundlag.');
   }
   const pages = readJsonLines(path.join(root, 'pages.jsonl'));
-  if (pages.length !== bundle.page_count) throw new Error('Ufuldstændigt sideinventar.');
-  for (const [index, page] of pages.entries()) {
-    const id = `page-${String(index + 1).padStart(4, '0')}`;
-    if (page.page_id !== id || page.pdf_page !== index + 1 || sha256File(imageFile(root, page)) !== page.variants.original.sha256) {
-      throw new Error(`Ændret side ${index + 1}`);
+  const byNumber = new Map(pages.map(page => [page.pdf_page, page]));
+  const numbers = bundle.draws.flat();
+  if (numbers.length !== pages.length || new Set(numbers).size !== pages.length) throw new Error('Ufuldstændigt sideinventar.');
+  for (const number of numbers) {
+    const page = byNumber.get(number);
+    const id = `page-${String(number).padStart(4, '0')}`;
+    if (number < 1 || number > bundle.page_count || page?.page_id !== id || sha256File(imageFile(root, page)) !== page.variants.original.sha256) {
+      throw new Error(`Ændret side ${number}`);
     }
   }
-  return { pages, pdfHash: bundle.source.sha256 };
+  if (bundle.sample_size !== (configuration(root).sample_size ?? 5)) throw new Error('Kør sample efter ændret sample_size.');
+  const sample = bundle.selected.map(n => byNumber.get(n));
+  if (sample.length === 0 || sample.length > bundle.sample_size || new Set(sample).size !== sample.length
+    || sample.some(page => page == null || page.scout.character_count < minimumCharacters)) {
+    throw new Error('Ugyldig stikprøve.');
+  }
+  return { pages: byNumber, count: bundle.page_count, sample, pdfHash: bundle.source.sha256 };
 };
 
 const readText = file => fs.readFileSync(file, 'utf8');
@@ -153,7 +213,8 @@ const buildReport = (root, sample, pdfHash, models, run = false) => {
   const minimum = Math.min(...results.map(result => result.errors));
   const winners = results.filter(result => result.errors === minimum);
   return {
-    version: 1,
+    version: 2,
+    bundle_sha256: sha256File(path.join(root, 'bundle.json')),
     pdf_sha256: pdfHash,
     pages_sha256: sha256File(path.join(root, 'pages.jsonl')),
     sample: sample.map((page, index) => ({
@@ -168,12 +229,12 @@ const buildReport = (root, sample, pdfHash, models, run = false) => {
 
 export const verifySelection = (pdf, root) => {
   const report = readJson(path.join(root, reportName));
-  const { pages, pdfHash } = loadPages(pdf, root);
-  const expected = buildReport(root, samplePages(pages, configuration(root).sample_size), pdfHash, candidates(root));
+  const { pages, count, sample, pdfHash } = loadPages(pdf, root);
+  const expected = buildReport(root, sample, pdfHash, candidates(root));
   if (expected.selected == null || isDeepStrictEqual(report, expected) === false) {
     throw new Error('OCR-rapporten er ugyldig eller mangler en entydig vinder.');
   }
-  return { pages, selected: expected.selected };
+  return { pages, count, selected: expected.selected };
 };
 
 export const main = async args => {
@@ -184,35 +245,49 @@ export const main = async args => {
   const pdf = path.resolve(source);
   if (command === 'prepare') fs.mkdirSync(directory, { recursive: true });
   const root = fs.realpathSync(directory);
-  if (command === 'prepare') {
-    if (fs.statSync(pdf).isFile() === false) throw new Error('Vælg en PDF.');
-    const { pages } = await prepareBundle(pdf, root, { recognition: false });
+  if (command === 'prepare' || command === 'sample') {
+    const manifest = path.join(root, 'bundle.json');
+    if (command === 'prepare' && fs.existsSync(manifest)) throw new Error('Vælg en ny arbejdsmappe.');
+    const seed = sha256File(pdf);
+    if (command === 'sample' && readJson(manifest).source.sha256 !== seed) throw new Error('Ændret PDF.');
+    const info = runCommand('pdfinfo', [pdf]).stdout;
+    const count = Number(/^Pages:\s+(\d+)/mu.exec(info)?.[1]);
+    if (Number.isInteger(count) === false || count < 1) throw new Error('Mangler PDF-sidetal.');
+    const size = configuration(root).sample_size ?? 5;
     const { languages } = tesseractInventory();
     const extra = configuration(root).tesseract ?? [];
     const scout = [...new Set(['dan', frakturLanguage(languages), 'frk', ...extra])].filter(name => languages.has(name)).join('+');
     if (scout.length === 0) throw new Error('Mangler Tesseract-model til sideudvælgelse.');
-    for (const page of pages) {
+    const pages = [];
+    const { draws, selected: sample } = await samplePages(count, seed, async number => {
+      const page = await renderPage(pdf, root, number);
       page.scout = scoutPage(imageFile(root, page), path.join(root, 'scout', `${page.page_id}.tsv`), scout);
-    }
+      pages.push(page);
+      return page;
+    }, size);
     fs.writeFileSync(path.join(root, 'pages.jsonl'), pages.map(page => JSON.stringify(page)).join('\n') + '\n');
+    writeJson(manifest, {
+      source: { kind: 'file', sha256: seed }, dpi: 300, page_count: count,
+      sample_size: size, draws, selected: sample.map(page => page.pdf_page),
+    });
     fs.mkdirSync(path.join(root, 'truth'), { recursive: true });
-  }
-  if (command === 'prepare' || command === 'sample') {
-    const { pages } = loadPages(pdf, root);
-    for (const page of samplePages(pages, configuration(root).sample_size)) console.log(imageFile(root, page));
+    for (const page of sample) console.log(imageFile(root, page));
     console.log(candidates(root));
     return;
   }
   if (command === 'select') {
-    const { pages, pdfHash } = loadPages(pdf, root);
+    const { sample, pdfHash } = loadPages(pdf, root);
     fs.rmSync(path.join(root, reportName), { force: true });
-    const report = buildReport(root, samplePages(pages, configuration(root).sample_size), pdfHash, candidates(root), true);
+    const report = buildReport(root, sample, pdfHash, candidates(root), true);
     writeJson(path.join(root, reportName), report);
     if (report.selected == null) throw new Error('Delt førsteplads. Udvid stikprøven.');
     console.log(report.selected);
     return;
   }
-  const { pages, selected } = verifySelection(pdf, root);
-  if (command === 'recognize') recognize(root, pages, selected, path.join(root, 'primary'));
-  console.log(selected);
+  const { pages, count, selected } = verifySelection(pdf, root);
+  if (command === 'recognize') {
+    const all = [];
+    for (let n = 1; n <= count; n += 1) all.push(pages.get(n) ?? await renderPage(pdf, root, n));
+    recognize(root, all, selected, path.join(root, 'primary'));
+  }
 };

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="canitz" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Friedrich Rudolph Ludwig von</firstname>
+    <lastname>Canitz</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1654-11-27</date>
+      <place>Berlin</place>
+    </born>
+    <dead>
+      <date>1699-08-11</date>
+      <place>Blumberg</place>
+    </dead>
+  </period>
+  <literary-periods>de-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q72532</wikidata>
+    <wikipedia-de>Friedrich Rudolph Ludwig von Canitz</wikipedia-de>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-27">
+    <checked-source id="salmonsen2">Ingen artikel om Canitz eller Caniz i bind IV, s.v. Cani-.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen post under Canitz eller Caniz i registeret til bind XXVI.</checked-source>
+    <note>Brandenburgsk diplomat og tysk digter uden påvist dansk virke. Ingen biografi fundet i de undersøgte bind hos Projekt Runeberg.</note>
+  </biography-status>
+</person>

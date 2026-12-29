@@ -22,6 +22,9 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
 
 ## Repository-skills
 
+- Brug `$create-kalliope-work-issue` ved oprettelse og kildekontrol af
+  GitHub-issues om tilføjelse af værker, antologier og tidsskrifter.
+
 - Brug `$add-kalliope-person` ved personoprettelse og målrettet berigelse.
 - Brug `$add-person-portrait` ved portrætsøgning, portrætmetadata og square-beskæring.
 - Brug `$add-kalliope-picture` ved tilføjelse af kunstbilleder, illustrationer og
@@ -29,15 +32,21 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   bruger den til den fælles billedregistrering; titelbladsbehandling og dagsikoner
   følger fortsat deres særlige arbejdsgange.
 
+- Brug `$kalliope-drama` ved indsættelse og korrektur af skuespil, versdramaer
+  og dramatiske samtaler, også i tidsskrifter.
+- Brug `$add-kalliope-newspaper-year` ved gennemgang og import af avisårgange
+  og daterede rækker af avis- eller ugebladsnumre. Saml som standard numrene
+  i én XML-fil pr. årgang med daterede nummersektioner, også for Fædrelandet.
 - Brug `$add-kalliope-work`, når et nyt værk skal indsættes og afleveres som
   en pull request.
-- Brug også `$pdf-to-kalliope`, når kilden er en komplet scannet PDF, der skal
+- Brug også `$pdf-to-kalliope`, når kilden er en scannet PDF, der skal
   OCR-behandles eller transskriberes. I den arbejdsgang styrer
   `$pdf-to-kalliope` selve PDF-, transskriptions- og korrekturarbejdet, mens
   `$add-kalliope-work` styrer PR-checklisten og overdragelsen til brugeren.
-- Brug `$prepare-kalliope-titlepage`, når et titelblad skal rettes op,
+- Brug `$prepare-kalliope-titlepage`, når et titelblad eller en anden
+  scannet helside på værksiden skal rettes op,
   beskæres eller kvalitetskontrolleres. `$pdf-to-kalliope` bruger denne skill
-  som sit faste billedbehandlingstrin for `p1`.
+  som sit faste billedbehandlingstrin for `p1`, `p2` og øvrige scannede helsider på værksiden.
 - Brug `$add-translation-original`, når en originaltekst til en oversættelse
   skal opspores, udvælges, indsættes eller forbindes med oversættelsen. Brug
   også `$add-kalliope-work`, når originalen oprettes som et selvstændigt værk.
@@ -178,3 +187,14 @@ personer kan dele samme søgeform.
 - Ved denne arbejdsgang har redaktionen allerede publiceret facsimilerne.
   Kontrollér dem som beskrevet i vejledningen. Kør aldrig serversynkronisering
   fra et fork. Alle krav til korrektur, validering og PR gælder fortsat.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller bidrag,
+som redaktøren har bedt om at udelade. Kun redaktøren afgør ophavsret.
+Agenten skal ikke undersøge rettigheder. Fortsæt med alle øvrige selvstændige,
+komplette tekster. Begge korrekturer kræves. Importen kan afleveres i en
+mergeklar PR med `status="incomplete"` og særskilt opfølgning. Følg redaktørens
+anvisninger om facsimiler frem for generelle krav om fuld synkronisering.
+Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

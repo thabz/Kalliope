@@ -12451,15 +12451,19 @@
       "id": "lyriske-og-dramatiske-digte-1841",
       "kalliope": {
         "poet_id": "hertzh",
-        "work_id": "1841a"
+        "work_id": "1841"
       },
       "reason": "standalone-danish-poetry-candidate"
     },
     {
-      "decision": "exclude",
+      "decision": "register-first-edition",
       "entity": "work",
       "id": "lyriske-og-dramatiske-digte-1844",
-      "reason": "later-edition-of:lyriske-og-dramatiske-digte-1841"
+      "kalliope": {
+        "poet_id": "hertzh",
+        "work_id": "1844"
+      },
+      "reason": "standalone-danish-poetry-candidate"
     },
     {
       "decision": "exclude",

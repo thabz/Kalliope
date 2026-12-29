@@ -1,6 +1,7 @@
 import fs from 'fs';
 import { execFileSync } from 'child_process';
 import { DOMParser } from '@xmldom/xmldom';
+import { diffYearsNoYearZero, parseDate } from '../../common/dates.js';
 import { flagMap, poetFlag } from '../../common/flags.js';
 import { poetNameString } from '../../components/poetname-helpers.js';
 import { getChildByTagName } from '../../tools/build-static/xml.js';
@@ -9,6 +10,22 @@ const infoXmlFiles = () =>
   execFileSync('git', ['ls-files', 'fdirs/*/info.xml'], { encoding: 'utf8' })
     .split('\n')
     .filter(filename => filename.length > 0);
+
+const ageError = (born, baptized, dead) => {
+  const birthYear = parseDate(born)?.year;
+  const startYear = birthYear ?? parseDate(baptized)?.year;
+  const deathYear = parseDate(dead)?.year;
+  if (startYear == null || deathYear == null) {
+    return null;
+  }
+
+  const age = diffYearsNoYearZero(startYear, deathYear);
+  if (age < 0 || age > 120) {
+    const start = birthYear == null ? `døbt ${baptized}` : `født ${born}`;
+    return `${start}, død ${dead} (ca. ${age} år)`;
+  }
+  return null;
+};
 
 describe('info.xml RELAX NG schema', () => {
   it('accepts multiple nonblank KB search names only in identifiers', () => {
@@ -150,8 +167,28 @@ describe('info.xml RELAX NG schema', () => {
     expect(missingLiteraryPeriods).toEqual([]);
   });
 
-  it('requires birth or baptism and death dates for every non-collection entry, using ? when unknown', () => {
-    const missingDates = [];
+  it.each([
+    ['1803-08-25', null, '1961-09-10', 158],
+    ['1803-08-25', null, '1861-09-10', null],
+    ['1800', null, '1920', null],
+    ['ca. 1800', null, '1921', 121],
+    ['1800', null, '1799', -1],
+    ['?', '1800', '1921', 121],
+    ['?', null, '1921', null],
+    ['1800', null, '?', null],
+    ['-0040', null, '0081', null],
+    ['-0040', null, '0082', 121],
+  ])('checks lifespan for birth %s, baptism %s and death %s', (born, baptized, dead, invalidAge) => {
+    const error = ageError(born, baptized, dead);
+    if (invalidAge == null) {
+      expect(error).toBeNull();
+    } else {
+      expect(error).toContain(`ca. ${invalidAge} år`);
+    }
+  });
+
+  it('requires birth or baptism and death dates and checks lifespans for non-collections', () => {
+    const errors = [];
 
     infoXmlFiles().forEach(filename => {
       const person = new DOMParser().parseFromString(
@@ -165,16 +202,22 @@ describe('info.xml RELAX NG schema', () => {
       const born = period?.getElementsByTagName('born')[0];
       const baptized = period?.getElementsByTagName('baptized')[0];
       const dead = period?.getElementsByTagName('dead')[0];
+      const eventDate = element => element?.getElementsByTagName('date')[0]?.textContent.trim();
 
       [['born/baptized', born ?? baptized], ['dead', dead]].forEach(([event, element]) => {
-        const date = element?.getElementsByTagName('date')[0]?.textContent.trim();
+        const date = eventDate(element);
         if (date == null || date.length === 0) {
-          missingDates.push(`${filename}: ${event}/date mangler; brug ? ved ukendt dato`);
+          errors.push(`${filename}: ${event}/date mangler; brug ? ved ukendt dato`);
         }
       });
+
+      const error = ageError(eventDate(born), eventDate(baptized), eventDate(dead));
+      if (error != null) {
+        errors.push(`${filename}: ${error}`);
+      }
     });
 
-    expect(missingDates).toEqual([]);
+    expect(errors).toEqual([]);
   });
 
   it('validates all tracked info.xml files', () => {
