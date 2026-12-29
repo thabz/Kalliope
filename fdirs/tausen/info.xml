@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="tausen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Hans</firstname>
+    <lastname>Tausen</lastname>
+  </name>
+  <!-- Fødselsåret følger epitafiet i Ribe og DBL. Se https://biografiskleksikon.lex.dk/Hans_Tausen -->
+  <period>
+    <born>
+      <date>1494</date>
+      <place>Birkende</place>
+    </born>
+    <dead>
+      <date>1561-11-11</date>
+      <place>Ribe</place>
+    </dead>
+  </period>
+  <literary-periods>dk-renaessance-og-reformation</literary-periods>
+  <identifiers>
+    <wikidata>Q347726</wikidata>
+    <wikipedia-da>Hans Tausen</wikipedia-da>
+    <wikipedia-en>Hans Tausen</wikipedia-en>
+    <wikipedia-de>Hans Tausen</wikipedia-de>
+    <viaf>10642241</viaf>
+    <gnd>118801449</gnd>
+    <biografisk-leksikon-lex-dk>Hans_Tausen</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>THansTausen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
