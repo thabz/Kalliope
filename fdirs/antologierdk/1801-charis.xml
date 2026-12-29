@@ -5,7 +5,6 @@
   <year>1801</year>
   <notes>
     <note editorial="true">Værkets indhold er gengivet i sin helhed med undtagelse af den indledende almanak.</note>
-    <note editorial="true">Facsimilen er udarbejdet af Niels Jensen fra Dansk Forfatterleksikon.</note>
   </notes>
   <pagebreaks/>
   <errata status="none"/>
@@ -17,7 +16,7 @@
       <transcription>Charis. / for / 1801. // Af Knud Lyne Rahbek, / forhen Professor ved Kiöbenhavns Universitet. / Kiöbenhavn, trykt og forlagt af Directeur J.F. Schultz.</transcription>
     </picture>
   </pictures>
-  <source href="https://archive.org/download/charis-1801/Charis_1801.pdf" facsimile="Charis_1801.pdf" facsimile-pages-num="199" facsimile-pages-offset="20">
+  <source facsimile-by="Niels Jensen" href="https://archive.org/download/charis-1801/Charis_1801.pdf" facsimile="Charis_1801.pdf" facsimile-pages-num="199" facsimile-pages-offset="20">
     <title>Charis for 1801</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <place>Kiöbenhavn</place>
@@ -2441,7 +2440,7 @@ O tunge Anelse! som i min Siel opstaaer!
   <title>Instruxen for min Portner<footnote>Frit efter <w>Bouflers</w> franske Original.</footnote></title>
   <firstline>Du, som min troe Portner bliver</firstline>
   <notes>
-    <note unknown-original-by="boufflers" editorial="true">Forlæg: »Vers à mon portier«, i Boufflers: <i>Œuvres diverses, en vers et en prose</i>, 1787, s.187–188. <a href="https://archive.org/download/uvresdiversesen00boufgoog/uvresdiversesen00boufgoog.pdf">↬</a></note>
+    <note editorial="true" type="translation-source">Forlæg: »Vers à mon portier«, i Boufflers: <i>Œuvres diverses, en vers et en prose</i>, 1787, s.187–188. <a href="https://archive.org/download/uvresdiversesen00boufgoog/uvresdiversesen00boufgoog.pdf">↬</a></note>
   </notes>
   <source pages="169-170" facsimile-pages="189-190"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

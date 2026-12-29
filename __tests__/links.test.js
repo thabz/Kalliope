@@ -34,6 +34,7 @@ describe('link builders', () => {
   });
 
   it('builds search and text urls with highlighting', () => {
+    expect(textURL('da', 'id', '46ff')).toBe('/da/text/id?highlight=46ff#h');
     expect(textURL('da', 'aarestrup1838a0')).toBe('/da/text/aarestrup1838a0');
     expect(textURL('da', 'aarestrup1838a18,Blomsteraande')).toBe(
       '/da/text/aarestrup1838a18?highlight=Blomsteraande#h',

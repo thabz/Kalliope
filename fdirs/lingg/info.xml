@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lingg" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Hermann</firstname>
+    <lastname>Lingg</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q74416 -->
+  <period>
+    <born>
+      <date>1820-01-22</date>
+      <place>Lindau</place>
+    </born>
+    <dead>
+      <date>1905-06-18</date>
+      <place>München</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q74416</wikidata>
+    <wikipedia-en>Hermann Lingg</wikipedia-en>
+    <wikipedia-fr>Hermann Lingg</wikipedia-fr>
+    <wikipedia-de>Hermann Lingg</wikipedia-de>
+    <viaf>27257467</viaf>
+    <gnd>119002248</gnd>
+    <danskforfatterleksikon-dk>u3523</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

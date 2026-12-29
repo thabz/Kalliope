@@ -15,7 +15,7 @@
     <picture type="titlepage" src="1803-p1.jpg"><transcription>Digte / af / Adam Øhlenslæger / Was ich irrte, was ich strebte / was ich litt und was ich lebte - / sind hier Blumen nur im Strauſs! / Göthe / Kiöbenhavn / Trykt paa Universitetsboghandler Fr: Brummers / Forlag hos Andreas Seidelin. / 1803</transcription></picture>
   </pictures>
   <quality>korrektur1,korrektur2,korrektur3,kilde,side</quality>
-  <source facsimile="115408017294" facsimile-pages-num="320" facsimile-pages-offset="12">
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115408017294" facsimile-pages-num="320" facsimile-pages-offset="12">
     <author id="oehlenschlaeger">Adam Oehlenschläger</author>
     <title>Digte</title>
     <place>Kbh.</place>
@@ -1155,7 +1155,7 @@ Man saae ham aldrig meer.
   <toctitle>Kongen i Leire*</toctitle>
   <firstline>Der var en Konning i Leire</firstline>
   <notes>
-    <note editorial="true">Oversættelse af Margaretes sang i Goethes <i>Faust. Der Tragödie erster Teil</i>, <xref type="translation" poem="goethe2001061610,92-115"/>.</note>
+    <note editorial="true">Oversættelse af Margaretes sang i Goethes <i>Faust. Der Tragödie erster Teil</i>, <xref type="translation" poem="goethe2001061610" verses="92-115"/>.</note>
   </notes>
   <source pages="50-51"/>
   <keywords>romance</keywords>
@@ -5447,7 +5447,8 @@ skal taust i Lunden tvende Hierter bæve.
 </head>
 <content>
 
-<text id="oehlen2002012301">
+<!-- De Kiörende angiver, hvem der synger. -->
+<text id="oehlen2002012301" ignore-tests="repeated-title">
 <head>
   <title>De Kiörende</title>
   <firstline>Fra qvalmfulde Mure</firstline>
@@ -5571,8 +5572,6 @@ Allons! Allons! Courage! Courage! Courage!
 </head>
 <body>
 <poetry>
-<nonum><center>SPADSEREGANG</center></nonum>
-
 <nonum><center><sc>En Dame.</sc></center></nonum>
 Ih hillemænd, skal vi træffes her?
 

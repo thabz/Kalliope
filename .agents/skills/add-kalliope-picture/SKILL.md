@@ -10,6 +10,10 @@ Læs `AGENTS.md`, `docs/style-guide.md`, `docs/alle-danske-digtere.md` og
 Læs desuden `docs/xml-portraits-format.md` ved portrætregistrering og
 `docs/xml-work-format.md` ved billeder i værker.
 
+Ved scannede helsider på værksiden, herunder grafiske forsider, skal du også
+bruge `$prepare-kalliope-titlepage` og følge `docs/titelbladsbilleder.md`
+for hver visningskopi.
+
 ## Kilde og registrering
 
 Find et sikkert identificeret billede hos museum, Wikidata eller en anden
@@ -43,7 +47,9 @@ visuelt. Generér ikke et erstatningsbillede for det dokumenterede værk.
 
 ## Billedtekst og metadatakontrol
 
-Skriv en kort, kildebaseret billedtekst. Medtag dokumenterede fysiske mål som
+Brug kun dokumenterede fakta i redaktionelle billedtekster. Undlad
+motivbeskrivelser og fortolkninger. Udelad billedteksten, hvis den ikke
+tilføjer fakta. Medtag dokumenterede fysiske mål som
 højde × bredde med enhed, og skeln mellem billedflade, blad og ramme. Hvis målene
 ikke kan dokumenteres, notér det i en XML-kommentar; pixelmål er ikke fysiske mål.
 Bevar eksisterende sikre oplysninger, og gentag ikke museum eller numre, som

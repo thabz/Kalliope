@@ -2,7 +2,7 @@ import TitleBlock from '../components/titleblock.js';
 import EmbeddedContextNote from '../components/embedded-context-note.js';
 import Link from 'next/link';
 import Router from 'next/router';
-import { useContext, useEffect } from 'react';
+import { Fragment, useContext, useEffect } from 'react';
 import * as Client from '../common/client.js';
 import LangContext from '../common/LangContext.js';
 import * as OpenGraph from '../common/opengraph.js';
@@ -14,6 +14,7 @@ import { FootnoteContainer, FootnoteList } from '../components/footnotes.js';
 import HelpKalliope from '../components/helpkalliope.js';
 import * as Links from '../components/links.js';
 import { poetMenu } from '../components/menu.js';
+import InlineLabel from '../components/inline-label.js';
 import Note from '../components/note.js';
 import SidebarMiniHeading from '../components/sidebarminiheading.js';
 import Page from '../components/page.js';
@@ -66,10 +67,14 @@ const Bladrer = (props) => {
   );
 };
 
-const publicationLabel = (text, lang) => [
-  ...(text.debut === true ? [_('Litterær debut', lang)] : []),
-  ...(text.first_print === true ? [_('Førstetryk', lang)] : []),
-].join(' · ');
+const publicationLabels = (text, lang) => {
+  const labels = [];
+  if (text.first_print === true) labels.push(_('Førstetryk', lang));
+  if (text.debut === true) labels.push(_('Debut', lang));
+  return labels.map(label => (
+    <Fragment key={label}>{' '}<InlineLabel>{label}</InlineLabel></Fragment>
+  ));
+};
 
 const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = false }) => {
   const lang = useContext(LangContext);
@@ -82,8 +87,7 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
       );
     }
 
-    const label = publicationLabel(ref, lang);
-    const flags = label.length > 0 ? <div className="reference-metadata">{label}</div> : null;
+    const flags = publicationLabels(ref, lang);
     const poetPrefix = showPoet === true && ref.poet != null && ref.poet.trim().length > 0
       ? `${ref.poet}: `
       : null;
@@ -114,9 +118,11 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
           »{ref.title}«
         </Link>
         {metadata.length > 0 ? (
-          <div className="reference-metadata">{metadata.join(' · ')}</div>
-        ) : null}
-        {flags}
+          <div className="reference-metadata">
+            <span>{metadata.join(' · ')}</span>
+            {flags}
+          </div>
+        ) : flags}
       </div>
     );
   });
@@ -132,6 +138,8 @@ const Refs = ({ refs, contentLang, currentPoetId, spacing = '16px', showPoet = f
         }
         .reference-metadata {
           margin-top: 2px;
+        }
+        .reference-metadata > span {
           color: #777;
           font-size: 0.9em;
         }
@@ -259,7 +267,8 @@ const RelatedDateTexts = ({ texts, lang }) => {
 
 const TextHeading = ({ text }) => {
   if (text.title_block != null) return <TitleBlock parts={text.title_block} lang={text.content_lang} />;
-  let className = 'text-heading';
+  const chapter = text.chapter;
+  const className = chapter == null ? 'text-heading' : 'text-heading chapter';
 
   const subtitles = (text.subtitles || []).map((t, i) => {
     return (
@@ -279,13 +288,25 @@ const TextHeading = ({ text }) => {
   return (
     <div className={className}>
       <Stack spacing="15px">
-        <WrapNonEmpty>{suptitles}</WrapNonEmpty>
+        {chapter == null ? <WrapNonEmpty>{suptitles}</WrapNonEmpty> :
+          <div className="chapter-label">{chapter.label}</div>}
         <h2>
-          <TextName text={text} renderMarkup />
+          {chapter == null ? <TextName text={text} renderMarkup /> : chapter.number}
         </h2>
         <WrapNonEmpty>{subtitles}</WrapNonEmpty>
       </Stack>
       <style jsx>{`
+        .chapter {
+          text-align: center;
+        }
+        .chapter-label {
+          font-size: 0.8em;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+        }
+        .text-heading.chapter :global(h2) {
+          font-style: normal;
+        }
         .text-heading :global(h2) {
           line-height: 1.6;
           font-size: 1.4em;
@@ -416,21 +437,21 @@ const TextPage = (props) => {
     });
 
   let sourceText = '';
-  let renderedSource = null;
+  const flags = publicationLabels(text, lang);
+  let renderedSource = flags.length > 0 ? flags : null;
   if (text.source != null) {
     const source = text.source;
     if (source.source != null && source.source.length > 0) {
       sourceText = appendSourcePages(removeBibliographyLinks(source.source), source.pages);
+    }
+    if (sourceText.length > 0 || source.digitalUrl != null) {
       renderedSource = (
         <Source
-          contentHtml={[[sourceText, { html: true }]]}
+          contentHtml={sourceText.length > 0 ? [[sourceText, { html: true }]] : null}
           href={source.digitalUrl}
-          lang={lang}
-        />
-      );
-    } else if (source.digitalUrl != null) {
-      renderedSource = (
-        <Source href={source.digitalUrl} lang={lang} />
+          lang={lang}>
+          {flags}
+        </Source>
       );
     }
   }
@@ -500,9 +521,7 @@ const TextPage = (props) => {
     ),
     lang
   );
-  const publication = publicationLabel(text, lang);
   const hasAboutText =
-    publication.length > 0 ||
     translationSourceNotes.length > 0 ||
     renderedSource != null ||
     notes.length > 0 ||
@@ -524,9 +543,8 @@ const TextPage = (props) => {
           {translationSourceNotes}
         </MetadataGroup>
       ) : null}
-      {renderedSource != null || publication.length > 0 ? (
+      {renderedSource != null ? (
         <MetadataGroup title={_('Kilde', lang)}>
-          {publication.length > 0 ? <div><em>{publication}</em></div> : null}
           {renderedSource}
         </MetadataGroup>
       ) : null}
@@ -676,6 +694,7 @@ const TextPage = (props) => {
 
   return (
     <Page
+      debug={{ ...props, kind: 'text' }}
       headTitle={ogTitle}
       ogTitle={ogTitle}
       ogImage={OpenGraph.poetImage(poet)}
@@ -701,7 +720,7 @@ const TextPage = (props) => {
               <div
                 className="text-content"
                 style={{
-                  marginLeft: shouldIndentTitle ? '1.5em' : 0,
+                  marginLeft: shouldIndentTitle && text.chapter == null ? '1.5em' : 0,
                 }}>
                 <TextHeading text={text} />
               </div>
