@@ -156,8 +156,9 @@ personer kan dele samme søgeform.
   igangværende arbejde ses i GitHub. Bevar henvisningen ved senere opdateringer
   af PR-beskrivelsen. Skriv ikke `Lukker #123`, fordi GitHub ikke auto-lukker
   issues på dansk.
-- Branch-navne må ikke indeholde `/` eller have et teknisk prefix. Brug et kort,
-  beskrivende navn som `robert-burns-ikon`.
+- Brug kun ASCII-tegn i grennavne. Skriv `ae`, `oe` og `aa` for `æ`, `ø` og `å`.
+  Grennavne må ikke indeholde `/` eller have et teknisk præfiks. Brug et kort,
+  beskrivende navn som `korrekturlaeste-digtsamlinger`.
 - Når brugeren beder om at få fikset et GitHub issue, skal arbejdet udføres i et
   nyt worktree og afsluttes med en PR. Agenten har i denne arbejdsgang automatisk
   godkendelse til at committe og pushe de nødvendige ændringer for at oprette PR'en.
