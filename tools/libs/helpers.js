@@ -4,6 +4,7 @@ import fs from 'fs';
 import { DOMParser } from '@xmldom/xmldom';
 import * as bible from './bible-abbr.js';
 import sharp from 'sharp';
+import { poetName } from '../build-static/formatting.js';
 
 const envInt = (name, fallback) => {
   const value = parseInt(process.env[name], 10);
@@ -76,6 +77,9 @@ const writeText = (filename, text) => {
   }
   fs.writeFileSync(filename, text);
 };
+
+export const escapeXml = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const xmlEntityMap = {
   amp: '&',
@@ -243,20 +247,26 @@ const htmlToXml = (html, collected, isPoetry, context) => {
       .replaceAll(escapedGreaterThanPlaceholder, '&gt;')
   );
 
+  decoded = decoded.replace(/<footnote\b[^>]*\sauthor\s*=\s*["']([^"']+)["'][^>]*>/g, (opening, id) => {
+    const person = collected?.poets?.get(id);
+    if (person == null) {
+      throw new Error(`Ukendt ophav til fodnote: ${id} (${context?.textId ?? '?'}).`);
+    }
+    const name = poetName(person);
+    const label = person.name.lastname ?? name;
+    return opening.replace(/(\/?>)$/, ` author_name="${escapeXml(name)}" author_label="${escapeXml(label)}"$1`);
+  });
+
   while (decoded.match(regexp)) {
     decoded = decoded.replace(regexp, (_, type, id) => {
       if (type === 'poem') {
-        const originalAttribute = `${id}`;
-        let highlight = id.match(/,(.*)$/);
-        if (highlight != null) {
-          id = id.replace(',' + highlight[1], '');
-        }
+        const ranges = _.match(/\s(?:target-)?verses="[^"]+"/g) ?? [];
         const meta = collected.texts.get(id);
         if (meta == null) {
           const error = `xref dead poem link: ${id}`;
           throw error;
         } else {
-          return `<a ${type}="${originalAttribute}">»${meta.title}«</a>`;
+          return `<a poem="${id}"${ranges.join('')}>»${meta.title}«</a>`;
         }
       } else if (type === 'keyword') {
         const meta = collected.keywords.get(id);
@@ -304,6 +314,20 @@ const htmlToXml = (html, collected, isPoetry, context) => {
     });
   }
 
+  // Keep the verse label outside the anchor and preserve source typography.
+  const labelVerses = fragment => fragment.replace(
+    /<a\b(?=[^>]*\spoem=")[^>]*\sverses="([^"]+)"[^>]*>[\s\S]*?<\/a>/gu,
+    (anchor, verses) => `${anchor}, vers ${verses.replace('-', '–').replace(/ff$/u, ' ff.')}`,
+  );
+  if (context?.editorial === true) {
+    decoded = labelVerses(decoded);
+  } else if (decoded.includes(' verses=')) {
+    decoded = decoded.replace(
+      /<(note|footnote)\b[^>]*\seditorial="true"[^>]*>[\s\S]*?<\/\1>/gu,
+      labelVerses,
+    );
+  }
+
   // Hvis teksten har sine egne linjenummeringer (f.eks. til Aarestrups strofenumre,
   // folkeviser, biblen eller margin-tekster) skal automatisk linjenummerering skippes.
   const hasOwnDisplayNums =
@@ -347,6 +371,7 @@ const htmlToXml = (html, collected, isPoetry, context) => {
       options.margin = l.match(/<margin>(.*)<\/margin>/)[1];
       l = l.replace(/<margin>(.*)<\/margin>/, '');
     }
+    if (l.includes('<asterism')) options.center = true;
     const centerLine = /^((?:<pb\b[^>]*\/>\s*)*)<center>((?:(?!<\/?center>).)*)<\/center>((?:<br\s*\/>)*)$/.exec(l);
     if (centerLine != null) {
       l = centerLine[1] + centerLine[2] + centerLine[3];

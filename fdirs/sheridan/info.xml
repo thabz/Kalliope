@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sheridan" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>Thomas</firstname>
+    <lastname>Sheridan</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1687</date>
+    </born>
+    <dead>
+      <date>1738-10-10</date>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q7793932</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind XXI, s. 330 har Philipp Henry og Richard Brinsley Sheridan.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, registeret mellem Sheringham og Sherman har ingen Sheridan.</checked-source>
+    <checked-source id="salmonsen4">Sp. 4051–4053 har Richard Brinsley Sheridan.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>

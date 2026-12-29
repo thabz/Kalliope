@@ -8,8 +8,10 @@ import {
   collectSourceAuthorIssues,
   collectAnthologySourceIssues,
   collectStandaloneFootnoteIssues,
+  repeatedTitleIssue,
   collectRedundantTextTitleMetadataIssues,
   collectSingleLineSubtitleIssues,
+  collectShortTitleBlockIssues,
   collectSubtitleLinkIssues,
   collectTextStructureIssues,
   parseWorkXml,
@@ -131,6 +133,37 @@ describe('work corpus support', () => {
     expect(collectTextStructureIssues('work.xml', parseWorkXml(xml))).toEqual([]);
   });
 
+  it('rejects single-line title blocks even with inline markup or footnotes', () => {
+    const xml = `<kalliopework id="work">
+      <workhead><titleblock><part type="main"><line><w>Titel</w></line></part></titleblock></workhead>
+      <workbody><text id="poem"><head>
+        <titleblock><part type="main"><line>Digt<footnote>Note</footnote></line></part></titleblock>
+      </head></text></workbody>
+    </kalliopework>`;
+
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([
+      'work.xml: workhead work has a <titleblock> with fewer than three lines. Use ordinary title fields.',
+      'work.xml: head poem has a <titleblock> with fewer than three lines. Use ordinary title fields.',
+    ]);
+  });
+
+  it.each([
+    '<part type="main"><line>A</line><line>B</line></part>',
+    '<part type="main"><line>A</line></part><part type="sub"><line>B</line></part>',
+    '<part type="main"><line>A</line></part><part type="sub"><p>B</p></part>',
+  ])('rejects two lines across a title block: %s', parts => {
+    const xml = `<kalliopework><workhead><titleblock>${parts}</titleblock></workhead></kalliopework>`;
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toHaveLength(1);
+  });
+
+  it.each([
+    '<part type="main"><line>A</line><line>B</line><line>C</line></part>',
+    '<part type="main"><line>A</line><line>B</line></part><part type="sub"><p>C</p></part>',
+  ])('allows three lines across a title block: %s', parts => {
+    const xml = `<kalliopework><workhead><titleblock>${parts}</titleblock></workhead></kalliopework>`;
+    expect(collectShortTitleBlockIssues('work.xml', parseWorkXml(xml))).toEqual([]);
+  });
+
   it('rejects single line wrappers in work and text subtitles', () => {
     const xml = `<kalliopework id="1732">
       <workhead><subtitle><line>Undertitel</line></subtitle></workhead>
@@ -174,6 +207,33 @@ describe('work corpus support', () => {
     const xml = `<kalliopework><workhead><subtitle><i>Subtitle</i></subtitle>
       <notes><note><xref poem="other"/></note></notes></workhead></kalliopework>`;
     expect(collectSubtitleLinkIssues('work.xml', parseWorkXml(xml))).toEqual([]);
+  });
+
+  describe('repeated opening titles', () => {
+    const check = (head, body) => repeatedTitleIssue(parseWorkXml(
+      `<text id="sample"><head>${head}</head><body>${body}</body></text>`,
+    ).documentElement);
+    const title = '<title>Das Grosse Vaterland</title>';
+
+    it('catches the duplicated heading in Rejsebilleder but allows the opening sentence', () => {
+      const sentence = 'Das grosse Vaterland! Ja, stort er det!';
+      expect(check(title, `<prose>
+DAS GROSSE VATERLAND
+${sentence}</prose>`)).toContain('repeats <title>');
+      expect(check(title, `<prose>${sentence}</prose>`)).toBeNull();
+    });
+
+    it('checks formatted verse headings even when the first verse has its own metadata', () => {
+      expect(check('<title>Høst</title><firstline>Nu kommer regnen</firstline>',
+        '<poetry><pb n="2"/><center>HØST</center>\nNu kommer regnen</poetry>')).toContain('repeats <title>');
+    });
+
+    it('allows first lines used as titles and repetitions later in the text', () => {
+      const firstline = '<firstline>Høst</firstline>';
+      expect(check(firstline, '<poetry>Høst</poetry>')).toBeNull();
+      expect(check('<title>Høst!</title>' + firstline, '<poetry>Høst!</poetry>')).toBeNull();
+      expect(check('<title>Høst</title>', '<poetry>Regn\nHøst</poetry>')).toBeNull();
+    });
   });
 
   it('rejects redundant text title metadata', () => {

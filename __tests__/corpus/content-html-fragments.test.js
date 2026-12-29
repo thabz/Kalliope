@@ -11,7 +11,12 @@ const innerXml = node => {
   return Array.from(node.childNodes).map(item => serializer.serializeToString(item)).join('');
 };
 const placeholderMap = { get: id => ({ title: id }) };
-const collected = { texts: placeholderMap, keywords: placeholderMap, dict: placeholderMap };
+const collected = {
+  texts: placeholderMap,
+  keywords: placeholderMap,
+  dict: placeholderMap,
+  poets: { get: id => ({ name: { lastname: id } }) },
+};
 
 describe('renderable work corpus fragments', () => {
   it('validates every body line and text heading with the client XML wrapper', () => {

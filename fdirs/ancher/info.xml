@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ancher" country="dk" lang="da" type="person">
+  <!-- Fortale til Töger Reenbergs Poetiske Skrifter I (1769). Livsdata efter DBL 1. udg., bd. 1, s. 202 (14. juni 1710, 5. juli 1788); Wikidata Q76834 angiver 3. juli 1788 som dødsdag. -->
+  <name>
+    <firstname>Peder Kofod</firstname>
+    <lastname>Ancher</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1710-06-14</date>
+      <place>Østerlarsker</place>
+    </born>
+    <dead>
+      <date>1788-07-05</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q76834</wikidata>
+    <viaf>69268404</viaf>
+    <gnd>100001092</gnd>
+  </identifiers>
+</person>

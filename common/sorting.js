@@ -13,6 +13,7 @@ const localesByLang = {
   fr: 'fr-FR',
   grc: 'el',
   he: 'he',
+  hu: 'hu',
   is: 'is',
   it: 'it-IT',
   // ICU has no separate Latin or Occitan collation. Use standard Latin-script order.

@@ -1,3 +1,5 @@
+import { periodicalReference } from './periodical.js';
+import { escapeXml } from './source.js';
 import { sourceWorkKey } from './work-cache.js';
 import {
   isFileModified,
@@ -366,8 +368,9 @@ const build_mentions_json = (collected) => {
         sourceWorkKey(meta)
       }`;
     }
-    const workNameFormattet =
-      work.id === 'andre' ? '' : ` - ${workLinkName(work)}`;
+    const issue = periodicalReference(meta, work);
+    const publication = issue == null ? workLinkName(work) : `${escapeXml(issue.title)}, ${issue.details}`;
+    const workNameFormattet = work.id === 'andre' ? '' : ` - ${publication}`;
     return [
       [
         `${poet}: <a poem="${poemId}">»${meta.title}«</a>${workNameFormattet}`,
@@ -391,6 +394,11 @@ const build_mentions_json = (collected) => {
       'tools/build-static/external-identifiers.js',
     );
     const shouldRebuild =
+      isFileModified('tools/build-static/mentions.js', 'tools/build-static/periodical.js') ||
+      collected.person_or_keyword_refs.get(poetId)?.mention.some(id => {
+        const text = collected.texts.get(id);
+        return text != null && collected.changedSourceWorkKeys.has(sourceWorkKey(text));
+      }) === true ||
       biblioFilesAreModifed ||
       externalIdentifiersModified ||
       person_mentions_dirty.has(poet.id) ||

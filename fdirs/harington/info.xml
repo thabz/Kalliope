@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="harington" country="gb" lang="en" type="poet">
+  <!-- https://en.wikisource.org/wiki/Dictionary_of_National_Biography%2C_1885-1900/Harington%2C_John_%281561-1612%29 -->
+  <name>
+    <firstname>John</firstname>
+    <lastname>Harington</lastname>
+  </name>
+  <period>
+    <!-- Dåben er dokumenteret før fødselsåret i Salmonsen. https://doi.org/10.1093/ref:odnb/12326 -->
+    <baptized>
+      <date>1560-08-04</date>
+      <place>All Hallows, London Wall, London</place>
+    </baptized>
+    <dead>
+      <date>1612-11-20</date>
+    </dead>
+  </period>
+  <literary-periods>gb-renaessance</literary-periods>
+  <identifiers>
+    <wikidata>Q686895</wikidata>
+  </identifiers>
+</person>

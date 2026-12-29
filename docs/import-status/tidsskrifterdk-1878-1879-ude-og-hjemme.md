@@ -1,5 +1,7 @@
 # Ude og Hjemme, anden årgang: import og dokumenteret kildehul
 
+> **Tilføjelse 18. december 2026.** Første import er siden suppleret med Herman Bangs tre portrætter i »Vor Realismes Forfattere« (nr. 91, 92 og 95). Nedenstående status og korrekturoplysninger gælder den oprindelige import.
+
 Opgave: #2512. Kildegennemgang afsluttet 5. december 2026.
 
 Digte, noveller og relevante litterære citater fra de bevarede sider er

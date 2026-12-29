@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import _ from '../common/translations.js';
 import CommonData from '../common/commondata.js';
 import * as Links from './links.js';
 import TextContent from './textcontent.js';
@@ -7,6 +8,24 @@ const TOC = ({ toc, lang, indent }) => {
   const renderItems = (items, indent = 0, level = 1) => {
     const rows = items.map((item, i) => {
       const { id, title, type, prefix, level } = item;
+      if (type === 'missing-text') {
+        const pages = item.pages?.trim().replace(/\s*[-–—]\s*/g, '–');
+        const multiplePages = pages != null && /[–,;]/.test(pages);
+        const pageLabel = lang === 'en' && multiplePages === true ? 'pp. {pages}' : 's. {pages}';
+        const explanation = item.reason === 'copyright'
+          ? _('Udeladt af ophavsretlige grunde.', lang)
+          : _('Afventer digitalisering af {reference}.', lang, { reference: _(pageLabel, lang, { pages }) });
+        return (
+          <tr key={i}>
+            <td className="num unlinked" />
+            <td>
+              {title}
+              {item.authorName != null && <span className="author"> — {item.authorName}</span>}
+              <br /><small><em>{explanation}</em></small>
+            </td>
+          </tr>
+        );
+      }
       if (type === 'section') {
         const renderedTitle = <TextContent contentHtml={title} lang={lang} />;
         let shownTitle = null;

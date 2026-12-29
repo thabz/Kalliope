@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="steigentesch" country="de" lang="de" type="poet">
+  <name>
+    <firstname>August Ernst von</firstname>
+    <lastname>Steigentesch</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1774-01-12</date>
+    </born>
+    <dead>
+      <date>1826-12-30</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-24" reason="Titlerne og de undersøgte kataloger dokumenterer ikke en sikker litteraturhistorisk tilknytning."/>
+  <identifiers>
+    <wikidata>Q761203</wikidata>
+    <wikipedia-de>August Ernst von Steigentesch</wikipedia-de>
+    <viaf>62347308</viaf>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-24">
+    <checked-source id="salmonsen2">Intet opslag fundet på Steigentesch i Runebergs registre for bind XXI og XXII.</checked-source>
+    <checked-source id="salmonsen-supplement">Navnet er ikke fundet i registeret til bind XXVI.</checked-source>
+    <checked-source id="dbl1">Søgning på Steigentesch i Runebergs DBL gav ingen personartikel.</checked-source>
+    <note>Ingen verificeret artikel i Den nye Salmonsen. Der er ikke fundet dansk virksomhed, der peger på en selvstændig artikel i de øvrige danske personalhistoriske kilder.</note>
+  </biography-status>
+</person>

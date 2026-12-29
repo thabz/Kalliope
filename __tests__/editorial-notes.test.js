@@ -28,6 +28,38 @@ describe('editorial note provenance', () => {
     expect(notes[1]).not.toHaveProperty('editorial');
   });
 
+  it('distinguishes a named contributor from Kalliope and the text author', () => {
+    const poets = new Map([['borchsenius', { name: { firstname: 'Otto', lastname: 'Borchsenius' } }]]);
+    const [[fragment]] = htmlToXml(
+      'Ord<footnote author="borchsenius">Trykt.</footnote><footnote editorial="true">Kilde.</footnote><footnote>Egen.</footnote>',
+      { poets }, false
+    );
+    const html = inlineNotes(fragment);
+    expect(html).toContain('data-tooltip="Note af Otto Borchsenius"');
+    expect(html).toContain('aria-label="Note af Otto Borchsenius"');
+    expect(html).toMatch(/<span[^>]*tabindex="0"[^>]*>Borchsenius<\/span>/i);
+    expect(html.match(/data-tooltip="Kalliopes redaktionelle note"/g)).toHaveLength(1);
+    expect(html).not.toContain('href="/da/poet/');
+    expect(html).toContain('Egen.');
+  });
+
+  it('rejects unknown footnote authors', () => {
+    expect(() => htmlToXml('<footnote author="ukendt">Note.</footnote>', { poets: new Map() }))
+      .toThrow('Ukendt ophav til fodnote: ukendt');
+  });
+
+  it('requires a choice between named and editorial provenance', () => {
+    const validate = attributes => execFileSync(
+      'xmllint', ['--noout', '--relaxng', 'schemas/kalliopework.rng', '-'],
+      {
+        input: `<kalliopework id="test" author="test"><workhead><title>Test</title><year>1913</year></workhead><workbody><text id="test"><head><title>Test</title></head><body><prose>Ord<footnote ${attributes}>Note</footnote></prose></body></text></workbody></kalliopework>`,
+        stdio: 'pipe',
+      }
+    );
+    expect(() => validate('author="borchsenius"')).not.toThrow();
+    expect(() => validate('author="borchsenius" editorial="true"')).toThrow();
+  });
+
   it('preserves inline provenance through conversion', () => {
     const result = htmlToXml(
       '<footnote type="errata" editorial="true">rettet] trykt</footnote>', {}, false
@@ -85,6 +117,25 @@ describe('editorial note provenance', () => {
     expect(html.match(/>Kalliope</g)).toHaveLength(2);
     expect(html).toContain('* Førstetrykkets læsemåde.');
     expect(html).toContain('href="#note-3"');
+  });
+
+  it('credits each facsimile maker once after the correction sheet', () => {
+    const sources = {
+      first: { facsimileBy: 'Niels Jensen' },
+      second: { facsimileBy: 'Niels Jensen' },
+      third: { facsimileBy: 'A & B' },
+      fourth: { source: 'Trykt kilde.' },
+    };
+    const html = renderToStaticMarkup(
+      <LangContext.Provider value="da">
+        <WorkPage lang="da" poet={{ id: 'test', country: 'dk', name: { firstname: 'Test' } }}
+          work={{ id: '1900', title: 'Test', year: '1900', sources }}
+          notes={[]} pictures={[]} toc={[]}
+          errata={[{ status: 'reviewed', facsimile: 'scan', facsimilePageCount: 10, facsimilePages: [9], pages: '8' }]} />
+      </LangContext.Provider>
+    );
+    expect(html.match(/Faksimile fremstillet af/g)).toHaveLength(2);
+    expect(html).toMatch(/Rettelseslisten.*Faksimile fremstillet af Niels Jensen\..*Faksimile fremstillet af A &amp; B\./s);
   });
 
   it.each(['applied', 'reviewed'])('labels the generated correction-sheet explanation (%s)', status => {

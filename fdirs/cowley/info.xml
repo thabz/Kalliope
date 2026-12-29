@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="cowley" country="gb" lang="en" type="poet">
+  <!-- https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Cowley,_Abraham -->
+  <name>
+    <firstname>Abraham</firstname>
+    <lastname>Cowley</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1618</date>
+    </born>
+    <dead>
+      <date>1667-07-28</date>
+    </dead>
+  </period>
+  <literary-periods>gb-restauration-og-barok</literary-periods>
+  <identifiers>
+    <wikidata>Q329896</wikidata>
+  </identifiers>
+</person>

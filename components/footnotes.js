@@ -7,8 +7,8 @@ class Footnotes {
   number = () => {
     return this._footnotes.length;
   };
-  registrer = (footnote, text, authorMarker, editorial) => {
-    this._footnotes.push({ footnote, text, authorMarker, editorial });
+  registrer = (footnote, text, authorMarker, editorial, author) => {
+    this._footnotes.push({ footnote, text, authorMarker, editorial, author });
     return this._footnotes.length;
   };
   unregister = (footnote) => {
@@ -21,7 +21,7 @@ class Footnotes {
 
 const FootnoteContext = React.createContext();
 
-const Footnote = ({ text, authorMarker = null, editorial }) => {
+const Footnote = ({ text, authorMarker = null, editorial, author }) => {
   const footnotes = useContext(FootnoteContext);
 
   useEffect(() => {
@@ -30,7 +30,7 @@ const Footnote = ({ text, authorMarker = null, editorial }) => {
     };
   });
 
-  const number = footnotes.registrer(this, text, authorMarker, editorial);
+  const number = footnotes.registrer(this, text, authorMarker, editorial, author);
   const anchor = `note-${number}`;
   return (
     <sup
@@ -59,7 +59,9 @@ const FootnoteList = () => {
               {footnote.authorMarker}
             </span>
           )}
-          {footnote.editorial === true ? <EditorialNoteLabel /> : null}
+          {footnote.editorial === true || footnote.author != null
+            ? <EditorialNoteLabel author={footnote.author} />
+            : null}
           {text}
         </div>
       </div>

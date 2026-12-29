@@ -1,3 +1,4 @@
+import { periodicalReference } from './periodical.js';
 import { appendSourcePages, removeBibliographyLinks } from '../../common/source-reference.js';
 import { poetName, workLinkName } from './formatting.js';
 import { escapeXml, formatSourceBibliography, resolveSourceReference } from './source.js';
@@ -19,8 +20,11 @@ export const buildEditionReference = (meta, collected) => {
   const workId = sourceWorkKey(meta);
   const work = collected.works.get(workId);
   const source = meta.editionSource ?? {};
+  const issue = periodicalReference(meta, work);
   let reference;
-  if (source.bibliography != null) {
+  if (issue != null) {
+    reference = `<i>${escapeXml(issue.title)}</i>, ${issue.details}.`;
+  } else if (source.bibliography != null) {
     reference = formatSourceBibliography(source.bibliography, collected.poets, {
       volumeLabel: 'bd.',
     });
@@ -43,7 +47,7 @@ export const buildEditionReference = (meta, collected) => {
     title: meta.title,
     poet,
     poetId: meta.poetId,
-    work: workLinkName(work),
+    work: issue == null ? workLinkName(work) : `${issue.title}, ${issue.details}`,
     citation: `<a poem="${escapeXml(meta.id)}">»${escapeXml(meta.title)}«</a>, i: ${reference}`,
   };
 };

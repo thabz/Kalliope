@@ -33,6 +33,9 @@ med kildeikonet. Dette gælder også originaltekster til oversættelser.
    titel eller forfatter alene er utilstrækkeligt. Bevar
    `note/@unknown-original-by`, hvis forfatteren kendes, men den konkrete
    original ikke kan identificeres.
+   Ved forgæves søgning med ukendt originalforfatter sætter eller opdaterer du `original-not-found-on`
+   på oversættelsens `<text>` med søgedatoen (YYYY-MM-DD).
+   Fjern attributten, når originalforfatteren eller forlægget identificeres.
 3. Foretræk oversætterens dokumenterede trykte udgave eller den nærmeste
    samtidige trykte udgave med samme tekstlige form. Hvis ingen af dem er
    tilgængelige, må en troværdig nyere trykt eller digital udgave bruges, når
@@ -60,6 +63,10 @@ med kildeikonet. Dette gælder også originaltekster til oversættelser.
    »Schiller« og »Goethe« er tilstrækkeligt; brug mere af navnet, når et
    efternavn som »Møller« kan pege på flere personer.
    Digttitlen kommer fra linkets mål; visningen sætter selv »…« omkring den.
+   Ved uddrag bruges fx `<xref type="translation" poem="id" verses="15-16"/>`
+   i en note med `editorial="true"`. Hold id’et rent. Tilføj kun
+   `target-verses` ved afvigende linjenumre, eller brug det alene, hvis
+   versene allerede er nævnt. Se afsnittet om vershenvisninger i `docs/xml-work-format.md`.
    Skriv digternavnet som almindelig tekst, aldrig som person- eller digterlink.
    Kun digtlinks på formen `<xref poem="..."/>` må være klikbare i forlægsnoten.
    Forlægsnoten beskriver relationen. Måltekstens registrerede udgave, kilde og
@@ -70,6 +77,9 @@ med kildeikonet. Dette gælder også originaltekster til oversættelser.
    identificeret«; dokumentér udgavevalget på originalteksten og i PR-beskrivelsen.
    Historiske oplysninger om oversætterens benyttede
    forlæg og tekstlige forskelle kan fortsat beskrives i forlægsnoten.
+   Når du indsætter oversættelseslinket, skal du fjerne `type="translation-source"`
+   fra noten og sikre, at teksten hverken har `unknown-original-by` eller
+   `original-not-found-on`. Bevar notens bibliografiske oplysninger.
    Brug aldrig et bart digtlink som note.
    Originalteksten må ikke have redaktionelle noter, der peger tilbage på
    oversættelserne, hverken med links eller omtale af oversættere og deres

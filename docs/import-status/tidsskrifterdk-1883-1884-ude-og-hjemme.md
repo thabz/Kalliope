@@ -1,5 +1,7 @@
 # Ude og Hjemme, syvende årgang (1883–1884)
 
+> **Tilføjelse 18. december 2026.** Første import er siden suppleret med Sophus Schandorphs »Hos Émile Zola« (nr. 322), Karl Gjellerups »Tilbageblik paa St. Petersborg« (nr. 329, 330 og 332), Thor Langes »Grev Leo Tolstòy« (nr. 342) og Jonas Lies »August Strindberg« (nr. 345). Nr. 330 og 332 er dermed repræsenteret i udvalget. Nedenstående status og korrekturoplysninger gælder den oprindelige import.
+
 Udvalget til #2517 under #2510 omfatter 140 tekstposter i 49 af de 52 numre.
 Der er 82 prosabidrag, herunder 33 afsnit af ti føljetoner. Nr. 330, 332
 og 343 har ingen bidrag i udvalget. Bindet står som ufuldstændigt i XML,

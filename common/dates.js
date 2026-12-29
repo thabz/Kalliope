@@ -329,6 +329,7 @@ const compareNormalizedDate = (a, b) => {
 
 export {
   compareNormalizedDate,
+  diffYearsNoYearZero,
   extractYear,
   formatYearInterval,
   formatYearEra,
@@ -344,6 +345,7 @@ export {
 
 export default {
   compareNormalizedDate,
+  diffYearsNoYearZero,
   extractYear,
   formatYearInterval,
   formatYearEra,

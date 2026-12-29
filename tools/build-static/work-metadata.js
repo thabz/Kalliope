@@ -6,7 +6,7 @@ import {
   identifierAllowlist,
   safeGetAttr,
 } from './xml.js';
-import { collectSourceDigitalUrl, resolveSourceReference } from './source.js';
+import { facsimileOwner, collectSourceDigitalUrl, resolveSourceReference } from './source.js';
 
 // Resolve source metadata before parent links and output rendering. This also
 // keeps cached sibling works complete when only one work in a directory changes.
@@ -27,6 +27,10 @@ export const buildWorkSourceMetadata = (work, poets, filename) => {
       throw new Error(
         `${filename} has source with no title.`
       );
+    }
+    const facsimileBy = safeGetAttr(sourceNode, 'facsimile-by')?.trim();
+    if (facsimileBy) {
+      source.facsimileBy = facsimileBy;
     }
     source.digitalUrl = collectSourceDigitalUrl(sourceNode);
     const sourceId = safeGetAttr(sourceNode, 'id') ?? 'default';
@@ -62,6 +66,7 @@ export const buildWorkSourceMetadata = (work, poets, filename) => {
       source = {
         ...source,
         facsimile,
+        ...facsimileOwner(sourceNode),
         facsimilePageCount: parseInt(facsimilePageCount, 10),
         facsimilePagesOffset,
       };

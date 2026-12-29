@@ -1,5 +1,7 @@
 # Ude og Hjemme, fjerde årgang (1880–1881)
 
+> **Tilføjelse 18. december 2026.** Første import er siden suppleret med Georg Brandes’ »Charles Nodier« (nr. 162), »Slægten fra 1830« (nr. 166–167) og »Max Klinger« (nr. 200) samt Otto Borchsenius’ »J. P. Jacobsen og „Niels Lyhne“« (nr. 171). Nedenstående status og korrekturoplysninger gælder den oprindelige import.
+
 Udvalget til #2514 under #2510 omfatter 156 tekstposter i 52 af de 52 numre.
 Bindet står som ufuldstændigt i XML, da artikler, anmeldelser og andet
 ikke-skønlitterært stof som hovedregel er udeladt.
