@@ -187,6 +187,22 @@ describe('helpers', () => {
       expect(lineTexts('A &amp; B')).toEqual(['A &amp; B']);
     });
 
+    it.each([
+      ['', ''], [' verses="3"', ', vers 3'], [' verses="3-5"', ', vers 3–5'],
+      [' verses="15" target-verses="3"', ', vers 15'], [' target-verses="46ff"', ''],
+    ])('renders verse labels outside links for %s', (attributes, label) => {
+      const texts = new Map([['id', { title: 'Digt' }]]);
+      const ref = `<xref poem="id"${attributes}/>`;
+      const anchor = `<a poem="id"${attributes}>»Digt«</a>`;
+      for (const link of [ref, anchor]) {
+        const lines = htmlToXml(`Se ${link}.`, { ...collected, texts }, false, { editorial: true });
+        expect(lines[0][0]).toBe(`Se ${anchor}${label}.`);
+        expect(htmlToXml(`<footnote editorial="true">${link}</footnote>`, { ...collected, texts })[0][0])
+          .toBe(`<footnote editorial="true">${anchor}${label}</footnote>`);
+        expect(htmlToXml(link, { ...collected, texts })[0][0]).toBe(anchor);
+      }
+    });
+
     it('renders Bible xrefs as links', () => {
       expect(
         lineTexts('Se <xref bible="bibelmatt13,45-46"/>.')

@@ -59,7 +59,7 @@ originalfacsimilet er uændret.
 
 »Chor.« står i marginen ved første korvers på s. 191–192. Rendereren kan
 ikke formatere spatiering inde i marginfeltet; position og strofer er bevaret.
-Asterismerne på s. 149 gengives som `⁂ ⁂ ⁂`. Registerets s. 146 for
+Asterismerne på s. 149 gengives som `<asterism/> <asterism/> <asterism/>`. Registerets s. 146 for
 »Til Agnes« er ikke brugt som begyndelsesside; teksten begynder på s. 145.
 
 Uidentificerede signaturer A., x—y, Heber, T. M., H. W. Lundbye og B. er

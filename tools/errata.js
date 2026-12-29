@@ -20,6 +20,21 @@ const facsimileInterval = value => {
   return from > 0 && to >= from ? [from, to] : null;
 };
 
+export const facsimileReference = (node, sources) => {
+  const id = node.getAttribute('in') ?? 'default';
+  const source = sources.find(item => (item.getAttribute('id') ?? 'default') === id);
+  const interval = facsimileInterval(node.getAttribute('facsimile-pages'));
+  const count = Number(source?.getAttribute('facsimile-pages-num'));
+  let issue = null;
+  if (interval == null) issue = 'har ugyldigt facsimile-pages-interval';
+  else if ((source?.getAttribute('facsimile') ?? '').trim() === '') {
+    issue = 'mangler en tilknyttet facsimilekilde';
+  } else if (!Number.isInteger(count) || interval[1] > count) {
+    issue = 'ligger uden for facsimilekildens sider';
+  }
+  return { source, interval, count, issue };
+};
+
 const validateErrata = (work, filename, { requireDeclaration = false } = {}) => {
   const issues = [];
   const head = child(work, 'workhead');
@@ -41,19 +56,9 @@ const validateErrata = (work, filename, { requireDeclaration = false } = {}) => 
   recorded.forEach((node, index) => {
     const label = `${filename}: errata ${index + 1}`;
     const pages = node.getAttribute('pages');
-    const interval = facsimileInterval(node.getAttribute('facsimile-pages'));
-    const sourceId = node.getAttribute('in') ?? 'default';
-    const source = sources.find(item => (item.getAttribute('id') ?? 'default') === sourceId);
+    const { issue } = facsimileReference(node, sources);
     if (!printedPagesValid(pages)) issues.push(`${label} har ugyldigt pages-interval`);
-    if (interval == null) issues.push(`${label} har ugyldigt facsimile-pages-interval`);
-    if (source == null || (source.getAttribute('facsimile') ?? '').trim() === '') {
-      issues.push(`${label} mangler en tilknyttet facsimilekilde`);
-    } else if (interval != null) {
-      const count = Number(source.getAttribute('facsimile-pages-num'));
-      if (!Number.isInteger(count) || interval[1] > count) {
-        issues.push(`${label} ligger uden for facsimilekildens sider`);
-      }
-    }
+    if (issue != null) issues.push(`${label} ${issue}`);
   });
   none.forEach(node => {
     if (node.hasAttribute('pages') || node.hasAttribute('facsimile-pages') || node.hasAttribute('in')) {

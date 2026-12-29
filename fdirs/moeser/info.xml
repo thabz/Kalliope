@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="moeser" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Albert</firstname>
+    <lastname>Moeser</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q19125766 -->
+  <period>
+    <born>
+      <date>1835-05-07</date>
+      <place>Göttingen</place>
+    </born>
+    <dead>
+      <date>1900-02-27</date>
+      <place>Dresden</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q19125766</wikidata>
+    <wikipedia-da>Albert Moeser</wikipedia-da>
+    <wikipedia-de>Albert Möser</wikipedia-de>
+    <viaf>301567981</viaf>
+    <gnd>1035095688</gnd>
+    <danskforfatterleksikon-dk>u18378</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

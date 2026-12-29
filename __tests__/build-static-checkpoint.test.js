@@ -49,6 +49,7 @@ it('checkpoints the completed text build before thumbnails can be interrupted', 
 
 it('does not publish discovery or input hashes when text output is incomplete', async () => {
   const events = await runBuild('works_second_pass');
+  expect(events).toContain('build_works_toc');
   expect(events).not.toContain('collected.series');
   expect(events).not.toContain('poet-files');
   expect(events).not.toContain('file-hashes');

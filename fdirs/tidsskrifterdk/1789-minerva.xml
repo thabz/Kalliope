@@ -37,7 +37,7 @@
     <year>1789</year>
   </source>
   <!-- University of Michigan, Google Books J1s3AAAAMAAJ, farveskanning. -->
-  <source id="bd16" href="https://books.google.dk/books?id=J1s3AAAAMAAJ" facsimile="1789-minerva-16.pdf" facsimile-pages-num="440" facsimile-pages-offset="12">
+  <source facsimile-by="Google" id="bd16" href="https://books.google.dk/books?id=J1s3AAAAMAAJ" facsimile="1789-minerva-16.pdf" facsimile-pages-num="440" facsimile-pages-offset="12">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -57,7 +57,7 @@
     <year>1789</year>
   </source>
   <!-- University of Michigan, Google Books AVw3AAAAMAAJ, farveskanning. -->
-  <source id="bd18" href="https://books.google.dk/books?id=AVw3AAAAMAAJ" facsimile="1789-minerva-18.pdf" facsimile-pages-num="440" facsimile-pages-offset="8">
+  <source facsimile-by="Google" id="bd18" href="https://books.google.dk/books?id=AVw3AAAAMAAJ" facsimile="1789-minerva-18.pdf" facsimile-pages-num="440" facsimile-pages-offset="8">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -1235,7 +1235,7 @@ Grethe fik for haard en Straf!
 Hendes Jomfruekrands faldt af!!!
     Grethe med Graad gik fra Dandsen.
 
-<pb n="269" facs="280.jpg"/><nonum><center>* * *</center></nonum>
+<pb n="269" facs="280.jpg"/><asterism variant="flat"/>
 
 Naar du dandser kiære Glut!
 Tænk da bare et Minut
@@ -1717,7 +1717,7 @@ Naar Hiertet er af Elskov rørt.
 Dyden flyer — vi staae tilbage
 I snevert Liv og Underskiørt.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 Lærer heraf, I unge Piger!
 Hvor let Uskyldighed forført;
@@ -2010,7 +2010,7 @@ Nu sagte Vinde vifte Vellugt hid,
 Og sprede Virak, hviskende hvorfra
 De stial der’ Balsomrov.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 <pb n="248" facs="255.jpg"/>                     Nu under sig han seer
 Et Syn af nye Under bredet ud —
@@ -4810,7 +4810,7 @@ Og Kongen savne dig! —
   Fast og stor og lys din Hæder,
   Og udødelig dit Navn! —
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 </poetry>
 <prose>
