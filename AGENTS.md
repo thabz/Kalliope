@@ -13,6 +13,22 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   gennemføres uafhængigt af blokeringen. Angiv derefter præcist, hvad der
   mangler, hvad der blokerer, og hvad der kræves for at fortsætte.
 
+## Større importer og serier
+
+- Arbejd som udgangspunkt med ét bind ad gangen. Fordel afgrænsede
+  delopgaver i det aktive bind på agenter med friske kontekster, når
+  agentværktøjer er tilgængelige. Følg `$pdf-to-kalliope` ved PDF-import.
+- Hovedagenten holder styr på hele bestillingen, afsluttede bind, åbne fund
+  og næste skridt. Lad delagenterne gennemgå billeder og lange udskrifter
+  og melde kort tilbage med sidetal, belæg og stier til resultaterne.
+- Kør kun ét tungt lokalt job ad gangen på tværs af agenter, fx rendering,
+  OCR eller `make test`. Begræns også jobbets egne arbejdstråde. Let
+  kildekontrol og korrektur kan fortsætte imens.
+- Ved pause skal hovedagenten standse opgavens egne køer og processer,
+  sikre arbejdsfilerne og gemme en kort genoptagelsesnote uden for Git.
+  Angiv worktree, issue, PR, seneste kontrollerede trin og næste handling.
+  Fortsæt fra det verificerede resultat, når arbejdet genoptages.
+
 ## Dokumentation
 
 - Læs `docs/style-guide.md` før alle ændringer i repositoryet og før oprettelse
