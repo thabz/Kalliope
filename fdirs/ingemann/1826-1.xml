@@ -41,7 +41,8 @@
 <text id="ingemann202612300001" skip-index="true">
 <head>
   <firstline>Fra et lille afrundet Cellevindue i den sydlige Fløi</firstline>
-  <source pages="[3]-202" facsimile-pages="10-209"/>
+  <!-- Første tekstside er upagineret og efterfølges af trykt s. 4. -->
+  <source pages="3-202" facsimile-pages="10-209"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1030,5 +1031,6 @@ Som høit over Skye har Venner.”
 </prose>
 </body>
 </text>
+
 </workbody>
 </kalliopework>
