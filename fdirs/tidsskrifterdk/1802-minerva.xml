@@ -7,6 +7,7 @@
   <!-- Bind 70: intet rettelsesark fundet ved den fulde sidegennemgang. -->
   <errata in="bd67" status="applied" pages="323" facsimile-pages="383"/>
   <errata in="bd68" status="reviewed" pages="[upagineret]" facsimile-pages="369"/>
+  <errata in="bd69" status="applied" pages="[upagineret]" facsimile-pages="246"/>
   <proofreadings>
     <!-- Bind 67. -->
     <proofreading model="gpt-6.1-sol" datetime="2026-11-13T11:42:40Z"/>
@@ -14,18 +15,21 @@
     <proofreading model="gpt-6.1-sol" datetime="2026-11-13T11:35:16Z"/>
     <!-- Bidrag til J. E. Colbiørnsens Minde, s. 209–219: uafhængig anden korrektur. -->
     <proofreading model="gpt-6.1-sol" datetime="2026-11-13T19:10:33Z"/>
+    <!-- Bind 69. Uafhængig anden korrektur af alle otte bidrag og afsluttende genkontrol. -->
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-30T07:48:21Z"/>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-30T07:50:44Z"/>
     <!-- Bind 70. -->
     <proofreading model="gpt-6.1-sol" datetime="2026-11-27T11:37:53.783349Z"/>
   </proofreadings>
-  <notes>
-    <note editorial="true">Bind 69 er endnu ikke medtaget i tekstudvalget. Michigan-skanningen mangler trykt s. 234–235. De to sider er fundet i Nasjonalbibliotekets skanning og afventer indarbejdelse. <a href="https://www.nb.no/items/b117851b8394f86934b7de59e41ceb9c">↬</a></note>
-  </notes>
   <pictures>
     <picture src="1802-minerva-67-p1.jpg" type="titlepage" primary="true">
       <transcription>Maanedskriftet / Minerva. // Januar, Februar og Marts, / 1802. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz / Kongelig og Universitets-Bogtrykker.</transcription>
     </picture>
     <picture src="1802-minerva-68-p1.jpg" type="titlepage">
       <transcription>Maanedskriftet / Minerva. // April, Mai og Juni, / 1802. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz / Kongelig og Universitets-Bogtrykker.</transcription>
+    </picture>
+    <picture src="1802-minerva-69-p1.jpg" type="titlepage">
+      <transcription>Maanedskriftet / Minerva. // Julii, August og September, / 1802. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz / Kongelig og Universitets-Bogtrykker.</transcription>
     </picture>
     <picture src="1802-minerva-70-p1.jpg" type="titlepage">
       <transcription>Maanedskriftet / Minerva. // Oktober, November og December, / 1802. // Udgivet / ved / Knud Lyne Rahbek, / Professor. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
@@ -49,9 +53,19 @@
     <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1802</year>
   </source>
-  <source id="bd69" href="https://uforbederlig.dk/tidsskrifter/Minerva-18aarg.htm">
+  <!-- Titelblad og kvartalsregister fra Michigan, Google Books VWI3AAAAMAAJ, PP5–PP8.
+  Derefter Nasjonalbibliotekets farveskanninger af de tre hæfter med omslag:
+  https://www.nb.no/items/8420a467bbb40b05fdf4bdc73c085ea6 (juli, billede 005–120)
+  https://www.nb.no/items/f5bb2876ac3f8f4463b8f07a99ce5495 (august, billede 121–244)
+  https://www.nb.no/items/b117851b8394f86934b7de59e41ceb9c (september, billede 245–366).
+  S. [233]–236 er bevaret i sammenhæng i septemberhæftet. -->
+  <source id="bd69" href="https://books.google.dk/books?id=VWI3AAAAMAAJ" facsimile="1802-minerva-69" facsimile-pages-num="366">
     <title>Maanedskriftet Minerva</title>
-    <volume>69</volume>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>69 (18. årgangs 1. bind)</volume>
+    <place>Kiøbenhavn</place>
+    <publisher>Directeur Johan Frederik Schultz</publisher>
+    <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1802</year>
   </source>
   <!-- Michigan/Google Books. Billedrækkefølgen bevares. -->
@@ -1763,6 +1777,626 @@ som Giften i en haanend’ Latter smiler hen.
 </section>
 
 <!-- MINERVA-NEW-IMPORT -->
+
+<!-- Bind 69, tekstudvalg -->
+
+<section level="1">
+<head>
+  <title>Julii 1802</title>
+</head>
+<content>
+
+<text id="moeller2026123069" author="moeller">
+<head>
+  <title>Hypermnestra til Lynceus</title>
+  <firstline>Hypermnestra Dig hilser, nu eneste Broder af mange</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Ovids <xref type="translation" poem="ovid2026123069"/>.</note>
+  </notes>
+  <source in="bd69" pages="61-70" facsimile-pages="67-76"/>
+</head>
+<body>
+<poetry>
+Hypermnestra Dig hilser, nu eneste Broder af mange;
+  Mængden den øvrige faldt, myrdet ved Qvindernes List.
+Sluttet i Fængsel jeg holdes, belagt med tyngende Lænker.
+  Hele min Brøde er den, at jeg elsked’ min Mand.
+<margin side="right">5.</margin>Skyldig, fordi min Haand ei mægtede Dolken at støde
+  I Din Strube; men roest, havde jeg Mordet udført.
+Hellere skyldig, end saa en Faders Gunst sig tilvende.
+  Ikke jeg angrer, at reen for Blod jeg haver min Haand.
+Lad end min Fader med Ilden, den ikke jeg krænked’, mig brænde:
+  <margin side="right">10.</margin>Slynge imod mig vor Pagts Vidner, de hellige Blus.
+Lad ham mig myrde med Sværdet, det skiendigt han gav mig i Hænde,
+  At ved det Mordstød, min Mand ei faldt, maa falde Din Brud.
+Aldrig han dog skal tvinge min døende Læbe til Anger:
+  Ei det fortryder mig end, at jeg Dig elsked’ saa ømt.
+<margin side="right">15.</margin>Angre Danaus selv og grusomme Søstre den Misdaad;
+<pb n="62" facs="067.jpg"/>  Niddingsværk saadant Udfald pleier at følge paa Stand.
+Hiertet skielver ved Tanken om hiin blodsudlede Nat, og
+  Pludselig Gysen beta’er Haandens inderste Marv.<footnote>Jeg læser med Nic. Heinsius (v. Comment. in P. O. Nasonis opera omnia, cura Fischeri.)<br/>Et subitus dextrae praepedit <w>ossa</w> tremor.<br/>hvilken Læsemaade han forsvarer imod dem, som foretrække en anden: <w>orsa</w>; ogsaa passer hiin bedre med Stedets Sammenhæng og Tankernes Parallelisme — om dette Udtryk er mig tilladt — med det foregaaende Vers. Thi Ovid pleier i Pentametret enten at udmale eller forhøie den i Hexametret begyndte Tanke, naar ingen Antithes frembyder sig for det spillende Vid. Det undrer mig derfor, at Zweibrücker Udgaven ikke destomindre har optaget denne Læsemaade.</footnote>
+Den, Du troede i Stand sin Brudgoms Bane at vorde,
+  <margin side="right">20.</margin>Frygter at skrive endog om ubegangene Mord.
+Dog jeg vil det forsøge:                  Nys Jorderig qvældede Gryet,
+  Nattens den sidste Stund og Dagens første det var.<footnote>Her maa jeg atter forlade den almindelige Læsemaade:<br/>Ultima pars <w>lucis</w>, primaque <w>noctis</w> erat.<br/>og følge den efter adskillige Haandskrifter forbedrede og af nysnævnte Heinsius bifaldede Læsemaade: U. pars <w>noctis</w>, p. <w>lucis</w> erat. ”Thi, siger han, efterat Giestebuddet var trukket langt ud paa Natten, skulle de nu <w>ved Morgengryet</w> ledes til Brudekamrene.” Ogsaa har han hævet den filologiske Tvivl: om crepusculum kunde siges om Morgenens Tusmørke. Skulde imidlertid nogen endnu tvivle, da vilde jeg henvise til Digterens egne Ord V. 79 Mane erat &amp;c. Thi var det, som her fortælles, skeet i Aftenskumringen, saa maatte Ovid dog have omtalt den mellemværende Nat.</footnote>
+<pb n="63" facs="068.jpg"/>Til den store Pelasgus’s Borg føres vi Inachider;
+  Svigerfaderen huldt modta’er bevæbnede Møer.
+<margin side="right">25.</margin>Rundt om gyldne Lamper, festligen smykkede, lyse.<footnote>Originalens vanskelige Ord: praecinctae lampades auro, troer jeg, staae per Ellipsin &amp; Hyballagen poeticam — for at tale engang i Skolesproget — istedet for: lampades aureae solennibus praecinctae sertis.</footnote>
+  Paa ugunstige Baal opdynges Røgelse frækt.
+Folket Hymen anraaber i Sange, de Raabende flyer han.
+  Selve Jupiters Viv vred viger bort fra sin Bye.
+Nu de ravende fast af Viin, af Fryderaab fulgte,
+  <margin side="right">30.</margin>(Fugtige Tindinger trindt friskeste Blomster omgav’.)
+Ledes saa glade til Brudekamrene — ak! deres Grave,
+  Og de Leier besteg’, som Mordet værdige var’.<footnote>Originalens: Strata — — funere digna kan jeg ikke forklare anderledes, end ved funeribus nefandis capiendis digna. Men hvorved de uskyldige Leier kunne fortiene denne Dadel, indseer jeg rigtig nok ikke.</footnote>
+Der de nu laae, betynged’ af Maaltidet, Vinen og Søvnen:
+<pb n="64" facs="069.jpg"/>  Over Argivernes Bye hviled’ den dybeste Roe.
+<margin side="right">35.</margin>Døendes Sukke jeg rundt omkring mig syntes at høre;
+  Ei jeg bedrog mig, thi ak! hvad jeg befrygted’, det var.
+Blodet bliver til Iis, al Livsaand og Sands mig forlader:
+  Følesløs udstrakt jeg paa myredte Brudeseng laae.
+Som naar de sprøde Ax af milde Zefyrer bevæges,
+  <margin side="right">40.</margin>Som naar den kiølige Vind rusker i Popelens Top.
+Saaledes skiælvede jeg, eller end meer, Du selv laae der,
+  Dybt neddysset i Søvn af al den Viin jeg Dig gav.
+Først hiin Angest forjog min grusomme Faders Befaling;
+  Op jeg mig reiser og ta’er Sværdet i skiælvende Haand.
+<margin side="right">45.</margin>Ei vil jeg lyve. Tre Gange hævedes Dolken den hvasse;
+  Tre Gange segnede den ned fra min syndige Haand.
+[Ja, jeg berørte Din Hals; — tillad mig, at sige Dig Sandhed —
+  Din Hals berørte jeg med faderbetroede Sværd ]<footnote>Dette Distikon har jeg indfattet i Klammer, da det upaatvivleligen er indskudt af en i Utide tienstfærdig Haand.</footnote>
+Frygt og Kierlighed dog forhindrede blodige Forsæt;
+  <margin side="right">50.</margin>Skyldfri tilbage min Haand flyede fra paalagte Daad
+<pb n="65" facs="070.jpg"/>Brat jeg mit Haar sønderrev, sønderrev min purpurne Klædning,<footnote>Jeg skanderer dette Vers i Originalen saaledes:<br/>— ⏑ ⏑ — — — ⏑ ⏑ — — — ⏑ ⏑ — —<br/>Purpure-os la-niata si-nus, la-niata ca-pillos;<br/>og da det ikke kan skanderes anderledes, naar det ei skal overskride sine bestemte Fødders Antal, saa kan det tiene til Beviis paa, at de latinske Digtere undertiden i Skansionen have ladet to Stavelser, hvoraf den første endte med en Vokal og den anden bestod blot af en Vokal, smelte sammen til een. Thi ellers maatte der i dette Vers blive en heel Fod tilovers, hvilket dog nok ingen vil antage hos Ovid, denne store Mester i fuldkommen Versebygning.</footnote>
+  Og med dæmpede Røst fremsagde saadanne Ord:
+Grusom Din Fader er, Hypermnestra. Udfør din Faders
+  Bud. — Han følge da nu Brødre af kiødelig Slægt.
+<margin side="right">55.</margin>Qvinde jeg er — ja Pige — blid af Natur og af Alder;
+  Ikke i qvindelig Haand passer sig Vaaben til Drab.
+Nu da! — vel an! Efterlign Dine kiekke Søstre, imedens
+  Trygt end han sover. Maaskee hver sin alt have de dræbt. —
+Hvis denne Haand nogensinde mægted’ et Mord at udføre,
+  <margin side="right">60.</margin>Da det skulde vist skee ved Eierens blodige Drab.
+Hvormed fortiente de Død? Farbroderens Riger de finge,
+<pb n="66" facs="071.jpg"/>  Som dog engang maatte gaae i fremmede Døttemænds<footnote>Man tilgive mig dette ny Ord, som jeg gierne tilstaaer, at Versemaalet først har aftvunget mig. Dog, siden Sprogbrugen taaler Sønnedøttre, skiøndt vi eie det ligegieldende: Svigerdøttre; hvorfor skulde man da tage mig det ilde op, at have optaget et nyt Ord.</footnote> Arv.
+Sæt, de fortiente at døe, hvad giorde da vi, deres Elskte?
+  Hvilken min Brøde giør, at ei jeg tør <!-- Rettelsesark: elske min Mand] elske Mand -->elske min Mand?
+<margin side="right">65.</margin>Hvad skal jeg med et Sværd? Hvad Pigen med krigerske Vaaben?
+  Bedre paa Væv og paa Teen passer sig qvindelig Haand.
+<!-- Rettelsesark: Saa jeg sukker] Saa sukker jeg -->Saa jeg sukker, og see, mine Klager Taarene følge,
+  Rullende over min Kind falde de hede paa Dig.
+Da Du nu mod min Barm udstrækker de døsige Arme;
+  <margin side="right">70.</margin>Nærved havde mit Sværd saaret Din elskede Haand.
+Nu jeg frygtede for min Fader, hans Svende og Dagen:
+  Denne min Tale forjog ganske Søvnen fra Dig:
+Skynd Dig staae op, Belides! Du eneste Broder af mange;
+  Iler Du ei, denne Nat vorder Dig evige Nat.
+<margin side="right">75.</margin>Skrækket springer Du op, og al Søvnens Dorskhed forsvinder;
+<pb n="67" facs="072.jpg"/>  I min frygtsomme Haand seer Du det krigerske Sværd.
+Og Du spørger: Hvordan? Flye, skreg jeg, mens Nat dig indhyller:
+  Medens Mørket tillod, flyer Du, tilbage jeg bli’er. —
+
+Morgen det var: da Danaus Mændenes Liig giennemtæller,
+  <margin side="right">80.</margin>Mangler i Misdaadens Sum een; thi borte var Du.
+Ilde han raser ved Savn af een i det Frændemord, og han
+  Klager, at endnu ei Blod nok udgydet der er.
+Fra min Faders Knæer jeg slæbes, og draget ved Haaret
+  Kastes i Fængsel. — Den Løn tiente jeg mig ved min Dyd.
+<margin side="right">85.</margin>Junos Had nu, jeg seer, uforsonlig fra den Tid vedvarer,
+  Da hiin Jomfru en Ko, og Koen Gudinde blev giort.
+Straf nok mig synes det ei, at den kielne Pige har brølet,
+  Og ei kunnet, nys smuk, vinde Jupiters Gunst.
+Ved sin flydende Faders Bred stod den nyskabte Qvie:
+  <margin side="right">90.</margin>Horn — ei hendes — hun saae her i Fædrene-Vand.
+Da hun til Klagen oplod sin Mund, hun hørtes at brøle;
+  Over sin Skabning og Røst lige forfærdet hun blev.
+Hvorfor raser du og forundrer dig over din Skygge?<footnote>Andre læse urigtigt: Quid <w>fugis</w> infelix? quid te miraris in <w>unda</w>? da de fleste Haandskrifter rigtigt have: Quid <w>furis</w>? hvorved sigtes til Io’s af Digterne besiungne Raserie; og om hendes Flugt handles siden. For det andet bør <w>umbra</w> foretrækkes <w>unda</w>; thi om Vandet er der alt talt ovenfor V. 89-90.</footnote>
+<pb n="68" facs="073.jpg"/>  O Ulyksalige! hvi tæller du nyskøbte Been?
+<margin side="right">95.</margin>Frille af Gudernes Konge, frygtelig selv for hans Søster,
+  Stiller du nu din Sult med Løv og Markenes Græs:
+Drikker af Kilden og seer i denne forfærdet din Skabning,
+  Frygtende, at dine egne Vaaben skal ramme dig selv.
+Du, som nylig var rig, saa Jupiter værdig du kunde
+  <margin side="right">100.</margin>Synes, ligger nu her nøgen paa nøgne Jord.
+Over Havet du flygter, og Land og beslægtede Floder:
+  Søen og Elve og Land, Alt aabner Veien for dig.
+Io! hvi flyer du og paa vide Have omflakker?
+  Ikke du kan dog dig selv nogensinde undflye.
+<margin side="right">105.</margin>Inachide! hvorhen? det samme du flyer og følger:
+  Baade du Veiviser er og din Følgesvend selv.
+Nilen, der sig giennem syv Mundinger kaster i Havet,
+  Rasende Frille afklædte Oxens fæle Gestalt.
+Hvad vil jeg tale om Resten, som graahærdet Alderdoms Krønik’
+  <margin side="right">110.</margin>Lærer. — Ak! mine Aar give mig Klagestof nok.
+Fader og Farbroder føre Krig; fra Rige og Arne
+  Drives vi bort, slængt hen paa Verdens yderste Kyst.
+Ene hiin Grumme nu med Kronen og Scepteret prunker;
+<pb n="69" facs="074.jpg"/>  Hielpløse flakke vi med hielpløse Olding omkring.
+<margin side="right">115.</margin>Du af Brødrenes Flok den ringeste Deel er tilbage;
+  Baade de Slagne, og dem, som slog’, jeg mindes med Graad.
+Thi et lige stort Antal af Brødre og Søstre jeg misted’:
+  Taarer jeg offrer paa begge Høbenes Grav.
+See — jeg, fordi du lever, skaanes for Straffen at lide:
+  <margin side="right">120.</margin>Vee den Skyldige, naar jeg straffes for hæderfuld Daad.
+Jeg, den hundrede fordum af nærbeslægtede Mængde,
+  Skal ulykkelig døe, fordi <!-- Rettelsesark: een Broder] min Broder -->een Broder blev frelst.
+Men — Du, Lynceus! hvis Omsorg for ømmeste Søster Du nærer,
+  Og vil ansees værd de Offre, jeg Dig haver bragt,
+<margin side="right">125.</margin>Enten skaf Hielp, eller giv mig Døden — den Lidendes Tilflugt,<footnote>Disse to Ord er det eneste Tillæg, jeg er mig bevidst i hele Oversættelsen; og de vare nødvendige til at fylde Hexametret ud, da det var mig umuligt at give Originalens: defunctaque vita med nogen Værdighed paa Dansk. Desuden er dette Tillæg ikke engang en ny Tanke, men ligger umiddelbart i det Foregaaende.</footnote>
+  Og afsielede Krop kast paa hemmeligt Baal.
+Vædet af Troeskabs Taarer, min Aske Du dernæst begrave,
+  Og mit Gravminde kort pryde med følgende Ord:
+<pb n="70" facs="075.jpg"/>”Hypermnestra landflygtig, til skammelig Løn for sin Troskab,
+  <margin side="right">130.</margin>Selv maatte smage den Død, hvorfra hun Broderen rev.”
+Gierne jeg skrev noget meer, men af Lænkens Tyngde udmattet
+  Er nu min Haand, ja selv Frygt svækker tillige min Kraft.
+</poetry>
+</body>
+</text>
+
+<text id="lundca2026123067" author="lundca">
+<head>
+  <title>Amaryllis</title>
+  <subtitle>Den 3die Idylle</subtitle>
+  <firstline>Til Amaryllis jeg vanker paa Elskovsbesøg — mine Geeder</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Theokrits <xref type="translation" poem="theokrit2026112503"/>.</note>
+  </notes>
+  <source in="bd69" pages="86-91" facsimile-pages="92-97"/>
+</head>
+<body>
+<prose>
+<center>En Hyrde-Serenade af en uheldig Elsker udenfor hans Elsktes Grotte.</center>
+</prose>
+<poetry>
+Til Amaryllis jeg vanker paa Elskovsbesøg — mine Geeder
+Græsse her paa Bierget, og Tityros driver dem for mig.
+Tityrus! du min gode, min kiereste! leed mine Geeder,
+Bring dem, min Tityrus! hen til Kilden; men tag dig dog vare
+For den vælige Buk, den Libyske hvide, den stanger.
+    Ak Amaryllis du søde! hvi kiger du aldrig nu mere
+Ud fra Grotten og kalder din Elsker? o! mon du mig hader?
+Synes dig, naar jeg er nær, mit Ansigt at være saa hæsligt?
+Pige! er Skiegget for langt? du mager det, at jeg mig hænger.
+    <margin side="right">10,</margin>See ti Æbler jeg her dig bringer; jeg tog dem hist henne,
+Der hvor du bød mig at tage, og andre jeg bringer i Morgen.
+<pb n="87" facs="092.jpg"/>    See dog hen til den Kummer, som nager mit Hierte! o var jeg
+Kun en surrende Bie, og trængte mig ind i din Grotte,
+Slap saa igiennem hiint Vedbend’ og Bregnerne, som dig omringe!
+    O! nu kiender jeg Eros! den grusomme Gud, ved Løvinders
+Bryste han died’, hans Moder i vilde Skove ham opdrog,
+Han, hvis fortærende Lue mig brænder lige til Marven.
+    Du med det yndige Blik, steenhaarde, sortøiede Pige!
+Bøi dig venlig til mig, din Hyrde, at jeg dig maa kysse;
+<margin side="right">20.</margin>Selv i det golde Kys der findes jo tryllende Vellyst.
+    Strax du bringer mig til at rive Krandsen i Stykker,
+Som jeg for dig, Amaryllis! du elskede Pige! bevarer,
+Flettet af Vedbendeklaser og af de vellugtende Mærker.
+    Vee mig, hvad lider jeg dog! jeg Arme! hører du ikke?
+Axelskindet jeg slænger da hen, og springer i Bølgen,
+Der hvor Fiskeren Olpis paa Thynnerne speidende passer.
+Og saa døer jeg da der, og det vil blive din Glæde.
+Nylig jeg mærkede det, da jeg prøvede, om du mig elsker;
+Thi mit Valmueblad gav intet Knald, da jeg slog det,
+<margin side="right">30.</margin>Men det visnede hen omsonst paa det bløde af Armen.<footnote>Man slog et Valmueblad saaledes mod Armen, at det kunde give Knald, og heraf sluttede man sig til sin Elskedes Gienkierlighed.</footnote>
+<pb n="88" facs="093.jpg"/>    Ogsaa Agrojo, som spaaer af Soldet<footnote>Den Kunst er altsaa gammel, skiøndt det ikke er afgiort, at de siciliske Hexe brugte samme Omgangsmaade med Soldet som vore.</footnote>, sagde mig Sandhed
+Nys da hun gik bag efter, og sankede Urter, at ganske
+Jeg mig hænger ved dig, men du giør slet intet af mig.
+    Geeden, som Tvillinger fødte, den hvide, den giemmer jeg til dig;
+Mermnons brunladne Datter, Eritakis, ønsker den ogsaa,
+Og hun skal faae den, thi du mig kun smelter i blødagtig Vellyst.
+    O! nu blinker mit Øie, det høire<footnote>Dette var et lykkeligt Forvarsel for, at Hyrden skulde see, hvad han ønskede.</footnote>, saa skal jeg dog skue
+Hende. — Her jeg vil helde mig op imod Granen, og synge;
+Muligt hun vender sit Øie hen til mig, thi Steen er hun ikke:
+    <margin side="right">40.</margin>”Hippomenes, dengang han begierte hiin Jomfrue, da tog han
+”Æblerne i sine Hænder, og endte sit Løb; Atalanta
+”O hun saae dem, hun rased’, hun sank i den dybeste Elskov<footnote>Hippomenes friede til Kongedatteren Atalanta; men kun den kunde blive hendes Brudgom, der overvandt hende i Væddeløb, og de Friere, som tabte, maatte døe. Venus skienkede ham Æbler af Hesperidernes Hauge, hvilke han strøede paa Banen, medens han løb; Atalanta forsinkede sig ved at opsamle dem, og blev overvunden. Hyrden erindrer denne og de følgende Begivenheder i sin Sang, for at minde Amaryllis om, at selv de stolteste Skiønne, at Gudinderne selv ere overvundne af Elskov.</footnote>.”
+<pb n="89" facs="094.jpg"/>    ”Ogsaa den vise Melampos har drevet Qvæget fra Othrys
+”Ned til Pylos; — da sank i hans Broders Arm den Skiønne,
+”Som blev Moder til den forstandige Alphesiboja<footnote>Neleus, Konge i Pylos, vilde ei give sin Datter Peiro uden til den, der kunde skaffe ham det Qvæg, der tilhørte Iphiklos, der boede ved Bierget Othrys. Bias elskede Kongedatteren, og hans Broder, Spaamanden Melampes, paatog sig at opfylde Betingelsen; ved sin Spaadomskunst, og ved andre Tienester, som han viiste Neleus, bragte han det dertil, at han fik Qvæget og førte det til Pylos. Peiro blev da Moder til Alphesiboja.</footnote>.
+    ”Selv den deilige Cypris blev bragt til saa rasende Elskov
+”Af Adonis, dengang han paa Biergene Faarene vogted’,
+”At hun, endskiøndt han er død, dog slipper ham ikke fra Barmen<footnote>Om Elskovsgudindens Kierlighed til Adonis, og om den Fest, som i den Anledning blev holdet, findes mere ved 15de Idylle.</footnote>.
+<pb n="90" facs="095.jpg"/>    ”Dig, Endymion! jeg din evige Slummer misunder,
+<margin side="right">50.</margin>”Iasion, elskede Pige! o han var misundelsesværdig,
+”Han, som naaede, hvad I Vanhellige ikke maae vide<footnote>Endymion var elsket af Selene; Nattens Dronning havde dysset ham i en evig Søvn, paa det hun ubemærket kunde stige ned og kysse den Slumrende. Fablen om Endymions Søvn fortælles og anderledes. Iasion var elsket af Ceres. For de Vanhellige, som ei vare indviede i Gudindens Mysterier, maatte Sammenhængen ved denne hendes Kierlighed stedse blive en Hemmelighed.</footnote>.”
+    Ak! mit Hoved det værker — du agter det ikke — saa tier
+Sangen — jeg slænger mig ned, og Ulvene her maa mig æde:
+At det kan blive dig kiert, som Honningens Sødhed er Læben.
+</poetry>
+<prose>
+<center>Anmærkninger ved Oversættelsen.</center>
+
+Vers 27. Isteden for κἢ κα μη ’ποθάνω har jeg antaget Læsemaaden: κἤκα μα ’ποθάνω, fordi Tanken ellers forekommer mig saa stiv, at jeg ikke kan tiltroe Theocrit den.
+
+V. 32. Παραιβατις forklarer Scholiasten ved: επομένη και παρακολουθοῦσα τοις θερισαις ἤ ἀκόλουθος; men hverken Ordet selv eller Sammenhængen giver <pb n="91" facs="096.jpg"/>Anledning til at tænke paa Høstfolk. Af et forvirret Sted hos Eustath. Il. III. synes det, som han forklarer παραιβατις ved μισθωτρια, hvilket, ligesom Scholiastens ακολουθος, gierne kunde være rigtigt. Jeg har oversat lige efter Etymologien af παραι og βατεω. I øvrigt er Ordet uden Tvivl et Tilnavn eller Spottenavn, og forsaavidt uoversætteligt.
+
+V. 36. Om ενδιαθρυπτω see Anmærkningen til 6te Idylle v. 15.
+</prose>
+</body>
+</text>
+
+<text id="lundca2026123068" author="lundca">
+<head>
+  <title>Damoetas og Daphnis</title>
+  <subtitle>Den 6te Idylle</subtitle>
+  <firstline>Fordum dreve Damoitas og Qvæghyrden Daphnis i Samling</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Theokrits <xref type="translation" poem="theokrit2026112506"/>.</note>
+  </notes>
+  <source in="bd69" pages="91-98" facsimile-pages="97-104"/>
+</head>
+<body>
+<prose>
+To Hyrder more sig med at besynge Cyklopen Polyphems Kierlighed til Havnymphen Galatea. Den ene skildrer Nymphens Coqvetterie og spotter Cyklopens taabelige Forhold, under Skin af at beklage ham. Den anden svarer i Cyklopens Navn, og giør derved baade hans Grimhed og hans Taabelighed fremlysende.
+
+Begge Malerierne, saavel af den koqvetterende Skiønne, som af den dumme Elsker, ere saa mesterlige, at Theocrit har aldeles Ret, naar han ei tildømmer nogen af sine Hyrder Prisen.
+</prose>
+<poetry>
+<pb n="92" facs="097.jpg"/>Fordum dreve Damoitas og Qvæghyrden Daphnis i Samling
+Deres Hiorde, Aratos! den enes Hage var brunlig,
+Dunet var neppe den andens. En Sommermiddag de begge
+Satte sig ned ved en Kilde, og saaledes Sangen istemte,
+Daphnis begyndte da først, thi han opfordred’ til Sangen.
+<nonum><center>Daphnis.</center></nonum>
+Galateja hun kaster, o Polyphemos! med Æbler
+Efter din Hiord og kalder dens Hyrde en taabelig Elsker,
+Og du seer ei til hende — du Arme! du Arme! men støder
+Sødelig spillende Fløiten. — Nu atter, o see dog! hun kaster
+<margin side="right">10.</margin>Efter din Hund, der følger med Hiorden som Vogter — den bieffer,
+Skuende ud mod Havet; — Hun viser sig hist paa de skiønne
+Sagte surrende Bølger, og løber herop imod Stranden.
+Vogt dig, at Hunden ei farer i Benet paa Pigen, og saarer,
+Naar hun kommer herfrem af Havet, det deilige Legem.
+Men endog der hun dig martrer med tærende Elskov, som Tidsles
+Visne Blade hentæres, naar blide Sommer dem tørrer.
+Elsker du hende, hun flygter, og elsker du ei, hun dig søger,
+Og forandrer stedse sit Spil; thi for Elskerens Øie
+<pb n="93" facs="098.jpg"/>Lader, min Polyphemos! det Uskiønne ofte som Skiønhed.
+    <margin side="right">20.</margin>Derpaa svared’ igien Damoitas, og saaledes sang han:
+<nonum><center>Damoitas.</center></nonum>
+Jo, ved Pan! jeg har seet, dengang hun kasted mod Hiorden;
+Ikke det undgik mig og mit kiere eneste Øie;<footnote>Fabelen tillagde Cykloperne eet Øie midt i Panden; den taabelige Elsker gotter sig over denne Skiønhed, ligesom, længer frem, over det, at man kunde see hans hvide Tænder, samt over sit smukke Skiæg, hvilket ei heller var nogen Anbefaling hos Nympherne.<br/>Telemos havde forudsagt Cyklopen den Ulykke, Ulysses engang vilde føre over ham, nemlig at han skulde miste sit eneste Øie.</footnote>
+Stedse med dette jeg see! — O Telemos Ulykkers Spaamand
+Bringe dem over sit Huus! og til hans Afkom de giemmes! —
+Men saa driller jeg hende igien, og seer hende ikke,
+Men jeg siger, jeg har mig en anden, og naar hun det hører,
+Pajan!<footnote>Pajan, Apollo, han var een af de Guddomme, som Hyrderne dyrkede; hans Navn bruges her som et Udraab.</footnote> saa bliver hun skinsyg, og qvæles af Elskov, og springer
+<pb n="94" facs="099.jpg"/>Frem af Havet, og seer omkring efter Hiorde og Grotter<footnote>Cyklopen var riig, han eiede mange Hiorde og mange Grotter i Klipperne.</footnote>.
+Hunden jeg hidsede til at giøe mod hende; thi forhen
+<margin side="right">30.</margin>Da jeg elskede, peeb den, og snusede om hendes Hofter.
+Seer hun, at jeg ret ofte saa handler, maaskee hun da sender
+Budskab herhid; men saa lukker jeg Døren, indtil hun mig sværger,
+At hun selv her paa Øen en vakker Seng mig vil rede<footnote>Det er: til hun lover, isteden for at være min Herskerinde, at tiene mig, og at nøies med de Vilkaar, som den kiøbte eller fangne Skiønne kan vente.</footnote>.
+Thi jeg seer jo dog ikke saa hæslig ud, som man siger;
+Nylig jeg saae mig selv i Søen, engang det var Havblik,
+Og mit Skieg var ret kiønt, og kiønt mit eneste Øie
+Lod mig, saavidt jeg selv kunde dømme; men pariske Stene
+Er’ ei saa glindsende hvide, som Tænderne syntes i Vandet.
+Dog, for ei at forhexes, jeg tre Gange spytted’ i Barmen.
+<margin side="right">40.</margin>Gamle Kotyttaris lærte mig dette<footnote>At spytte er endnu hos vor Almue i mange Tilfælde et Middel mod Hexerie; Cyklopen vilde derved sætte sin Skiønhed i Sikkerhed for Misundelse og Efterstræbelse. Læremesterinden, Midlet, Hensigten, alt karakteriserer ham.</footnote> engang, da hun nylig
+Hos Hippokoon for hans Høstfolk blæste paa Piben.
+<pb n="95" facs="100.jpg"/>    Saaledes sang Damoitas, og kyssede Daphnis, og gav ham
+Fløiten; men denne igien en ziirlig Pibe ham skienkte.
+Piben blæste Damoitas, og Daphnis den Qvæghyrde Fløiten,
+Og i det bløde Græs strax Kalvene glade omdandse.
+Ingen af begge vandt Seier, men uovervundne de bleve.
+</poetry>
+<prose>
+<center>Anmærkninger ved Oversættelsen.</center>
+
+Vers 4. Jeg har valgt Læsemaaden: θέρεος μέσῳ ἄματι, isteden for θέρεος μέσω, o. s. v. men Forskiellen er ubetydelig.
+
+V. 5. πρῶτος ἔρισδεν. Han var den første, som trættede; han begyndte Striden. Reiske læser πρῶτος, ἐρίσδεν, hvilket jeg ikke holder for rigtigt.
+
+V. 11. τὰ δέ νιν καλὰ κύματα φαίνει. Man har giort mange Vanskeligheder ved dette Sted. En Scholialist forklarer det ved: ὥσπερ ἐν κατόπτρῳ δεικνύειν αὐτῆς τὴν μορφὴν τὴν θάλασσαν; men om hans ὥσπερ εν κατοπτρω staaer ikke det ringeste i Texten; det er desuden mod Naturen, at Bølger kan fremvise noget Billed, og Theocrit malede ikke unaturligt; naar han derfor V. 35 vil for<pb n="96" facs="101.jpg"/>tælle, at Cyklopen saae sig selv i Havet, lægger han udtrykkeligen til: ης δὲ γαλάνα. Reiske indsaae, at man ei kan speile sig i et Hav, som slaaer Bølger, om de end ere nok saa smaae, han foreslog derfor at læse ῥαίνει isteden for φαινει. Forandringen er saare heldig, men jeg anseer den for unødvendig. Andre have antaget, at νιν maa henføres til τὰν κύνα, og at det var Hunden, hvis Billed viste sig i Vandet, i det den løb op og ned ved Stranden; men det vilde uden Tvivl være smagløst af Theokrit, om han, isteden for at fuldføre Nymphens Malerie, vilde falde hen til at give saa udførlig en Forestilling om Hunden; ei at tale om, at denne sidste kan ligesaa lidet som Nymphen speile sig i Bølger.
+
+Κυματα φαινει νιν hedder ligefrem: Bølgerne vise, fremvise hende; ved en for de fleste Sprog meget almindelig Vending kan dette og hedde: hun viser sig paa Bølgerne; ved denne saare simple Oversættelse bortfalde Vanskelighederne.
+
+V. 12. ἐπ’ αἰγιαλοῖο oversættes sædvanligen ved: paa Strandbredden; men det kan og hedde: hen imod Strandbredden.
+
+V. 15. διαθρύπτεται, er vanskeligt at oversætte. θρυπτω jeg bryder, svækker; bemærker tillige: svækker ved Vellyst. θρύπτομαι, svækkes ved Vellyst, lever i Blødagtighed, bruger Koketterie og Skie<pb n="97" facs="102.jpg"/>gekunster. Heraf kommer igien Theokrits ενδιαθρυπτω Idyll. III. og διαθρυπτομαι. Man har oversat διαθρυπτεται ved: hun lader, som hun foragter dig; jeg troer det bemærker her: hun udmarver dig, bringer dig til at visne, svinde hen ved sit Koketterie; at dette maa være Meningen, sees uden Tvivl tilfulde af Lignelsen: διαθρύπτεται, ὡς ἀπ’ ἀκάνθας ταὶ καπυραὶ χαῖται (sc. θρύπτονται), τὸ καλὸν θέρος ἁνίκα φρύττει; thi disse Ord har ellers hverken Mening eller Sammenhæng med det forrige. Ἁ δε καὶ αυτόθι, endogsaa der; uden at hun behøver at komme nærmere.
+
+V. 18. απὸ γραμμᾶς κινεῖ λιθον. En Talemaade, laant af Indretningen ved det græske Brætspil. Meningen er ei: hun vover det yderste, ei heller: hun vender op og ned paa alt; men: man kan ei giøre Regning paa hendes Opførsel.
+
+V. 29. Σῖγα δ’ ὑλακτεῖν νιν καὶ τᾷ κυνί. Dette kan ikke oversættes uden ved at antage haarde Udeladelser i Texten; og selv da udkommer en Mening, som er just den modsatte af den, Sammenhængen fordrer efter V. 10 og 13. Om man med Ruhnken isteden for σῖγα bør læse σιξα, tør jeg ikke afgiøre; men at det kommer Meningen langt nærmere, holder jeg for afgiort. Cyklopen vil upaatvivlelig tilkiendegive, at han er selv Skyld i, at Hunden giøer nu, da den før var rolig.
+
+<pb n="98" facs="103.jpg"/>V. 30. ῥύγχος εχοισα etc. ρυγχος, Snude er i vort Sprog et uædelt Ord, som jeg troede at kunde undgaae ved at bruge Gierningsordet: snuse. Scholiasten er mindre vaersom; han forklarer temmelig cyklopisk Stedet saaledes: τὸ στόμα ἔχουσα <w>ἀνάμεσον</w> τῶν ἰσχίων αὐτῆς.
+</prose>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>August 1802</title>
+</head>
+<content>
+
+<text id="weinwich2026123069" author="weinwich">
+<head>
+  <title>Forskiellen</title>
+  <subtitle>(Efter den 15de af Grev F. L. Stolbergs Jamber.)</subtitle>
+  <firstline>Sit Slug naar Jorden aabner, i en Bid</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Friedrich Leopold Stolbergs <xref type="translation" poem="stolbergf2026111309"/>.</note>
+  </notes>
+  <source in="bd69" pages="207-212" facsimile-pages="217-222"/>
+</head>
+<body>
+<poetry>
+Sit Slug naar Jorden aabner, i en Bid
+Med eet foer hele Folkeslægter ned!
+Høitaarnte Stæder, Lunden, i hvis Lye
+De nyelig glade Drenge slog til Maals
+Med glatte Stene fra den næste Bæk,
+Og drømte kun om idel Glæde, Fryd.
+Ja Æderens det velbesatte Bord,
+Og stakkels Landmands Straatag styrted’ ind,
+Den, som hiin Ager i det store Øieblik
+Bedugged’ med hans Sveed, og op til Gud
+Saae stille, han fornam hans ængstelige Suk,
+Tilligemed hans Bøddels Trodsighed,
+Og hurtig begge for sin Domstoel kaldte ind.
+Hvor mangen Glæde slugte Jorden op,
+Men og hvor mangen Nød! Hist Konen from
+Begræder Manden, som paa Marken fandt sin Grav;
+<pb n="208" facs="217.jpg"/>Og mangen Pige ved slig hurtig Død
+Kun kunde slippe fra det rige Ægteskab,
+Og den forhadte Seng, som — dum Forsynlighed —
+Med Tvang Forældrene nu nødte hende paa.
+Ham hun undløb for evig, midlertid
+Den fromme Kone finde skal sin Mand
+Hos ham, som Fogden ubarmhiertigen
+I haarde Vinter Spaaner nægtede.
+Hvo Sandheds Ild i trofast Hierte bar,
+Som bister blev, naar ved sit Falkesyn
+Han Listens Garn og Magtens Prygl blev vaer,
+Der begge, destovær! til Vane blev,
+Han jamrer ikke, tankeløs og feig,
+Med Silkedukker i hvert Forgemak,
+Naar vilde Hav til Spot, Aviserne
+Formosa lod med Millioner Folk
+Udi et Øieblik Afgrunden sluge op.
+Kun saae han heller Oceanets Hævn,
+Der, hvor de sorte Folk, paa skyggeløse Øe,
+I Solens hede Straaler, langt fra Hiem,
+Maa farve med sit Blod den hvide Bøddels Snert,
+Og Fare stod for voldsom Hundes Bid,
+Naar de undløb for langt, aldeles liig
+Den Hiort, der jages mat — her faldt
+Mig Pennen af min Haand — Retfærdig Gud!
+De Christne martre grumt et stiaalet Folk! —
+Bort med de Skurke, som ei kalde Tyverie
+Sligt Kiøb! — og Staten sikkrer det!
+<pb n="209" facs="218.jpg"/>Ja Staten, blodbestænkte Spøgelse,
+Der, som Saturnus, sine Børn aad,
+Og dog blier dyrket som en Gud.
+    Græd her, hvo som for Verdens Kulde kan,
+Og Graad ei nægtet blev! Og kan Du ei
+See over Havet, da kast Øine til den Egn<footnote>Sandsynlig sigter Forfatteren her til Liefland, hvorom Læseren eftersee Skriftet: <span lang="de">Die Letten, vorzüglich in Liefland, von G. Merkel</span>, og fornemmelig den femte Afdeling p. 151 i anden Udgave.<right>Oversætterens Anmærkning.</right></footnote>,
+Hvor den Livegne i sit haarde Aag
+Krumbøiet gaaer; hør paa den frække Mand,
+Der paastaaer, Mennesket til Aag var fød,
+Ja endog før af Moders Liv han kom! —
+Her kold som Steen Avisens Læser blev,
+Der taarefuld var før; thi han var Verdens Mand.
+Ret, Uret er am tomme Navne kun!
+Hans Been kun rystes ved den slemme Død,
+Den Død, Avisens Smører ligefrem
+Fremstilled’ uden Pynt, som Millioner tog!
+Men snart forvinder han sin Skræk,
+Hans Angests sidste Spor en Oper sletter ud,
+Med kiøbte Taarer en Aktrise her
+Hans Skræk i Didos Rolle løser op.
+Til nogen Hvile jeg nu kunde trænge her,
+Og gierne følge med vor Silke-Mandsling; thi
+<pb n="210" facs="219.jpg"/>Naar Galden først engang har raset ud,
+Ved Narrekappen da jeg ret kan gotte mig.
+Der sidde de, de kolde Herrer, nu,
+Og kolde Damer, uden Hierte, Vid!
+Lyksalig den, som saa kan varme sig
+Ved franske Følelser, liig Aberne,
+Som Vinters Tid sig samle om et Baal
+I Skoven, liflig nok de varmes ved den Ild,
+For dyriske at lægge noget til,
+Naar Ilden falder sammen, løbe de
+Herfra til andre Giøglestæder hen.
+For svag at gaae paa Rov, ei kraftig nok
+At trække Plov, ved Lænken ikke skye,
+Som Bølgens Skum, saa let, saa falsk,
+Vellystig, bidsk, en Slikker, Kryber, feig,
+Og dertil kold; een Forskiel skiller dog
+Fra Hofmand Aben; thi den ene beed
+I Lænken, men den anden kysser den.
+Ved røde Farves Glands blev Aben vred,
+Og Følelse opægger Hofmands Spot!
+Hans Latter daarer! den, som stedse leer,
+Er vist en Skielm! liig glatte Aasyn er
+Den falske Grund, som smukke høie Rør
+Bedækker, hvor der synker Mand og Hest.
+Den sande Ven af Mennesket — ei den,
+Der var en Skurk, og dum kan være det! —
+Vil sielden smile, ja han synes tidt
+For Silke-Pøbelen, dets Fiende;
+<pb n="211" facs="220.jpg"/>Den store Cato, som Naturen os
+Til Prøve viste, hvad en Mand formaaer,
+Han skrækked’ blændende hans Tid
+Med hede Straaler; men hans Samtid føelte dog,
+Han var Medbrødres største, bedste Ven;
+Kun vore Silkebørn miskiendte ham,
+Halvsilke-Sønner fra fordærvet Tid;
+Ublandet Silke dog er reen og stærk.
+En Ven af Mennesket ei ligegyldig blev,
+Dog, jeg tilstaaer det let, han Fare løb,
+At blive overalt miskiendt, tilbagestødt,
+Hans Venskab let til Had forvandles kan!
+Det prøved’ Heraklit, Jean Jacqves med,
+Der blev til vore Tiders Heraklit.
+Den hede Yndest blev til større Had,
+Som Vandet, der om Dagen sydet har,
+Og sættes ud den kolde Vinternat,
+Bundfryser da fra Top til Fladen ned.
+Vel den, som endnu med varmt Hierte løb
+Af Byen ud, før Kulden stivnede hans Barm!
+Ja vel ham, naar hans Hierte fyldtes af
+Naturens Elskovstoners Harmonie!
+Selv Skovens Susen, og den klare Bæk,
+Den vugger Sielen ind med Melodie,
+Som lindrer Suk og Nag udi vort Bryst.
+Naar store Siele, som vi møde hist og her,
+Som sieldne Kiemper, der tilovers blev,
+Os elske, o! da synker Sielen ei
+<pb n="212" facs="221.jpg"/>Til Had mod Mennesker, den største Last.
+Jeg takker Gud for min Tilskikkelse! I veed,
+O Venner, at den klare Taare tidt
+Nedstyrted’ paa mit Blad, at Broderkierlighed
+Mig smidig Pidske og den spændte Bue gav,
+Mod Listen denne og mod Narre hiin!
+Og traf jeg over Maalet tidt, tilgiv!
+Jeg troede disse Tiders Taage ei,
+Liig Skytten, som i fugtig Luft
+Opspænder Buen skarpt, og sigter høiere.
+
+<nonum><right><w>N. H. Weinwich.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>September 1802</title>
+</head>
+<content>
+
+<text id="rahbek2026123069" author="rahbek">
+<head>
+  <title>Sang for Medlemmerne af H. K. H. Kronprindsens Livkorps ved hans Modtagelse den 21de September 1802</title>
+  <firstline>Velkommen, Landets Ven! tilbage</firstline>
+  <dates>
+    <event>1802-09-21</event>
+  </dates>
+  <source in="bd69" pages="325-326" facsimile-pages="339-340"/>
+</head>
+<body>
+<poetry>
+Velkommen, Landets Ven! tilbage!
+Velkommen paa Dit Borgerfærd,
+O Fredrik, som vi Dig modtage,
+Saa er Din Velkomst, hvor Du er!
+Hvert Kiøn, hver Alder stimler hen
+Froe at velsigne Landets Ven!
+
+<pb n="326" facs="339.jpg"/>    Ved Codans Bred, i Anguls Egne,
+Hvorhen Dig Fædrelandet bød,
+Fra samme Hierter allevegne
+Den samme Jubelstemme lød.
+Den allermindste Vraa saa glad
+Dig hilser som Din Fædrestad.
+
+    I Krig og Fred, paa Land og Bølge,
+Hvorhen Du gaaer, til Landets Vel,
+Dig Dine Danskes Hierter følge;
+Thi hvert Dit Skridt er for vort Held!
+Og Dines Glæde, som Din Færd,
+En Fest for Danmarks Skytsaand er.
+
+    Og vi, hvem Du i Farens Dage
+Til Borgerhæder kaldte frem,
+Med Dig i Borgerkamp at drage
+For Konge og for Fædrehiem!
+Med Jubel hilse vi igien
+Dig, vor og Danmarks første Ven!
+
+<nonum><right><w>K. L. Rahbek.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="paludan2026123069" author="paludan">
+<head>
+  <title>Ved Kronprindsens Ankomst til Steege den 20de Sept. 1802</title>
+  <firstline>Vær hilset, Prinds! med Glædens Tone</firstline>
+  <dates>
+    <event>1802-09-20</event>
+  </dates>
+  <source in="bd69" pages="327" facsimile-pages="341"/>
+</head>
+<body>
+<poetry>
+Vær hilset, Prinds! med Glædens Tone,
+    Og vi beundre, elske Dig.
+Din Daad, meer end Din Arve-Krone,
+    Dit Hierte giør Dig elskelig;
+O Prinds! det er en Kierlighed,
+    Som troe og evig varer ved.
+        :,: O Prinds! vor rene Kierlighed
+        Skal troe og evig vare ved. :,:
+
+Børn, Piger, ømme Mødre ære
+    Dig, Helt, Forsvarer, Folkets Ven,
+Dig Manddoms Kraft og Blod skal være
+    Opoffret, om det gialdt igien.
+O Fyrste! i vor Kierlighed
+    Du nyde Tryghed, Glæde, Fred!
+        :,: Skienk, Fyrste! os Din Kierlighed
+        Til fælles Glæde, Tryghed, Fred! :,:
+
+<nonum><right><w>J. Paludan.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="lundca2026123069" author="lundca">
+<head>
+  <title>Ved Afreisen</title>
+  <firstline>O! Du, som skaber Held og Lyst</firstline>
+  <source in="bd69" pages="328" facsimile-pages="342"/>
+</head>
+<body>
+<poetry>
+O! Du, som skaber Held og Lyst
+    I Danmarks lykkelige Egne,
+Dig møder Folkets Jubelrøst,
+    Og Glædens Taarer allevegne;
+Og trygt Du gaaer med stadigt Fied
+    Mod gode Fyrsters Evighed.
+
+Men ei forsmaaer Du Sangens Lyd
+    Fra vor taknemmelige Læbe,
+Og blid Du seer Dit Folkes Fryd,
+    Dets glade Tak op til Dig stræbe,
+Hør Alles Ønsker hæve sig,
+    Held, gode Fyrste! følge Dig.
+
+<nonum><right><w>C. A. Lund.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="paludan2026123070" author="paludan" lang="la">
+<head>
+  <firstline>Suspiria inter pia et amica</firstline>
+  <source in="bd69" pages="343-344" facsimile-pages="357-358"/>
+</head>
+<body>
+<prose>
+<center>Suspiria<br/>inter pia et amica<br/>obiit<br/>in villa pastorali Gunslev<br/>Falstrorum<br/><pb n="344" facs="357.jpg"/>Aristophanes <w>RIEGELS</w>,<br/>cui difficile erat Satyram non scribere,<br/>Ironiam non loqvi,<br/>atqve adeo<br/>Ævi sui ipsius Labes et Vitia pro virili debellare<br/>Probus nimirum &amp; fervidus Patriota<br/>Superstitionis, Fraudis, Injustitiæ, Oppressionis &amp;<br/>cujusvis Violentiæ<br/>Frontem<br/>Notis &amp; Stigmate egregie compunxit.<br/>Scilicet<br/>Magnatum Insolentiam frenare,<br/>Aulicastrorum Levitatem deridere,<br/>Theologorum Fidei commissum disqvirere,<br/>Civiumqve mores enixe castigare<br/>ausus;<br/>Donec ipse, Seculi Fulmen,<br/>fulminando, discutiendo, depurando,<br/>consumitur.<br/>Cæterum<br/>Historiæ naturalis, civilis &amp; ecclesiasticæ<br/>perinde ac<br/>Botanices, Medicinæ &amp; Anatomiæ<br/>Cognitione celebris,<br/>Scriptis celeberrimus.<br/>De Republica ergo bene Sentiens, de Literis<br/>bene Merite!<br/>macte Nominis æterni —!<br/>Cives aliqvot, virtutibus doctrinæqve gloria pares<br/>&amp; habemus &amp; habebimus,<br/>Ingenii Acumine<br/><margin>nat. 1754</margin>neminem.<margin side="right">denat. 1802</margin></center>
+
+---
+
+<center>Sic<br/>Amico parentavit<br/>I. <sc>Paludan.</sc><br/>Antistes Paræciæ Phanefiord monensis.</center>
+</prose>
+</body>
+</text>
+
+</content>
+</section>
 
 <section level="1">
 <head>
