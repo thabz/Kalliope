@@ -274,3 +274,23 @@ Begge korrekturer er udført i særskilte sessioner mod billederne.
 Den uafhængige gennemgang blev afsluttet med genkontrol af bl.a.
 »opvoxende« s. 466 og de tre stjerner s. 481. I *Emma* er indrykket
 ved »Hans Elskov« s. 605 bevaret uden ekstra strofeafstand.
+
+### Forlæg i bind 6
+
+Bindesbøll gengiver begge olympiske oder i hele afsnit med trykte
+strofebetegnelser. De er medtaget som selvstændige digtoversættelser
+med deres forerindringer. Trykkets afsnit er bevaret uden konstruerede
+verslinjer. De græske paralleltekster til ode 12 og 14 følger
+[Perseus Digital Library](https://www.perseus.tufts.edu/), Tufts University,
+[Ὀλυμπιονῖκαι](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0033/tlg001/tlg0033.tlg001.perseus-grc2.xml),
+1992, efter John Sandys’ udgave fra 1937.
+
+Weiers *Adams og Evas Morgensang* er knyttet til morgensangen i
+John Miltons *Paradise Lost*, bog V, vers 153–208. Mottoet er af Pope.
+De første 22 vers af *Lyksalighed, dog ikke min* svarer til Popes
+*Ode on Solitude*.
+
+Stenersens *Den Syges Suk* er en fri oversættelse af Johann Wilhelm
+Ludwig Gleims *Seufzer eines Kranken*. Den tyske tekst er kontrolleret
+mod [Körtes udgave, bind 1, 1811, s. 111](https://archive.org/download/10108857bsb/10108857bsb.pdf#page=155).
+Stenersens eget eksemplar er ikke identificeret.
