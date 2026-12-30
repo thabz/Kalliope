@@ -24,6 +24,8 @@ const invisibleText = (content, fonts, resolve) => {
     else if (line === 'ET' && inText) inText = false;
     else if (!inText) return false;
     else if (line === '3 Tr') hidden = true;
+    // Moving to the next line and selecting black do not paint anything.
+    else if (line === 'T*' || line === '0 0 0 rg') continue;
     else if (/^\((?:[^()\\]|\\.)*\) Tj$/u.test(line) && hidden) continue;
     else {
       const [a, b, op, ...extra] = line.split(/[ \t]+/u);

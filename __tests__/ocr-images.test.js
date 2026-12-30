@@ -22,7 +22,7 @@ const plan = ({ page = {}, image = {}, content = paint, layer, count = 1 } = {})
 };
 
 it('accepts a single upright image with an invisible text layer', () => {
-  expect(plan({ layer: 'q\nBT\n3 Tr\n(a) Tj\nET\nQ' })).toMatchObject({ format: 'jp2', dpi: 250 });
+  expect(plan({ layer: 'q\nBT\n3 Tr\n0 0 0 rg\n(a) Tj\nT*\n(b) Tj\nET\nQ' })).toMatchObject({ format: 'jp2', dpi: 250 });
 });
 
 it.each([
