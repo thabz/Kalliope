@@ -13,6 +13,22 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   gennemføres uafhængigt af blokeringen. Angiv derefter præcist, hvad der
   mangler, hvad der blokerer, og hvad der kræves for at fortsætte.
 
+## Større importer og serier
+
+- Arbejd som udgangspunkt med ét bind ad gangen. Fordel afgrænsede
+  delopgaver i det aktive bind på agenter med friske kontekster, når
+  agentværktøjer er tilgængelige. Følg `$pdf-to-kalliope` ved PDF-import.
+- Hovedagenten holder styr på hele bestillingen, afsluttede bind, åbne fund
+  og næste skridt. Lad delagenterne gennemgå billeder og lange udskrifter
+  og melde kort tilbage med sidetal, belæg og stier til resultaterne.
+- Kør kun ét tungt lokalt job ad gangen på tværs af agenter, fx rendering,
+  OCR eller `make test`. Begræns også jobbets egne arbejdstråde. Let
+  kildekontrol og korrektur kan fortsætte imens.
+- Ved pause skal hovedagenten standse opgavens egne køer og processer,
+  sikre arbejdsfilerne og gemme en kort genoptagelsesnote uden for Git.
+  Angiv worktree, issue, PR, seneste kontrollerede trin og næste handling.
+  Fortsæt fra det verificerede resultat, når arbejdet genoptages.
+
 ## Dokumentation
 
 - Læs `docs/style-guide.md` før alle ændringer i repositoryet og før oprettelse
@@ -133,6 +149,52 @@ personer kan dele samme søgeform.
   `<footnote>`; links i keywordtekster og biografier er fortsat tilladt.
   Attributlinks som `source/@href` er metadata og berøres ikke af reglen.
 
+## Reservation af issues
+
+Reservér kun et issue, når brugeren beder om at få selve den beskrevne opgave
+løst. Omtale, undersøgelse, diskussion, planlægning og redigering af issues
+eller deres subtasks udløser aldrig i sig selv en reservation. Ved tvivl
+undlades reservation.
+
+Reservér i `thabz/Kalliope` før oprettelse af worktree og udførelse af opgaven.
+`thabz` kan have flere åbne issues i gang samtidig. Eksterne skal først følge
+trin 1 og 2 i [Stop tokenspild](STOP-TOKENSPILD.md) og må kun tage ét mærket
+issue ad gangen.
+
+1. Find login med `gh api user --jq .login`. Kontrollér
+   `gh api repos/thabz/Kalliope/issues/NUMMER --jq '{state, pull_request, assignees: [.assignees[].login], labels: [.labels[].name], html_url}'`.
+   Fortsæt kun ved et åbent issue uden tildeling og aldrig på en PR.
+   Ved eksisterende tildeling vis link og login, og stop, også ved eget login.
+   Kun hvis brugeren udtrykkeligt beder om at genoptage egen opgave, og du
+   er eneste assignee, genbrug eksisterende arbejde uden en ny reservation.
+2. Erstat NUMMER med issue-nummeret. Send præcis én kommentar uden linjeskift,
+   og gem id'et fra den returnerede URL.
+
+   ```sh
+   besked=$(mktemp)
+   printf '%s' '/claim' > "$besked"
+   url=$(gh issue comment NUMMER -R thabz/Kalliope --body-file "$besked")
+   rm "$besked"
+   kommentar=${url##*#issuecomment-}
+   ```
+
+3. Kontrollér både reaktionen på netop denne kommentar og status fra trin 1
+   hvert tiende sekund i højst to minutter. Følgende opslag skal vise `true`.
+
+   ```sh
+   gh api "repos/thabz/Kalliope/issues/comments/$kommentar/reactions?content=rocket"      --jq 'any(.[]; .user.login == "github-actions[bot]")'
+   ```
+
+   Begynd først, når botten har kvitteret med 🚀, issuet stadig er åbent,
+   kun du er tildelt, og eventuelt krævet mærke stadig findes. To computere
+   kan dele login. Ved anden tildeling, fejl, timeout eller uklar status
+   skal du stoppe og vise issue-linket. Send hverken ny reservation eller
+   frigivelse ved manglende kvittering.
+
+Behold tildelingen ved pause og under PR-behandling. Opgiver du en bekræftet
+opgave, så send `/release` som i trin 2, og kontrollér i trin 1, at din
+tildeling forsvinder. Frigivelse kræver ingen 🚀.
+
 ## Git og GitHub
 
 - Gem aldrig screenshots i repositoryet. Skærmskud til PR'er skal vedhæftes
@@ -146,8 +208,8 @@ personer kan dele samme søgeform.
 - Opret altid worktrees under
   `$HOME/src/kalliope-worktrees/<digterid>-<titel>-<årstal>/`, fx
   `$HOME/src/kalliope-worktrees/blicher-digte-1814/`.
-- Når brugeren beder om at få fikset et issue, skal agenten starte i et nyt
-  worktree baseret på `origin/master` og først melde arbejdet klar, når GitHub
+- Når brugeren beder om at få fikset et issue, skal agenten efter reservation
+  starte i et nyt worktree baseret på `origin/master` og først melde arbejdet klar, når GitHub
   CI er gennemført.
 - Alle PR'er, der udspringer af et GitHub issue, skal have `Fixes #123` med
   det konkrete issue-nummer i beskrivelsen fra oprettelsen. Det gælder også
