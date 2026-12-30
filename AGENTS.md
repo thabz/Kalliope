@@ -65,10 +65,7 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
 - Genbrug eksisterende OCR-installationer. Geninstallér ikke Kraken, og læg
   ikke projektdependencies i Krakens pipx-miljø. Brug projektets eget
   venv/uv-miljø til projektkode.
-- Lad `tools/select-ocr-model` vælge mellem direkte udtræk af sikre
-  helsidesbilleder og rendering ved 300 dpi til primær OCR. Brug samme
-  validerede rapport ved fuld OCR. Brug ellers `pdftoppm` til gengivelse
-  af PDF-sider og `pdftotext` til eksisterende
+- Brug `pdftoppm` til PDF-sider som billeder og `pdftotext` til eksisterende
   PDF-tekst. Brug ImageMagick (`magick`) til billedbehandling. `ocrmypdf` kan
   bruges til almindelige PDF/OCR-workflows.
 

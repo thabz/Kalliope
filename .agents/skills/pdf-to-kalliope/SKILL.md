@@ -530,13 +530,10 @@ TSV files as OCR evidence while retaining the bundle's page IDs and hashes. Do
 not copy its sampling heuristic into this skill, infer layout from its TSV
 coordinates or treat its recommended configuration as source authority.
 
-Use the image policy selected by `tools/select-ocr-model` for primary OCR.
-It compares 300 DPI rendering with native extraction on the same verified
-sample. Only unambiguous full-page scans qualify. Pages with visible overlays,
-masks, cropping, uncertain rotation or unsupported formats use 300 DPI rendering.
-Read the actual paths, resolutions and hashes from `primary-images.json`.
-Regenerate OCR after changing the selection. Keep the existing facsimile
-publication workflow and the separate diagnostic bundle unchanged.
+Render the page images used as OCR input at 300 DPI. This requirement applies
+to OCR working images, not to the published facsimile extraction: generate the
+published facsimiles with the repository's ordinary facsimile tool and its
+established extraction policy.
 
 Maintain an explicit mapping between:
 
@@ -1965,7 +1962,7 @@ For a complete import, all applicable items below must be true:
       `fixed` status.
 - [ ] The PDF's existing OCR layer was not trusted as the transcription source.
 - [ ] The primary OCR model was selected by verified CER for this PDF.
-- [ ] Primary OCR used the verified image policy and 300 DPI fallback.
+- [ ] OCR working images were rendered at 300 DPI.
 - [ ] The generated facsimile was synchronized to the Kalliope server and
       `npm run check-facsimiles` passed against the public `000.jpg`.
 - [ ] Fresh OCR was produced from page images with at least two meaningfully
