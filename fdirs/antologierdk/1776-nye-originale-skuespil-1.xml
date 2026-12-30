@@ -1102,7 +1102,8 @@ Dog, hvorom alting er, saa gaaer jeg nu min Vei.
 </head>
 <content>
 
-<text id="wessel2026123008" variant="19990208006">
+<!-- Gentagelsen »evig evig« står i trykket på s. 16 (PDF-side 67). -->
+<text id="wessel2026123008" variant="19990208006" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Første Optrin</title>
   <firstline>Hvor hopper ei min Siel! Hvor skynder sig mit Blod</firstline>
@@ -5906,7 +5907,8 @@ Ei til hvad Pligt den drister sig at hælde
 </body>
 </text>
 
-<text id="bredalnk2026123004">
+<!-- Gentagelsen »at at« står i trykket på s. 31 (PDF-side 290). -->
+<text id="bredalnk2026123004" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Anden Handling</title>
   <firstline>Milde Gudinde! som Himlen har kiær</firstline>
@@ -7119,7 +7121,8 @@ End det kiere Brændevin.
 </body>
 </text>
 
-<text id="malling2026123005">
+<!-- Gentagelsen »at at« står i trykket på s. 54 (PDF-side 353). -->
+<text id="malling2026123005" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Anden Handling</title>
   <firstline>Til Greven af Doresval„ — Et Brev med saadan Udskrift</firstline>
