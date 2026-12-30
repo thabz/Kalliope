@@ -1,7 +1,3287 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1904" author="roerdam" status="incomplete" type="poetry">
+<kalliopework id="1904" author="roerdam" status="complete" type="poetry">
 <workhead>
   <title>Ved Midsommertid</title>
   <year>1904</year>
+  <paratext type="half-title" facsimile-pages="6"><transcription>VALDEMAR RØRDAM / VED MIDSOMMERTID</transcription></paratext>
+  <paratext type="colophon" facsimile-pages="9"><transcription>1250 EKSEMPLARER // LANGKJÆRS BOGTRYKKERI / KØBENHAVN</transcription></paratext>
+  <paratext type="contents" facsimile-pages="12-13"/>
+  <pictures>
+    <picture type="titlepage" src="1904-p1.jpg"><transcription>VED MIDSOMMERTID // EN SAMLING DIGTE / AF / VALDEMAR RØRDAM // KØBENHAVN / GYLDENDALSKE BOGHANDEL / NORDISK FORLAG // 1904</transcription></picture>
+    <!-- Omslaget er kunstnerisk udsmykket og signeret med monogrammet FK; kunstneren er ikke identificeret. -->
+    <picture type="frontpage" src="1904-p2.jpg"><!-- metadata checked: 2026-12-30 --></picture>
+  </pictures>
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122441726005763" facsimile="11540800387A-color" facsimile-pages-num="141" facsimile-pages-offset="3">
+    <author id="roerdam">Valdemar Rørdam</author>
+    <title>Ved Midsommertid</title>
+    <place>København</place>
+    <publisher>Gyldendalske Boghandel, Nordisk Forlag</publisher>
+    <printer>Langkjærs Bogtrykkeri</printer>
+    <year>1904</year>
+    <identifiers>
+      <kb-alma>99122441726005763</kb-alma>
+    </identifiers>
+  </source>
+  <pagebreaks/>
+  <errata status="none"/>
+  <proofreadings>
+    <proofreading model="claude-opus-5-6" datetime="2026-12-30T15:47:36+01:00"/>
+  </proofreadings>
 </workhead>
+<workbody>
+<text id="roerdam2026123001">
+<head>
+  <title>Midsommer</title>
+  <firstline>Våren er omme</firstline>
+  <dates>
+    <written>1904-06-03</written>
+  </dates>
+  <source pages="7"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Våren er omme,
+   den Tid allerede så fjærn,
+da Marken blev skåret af Plovens
+   og flænget af Harvernes Jærn,
+og fjærn den Tid, da det spirede spædt,
+   Korn og Ukrudt af samme Klump Jord,
+den nysåede Sæd
+   hos den arvede Sæd fra ifjor.
+
+Høsten er nær.
+   Vi beholder kun Sommeren kort.
+Den svulmer og dufter og toner
+   de Døgn — så blegner den bort,
+og Korn skal mejes og sættes i Stak,
+   Frugt og Frø sankes hurtigt i Hus,
+thi Aftnen er klam,
+   og i Luften et varslende Brus.
+
+Våren er omme,
+   den vildene vældige Vår.
+Der gives kun een i hvert Hjærtes
+   ustanseligt flygtige År.
+Høsten er nær med sin Travlhed og Hast!
+   og jeg står lige langt fra de to,
+ser til dem, og smiler —
+   i Midsommers kraftfulde Ro.
+
+<nonum><small>3. Juni 1904.</small></nonum>
+</poetry>
+</body>
+</text>
+
+<!-- Trykket har ordet »mig« to gange i træk side 23. -->
+<text id="roerdam2026123002" ignore-tests="repeated-adjacent-word">
+<head>
+  <title>Søn til Far</title>
+  <firstline>Jeg gik nu sidste Efterår</firstline>
+  <source pages="11-27"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>I</center></nonum>
+Jeg gik nu sidste Efterår
+henad en Landsbygade;
+en Poppelkæmpe raslede
+fra Diget om en gammel Gård,
+med sine store Blade.
+
+En Låge stod på Klem; der lå
+en lav, hvidkalket Længe
+med Vinløv grønt om Ruderne,
+med Ranker under Tagets Strå,
+med Baggårdsport og Stænge.
+
+Der var nok to, som tit stod her
+bag Præstegårdens Lade
+og lyttede i Mørkningen
+til Suset af det stille Vær
+i Poplens store Blade.
+
+<pb n="12" facs="014.jpg"/>De to, hvis Liv blev Et i mig —
+En lever end, en døde.
+Den døde og du levende
+har fælles Liv endnu, og jeg
+har mærket Eders Møde.
+
+Du var ung, og hun var ung,
+I mødtes i mit Hjærte.
+Da lød fra Tårnet Klokkerne,
+det gamle dybe Klokkerung:
+Godnat, min Fryd og Smerte!
+
+<nonum><center>II</center></nonum>
+Den Have, hvor I fulgtes tit,
+har længe tilhørt andre.
+Jeg gik derind i Mørkningen,
+den gamle Længe lyste hvidt,
+og der var sært at vandre.
+
+Alting var fremmed, og dog mit.
+Ak, Mindets dybe Floder:
+Her hviskede, her vandrede
+i Mørkningen med sagte Skridt
+du, Fader, og min Moder.
+
+<pb n="13" facs="015.jpg"/>Op langs den stille Kirkegård,
+ind i Jasminlysthuset.
+Dær stod nu jeg og lyttede
+til Poplen, som i tredve År
+fra dengang havde suset.
+
+<nonum><center>III</center></nonum>
+Der lå et stort, nyt Stuehus
+med store blanke Ruder.
+Jeg såe velsagtens hellere
+det gamle, men — Hør Poplens Sus:
+Ny Tider, nye Guder!
+
+Det gør et trofast Hjærte ondt,
+mer end Tiden rinder.
+Dog, Træerne fortalte mig.
+Jeg gik de gamle Gange rundt
+med Mors og dine Minder.
+
+<nonum><center>IV</center></nonum>
+Og Tanker kom og gjorde Krav,
+så det gik sent med Turen.
+Jeg tænkte på Forbindelsen
+imellem mig og Morfars Grav
+hinsides Kirkemuren.
+
+<pb n="14" facs="016.jpg"/>Det var min tredvte Fødselsdag,
+Jævndøgn i Efteråret,
+den Aftenstund. Jeg vandrede
+her under samme Træers Tag,
+hvor jeg blev født og båret.
+
+Ved Ladegavlen stod en Lind
+og lod sin Krone hænge.
+I Lindeskyggen skimtedes
+en gammel Bænk. Jeg gik derind.
+De to stod vistnok længe.
+
+Og dær sad jeg, mens Mørket faldt,
+og kigged op i Linden.
+En enkelt Stjærne glimtede,
+og der var Stilhed overalt,
+det suste kun af Vinden.
+
+Jeg tænkte paa de Skrig, her lød,
+Mors Angst og hendes Smerte,
+og Jublen ved Forløsningen:
+Se her, din Søn, født af dit Skød,
+og båret ved dit Hjærte!
+
+<pb n="15" facs="017.jpg"/><nonum><center>V</center></nonum>
+Ja dengang var det Efterår,
+og nu har vi haft Vinter.
+I Krattet fløjter Droslerne,
+og langs med Havens Østmur står
+Krokus og Hyazinther.
+
+Selv var vi ved en Skæbnepol,
+og nyt Liv har vi høstet.
+<i>Hun</i> gaar i Stuen syngende,
+og stråler som en Rosensol
+med Barnet lagt til Brystet.
+
+Den Lille er begyndt at le
+til Fader og til Moder.
+Hun ler og lukker Øjnene —
+Jeg bøjer mig i Fryd og Ve,
+mod Mindets dybe Floder.
+
+Sådan såe du og Mor engang
+på mig, da jeg var lille.
+På Mors Grav gror nu Blomsterne,
+men under Gravens Grønning sprang
+en ny spæd Livets Kilde.
+
+<pb n="16" facs="018.jpg"/><nonum><center>VI</center></nonum>
+Jeg sidder som på Moders Grav
+ved denne spæde Kilde
+og ser ud over Sletterne
+med Hagen på min Vandringsstav:
+ak, ofte foer jeg ilde.
+
+Og nu, nu er det mig, der har
+et helligt Væld at vare.
+Ved min Hånd, den besmittede,
+skal denne Kilde holdes klar.
+Hvert Fald er dobbelt Fare.
+
+Dog, Vældet har vel bedre Vagt
+end min, som kort vil gælde.
+Hold dig, o Væld, kun vældende!
+Renhed er i dit Væsen lagt
+med Kraften til at vælde.
+
+<nonum><center>VII</center></nonum>
+Mon nogen, der har stået selv
+forundret, rådvild, bøjet
+imod det spæde Menneske,
+sit Barn, og set det Gådehvælv,
+som Barnet har i Øjet —
+
+<pb n="17" facs="019.jpg"/>Mon én, der såe Livs Angst og Magt
+i Ubevidsthed spejlet
+i Barnets Blik, bebrejdende
+har vendt sig til sin Far og sagt:
+„Mod mig har du, Far, fejlet.“?
+
+Et Barn. Hvad veed jeg selv mon mer?
+Tit når jeg ser det ligge
+og stirre op, forfærdes jeg,
+saa spørgende, som Barnet ser
+med sine dunkle Blikke.
+
+På mig, som intet veed — på mig,
+som intet har at svare!
+Jeg fyldes af Medlidenhed
+med Barnet, og mig selv, og dig,
+og al det Skabtes Skare.
+
+<nonum><center>VIII</center></nonum>
+Jeg veed jo, du har hørt et Svar
+og fundet dig en Hyrde,
+en Fører for al Evighed,
+og du har mærket, at han bar
+din Synds og Sorgens Byrde.
+
+<pb n="18" facs="020.jpg"/>Men jeg, din Søn, har ikkun mødt
+en viis og kærlig Broder,
+som fandt en Vej i Ørkenen
+og læsked mange Hjærter sødt
+ved en af Livets Floder.
+
+Dog måtte han, som vi må selv,
+didhen han ikke vilde,
+og søgte Vej langt videre
+ud under samme Himmelhvælv
+mod alle Floders Kilde.
+
+Har jeg mon overhørt et Svar?
+Gik jeg forbi min Hyrde?
+Jeg ledte dog, jeg lyttede:
+altid var det mig selv, der bar
+min Synds og Sorgens Byrde.
+
+<nonum><center>IX</center></nonum>
+Min Vej er Tvivl, og din er Tro.
+Kløft er der, og det smerter.
+Dog ses vi over Afgrunden,
+et Øjekast kan bygge Bro
+imellem vore Hjærter.
+
+<pb n="19" facs="021.jpg"/>Og var ej <i>den</i> Kløft — ja, hvor nær
+mon så vi kunde finde?
+Du er en ensomt tiende,
+og jeg, trods al min Snak, er sær
+og tavs nok inderst inde.
+
+Du tav vel stundom, synes jeg,
+lidt længer end du burde,
+hvor Drengen faldt og famlede,
+hvor Ynglingen såe hen til dig
+og ved sin Tavshed spurgte.
+
+Men ubedt Ord er ofte Bånd,
+og Liv er svært at lede.
+Jeg kendte jo din Kærlighed,
+og bad jeg åbent, var din Hånd
+altid så trofast rede.
+
+Hver Gang vi skiltes, var der Et,
+jeg angrede for silde:
+„Mon Far og jeg ses tiere?
+Ak, jeg fik viist ham altfor lidt,
+af hvad jeg gærne vilde“.
+
+<pb n="20" facs="022.jpg"/><nonum><center>X</center></nonum>
+Fars Stue: Fred, Tobaksrøg, Sol.
+Paradisminder fylder
+mit Sind endnu fra Blomsterne,
+dit Pibebrædt, den gamle Stol,
+og dine „lærde“ Hylder.
+
+Fars Stue: Halvt et helligt Sted.
+Hvor var der godt at være!
+Jeg husker Barndomsårene,
+hvor du var god at tale med,
+at elske og at ære.
+
+Ja, hvilket mægtigt Mindebundt!
+Strengt har du talet til mig —
+da vidste jeg, du sørgede,
+og vidste, ja hans Ord gør ondt,
+men det er godt, han vil mig.
+
+End hopper Hjærtet i mit Bryst
+ved Lyden af din Stemme.
+Hvor vidt og vildt jeg vandrede:
+Fars Navn var Troskab, det var Trøst,
+og Far var altid hjemme.
+
+<pb n="21" facs="023.jpg"/><nonum><center>XI</center></nonum>
+Og hjem gik alle Dage tit
+min Tanke for at mindes.
+Nu samles alle Tankerne:
+Mit er det Barn, som jeg var dit,
+som Led i Led Liv bindes.
+
+Tit har jeg længtes: „Ja, jeg ser,
+hvad Far har kær og hader,
+men ellers, hvor uvidende!“
+Nu veed jeg, synes jeg, lidt mer,
+idet jeg selv blev Fader.
+
+Nu, da min egen Mandstid kom,
+nu, da jeg selv er blevet
+en Elsker og en Arbejder,
+nu aner jeg dog noget om
+det Liv, som du har levet.
+
+Det Liv, hvoraf jeg selv udsprang
+og gennem mit Liv atter
+den Lilles her. Forunderlig
+at lytte til er Livets Sang
+og al den Gråd og Latter.
+
+<pb n="22" facs="024.jpg"/><nonum><center>XII</center></nonum>
+Her står nu jeg ved Barnets Seng,
+sødt ligger hun og sover. —
+Et Menneske, en levende,
+ved mig — o, sære Sammenhæng,
+og til at ængstes over.
+
+Ved mig, der endnu staver kun,
+imens en Større blader
+den store Bog. — Et Menneske:
+Om tredve År, hvordan mon hun
+så tænker på sin Fader?
+
+<nonum><center>XIII</center></nonum>
+Arbejdet har nok også du
+og haft din Kamp at kæmpe;
+du har vel, skønt du grånede,
+i Stilhed Arbejd nok endnu
+og stundom Storm at dæmpe.
+
+Et veed jeg, at de ydre Kår
+kun sjælden var dig blide,
+at der var Savn, der knugede,
+at du igennem Sorg og Sår
+blev øvet i at lide.
+
+<pb n="23" facs="025.jpg"/>Godt, at du fandt at følges med
+en kæk og kærlig Kvinde,
+som den Gang Moder mistedes,
+blev dine Børn i Moders Sted
+og dig en tro Veninde.
+
+Thi ensom er det strængt at gå,
+når Middagssolen brænder.
+(Ak, mer end en af Stenene,
+som du gik Foden blodig på,
+kom nok fra mine Hænder.)
+
+Men tvang du Slægtens stride Sind
+og bar dit Åg tålmodig,
+mest hjalp nok han, der trøstede
+sin Nabo, selv hårdt sømmet ind
+til Korset, træt og blodig.
+
+Derfor blir heller aldrig jeg
+hans Håner eller Hader.
+Om Guds Søn eller Menneskers,
+ærbødig må jeg bøje mig mig
+for den, der hjalp min Fader.
+
+<pb n="24" facs="026.jpg"/><nonum><center>XIV</center></nonum>
+Du sætter Målet længer frem,
+end jeg vel tør og mægter,
+jeg, der kun ser det Evige
+som Mørket om et halvmørkt Hjem
+for dødelige Slægter.
+
+Men taber jeg engang dit Spor
+i Dødens dunkle Bølge,
+<i>her</i> håber jeg dog mangen Gang
+endnu at finde det, og tror,
+jeg står mig ved at følge.
+
+Thi heller ikke jeg er skabt
+for Vellyst eller Hvile;
+glad drikker jeg af Kilderne,
+og går igen; mit Liv er knapt,
+og Vejen tusend Mile.
+
+Den Vej, som jeg kun dårligt veed,
+men håber, jeg skal lære;
+den Vej, <i>du</i> fulgte længselsfuld
+mod Retfærd og Sagtmodighed
+og rene Hjærters Ære.
+
+<pb n="25" facs="027.jpg"/><nonum><center>XV</center></nonum>
+Ak ja, snart nærmer du dig vel
+den dunkle Aftenrøde
+og skimter under Skrænterne
+den dybe Flod, som danner Skel
+for Levende og Døde.
+
+Du er vel af og til endnu
+for den Sejlads lidt bange,
+men længes sagtens tiere:
+Hinsides, veed jeg, hører du
+nyt Daggrys Lærkesange.
+
+Men var end Dagens Byrde svær,
+og har den slidt på Kraften —
+Nu falder Dug forfriskende:
+Gid du endnu må tøve her
+en lang og liflig Aften!
+
+<nonum><center>XVI</center></nonum>
+Bliv endnu mangen Vår hos os!
+Hvergang et Sår har smertet,
+ser du dig glad på Solskinnet.
+Det er du, dine År tiltrods,
+dog ung nok til i Hjærtet.
+
+<pb n="26" facs="028.jpg"/>De der, som du, Vår efter Vår
+tør tro den første Lærke,
+tro Solen bagved Skyerne,
+de der, sådan som du, forstår
+at <i>længes</i>, de er stærke.
+
+De slides vel af Storm og Slud,
+de lider ved den Vinter,
+men Længsel holder levende,
+hvert Forår springer Glæden ud
+med Havens Hyazinther.
+
+Hvert Forår flytter Håbet ind
+i Reden, den forladte,
+og sidder lystigt fløjtende,
+som Stæren på sin gamle Pind,
+før rigtig man veed af det.
+
+<nonum><center>XVII</center></nonum>
+Nu blæser Vind, nu skinner Sol,
+det gror af Muld og Væde,
+i Plænerne står Tusendfryd,
+og Diget blåner af Viol;
+du går i stille Glæde.
+
+<pb n="27" facs="029.jpg"/>Og ser i Birkens Grenehang
+de lette Fugle gynge.
+På din og Vårens Fødselsfest
+har også jeg her haft en Sang,
+jeg gærne vilde synge.
+
+<nonum><small>Marts 1903.</small></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123003">
+<head>
+  <title>I Barndomsbyen</title>
+  <firstline>Blå Himmel, Blæst og hvide Skyer</firstline>
+  <source pages="28-31"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Blå Himmel, Blæst og hvide Skyer,
+    og Byen med røde Tage.
+      Ak Solen og Blæsten
+      beruser mig næsten:
+    Så kom jeg dog tilbage!
+Den By, jeg ser, er min Barndoms By,
+jeg kender selve den hvide Sky
+    fra henrundne Dage.
+En Dag som denne med Skum på Fjorden
+    og blæstfuld Vår,
+stod jeg som Dreng, hvor nu jeg står,
+og såe efter Skyen og Skyggen der løb over Jorden.
+
+Mildt fløjtende sad vel da som nu
+    i Pilen en hel Flok Stære;
+      jeg stansed og titted
+      igennem Stakittet,
+    der lugted af nysmurt Tjære;
+og gule Krokus Top ved Top
+som Ild af den sorte Jord slog op
+    bag Strandhavens Gærde:
+<pb n="29" facs="031.jpg"/>og da, som nu, var der fuldt af Drenge,
+    der sprang omkring,
+skrigende højt for ingenting,
+og satte Papirsdrager op fra Borgmesterens Vænge.
+
+Men da var jeg selv på Vej derhen;
+    min Drage var værd at føre;
+      Guldpapirshalen
+      var tredive Alen
+    og stod mig til femten Øre;
+og Dragens Fjæs var af dem, der glor,
+og Snoren rigtig en tvundet Snor;
+    de Hyssing er skøre;
+og ingen Drage tog min i Højden,
+    man såe den knap!
+Ak, men en Dag i Stormvejr slap
+den af min Hånd, og afsted over Markerne fløj den.
+
+Tudskrålende stod jeg dær igen
+    med snurrende trætte Hænder.
+      Mer fløj der nok siden
+      med Blæsten og Tiden,
+    tit Hjærtet er træt og brænder.
+Dog synes idag mig intet Savn
+så tungt som det af mit Barnenavn
+    og Barndommens Venner.
+<pb n="30" facs="032.jpg"/>Min Længsel kalder med angstfuld Stemme,
+    får aldrig Svar.
+Og her er dog alt, hvad Hjem jeg har,
+den eneste Plet, hvor jeg, halvvejs, kan føle mig hjemme.
+
+Det er som en Drøm, det hele her.
+    Jeg hører med hellig Glæde
+      en Bondevogn skramle
+      igennem det gamle
+    topstenede Bådsmandsstræde.
+Jeg ser i blinkende Gadespejl
+Småglimt af Fjorden og fjærne Sejl
+    og er nær ved at græde,
+men føler Hjærtet så liflig lettet,
+    så heltefrit,
+da det mig hænder, som før så tit,
+at snuble og dog ikke falde på Rendestensbrættet!
+
+Med Strømpen sidder en Bedstemor
+    og strikker så flinkt hist inde.
+      Nu faldt der en Maske —
+      så går det med raske
+    små Tag af de blanke Pinde.
+Jeg kigger ind, da jeg går forbi:
+Et Snapseglas med Violer i,
+    en Kat, som kan spinde,
+<pb n="31" facs="033.jpg"/>dens Øren sitrer af Solskinskilr,
+    vellystig varm
+gør den sig tyk i sin lune Karm
+og åbner og lukker de knivsmalle sorte Pupiller.
+
+O blæsende Vår, o søde Sol,
+    der brænder på Hals og Kinder!
+      O, grådfulde blide
+      dybt svulmende Kvide,
+    der vælder af gamle Minder!
+Hver Brosten er en fortrolig Ven,
+hvert Vindu blinker: Goddag igen!
+    og Smutveje finder
+jeg stadig uden at tænke over,
+    hvorhen jeg vil — —
+Kun eet Sted kommer jeg aldrig til:
+Det Sted, hvor jeg helst vilde hen, men hvor Sorgerne sover.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123004">
+<head>
+  <title>I Frederiksberg Have</title>
+  <firstline>En Mand går ud at plante og planter for sig selv</firstline>
+  <source pages="32-33"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Mand går ud at plante og planter for sig selv.
+    Et hundred År henrinder,
+    Regn falder, Solen skinner:
+dær står en herlig Have med høje Kroners Hvælv.
+    Så var det dog for andre;
+    hans Børnebørn kan vandre
+i Skyggen af hans Arbejd og tænke på sig selv.
+
+For Bacchus og Fru Venus, til femte Fredriks Fryd.
+    Og så, med stive Lader,
+    en fattig Folkets Fader,
+lovprist for Visdom, husket for Retsinds Borgerdyd.
+    Og så, i Prinsens Buxer,
+    den stolteste blandt Duxer,
+en dejlig Dreng, der lytter til Sommernattens Lyd.
+
+<pb n="33" facs="035.jpg"/>Hvor er det Flag, der slæbte bag Kongens hvide Båd?
+    Hvor er han selv? Han sover.
+    Han står der, — støbt i Kobber.
+Og Adam, som har digtet to Slægtleds Smil og Gråd
+    og Liv og Død? Han sover.
+    Vedbend gror derover.
+Hans Guldhorn drikker <i>Glemsel</i> af. Dertil har Tiden Råd.
+
+End blinker dog Kanalen bag Havens Buebro,
+    end vifter brede Linde
+    med Blomsterlys derinde
+og dufter over Grønsvær i solvarm Juli-Ro,
+    og hvide Svaner glider
+    i Glimt af gamle Tider,
+og hver, som ejer Øre, kan høre Græsset gro.
+
+Igennem Haven suser det sagte, hvor jeg står:
+    Vi arvede de døde,
+    vi vandrer dem imøde
+i deres Skoves Skygge til Dødens gamle Gård.
+    Hvad vi nu vil og mægter,
+    er Arv til andre Slægter,
+som vi engang skal møde i Dødens gamle Gård.
+</poetry>
+</body>
+</text>
+
+<!-- Titlen er initialer. -->
+<text id="roerdam2026123005" ignore-tests="title-trailing-punctuation">
+<head>
+  <title>Til M. M.</title>
+  <firstline>Hil Jer, I Sønner</firstline>
+  <source pages="34-35"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hil Jer, I Sønner
+af Sangens Land,
+hvor Havgang dønner
+mod stormslidt Strand!
+Hil hver, der synger,
+trods Trang og Tvang!
+Slig Sang forynger
+til Sejr engang.
+
+Hil Jer, I Sønner
+af Sorgens Jord,
+hvor Frihed frønner,
+og Frækhed gror!
+Jer Harme harver,
+Jer Ildhu såer, —
+og Ætten arver
+en odlet Gård.
+
+<pb n="35" facs="037.jpg"/>Suomis Floder
+har Væld for os.
+Hil, finske Broder,
+god Kraft og Trods!
+Tænd Bål mod Løgnen,
+spark ud hver Træl!
+Hils Väinämöinen,
+og ønsk ham Held!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123006">
+<head>
+  <title>Bjørnstjerne Bjørnson</title>
+  <subtitle>8/12 1902.</subtitle>
+  <firstline>Et Højfjæld mod Himlen</firstline>
+  <dates>
+    <event>1902-12-08</event>
+  </dates>
+  <source pages="36-40"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Et Højfjæld mod Himlen,
+snetindrende Tinder;
+så grønnende Græsvang,
+Vand risler og rinder;
+bred, brusende Bjærgskov,
+Dal, duftende Eng:
+Dær brød mine Blomster
+jeg drømkære Dreng.
+
+I Engen, langs Elven,
+hvor Åkanden løfter
+sin Fjældkronekalk
+med de snefyldte Kløfter.
+Men fjærnt syntes Fjældet
+fra hjemvant Vej,
+på Fjælds Fod stod jeg
+og vidste det ej.
+
+<pb n="37" facs="039.jpg"/>Mer såe jeg siden,
+da Jagtlyst jog mig:
+at Skoven, hvor Skygger
+og Tavshed tog mig,
+Ulv hylte, Bjørn brummede,
+Storm bruste frem,
+var Et med den Verden,
+der var om mit Hjem.
+
+Mer såe jeg siden,
+da Dåd blev af Drømme,
+da Vang kræved Væxt
+af de stride Strømme:
+Skyhøjt over Skoven
+sprang Vårflodens Væld,
+i Smug under Sneen,
+dybt fjælet i Fjæld.
+
+Men Foget, som fyldte
+Vånd-Åren hist inde?
+— Jeg hang på den højeste
+Fjældtaks Tinde:
+Sol suged Verdens Vand,
+Storm styred Sky,
+Sne faldt på Fjældtind,
+Vand vælted påny.
+
+<pb n="38" facs="040.jpg"/>„Bær mig nu,“ bad jeg,
+„o Fjæld, til min fjærne
+Attrås Elskerinde,
+den sølvsmykte Stjærne!
+Hun ler i den lysende
+Paradisport —
+Så først er vi Fyrster
+og stiger stort“.
+
+Stille lå Storfjældet,
+Brændingen bruste
+højt op fra Havet,
+og Stilheden suste.
+Ej vakled dets Vidder,
+ej rokked dets Rod,
+det lo mod hint Lysdyb,
+hvor Stjærnerne stod.
+
+Og Vandreren ventede.
+Verden blev vågen,
+Solen flød flammende,
+tungt flygted Tågen.
+Da sukked, da sang jeg:
+„Tak, Fjæld, født af Jord,
+du viste, nu veed jeg,
+hvor båren jeg bor!“ —
+
+<pb n="39" facs="041.jpg"/>Hint Gry fandt jeg Grænsen,
+der gjaldt og skal gælde
+for jordfødte Hjærters
+og Viljers Vælde,
+til styrkende Stans
+og til fodfast Fald:
+Forstå, hvad din Styrke
+blev skabt til og skal! —
+
+Stor Tak for de Timer,
+da, Høvding blandt Høje,
+du bar mig og bød mig
+at åbne mit Øje:
+Så festligt du favned,
+så dybt blev dit,
+hvad Skyerne skænkede
+verdensvidt.
+
+Og greb du grådigt,
+så gav du gærne;
+bredt sank dine Sider,
+jeg forsked det fjærne:
+Eng lo ved Elven,
+og Savjærn sang,
+og Lynmaster lyste
+bag veldyrket Vang.
+
+<pb n="40" facs="042.jpg"/>Og højt som du hæver
+din Isse hist ovre,
+så grundfast gror du
+af Dybet, Dovre!
+Våben til Værge,
+Hugjærn til Høst
+har Folket, du fostrede,
+brudt i dit Bryst.
+
+Fos tørres og tier,
+Stål ædes af Alder,
+Sne smelter, Sten smuldrer,
+ja, Flammen selv falder.
+Men aldrig dør Dåden —
+da dør du ej.
+Dit Lands Byrder bar du,
+os viste du Vej.
+
+Hil, Bjørnstjerne Bjørnson,
+du Bjærgkæmpers Broder,
+din Kampsjæls Kilder
+blev Folkeslags Floder,
+din Luftning var Livets,
+din Trods blev ej træt:
+End løfter dit Lys vel
+en ufødt Æt!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123007">
+<head>
+  <title>Hilsen til Georg Brandes</title>
+  <subtitle>4. Februar 1902.</subtitle>
+  <firstline>Jeg møder ikke for Ærens Skyld</firstline>
+  <dates>
+    <event>1902-02-04</event>
+  </dates>
+  <source pages="41-44"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg møder ikke for Ærens Skyld,
+ikke heller for andre vil det,
+men nu har jeg længe længtes derefter,
+og Hjærtet tvinger mig til det;
+jeg bringer dig her en Hilsen
+fra mig selv, fra de ti Gange tusend,
+hvis Sjæle, som min, fornam i dit Ord
+Ånds og Ildsluers Brusen.
+
+Af os her ude i Ensomheden
+har mangen tungt ved at tale
+og er dog vågen og gror sig fri
+fra Vane og Viljedvale;
+og dybere end i Skarerne,
+der hylder dig så ihærdigt,
+gror din Sæd i de ensomme Sind,
+der modtager mere stilfærdigt.
+
+<pb n="42" facs="044.jpg"/>Din Tankes Islæt er virket
+og virkes den Dag idag
+i Tusenders Tanker og Tusenders Kamp
+for hver sin hellige Sag.
+Du drager til, og du støder fra,
+men altid midt ind i Striden;
+du tvinger En til at vælge
+i sit eget Sind og i Tiden.
+
+Du Særsyn: Høvding, Fører,
+dog Mand for dig selv, dog fri!
+Du tør trodse de Hære, der lyder dig,
+tør gå deres Mål forbi!
+Det løfter Modet i mangen Mand,
+der såe sine Faner falde;
+så lystigt gennem Lundene
+du lader dit Kampråb gjalde.
+
+Jeg hørte det, og det tog mig,
+det kaldte mig frem ad Vejen,
+ej til at tilhøre dig eller andre,
+men til at blive min egen.
+Og hvergang jeg har slængt mig
+i din Digtnings hvirvlende Elv,
+favnet og ført, eller stridende mod,
+har jeg rejst mig mere mig selv.
+
+<pb n="43" facs="045.jpg"/>Det er din Styrke, din Ære:
+din store Personligheds Kunst!
+Kan Menneske give Menneske
+rigere Skænk og Gunst?
+Dog rinder din Rigdom af mange Kilder,
+og hver, hvis Tørst du har slukket,
+regner vel den for den rigeste,
+hvoraf just han fik drukket.
+
+Vi glemmer det aldrig i Livet,
+vi, der engang var Gæster,
+i Ungdommens År, i den sultne Vår,
+ved din Veltalenheds Fester.
+At <i>dette</i> var Dansk! Sådan <i>kunde</i> der tales!
+Den gråeste Sjæl slog Lyr:
+Vi såe, der var Mening i dette med <i>Ordet</i>,
+som højner Mænd over Dyr.
+
+Og din Røst gik vidt over Verden,
+båren af Viljens Flammer,
+med Trøst til lidende Adels-Sind
+og Styrke til stridende Stammer.
+Men dær, hvor dit lynende Banner foer,
+dær lyste dit Lands tillige:
+I Hjærnerne og i Hjærterne
+har du udvidet Danmarks Rige.
+
+<pb n="44" facs="046.jpg"/>Det udad — ja, og i os selv.
+Du rensed for Mug og Svamp
+de dyrebareste Mindesmærker
+af Fædrenes Kunst og Kamp.
+Guder og Mennesker drog du frem
+af Fortids — og Nutids — Skygger:
+Du Skønhedens Våbendrager,
+du Tankernes Tempelbygger!
+
+Din Bue og dine Pile
+skal tjene dit Folk i tusend År.
+De Templer, du har rejst os,
+med Folket først forgår.
+Du selv skal dø. Nu lever du:
+Vi hilser, vi hylder Geniet,
+vi elsker dig for din brændende Sjæl,
+som har brudt Vej og befriet.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123008">
+<head>
+  <title>Ved Sanatoriesagens Rejsning</title>
+  <firstline>Frisk under Somrens Hede</firstline>
+  <dates>
+    <written>1901-01-28</written>
+  </dates>
+  <source pages="45-55"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Frisk under Somrens Hede
+    og varm imod den vrede
+snefygende Vintervind
+ført af sit frie Sind
+at strejfe ud og ind
+ved Daggry og ved Dæmring,
+    og når Solen længst er nede —
+
+Med kraftigt fyldte Lunger
+    at råbe, så det runger
+og svarer med tusend Tunger
+    fra Skovens tavse Trær.
+
+En Midsommernat at svømme
+    i Fjordens kølige Strømme
+og drømme Havfrudrømme
+    i det hvide Måneskær.
+
+<pb n="46" facs="048.jpg"/>At forske på sin Vandring
+    Årstidernes Forandring
+og Lyset, som det skifter
+    på Himmel, Hav og Jord,
+og Løvet, som det visner,
+    og Løvet, som det gror.
+
+Salig blandt Menneskeslægter
+    er den, som dette mægter!
+Ej Sorg, ej Savn ham knægter,
+    hans Kraft er stor.
+
+Sin Ager vel at yrke
+    med Kendskab til sin Styrke;
+begejstret eller varm
+at bruge Ånd og Arm,
+og midt i et Samfunds Larm
+kende sig selv og kende
+    den Jord, som man skal dyrke.
+
+Til tjenende Ild at kue
+    sine Lysters vilde Lue
+og med stålspændt Viljebue
+    gå frem fra Dag til Dag.
+
+<pb n="47" facs="049.jpg"/>Al Dorskhed slængt tilside,
+    at ville og at vide,
+hvor hårdt det så kan slide,
+    man slipper ikke sit Tag.
+
+At øve de givne Kræfter,
+    så nye gror derefter,
+forvirret først, uroligt,
+    med mangfoldig Misklang i,
+men, alt som Takten fæstnes,
+    i voxende Harmoni.
+
+Veed du, hvad dette gælder,
+    ej Modgang da dig fælder,
+du sløves ikke heller.
+    din Kraft er fri.
+
+O søde Fantasier,
+    som løfter og befrier
+det unge Hjærtes Mod,
+før det sig selv forstod!
+O Længsel i Ungdomsblod
+og Hånd i Hånd og Mund mod Mund
+    og blomsterhvide Stier!
+
+<pb n="48" facs="050.jpg"/>O Elskovs Lynildsflammer,
+    der rejser den, de rammer,
+så gudberust han stammer,
+    hvad ellers Gud kun veed!
+
+O højtidsfulde Salme
+    om Lys, der ej skal falme,
+om Hjærternes ædle Malme,
+    udsmeltet i Kærlighed.
+
+O Lykke, Mands og Kvindes,
+    som lærte, at Livet vindes
+trods Lygtemænd af Lyster
+    og kløgtigt Hjærnespind,
+af den kun, som tør vove
+    at sætte Livet ind!
+
+Her er det, Fanen vejer,
+    til Nederlag — eller Sejer —
+eftersom hver nu ejer
+    sit eget Sind.
+
+Ak, ve os lænkebundne,
+    os forud overvundne!
+Os har en Gud vel dømt,
+yi fik kun Liv på Skrømt —
+<pb n="49" facs="051.jpg"/>eller har ondt vi drømt,
+at Døgn, Uger, År
+    er tomt forbi os rundne?
+
+Nej. Vågent nok vi kender
+    os her med de tomme Hænder,
+en vågen Kval os brænder,
+    vi lever og lever ej.
+
+Vampyrens klamme Læber
+    grisk til vort Bryst sig klæber,
+kun stønnende vi os slæber
+    stundom en stakket Vej.
+
+Og segner vi af Mathed,
+    o rædselsfulde Forladthed,
+når de andre drager forbi os
+    på Livets friske Færd,
+til Leg, til Strid, til Arbejd,
+    med Ven eller Hjærtenskær!
+
+Vor Vin har en Giftsnog drukket,
+    for os er Døren lukket,
+for os er Lyset slukket:
+    Hvi kom vi her?
+
+<pb n="50" facs="052.jpg"/>De bar jo stundom somme,
+    hvis Time syntes omme,
+i blodbestænket Skrud,
+gustne, mod Syden ud —
+og vi såe dem med Rosenhud,
+med Sejersblik og syngende,
+    vi såe dem dansende komme.
+
+De talte om genfødt Helse,
+    de talte om Fryd og Frelse,
+vidunderlig Fryd og Frelse
+    på Sydens Solskinsstrand.
+
+De talte om Solfjældstinder,
+    hvor Sundhedskilder rinder,
+hvor Sygdom og Sorg forsvinder
+    som Dug for Solens Brand.
+
+For dem var nu Vejen åben,
+    vi såe dem gribe til Våben,
+vi såe dem gå til Arbejd,
+    vi såe dem gå til Leg,
+vi hørte dem juble Valborgsnat,
+    mod blussende Bål de steg.
+
+<pb n="51" facs="053.jpg"/>Det var, som om vore blotte
+    Hjærter med Jærn de trådte.
+Vi blev, hvor vi var, vi måtte.
+    Af Had vi skreg.
+
+Hvi skulde vi altid vige?
+    Var Frelsen kun for de Rige?
+Blev Retten til at befris
+da solgt på Kræmmervis
+kun til forhøjet Pris?
+Var ikke i Længsel og Lidelse
+    vi Fattigfolk deres Lige?
+
+Uhjulpne vi forblødte
+    til ingen Verdens Nytte:
+Tænkte da dem, vi mødte,
+    slet ingenting derved?
+
+Troede de os kun slagne,
+    kun os tilfangetagne?
+Da blev de selvbedragne,
+    det gjaldt deres egen Fred.
+
+<pb n="52" facs="054.jpg"/>Og nu er Frugten moden,
+    Øxen er lagt ved Roden,
+en Trediedel af Folket
+    har Giften i sit Blod,
+og Forståelsen dæmrer langsomt
+    hos dem, der ej forstod.
+
+Thi nedslås Underskoven,
+    dør Kronerne ud foroven.
+Det ser de nu, det er Loven,
+    den kræver Bod.
+
+Har I nu hørt, I Herrer,
+    den Rumlen af Stadens Kærrer,
+som ruller så tungt — med Lig!
+Hører I Folkets Skrig?
+Det er hverken Pest eller Krig,
+og dog er det Pest, og dog er det Krig,
+    kun tusende Gange værre.
+
+I Herrer, høje og strænge,
+    I betænkte Jer let for længe,
+når Kravet gjaldt Jeres Penge:
+    Veed I nu, hvad I vil?
+
+Kan I mon nu forsvare
+    midt i den fælles Fare
+bestandig at spare — spare?
+    Har I mon Råd dertil?
+
+<pb n="53" facs="055.jpg"/>Vi forlanger ikke Paladser,
+    men ned med de skidne Kasser,
+hvor Luften fylder med Sygdomskim
+    fra Fødslens Stund de Små,
+hvor Drengens Blik blir sløvet
+      og Pigens Kinder grå.
+
+Lad Fattigfængslerne falde!
+    Luft og Lys for alle!
+Frisk Luft, frit Lys for alle!
+    Kan I forstå!
+
+Det gælder vel, er jeg bange,
+    om altfor, altfor mange,
+at selv om alt blev gjort,
+hjalp det dem ikke stort —
+for de står ved Dødens Port
+og længes efter at åbne den:
+    Giv Fred mig fattige Fange!
+
+Dog, rundt i Landets Hytter
+    utallige Hjærter lytter.
+Der lød et Ord, som knytter
+    til Livet dem i Håb.
+
+Er det for stort, der kræves?
+    For højt det Råb, som hæves?
+Skal måske det lyde forgæves,
+    det alvorlige Varselråb?
+
+<pb n="54" facs="056.jpg"/>Nej, nej, af tusend Grunde,
+    af gode — og af onde —
+vil alle, som ejer noget,
+    i Handling give Svar
+på Råbet om Hjælp i fælles Nød
+    til dem, som intet har.
+
+Ræk os Hånden — uden Handske!
+    som Mennesker — og som danske.
+Vi glemte vel aldrig ganske,
+    hvad Skjold vi bar.
+
+Så rejs imod Fjenden Skanser,
+    hvor susende Skov omkranser
+den friske Fjord eller Bugt!
+Lad i Naturens Tugt,
+hvor der er lunt, og hvor der er smukt,
+vore Sjæle sødt forfriskes
+    og fornyes vore Sanser!
+
+Lad Blomster og lad Blade
+    os lære solskinsglade
+i Luft og Lys at bade
+    og byde vor Sygdom Trods!
+
+<pb n="55" facs="057.jpg"/>Da hører for Skrig vi Latter,
+    da rejser vi os atter
+til Livet kækt og fatter
+    de Byrder, der tilkom os.
+
+Vi frygter ikke det svære,
+    når kun vi selv må bære;
+når kun vi selv må kæmpe,
+    så kæmper vi uforsagt,
+men i magtesløse Hænder
+    var hidtil Værget lagt.
+
+Vi ber ikke trælske Bønner,
+    men hjælp os! og vi lønner
+vort Folk som gode Sønner,
+    af al vor Magt.
+
+<nonum><small>28/1 1901.</small></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123009">
+<head>
+  <title>Sang</title>
+  <subtitle>
+    <line>ved Nedlæggelsen af Grundstenen til Nationalforeningens</line>
+    <line>første Folkesanatorium d. 17. August 1902.</line>
+  </subtitle>
+  <firstline>Stejle Banker, milevide Skove</firstline>
+  <dates>
+    <event>1902-08-17</event>
+  </dates>
+  <source pages="56-58"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center><small>Mel.: Vintren rasat.</small></center></nonum>
+
+Stejle Banker, milevide Skove
+holder Vagt omkring den stille Vang,
+hid ind når ej Stormens vilde Vove,
+kun en Dønning, kun en Efterklang.
+Men for Solen er her aldrig stænget,
+sagte skvulper Sø og strømmer Å,
+fredeligt og frit er Fredskovsvænget,
+her er Stedet, her skal Huset stå.
+
+Altfor længe vented vi Mirakler,
+altfor længe lod vi Folket dø,
+altfor længe spredte selv de Stakler
+denne frygtelige Sygdoms Frø.
+Borg må bygges, Hegn om hærget Helse,
+stort kan nåes, når hver vil ofre lidt;
+fælles Undergang og fælles Frelse,
+rig og fattig, Folket er kun eet.
+
+<pb n="57" facs="059.jpg"/>Visner Roden, styrter også Stammen,
+Danmarks Bøgeskov har åben Strand,
+her er Brug nok for os allesammen,
+ikke Råd at miste nogen Mand.
+Hvor en Lunge sprængtes, må den læges,
+spildtes Blod, så må der avles Blod,
+den, som Hosten sled, skal vederkvæges,
+træt skal styrkes, mat skal vinde Mod.
+
+Genfødt Husbond skal til Hustru gives,
+Moders Liv bevares for de Små,
+at de tusend Arbejdshjem kan trives,
+som vort Samfunds Fremtid hviler på.
+Ikke længer for de Rige bare
+Frelsens trøstefulde Mulighed,
+fælles Kamp imod den fælles Fare
+af et Folk, som vil, et Folk, som veed!
+
+Se, for hver som fries af sin Plage,
+blomstrer Kraft og Glæde i et Hjem,
+hvergang ti helbredte gå tilbage,
+finder tusend andre Vejen frem,
+slutter Forbund med de stærke Venner,
+Lys og Luft, og byder Fjenden Trods;
+han er mindre farlig, når man kender,
+hvem han er, og hvordan man skal slås.
+
+<pb n="58" facs="060.jpg"/>Til en Skole derfor, til en Skanse,
+skal den faste Grundsten lægges her,
+her skal Døden tvinges til at stanse,
+her skal Livet lære Våbenfærd.
+Modet løftes med de stærke Stammer,
+Håbet strømme med den dybe Å,
+Viljer hærde sig i Solens Flammer:
+Her er Stedet, her skal Huset stå!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123010">
+<head>
+  <title>Ved Fjorden</title>
+  <firstline>Ret en forrygende Tøbrudsblæst</firstline>
+  <dates>
+    <written>1901-04-03</written>
+  </dates>
+  <source pages="59"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ret en forrygende Tøbrudsblæst,
+   den rusker i Fiskerhuset.
+Det råber derinde: Mor — Mor —
+     Mor — Mor —
+   men Lyden drukner i Suset.
+
+Det blæser idag, det blæste igår,
+   nu blæser det Vår til Jorden,
+og stundom Død. To Både gik ud,
+     een kom hjem,
+een blev ude på Fjorden.
+
+Hun gik der igår, hun går der idag,
+   stirrer sig Øjnene blinde,
+dødtræt, og tung af et ufødt Barn.
+     Mor — Mor —
+kalder den ældste derinde.
+
+<nonum><small>Mellerup 3/4 1901.</small></nonum>
+</poetry>
+</body>
+</text>
+
+<!-- Trykket har det franske navn Château Yquem side 62. -->
+<text id="roerdam2026123011" ignore-tests="single-circumflex-a-in-text">
+<head>
+  <title>Eukalypt</title>
+  <firstline>Jeg rejste og rejste fra Stad til Stad</firstline>
+  <source pages="60-62"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg rejste og rejste fra Stad til Stad.
+Lede — Længsel — jeg veed ikke hvad:
+Jeg var aldrig bedrøvet og aldrig glad.
+
+Så var det, man troede mig koppefængt;
+jeg blev indestængt og bevogtet strængt.
+
+Nu, Doktorens Spådom kom tilskamme,
+Huden blev frisk — min Sjæl var den samme.
+
+Til en Morgenstund af mit lette Blund
+jeg vågnede, glad til Hjærtets Grund —
+for jeg såe det sitrende Sollys vælde
+ind over Vindueskarmen og glide
+på Loft og Væg i den hvide Celle
+og ned på Lagenet ved min Side —
+såe, ved det lystige Solskrig vakt,
+i gråliggyldne og rosenrøde
+og mørkviolette Farvers Pragt,
+alt det længselsdirrende, drømmebløde,
+frygtsomme Liv, der blundende bygger
+i selve det Hvides Lys og Skygger.
+
+<pb n="61" facs="063.jpg"/>Og ind ad det åbne Vindu sprang
+en hastig, klar, lille Klokkeklang —
+og en Barnelatter — og Salmesang —
+og Piskesmælden — Skrig og Skælden —
+Frugtsælgernes Råb fra den nære Gyde —
+og så gav et Æsel sig til at skryde!
+Hundred lystige Morgenlyde,
+der alle fortalte mig Æventyr om
+det fremmede Land, hvortil jeg kom.
+
+Men bag dem alle — jeg kendte Røsten —
+Dog, <i>var</i> det Havet? min Hjemlandskending?
+Jovist var det Havbrus — Klippekysten
+dybt nede bag Haverne — Bølgebrænding:
+Middelhavsbølger var det, der bruste,
+og Palmer under mit Vindu suste.
+
+Ja, Palmer suste. Metallisk næsten
+lød det, når Bladene slog hinanden,
+hvergang de vendte sig tungt i Blæsten.
+Det blæste — hvor blæste det frisk fra Stranden!
+
+Å, den mildeste Luft — og så al den Duft:
+Roser — og Heliotrop — og Viol —
+vildfremmed Blomsterduft — og Tazet —
+som strømmede ind med den klare Sol
+og fyldte hvert skælvende Åndedræt.
+
+<pb n="62" facs="064.jpg"/>Een Duft dog især, tungmodigt fin —
+Hvad var det, den minded om? Ædel Vin —
+Château Yquem! Jeg åndede dybt:
+Over Vinduet skygged en Eukalypt,
+og jeg havde sovet mig sund i Læ
+af den, det sorgfulde Sundhedstræ.
+
+Svaj som Birken, lavrbærløvet,
+kongeligt yndefuld, stolt bedrøvet,
+klang den i Duft- og Synskoncerten
+som Violoncellen; den gav Dybden,
+den var Længselen, den var Smerten.
+
+Og jeg har plukket af Eukalypten.
+</poetry>
+</body>
+</text>
+
+<section>
+<head>
+  <title>Stemninger</title>
+</head>
+<content>
+
+<text id="roerdam2026123012">
+<head>
+  <title><num>I.</num>Vinteraften</title>
+  <firstline>De gik der sammen en Aftenstund</firstline>
+  <source pages="63-64"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+De gik der sammen en Aftenstund,
+    en lun, lille Sti de vidste,
+hvor Granerne stod i den hvide Lund
+    med Sne over grønne Kviste.
+
+Tungt buldred en gammel Fasanhan op
+    og fløj med svajende Hale
+og sad i den knudrede Egetop
+    og goel over Bakker og Dale.
+
+Så snefaldshvidt og solfaldsrødt
+    mellem sorte Stammer og Grene;
+ikke et Menneske havde de mødt,
+    ejede Skoven alene.
+
+Der sprang kun tyst i den lette Sne
+    en enkelt Rå eller Hare.
+Den såe de efter. Kønt at se.
+    Og hvor de Spor stod klare.
+
+<pb n="64" facs="066.jpg"/>„Syng!“ „Nej“. Hun vendte sig. „Hvis jeg kan“.
+    Tre svaneskinnende Toner
+fløj ud over Himlens gyldne Strand
+    bag Hegnets sorte Kroner.
+
+Langt ensomt bort. De fløj og fløj
+    og sank i de fjærne Vande.
+„Nej“, sa hun, „Mennesker gør kun Støj“.
+    Han kyssede hendes Pande.
+
+Hvid Skumring vidskede Sporene ud,
+    og Granerne stod helt dunkle.
+De såe over Toppenes Kors og Spjud
+    en mægtig Stjærne funkle.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123013">
+<head>
+  <title><num>II.</num>Hjemvendt</title>
+  <firstline>Floder og Have, Heder og Bjærge</firstline>
+  <source pages="65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Floder og Have, Heder og Bjærge,
+mange hundrede Mil.
+Så går jeg langs ad en Grøftekant
+ved et Hegn med stynede Pil.
+
+Alt, hvad jeg leved og led derude,
+er ligesom vejret hen.
+De gamle Tanker, jeg tænkte før,
+kommer flyvende til mig igen.
+
+Falder fra Træerne, stiger af Markerne,
+flyver mig tæt forbi.
+Det gamle lystige Kvidder og Fløjt —
+men jeg savner en Tone deri.
+
+Jeg stanser og løfter mit Hoved og lytter.
+Der flokker sig fler og fler —
+men i Skoven fløjter en sørgende Fugl:
+Jeg kender dig ikke mer.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123014">
+<head>
+  <title><num>III.</num>Mørkning</title>
+  <firstline>I Mørkningen blev det stille</firstline>
+  <source pages="66"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I Mørkningen blev det stille,
+da foer de urolige Vinde hjem,
+Stjærnerne stod i Himlens Dør
+og vinkede efter dem.
+
+På Marken står der et Poppeltræ,
+det hvisler gennem Løvet.
+Dær sidder skjult en hjemløs Blæst
+og fryser og er bedrøvet.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123015">
+<head>
+  <title><num>IV.</num>Strofe</title>
+  <firstline>Hvad stiger og svulmer brat</firstline>
+  <source pages="67"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvad stiger og svulmer brat
+for en Larm i den sorte Nat,
+for en Sang i den susende Vind?
+Det er tusende Klokketunger,
+som ringer, råber og runger
+Århundredets Højtid ind.
+Et Hundredår ud, et Hundredår ind,
+mens Ånderne fødes
+og dyster og dødes
+i Angst og i Håb.
+Det gjalder, de kalder, de mødes:
+Hør! Hør deres vældige Råb!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123016">
+<head>
+  <title><num>V.</num>Mandelblomsten</title>
+  <firstline>Den første Mandelblomst var sprunget ud</firstline>
+  <source pages="68"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den første Mandelblomst var sprunget ud,
+blegrød, sødt duftende. Jeg stod og såe,
+hvor Lyset gled og glimred i de små
+saftfyldte Årer i dens Blomsterhud;
+men det var dig, det var din Blomsterhud,
+det var vor Elskov, som jeg tænkte på.
+
+Ung Duft af Græs, og Luften sød af Sol.
+Da fløj en Sfinx tungt summende forbi,
+tungt slog den ned på Mandelblomsten.
+På Sfinxens Krop såe jeg et Dødninghoved.
+Endnu imens jeg stod dær tankefuld,
+fløj tungt den op. Et Blad af Blomsten løsnedes
+og faldt på Stien for min Fod.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123017">
+<head>
+  <title><num>VI.</num>Efterårsvind</title>
+  <firstline>Efterårsvind, det blæser ind</firstline>
+  <source pages="69"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Efterårsvind, det blæser ind,
+Gardinet bugner i Måneskin,
+blåt glimter den åbne Rude.
+I Haven svajer de sorte Trær,
+det rasler derude — og se, se dær:
+Et Blad på min Pude!
+
+Tys, mit Sind! Jeg veed den Vind,
+som blæste det visne Blad herind:
+Talt, talt og vejet!
+Der rasler Løv på den grønne Vold.
+Varm inat — Hvornår mon kold?
+Højt løfter Månen sit gyldne Skjold,
+det skinner ind over Lejet.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<text id="roerdam2026123018">
+<head>
+  <title>Juletræ</title>
+  <firstline>Først tav de kimende Klokker</firstline>
+  <source pages="70-74"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Først tav de kimende Klokker
+og så de klaprende Sko;
+Herskab og Tyende samles
+i Mørkningens festlige Ro;
+der tales ikke, man hører kun
+det buldrende Bål og den Lille,
+en sagte, forbavset Pludren,
+ustanselig som en Kilde.
+
+De sidder og venter i Mørke
+med højtidsfulde Sind;
+da siver gennem Sprækken
+forjættende Lysskær ind,
+og endelig åbnes Døren,
+og midt i den store Stue
+står Juletræet, fra Fod til Top
+som svøbt i bævende Lue.
+
+<pb n="71" facs="073.jpg"/>„Værsgo!“ — Den strålende Moder
+med Barnet på sin Arm
+går foran ind gennem Stuen,
+hvor Luften er duftende varm.
+De følger langsomt, en for en,
+Far, Farfar, Pigen og Søster,
+går varligt mellem hverandre
+og taler med dæmpede Røster.
+
+Kun Drengen sparker på Moders Arm,
+og ler, og skriger af Fryd;
+stolt titter han op til Mor og Far
+ved hver ny jublende Lyd.
+Med Øjnene blanke, tindrende blå,
+og Kinderne skinnende røde
+rækker han efter de viftende Lys,
+hun løfter ham højt imøde.
+
+Men Farfar sætter sig stille hen
+og spiller den gamle Sang,
+om Julen har bragt velsignet Bud
+og Kongernes Stjærnegang.
+Og Far står hos ved Mor og Barn;
+så folder de deres Hænder
+og synger de stærke Salmer,
+mens Julelysene brænder.
+
+<pb n="72" facs="074.jpg"/>De skinnende Lys, den Duft af Gran,
+og de troskyldige Ord;
+hver føler det sært i Hjærtet,
+det smelter, svulmer og gror,
+af trofast Vilje og ydmygt Sind,
+ungt Håb og mægtige Minder,
+mens Stuen fyldes af Granduft,
+og Julelysene skinner.
+
+Med Bogen i frostbuldne Fingre
+andægtigt strakt foran sig frem
+står Pigen og synger af Hjærtens Grund;
+hun har dog Del i det Hjem —
+i Sliddet og Slasket, det veed vi nok,
+men også i Freden og Festen
+og Træet, der varmer og skinner,
+som stod man i Himmerig næsten.
+
+Grønt skinner i Søsters sorte Hår
+en Kristtjørnkvist med de røde Bær;
+hun synger og ser i de blændende Lys,
+og veed ikke selv, hvor hun er.
+Der blusser et Lys, der brænder en Ild,
+<i>han</i> sendte de Kristtjørnkviste —
+Ak jo, af al hendes Magt og Sind,
+ifald kun, ifald hun vidste . . .
+
+<pb n="73" facs="075.jpg"/>Og Farfar løfter sit hvide Hår,
+imens han spiller og ser
+over Flygelet hen i de gyldne Lys,
+i Tider, som er ikke mer.
+Der blussed et Lys, der brændte en Ild,
+det var både Jubel og Smerte;
+det sidste mest; hint Lys er slukt,
+og Sår brændt i hans Hjærte.
+
+Og Manden trykker sin Hustrus Hånd;
+så blander de Røst med Røst
+og sidder og ser det flammende Træ
+med underlig sorgdelt Lyst.
+De fulgtes fast og fulgtes tro,
+dem skænkedes Skålerne fulde;
+dog mindes de mangen Tid og Ting,
+som blev, hvad den nødig skulde.
+
+Hårdsind og Hasthu. Og Skylden?
+Så koldt og så goldt, det „Din“!
+De veed nu hver af sit Hjærtes Glød:
+„Den inderste Skyld var min“.
+Og det troværdige Håndtryk,
+de skifter over den Lille,
+betyder et inderligt: „Tilgiv mig!
+det var ikke ondt, jeg vilde“.
+
+<pb n="74" facs="076.jpg"/>Og Øjnenes Alvorsmøde:
+„Det vidste jeg altid godt“.
+Og Tåresmilet: „Jeg elsker dig,
+mod den Ting er alting småt“.
+Og sejrrigt voxende Smil i Smil:
+„Det gør vi grundigt i Grunden!“
+De smiler og blinker mod Lysenes Glans,
+og Smilet bliver om Munden. —
+
+Og Tonernes svævende Fugle
+er dalede en for en,
+har foldet de klingende Vinger i Ro
+på hver sin dirrende Gren.
+Lysene flammer og vifter svagt,
+Guldstjærnen i Toppen sitrer.
+Barnet pludrer. Det dufter af Gran,
+og brændende Kviste knitrer.
+
+De står og sidder endnu som før,
+med Øjnene helst i Skjul,
+og stirrer sig selv ind i Hjærtet
+igennem den lysende Jul.
+For den der længes, og den der lever,
+og den der sidder alene:
+Der blusser et Lys, der brænder en Ild
+i Juletræets Grene.
+</poetry>
+</body>
+</text>
+
+<section>
+<head>
+  <title>Barnet</title>
+</head>
+<content>
+
+<text id="roerdam2026123019">
+<head>
+  <title><num>I.</num>Slå du kun løs! Grib til, min Tøs</title>
+  <firstline>Slå du kun løs! Grib til, min Tøs</firstline>
+  <source pages="77"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Slå du kun løs! Grib til, min Tøs,
+    med de små varme Hænder,
+og stamp med de små stærke Ben,
+og viis Far, hvad du er for en,
+et sødt ungt Blod, et blødt ungt Mod,
+    en lille Sjæl der brænder.
+
+Hvor skælmsk hun ler, hvor stolt hun ser
+    mig voxne Mand i Øjet!
+Et Barn, som knap kan støtte selv,
+et Menneske, et Verdenshvælv —
+Så stolt et Blik ung Styrke fik:
+    Ubøjet, aldrig løjet.
+
+Ak, År og Ve, og Vold måske,
+    vil smæde dig dit Smykke.
+Dog frisk, min Blomst, end sled ej Slud,
+end skinner Solen, spring kun ud!
+Din Fest idag, din Fødselsdag,
+    et helt rundt År: Til Lykke!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123020">
+<head>
+  <title><num>II.</num>Forunderligt</title>
+  <firstline>Forunderligt</firstline>
+  <source pages="78"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+    Forunderligt
+    at vide sligt
+om en, der snart kan stå og gå,
+og er så stor, og stort klædt på —
+hvor spæd og hjælpeløs hun lå
+    idag for eet År siden:
+Et lille hastigt Åndedrag,
+    som hørtes hele Tiden.
+
+    Og Et især:
+    At Barnet dær
+er det, jeg bar på byrdet Fod,
+skjult i mig, ved min Hjærterod,
+og skænked Kraften af mit Blod
+    og Ilden af min Ånde
+og skiltes som i Dødskamp fra
+    igennem Fødslens Vånde.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123021">
+<head>
+  <title><num>III.</num>Ja, det forstår du ikke nu</title>
+  <firstline>Ja, det forstår du ikke nu</firstline>
+  <source pages="79"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Ja, det forstår du ikke nu,
+    mit Barn, men det er Tingen,
+at senere, når du forstår,
+    så taler sagtens ingen.
+
+Forældre sidder tavse tit,
+    hvor Tale var på Tide.
+Hvad de har levet, lidt og lært,
+    må Barnet ikke vide.
+
+Hvordan var Far, da han var ung?
+    Hvordan var Mor som Pige?
+Barnet banker frygtsomt på
+    ved Æventyrets Rige.
+
+Men stængt er Tavsheds tunge Port —
+    og Barnet står og fryser,
+og spejder gennem Sprækkerne
+    derind hvor Livet lyser.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123022">
+<head>
+  <title><num>IV.</num>Ja, Barn, din Far og jeg var hidtil unge</title>
+  <firstline>Ja, Barn, din Far og jeg var hidtil unge</firstline>
+  <source pages="80"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ja, Barn, din Far og jeg var hidtil unge,
+og Tanken sprang os spændigt over Tunge;
+end leger Lykken mellem vore Hænder,
+og vore Hjærter står i Blomst og brænder.
+
+Men ingen veed den Vej der er ivente.
+Før er det hændt Godtfolk, at Legen endte,
+at Orm bed Blomsten, Regnskyl slukte Gløden.
+Og, skånes vi for Skam, så er der Døden.
+
+Se derfor, Barn, før vi måske forstummer
+i Død, i Dorskhed, eller skamfuld Kummer,
+nu, mens vi kan det, nu er det påtide,
+at vi fortæller dig, hvad du bør vide.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123023">
+<head>
+  <title><num>V.</num>Vi fulgtes gennem hin duftende Lund</title>
+  <firstline>Vi fulgtes gennem hin duftende Lund</firstline>
+  <source pages="81"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Vi fulgtes gennem hin duftende Lund
+    og langs den dughvide Vang;
+i Krattet, som flød på det sølvblege Sund,
+    sad Nattergalen og sang.
+Kastanjerne bar foran Husets Dør
+    højt deres skinnende Kærter,
+og alt var stille som aldrig før
+    om os to skælvende Hjærter.
+
+Og Duften drev gennem Vinduet ind
+    i den hvide, dæmrende Stue;
+da blussed gyldent i Blod og Sind
+    hin fugleflyvende Lue,
+og Sjælen sprang til den kyssende Mund
+    under Hjærternes jublende Latter:
+Du er undfanget, Barn, i en lykkelig Stund,
+    glad Elskovs yndige Datter.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123024">
+<head>
+  <title><num>VI.</num>Og det skal du vide og huske på</title>
+  <firstline>Og det skal du vide og huske på</firstline>
+  <source pages="82"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Og det skal du vide og huske på,
+når nu du voxer og trives:
+Din Moder har båret dig frisk og glad,
+så gladere Mor ej gives.
+
+Og hændte det at min Fod blev træt,
+og Hjærtet sad under Tynge,
+så tænkte jeg på det Liv, jeg bar,
+og gav mig strax til at synge.
+
+Og hildedes jeg af mit hastige Sind,
+og mit trodsige Sind vilde troldes,
+så tænkte jeg på det Liv, jeg bar,
+som intet ondt måtte voldes.
+
+Men frit Løb undte jeg alslags Fryd,
+al frisk og retfærdig Harme,
+thi når mon fødtes Menneskebørn
+for stolte, for levende varme?
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123025">
+<head>
+  <title><num>VII.</num>Ja, du er kommet for sent, dit Skind</title>
+  <firstline>Ja, du er kommet for sent, dit Skind</firstline>
+  <source pages="83"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Ja, du er kommet for sent, dit Skind,
+du skulde ha set din Mor dengang,
+hvor stolt hun gik, hvor rank hun sad,
+og hørt hende, når hun sang.
+
+Hun svulmede som en Rose kun,
+der fyldigt folder sin Rigdom ud
+og dufter netop i dobbelt Mon
+med solbrændt blegnende Hud.
+
+Mens Røstens rigere Toner skjalv
+i det uvist vordendes Dobbeltspil,
+blev dybt i Øjnenes natgrå Hvalv
+ny tindrende Stjærner til.
+
+Og når vi sad og holdt Mørkning lidt,
+lod hun mig føle sit Hjærteslag:
+Et fuglehastigt og flygtigt et
+fornam vi sitrende bag.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123026">
+<head>
+  <title><num>VIII.</num>Dit fuglerappe Hjærte</title>
+  <firstline>Dit fuglerappe Hjærte</firstline>
+  <source pages="84"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Dit fuglerappe Hjærte,
+det gav mig tusend Tanker.
+Jeg synes undertiden nu,
+at mit så ensomt banker.
+
+Det var en angstfuld Rigdom,
+en sød og livsfyldt Smerte.
+Jeg smilte, når du stødte fast
+med Foden til mit Hjærte.
+
+Hvor var det varmt og trøstigt
+i Verdens Mulm og Kulde
+at vandre med dit skjulte Liv,
+der groede som det skulde.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123027">
+<head>
+  <title><num>IX.</num>Ak Barn, lille Barn, hvad veed du vel om</title>
+  <firstline>Ak Barn, lille Barn, hvad veed du vel om</firstline>
+  <source pages="85"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ak Barn, lille Barn, hvad veed du vel om
+den Ve du voldte mig, før du kom.
+
+Du rev mig og sled mig et helt Døgn rundt.
+Barn, det gjorde så dødelig ondt.
+
+Som om Hjærtet blev splittet og Knoklerne sprængt —
+vanvittigt værre end jeg havde tænkt.
+
+Kostbar at købe, du Frugt af mit Skød.
+Men den, som jeg fik dig fra, delte min Nød.
+
+Han holdt mig om Nakken og holdt min Hånd,
+mens trodsig du sprængte de blødende Bånd.
+
+Ømt strålte ned til mig hans faste Blik,
+med Tålmod og Styrke hver Fredstid jeg fik.
+
+Så kom da den sidste Kamp, hård kan du tro —
+men salig, lyksalig den sejrrige Ro.
+
+Et Barn født til Verden og lagt i Ens Favn:
+Fredsfyrste, Underlig er dets Navn.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123028">
+<head>
+  <title><num>X.</num>Stoltere blev ingen Fyrste fød</title>
+  <firstline>Stoltere blev ingen Fyrste fød</firstline>
+  <source pages="86"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Stoltere blev ingen Fyrste fød,
+end du, vor dejlige Datter.
+Du sprang med Fryd af din Moders Skød,
+din første Lyd var en Latter.
+Selv lo jeg højt ved det sære Syn,
+mit Hjærte flammed af Livets Lyn.
+
+<nonum>    <sc>Hun:</sc></nonum>
+Menneske var du af Åsyn strax,
+en Glæde jeg aldrig glemmer,
+så blank og rank som et Blomsterax,
+med kåde, smidige Lemmer.
+Men Øjnene blinked dunkeltblå,
+du havde Gåder at gruble på.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123029">
+<head>
+  <title><num>XI.</num>Den Luft, som mægtigt berusende</title>
+  <firstline>Den Luft, som mægtigt berusende</firstline>
+  <source pages="87"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Den Luft, som mægtigt berusende
+strax fyldte din spæde Lunge,
+og Lydene, der kom brusende,
+ja tumlede fra din Tunge.
+
+Mens Årernes Lyd, den rindende,
+så pludselig var forstummet,
+og alting underligt skinnende
+stod svimlende fjærnt i Rummet.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123030">
+<head>
+  <title><num>XII.</num>Ånded du og talte</title>
+  <firstline>Ånded du og talte</firstline>
+  <source pages="88"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ånded du og talte,
+hørte du og såe
+første Gang de Gåder,
+<i>vi</i> selv grubler på, —
+dem, vi stadig mindre kan forstå?
+
+Frøs du og var nøgen,
+nu, da du blev fri,
+længtes efter Fængslet,
+du var fostret i —
+efter al den Drøm, som var forbi?
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123031">
+<head>
+  <title><num>XIII.</num>Nej, du længtes efter Frihed</title>
+  <firstline>Nej, du længtes efter Frihed</firstline>
+  <source pages="89"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Nej, du længtes efter Frihed
+med dens Lyst og Nød;
+derfor sprang du med en Latter
+af din Moders Skød.
+Ingens Hjærte fryser,
+dær hvor Livet lyser.
+Grublen ej, men Gærning råder
+Livets bange Gåder.
+
+Barn, bliv ved, som du begyndte
+på din første Dag,
+da du greb din unge Skæbne
+med et Favnetag!
+Blomstre, ja og bløde,
+favne, ja og føde.
+Den, som vover, dær han vilde,
+står ved Livets Kilde.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123032">
+<head>
+  <title><num>XIV.</num>Ak, hvor var du spæd og fin</title>
+  <firstline>Ak, hvor var du spæd og fin</firstline>
+  <source pages="90"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ak, hvor var du spæd og fin,
+en nyfødt lille Pige!
+Aldrig såe en Mor før
+i Yndighed din Lige.
+
+Badet, svøbt og puttet
+lå du i din Vugge,
+let og hastigt åndende
+med små Tilfredshedssukke.
+
+Jeg var altfor dødtræt
+til blot at løfte Nakken, —
+såe kun på det hvide Loft
+og Lampeskærets Flakken,
+
+Fritted ingen Fremtid,
+og husked ingen Vånde —
+vidste kun, mit Barn er født,
+og hørte Barnet ånde.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123033">
+<head>
+  <title><num>XV.</num>Ak, det har du glemt vel</title>
+  <firstline>Ak, det har du glemt vel</firstline>
+  <source pages="91"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ak, det har du glemt vel.
+Husker du slet ikke,
+hvor trygt du lå ved Mors Bryst,
+hvor sødt du fik at drikke?
+Du pustede, du sugede
+med tillidsfulde Blikke.
+
+Du sukkede, du sugede,
+du sank de søde Strømme.
+Mit Livs Fylde fyldte dit,
+og min Drøm dine Drømme —
+lever i det Lønvæld,
+<i>dit</i> Barn engang skal tømme.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123034">
+<head>
+  <title><num>XVI.</num>Tit sad En hos Mor og dig</title>
+  <firstline>Tit sad En hos Mor og dig</firstline>
+  <source pages="92"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Tit sad En hos Mor og dig,
+det er godt at være hjemme;
+de små søde Ting, jeg såe,
+skal jeg aldrig glemme.
+
+Såe den Spædes Puslinghånd
+ubevidst i Ømhed trykke
+dette varme, hvide Bryst —
+mine Læbers Lykke.
+
+Såe den Spædes Øjenlåg
+lukkede mod Brystets fine
+Svulm — som tit jeg selv i Fryd
+havde lukket mine.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123035">
+<head>
+  <title><num>XVII.</num>Ak, men du har gjort mig gammel</title>
+  <firstline>Ak, men du har gjort mig gammel</firstline>
+  <source pages="93"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ak, men du har gjort mig gammel,
+gjort mig grim, du slemme!
+Falmet er min Ungdoms Ynde,
+fattig er min Elskers Lyst.
+Hvad jeg før var stolt af,
+må jeg skamfuld gemme.
+Fint, og fast, og snehvidt
+var mit Jomfrubryst.
+
+Du er nu min Stolthed,
+du er nu hans Glæde.
+Trøst mig med dit kåde Kærtegn,
+jeg kan trænge til lidt Trøst.
+Da jeg såe mig selv forleden,
+kom jeg til at græde.
+Fint og fast og snehvidt
+var mit Jomfrubryst.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123036">
+<head>
+  <title><num>XVIII.</num>Let som Blæsten såe jeg hende vandre</title>
+  <firstline>Let som Blæsten såe jeg hende vandre</firstline>
+  <source pages="94-95"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Let som Blæsten såe jeg hende vandre,
+og jeg vandt mig den jeg vilde,
+brød mig aldrig siden om de andre.
+
+Mig alene gav hun sine Gaver.
+Hendes Hjærte var en Latterkilde
+mellem Rosenhaver.
+
+Men når Kampen kræved Kræfter,
+hjalp hun rådsnar og med Snille,
+drev og drog hun mig: Giv aldrig efter!
+
+Hun er den, der vogted mine Våben,
+den, der ventede mig vågen silde,
+den, hvis Favn barmhjærtigt stod mig åben.
+
+Den, hvis Lønvæld, med mit Lønvæld blandet,
+samlet fremsprang i dit Liv, du lille,
+til et Under over alt det andet.
+
+Hendes Elsker, ja ifald nu dette,
+hun med ham har leget og lidt ilde,
+kasted virkelig den lette
+
+første Skygge: Var så han at ynke?
+Lod hans Glæde sig mon spilde
+ved den første Rynke?
+
+<pb n="95" facs="097.jpg"/>Den, som elsker, har vel Kynne
+til i Rosenbladets Rille
+just at se nyt Under og ny Ynde,
+
+se hint Samlivs Minder bygge
+dobbelt stærke, dobbelt milde
+just i Årets alvorsfulde Skygge.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123037">
+<head>
+  <title><num>XIX.</num>Barn, hør din Fars Ord</title>
+  <firstline>Barn, hør din Fars Ord</firstline>
+  <source pages="96"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Barn, hør din Fars Ord!
+Skjul dit Hjærte, når det brænder,
+hold det, Barn, med begge Hænder,
+til du elsker den du kender,
+den du veed du tror.
+
+Giv så Hjærtet, mens det brænder,
+og dit Liv, imens det gror.
+Giv til den du veed du tror.
+Barn, husk din Mors Ord:
+Giv med begge Hænder.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123038">
+<head>
+  <title><num>XX.</num>Husk det, ja. Men glem det først</title>
+  <firstline>Husk det, ja. Men glem det først</firstline>
+  <source pages="97-98"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Husk det, ja. Men glem det først!
+    Lev kun selv dit Liv, du lille,
+    Tid kan tidsnok gå tilspilde,
+    Nu er alle Tiders Kilde,
+Kilden sprudler, sluk din Tørst!
+    Voxnes Kløgt kan let bedrage,
+    Barnet bruger Barnedage,
+    aldrig vender de tilbage, —
+og, hvad veed vel vi om størst?
+
+Du er Menneske, så godt
+    som vi er det selv, min Pige,
+    Hersker i dit eget Rige
+    og i Rang vi voxnes Lige,
+svagere og mindre blot,
+    lettere til Smil og Tåre,
+    lettere at hjærtesåre —
+    Vi har skanset vore Gårde,
+åbent står dit hvide Slot.
+
+<pb n="98" facs="100.jpg"/>Skulde vi mon bruge Magt,
+    bryde ind og barsk befale
+    i de daggrystille Sale?
+    Ak nej, stille skal vi tale,
+ubemærket holde Vagt,
+    gi dig Fred til Fryd og Smerte,
+    skærme som en nytændt Kærte,
+    mens din Hjærne og dit Hjærte
+prøver sig til Livets Takt.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123039">
+<head>
+  <title><num>XXI.</num>Og, om Sår endda vil værke</title>
+  <firstline>Og, om Sår endda vil værke</firstline>
+  <source pages="99"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Og, om Sår endda vil værke,
+    siden, når du selv skal slås;
+    om vi to, vor Hu tiltrods,
+undertiden lod dig mærke,
+svag var du, og vi de stærke, —
+    Barn, vi ber dig, tilgiv os!
+
+Selve Magten er en Fare,
+    selv bag Kærlighedens Skjold
+    griber Vælde nemt som Vold.
+Intet veed jeg, een Ting bare:
+Eget Liv er svær at vare,
+    andres er det tusendfold.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123040">
+<head>
+  <title><num>XXII.</num>Tvetydigt skælver Skabergudens Gådesmil</title>
+  <firstline>Tvetydigt skælver Skabergudens Gådesmil</firstline>
+  <source pages="100"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Tvetydigt skælver Skabergudens Gådesmil.
+Jeg husker fra din første Tid, hvor tyst du lå;
+kun Hjærnepulsen rørte sig med sælsom Il,
+mens dunkelt frem de ubevidste Øjne såe.
+
+Et Blik dog, et bebrejdende, jeg fandt deri,
+Pulsårens Bølgen syntes mig et angstfuldt Skælv.
+Da steg der i mit Væsens Dyb en Frygt, fordi
+jeg gav iblinde — det, jeg aldrig kendte selv.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123041">
+<head>
+  <title><num>XXIII.</num>Iblinde, ja. Hvem undersøgte Livets Grund</title>
+  <firstline>Iblinde, ja. Hvem undersøgte Livets Grund</firstline>
+  <source pages="101"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Iblinde, ja. Hvem undersøgte Livets Grund,
+hvorfra det kommer, og hvorhen det har at fly?
+Stod Skæbnevalget os to frit i denne Stund,
+så valgte vi dog jublende vort Liv påny.
+
+Ialtfald jeg gik hele Vejen Skridt for Skridt
+med samme Savn og Ængstelser og Sår og Slag,
+led atter med Tålmodighed alt een Gang lidt,
+før jeg med Vilje ofred kun een Fremtidsdag.
+
+Helt ynkeligt faldt ingen end i tredve År,
+mest følte jeg vel Hjærteslaget fuldt af Fryd;
+og lytter jeg, hvor Barnets lille Hjærte slår,
+så kender jeg den uforknytte Hamrelyd.
+
+Iblinde, ja. Hvor strømmede vel Kilden først?
+Gud såe den glide højt i Luften som en Sky.
+Nu svaler den et Blomsterhjærtes unge Tørst:
+Vi tog og gav, thi Livets Lov er Liv påny.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123042">
+<head>
+  <title><num>XXIV.</num>Af Faders Lænd og Moders Liv</title>
+  <firstline>Af Faders Lænd og Moders Liv</firstline>
+  <source pages="102"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Af Faders Lænd og Moders Liv
+til Jordens kolde Hvileskød —
+Vi lyder vel iblinde,
+som vore Fædre lød.
+Det lyner over Bjærgets Top,
+omkring hvis Fod vi kravler,
+men hvem har fundet Vej derop,
+hvem tog om Lovens Tavler?
+
+Vi ser en større Livets Kres,
+end fordum vore Fædre såe,
+men fatter kun desmindre,
+jo mer vi stirrer på.
+Vidunder ud af Under gror
+hver Dag for vore Øjne,
+men ingen kender Kraftens Ord,
+de fandt kun — andre Løgne.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123043">
+<head>
+  <title><num>XXV.</num>Spørger du mig, Barn, om Skibet</title>
+  <firstline>Spørger du mig, Barn, om Skibet</firstline>
+  <source pages="103"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Spørger du mig, Barn, om Skibet,
+der med Sejl som Svanevinger
+i en Skumringstime,
+medens Bølgen klinger,
+farer med de døde
+gennem Mulmets Øde
+ud til Paradisets Morgenrøde?
+
+Spørger du mig, Barn, om Haven,
+hvor Guds Liljer dufter inde,
+og de kære mødes
+under grønne Linde
+for i snehvid Klynge
+jublende at synge,
+hvad de stammed under Støvets Tynge?
+
+Paradisets Blomsterhave
+knustes af de tunge Kloder;
+ilsomt svulmer Mørket
+som af hundred Floder;
+grådigt knitrer Skummet,
+Råbet svandt i Rummet,
+og min Sjæl står skælvende forstummet.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123044">
+<head>
+  <title><num>XXVI.</num>Bølgen bærer dig, du lille</title>
+  <firstline>Bølgen bærer dig, du lille</firstline>
+  <source pages="104"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Bølgen bærer dig, du lille,
+dig og os, og mange fler,
+Millioner Søstre,
+som du aldrig ser.
+Du er Barn, og båret, og du ler.
+
+Gærne viste jeg din Længsel
+Evighedens Lokkeland,
+og jeg spejder, spejder,
+om måske jeg kan:
+Øjner kun det grænseløse Vand.
+
+Hvor de andres Hænder straktes
+jublende mod Havn og By,
+steg kun hvide Skyer,
+sank, og steg påny.
+Samme Jubelskrig — og samme Sky.
+
+I de øde Bølgers Ørken
+driver samlede vi tre;
+kun i Eders Øjne
+er der trygt at se.
+Dær — blev Paradiset gemt måske.
+</poetry>
+</body>
+</text>
+
+<!-- Nummeret er trykt XVII; efter rækkefølgen og indholdsfortegnelsen er det XXVII. -->
+<text id="roerdam2026123045">
+<head>
+  <title><num>XVII.</num>Spørger du mig, Barn, om ham, der skred</title>
+  <firstline>Spørger du mig, Barn, om ham, der skred</firstline>
+  <source pages="105"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Spørger du mig, Barn, om ham, der skred
+trygt fra Bølgetop til Bølgetop,
+ham, der, da den Tvivlende sank ned,
+strakte Hånden ud og drog ham op?
+
+Ham, der, pint, korsfæstet og forladt,
+nådig på sin kongelige Vis,
+loved Røveren: Endnu før Nat
+er du hos mig i mit Paradis?
+
+Ham, der, død, lyslevende dog sad
+midt i de forsagte Venners Kres,
+gav dem Fred, som deres Hjærter bad,
+lærte dem de Ting, der ikke ses?
+
+Ak mit Barn, han kommer ikke mer.
+Folket fejrer ham. En sælsom Fest!
+Nogle græder vel, og andre ler:
+Dær, hvor <i>han</i> stod, står der nu en Præst.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123046">
+<head>
+  <title><num>XXVIII.</num>Kærlighed er den som går på Havet</title>
+  <firstline>Kærlighed er den som går på Havet</firstline>
+  <source pages="106"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Kærlighed er den som går på Havet,
+den som frelser os af Dybets Nød,
+den, som, pint, og svigtet, og korsfæstet,
+kongemyndig bryder Livets Brød,
+ja som, dømt, og død, og dybt begravet,
+står en Dag til vore Hjærters Glød
+genoprejst, lyslevende, barmhjærtig,
+midt iblandt os, der svigted og forskød.
+
+<nonum>    <sc>Hun:</sc></nonum>
+Der er Vej til Edens Have,
+der er Liv, som ler ad Død:
+Elsk, og giv dit Hjærtes Glød,
+elsk, og giv din Gærnings Gave:
+Træd så kun med trøstigt Sind
+under Tvivlens Lynsværd ind,
+Livets Træ med Kraft og Ro
+skal af Dagens Gærning gro,
+og de fire Floder strømme
+dybt i dine Aftendrømme.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123047">
+<head>
+  <title><num>XXIX.</num>Og hvem det er, du skal elske da</title>
+  <firstline>Og hvem det er, du skal elske da</firstline>
+  <source pages="107-108"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Og hvem det er, du skal elske da?
+En stor og forunderlig Flok.
+Se, Barn, og lyt, og grib med din Hånd,
+så finder du dem vist nok.
+
+Elsk dem der gav dig det sælsomme Liv,
+og dem du deler det med,
+og alt som gør denne hvirvlende Jord
+til dit Hjærtes hjemlige Sted.
+
+De Stjærner, der tindrer uendelig Ro
+i dit bekymrede Sind,
+og Blæsten, der synger sin Tusendårssang
+og stryger dig om din Kind.
+
+Og Solen, der svinger sit flammende Hår
+i Verdeners vældige Dans
+og skarlagengløder dit Hjærteblod
+til en Blomst i sin Blomsterkrans.
+
+Og Skyen, der græder barmhjærtigt med
+i din ensomme Længsels Gråd,
+og Månen, der sejler til Sukkenes Land
+med sin gyldne Æventyrbåd.
+
+<pb n="108" facs="110.jpg"/><nonum>    <sc>Hun:</sc></nonum>
+Og Trækfugleflokken, der fløjter forbi
+med de skiftende Tider og År,
+kongeligt brusende Løvfaldsfryd
+og svimlende salig Vår.
+
+Ja, selv den luftigt nynnende Myg,
+som leger dig Sommer i By,
+og det gamle, tålmodige Træ,
+som grønnes hver Vår påny.
+
+Og de troskyldige Blomster med,
+de nikker mildt ved din Sti
+og gir selv den deres søde Duft,
+som går ligegyldigt forbi.
+
+Og elsk din Moder, den gavmilde Jord,
+hvis Liv du lever ved,
+og som i sin store Barmhjærtighed, Barn,
+engang vil skænke dig Fred.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123048">
+<head>
+  <title><num>XXX.</num>Let er at lyde så liflig en Lov</title>
+  <firstline>Let er at lyde så liflig en Lov</firstline>
+  <source pages="109-110"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Let er at lyde så liflig en Lov;
+det tror jeg, det veed jeg du vil.
+Men allermest må du elske dem,
+som trænger mest dertil.
+
+Og det er dem der er skabt som du,
+dine Brødre og Søstre, mit Barn.
+Ak, dær vil du såres og græde tit,
+og dær må du røre ved Skarn.
+
+Men Skarnet udskilles, og Hjærtet slår,
+og Fosteret voxer til
+i samme trangt sluttede Moderliv
+i et underligt Vexelspil.
+
+Og samme trangt sluttede Menneskesjæl
+er spændt i skiftende Glød
+over Slægternes evige Kamp med Gud
+og Sliddet for dagligt Brød.
+
+<pb n="110" facs="112.jpg"/><nonum>    <sc>Hun:</sc></nonum>
+Og Hymner, der overgår Sfærernes Klang,
+står i Længsel på Spotterens Mund,
+og Kærlighed spejder af Haderens Blik
+og venter Befrielsens Stund.
+
+Du favner Guds Søn i den ensomme Sjæl,
+som længselsblødende går;
+den Vin, du medlidende gyder i hans,
+vil bøde <i>dit</i> ondeste Sår.
+
+Og først når du åbner dit Hjærtes Port
+for Slægternes kæmpende Tog,
+forstår du den dobbelte Strids Harmoni,
+Tilværelsens vældige Sprog.
+
+Elsk Himlen og Jorden, den gavmilde Jord,
+det er let, og det veed jeg du vil.
+Men elsk mest dem der er skabt som du;
+det trænger du selv mest til.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123049">
+<head>
+  <title><num>XXXI.</num>Stjærnerne skal du hjælpe at skinne</title>
+  <firstline>Stjærnerne skal du hjælpe at skinne</firstline>
+  <source pages="111"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Stjærnerne skal du hjælpe at skinne
+i det formørkede Hjærte,
+og Blæsten at blæse til Verdens Ende
+med Døgnets Bekymring og Smerte.
+
+Og Solen at ildne det kolde Mod
+og gløde de gustne Kinder,
+og Skyen at rense de støvede Tanker
+med Regn, som løsner og linder.
+
+<nonum>    <sc>Hun:</sc></nonum>
+Og Månen at sejle sin Æventyrbåd
+igennem de søvnige Nætter,
+og Trækfugleflokken at suse med Længsel
+og fløjte fra Mindernes Sletter.
+
+Og Myggen at nynne sit Sommer i By
+i den mest forstokkedes Øre,
+og Blomsten at dufte sin Visdom ind
+i dem, der ikke vil høre.
+
+Og du skal hjælpe din Moder, Jorden,
+at række sin Godheds Gaver
+til dine Brødre og Søstre, mit Barn;
+så blomstrer dit Hjærtes Haver.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123050">
+<head>
+  <title><num>XXXII.</num>Og vi, som støtter dig til at stå</title>
+  <firstline>Og vi, som støtter dig til at stå</firstline>
+  <source pages="112-113"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Og vi, som støtter dig til at stå,
+støt os igen, du lille!
+Du førte os ved din spæde Hånd
+til Livets dybe Kilde.
+
+Finlappen kælker i Nordlysglans
+og hører Jøklerne runge;
+han lytter, som jeg, i sit Hjærtes Fred
+til et Spædbarns lallende Tunge.
+
+Med Mangoblomster i kulsort Hår
+sidder Pigen ved Indiens Floder
+og vysser og vugger sit spæde Barn
+og undrer sig — som din Moder.
+
+Selv Kejseren, der i sin mensvorne Hånd
+knuger Folkeslags Hjærter tildøde,
+må skælve, som vi, når et Barn bare græder,
+og le, når det ler ham imøde.
+
+I alt, hvad vi arbejder for dig,
+og lever i Latter og Tårer,
+går der fra Millioner af Hjærter
+en stigende Strøm til vore.
+
+<pb n="113" facs="115.jpg"/><nonum>    <sc>Hun:</sc></nonum>
+Du bandt os fast i din Fødsels Stund
+til Slægtens kæmpende Kæde;
+du gav os hver med sin Far og Mor
+at juble og at græde.
+
+Det er med mer end Dagen idag,
+at du os mægtigt beriger;
+du skænker os Liv af de sjunkne Slægter
+og dem der syngende stiger.
+
+Døgnet tynger, og Døden truer,
+men du, vor levende Datter,
+hjælper vore frygtsomme Hjærter
+til Livets befriende Latter.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123051">
+<head>
+  <title><num>XXXIII.</num>Det er det, du skal hjælpe til</title>
+  <firstline>Det er det, du skal hjælpe til</firstline>
+  <source pages="114-115"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Det er det, du skal hjælpe til,
+at Livets Latter må høres
+og fylde Hjærter med Kraft og Mod,
+hvor Mennesker virkende røres.
+
+Den exploderer med Dynamitten,
+der sprænger Vej gennem Fjælde;
+den stønner i Damperens Stempelslag,
+der trodser Bølgens Vælde.
+
+Den smælder igennem Fabrikernes Røg,
+fra de lynsnart lydige Remme;
+den surrer fra Jærntråde Jordkloden rundt,
+når de skriver og taler med Stemme.
+
+Den drøner af Grubens sorte Svælg
+og buldrer i Diglens Flammer,
+og knitrer ud af det gloende Jærn
+og runger af Smedens Hammer.
+
+<pb n="115" facs="117.jpg"/>Og løfter Dampen et Grydelåg,
+hør kun, hvor lystigt det skratter.
+Og kan det undre dig? Køkkenet kender
+vel noget til Livets Latter.
+
+Som klinger den grusomt grublende Død
+ubetvingelig dristigt imøde:
+Vi levende tjener det vældige Liv,
+du, Død, kan herske de Døde!
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123052">
+<head>
+  <title><num>XXXIV.</num>Og kaster en Mand sit Værktøj vredt</title>
+  <firstline>Og kaster en Mand sit Værktøj vredt</firstline>
+  <source pages="116-117"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Og kaster en Mand sit Værktøj vredt
+og knytter de svedige Næver,
+ser kun <i>sit</i> Slids korte Vej
+og Døgn bag Døgn, som kræver.
+
+Ham skal du vise Alverdens Værk
+og lære, hvor Takten løfter,
+at han, som planter den fygende Klit
+eller graver de slidsomme Grøfter,
+
+Er Arbejdsbroder af den, hvis Kraft
+fik milelangt Fjæld gennemgravet
+og Lynet lært til at bære sit Bud
+på Bunden af Verdenshavet,
+
+Og begge til ham, hvis Kniv af Flint
+sprang frem under Spadestålet
+og bragte tusendårs Menneskehilsen
+om Arbejdet og om Målet,
+
+Som er at herske den herlige Jord,
+der blev os Mennesker givet,
+og sprænge de Skranker, der skiller os ad,
+og lære de Levende Livet. —
+
+<pb n="117" facs="119.jpg"/>Da vil han gribe sit Værktøj fast
+og trøstig gå lige til Sagen.
+Lad Ryggen krummes, lad Døden true,
+der er dog Mening i Dagen.
+
+Lad Døden true. Han og hans Viv
+med <i>deres</i> legende Datter
+vil ånde dybt imod Aftenstid
+og lytte til Livets Latter.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123053">
+<head>
+  <title><num>XXXV.</num>Dog snakker Blind kun sort om Bål</title>
+  <firstline>Dog snakker Blind kun sort om Bål</firstline>
+  <source pages="118"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Dog snakker Blind kun sort om Bål,
+og Ørkesløs om Yrke.
+Stræk selv og bøj dit Legems Bånd
+til Smidighed og Styrke.
+
+Lær selv at bruge Fod og Hånd
+og forme Ting til Tanker,
+og lyt, når du har endt dit Værk,
+til Pulsen, hvor den banker.
+
+Ja lyt i dine Lungers Blæst,
+som renser og forynger,
+til Hjærtet, hvor det vældigt ler,
+og Blodet, hvor det synger.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123054">
+<head>
+  <title><num>XXXVI.</num>Dagen larmer af Hænders Værk</title>
+  <firstline>Dagen larmer af Hænders Værk</firstline>
+  <source pages="119-122"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Dagen larmer af Hænders Værk,
+men lyt, når de mødige sover,
+så hører du Suset af Tankens Flugt,
+al Jorden jager den over,
+og henter de Levende Visdoms Råd
+fra døde Tider og Mænd
+og bringer Bud imellem Folk og Folk
+om Ting som er større end den.
+
+Og fanger i Menneskeviljens Åg
+Naturens vildt virkende Kræfter
+og flyver foran ad Fremtids Vej
+om Varsler at vandre efter,
+og flyver i Hjærterne ud og ind
+med nye Følelsers Frø,
+og river med Vold det visne bort,
+at ikke vi selv skal dø.
+
+<pb n="120" facs="122.jpg"/><nonum>    <sc>Han:</sc></nonum>
+Den vejer Viljer og dømmer Dåd,
+hvad Styrke de har til at stande,
+hvor fast et Greb, når den fører dem ud
+over Tvivlens hvirvlende Vande.
+Og de, som slap og styrtede dær,
+var dømt med det samme de faldt.
+For levende Viljer og levende Dåd,
+de slipper ikke, trods alt.
+
+Ja, Tanken spejder med lynsnart Blik
+de lydløst glidende Tråde,
+som væver den Enkeltes Væsen ind
+i Verdens vældige Gåde.
+Den viser os, hvor Skyttelen foer,
+og Tråde bandt eller brast —
+kun ikke Hvem der har sat det Garn
+og styrer den Væv så fast.
+
+<pb n="121" facs="123.jpg"/><nonum>    <sc>Hun:</sc></nonum>
+Den stiger Millioner af Mil
+bag Stjærnernes yderste Riger
+og glemmer Lyset den løftede fra,
+for Mørket, hvor den stiger.
+Den svæver i Evigheds Ørken ud,
+så højt over Tidernes Væld,
+at Livet kun ses som et falmende Græs
+på Dødens knoklede Fjæld.
+
+Men se, dær sidder din liden Sjæl
+og løftes af Ørnens Vinge.
+Hvor Tanken stanser, dær stiger den
+og lader sin Latter klinge.
+Og Ørnen selv må sænke sig,
+som Fuglenes Konge vil,
+fra Evighed, fra uendelig Død,
+herned hvor Livet er til.
+
+<pb n="122" facs="124.jpg"/><nonum>    <sc>Han:</sc></nonum>
+De Levendes vældige Tjener kun;
+som fri Fugl flyver den vild.
+Prometheus stjal til Jordens Børn
+hin Brand af Gudernes Ild;
+men Zeus lod ham kaste for Gribbens Klo,
+hans Hjærte af Jærnbånd knuges,
+fordi han ikke stjal den Kunst,
+hvorledes Ild skulde <i>bruges</i>.
+
+Men det skal du lære dig selv, mit Barn,
+og lære din Søster og Broder,
+at bruge Tankens mægtige Flugt
+over Tidens brusende Floder,
+ja, tvinge den til at løfte Jer op,
+så højt, at den kan ikke mer,
+dær, hvor der stråler et stærkere Lys,
+end Ørnens Øjne ser.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123055">
+<head>
+  <title><num>XXXVII.</num>Og stækker en Mand sin Tanke selv</title>
+  <firstline>Og stækker en Mand sin Tanke selv</firstline>
+  <source pages="123-124"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Og stækker en Mand sin Tanke selv,
+fordi den synes ham ringe;
+nåer dog aldrig den inderste Grund
+og kan ikke Sandheden tvinge,
+
+Viis ham, hvorledes de Enkeltes Flugt,
+om end de segner med Klage,
+dog løfter den samlede Menneskehed
+bestandig mod højere Dage,
+
+At hver, der søger Retfærdighed,
+om Sagen end selv synes liden,
+og strider for Sandheds usynlige Løn
+og vover sit Væsen i Striden,
+
+Er Broder til den brændende Sjæl,
+som Årtusend efter Årtusend
+har vist Millioner af Vandrende Vej
+igennem Skæbnernes Brusen,
+
+Og begge til ham, hvis Tegn står frem
+af Teglsten og Ørkenfjælde
+og taler de fjærneste Tiders Sprog
+om Tankens Vilje og Vælde,
+
+<pb n="124" facs="126.jpg"/>Som er at fylke den Kræfternes Hær,
+der blev os Mennesker givet,
+og føre den frem i Folkenes Strid
+og lære de Levende Livet. —
+
+Da våger han trøstig Nat for Nat
+og har bag sin rolige Pande
+den stormfulde Verden: En spejdende Fugl
+ud over Virvarets Vande.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123056">
+<head>
+  <title><num>XXXVIII.</num>Dog taler Døv kun dødt om Klang</title>
+  <firstline>Dog taler Døv kun dødt om Klang</firstline>
+  <source pages="125"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Dog taler Døv kun dødt om Klang,
+og Tankeløs om Tanke.
+Lær selv at sende Tanker ud
+at spejde og at sanke.
+
+Og segner de, send ud påny,
+til en engang dog bringer
+en enkelt Sandheds Olieblad
+på sine trætte Vinger.
+
+Da øjner du vel ydmygt-stolt,
+frigjort fra Rummets Skranker,
+tilsidst engang dit eget Selv
+som en af Livets Tanker.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123057">
+<head>
+  <title><num>XXXIX.</num>Og stod du fattig på den nøgne Jord</title>
+  <firstline>Og stod du fattig på den nøgne Jord</firstline>
+  <source pages="126"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+Og stod du fattig på den nøgne Jord,
+    og gjorde du med egne Hænder
+    dit lune Hus, hvor Ilden brænder,
+dit høje Hus, hvor du som Hersker bor.
+
+Og var din Ånd forvirret under Vold,
+    og fik du friet den itide,
+    og fik du lært den selv at stride
+for egen Fred med eget Sværd og Skjold.
+
+Stort var det. Det gir Stolthed, det gir Magt
+    at gribe Ting og gribe Tanker
+    og forme dem. Dog Hjærtet banker
+først rigt og roligt i en større Takt.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123058">
+<head>
+  <title><num>XL.</num>Indbyg dit Hus til Kammer</title>
+  <firstline>Indbyg dit Hus til Kammer</firstline>
+  <source pages="127"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Indbyg dit Hus til Kammer
+i Folkets brede Hus!
+Da står vel Sten og Stammer
+trods mange Stormes Brus.
+Af tusend Arner næres
+din egen Arnes Bål, —
+af tusend Viljer bæres
+din Vilje mod sit Mål.
+
+Indfør din Ånd i Striden
+for Ånders frie Færd!
+Da kæmper den ved Siden
+ufødte Slægters Hær.
+Årtusenders ædle Døde
+vil sprænge Dødens Bånd
+og genfødt slå og bløde,
+skønt useet, i din Ånd.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123059">
+<head>
+  <title><num>XLI.</num>I Støvets trange Fængsel</title>
+  <firstline>I Støvets trange Fængsel</firstline>
+  <source pages="128"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Han:</sc></nonum>
+I Støvets trange Fængsel
+går Kærligheden ind
+til Ordets dulgte Længsel,
+til Dådens dybe Sind.
+Den frigør bundne Kræfter
+i vældigt Sammenspil
+mod det, de længtes efter
+og lønligt skabtes til.
+
+Den fører Ting og Tanker
+igennem Tvivl og Kiv
+til Hjærtet, hvor det banker,
+og dær først får de Liv.
+Thi er af Dåd, du mægter,
+den størst, at elske stort.
+Det lærte Slægt af Slægter
+i Strid for Livets Port.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123060">
+<head>
+  <title><num>XLII.</num>Ak, Ord gør alting kunstigt, men Liv er ligetil</title>
+  <firstline>Ak, Ord gør alting kunstigt, men Liv er ligetil</firstline>
+  <source pages="129-130"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Hun:</sc></nonum>
+Ak, Ord gør alting kunstigt, men Liv er ligetil.
+Een Gærning, skønt en lille, veed mer end tusend Ord
+om Livet, hvor det gror, om dit Hjærte, hvad det vil.
+
+Tro aldrig, nogen favner alt Jorderig med Et.
+Her går et Barn og græder, af Ensomhed måske:
+Tal til det, trøst det lidt, få den lille til at le.
+
+De gamle tier meget, de gamle fryser tit:
+Gå til dem med din Varme, og glæd dem med din Kraft,
+og spørg, hvad de har stridt, og hvad Skæbner de har haft.
+
+Kræv ikke Skat af andre, men præg din egen Mønt.
+Hin unge Mand, som lider, for han er altfor stærk,
+og hin, som er begyndt just at tvivle på sit Værk —
+
+<pb n="130" facs="132.jpg"/>Den stolte Mø, der smykket går ind til Livets Dans,
+og hun, der stængtes ude, og Stakkelen, der faldt,
+og den, hvis rige Krans nu er visnet overalt —
+
+Hvert Menneske, du møder i Livets ud og ind,
+er dem, som <i>du</i> just mægter, når kun du ret forstod,
+at vise Søstersind og Barmhjærtighed imod.
+
+Så skal, hvergang en Sorgfuld går trøstet fra din Dør,
+hvergang du gav en Gammel lidt Ungdom af dig selv,
+dit Væsens trange Hvælv hvælves videre end før.
+
+Og ser du så til Lysets og Mørkets favre Strid,
+og veed, den Dag vil komme, da du skal intet se:
+Den Tid, den Hviletid — og dit Hjærte, det vil le.
+</poetry>
+</body>
+</text>
+
+<text id="roerdam2026123061">
+<head>
+  <title>Ingen Krans af Verdenstanker</title>
+  <firstline>Ingen Krans af Verdenstanker</firstline>
+  <source pages="131"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>    <sc>Begge:</sc></nonum>
+Ingen Krans af Verdenstanker,
+intet Evighedens Anker,
+ingen Guddoms Flammevinge
+har vi haft og kunnet bringe.
+
+Kun, hvad vi to i Forening
+syntes gav vort Liv lidt Mening,
+Tanker, som vi selv har øvet,
+Tro, hvis Trøst vi selv har prøvet.
+
+Frugter af vor egen Have.
+Tag dem, skønt en ydmyg Gave.
+Sved end Frosten, bed end Blæsten,
+modne blev de dog vel næsten.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+</workbody>
 </kalliopework>
