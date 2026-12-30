@@ -1,5 +1,89 @@
 # Minerva 1789, bind 15–18
 
+## Bind 15 · [#2403](https://github.com/thabz/Kalliope/issues/2403) · 30. december 2026
+
+[Import af januar–marts](https://github.com/thabz/Kalliope/pulls?q=head%3Aminerva-1789-bind-15).
+Året har nu 60 tekster. Den tidligere undersøgelse nedenfor dokumenterer
+kildehullet. Følg [#3209](https://github.com/thabz/Kalliope/issues/3209)
+for de manglende sider. Dette afsnit afløser den tidligere status.
+
+### Sider og udvalg
+
+Alle 418 farvebilleder fra [University of Michigan, Google Books](https://books.google.com/books?id=oVo3AAAAMAAJ)
+er gennemset. [Titelblad 004](https://kalliope.org/facsimiles/tidsskrifterdk/1789-minerva-15/004.jpg)
+er kontrolleret og beskåret til 504 × 887 uden rotation. Ingen rettelsesliste
+fundet. Indholdsfortegnelsen på 006–007 har blå linkfelter. Udvalget er
+kontrolleret mod selve teksterne og [årgang 4](https://uforbederlig.dk/tidsskrifter/Minerva-4aarg.htm).
+Billednumrene i tabellen begynder ved 000.
+
+| Måned | Trykt side | Billedfil | Tekst |
+| --- | --- | --- | --- |
+| Januar | 93–118 | 100–125 | F. Plum, *Griselde* |
+| Februar | 237–238 | 246–247 | Rasmus Frankenau, *Opmuntring til Glæde* |
+| Februar | 238–239 | 247–248 | O. D. v. Staffeldt, *Amor i Triumph* |
+| Marts | 387–392 | 380–385 | *Amors Hevn* |
+| Marts | 392–395 | 385–388 | *Til mine Venner* |
+| Marts | 402 | 395 | *Epigram*, signeret M..... |
+
+S. 1–127 svarer til 008–134, med »091« på s. 109. Efter blank verso
+på 135 gentager 136 begyndelsen af s. 127 med yderligere stof under
+»Skuepladsen«. S. 128–368 følger på 137–377, s. 385–418 på 378–411.
+De [to](https://kalliope.org/facsimiles/tidsskrifterdk/1789-minerva-15/377.jpg)
+[nabosider](https://kalliope.org/facsimiles/tidsskrifterdk/1789-minerva-15/378.jpg)
+bekræfter springet 368–385. Prams *Olindo og Sophronia* s. 325–386 er
+udeladt i sin helhed. Hullet er registreret i XML med henvisning til
+[#3209](https://github.com/thabz/Kalliope/issues/3209). Årets status er
+`incomplete`. Der er ikke rekonstrueret tekst.
+
+Uden for udvalget falder selvstændig prosa, omslagsdigte og korte citater
+i prosa, bl.a. s. 59 samt et afbrudt Ewald-citat på s. 81–82 i *Hvad er
+det at leve?* med »o. s. v.«. Mindeteksten om Karen Suhm s. 395–401 er
+prosa.
+
+### Ophav og forlæg
+
+- [Nyerups register (1801)](https://www.kb.dk/e-mat/dod/130020877678.pdf)
+  under Plum og Staffeldt støtter identifikationen af de to underskrivere.
+  Plums strofe 1–96 følger strofe 5–100 i Nicolays
+  [*Griselde an meine Frau* (1788), s. 3–36](https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN730555569)
+  fra præsentationen af grev Anton til sønnens fødsel. Plum udelader
+  dedikationen og har fire slutstrofer uden modstykke i trykket.
+  I strofe 39 er »verhängtem« delvist udvisket. Læsningen støttes af
+  [1792-udgaven, s. 94](https://www.digitale-sammlungen.de/de/view/bsb10057200?page=98).
+  Hvilken udgave Plum benyttede, er uafklaret.
+- F........ er Rasmus Frankenau. Alle seks strofer har samme rækkefølge i
+  [1815-trykket](https://kalliope.org/da/text/frankenau2019041248).
+  Variantlinket går dertil. [1826](https://kalliope.org/da/text/frankenau2001101606)
+  er allerede forbundet til 1815. Korpusudtrækkets tidligere id
+  anonym2001101606 er nu et alias. Det interne forlægslink følger
+  [Hölty](https://kalliope.org/da/text/holty2018070701).
+- Staffeldt udfolder [Kleists ni linjer](https://www.textgridrep.org/browse/r0ds.0)
+  til 16 med samme syn, Nestor, Bourbon og undtagelsen Frederik.
+  Se [1756, s. 149](https://www.v-kleist.com/ec/EC_v_Kleist_Gedichte%201756.pdf#page=165).
+  Originalen er indsat efter [1776-udgaven, s. 79](https://digital.ub.uni-paderborn.de/ihd/content/zoom/3354107).
+  Alle tre identificerede oversættelser i bind 15 har nu interne forlægslinks.
+- De tre martsbidrag står uden sikker identifikation af forfatteren.
+  *Amors Hevn* følger digtets titel frem for indholdslistens »Armors«.
+
+### Korrektur
+
+Både første og uafhængig anden korrektur er udført i gpt-6.3-astra mod
+39 forskellige billeder, 41 tekstsideforekomster og 871 verslinjer.
+Genkontrol af rettelser 2026-12-30T07:18:34Z, kandidatkontrol
+2026-12-30T07:20:11Z. Billedkilden er enkeltvise Google-JPEG-filer.
+Tesseract PSM 3 og 6 supplerede billedlæsningen af samtlige tekstsider.
+Årsfilens bind 15 blev analyseret samlet i en separat projektion uden
+tekstfilter. Af 468 kandidater angik 445 mellemrum, 22 enkeltbogstaver og
+én »faae«. De 29 strukturfund omfattede 22 mulige indryk, fem usikre
+geometrimålinger og to mulige strofegrænser. Alle er vurderet mod trykket.
+
+*Griselde* har 100 nummererede sekslinjede strofer med sidste vers
+indrykket og en streg efter strofe 96. I strofe 90 er et muligt citattegn
+før »Hans Kys« utydeligt. De følgende digte har henholdsvis 6 × 4, 16,
+144, 77 + 4 og 6 vers. Bevar »End skingre«, »bereder«, særindrykket
+»Ja evigt« og den sænkede midterstjerne før de sidste fire vers af
+*Til mine Venner*. I *Epigram* slutter tredje vers »Nar;«.
+
 ## Bind 16–18 · [#2537](https://github.com/thabz/Kalliope/issues/2537) · 23. december 2026
 
 [PR #2990](https://github.com/thabz/Kalliope/pull/2990) føjer 54 tekstposter
