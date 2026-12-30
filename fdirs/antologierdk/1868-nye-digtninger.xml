@@ -90,6 +90,9 @@ Nu sidder jeg i Ro.
   <subtitle>(1864.)</subtitle>
   <firstline>Maa jeg komme, naar Freden sit Klædebon</firstline>
   <source pages="3-4"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -132,6 +135,9 @@ Ved din Fod under skjærmende Bøg.
   <title>I Mikkelbryggersgade</title>
   <firstline>Der stod to Børn paa Gaden</firstline>
   <source pages="4-6"/>
+  <places>
+    <place ref="mikkel-bryggers-gade" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -260,6 +266,13 @@ Der sig frem i Natten sneg. —
   <title>Hvis den vinder</title>
   <firstline>Hvor Lazzaroner sole</firstline>
   <source pages="9-11"/>
+  <places>
+    <place ref="capri" relation="mentioned"/>
+    <place ref="gudbrandsdalen" relation="mentioned"/>
+    <place ref="seine" relation="mentioned"/>
+    <place ref="peder-hvitfeldts-straede" relation="mentioned"/>
+    <place ref="rosengaarden-copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -418,6 +431,11 @@ For dit Barn en sælsom Magt.
   <title>Zigeunerliv</title>
   <firstline>De spanske Bjerges Tinder staae</firstline>
   <source pages="16-34"/>
+  <places>
+    <place ref="ebro-valley" relation="setting" primary="true"/>
+    <place ref="spain" relation="setting"/>
+    <place ref="ebro" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -898,6 +916,10 @@ At følge Sporet, hun har traadt.
   <title>Ischia</title>
   <firstline>Deilig er Du, Ischia, naar Du dølger</firstline>
   <source pages="39-41"/>
+  <places>
+    <place ref="ischia" relation="subject" primary="true"/>
+    <place ref="ponza" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -964,6 +986,12 @@ Du fortryller, — men Du stemmer ei.
   <title>Frederiksdal</title>
   <firstline>Jeg kjender en Plet høit oppe mod Nord</firstline>
   <source pages="42-45"/>
+  <places>
+    <place ref="frederiksdal" relation="subject" primary="true"/>
+    <place ref="furesoe" relation="setting"/>
+    <place ref="hjortholm-furesoe" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1046,6 +1074,14 @@ Af Solglimtets Guld og Taagernes Slør
   <title>Blomsterne</title>
   <firstline>Der fløi et Brev fra Hjemmet</firstline>
   <source pages="45-48"/>
+  <places>
+    <place ref="egoe" relation="mentioned"/>
+    <place ref="procida" relation="mentioned"/>
+    <place ref="gaeta" relation="mentioned"/>
+    <place ref="vesuvius" relation="mentioned"/>
+    <place ref="monte-nicola" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1508,6 +1544,10 @@ Indtil i Klarhed Bølgerne blinke.
   <title>De Forelskede</title>
   <firstline>I Sommeraft’nens milde</firstline>
   <source pages="87-92"/>
+  <places>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2738,6 +2778,16 @@ I drage foran os til Gud!
   <title>Jule Aften i Rom 1837</title>
   <firstline>Boe vi langt fra Fædreland</firstline>
   <source pages="169-170"/>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+    <place ref="colosseum" relation="mentioned"/>
+    <place ref="norreport-copenhagen" relation="mentioned"/>
+    <place ref="north-pole" relation="mentioned"/>
+    <place ref="mount-etna" relation="mentioned"/>
+    <place ref="hekla" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2789,6 +2839,9 @@ Frit sig Hjertet til Tungen betroer!
   <title>Rom 1842</title>
   <firstline>Did hvor Ægers Døttre dandse glade</firstline>
   <source pages="171"/>
+  <places>
+    <place ref="rome" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2875,6 +2928,12 @@ Med Lid til den øverste Dommer.
   <title>1849</title>
   <firstline>Er nu Ragnarokr kommen brat</firstline>
   <source pages="173-174"/>
+  <places>
+    <place ref="helheim" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2915,6 +2974,9 @@ Uden Dig ei Spurv til Jord kan falde!
   <title>Ved et Bryllup</title>
   <firstline>I denne Assemblee</firstline>
   <source pages="175-176"/>
+  <places>
+    <place ref="parnassus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3068,11 +3130,20 @@ Et Minde om, at Du hos os var hjemme.
 </body>
 </text>
 
-<text id="hansenc2026122911" author="hansenc">
+<text id="hansenc2026122911" author="hansenc" variant="hansenc2026122202">
 <head>
   <title>Februar 1864</title>
   <firstline>Danmark skal nu i din Bøgeskygge</firstline>
   <source pages="180-182"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="germany" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+    <place ref="hungary" relation="mentioned"/>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="asgard" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3137,6 +3208,10 @@ Trøstigt kjæmpe vi for Arv og Ære!
   <title>August 1864</title>
   <firstline>Mon nogen Dansk for Alvor vel kan troe</firstline>
   <source pages="182-184"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3266,11 +3341,15 @@ I Paradis’ Morgenrøde.
 </body>
 </text>
 
-<text id="hansenc2026122914" author="hansenc">
+<text id="hansenc2026122914" author="hansenc" variant="hansenc2026122203">
 <head>
   <title>Sang for Kunstnersamfundet</title>
   <firstline>Som Fuglen under Himlens Høieloftstag</firstline>
   <source pages="187-189"/>
+  <places>
+    <place ref="tower-of-babel" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3329,6 +3408,9 @@ Men Kunstens Blomst skal varsle om Vaar for Nordens Aand.
   <subtitle>(Beslaglagt af Bestyrelsen.)</subtitle>
   <firstline>Blæs nu Fanfare</firstline>
   <source pages="189-191"/>
+  <places>
+    <place ref="charlottenborg-palace" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3389,6 +3471,11 @@ Hver Dag.
   <title>September 1866. I en svensk Dames Dagbog</title>
   <firstline>Tvende Gange Danmark maatte staae</firstline>
   <source pages="191-192"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3471,6 +3558,9 @@ Indbildt Dyd betalt med Renter.
   <title>Til den danske Bonde</title>
   <firstline>Du danske Bondemand! Du fik</firstline>
   <source pages="195-197"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3537,6 +3627,9 @@ Da skal Du vorde Danmarks Moder.
   <title>Hans Tjellesen Schmidt</title>
   <firstline>Han var ikke andet end Menigmand</firstline>
   <source pages="198-199"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3971,6 +4064,12 @@ Men vist hun efter Solen længes.
   <title>For Danmark</title>
   <firstline>Til Jorsal, Miklagaard og Rom</firstline>
   <source pages="212-214"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="jerusalem" relation="mentioned"/>
+    <place ref="constantinople" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4037,6 +4136,10 @@ Og Seiren skal han vinde.
   <title>Chr. Richardts Afskedsqvad</title>
   <firstline>Ak, Verden er dog en Jammerdal</firstline>
   <source pages="215-216"/>
+  <places>
+    <place ref="koege" relation="mentioned"/>
+    <place ref="frederikshavn" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4101,6 +4204,9 @@ Forhen Fladstrand.
   <subtitle>der blev overrakt Hendes kongelige Høihed Storfyrstinde <w>Dagmar</w> i Anledning af Formælingen, og indeholdt Digte af flere af vore bekjendteste Forfattere og Afbildninger af danske Mindesmærker og Egne.</subtitle>
   <firstline>Hvide Blade, som med Duevinger</firstline>
   <source pages="217-218"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4149,6 +4255,9 @@ Og med Hjemmets Trøst til Dagmar naae.
   <subtitle>(1833.)</subtitle>
   <firstline>Modtag min Tak, min kundskabsrige Ven</firstline>
   <source pages="219-221"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4222,6 +4331,10 @@ Levvel! Endnu engang, min Tak for Bogen!
   </subtitle>
   <firstline>At min Hr. Ven tilsidst fik Ret</firstline>
   <source pages="222-225"/>
+  <places>
+    <place ref="vesterbro" relation="setting" primary="true"/>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4398,6 +4511,9 @@ Fidelin lin—la!“
   </subtitle>
   <firstline>Idag den syv og tyvende vises</firstline>
   <source pages="229-230"/>
+  <places>
+    <place ref="strandvejen" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4489,8 +4605,7 @@ Saaledes hen uden Liv, saaledes døe uden Død!
 
 <section author="levetzow">
 <head>
-  <title>J.</title>
-  <subtitle>(Forf. til „En ung Piges Historie“.)</subtitle>
+  <title>J. Forf. til „En ung Piges Historie“.</title>
 </head>
 <content>
 
@@ -4683,6 +4798,9 @@ Saaledes hen uden Liv, saaledes døe uden Død!
   <toctitle><num>1.</num>I Midnatstimen Nytaarsnat</toctitle>
   <firstline>Hør! Klokken hist i Taarnet slaaer</firstline>
   <source pages="264-265"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4737,6 +4855,10 @@ Slaaer over Dødsvælg Broen!
   <toctitle><num>2.</num>Kong Frederiks Minde</toctitle>
   <firstline>Lyd nu vor Mindesang</firstline>
   <source pages="266-267"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4791,6 +4913,9 @@ Vorde Du lig!“
   <toctitle><num>3.</num>Naar danske Mænd i Skjærsommer blid</toctitle>
   <firstline>Naar danske Mænd i Skjærsommer blid</firstline>
   <source pages="268-269"/>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4912,6 +5037,9 @@ Min Ida! vi vil aldrig skilles meer!
   <title>Gjenboersken</title>
   <firstline>Smukke Pige, Du, hvem jeg i Stilhed</firstline>
   <source pages="272-284"/>
+  <places>
+    <place ref="orient" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5361,6 +5489,9 @@ At jeg er hos Dig i Himlen.“
   <subtitle>Romanze.</subtitle>
   <firstline>See, denne høie Himmelhvælving</firstline>
   <source pages="290-293"/>
+  <places>
+    <place ref="provence" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5454,6 +5585,10 @@ Thi paa hans mørke Klædning straaled
   <title>Gry</title>
   <firstline>Det gryer! Endnu er Mørket tæt og tykt</firstline>
   <source pages="294-301"/>
+  <places>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="baltic-sea" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5630,6 +5765,11 @@ Vi har et Land at tabe eller vinde.
   <title>Helene</title>
   <firstline>Hvor Kullen steiler mod stormende Sø</firstline>
   <source pages="302-304"/>
+  <places>
+    <place ref="kullaberg" relation="setting" primary="true"/>
+    <place ref="zealand" relation="setting"/>
+    <place ref="kattegat" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5784,6 +5924,12 @@ De stærke Klokkeslag.
   <title>Ved en Vens Afreise til Grækenland</title>
   <firstline>Ofte til Minde jeg drages endnu</firstline>
   <source pages="308-311"/>
+  <places>
+    <place ref="greece" relation="subject" primary="true"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="acropolis-athens" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5873,6 +6019,17 @@ Ydmygt har skikket hen.
   <title>Reiselængsel</title>
   <firstline>Til Tryllelandet ved Alpernes Fod</firstline>
   <source pages="311-313"/>
+  <places>
+    <place ref="italy" relation="subject" primary="true"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="adriatic-sea" relation="mentioned"/>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="st-marks-basilica" relation="mentioned"/>
+    <place ref="milan" relation="mentioned"/>
+    <place ref="milan-cathedral" relation="mentioned"/>
+    <place ref="st-peters-basilica" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6034,6 +6191,10 @@ Igjen i de Levendes Land.
   <title>Smeden i Ruhla</title>
   <firstline>Landgreve Ludvig foer en Dag paa Jagt</firstline>
   <source pages="317-324"/>
+  <places>
+    <place ref="ruhla" relation="setting" primary="true"/>
+    <place ref="thuringia" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6199,6 +6360,11 @@ Ei trænger til den anden og den tredie:
   <title>Soldaten i Georgsfortet</title>
   <firstline>Til Georgsfortet bragtes der en irsk</firstline>
   <source pages="324-334"/>
+  <places>
+    <place ref="georgsfortet" relation="setting" primary="true"/>
+    <place ref="india" relation="setting"/>
+    <place ref="england" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6462,6 +6628,9 @@ Var Livets Kraft — snart laae han i sin Grav.
   <title>Kampen</title>
   <firstline>Solen sig hæver af Mimers Væld</firstline>
   <source pages="335-336"/>
+  <places>
+    <place ref="valhalla" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6510,6 +6679,9 @@ De Vikinger bolde.
   <title>Kong Hakes Liigfærd</title>
   <firstline>Tungt ruger Natten mørk over Sø</firstline>
   <source pages="337-339"/>
+  <places>
+    <place ref="valhalla" relation="setting"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6577,6 +6749,11 @@ Nu styred Drotten i Valhal ind.
   <title>Stærkodder hos Kong Ingild</title>
   <firstline>Kong Ingild gjorde Gilde; det var saa stolt en Fest</firstline>
   <source pages="339-353"/>
+  <places>
+    <place ref="lejre" relation="setting" primary="true"/>
+    <place ref="zealand" relation="setting"/>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7112,6 +7289,9 @@ Dine Blomster — og Du!
   <title>Juleaften 1864</title>
   <firstline>Min Hilsen først ved Julens Fest</firstline>
   <source pages="360-362"/>
+  <places>
+    <place ref="copenhagen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7407,6 +7587,10 @@ En dygtig Latter er saa sund!
   <firstline>Mørk var Natten, tung var Skyen</firstline>
   <dates><event>1867-11-03</event></dates>
   <source pages="370-373"/>
+  <places>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="castalian-spring" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -7491,6 +7675,32 @@ Som Beundrere — og <w>Venner!</w>
   <subtitle>(En Fortælling paa Riim.)</subtitle>
   <firstline>Decemberstormen Sneen feied</firstline>
   <source pages="373-391"/>
+  <places>
+    <place ref="copenhagen" relation="setting" primary="true"/>
+    <place ref="norrevold-copenhagen" relation="setting"/>
+    <place ref="vesterport-copenhagen" relation="setting"/>
+    <place ref="church-of-our-lady-copenhagen" relation="mentioned"/>
+    <place ref="vestergade-copenhagen" relation="setting"/>
+    <place ref="norrebro" relation="setting"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+    <place ref="lolland" relation="mentioned"/>
+    <place ref="falster" relation="mentioned"/>
+    <place ref="aeroe" relation="mentioned"/>
+    <place ref="geneva" relation="mentioned"/>
+    <place ref="florence" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="mount-etna" relation="mentioned"/>
+    <place ref="vesuvius" relation="mentioned"/>
+    <place ref="osterbro" relation="setting"/>
+    <place ref="studiestraede" relation="setting"/>
+    <place ref="norregade-copenhagen" relation="mentioned"/>
+    <place ref="round-tower-copenhagen" relation="mentioned"/>
+    <place ref="rosenborg-castle" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

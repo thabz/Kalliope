@@ -42,6 +42,12 @@
     <parent ref="greek-underworld"/>
     <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
+  <place id="acropolis-athens">
+    <name>Akropolis i Athen</name>
+    <type>citadel</type>
+    <parent ref="athens"/>
+    <!-- Nye Digtninger (1868), s. 308-311. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="adriatic-sea">
     <name>Adriaterhavet</name>
     <canonical-name>Adriatic Sea</canonical-name>
@@ -56,6 +62,12 @@
     <type>sea</type>
     <alias>Ægæerhavet</alias>
     <parent ref="mediterranean-sea"/>
+  </place>
+  <place id="aeroe">
+    <name>Ærø</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="africa">
     <name>Afrika</name>
@@ -1441,6 +1453,12 @@
     <name>Ebro</name>
     <type>river</type>
   </place>
+  <place id="ebro-valley">
+    <name>Ebrodalen</name>
+    <type>valley</type>
+    <parent ref="spain"/>
+    <!-- Nye Digtninger (1868), s. 16-34. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="eckernfoerde-bay">
     <name>Eckernförde Fjord</name>
     <wikidata>Q524958</wikidata>
@@ -1466,6 +1484,11 @@
     <name>Egeløkke</name>
     <type>estate</type>
     <!-- Ude og Hjemme, s. 403-404. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="egoe">
+    <name>Egø</name>
+    <type>locality</type>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="egypt">
     <name>Egypten</name>
@@ -1626,6 +1649,12 @@
     <type>locality</type>
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 28. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="falster">
+    <name>Falster</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="fano">
     <name>Fanø</name>
@@ -1859,6 +1888,12 @@
     <parent ref="zealand"/>
     <note>Lokaliteten ved Furesøen nordvest for København.</note>
   </place>
+  <place id="frederikshavn">
+    <name>Frederikshavn</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 215-216. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="frederikssund">
     <name>Frederikssund</name>
     <type>town</type>
@@ -2066,6 +2101,12 @@
     <type>town/comune</type>
     <alias>Gensano</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="georgsfortet">
+    <name>Georgsfortet</name>
+    <type>fort</type>
+    <parent ref="india"/>
+    <!-- Nye Digtninger (1868), s. 324-334. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="germany">
     <name>Tyskland</name>
@@ -2661,6 +2702,12 @@
     <wikidata>Q1810963</wikidata>
     <type>palace</type>
     <alias>Hirschholm</alias>
+  </place>
+  <place id="hjortholm-furesoe">
+    <name>Hjortholm</name>
+    <type>castle ruin</type>
+    <parent ref="zealand"/>
+    <!-- Nye Digtninger (1868), s. 42-45. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="hjorungavag">
     <name>Hjørungavåg</name>
@@ -3829,6 +3876,12 @@
     <parent ref="north-america"/>
     <!-- H.C. Andersen, Samlede Skrifter XV, s. 65–66 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
+  <place id="mikkel-bryggers-gade">
+    <name>Mikkel Bryggers Gade</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 4-6. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="milan">
     <name>Milano</name>
     <canonical-name>Milan</canonical-name>
@@ -3915,6 +3968,11 @@
     <wikidata>Q1729630</wikidata>
     <type>mountain</type>
     <alias>Albanerbjerg</alias>
+  </place>
+  <place id="monte-nicola">
+    <name>Monte Nicola</name>
+    <type>mountain</type>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="monte-solaro">
     <name>Monte Solaro</name>
@@ -4342,6 +4400,12 @@
     <parent ref="copenhagen"/>
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="norregade-copenhagen">
+    <name>Nørregade i København</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="norreport-copenhagen">
     <name>Nørreport</name>
     <type>historical site</type>
@@ -4354,6 +4418,12 @@
     <alias>Vejle Nørreskov</alias>
     <parent ref="vejle"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 28, 67, 101. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="norrevold-copenhagen">
+    <name>Nørrevold</name>
+    <type>fortification</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="north-america">
     <name>Nordamerika</name>
@@ -4642,6 +4712,12 @@
     <type>city</type>
     <parent ref="italy"/>
   </place>
+  <place id="peder-hvitfeldts-straede">
+    <name>Peder Hvitfeldts Stræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 9-11. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="pere-lachaise">
     <name>Père Lachaise</name>
     <type>cemetery</type>
@@ -4772,6 +4848,12 @@
     <alias>Agro Pontino</alias>
     <parent ref="italy"/>
   </place>
+  <place id="ponza">
+    <name>Ponza</name>
+    <type>island</type>
+    <parent ref="italy"/>
+    <!-- Nye Digtninger (1868), s. 39-41. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="port-arthur">
     <name>Port Arthur</name>
     <type>city</type>
@@ -4807,6 +4889,12 @@
     <canonical-name>Prague</canonical-name>
     <wikidata>Q1085</wikidata>
     <type>city</type>
+  </place>
+  <place id="procida">
+    <name>Procida</name>
+    <type>island</type>
+    <parent ref="italy"/>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="provence">
     <name>Provence</name>
@@ -5073,6 +5161,12 @@
     <alias>Rosenborg</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="rosengaarden-copenhagen">
+    <name>Rosengården</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 9-11. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="rosenvold">
     <name>Rosenvold</name>
     <type>manor</type>
@@ -5155,6 +5249,12 @@
     <type>island</type>
     <alias>Rygen</alias>
     <parent ref="baltic-sea"/>
+  </place>
+  <place id="ruhla">
+    <name>Ruhla</name>
+    <type>town</type>
+    <parent ref="thuringia"/>
+    <!-- Nye Digtninger (1868), s. 317-324. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="rungsted">
     <name>Rungsted</name>
@@ -6069,6 +6169,12 @@
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 16-20. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="strandvejen">
+    <name>Strandvejen</name>
+    <type>road</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 229-230. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="strasbourg">
     <name>Strasbourg</name>
     <wikidata>Q6602</wikidata>
@@ -6081,6 +6187,12 @@
     <type>street</type>
     <parent ref="copenhagen"/>
     <!-- A.C. Meyer: »Don Juan i Saksogade« (1911), s. 105-106. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
+  <place id="studiestraede">
+    <name>Studiestræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="stuttgart">
     <name>Stuttgart</name>
@@ -6733,6 +6845,12 @@
     <alias>Vestergade</alias>
     <parent ref="copenhagen"/>
     <!-- H.C. Andersen, Samlede Skrifter XV, s. 199 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="vesterport-copenhagen">
+    <name>Vesterport</name>
+    <type>fortification</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="vestervig">
     <name>Vestervig</name>
