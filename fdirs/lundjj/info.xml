@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lundjj" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Jacob Johan</firstname>
+    <lastname>Lund</lastname>
+    <alternative>J.J. Lund</alternative>
+  </name>
+  <!-- https://runeberg.org/dbl/10/0433.html og https://slaegtsbibliotek.dk/920082.pdf#page=15 -->
+  <period>
+    <born>
+      <date>1725-03-02</date>
+      <place>Sønder Jernløse</place>
+    </born>
+    <dead>
+      <date>1798-07-12</date>
+      <place>Stege</place>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>LJJLund</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
