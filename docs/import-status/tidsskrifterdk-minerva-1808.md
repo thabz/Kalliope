@@ -15,6 +15,7 @@ Begge ark er på 16 sider. Springet er trykkets egen paginering.
 ## Udvalg og korrektur
 
 Alle 214 billeder er gennemgået. Intet rettelsesark fundet.
+Omslagsdigte er udeladt efter [afgrænsningen i #2091](https://github.com/thabz/Kalliope/issues/2091).
 Et kort salmecitat på billede 063 og runegengivelsen på 069 er udeladt.
 
 - S. 288–289. C. N. Krarups mindedigt over C. G. Raffn, 29 centrerede vers.
@@ -27,3 +28,25 @@ Et kort salmecitat på billede 063 og runegengivelsen på 069 er udeladt.
 
 Alle 14 poster er læst to gange mod billederne, heraf én gang uafhængigt.
 Årgangens status skyldes fortsat hullerne i bind 91.
+
+## Supplerende kontrol
+
+Sammenholdet med den valgte OCR på alle 34 tekstsider gav 11 rettelser,
+som er genkontrolleret mod trykket. På s. 290 står der »Digtene selv« og
+»vakkre«. På s. 292 står der »Cypria« i vers 30 og »Cypris« i vers 31.
+
+## Græske tekster
+
+Alle tolv gendigtninger er knyttet til græske tekster. Tre fandtes i
+Kalliope. De øvrige ni er tilføjet fra Perseus’ gengivelse af J. M. Edmonds,
+*The Greek Bucolic Poets* (1916), [s. 398–400](https://archive.org/details/greekbucolicpo00theo/page/398/mode/2up)
+og [404–412](https://archive.org/details/greekbucolicpo00theo/page/404/mode/2up).
+Meisling angiver ikke i forordet, hvilken udgave han brugte.
+
+| Meislings nummer | Bion hos Edmonds |
+| --- | --- |
+| I–IV | I–IV |
+| V | VII, vers 2–15 |
+| VI–VIII | V, VI, IX |
+| XI | X |
+| X | VIII |
