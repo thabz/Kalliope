@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="beyerpg" country="dk" lang="da" type="poet">
+  <!-- Navn og bidrag til Ei blot til Lyst efter Erslew I (1843), s. 119, https://slaegtsbibliotek.dk/900764.pdf#page=122. Livsdata efter Stamtavle over Valentin Hermansen Beyers Efterkommere (1904), s. 7, nr. 60, https://www.ronlev.dk/bibliotek/2355.pdf#page=15. Stamtavlen har Peder og henviser til St. Thomas kirkebog for fødslen. Erslew har København. Begge har juridisk eksamen 1800, hustru Karen Kirstine Junghans og samme dødsdato. -->
+  <name>
+    <firstname>Peter Grove</firstname>
+    <lastname>Beyer</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1780-12-30</date>
+      <place inon="on">St. Thomas</place>
+    </born>
+    <dead>
+      <date>1821-11-11</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-30" reason="Erslew registrerer digtet Billedet og to oversættelser uden at knytte Beyer til en litterær periode."/>
+</person>

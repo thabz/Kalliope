@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="grater" country="de" lang="de" type="poet">
+  <!-- Livsdata og forfatterskab: https://www.deutsche-biographie.de/pnd118718355.html -->
+  <name>
+    <firstname>Friedrich David</firstname>
+    <lastname>Gräter</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1768-04-22</date>
+      <place>Schwäbisch Hall</place>
+    </born>
+    <dead>
+      <date>1830-08-02</date>
+      <place>Schorndorf</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-30" reason="Deutsche Biographie dokumenterer Gräters arbejde med nordisk litteratur, men ingen sikker placering af hans digtning i en af de tyske perioder."/>
+  <identifiers>
+    <wikidata>Q1458808</wikidata>
+    <wikipedia-en>Friedrich David Gräter</wikipedia-en>
+    <wikipedia-de>Friedrich David Gräter</wikipedia-de>
+    <viaf>32791374</viaf>
+    <gnd>118718355</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-30">
+    <checked-source id="dbl1">Bind VI, navneregisteret hos Projekt Runeberg.</checked-source>
+    <checked-source id="dbl2">Bind VIII, søgning i tekstlaget hos Rosekamp.</checked-source>
+    <checked-source id="salmonsen2">Bind X, registeret hos Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, registeret hos Projekt Runeberg.</checked-source>
+    <checked-source id="salmonsen4">Opslagene ved Grat og Græs i Den nye Salmonsen, bl.a. sp. 1702–1704.</checked-source>
+    <note>Ingen selvstændig artikel under Gräter, Graeter, Græter eller Grater. De dansk-norske forfatterleksika er fravalgt, da Gräter var tysk digter og oversætter med virke i Tyskland.</note>
+  </biography-status>
+</person>

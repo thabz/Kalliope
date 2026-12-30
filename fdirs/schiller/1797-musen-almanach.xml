@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kalliopework id="1797-musen-almanach" author="schiller" status="incomplete" type="anthology">
+<workhead>
+  <title>Musen-Almanach für das Jahr 1797</title>
+  <year>1796</year>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6" datetime="2026-12-30T07:30:46+01:00"/>
+  </proofreadings>
+  <pictures>
+    <picture src="1797-musen-almanach-p1.jpg" type="titlepage" primary="true">
+      <transcription>Musen-Almanach / für / das Jahr 1797. // Herausgegeben / von / Schiller. // Tübingen, / in der J. G. Cottaischen Buchhandlung.</transcription>
+    </picture>
+  </pictures>
+  <source href="https://de.wikisource.org/wiki/Musen-Almanach_f%C3%BCr_das_Jahr_1797">
+    <title>Musen-Almanach für das Jahr 1797</title>
+    <editor id="schiller" type="editor">Friedrich Schiller</editor>
+    <place>Tübingen</place>
+    <publisher>J. G. Cottaische Buchhandlung</publisher>
+    <year>[1796]</year>
+  </source>
+</workhead>
+<workbody>
+<text id="schiller2026123001" author="schiller" lang="de">
+<head>
+  <title>Das Distichon</title>
+  <firstline>Im Hexameter steigt des Springquells silberne Säule</firstline>
+  <source href="https://de.wikisource.org/wiki/Seite:Schiller_Musenalmanach_1797_067.jpg" pages="67"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Im Hexameter steigt des Springquells silberne Säule,
+    Im Pentameter drauf fällt sie melodisch herab.
+</poetry>
+</body>
+</text>
+
+</workbody>
+</kalliopework>
