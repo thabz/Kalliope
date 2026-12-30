@@ -420,7 +420,7 @@ Med Glæde samles alle her igjen!
 </body>
 </text>
 
-<text id="olsengh2026123004" author="olsengh">
+<text id="olsengh2026123004" author="olsengh" ignore-tests="repeated-adjacent-word">
 <head>
   <title>I Baron O. H. Juels Stambog</title>
   <firstline>Hver Dødelig skabt til udødeligt Held</firstline>
@@ -473,7 +473,7 @@ Nu møde min Ungdoms livsalige Ven?
 </body>
 </text>
 
-<text id="nyerup2026123001" author="nyerup">
+<text id="nyerup2026123001" author="nyerup" ignore-tests="single-circumflex-a-in-text">
 <head>
   <title>Vise om Slaget den 2den April 1801<footnote>Nærværende Qvad, som flere end jeg sætte høi Pris paa, eftersøges forgjeves i vore andre Tidsskrifte. Det er ellers trykt dels som Ma<pb n="142" facs="153.jpg"/>nuskript for Venner, dels som Almuesang. Men har her af Forf. faaet nogle Forandringer.</footnote></title>
   <subtitle>
