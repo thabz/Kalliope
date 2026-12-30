@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jonsson" country="is" lang="is" type="poet">
+  <!-- Jón Jónsson (Johnsonius), https://runeberg.org/dbl/8/0551.html
+       John Johnsonius, https://runeberg.org/almiforf/1/0801.html
+       Jón Johnsonius, https://arnamagnaeanskekommission.ku.dk/udgivelser/publikationer/ -->
+  <name>
+    <firstname>Jón</firstname>
+    <lastname>Jónsson</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1749</date>
+    </born>
+    <dead>
+      <date>1826-07-19</date>
+    </dead>
+  </period>
+  <!-- Bidrag til Rit þess íslenzka lærdómslistafélags, jf. Erslew I, s. 795. -->
+  <literary-periods>is-oplysningstid</literary-periods>
+</person>
