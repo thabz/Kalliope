@@ -44,8 +44,12 @@ prosa.
 
 - [Nyerups register (1801)](https://www.kb.dk/e-mat/dod/130020877678.pdf)
   under Plum og Staffeldt støtter identifikationen af de to underskrivere.
-  Nicolays *Griselde* er også identificeret ved grev Anton og prøvelserne
-  i [den tyske gennemgang](https://de.wikisource.org/wiki/Griseldis).
+  Plums strofe 1–96 følger strofe 5–100 i Nicolays
+  [*Griselde an meine Frau* (1788), s. 3–36](https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN730555569)
+  fra præsentationen af grev Anton til sønnens fødsel. Plum udelader
+  dedikationen og har fire slutstrofer uden modstykke i trykket.
+  I strofe 39 er »verhängtem« delvist udvisket. Læsningen støttes af
+  [1792-udgaven, s. 94](https://www.digitale-sammlungen.de/de/view/bsb10057200?page=98).
   Hvilken udgave Plum benyttede, er uafklaret.
 - F........ er Rasmus Frankenau. Alle seks strofer har samme rækkefølge i
   [1815-trykket](https://kalliope.org/da/text/frankenau2019041248).
@@ -56,7 +60,8 @@ prosa.
 - Staffeldt udfolder [Kleists ni linjer](https://www.textgridrep.org/browse/r0ds.0)
   til 16 med samme syn, Nestor, Bourbon og undtagelsen Frederik.
   Se [1756, s. 149](https://www.v-kleist.com/ec/EC_v_Kleist_Gedichte%201756.pdf#page=165).
-  Begge tyske forlæg uden sikker intern parallel er angivet bibliografisk.
+  Originalen er indsat efter [1776-udgaven, s. 79](https://digital.ub.uni-paderborn.de/ihd/content/zoom/3354107).
+  Alle tre identificerede oversættelser i bind 15 har nu interne forlægslinks.
 - De tre martsbidrag står uden sikker identifikation af forfatteren.
   *Amors Hevn* følger digtets titel frem for indholdslistens »Armors«.
 
