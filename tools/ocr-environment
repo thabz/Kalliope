@@ -21,7 +21,7 @@ check_environment() {
     fi
     if check_tool tesseract --version; then
         if languages=$(tesseract --list-langs 2>&1); then
-            for model in dan frk osd; do
+            for model in dan dan_frak frk osd; do
                 if ! printf '%s\n' "$languages" | grep -Fxq "$model"; then
                     printf 'Mangler Tesseract-model %s\n' "$model" >&2
                     failed=1

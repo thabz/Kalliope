@@ -1,3 +1,4 @@
+import { collectLinkTargetIssues } from '../../tools/work-validation.js';
 import fs from 'fs';
 import { execFileSync } from 'child_process';
 import { loadXMLDoc, getChildByTagName, getChildrenByTagName } from '../../tools/build-static/xml.js';
@@ -14,6 +15,7 @@ const biographyFiles = execFileSync(
 describe('biography XML structure', () => {
   it.each(biographyFiles)('%s has biographies as its only content model', filename => {
     const doc = loadXMLDoc(filename);
+    expect(collectLinkTargetIssues(filename, doc)).toEqual([]);
     const bio = getChildByTagName(doc, 'bio');
     const biographies = getChildByTagName(bio, 'biographies');
     const entries = getChildrenByTagName(biographies, 'biography');

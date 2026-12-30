@@ -14,7 +14,7 @@
   <pictures>
     <picture type="titlepage" src="1857-p1.jpg" primary="true"><transcription>Digte og Sange / af / Gotfred Rode. // Kjøbenhavn. / Forlagt af den Gyldendalske Boghandling. (F. Hegel.) / Thieles Bogtrykkeri. / 1857.</transcription></picture>
   </pictures>
-  <source href="https://www.kb.dk/e-mat/dod/115408002768-color.pdf" facsimile="115408002768_color" facsimile-pages-num="156" facsimile-pages-offset="6">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/115408002768-color.pdf" facsimile="115408002768_color" facsimile-pages-num="156" facsimile-pages-offset="6">
     <author id="rodeg">Gotfred Rode</author>
     <title>Digte og Sange</title>
     <place>Kjøbenhavn</place>
@@ -287,6 +287,9 @@ Min Elskede, Farvel, Farvel,
   <title>Det gamle Sværd</title>
   <subtitle>Et Sagn.</subtitle>
   <firstline>Jeg synger om en Kæmpe her</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af sagnet <xref type="translation" poem="thiele2026122702"/> i J. M. Thieles <i>Danske Folkesagn</i>.</note>
+  </notes>
   <source pages="18-22" facsimile-pages="24-28"/>
   <places>
     <place ref="denmark" relation="mentioned"/>
@@ -595,6 +598,9 @@ Som den ønsked over Ham.
   <title>Højerup Kirke</title>
   <subtitle>Et Sagn.</subtitle>
   <firstline>Der hvor Klinten sig hæver mod Sky</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af sagnet <xref type="translation" poem="thiele2026122701"/> i J. M. Thieles <i>Danske Folkesagn</i>.</note>
+  </notes>
   <source pages="30-34" facsimile-pages="36-40"/>
   <places>
     <place ref="hojerup-old-church" relation="subject" primary="true"/>

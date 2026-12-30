@@ -20,6 +20,14 @@ describe('Elasticsearch client', () => {
     global.fetch = originalFetch;
   });
 
+  test('the local inspector sees the exact search body sent to Elasticsearch', async () => {
+    let inspected;
+    await elasticSearchClient.search('kalliope', 'text', 'dk', 'a', 'rose', 1, ['b'], body => {
+      inspected = body;
+    });
+    expect(inspected).toEqual(JSON.parse(global.fetch.mock.calls[0][1].body));
+  });
+
   test.each([
     { timed_out: true },
     { failures: [{ reason: 'failed shard' }] },

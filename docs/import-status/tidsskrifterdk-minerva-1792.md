@@ -34,7 +34,19 @@ introduktion på s. 445. Det er medtaget med en redaktionel titel.
 
 ## Attribution og korrektur
 
-De tre første digte står anonymt. Nyerups *Almindeligt Register over
+De tre første digte står anonymt i majhæftet, s. 281–283.
+[Indholdsfortegnelsen](https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm) angiver
+»af en Anonym« ved *Den gyldne Alder* og »af samme« ved begge de følgende
+digte. Henrik Blicher bringer *Budet* og *Til Veemodigheden* under Minerva
+i Schack Staffeldts [*Samlede digte*, bd. 1 (2001), s. 21–22](https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=14).
+I *Budet*, v. 5, står der »Reent« i trykket og »Vent« hos Blicher.
+
+*Den gyldne Alder* er en variant af [*Phanine* fra *Samleren* 1789, s. 19 hos Blicher](https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=12).
+De ti vers har samme rækkefølge med ændringer især i v. 5–8.
+Forfatterens fodnote på s. 281 omtaler en tidligere, lemlæstet gengivelse.
+Alle tre digte er registreret under Schack Staffeldt med deres oprindelige id’er.
+
+Nyerups *Almindeligt Register over
 Maanedsskriftet Minerva* (1801), s. 237–238, identificerer Smidth som
 forfatter til fablen. Samme tryks signatur på *Til Linna* stemmer med
 fablens signatur. *Landlivet* står under Otto Diderich von Staffeldt i

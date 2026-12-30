@@ -13,7 +13,8 @@ jobs:
       github.repository == 'thabz/Kalliope' &&
       !github.event.issue.pull_request &&
       github.event.issue.state == 'open' &&
-      contains(github.event.issue.labels.*.name, 'Stop tokenspild') &&
+      (github.event.comment.user.login == 'thabz' ||
+       contains(github.event.issue.labels.*.name, 'Stop tokenspild')) &&
       (github.event.comment.body == '/claim' || github.event.comment.body == '/release')
     concurrency:
       group: stop-tokenspild-${{ github.event.issue.number }}
@@ -33,14 +34,22 @@ jobs:
             const params = { ...context.repo, issue_number: issue.number };
             const { data: current } = await api.get(params);
             if (current.state !== 'open' ||
-                !current.labels.some(label => label.name === 'Stop tokenspild')) return;
+                (comment.user.login !== 'thabz' &&
+                 !current.labels.some(label => label.name === 'Stop tokenspild'))) return;
 
             const isAuthor = user => user.id === comment.user.id;
             const request = { ...params, assignees: [comment.user.login] };
             if (command === '/claim') {
               if (current.assignees.length > 0) return;
               const { data } = await api.addAssignees(request);
-              if (!data.assignees.some(isAuthor)) core.setFailed('GitHub afviste tildelingen.');
+              if (data.assignees.length !== 1 || !data.assignees.some(isAuthor)) {
+                core.setFailed('GitHub bekræftede ikke en entydig tildeling.');
+                return;
+              }
+              // To computere kan bruge samme konto. Kun vinderen får en kvittering.
+              await github.rest.reactions.createForIssueComment({
+                ...context.repo, comment_id: comment.id, content: 'rocket',
+              });
             } else if (current.assignees.some(isAuthor)) {
               const { data } = await api.removeAssignees(request);
               if (data.assignees.some(isAuthor)) core.setFailed('GitHub afviste frigivelsen.');

@@ -22,7 +22,7 @@
       <transcription>Minerva, / et / Maanedskrivt. // October, November og December / 1788. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Universitets Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <source id="bd11" href="https://archive.org/details/minerva-bind-11-1788" facsimile="1788-minerva-11.pdf" facsimile-pages-num="451">
+  <source facsimile-by="Niels Jensen" id="bd11" href="https://archive.org/details/minerva-bind-11-1788" facsimile="1788-minerva-11.pdf" facsimile-pages-num="451">
     <title>Minerva</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -42,7 +42,7 @@
     <year>1788</year>
   </source>
   <!-- University of Michigan, Google Books Plo3AAAAMAAJ. Farveskanning. S. 102–103 mangler i oktoberhæftet og hører ikke til denne delimport. -->
-  <source id="bd14" facsimile="1788-minerva-14" facsimile-pages-num="406" facsimile-pages-offset="6" href="https://books.google.com/books?id=Plo3AAAAMAAJ">
+  <source facsimile-by="Google" id="bd14" facsimile="1788-minerva-14" facsimile-pages-num="406" facsimile-pages-offset="6" href="https://books.google.com/books?id=Plo3AAAAMAAJ">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -2793,7 +2793,7 @@ Og med et muntert Sind vor dyre Fredrik hylde.
 </body>
 </text>
 
-<text id="anonym1700dk2026113001" author="anonym1700dk">
+<text id="frankenau2026113001" author="frankenau" variant="frankenau2019041237">
 <head>
   <title>I Vinteren 1788</title>
   <firstline>Streng Kulden er og truende</firstline>
@@ -4146,12 +4146,12 @@ Vi to Kapuner see, at trættes om en Høne.
 </body>
 </text>
 
-<text id="anonym1700dk2026113010" author="anonym1700dk">
+<text id="frankenau2026113010" author="frankenau" variant="frankenau2019041212">
 <head>
   <title>Den uskyldige Alder</title>
   <firstline>Jeg kiender en Alder, hvor hemmelig Kummer</firstline>
   <notes>
-    <note editorial="true">Trykt med signaturen »F........«; signaturen er ikke afklaret.</note>
+    <note editorial="true">Trykt med signaturen »F........«.</note>
   </notes>
   <source in="bd14" pages="351-352" facsimile-pages="357-358"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

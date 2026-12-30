@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="jensenwe" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>W.E.</firstname>
+    <lastname>Jensen</lastname>
+    <fullname>Wilhelm Emil Jensen</fullname>
+    <pseudonym>Emil</pseudonym>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/JWEJensenf1836.htm Erslew, Supplement I, s. 944, trykker 3. marts. Dansk Forfatterleksikon anfører også 31. marts. DBL 1 og 2 samt Salmonsen 2, supplement og Den nye Salmonsen har ikke et personopslag om læreren. Salmonsens Wilhelm Jensen er den tyske forfatter født i 1837. -->
+  <period>
+    <born>
+      <date>1836-03-03</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1904-08-29</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Dansk Forfatterleksikons registrering af bidragene i Nye Digtninger dokumenterer ingen sikker periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>JWEJensenf1836</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

@@ -5,10 +5,12 @@
   <breadcrumbtitle>1789</breadcrumbtitle>
   <year>1789</year>
   <pagebreaks/>
-  <!-- Bind 16 har intet rettelsesark. -->
+  <!-- Bind 15–16 har intet rettelsesark. -->
   <errata in="bd17" status="reviewed" pages="296" facsimile-pages="304"/>
   <errata in="bd18" status="reviewed" pages="[upagineret]" facsimile-pages="436"/>
   <proofreadings>
+    <!-- Bind 15. -->
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-30T07:18:34Z"/>
     <!-- Bind 16. -->
     <proofreading model="GPT-6" datetime="2026-12-23T13:13:26+01:00"/>
     <!-- Bind 17. -->
@@ -17,11 +19,14 @@
     <proofreading model="GPT-6" datetime="2026-12-23T13:19:03+01:00"/>
   </proofreadings>
   <notes>
-    <note editorial="true">Januar–marts (bind 15) er ikke indlæst. I marts mangler s. 369–384 i <i>Olindo og Sophronia</i> (<a href="https://books.google.dk/books?id=oVo3AAAAMAAJ&amp;pg=PA384">↬</a>).</note>
+    <note editorial="true">Januar–marts (bind 15) omfatter et udvalg af digte. Selvstændig prosa og omslagsdigte er udeladt. I marts mangler s. 369–384 i <i>Olindo og Sophronia</i> (<a href="https://books.google.dk/books?id=oVo3AAAAMAAJ&amp;pg=PA384">↬</a>).</note>
     <note editorial="true">April–december (bind 16–18) omfatter et udvalg af digte, andre versbidrag og fabler. Omslagsdigte er udeladt. I september mangler s. 348–349 i <i>Udførlig Efterretning om Creditkassen</i> (<a href="https://books.google.dk/books?id=gFs3AAAAMAAJ&amp;pg=PA349">↬</a>).</note>
   </notes>
   <pictures>
-    <picture src="1789-minerva-16-p1.jpg" type="titlepage" primary="true">
+    <picture src="1789-minerva-15-p1.jpg" type="titlepage" primary="true">
+      <transcription>Minerva, / et / Maanedskrivt. // Januarii, Februarii og Martii. / 1789. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Universitets Bogtrykker.</transcription>
+    </picture>
+    <picture src="1789-minerva-16-p1.jpg" type="titlepage">
       <transcription>Minerva, / et / Maanedskrivt. // April, Maji og Junii. / 1789. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof- og Universitets-Bogtrykker.</transcription>
     </picture>
     <picture src="1789-minerva-17-p1.jpg" type="titlepage">
@@ -31,13 +36,18 @@
       <transcription>Minerva, / et / Maanedskrivt. // October, November og December. / 1789. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof- og Universitets-Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <source id="bd15" href="https://uforbederlig.dk/tidsskrifter/Minerva-4aarg.htm">
-    <title>Minerva</title>
+  <!-- University of Michigan, Google Books oVo3AAAAMAAJ. 127 forekommer to gange, og s. 369–384 mangler. -->
+  <source facsimile-by="Google" id="bd15" href="https://books.google.com/books?id=oVo3AAAAMAAJ" facsimile="1789-minerva-15" facsimile-pages-num="418">
+    <title>Minerva, et Maanedskrivt</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>15</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Johan Frederik Schultz, Universitets Bogtrykker</printer>
     <year>1789</year>
   </source>
   <!-- University of Michigan, Google Books J1s3AAAAMAAJ, farveskanning. -->
-  <source id="bd16" href="https://books.google.dk/books?id=J1s3AAAAMAAJ" facsimile="1789-minerva-16.pdf" facsimile-pages-num="440" facsimile-pages-offset="12">
+  <source facsimile-by="Google" id="bd16" href="https://books.google.dk/books?id=J1s3AAAAMAAJ" facsimile="1789-minerva-16.pdf" facsimile-pages-num="440" facsimile-pages-offset="12">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -57,7 +67,7 @@
     <year>1789</year>
   </source>
   <!-- University of Michigan, Google Books AVw3AAAAMAAJ, farveskanning. -->
-  <source id="bd18" href="https://books.google.dk/books?id=AVw3AAAAMAAJ" facsimile="1789-minerva-18.pdf" facsimile-pages-num="440" facsimile-pages-offset="8">
+  <source facsimile-by="Google" id="bd18" href="https://books.google.dk/books?id=AVw3AAAAMAAJ" facsimile="1789-minerva-18.pdf" facsimile-pages-num="440" facsimile-pages-offset="8">
     <title>Minerva, et Maanedskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -68,6 +78,1322 @@
   </source>
 </workhead>
 <workbody>
+
+<section level="1">
+<head>
+  <title>Januarii Maaned</title>
+</head>
+<content>
+
+<text id="plum2026123061" author="plum">
+<head>
+  <title>Griselde</title>
+  <subtitle>efter Nicolay.</subtitle>
+  <firstline>Grev Anton var en Adelsmand</firstline>
+  <notes>
+    <note editorial="true">Strofe 1–96 svarer til strofe 5–100 i Ludwig Heinrich von Nicolays <xref type="translation" poem="nicolay2026123001" target-verses="25-600"/>. Strofe 97–100 findes ikke i trykket fra 1788.</note>
+  </notes>
+  <source in="bd15" pages="93-118" facsimile-pages="101-126"/>
+  <keywords>nicolay</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>1.</center></nonum>
+Grev Anton var en Adelsmand
+Med ungt og fyrigt Blod;
+Smuk var han selv, og stort hans Land,
+Og al hans Handling god;
+Men Ægtestandens Fiende var
+            Han aabenbar.
+
+
+<nonum><center>2.</center></nonum>
+Det Had lidt underligt og sært
+De fleeste forekom;
+Det ingen Undersaat var kiært,
+Og man blev eenig om,
+Gesandtskabsmænd med Viisdoms Bud
+            At ruste ud.
+
+
+<pb n="94" facs="101.jpg"/><nonum><center>3.</center></nonum>
+Til Greven talede de saa:
+„O Herre, stor din Daad
+„Og Klogskab er, og vi formaae
+„Dig ei at give Raad;
+„Men Troskab os dog byder eet,
+            „Tilgiv os det!
+
+
+<nonum><center>4.</center></nonum>
+„Ei noget Folk i Verden har
+„Sin Første kiær som vi —
+„Vi stedse lykkelige var’,
+„Og du er Skyld deri —
+„End er du ung, men Tiden gaaer
+            „Dog med hvert Aar.
+
+
+<nonum><center>5.</center></nonum>
+„Den gaaer, og kommer ei igien,
+„Og Maalet nærmer sig;
+„Forbi var alt vort Held, om den
+„Berøvede os dig;
+„Da blev dit Herskab underlagt
+            „En fremmed Magt.
+
+
+<nonum><center>6.</center></nonum>
+„Om Himlen vil, at du endog
+„Os overleve maae,
+„Saa skal den samme Skiæbne dog
+„Vort Afkom forestaae.
+„Foragt, saa beder dig dit Land,
+            „Ei Ægtestand.
+
+
+<pb n="95" facs="102.jpg"/><nonum><center>7.</center></nonum>
+„O lad os i vort Naboelag
+„En Frøken, skiøn og riig,
+„Opsøge; gift dig og opdrag
+„En Søn, som ligner dig,
+„Saa fremmes dit og dines Vel
+            „Og Statens Held.“
+
+
+<nonum><center>8.</center></nonum>
+Han svared’: „Børn, mig Himlen har
+„Til Herre indsat her;
+„Og i mit Huus jeg altid var,
+„Hvad jeg i Landet er;
+„Men kom en Kone først deri,
+            „Det var forbi.
+
+
+<nonum><center>9.</center></nonum>
+„Thi Herskelyst, og Overmod,
+„Og Egensindighed
+„Fra Evas Tid er Kiønnets Lod;
+„Jeg hidsig er, og veed,
+„Hvor let jeg, om jeg Modstand fik,
+            „En Feil begik.
+
+
+<nonum><center>10.</center></nonum>
+„Dog som jeg stedse villig var,
+„At giøre hvad I bad’,
+„Opofrer jeg den Roe, jeg har,
+„Og glemme vil mit Had
+„Til Ægtestand; men selv en Brud
+            „Jeg søger ud.
+
+
+<pb n="96" facs="103.jpg"/><nonum><center>11.</center></nonum>
+„Hvem det end blir, hvordan og hvor
+„Jeg hende vælger mig,
+„Hun være liden eller stor,
+„Og fattig eller riig,
+„Saa sværger hende Troskabseed
+            „Og Lydighed.“
+
+
+<nonum><center>12.</center></nonum>
+De svore. Nu Grev Anton drog
+Med Ridder Gorm, sin Ven,
+Igiennem sine Lande og
+Til Naboelauget hen,
+Og hvor de gik, og hvor de kom,
+            De saae sig om.
+
+
+<nonum><center>13.</center></nonum>
+Saa mangen Skiønhed saae de der,
+Af Greve-, Fyrsteblod.
+„Tag hende,“ raabte Gorm om hver,
+„Hun dydig er og god!“
+„God nok for Øiet, kiere Ven!“
+            Var Svaret; „men —
+
+
+<nonum><center>14.</center></nonum>
+„Gir du dit Liv til Pant? nu vel —“
+R. G. „Nei, men jeg troer endnu,
+„Det Kiøn den beste halve Deel
+„Af Verden er; og du,
+„Som taler saa fornærmelig,
+            „Forsynder dig.“
+
+
+<pb n="97" facs="104.jpg"/><nonum><center>15.</center></nonum>
+„Hidtil enhver mit Haab bedrog,
+„Jeg saae,“ var Grevens Svar,
+„At een for dum, og een for klog,
+„Og alle stolte var’;
+„For andre vælger man saa let,
+            „Og vælger slet.“
+
+
+<nonum><center>16.</center></nonum>
+Gorm brummed’ langs ad Veien hen;
+Imidlertid man kom
+Med uforrettet Sag igien
+Til Grevens Herredom,
+Der man en eenlig Hytte saae
+            I Skoven staae.
+
+
+<nonum><center>17.</center></nonum>
+Herind man til Forfriskning gaaer;
+En Olding sidder der
+I Puder svøbt, med sneehvidt Haar;
+Saa pynteligt det er
+Omkring ham, som en fattig Mand
+            Det have kan.
+
+
+<nonum><center>18.</center></nonum>
+„Tit kom jeg under dette Tag,“
+Begyndte Gorm, „og du,
+„Min gode Sivert, er saa svag?
+„Hvor er din Kone nu?
+„Ja hun, Hr. Greve, viser det,
+            „At jeg har Ret.“
+
+
+<pb n="98" facs="105.jpg"/><nonum><center>19.</center></nonum>
+S. „Min fromme Lise Døden tog
+„Desværre bort fra mig!“
+R. G. „Du eenlig? men her seer jeg dog
+„At intet mangler dig —“
+S. „Nei, thi med Alting god Beskeed
+            „Griselde veed.
+
+
+<nonum><center>20.</center></nonum>
+„I hende vel erindre kan,
+„Hun voxde til hvert Aar;
+„Nu pleier hun mig gamle Mand,
+„Og Huset forestaaer;
+„Hun from, som hendes Moder er,
+            „Og endnu meer.
+
+
+<nonum><center>21.</center></nonum>
+„Thi seer I, naar jeg mangen Gang
+„Var noget vanskelig,
+„Snart Lises Præken var for lang,
+„Snart saae hun suurt til mig;
+„Men stille, hvad der giøres bør,
+            „Griselde giør.
+
+
+<nonum><center>22.</center></nonum>
+„Jo meer fortredelig og sær
+„Min Lune være maae,
+„Jo meere tavs og mild hun er;
+„Og sligt jeg skiønner paa,
+„Og takker hende inderlig,
+            „Og skammer mig.“
+
+
+<pb n="99" facs="106.jpg"/><nonum><center>23.</center></nonum>
+End talede den gamle Mand,
+Da hurtig, som en Vind,
+En Pige med en Melkespand —
+Griselde — hopper ind;
+Men standser, da hun fleere her
+            I Stuen seer.
+
+
+<nonum><center>24.</center></nonum>
+Som Rosen skiøn hun staaer, og veed
+Ei selv, hvor skiøn hun er;
+Med Frihed og Beskedenhed
+Hun hilser hver især,
+Og til sit Arbeid glad igien
+            Hun iiler hen.
+
+
+<nonum><center>25.</center></nonum>
+Alt gaaer fra Haanden let og snart;
+Kun Melk, og Ost, og Smør,
+Og Frugter af forskiellig Art
+En landlig Ret udgiør;
+Hvad hun berører, Velsmag faaer,
+            Og færdigt staaer.
+
+
+<nonum><center>26.</center></nonum>
+Hun overgaaer sit heele Kiøn;
+Hvert Ansigtstræk, og hver
+Af hendes Miner konstløs skiøn,
+Og blid, som Vaaren er,
+Og skiøn er Stilling, Vext og Gang,
+            Og Stemmens Klang.
+
+
+<pb n="100" facs="107.jpg"/><nonum><center>27.</center></nonum>
+Paa hende Grevens Øie fast
+Er heftet. Hun igien
+Til ham saa mangt et Øiekast
+Nysgierrig stieler hen.
+Sin Fyrste ønsker man dog tit,
+            At kiende lidt.
+
+
+<nonum><center>28.</center></nonum>
+De gik fra Bordet, takked’, og
+Paa Reisen gave sig.
+„Ei!“ udbrød Gorm, „saa fandt vi dog
+„I Hytten endelig
+„Den Perle, som ei Hovedstad
+            „Og Hof besad.
+
+
+<nonum><center>29.</center></nonum>
+„Thi alt, hvad nogen ønske kan,
+„Det er foreenet her;
+„Vel er hun ei af Adelstand,
+„Men det din Fordeel er;
+„Desbedre Greve hun for dig,
+            „Vil skikke sig.“
+
+
+<nonum><center>30.</center></nonum>
+„I Sandhed,“ var Grev Antons Svar,
+„Jeg tilstaaer, hun er skiøn,
+„Men Herskesygen eengang har
+„Fordervet hendes Kiøn:
+„Med al sin Skiønhed hun saa let
+            „Kan ligne det.“
+
+
+<pb n="101" facs="108.jpg"/><nonum><center>31.</center></nonum>
+R. G. „Nei, Greve, der er Forskiel paa
+„Gemyttet. Skiønt jeg før
+„Ei nogentid Griselde saae,
+„Jeg sikkert vædde tør,
+„Du hende lig det store Tal
+            „Ei finde skal.“
+
+
+<nonum><center>32.</center></nonum>
+G. A. „Top! ti Dukater imod fem!
+„Du, Vantroe, som ei vil
+„Mig tilstaae, at jeg kiender dem,
+„Skal blive nødt dertil.
+„Naar da Griselde plager mig,
+            „Jeg plager dig.
+
+
+<nonum><center>33.</center></nonum>
+For Rigets store Mænd derpaa
+En Cuurdag raabes ud,
+Da alle sig fremstille maae
+For Grevens unge Brud.
+Nysgierrig’ møde de. Han er
+            Allene der.
+
+
+<nonum><center>34.</center></nonum>
+Man hele Gaarden tæt besat
+Med Jægerredskab seer;
+Jagthornet lyder: Tararat.
+De studse; Greven er
+Til Hest, og svinger sig afsted;
+            De følge med.
+
+
+<pb n="102" facs="109.jpg"/><nonum><center>35.</center></nonum>
+Og alle ride ligefrem
+Did, hvor Griselde boer;
+Knap Hytten rummer alle dem;
+Den gode Pige troer,
+Ei hvad hun seer, og kan ei ret
+            Begribe det.
+
+
+<nonum><center>36.</center></nonum>
+„I Gotfolk, under dette Tag,“
+Begyndte Greven, „vil
+„Jeg vise det, som jeg i Dag
+„Indbød Jer alle til:
+„Min Brud, om Sivert villig er,
+            „Staaer hos os her.
+
+
+<nonum><center>37.</center></nonum>
+„Dog med det Vilkaar — mærker det —
+„At hun adlyder mig
+„I hvad jeg byder, tungt og let,
+„Og venlig viser sig,
+„Ei siger mig imod, og giør
+            „Hvad Koner bør.
+
+
+<nonum><center>38.</center></nonum>
+Man tier. Siverts Øie til
+Sin Datters hæftet er:
+„Griselde,“ siger han, „man vil
+„Ophøie dig; men vær
+„Betænksom! Er den Fordring dig
+            „For vanskelig?“
+
+
+<pb n="103" facs="110.jpg"/><nonum><center>39.</center></nonum>
+Hun Øinene til Jorden slaaer,
+Som unge Piger giør’;
+En blodrød Farve Kinden faaer,
+Som Rosen pryded’ før;
+Og oprørt hæves hendes Bryst
+            Af ængstlig Lyst.
+
+
+<nonum><center>40.</center></nonum>
+„Det Held er stort, den Fordring let,“
+Hun svarer: „hvad min Pligt
+„Og hvad mit Hierte byder, det
+„Blier ikke vanskeligt;
+„Men tungt, min Fader, er det mig
+            „At gaae fra dig.“
+
+
+<nonum><center>41.</center></nonum>
+„Kom med mig, Sivert, til mit Slot,
+„Og lad dig pleie der,“
+Var Grevens Svar: hvis ikke, got!
+„Jeg sørger for dig her.
+„I skal, saaofte det kan skee,
+            „Hverandre see.“
+
+
+<nonum><center>42.</center></nonum>
+Han takkede, og foredrog
+Sit Huus for Hoffets Pragt.
+Man eenig er. End Præsten dog
+Ei Haand paa dem har lagt.
+Det skeer. Ved Bordet ligefrem
+            Han vier dem.
+
+
+<pb n="104" facs="111.jpg"/><nonum><center>43.</center></nonum>
+Snart skikkede Griselde sig
+I Markgrevindestand,
+Var klog og mild, og sædelig;
+Og i det hele Land
+Og Nabolaget, hvor man kom,
+            Blev talt derom.
+
+
+<nonum><center>44.</center></nonum>
+Hun troelig sin Gemal adlød,
+Ei sagde ham imod,
+Men af hans Ansigt, før han bød,
+Hans Villie forstod.
+Naar Siverts Kys belønned’ det,
+            Var alting let.
+
+
+<nonum><center>45.</center></nonum>
+„Ei!“ sagde Gorm, „jeg vundet har!
+„En Maaned er forbi,
+„Og ingen Grund til Klage var —“
+Grev Anton svared: „bie!
+„En Prøve skal afgiøre det,
+            „Om du har Ret.“
+
+
+<nonum><center>46.</center></nonum>
+Paa tusend Maader prøves hun,
+Og plages jammerlig.
+Hun vækkes af sin Søvn, og kun
+For strax at pynte sig;
+Er Pynten færdig, hun igien
+            Afklædes den.
+
+
+<pb n="105" facs="112.jpg"/><nonum><center>47.</center></nonum>
+Med Giester har hun Huset fyldt;
+Fra deres Dands og Spil
+Hun udelukkes uforskyldt,
+Men seer ei suurt dertil;
+Er mild og venlig nu som før,
+            I hvad han giør.
+
+
+<nonum><center>48.</center></nonum>
+Den Seier Vanskelighed har;
+Grev Anton føler det,
+Og siger: „Gorm, nei hidtil var
+„Min Fordring alt for let;
+„Hun i en større Prøve kan
+            „Ei holde Stand.“
+
+
+<nonum><center>49.</center></nonum>
+Hun hentes, og han taler saa:
+„Jeg strængt forbyder dig,
+„Hen til din Fader meer at gaae;
+„Man nok desuden, mig
+„Til liden Ære, veed det her,
+            „Hvis Barn du er.“
+
+
+<nonum><center>50.</center></nonum>
+„Før da du selv det holdt for Ret,
+„Mig dobbelt Pligt det var,
+Hun svared: „du forbyder det,
+„Jeg kun at lyde har.
+„Dit Forbud er mig smerteligt,
+            „Men dog min Pligt.“
+
+
+<pb n="106" facs="113.jpg"/><nonum><center>51.</center></nonum>
+G. A. „Ha! seer du, Gorm! hun siger alt,
+„Mit Bud besværligt er.“
+R. G. „Om hendes Hierte let det faldt,
+„Jeg lasted’ hende meer;
+„Hun lover dig for meget — nei,
+            „Jeg holdt det ei.“
+
+
+<nonum><center>52.</center></nonum>
+Hun holder det. Tit maa hun med,
+Naar Greven kiører ud;
+Hun seer sin Faders Huus, og veed
+Det alt for strænge Bud,
+Og smiler; did, hvorfra de kom,
+            Han vender om.
+
+
+<nonum><center>53.</center></nonum>
+„Nei,“ raabte Gorm, det gaaer for vidt!
+„Stor Uret hende skeer.
+„Hvo taalte det, som hun har lidt?
+„Jeg vedder ikke meer,
+„Og dine ti Dukater jeg
+            „Begierer ei.
+
+
+<nonum><center>54.</center></nonum>
+G. A. „Den Bagatel jeg agter stort!
+„Men her det gielder kun
+„Om Æren, som ei skienkes bort;
+„Du tilstaae skal, at hun,
+„Saa lidt, som andre, ganske from
+            „Til Verden kom.“
+
+
+<pb n="107" facs="114.jpg"/><nonum><center>55.</center></nonum>
+R. G. „Saa vær dog mindre grum; du veed,
+„Hun er frugtsommelig.
+„Den Uret, hun uskyldig leed,
+„Vil siden angre dig
+„Som Fader. Tænk, at denne Søn
+            „Er Landets Bøn.“
+
+
+<nonum><center>56.</center></nonum>
+Men ak! hun fik i Sønnens Sted
+En Datter til sin Qval.
+Grev Anton hører det, og vred
+Han vil, at Barnet skal
+Berøves Moderen, hvor haardt!
+            Og føres bort.
+
+
+<nonum><center>57.</center></nonum>
+En Jæger barsk det rive maae
+Bort fra Griseldes Skiød.
+„Hvor skal det hen?“ — I Skoven; saa
+Min Herre, Greven, bød. —
+„O Grusomhed! Men dog hans Bud
+            „Det er — o Gud!
+
+
+<nonum><center>58.</center></nonum>
+Hun trykker det for sidste Gang
+Med Taarer til sin Barm;
+Men Greven sees; med uhørt Tvang
+Forstiller hun sin Harm.
+Han vinker: „Bort dermed!“ Det skeer,
+            Da tavs hun er.
+
+
+<pb n="108" facs="115.jpg"/><nonum><center>59.</center></nonum>
+Og nu, som om det intet var,
+Han venlig viser sig.
+Hun samme blide Mine har,
+Sig selv bestandig liig,
+Vil Taarer stundom bryde frem,
+            Hun skiuler dem.
+
+
+<nonum><center>60.</center></nonum>
+Men siden naar hun eene gik,
+Da randt en Taareflod,
+Og Luft det piinte Hierte fik:
+„Saa grumt sit eget Blod,
+„Mit elskte Barn, at kaste bort —
+            „Det er for haardt!
+
+
+<nonum><center>61.</center></nonum>
+„Dog nei, han kan ei dræbe det;
+„Hans er det; hvad han giør,
+„Om det er Uret eller ret,
+„Jeg ei udforske tør.
+„Min Pligt skal evig være mig
+            „Ubrødelig.“
+
+
+<nonum><center>62.</center></nonum>
+Hun væbner sig med Mod, og vil
+Fordølge hvad hun leed.
+Men Gorm, som gik og hørte til,
+Blev rørt, og raabte vred:
+„Du handler, Greve! som Tyran,
+            „Og ei som Mand.
+
+
+<pb n="109" facs="116.jpg"/><nonum><center>63.</center></nonum>
+„Saa mange Prøver, og endnu
+„Saa haard! Naturens Baand
+„Af Lune sønderriver du,
+„Barbar, med grusom Haand,
+„Dit Venskab kun er Skam for mig.
+            „Jeg flyer dig.
+
+
+<nonum><center>64.</center></nonum>
+G. A. „O bliv, min Ven! ei Grumhed var
+„Mit Væsen, som du veed:
+„Naar jeg Griselde plaget har,
+„Jeg selv ei mindre leed;
+„Men Guldet dog i Ilden maae
+            „Sin Prøve staae.
+
+
+<nonum><center>65.</center></nonum>
+„Jeg kiendte hendes Kiøn saa vel;
+„Tit undrede det mig,
+„At hver en Fruentimmer-Siel,
+„Som Vinden dreier sig;
+„Dog hidtil hun med stadigt Mod
+            „Sin Prøve stod.
+
+
+<nonum><center>66.</center></nonum>
+„Snart troer jeg, at jeg ei har Ret;
+„Een Prøve — ikkun een
+„Skal endelig afgiøre det:
+„Besværlig bliver den;
+„Jeg derfor bie vil med Flid
+            „En føie Tid.“
+
+
+<pb n="110" facs="117.jpg"/><nonum><center>67.</center></nonum>
+For Greven i Griseldes Favn
+Et kierligt Aar hengled;
+Han nævned’ ikke Barnets Navn:
+Hun var tilfreds dermed,
+Og klaged’ ei, og troede sig
+            Saa lykkelig.
+
+
+<nonum><center>68.</center></nonum>
+End fødde hun dog ingen Søn;
+Da talte Greven saa:
+„Jeg gifted’ mig paa Folkets Bøn
+„For til mit Land at faae
+„En Arving. Jeg maa skille mig
+            „Igien fra dig.
+
+
+<nonum><center>69.</center></nonum>
+„Vort Ægteskab ufrugtbart var,
+„Og Himmelen imod;
+„Jeg mig en Gemalinde har
+„Udsøgt af Fyrsteblod;
+„Du til din Fader da igien
+            „Kan reise hen.“
+
+
+<nonum><center>70.</center></nonum>
+Med samme Venlighed som før
+Hun svarede derpaa:
+„Hvad min Gemal og Herre giør
+„Er velgiort. Jeg vil gaae.
+„Hist i en Kiste har jeg lagt
+            „Min Bondedragt.“
+
+
+<pb n="111" facs="118.jpg"/><nonum><center>71.</center></nonum>
+Juveler, Kniplinger og hvad
+En fornem Dame bær’,
+Afrives. Hun er lige glad.
+Det snart utroligt er:
+Livstykke, Liin, det korte Skiørt
+            Er alt iført.
+
+
+<nonum><center>72.</center></nonum>
+Hun kyssed Grevens Haand, og ned
+Paa den en Taare faldt.
+Han røres inderlig derved,
+Og vil afbede alt;
+Dog end paalægger han sig Tvang
+            For denne Gang.
+
+
+<nonum><center>73.</center></nonum>
+Hun gaaer sin Vei. Med Taarer see
+Betienterne derpaa.
+Den haarde Medfart laste de.
+„O taler ikke saa!“
+Hun svarer, „giører hvad I bør;
+            „Min Pligt jeg giør.“
+
+
+<nonum><center>74.</center></nonum>
+Forskrækket og tillige glad
+Sin Datter Sivert seer,
+Og ængstelig han hører hvad
+Der forefaldet er.
+„Mit Barn, udbrød han, „kiender du
+            „De Store nu?
+
+
+<pb n="112" facs="119.jpg"/><nonum><center>75.</center></nonum>
+„Mit Hierte du blandt dem ei fandt,
+„Og dit jeg savned her.
+„Du lød din Pligt, og overvandt:
+„Det glæder mig end meer.
+„Vær nu som før. En Drøm det var,
+            „Den Ende har.“
+
+
+<nonum><center>76.</center></nonum>
+Kort Tid derefter Greven dog
+Fra Jagten rider did.
+Alvorlig Sivert ham modtog;
+Griselde stod med Flid
+Tilbageholden tavs og paa
+            Sit Arbeid saae.
+
+
+<nonum><center>77.</center></nonum>
+„Mit Brøllup snart,“ saa taler han,
+„Skal holdes; alt er godt;
+„Kun en Huusholderske jeg kan
+„Behøve paa mit Slot:
+„Du kiender det, og god Beskeed
+            „Med alting veed.
+
+
+<nonum><center>78.</center></nonum>
+„Paatag dig det, og til mig kom,
+„Saa skal du see min Brud:
+„Hun har en Broderdatter, som
+„Hos hende blev sat ud:
+„Et deiligt Barn: Tolv Maaneder
+            „Det gammelt er.“
+
+
+<pb n="113" facs="120.jpg"/><nonum><center>79.</center></nonum>
+Med Magt Griseldes Øie nu
+En Taare giennembrød.
+„Tolv Maaneder“ det Ord endnu
+I hendes Hierte lød.
+Hun tvang sin Graad for Greven; men
+            Han merkde den.
+
+
+<nonum><center>80.</center></nonum>
+„Min Herres Bud“ hun gav til Svar,
+„Jeg lyder som jeg bør.“
+Han gaaer. Hun siden hos ham var,
+Og alting færdigt giør
+Til denne Brøllupshøitid, som
+            Han taled’ om.
+
+
+<nonum><center>81.</center></nonum>
+Nu saae man hende tiene der,
+Hvor hun som Frue bød.
+Forundret, rørt og henrykt er
+Den Flok, som hende lød.
+Hun eene ingen Tanke har
+            Om hvad hun var.
+
+
+<nonum><center>82.</center></nonum>
+En Dag, da Alting stod beredt,
+En Vogn med Grevens Brud
+For Slottet holder. Prægtig klædt,
+En Dame træder ud,
+Af Ridder Gorm ledsaget, som
+            Med hende kom.
+
+
+<pb n="114" facs="121.jpg"/><nonum><center>83.</center></nonum>
+„Hvo kan,“ udbrød Griselde, „dog
+„Paa Hofmænd stole meer!
+„Han, som mig før i Forsvar tog,
+„Selv Brudefører er.
+„Men deilig er hun. Greven det
+            „Har giort med Ret.“
+
+
+<nonum><center>84.</center></nonum>
+En anden Vogn for Slottet staaer,
+Og Barnet er i den.
+En ukiendt Fryd hun føler, gaaer
+Som draget til den hen,
+Og trykker dette Barn med Lyst
+            Op til sit Bryst.
+
+
+<nonum><center>85.</center></nonum>
+Hun bærer det, er glad derved,
+Og selv det pleie vil.
+Som for at see det, Greven med
+Sin Dame kommer til.
+Hun kysser Brudens Haand, som meer
+            Paa hende seer.
+
+
+<nonum><center>86.</center></nonum>
+„Er det,“ begyndte Bruden, „den,
+„Som var engang med dig
+„Formælet, og forskudt igien
+„Skal nu opvarte mig?
+„Nei, det var alt for haardt, og jeg
+            „Tillod det ei.“
+
+
+<pb n="115" facs="122.jpg"/><nonum><center>87.</center></nonum>
+Griselde svared: „Himlen var
+„Vort Ægteskab imod;
+„Jeg kun en ringe Fader har,
+„Er ei af Fyrsteblod;
+„Den Søn, som Landet ønskede sig,
+            „Blev negtet mig.
+
+
+<nonum><center>88.</center></nonum>
+„Mig Greven har forskudt med Ret;
+„Jeg ham beskylder ei.
+„Men elsk ham, han fortiener det,
+„Grevinde, troe som jeg,
+„Og Himlen skienke Dem en Søn
+            „Til Troskabs Løn!
+
+
+<nonum><center>89.</center></nonum>
+„Kun eet endnu jeg beder, da
+„Jeg ei behøver meer:
+„O lad mig ikke skilles fra
+„Det Barn, som ligger her!
+„Dets Pleie ubeskrivelig
+            „Fornøier mig.“
+
+
+<nonum><center>90.</center></nonum>
+„Du Engel“ raabte Bruden, og
+„Om Halsen hende faldt.
+„Du Engel“ Greven høit gientog;
+Hans Kys udsletted’ alt;
+Og Gorm udraabte: „See man det,
+            „At jeg har Ret?“
+
+
+<pb n="116" facs="123.jpg"/><nonum><center>91.</center></nonum>
+Griselde staaer, veed ei hvordan
+Det er, og undrer sig.
+Da siger Greven: „Elskte, kan
+„Du end tilgive mig?
+„O deel mit Herredom, og bliv
+            „Min Lyst, mit Liv!
+
+
+<nonum><center>92.</center></nonum>
+„Min Haardhed kun en Prøve var,
+„Og selv jeg hvergang leed.
+„Du er mig dobbelt dyrebar;
+„Din hele Værd jeg veed;
+„Og mild og ømhedsfuld skal du
+            „Mig finde nu.
+
+
+<nonum><center>93.</center></nonum>
+„I Bruden du min Søster seer;
+„Du mindst formoded’ det.
+Og mit, — udbrød hun, — Barnet er?
+„Dit Hierte dømte ret,“
+Han svared, „det min Søster tog,
+            „Som det opdrog.“
+
+
+<nonum><center>94.</center></nonum>
+„Mit elskte Barn!“ hun raaber, „du
+„Er atter givet mig?
+„En Mand, et Barn, en Søster nu
+„Jeg har? hvor lykkelig!“
+— Og Ven — tilføied’ Gorm. Hun let
+            Tilstod ham det.
+
+
+<pb n="117" facs="124.jpg"/><nonum><center>95.</center></nonum>
+„Og Fader!“ raaber Sivert, som
+Til denne Høitid der,
+Ret som om han var kaldet, kom:
+„Nu vil jeg blive her!“
+Et prægtigt Maaltid færdigt staaer,
+            Til Bords man gaaer.
+
+
+<nonum><center>96.</center></nonum>
+Og alle Hierter hylded’ nu
+Den Brud, som Prøven stod.
+Hun lige lydig blev endnu.
+Han var saa mild og god.
+Og Himlen gav dem snart en Søn
+            Paa Landets Bøn.
+
+---
+
+<nonum><center>97.</center></nonum>
+Da Velskland, laae i Barbarie,
+(Det længe siden er,)
+Var dette Prøvetyrannie
+Hos Mænd i Moden der;
+Og saare sielden var den Brud,
+            Som holdt det ud.
+
+
+<nonum><center>98.</center></nonum>
+Dog vor oplyste Tid indsaae,
+Slig Dyd umuelig var.
+Man det ei mere prøver paa,
+Hvorom man Haab ei har.
+Den Skik og Mandens Herskeret
+            Forsvandt med et.
+
+
+<pb n="118" facs="125.jpg"/><nonum><center>99.</center></nonum>
+Men I, som Sceptret med Magt
+Har vristet af vor Haand,
+Og os Afmægtige har lagt
+Til evig Tid i Baand,
+Formilder naadig, om I kan,
+            Vor Slavestand.
+
+
+<nonum><center>100.</center></nonum>
+O vender ikke mod vor Barm
+De Vaaben, I engang
+Berøved’ os med vældig Arm,
+Og skyer al grusom Tvang;
+Vi taalig os da skikke i
+            Vort Slaverie.
+
+<nonum><right>F. Plum.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Februarii Maaned</title>
+</head>
+<content>
+
+<text id="frankenau2026123062" variant="frankenau2019041248" author="frankenau">
+<head>
+  <title>Opmuntring til Glæde</title>
+  <subtitle>Efter Hoelty.</subtitle>
+  <firstline>Hvo vilde sig med Griller plage</firstline>
+  <notes>
+    <note editorial="true">Efter Ludwig Hölty: <xref type="translation" poem="holty2018070701"/>.</note>
+  </notes>
+  <source in="bd15" pages="237-238" facsimile-pages="247-248"/>
+  <keywords>holty</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvo vilde sig med Griller plage
+    I feire Ungdoms lyse Aar,
+Naar Engen liig, i Vaarens Dage,
+    Vort Liv i fulde Blomster staaer!
+
+Fortroeligt Jordens Glæder hegne
+    Omkring vor korte Levetid;
+Hvor smiler ikke allevegne
+    Naturen yndefuld og blid!
+
+End Engens klare Kilde rinder;
+    End Lunden kiølig er og grøn;
+End venlig Maanen os beskinner,
+    Som fordum Edens skyldfrie Søn.
+
+<pb n="238" facs="247.jpg"/>End Saften af de røde Druer
+    Forkorter mangen kiedsom Stund,
+Og end i Aftenrødens Luer,
+    Et Kys er sødt af Pigens Mund.
+
+End skingre Bøgens tætte Kroner
+    Af søde Harmoniers Lyd;
+End Nattergalens Aftentoner
+    Omsmelte Sielens Qval til Fryd.
+
+O! herlig er Guds skiønne Klode,
+    Og værd derpaa at fryde sig;
+Thi vil jeg nyde glad dens Gode,
+    Til Gravens Hvile kalder mig.
+
+<nonum><right>F........</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="staffeldtod2026123063" author="staffeldtod">
+<head>
+  <title>Amor i Triumph</title>
+  <subtitle>
+    <line>efter tydsk Original</line>
+    <line><w>den 28de Januarii 1789.</w></line>
+  </subtitle>
+  <firstline>Jeg saae! — o Efterslægt du vist bereder</firstline>
+  <dates><event>1789-01-28</event></dates>
+  <notes>
+    <note editorial="true">Fri gendigtning af Ewald Christian von Kleists <xref type="translation" poem="kleiste2026123001"/>, <i>Gedichte</i> (1756), s. 149.</note>
+  </notes>
+  <source in="bd15" pages="238-239" facsimile-pages="248-249"/>
+  <keywords>kleiste</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg saae! — o Efterslægt du vist bereder
+Mit Syn en Evighed — Jeg saae
+Den store Slægt, som Jordens Guder heder
+For Amors Vogn i Lænker gaae.
+<pb n="239" facs="248.jpg"/>Den seierstolte Gud,
+Med Lyst med haanfuldt Smil nedskuer
+Paa de fordærvelige Luer,
+Som aldrig slukkes ud.
+Men Helte drage ham, med Diadem og Kroner,
+Fra Paris i sin Ungdoms Vaar
+Til Nestor med besneete Haar;
+Ja Stiftere af Verdens første Troner;
+Den store Philipide og Anton,
+Og Ludvig, og Bourbon,
+Paa myrtestrøete bløde Vei,
+Kun Frederik ei.
+
+<nonum><right>O. D. v. Staffeldt.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Martii Maaned</title>
+</head>
+<content>
+
+<missing-text reason="facsimile" pages="369-384" issue="3209">
+<title>Olindo og Sophronia</title>
+</missing-text>
+
+<text id="anonym1700dk2026123064" author="anonym1700dk">
+<head>
+  <title>Amors Hevn</title>
+  <firstline>Til Herthes yndefulde Dale</firstline>
+  <source in="bd15" pages="387-392" facsimile-pages="381-386"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til Herthes yndefulde Dale,
+Da Vaaren i sin Høitids Dragt
+Naturen vækked’ op af Dvale;
+Den gyldne Soel i al sin Pragt
+Modtog sin Priis fra Skov og Enge,
+Og Lerken stræbte med sin Sang,
+Frem til dens Guddom selv at trænge;
+En Bæk, løsrevet af sin Tvang,
+Imellem Blomsterhære spilled’,
+Og Hiorde tyede til dens Bred,
+Mens Hyrden paa sin Fløite trilled’;
+Thi Held, Lyksalighed og Fred
+Paa alle Herthes Egne hvilte —
+Hid kom Cythere med sin Søn,
+Hun moderligen saae, og smilte
+Til hver en Skabning, som var skiøn;
+Hyrdinder laae i Græsset slængte,
+De sang, og loe, stod op til Dands,
+Hver Hyrde, som kom til, behængte
+Sin Pige med en Blomsterkrands —
+Med Elskovs Smiil i kielne Øie
+Gudinden nærmer sig til dem,
+Og, alle venlige sig bøie,
+Og byder hende komme frem.
+<pb n="388" facs="381.jpg"/>„I hvo Du er, ukiendte Skiønne!“
+Var deres Ord, „saa deel vor Fryd;
+„Vi vil Dit ømme Venskab lønne
+„Med Leeg, og Sang, og festlig Lyd“ —
+Hun stod og sine Blik udsendte,
+Sin milde Majestæt iført,
+Men ingen, hendes Guddom kiendte,
+Ei var af taus Beundring rørt —
+Da fra Gudindens kielne Læber
+Til Amor hørtes disse Ord:
+„I al sin Glands Naturen stræber
+„At vise mig den ganske Jord:
+„Fra Marken paa dens Vink frembryde
+„De spæde Blomster i mit Fied,
+„I Luften kielne Sange lyde,
+„Og, hvor jeg gaaer, de dale ned;
+„Og, naar til Havet jeg fremtræder,
+„Jevnt glider Bølgen da afsted;
+„Thi Jord, og Luft, og Hav jeg glæder
+„Med Livets Alt — med Kierlighed. —
+„Som Elskovs første Lue brænder
+„I uerfarne Unges Bryst —
+„Saa den, som ei min Guddom kiender,
+„Naar jeg mig nærmer, føler Lyst.
+„Men ingen Venus her tilbeder,
+„Og ingen henrykt skuer mig;
+„Ei med fordobbled’ Yndigheder
+<pb n="389" facs="382.jpg"/>„For mig Naturen pryder sig,
+„Ei aander Engens Blomsterkroner
+„En meere himmelsk Ambra-Duft;
+„Ei høres meere kielne Toner
+„Omkring mig i den aabne Luft —“
+Og nu hun med Forundring hørte
+Fra alle Kanter Glædes Lyd —
+Med et var’ alle Hierter rørte,
+Og hvert et Aasyn talte Fryd.
+Til deres Kreds en Skiønhed kommer
+Med majestatisk Mildhed frem,
+Hver, hendes Ynder seer, forstummer,
+Og kan — kan eene føle dem,
+Naar Kunstens Haand dem vil afbilde,
+Den segner ved hans Side ned —
+Chariterne gik, glade, milde,
+Snart foran, snart i hendes Fied;
+Og nu ei meer for at forskiønne,
+De havde ingen Ynde meer,
+Men sig ved Synet at belønne —
+Som Dødelige hende seer,
+Og undres — tie — føle Glæder,
+Saaledes saae Gudinderne,
+Og med fordobbled’ Yndigheder
+Naturen hende hilsede.
+Da aanded’ Engens Blomsterkroner
+En meere himmelsk Ambra-Duft,
+<pb n="390" facs="383.jpg"/>Da hørtes meere kielne Toner
+At lyde i den aabne Luft —
+Hver trængte frem, at skue hende,
+Let flød de Unges muntre Blod,
+Og alle bøiede om hende,
+Om Herthedals Louise stod —
+Med Sang og Glæde Egnens Piger
+Og unge Drenge foran gaaer,
+Og Blomster frem af Jorden stiger,
+Den hele Kreds meer Ynde faaer —
+Cythere tier, eensom vanker,
+Og med et Smiil, som røber Harm,
+Hun sværmer fuld af mørke Tanker,
+Og Sukke hæve hvide Barm —
+Afsides hvor en Grotte dulgte
+En Bæk, som ud af Klippen sprang,
+Hun vandred’ hen, og Sorgen fulgte —
+I klare Væld der første Gang
+Hun skiønne Ansigt saae med Taarer —
+Jeg er da her for evig glemt,
+Hvor Glæden selv sin Boelig kaarer,
+„Ei skal jeg høre Sang istemt,
+„Og ei see Offer til min Ære —
+„Og Gratierne flye fra mig,
+„De skabe her en nye Cythere,
+„Og jeg er — ak! — udødelig —“
+<pb n="391" facs="384.jpg"/>Saaledes klager hun og tager
+I ømme Favn sin lille Søn —
+„Hold op — var Amors Ord — med Klager,
+„Ha! Du er meer end dobbelt skiøn.
+„Og hvis Du nu — nu vil fremtræde,
+„Enhver skal knæle for dig ned;
+„Selv bød Du tidt en Skiønhed græde
+„For at opvække Kierlighed —
+„Men aldrig denne Egn Dig glemmer,
+„Jeg sværger ved det elskte Favn,
+„Hvori Din Kierlighed mig giemmer,
+„At evig mindes skal Dit Navn —“
+Strax han fra hendes Arme iilte,
+Og om blandt glade Chorer fløi,
+I hver en Ynglings Skiød han hvilte,
+I hver en Dal, paa hver en Høi,
+Og Elskovs kielne Ild antændte
+I alle Herthes Sønners Barm,
+Og fuld af Fryd og Længsel vendte
+Tilbage til sin Moders Arm.
+    „Ja evigt skal Dit Minde leve,
+„Min Hevn jeg alt fuldbyrdet har,
+„Stolt kan Du til Olymp Dig hæve —
+„Alt hvad Dit Øre saaret har
+„I disse vellystfulde Egne,
+„Hiin Hyrdefløites kielne Lyd,
+„Og Glædens Sange allevegne
+<pb n="392" facs="385.jpg"/>„Forsvundet er — og Egnens Fryd:
+„Nu alle Dalens Sønner sukke
+„For hende, som Din Taare saae,
+„Og de skal evig ei udslukke
+„Den Elskov, som de dølge maae.
+„Kun Fløitens Klagelyd skal sige
+„Hvad Hyrden selv ei sige tør —
+„Saa mangen skiøn, elskværdig Pige,
+„Tilbedet i hvert Hierte før
+„Omsonst skal søge, og ei finde
+„Den, nylig hendes Hierte vandt —
+„Hver føle skal Din Hevn, Gudinde! —“
+Saa talte han, og de forsvandt.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2026123065" author="anonym1700dk">
+<head>
+  <title>Til mine Venner</title>
+  <subtitle>Et Brev.</subtitle>
+  <firstline>Alt hvilede i stille Fred</firstline>
+  <source in="bd15" pages="392-395" facsimile-pages="386-389"/>
+  <keywords>baggesen,bullh,ewald,wessel</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Alt hvilede i stille Fred,
+En langsom Dag var lagt tilbage,
+Og Maanen smiled’ himmelsk ned
+Paa Byens sneebeklædte Tage;
+Jeg eene sad, og pønsed paa
+Den næste Søndags Møisomheder,
+Og andre Byrder, andre Glæder,
+Paa Livets Bane for mig laae;
+Da pludselig en himmelsk Glands
+<pb n="393" facs="386.jpg"/>Min lave snevre Stue fyldte:
+I Vellyst druknede hver Sands,
+Og Guddoms Straale mig indhylte,
+Og i Elysisk Herlighed
+Stod Pindi Datter for mit Øie,
+Skiøn, som naar før hun fra det Høie
+Steeg til den viise Flaccus ned; —
+Saa bliid som til min Baggesen,
+Til Emmas Sanger, hun nedsmiiler,
+Saa himmelsk som hun tit sin Ven
+Den gode * * * * imøde iiler,
+Saa stod hun der, og Guddoms Træk
+Sig i det lyse Ansigt malte,
+Men Tanken vaagnede, og Skræk
+Min pludselige Glæde qvalte:
+„Hvad, skiønne Muse! vover du
+„Dig i en Landsbyepræstes Hytte?
+„Og kan du, vil du vel endnu
+„Din svage Flygtning her beskytte? —
+„O!“ sagde hun med Blidhed, som
+Fortolkes ei af Støvets Toner,
+„Da først Religionen kom
+„Velgiørende til Jordens Zoner,
+„Da gik jeg med; for hendes Trin
+„Den unge Muse Roser strøede,
+„Og Mørket svandt for hendes Skin,
+„Og ved min Stemme Vildhed døde.
+<pb n="394" facs="387.jpg"/>„Nomadens simple Offrested
+„Behængte jeg med Blomsterkrandse,
+„Og ved hans Fester var jeg med,
+„Jeg prydede hans Høitidsdandse.
+„I Skyggerne af Mamres Træer,
+„Ved Jordans skovbegroede Bredde,
+„I Zions Tempels Hvelvinger,
+„Var jeg velgiørende tilstede. —
+„Kun der jeg evig skiuler mig,
+„Hvor Hierarchens Miine skrækker,
+„Og der, hvor mørke Dumhed sig
+„Med Helligdommens Kaabe dækker,
+„Og hvor Zeloten griber fræk
+„Imod sin Broder Himlens Torden,
+„Og spreder Furiernes Skræk
+„Og stygisk Mørke over Jorden. —
+„Men gierne smiiler jeg til den,
+„Som Christnes blide Lære hylder,
+„Som, mod hver Broder ærlig Ven,
+„Selv tunge Pligt med Lyst opfylder;
+„Som ei med svage Vankelmod
+„Hver Modens Philosoph adlyder,
+„Men derfor aldrig Freden bryder
+„Med den, som troer, at Gud er god,
+„Og at han evig lønner Dyder —
+„Og tifold salig er den Mand,
+„Som jeg oplivende tilsmiiler;
+<pb n="395" facs="388.jpg"/>„I Gratiernes Følge han
+„Hver Dag nye Fryd imøde iiler —
+„Og du — ei Ewalds Harpes Klang
+„Blev din, ei Bulls, ei Wessels Toner;
+„Ei Roes af Nordens Millioner
+„Blev Lønnen for din svage Sang.
+„Men hør det Held, jeg skienkede:
+„Dig skal fortroelig Musen lære,
+„Selv trange Kaar med Lyst at bære,
+„Og indbildt Storhed at belee;
+„Og,“ raabte hun, „du Venner har“
+Og svimlende jeg sank i Støvet,
+„Skiøndt evig, evig dem berøvet,
+„For dem du være dyrebar.“
+
+<asterism variant="lowered"/>
+
+Ah! var det kun Indbildningen,
+Som skabte Drømme for mit Øie,
+Du milde Styrer i det Høie!
+Da lad mig drømme Livet hen.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2026123066" author="anonym1700dk">
+<head>
+  <title>Epigram</title>
+  <firstline>Jeg engang om et Pesthuus drømte</firstline>
+  <source in="bd15" pages="402" facsimile-pages="396"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg engang om et Pesthuus drømte,
+Hvor hver en Gal sig selv berømte,
+Og kaldte hver en anden Nar;
+Den eene paa den anden skieldte,
+Og hver med Grovhed det giengieldte;
+Dog — Mon jeg ikke vaagen var?
+
+<nonum><right>M.....</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
 
 <section level="1">
 <head>
@@ -1235,7 +2561,7 @@ Grethe fik for haard en Straf!
 Hendes Jomfruekrands faldt af!!!
     Grethe med Graad gik fra Dandsen.
 
-<pb n="269" facs="280.jpg"/><nonum><center>* * *</center></nonum>
+<pb n="269" facs="280.jpg"/><asterism variant="flat"/>
 
 Naar du dandser kiære Glut!
 Tænk da bare et Minut
@@ -1671,7 +2997,7 @@ En Laurbærqvist.
 </body>
 </text>
 
-<text id="anonym1700dk2026122306" author="anonym1700dk">
+<text id="anonym1700dk2026122306" author="anonym1700dk" original-not-found-on="2026-12-23">
 <head>
   <title>Sang</title>
   <subtitle>efter det Franske.</subtitle>
@@ -1717,7 +3043,7 @@ Naar Hiertet er af Elskov rørt.
 Dyden flyer — vi staae tilbage
 I snevert Liv og Underskiørt.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 Lærer heraf, I unge Piger!
 Hvor let Uskyldighed forført;
@@ -2010,7 +3336,7 @@ Nu sagte Vinde vifte Vellugt hid,
 Og sprede Virak, hviskende hvorfra
 De stial der’ Balsomrov.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 <pb n="248" facs="255.jpg"/>                     Nu under sig han seer
 Et Syn af nye Under bredet ud —
@@ -3729,7 +5055,7 @@ Han lever i hver Normands Bryst.
 </head>
 <content>
 
-<text id="anonym1700dk2026122308" author="anonym1700dk">
+<text id="anonym1700dk2026122308" author="anonym1700dk" original-not-found-on="2026-12-23">
 <head>
   <title>Til en Sagfører</title>
   <subtitle>af det Grædske.</subtitle>
@@ -4586,7 +5912,7 @@ Fornøiet vær og vel tilfreds
 </body>
 </text>
 
-<text id="anonym1700dk2026122311" author="anonym1700dk">
+<text id="anonym1700dk2026122311" author="anonym1700dk" original-not-found-on="2026-12-23">
 <head>
   <title>Det døende Træe</title>
   <subtitle>Af det Franske.</subtitle>
@@ -4810,7 +6136,7 @@ Og Kongen savne dig! —
   Fast og stor og lys din Hæder,
   Og udødelig dit Navn! —
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="flat"/>
 
 </poetry>
 <prose>

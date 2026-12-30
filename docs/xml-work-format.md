@@ -501,9 +501,31 @@ Attributter:
 
 - `id`: valgfri kilde-id. Uden `id` bliver kilden `default`.
 - `facsimile`: mappe/id for faksimile. `.pdf` fjernes automatisk, hvis det er angivet.
+- `facsimile-by` angiver den person eller institution, der fremstillede
+  faksimilet. Brug fx `facsimile-by="Niels Jensen"`. Værksiden viser
+  »Faksimile fremstillet af Niels Jensen.« efter øvrige noter og rettelsesark.
+  Hvert navn vises kun én gang. Brug også attributten ved eksterne PDF'er
+  uden lokal billedmappe. Skriv ikke en ekstra note i XML.
+- `facsimile-poet`: digter-id for billedmappen, når samme skanning genbruges fra en anden digter. Angives sammen med `facsimile`, fx `facsimile-poet="reenberg"` i `anonym1700fr/1769.xml`.
 - `facsimile-pages-num`: antal sider i faksimilen. Paakraeves naar `facsimile` bruges.
 - `facsimile-pages-offset`: tal der laegges til trykte sidetal for at finde faksimilesider.
 - `href`: valgfri URL til en stabil digital udgave af teksten.
+
+Kontrollér PDF'ens første sider, også før titelbladet, og dokumentér
+ophavet med en offentlig kilde. Undersøg
+eventuelt kolofon, vandmærke og skanningsmetadata. Udelad attributten ved
+tvivl. Et værtsnavn, en uploader eller en programpakke er utilstrækkeligt.
+[Charis 1801](https://archive.org/download/charis-1801/Charis_1801.pdf)
+viser på første side både »Den uforbederlige bibliotekar« og Niels Jensens
+navn. Brug navnet, når signaturen er verificeret på eksemplaret.
+
+Kør `tools/facsimile-credits` fra repositoryets rod for en TSV-oversigt.
+`--pdf-dir` peger på lokale PDF'er under `<digter>/<faksimile>.pdf`.
+`--metadata-dir` kan indeholde svar fra
+`https://archive.org/metadata/<id>/metadata` gemt som `<id>.json`.
+Forslag fra tekstlaget og metadata kræver manuel kontrol. Ved manglende
+tekstlag kontrolleres sidebilledet direkte. Se også
+[opgørelsen over faksimiler](facsimile-credits.md).
 
 Flere kilder kan defineres ved at give dem hver deres `id`:
 
@@ -538,7 +560,14 @@ Tekstdatoer beskrives nedenfor. De tre sidste samles ogsaa i `caches/collected.d
 - `<prose>`: en ældre form for selvstændige prosatekster. Brug `<text>` ved nye
   eller redigerede tekstforekomster.
 - `<section>`: en gruppe tekster, eventuelt linkbar hvis den har `id`.
-- `<subwork ref="..."/>`: henviser til et andet vaerk hos samme digter.
+- `<subwork ref="..."/>`: henviser til et andet værk hos samme digter.
+  I hovedværker med `type="periodical"` skal årgange og enkeltnumre stå
+  kronologisk efter underværkets `<workhead><year>`. Ved årsspænd bruges
+  startåret. Medtag også numre uden tekster, som vises uden link.
+  Indholdsfortegnelsen følger XML-rækkefølgen. Kontrollér både den foregående
+  og den efterfølgende post ved indsættelse. Korpustesten i
+  `__tests__/corpus/subwork-hierarchy.test.js` kontrollerer årstallene.
+  Kontrollér selv nummerfølgen inden for samme år.
 
 ### Antologitekster og virtuelle indholdsfortegnelser
 
@@ -572,13 +601,21 @@ Anden verslinje
 
 Attributter paa `<text>`:
 
-- `id`: globalt tekst-id. Bruges i URL'er og links.
+- `id`: globalt tekst-id. Bruges i URL'er og links. Alle `id`-attributter
+  skal være rene id’er uden side- og vershenvisninger, komma, mellemrum,
+  spørgsmålstegn eller fragmenttegn. Sæt sidetal i `source/@pages` og
+  eventuelle afvigende facsimilesider i `source/@facsimile-pages`.
 - `author`: valgfrit forfatter-id, hvis teksten har en anden forfatter end værket.
 - `debut="true"`: forfatterens litterære debut.
 - `first-print="true"`: tekstens førstetryk.
+- `original-not-found-on="YYYY-MM-DD"`: dato for seneste forgæves søgning
+  efter oversættelsens forlæg. Følg [vejledningen om originaltekster](originaltekster-til-oversaettelser.md).
 - `variant`: tekst-id for en variant af samme tekst. Variantgrafen bliver symmetrisk.
 - `series-prev` og `series-next`: tekst-id for det foregående eller næste afsnit.
-- `aliases`: komma-separerede gamle id'er, der skal redirecte til denne tekst.
+- `aliases`: kommaseparerede gamle id'er, der bevarer links til denne tekst.
+  Hvis både tekst-id og alias indeholder en gyldig oprettelsesdato, skal
+  datoerne ligge mindst 30 kalenderdage fra hinanden. Kravet gælder ikke,
+  hvis datoen i aliaset ligger mere end 30 kalenderdage før dags dato i Danmark.
 - `skip-index`: hvis sat, udelades teksten fra titel/foerstelinjeindekser.
 - `lang`: valgfrit sprog for teksten, hvis den afviger fra digterens `lang`.
 - `ignore-tests`: bruges af tests til enkelte dokumenterede undtagelser. Værdien
@@ -806,6 +843,12 @@ reglen nedenfor.
 Hvis en tekst ingen trykt overskrift har, angives dens førstelinje i
 `<firstline>`, også ved prosa. Kalliope bruger automatisk førstelinjen som
 titel. Tilføj ikke en redaktionel titel i firkantede klammer.
+
+Gentag ikke en eksplicit `<title>` som første særskilte linje i prosa eller
+vers. Korpustesten ser bort fra forskelle på store og små bogstaver.
+En registreret førstelinje, der også bruges som titel, bevares. Har linjen
+en selvstændig funktion, fx en talerangivelse, kan den konkrete tekst få
+`ignore-tests="repeated-title"` med en begrundelse i en XML-kommentar.
 
 Brug felterne efter den trykte funktion og placering:
 
@@ -1449,7 +1492,7 @@ Noter paa vaerk- og tekstniveau:
 ```xml
 <notes>
   <note type="credits">Indtastet af ...</note>
-  <note unknown-original-by="heine">Originalen er ikke fundet.</note>
+  <note unknown-original-by="heine"/>
 </notes>
 ```
 
@@ -1461,6 +1504,17 @@ Når en trykt fodnote har en anden, kendt ophavsmand end tekstens forfatter,
 angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote>`.
 Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
 `author` og `editorial="true"` udelukker hinanden.
+
+Undlad links i `<note>` og `<footnote>` til værkets eller tekstens egen
+PDF i `source/@href`. Det gælder også links til enkelte sider, fx `#page=8`.
+Sidetal kan stå som almindelig tekst.
+
+Når en note eller fodnote linker til en anden tekst med `<a poem="…">` eller
+`<xref poem="…"/>`, skal den ikke også linke til den teksts digitale kilde.
+Bevar sidetal og versnumre. Et link til samme PDF med et andet sideanker
+eller til en anden side i samme bind hos Google Bøger gentager kilden.
+Et kildeikon til en anden udgave eller et selvstændigt belæg kan godt stå
+i samme note.
 
 Attributter paa `<note>`:
 
@@ -1478,10 +1532,11 @@ Attributter paa `<note>`:
 - `lang`: sprog for noten; default er `da`.
 - `unknown-original-by`: digter-id. Giver noten typen `unknown-original` og bruges som oversaettelsesreference.
 
-Brug en tom `<note unknown-original-by="..."/>`, naar originalens ophavsmand er
-kendt, men originalteksten ikke findes i Kalliope. Naar originalteksten findes i
-Kalliope, bruges i stedet en `<xref type="translation" poem="..."/>` i en
-almindelig note.
+Brug `<note unknown-original-by="..."/>`, når originalens ophavsmand er kendt,
+men forlægget ikke er identificeret. Noten skal være tom. Skriv eventuelle
+præciseringer i en særskilt note. Brug `<note type="translation-source">` til
+et identificeret forlæg uden for Kalliope og `<xref type="translation" poem="..."/>`
+i en almindelig note, når originalteksten findes i Kalliope.
 
 Kildeproveniens skal angives med `<source>`. Brug ikke en `<note>` med
 formuleringen »Teksten følger ...« som erstatning for en struktureret kilde.
@@ -1592,6 +1647,11 @@ Skriv kun ordlyden i feltet, ikke en indledning som »Titelbladet lyder«.
 En billedtekst er valgfri og bruges kun til oplysninger, som transskriptionen
 ikke allerede giver. Korpustesten håndhæver feltets tilstedeværelse; korrekt
 ordlyd skal kontrolleres mod billedet.
+
+Redaktionelle billedtekster må kun give dokumenterede fakta. Undlad
+beskrivelser og fortolkninger af billedet, også i `description`. Ved en
+forside uden yderligere fakta er `<picture type="frontpage" src="x.jpg"/>`
+tilstrækkeligt for selve visningen. Bevar kilde- og metadatakommentarer.
 
 For lokale billeder kan billedteksten enten vaere direkte indhold:
 
@@ -1720,9 +1780,43 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 <note>Se <xref bible="bibeljohn03,16"/>.</note>
 ```
 
+I Kalliopes egne noter og fodnoter (`editorial="true"`) står værktitler i
+kursiv og digttitler i »…« uden kursiv. Brug `<xref poem="…"/>` til digte.
+Det indsætter selv titlen og anførselstegnene. Hvis en anden
+titelform er nødvendig, skal en XML-kommentar umiddelbart før `<a poem="…">`
+begrunde undtagelsen. Typografien gælder stadig.
+
+```xml
+<note editorial="true">Se <xref poem="horats2026010401" verses="351"/>.</note>
+<footnote editorial="true">Se <a work="liebenberg/1894"><i>Nogle Optegnelser om mit Levned</i></a> (1894).</footnote>
+<note editorial="true">Se <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
+```
+
+**Vershenvisninger.** På både `xref` og `a` indeholder `poem` kun tekstens id.
+Brug aldrig `poem="id,15-16"`. Angiv positive linjenumre som `15`, `15-16`
+eller `15ff` (fra vers 15 og frem).
+
+- I Kalliope-noter tilføjer `verses="15-16"` automatisk `, vers 15–16`
+  efter linket og markerer de samme linjer i målteksten. Skriv selv
+  sætningens tegnsætning. Undgå at gentage versnumrene.
+- Ved afvigende nummerering bruges `verses` til trykkets tal og
+  `target-verses` til Kalliopes linjenumre. Udelad `target-verses`, når tallene er ens.
+- `target-verses` alene markerer linjerne uden at tilføje tekst. Brug denne
+  form i kildenoter, biografier og når versangivelsen allerede indgår i ordlyden.
+
+```xml
+<note editorial="true">Citat fra Goethes <i>Faust II</i>, <xref poem="goethe20000828104" verses="11582" target-verses="629"/>.</note>
+<note>Jvf. <a poem="molbech2026081648" target-verses="46ff">Helv. XIV. 46 flg.</a></note>
+```
+
+Korpustesten kontrollerer interne digt- og værklinks. Titler i fri tekst
+kræver redaktionel gennemgang. I øvrige noter og fodnoter bevares trykkets
+ordlyd og typografi, også når redaktionen har indsat links.
+
 En bibliografisk forlægsnote uden et internt tekstlink mærkes eksplicit med
-`type="translation-source"`, så den vises under »Forlæg«. Markeringen bruges
-også, når originalteksten ikke er indsat på Kalliope:
+`type="translation-source"`, så den vises under »Forlæg«. Fjern denne attribut,
+når noten får et oversættelseslink. Følg reglerne om de fire gensidigt
+udelukkende markeringer i [vejledningen om originaltekster](originaltekster-til-oversaettelser.md).
 
 ```xml
 <note editorial="true" type="translation-source">Oversættelse af Karl Emil Franzos: <i>Mein Onkel Bernhard</i> in: <i>Vom Don zur Donau</i>, 1878.</note>
@@ -1868,3 +1962,87 @@ på `157.jpg`; dens egne `<pb>` skal gå fremad fra blokkens startfacsimile.
 Start og overgange skal ligge inden for tekstens `facsimile-pages`. En ny
 parallelblok kan genoptage samme fysiske startside uden at flytte notens
 eller hovedtekstens øvrige tekst. Brug ikke kolonnemarkup i noter.
+
+## Udeladte bidrag i ufuldstændige værker
+
+Et værk kan være ufuldstændigt. Hver publiceret tekst skal være fuldstændig.
+Det gælder også lang prosa. Respektér den etablerede bibliografiske afgrænsning.
+Udelad hele novellen, hvis et opslag mangler. Selvstændige breve eller kapitler
+kan publiceres, når de i forvejen behandles som selvstændige tekster.
+Opdel aldrig en tekst for at omgå reglen.
+
+Sæt `status="incomplete"` på værket. Indsæt én `missing-text` på bidragets
+plads i `workbody` eller i en sektions `content`. Brug kildebelagt titel i
+ren tekst og det faktiske opfølgningsissues nummer. Her er to formeksempler.
+
+```xml
+<missing-text reason="facsimile" pages="158-159" issue="1234">
+<title>Krigerfesten</title>
+</missing-text>
+<missing-text reason="copyright" issue="1235" review-year="2032">
+<title>Efteraar</title>
+<author id="digterid">Digternavn</author>
+</missing-text>
+```
+
+Posten har intet tekst-id og vises uden link. Den tæller ikke som en tekst.
+Ved ukendt titel dokumenteres manglen alene i importstatus og opfølgningsissue.
+Gæt aldrig på indholdet. En dokumenteret blankside kræver ingen post.
+
+### Manglende digitalisering
+
+Gennemfør sideinventaret. Kontrollér tekstgrænser, også på nabosiderne.
+Søg de manglende sider i et andet verificeret eksemplar af samme udgave.
+Dokumentér supplerende kilder. Brug aldrig lakuner for skanningsfejl.
+Historisk fragmentariske kilder, skader og ulæseligheder i selve kilden
+kan gengives med tydelig markering efter dokumenteret redaktionel vurdering.
+
+Følg [vejledningen med skabelon til reparationsissues](reparationsissues.md).
+Genbrug eller opret ét issue pr. digitalisering med labelen
+**Afventer reparation**. Angiv kilde, manglende trykte sider (`pages`),
+tilstødende PDF-sider og filnavne, belæg, berørte tekster, eventuel kontakt
+til biblioteket og links til importissue og PR. Ved reparation kontrolleres
+alle ændrede PDF-sidetal, filnavne, sideskift og facsimilehenvisninger.
+
+### Ophavsret
+
+Redaktøren alene undersøger og afgør ophavsretten. Agenten foretager ingen
+rettighedskontrol og bruger kun `reason="copyright"` efter redaktørens anvisning.
+Registrér de angivne bidrag med titel, forfatterens Kalliope-id og navn.
+Følg redaktørens anvisninger om udeladelse af tekst og facsimiler, også på
+delte sider. En fuld synkronisering må ikke medtage fravalgte billeder.
+
+Genbrug eller opret ét opfølgningsissue pr. antologi med labelen
+**Afventer ophavsretsudløb**. Angiv kun `review-year`, hvis redaktøren
+har oplyst et genvurderingsår. Redaktøren kan køre
+`node tools/review-copyright.js` fra repositoryets rod for at se forfaldne
+og udaterede poster med fil, år, forfatter, titel og issue. Årstallet
+udløser ingen automatisk publicering.
+
+### Aflevering og opfølgning
+
+Gennemfør begge korrekturer og alle normale kvalitetskontroller for de
+inkluderede tekster. Angiv præcist det kontrollerede omfang i importstatus
+og PR. Luk importissuet med `Fixes` og henvis til åbne opfølgningsissues
+uden lukkeord. Erstat ved senere import hver post på stedet med den
+fuldt kontrollerede tekst. Luk først opfølgningsissuet, når alle dets
+mangler er afhjulpet. Foretag normal færdigkontrol af hele værket før
+overgang til `complete`.
+
+## Paratekster på værksiden
+
+Placér `<paratext>` direkte i `workhead` eller i den pågældende sektions
+`head`. Brug rækkefølgen i trykket. Kontrollér bladene mod facsimilet.
+`facsimile-pages` tælles fra 1 og kan være et interval. Brug `in` til
+kildens id ved flere bind. `lang` gælder transskriptionen.
+
+```xml
+<paratext type="dedication" facsimile-pages="18"><transcription>Til min Ven / MOGENS BALLIN</transcription></paratext>
+<paratext type="contents" facsimile-pages="11-14"/>
+```
+
+Brug titelbladets transskriptionsregler med / og //. Transskription kræves
+for dedication, half-title, series-title, part-title, colophon, imprimatur
+og privilege. For subscribers og contents kan den udelades. Paratekster
+vises i sidebaren uden tekst-id. Bevar særskilt registrering af titelblade,
+rettelsesblade, litterære mottoer og illustrationer.

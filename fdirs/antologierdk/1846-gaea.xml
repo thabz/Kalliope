@@ -11,7 +11,7 @@
   <dates><published>1845-12</published></dates>
   <pagebreaks/>
   <errata status="applied" pages="[upagineret]" facsimile-pages="10"/>
-  <source href="https://archive.org/details/gaeaaesthetiskaa00ml" facsimile="gaea1846.pdf" facsimile-pages-num="346" facsimile-pages-offset="12">
+  <source facsimile-by="Internet Archive" href="https://archive.org/details/gaeaaesthetiskaa00ml" facsimile="gaea1846.pdf" facsimile-pages-num="346" facsimile-pages-offset="12">
     <title>Gæa</title>
     <editor id="moellerpl" type="editor">P. L. Møller</editor>
     <place>Kjøbenhavn</place>
@@ -2527,7 +2527,8 @@ Rummet og Alt, hvad der skiller os ad!
   <source pages="92-94" facsimile-pages="104-106"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
   <notes>
-    <note editorial="true" unknown-original-by="lessing">Tredje epigram er ifølge den trykte note efter Lessing. Det konkrete forlæg er endnu ikke identificeret; angivelsen gælder kun dette epigram.</note>
+    <note editorial="true" unknown-original-by="lessing"/>
+    <note editorial="true">Tredje epigram er ifølge den trykte note efter Lessing. Det konkrete forlæg er endnu ikke identificeret; angivelsen gælder kun dette epigram.</note>
   </notes>
 </head>
 
