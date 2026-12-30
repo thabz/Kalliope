@@ -251,3 +251,26 @@ Siden er unummereret. Kustoden »hos« svarer til første ord på
 Åbningssiden [527] er dermed bevaret. Søgningen efter oktobertillægget
 gælder fortsat foreløbigt s. 519–526. Tillæggets omfang og forhold til
 særtrykket er uafklaret.
+
+### Tekster og billedkontrol af bind 6
+
+[PR #3204](https://github.com/thabz/Kalliope/pull/3204) omfatter 18 tekster.
+Alle 442 billeder i [bind 6](https://kalliope.org/facsimiles/tidsskrifterdk/1786-minerva-06.pdf)
+er gennemset. Intet rettelsesark fundet. [#3207](https://github.com/thabz/Kalliope/issues/3207)
+følger op på oktobertillægget. Årgangen beholder status `incomplete`.
+
+| Hæfte | Trykte sider | Billednumre fra 0 | Indhold |
+| --- | --- | --- | --- |
+| Oktober | 458–481 | 077–100 | 13 bidrag, herunder to olympiske oder i prosa og fablen *Bonden og Hesten* |
+| November | 597–614, 623–624 | 210–227, 236–237 | To sange af *Emma* og *Elegie* |
+| December | 771–777 | 408–410, 413–416 | *Adams og Evas Morgensang* og *Lyksalighed, dog ikke min* |
+
+Gentagelserne af s. 610–633 og 772–773 er bevaret i PDF'en.
+S. 495 og 595 citerer vers. Den latinske taksigelse på s. 498–499 er
+uddraget af et længere brev (»iblandt andet«). De engelske vers s. 771
+afslutter prosafortællingen *Arilds Historie*. Disse uddrag er udeladt.
+
+Begge korrekturer er udført i særskilte sessioner mod billederne.
+Den uafhængige gennemgang blev afsluttet med genkontrol af bl.a.
+»opvoxende« s. 466 og de tre stjerner s. 481. I *Emma* er indrykket
+ved »Hans Elskov« s. 605 bevaret uden ekstra strofeafstand.
