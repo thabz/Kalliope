@@ -1455,6 +1455,10 @@ const build_redirects_json = (collected) => {
   buildTextAliasRedirects(redirects, collected.texts);
   supportedLanguages.forEach(lang => {
     redirects[`/${lang}/work/aasen/1863`] = `/${lang}/work/aasen/1875`;
+    for (const year of [1777, 1781, 1783, 1784]) {
+      const workId = `${year}-musen-almanach`;
+      redirects[`/${lang}/work/voss/${workId}`] = `/${lang}/work/antologierde/${workId}`;
+    }
   });
   collected.keywords.forEach((keyword, keywordId) => {
     if (keyword.canonicalId != null) {
