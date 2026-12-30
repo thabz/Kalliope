@@ -236,3 +236,18 @@ ingen `right`-attributioner uden denne indpakning.
 Bind 5 er nu importeret særskilt i #2421. Den tidligere kildestopstatus for
 dette bind er afløst af [importstatus for bind 5 og 70](tidsskrifterdk-minerva-bind-5-70.md).
 Bind 6 behandles fortsat selvstændigt i #2448.
+
+## Bind 6, overgangen fra oktober til november (#2448)
+
+Efter [trykt s. 518](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA518)
+viser [PA525](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA525) og
+[PA526](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA526) en foldet
+portrætplanche. Billednumrene dokumenterer ingen trykte sidetal.
+
+[Novemberhæftets første side](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA527)
+har månedsoverskriften og begyndelsen af *Thormod Torfesens Biographie*.
+Siden er unummereret. Kustoden »hos« svarer til første ord på
+[trykt s. 528](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA528).
+Åbningssiden [527] er dermed bevaret. Søgningen efter oktobertillægget
+gælder fortsat foreløbigt s. 519–526. Tillæggets omfang og forhold til
+særtrykket er uafklaret.
