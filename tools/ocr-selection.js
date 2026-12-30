@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
+import { inspectPdf, prepareImage } from './ocr-images.js';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import {
@@ -123,15 +124,6 @@ export const samplePages = async (count, seed, scout, size = 5) => {
   return { draws, selected: selected.sort((a, b) => a.pdf_page - b.pdf_page) };
 };
 
-const renderPage = async (pdf, root, number) => {
-  const id = `page-${String(number).padStart(4, '0')}`;
-  const prefix = path.join(root, '.render');
-  runCommand('pdftoppm', ['-f', String(number), '-singlefile', '-r', '300', '-png', pdf, prefix]);
-  const page = await preparePageImage(prefix + '.png', root, id, { dpi: 300 });
-  fs.unlinkSync(prefix + '.png');
-  return { ...page, pdf_page: number };
-};
-
 const imageFile = (root, page) => path.join(root, page.variants.original.path);
 const textFile = (directory, page) => path.join(directory, `${page.page_id}.txt`);
 
@@ -185,7 +177,7 @@ const loadPages = (pdf, root) => {
   for (const number of numbers) {
     const page = byNumber.get(number);
     const id = `page-${String(number).padStart(4, '0')}`;
-    if (number < 1 || number > bundle.page_count || page?.page_id !== id || sha256File(imageFile(root, page)) !== page.variants.original.sha256) {
+    if (number < 1 || number > bundle.page_count || page?.page_id !== id || (page.dpi ?? 300) !== 300 || (page.method ?? 'render') !== 'render' || sha256File(imageFile(root, page)) !== page.variants.original.sha256) {
       throw new Error(`Ændret side ${number}`);
     }
   }
@@ -200,30 +192,57 @@ const loadPages = (pdf, root) => {
 
 const readText = file => fs.readFileSync(file, 'utf8');
 
+// Only compare complete runs. An exact tie between models still requires a larger sample.
+export const chooseImages = (render, native) => {
+  const best = Math.min(...[...render, ...(native ?? [])].map(result => result.errors));
+  const winners = render.filter((result, i) => result.errors === best || native?.[i].errors === best);
+  const policy = native?.some(result => result.errors === best) ? 'native' : 'render';
+  return { policy, results: policy === 'native' ? native : render, selected: winners.length === 1 ? winners[0].model : null };
+};
+
+const imageRecord = page => ({
+  pdf_page: page.pdf_page, method: page.method ?? 'render', dpi: page.dpi ?? 300,
+  image_sha256: page.variants.original.sha256,
+});
+
 const buildReport = (root, sample, pdfHash, models, run = false) => {
   const referenceFiles = sample.map(page => textFile(path.join(root, 'truth'), page));
   const references = referenceFiles.map(readText);
   if (references.some(value => value.trim().length === 0)) throw new Error('Tom referencetekst.');
-  const results = models.map((model, index) => {
-    const directory = path.join(root, 'benchmark', String(index));
-    if (run === true) recognize(root, sample, model, directory);
-    const files = sample.map(page => textFile(directory, page));
+  const nativeFile = path.join(root, 'native.json');
+  const native = readJson(nativeFile);
+  if (native.length !== sample.length) throw new Error('Afvigende billedstikprøve.');
+  const mixed = sample.map((page, i) => {
+    const scan = native[i];
+    if (scan === null) return page;
+    if (scan.pdf_page !== page.pdf_page || scan.page_id !== page.page_id
+      || !['jpg', 'jp2'].includes(scan.method) || !Number.isInteger(scan.dpi) || scan.dpi < 1
+      || sha256File(imageFile(root, scan)) !== scan.variants.original.sha256) {
+      throw new Error('Ændret direkte udtræk.');
+    }
+    return scan;
+  });
+  const benchmark = (pages, method) => models.map((model, index) => {
+    const directory = path.join(root, 'benchmark', method, String(index));
+    if (run) recognize(root, pages, model, directory);
+    const files = pages.map(page => textFile(directory, page));
     return { model, ...score(references, files.map(readText)), output_sha256: files.map(sha256File) };
   });
-  const minimum = Math.min(...results.map(result => result.errors));
-  const winners = results.filter(result => result.errors === minimum);
+  const render = benchmark(sample, 'render');
+  const direct = native.some(Boolean) ? benchmark(mixed, 'native') : null;
+  const choice = chooseImages(render, direct);
+  const chosen = choice.policy === 'native' ? mixed : sample;
   return {
-    version: 2,
+    version: 3,
+    native_sha256: sha256File(nativeFile),
+    comparison: { render, native: direct, images: mixed.map(imageRecord) },
     bundle_sha256: sha256File(path.join(root, 'bundle.json')),
     pdf_sha256: pdfHash,
     pages_sha256: sha256File(path.join(root, 'pages.jsonl')),
-    sample: sample.map((page, index) => ({
-      pdf_page: page.pdf_page,
-      image_sha256: page.variants.original.sha256,
-      reference_sha256: sha256File(referenceFiles[index]),
+    sample: chosen.map((page, index) => ({
+      ...imageRecord(page), reference_sha256: sha256File(referenceFiles[index]),
     })),
-    results,
-    selected: winners.length === 1 ? winners[0].model : null,
+    ...choice,
   };
 };
 
@@ -234,7 +253,24 @@ export const verifySelection = (pdf, root) => {
   if (expected.selected == null || isDeepStrictEqual(report, expected) === false) {
     throw new Error('OCR-rapporten er ugyldig eller mangler en entydig vinder.');
   }
-  return { pages, count, selected: expected.selected };
+  if (expected.policy === 'native') {
+    // Reuse the exact benchmark files, including rendered fallbacks.
+    const native = readJson(path.join(root, 'native.json'));
+    pages.clear();
+    sample.forEach((page, i) => pages.set(page.pdf_page, native[i] ?? page));
+  }
+  return { pages, count, selected: expected.selected, policy: expected.policy };
+};
+
+// Preserve earlier OCR for inspection, but never expose it as the current run.
+const retirePrimary = root => {
+  const primary = path.join(root, 'primary');
+  if (fs.existsSync(primary)) {
+    const backup = fs.mkdtempSync(path.join(root, 'previous-'));
+    fs.renameSync(primary, path.join(backup, 'primary'));
+    const manifest = path.join(root, 'primary-images.json');
+    if (fs.existsSync(manifest)) fs.renameSync(manifest, path.join(backup, 'primary-images.json'));
+  }
 };
 
 export const main = async args => {
@@ -250,6 +286,10 @@ export const main = async args => {
     if (command === 'prepare' && fs.existsSync(manifest)) throw new Error('Vælg en ny arbejdsmappe.');
     const seed = sha256File(pdf);
     if (command === 'sample' && readJson(manifest).source.sha256 !== seed) throw new Error('Ændret PDF.');
+    if (command === 'sample') {
+      retirePrimary(root);
+      fs.rmSync(path.join(root, reportName), { force: true });
+    }
     const info = runCommand('pdfinfo', [pdf]).stdout;
     const count = Number(/^Pages:\s+(\d+)/mu.exec(info)?.[1]);
     if (Number.isInteger(count) === false || count < 1) throw new Error('Mangler PDF-sidetal.');
@@ -260,7 +300,7 @@ export const main = async args => {
     if (scout.length === 0) throw new Error('Mangler Tesseract-model til sideudvælgelse.');
     const pages = [];
     const { draws, selected: sample } = await samplePages(count, seed, async number => {
-      const page = await renderPage(pdf, root, number);
+      const page = await prepareImage(pdf, root, number);
       page.scout = scoutPage(imageFile(root, page), path.join(root, 'scout', `${page.page_id}.tsv`), scout);
       pages.push(page);
       return page;
@@ -277,17 +317,30 @@ export const main = async args => {
   }
   if (command === 'select') {
     const { sample, pdfHash } = loadPages(pdf, root);
+    retirePrimary(root);
     fs.rmSync(path.join(root, reportName), { force: true });
+    const inspect = inspectPdf(pdf);
+    const scans = [];
+    for (const page of sample) {
+      const scan = await prepareImage(pdf, root, page.pdf_page, inspect, page);
+      scans.push(scan === page ? null : scan);
+    }
+    writeJson(path.join(root, 'native.json'), scans);
     const report = buildReport(root, sample, pdfHash, candidates(root), true);
     writeJson(path.join(root, reportName), report);
     if (report.selected == null) throw new Error('Delt førsteplads. Udvid stikprøven.');
     console.log(report.selected);
     return;
   }
-  const { pages, count, selected } = verifySelection(pdf, root);
+  const { pages, count, selected, policy } = verifySelection(pdf, root);
   if (command === 'recognize') {
+    retirePrimary(root);
+    const inspect = policy === 'native' ? inspectPdf(pdf) : null;
     const all = [];
-    for (let n = 1; n <= count; n += 1) all.push(pages.get(n) ?? await renderPage(pdf, root, n));
+    for (let n = 1; n <= count; n += 1) all.push(pages.get(n) ?? await prepareImage(pdf, root, n, inspect));
     recognize(root, all, selected, path.join(root, 'primary'));
+    writeJson(path.join(root, 'primary-images.json'), all.map(page => ({
+      ...imageRecord(page), path: page.variants.original.path,
+    })));
   }
 };

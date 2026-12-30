@@ -107,6 +107,8 @@ printf 'OCR/PDF tools\n'
 print_tool kraken --version
 print_tool ocrmypdf --version
 print_tool pdftoppm -v
+print_tool qpdf --version
+print_tool opj_decompress -h
 print_tool pdftotext -v
 print_tool magick -version
 print_tool gs --version

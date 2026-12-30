@@ -33,7 +33,9 @@ tesseract --list-langs
 ```
 
 For PDF imports, select the primary model with `tools/select-ocr-model`
-as described in `docs/ocr-modelvalg.md`. This skill supplies supplementary
+as described in `docs/ocr-modelvalg.md`. Use the selected native scans or
+300 DPI renders from `primary-images.json` for primary OCR. Check the image
+dimensions before comparing coordinates. This skill supplies supplementary
 Tesseract evidence in a separate directory. Its recommendations apply only
 to the diagnostic profile. Do not substitute them for the PDF selection.
 
