@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="byberg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Daniel</firstname>
+    <lastname>Byberg</lastname>
+    <fullname>Daniel Raun Byberg</fullname>
+  </name>
+  <!-- Erslew, Supplement I, s. 279, https://runeberg.org/almiforf/sup1/0289.html
+       samt Djurslandsdatabasen, Daniel Raun Byberg, I116596,
+       https://djursslaegt.djursdatabasen.dk/efternavne/EFTERNAVNB.htm -->
+  <period>
+    <born>
+      <date>1794</date>
+      <place>Hornslet Præstegård</place>
+    </born>
+    <dead>
+      <date>1846</date>
+      <place>Randers</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+</person>
