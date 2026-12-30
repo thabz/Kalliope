@@ -5,7 +5,8 @@
   <subtitle>Første Bind</subtitle>
   <year>1802</year>
   <pagebreaks/>
-  <errata status="none"/>
+  <errata status="applied" in="bd2" pages="96" facsimile-pages="106"/>
+  <errata status="applied" in="bd2" pages="274" facsimile-pages="284"/>
   <proofreadings>
     <!-- Første hæfte og andet hæfte til og med s. 131. -->
     <proofreading model="gpt-6.3-astra" datetime="2026-12-30T05:40:16Z"/>
@@ -24,8 +25,16 @@
   </pictures>
   <paratext type="dedication" facsimile-pages="7"><transcription>Herr / Kammerherre Berndt Anker // med ærbødig Høiagtelse / og varm Taknemmelighed // tilegnet / af / J. Kragh Høst.</transcription></paratext>
   <paratext type="contents" facsimile-pages="9-10"/>
-  <source facsimile-by="Niels Jensen" href="https://archive.org/details/ei-blot-til-lyst-bind-1" facsimile="ei-blot-til-lyst-bind-1" facsimile-pages-num="303" facsimile-pages-offset="12">
+  <source id="bd1" facsimile-by="Niels Jensen" href="https://archive.org/details/ei-blot-til-lyst-bind-1" facsimile="ei-blot-til-lyst-bind-1" facsimile-pages-num="303" facsimile-pages-offset="12">
     <title>Ei blot til Lyst. Et Maanedsskrift. Første Bind</title>
+    <editor id="hoestjk" type="editor">J. Kragh Høst</editor>
+    <place>Kiøbenhavn</place>
+    <publisher>M. Joh. Sebbelow</publisher>
+    <printer>M. Joh. Sebbelow</printer>
+    <year>1802</year>
+  </source>
+  <source id="bd2" facsimile-by="Niels Jensen" href="https://archive.org/details/ei-blot-til-lyst-bind-2" facsimile="ei-blot-til-lyst-bind-2" facsimile-pages-num="291" facsimile-pages-offset="10">
+    <title>Ei blot til Lyst. Et Maanedsskrift. Andet Bind</title>
     <editor id="hoestjk" type="editor">J. Kragh Høst</editor>
     <place>Kiøbenhavn</place>
     <publisher>M. Joh. Sebbelow</publisher>
@@ -44,7 +53,7 @@
 <head>
   <title>Sang i Anledning af Freden</title>
   <firstline>Høit stige vor Jubel, høit svulme hvert Bryst</firstline>
-  <source pages="36-37"/>
+  <source in="bd1" pages="36-37"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -103,7 +112,7 @@ Det mægtige Løsen, vi favne os ved!
   <notes>
     <note editorial="true">Fri gendigtning af Johan Henric Kellgrens <xref type="translation" poem="kellgren2026123001"/>.</note>
   </notes>
-  <source pages="37-40"/>
+  <source in="bd1" pages="37-40"/>
   <keywords>kellgren,gyllenborg,homer,horats,aretino</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -192,7 +201,7 @@ Som selv mig <w>disse Vinger</w> gav.
   <notes>
     <note editorial="true">Gendigtning af Carl Gustaf af Leopolds <xref type="translation" poem="leopold2026123001"/>.</note>
   </notes>
-  <source pages="40-41"/>
+  <source in="bd1" pages="40-41"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -233,7 +242,7 @@ Er ej mere den jeg var.
   <title>Vuggevise for Frue W.</title>
   <subtitle>af G. H. Olsen.</subtitle>
   <firstline>Sov min, førstefødte Spæde!</firstline>
-  <source pages="96"/>
+  <source in="bd1" pages="96"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -284,7 +293,7 @@ Jubler ved sit Fadernavn.
   <title>Las!</title>
   <firstline>Las de boire &amp; de manger</firstline>
   <dates><written>1728-05-22</written></dates>
-  <source pages="114-115"/>
+  <source in="bd1" pages="114-115"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -315,7 +324,7 @@ Je meurs d’une resignation extreme.
   <notes>
     <note editorial="true">Oversættelse af <xref type="translation" poem="anonym1700fr2026123001"/>.</note>
   </notes>
-  <source pages="115"/>
+  <source in="bd1" pages="115"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -351,7 +360,7 @@ Døer jeg med højeste Resignation.
   <notes>
     <note editorial="true">S. 128 er fejlpagineret 218. <a href="https://archive.org/details/ei-blot-til-lyst-bind-1/page/n139/mode/1up">↬</a></note>
   </notes>
-  <source pages="127-130"/>
+  <source in="bd1" pages="127-130"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -425,7 +434,7 @@ Med Glæde samles alle her igjen!
   <title>I Baron O. H. Juels Stambog</title>
   <firstline>Hver Dødelig skabt til udødeligt Held</firstline>
   <dates><written>1802-05-14</written></dates>
-  <source pages="130-131"/>
+  <source in="bd1" pages="130-131"/>
   <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -486,7 +495,7 @@ Nu møde min Ungdoms livsalige Ven?
   </subtitle>
   <firstline>Dan Konning stander paa høje Lofts Bro</firstline>
   <dates><event>1801-04-02</event></dates>
-  <source pages="141-146"/>
+  <source in="bd1" pages="141-146"/>
   <keywords>vise</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -636,7 +645,7 @@ Deres Navne staae prented’ i Krøniken hen,
   <title>Til L. B.</title>
   <subtitle>Ved en Landreise i Foraaret 1795.</subtitle>
   <firstline>I Taage den graanende Morgen gik frem</firstline>
-  <source pages="165-166"/>
+  <source in="bd1" pages="165-166"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -680,7 +689,7 @@ Saa kom og opfyld mig med Himlenes Lyst.
 <head>
   <title>Til den uendelige Natur</title>
   <firstline>O Natur, hvis Fod urokkelig</firstline>
-  <source pages="191-192"/>
+  <source in="bd1" pages="191-192"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -737,7 +746,7 @@ Og hvad Tanken ikke tør omarme
 <head>
   <title>I Lieutenant Bardenfleths Stambog</title>
   <firstline>Nys vant til at skildre Barbarer</firstline>
-  <source pages="200-201"/>
+  <source in="bd1" pages="200-201"/>
   <keywords>stambog</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -781,7 +790,7 @@ Saa bliv dig, min Bardenfleth, lig.
   <title>I Anledning af den 14 August 1802</title>
   <firstline>Op Søstre og Brødre istemmer</firstline>
   <dates><event>1802-08-14</event></dates>
-  <source pages="202-203"/>
+  <source in="bd1" pages="202-203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -827,7 +836,7 @@ Foreningens, Fremtids og Gjenkomstens Skaal!
 <head>
   <title>Bavius</title>
   <firstline>Stort, o Bavius, var mig Dit Værd, indtil Du fortalte</firstline>
-  <source pages="203"/>
+  <source in="bd1" pages="203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -842,7 +851,7 @@ Stort, o Bavius, var mig Dit Værd, indtil Du fortalte
 <head>
   <title>Piedestallerne</title>
   <firstline>Jord eller Vexler, Kompas eller Bibel, Lavet eller Lovbog</firstline>
-  <source pages="203"/>
+  <source in="bd1" pages="203"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -859,7 +868,7 @@ Hid Diogen med Din Lygte, viis mig et Menneske, viis mig
 <head>
   <title>Den Vises Briller</title>
   <firstline>Giennem Bøger i Verden at læse skaber en Franklin</firstline>
-  <source pages="204"/>
+  <source in="bd1" pages="204"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -874,7 +883,7 @@ Giennem Bøger i Verden at læse skaber en Franklin;
 <head>
   <title>Gravskrivt over en Hund</title>
   <firstline>Stedse vær trofast, o Vandrer, og stedse fryd Dig ved Livet!</firstline>
-  <source pages="204"/>
+  <source in="bd1" pages="204"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -889,7 +898,7 @@ Stedse vær trofast, o Vandrer, og stedse fryd Dig ved Livet!
 <head>
   <title>Navn og Gavn</title>
   <firstline>Riddere have vi mange, vel og en Hob Excellencer</firstline>
-  <source pages="204"/>
+  <source in="bd1" pages="204"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -904,7 +913,7 @@ Riddere have vi mange, vel og en Hob Excellencer,
 <head>
   <title>Republik</title>
   <firstline>Ingen bilde mig ind, at Gallien mere end Danmark</firstline>
-  <source pages="204"/>
+  <source in="bd1" pages="204"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -921,7 +930,7 @@ Publikums Sag, Almeenvel, er Staternes evige Grundstof;
 <head>
   <title>Oldtidens Skik</title>
   <firstline>Ær det svagere Kjøn” var Nordboens Oldfaste Lære</firstline>
-  <source pages="204"/>
+  <source in="bd1" pages="204"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -940,7 +949,7 @@ Publikums Sag, Almeenvel, er Staternes evige Grundstof;
   <notes>
     <note editorial="true">Efter Friedrich Schillers <xref type="translation" poem="schiller2026081607"/>.</note>
   </notes>
-  <source pages="205"/>
+  <source in="bd1" pages="205"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -955,7 +964,7 @@ Hvilken Religion jeg bekjender? Ingen af alle
 <head>
   <title>Medgang og Modgang</title>
   <firstline>Blid er Medbør og kjer for Havets uvante Gjester</firstline>
-  <source pages="205"/>
+  <source in="bd1" pages="205"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -972,7 +981,7 @@ Sød er Medgang, men flau som Magligheds fløjlede Lænstoel,
 <head>
   <title>Til Præsterne</title>
   <firstline>Kirken er Samfundets Aand — o mærker det, Præster, og fletter</firstline>
-  <source pages="205"/>
+  <source in="bd1" pages="205"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -987,7 +996,7 @@ Kirken er Samfundets Aand — o mærker det, Præster, og fletter
 <head>
   <title>Til Opdragerne</title>
   <firstline>Lærlinger opdrog I før for Højskoler — atter I vinde —</firstline>
-  <source pages="205"/>
+  <source in="bd1" pages="205"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1008,7 +1017,7 @@ Reformatorer! jeg ønsker Jer Held, om I times at danne
   <notes>
     <note editorial="true" type="translation-source">Frit efter William Cowper, <i>The Task</i> (1785), I, v. 749–753.</note>
   </notes>
-  <source pages="206"/>
+  <source in="bd1" pages="206"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1023,7 +1032,7 @@ Frihed og Sundhed og Roe forgjeves jeg søger i Staden;
 <head>
   <title>Undtagelsen</title>
   <firstline>Dyrt var stedse det Sjeldne — at omvendt det Dyre var sjeldent</firstline>
-  <source pages="206"/>
+  <source in="bd1" pages="206"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1038,7 +1047,7 @@ Dyrt var stedse det Sjeldne — at omvendt det Dyre var sjeldent
 <head>
   <title>Den Ædle</title>
   <firstline>Den er ædel som streng mod sig selv, og mild imod Brødre</firstline>
-  <source pages="206"/>
+  <source in="bd1" pages="206"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1053,7 +1062,7 @@ Den er ædel som streng mod sig selv, og mild imod Brødre
 <head>
   <title>Landmanden og Statsmanden</title>
   <firstline>Tryg ved sit Haab betroer til egne prøvede Furer</firstline>
-  <source pages="206"/>
+  <source in="bd1" pages="206"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1070,7 +1079,7 @@ Statspalinur! Du saaede tit Guld og høsted kun Tidsler;
 <head>
   <title>Napoleon Bonaparte</title>
   <firstline>Stor, Napoleon, blev Du som Frekhedens vældige Styrter</firstline>
-  <source pages="207"/>
+  <source in="bd1" pages="207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1085,7 +1094,7 @@ Stor, Napoleon, blev Du som Frekhedens vældige Styrter;
 <head>
   <title>Sproganmærkning</title>
   <firstline>Uden I vorde som Børn, I komme ei ind i Guds Rige;”</firstline>
-  <source pages="207"/>
+  <source in="bd1" pages="207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1100,7 +1109,7 @@ Stor, Napoleon, blev Du som Frekhedens vældige Styrter;
 <head>
   <title>Den nye Herkules</title>
   <firstline>Herkules hilser jeg dig, ifald Du mægter at styrte</firstline>
-  <source pages="207"/>
+  <source in="bd1" pages="207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1115,7 +1124,7 @@ Herkules hilser jeg dig, ifald Du mægter at styrte
 <head>
   <title>En Gaade</title>
   <firstline>Dydens Datter, og Glædernes Moder, og Viisdoms Veninde</firstline>
-  <source pages="207"/>
+  <source in="bd1" pages="207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1130,7 +1139,7 @@ Dydens Datter, og Glædernes Moder, og Viisdoms Veninde,
 <head>
   <title>Sammenligningen</title>
   <firstline>Skarphed aander Satiren, men giftig er Panegyriken</firstline>
-  <source pages="207"/>
+  <source in="bd1" pages="207"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1150,7 +1159,7 @@ Skarphed aander Satiren, men giftig er Panegyriken;
 <head>
   <title>Opfordring</title>
   <firstline>Om Tindingen en Krands af visnet Straae</firstline>
-  <source pages="228-230"/>
+  <source in="bd1" pages="228-230"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1191,10 +1200,10 @@ Forkastede Natur!
 
                     Fornedringen
 Og den almindelige Nedgang drog
-Selv Digtere med, ham, som til Guders Borg
+Selv Digtren<!-- Rettelsesark: Digtren] Digtere --> med, ham, som til Guders Borg
 Og til Naturens Grotte Adgang fik,
 Imens endnu bag ham den Vise stod
-For Sandsen broget-malte Tavle der,
+For Sandsens<!-- Rettelsesark: Sandsens] Sandsen --> broget-malte Tavle der,
 Og ei Begrebet sig opkastede
 Til Herre over Indtryks vilde Folk.
 Han, Himlens Tolk, Naturens blide Ven,
@@ -1211,7 +1220,7 @@ Ei i Olympen høit, paa lave Torv
 Bortryger den guddommelige Ild
 Som Japetiden fra Kronion stjal.
     Vaagn af din Dvale, Digter! Digter, reis
-Af den Fornedring dig og slid dig løs
+Af din<!-- Rettelsesark: din] den --> Fornedring dig og slid dig løs
 Fra Torvets Dronnings, Menings tomme Barm,
 Hvor du i delilaisk Lænke laae
 Med daaret Vælde, som Israels Helt
@@ -1225,11 +1234,11 @@ I Sæders Rige Storm og Bølgeslag.
 Seer du det Skyggepar som svæver hist?
 Skue hen! det Orpheus og Tyrtæus er:
 En tæmmet Tiger slikker Thracierns Haand;
-Thebanere ved det vildtudslagne Haar
+Thebanern<!-- Rettelsesark: Thebanern] Thebanere --> ved det vildtudslagne Haar
 Opholder Seiern, Skjebne er hans Sang.
 Seer du den skjønne Himmelnymphe hist?
 Udød’lighed er hendes Navn, hun er
-Din Løn ved fjerne Maal, hun i sin Favn
+Din Løn ved fjerne Maal<!-- Rettelsesark: Maal] Daal -->, hun i sin Favn
 Med evig Attraa, evig Trofasthed
 Opholder dig, mens Tidens lange Strøm
 I Brudemelodier flyde hen.
@@ -1244,7 +1253,7 @@ I Brudemelodier flyde hen.
   <title>Ode</title>
   <subtitle>I den franske Ultrarevolutionsperiode</subtitle>
   <firstline>Ak! hvor er jeg og hvad? Dyrkede Skygger, op!</firstline>
-  <source pages="231-232"/>
+  <source in="bd1" pages="231-232"/>
   <keywords>ode</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1271,7 +1280,7 @@ Tvivlens Malstrøm mig ei hvirvle fra Lyset ned
     Lasten trællende i Triumph,
 
 Medens ryggesløs Spøg gøglende leger med
-Misfærds blodige Dolk, skoggerende Latter vildt
+Misfærds blodige Dolk, skoggrende<!-- Rettelsesark: skoggrende] skoggerende --> Latter vildt
     Haaner Menneskeheden,
     Ryster, Zeus! din ældgamle Stol.
 
@@ -1284,7 +1293,7 @@ Misfærds blodige Dolk, skoggerende Latter vildt
 <head>
   <title>Paa et aftalt Samlingssted</title>
   <firstline>Alt Dagen sig i Purpurfolder dølger</firstline>
-  <source pages="249-251"/>
+  <source in="bd1" pages="249-251"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1351,7 +1360,7 @@ O lad til Offer da paa Dine Læber
   <notes>
     <note editorial="true">Fri gendigtning af G. H. Olsens <xref type="translation" poem="olsengh2026102801"/>.</note>
   </notes>
-  <source pages="277-280"/>
+  <source in="bd1" pages="277-280"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1430,7 +1439,7 @@ och Gud dina värf skall belöna.
   <notes>
     <note editorial="true">Gendigtning af Schack Staffeldts <xref type="translation" poem="staffeldt2026123001"/>.</note>
   </notes>
-  <source pages="280-281"/>
+  <source in="bd1" pages="280-281"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1442,7 +1451,7 @@ under det en krans af stjernekroner
 
     Ur din fylda moderliga kopp
 suga dina foster Lifvets safter
-och i ljuflig harmoni des krafter
+och i konstigt samband deras Krafter<!-- Rettelsesark: i konstigt samband deras Krafter] i ljuflig harmoni des krafter -->
     bildas tusenfalt och vecklas opp.
 
     Skapar’n, evigt trofast, huld och varm,
@@ -1466,8 +1475,8 @@ Må i Ängeln jag en äldre Broder,
     i Insekten blott en yngre se!
 
     Så mit hela Väsen smältes i
-barnlig Ömhet, Slägtskap, Brodervarma;
-och hvad Tanken icke törs omarma,
+barnlig Ömhet, Slägtskap, Brodervärma,<!-- Rettelsesark: Brodervärma,] Brodervarma; -->
+och hvad Tanken icke vågar närma.<!-- Rettelsesark: vågar närma.] törs omarma, -->
     blifve fattadt af min sympathi!
 </poetry>
 </body>
@@ -1480,7 +1489,7 @@ och hvad Tanken icke törs omarma,
   <notes>
     <note editorial="true">Oversættelse af Frans Michael Franzéns <xref type="translation" poem="franzen2026123001"/>.</note>
   </notes>
-  <source pages="287"/>
+  <source in="bd1" pages="287"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1508,7 +1517,7 @@ Unsre Kränze legen vor Apoll!
 <text id="olsengh2026123028" author="olsengh">
 <head>
   <firstline>Dadler hans Pen, I Velbaarne, og sigter hans Lærdom, I Vise!</firstline>
-  <source pages="288"/>
+  <source in="bd1" pages="288"/>
   <keywords>distichon</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

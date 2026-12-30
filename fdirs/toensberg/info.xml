@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="toensberg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Otto</firstname>
+    <lastname>Tønsberg</lastname>
+    <fullname>Otto Thott Tønsberg</fullname>
+  </name>
+  <!-- O. H. Clementsen, Fortegnelse over Flints Portrætstik, 1924, s. 41, https://slaegtsbibliotek.dk/2025/932683.pdf#page=50 henviser til Den almindelige Enkekasses protokol, Præstø Kirkes ministerialbog og Holmens Kirkes begravelsesprotokol. DBL 1 har 1748 og 1816. Ehrencron-Müller har dåb 30. august 1748 og død 11. august 1808, https://runeberg.org/hemforf/8/0362.html. Henføringen af sangene i Ei blot til Lyst, bd. II, s. 175, står på https://runeberg.org/hemforf/8/0363.html. -->
+  <period>
+    <born>
+      <date>1747-08-30</date>
+      <place>Præstø</place>
+    </born>
+    <dead>
+      <date>1808-08-11</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>TOttoToensberg</danskforfatterleksikon-dk>
+    <kb-creator>Tønsberg Otto</kb-creator>
+  </identifiers>
+</person>
