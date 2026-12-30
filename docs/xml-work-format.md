@@ -203,8 +203,8 @@ Almindelige felter i `<workhead>`:
 - `<pagebreaks/>`: erklærer, at alle interne sideskift i de inkluderede
   tekstkroppe er registreret med `<pb>`.
 - `<errata>`: eksplicit sidekontrol og eventuelle indførte trykte rettelsesark.
-- `<proofreadings>`: modelattester fra afsluttende, uafhængige
-  facsimilekorrekturer.
+- `<proofreadings>`: attester fra afsluttende facsimilekorrekturer med
+  modelnavn eller navn på den manuelle korrekturlæser.
 
 Et værks metadata kan have typevaliderede eksterne identifikatorer:
 
@@ -320,11 +320,27 @@ beholder med én eller flere attester:
 </proofreadings>
 ```
 
-Hver attest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
+En modelattest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
 med tidszone. Brug det præcise modelnavn, hvis det kendes, ellers den
 dokumenterede modelfamilie, fx `Claude`. Brug `model="unknown"`, hvis navnet
 er ukendt eller ikke må offentliggøres. Manglende modelnavn alene forhindrer
 ikke attestation af en dokumenteret, bestået anden korrektur.
+
+Afsluttet manuel korrektur kan attesteres af redaktøren med `reviewer`
+i stedet for `model`:
+
+```xml
+<proofreadings>
+  <proofreading reviewer="Jesper Christensen"
+                datetime="2026-10-16T08:00:00+02:00"/>
+</proofreadings>
+```
+
+Angiv præcis én af `model` og `reviewer` pr. attest. Ved en senere bekræftelse
+af tidligere manuel korrektur er `datetime` bekræftelsens tidspunkt; det
+oprindelige korrekturtidspunkt må ikke gættes. En manuel attest angiver ikke,
+at en ny modelkorrektur er udført. Kontrol af rettelsesark registreres fortsat
+særskilt i `<errata>`.
 
 Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
 bedre model kan tilføje en ny `<proofreading>`; tidligere attester bevares, og

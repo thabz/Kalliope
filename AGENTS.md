@@ -35,6 +35,8 @@ Disse regler gælder for AI-agenter og automatiserede assistenter, der arbejder 
   eller opdatering af issues og PRs.
 - Læs derefter den specialdokumentation, som stilguiden henviser til for det
   relevante område.
+- Ved oprettelse af et nyt digt skal tekst-id'et bestå af forfatter-id, dags dato
+  i formen `YYYYMMDD` og et tocifret løbenummer, fx `merrill2026080101`.
 
 ## Repository-skills
 
@@ -148,6 +150,12 @@ personer kan dele samme søgeform.
   Henvisninger fra digte, prosa og citatblokke skal ligge i `<note>` eller
   `<footnote>`; links i keywordtekster og biografier er fortsat tilladt.
   Attributlinks som `source/@href` er metadata og berøres ikke af reglen.
+- Henvis altid til digte med interne Kalliope-links. Mangler digtet, skal
+  du opspore og indsætte hele teksten med en verificeret trykt kilde, før
+  du linker til den. Ved citater og uddrag skal linket markere de relevante
+  verslinjer, fx `<xref poem="grundtvig2002042701,9-16"/>`.
+  Brug aldrig et eksternt link til digtet, heller ikke som midlertidig løsning.
+  Link til en digitalisering af den trykte kilde hører til i `source/@href`.
 
 ## Reservation af issues
 
