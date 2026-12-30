@@ -2170,7 +2170,8 @@ Tanken sig opsvinger frit.
 </body>
 </text>
 
-<text id="byberg2026123001" author="byberg">
+<!-- På s. 83 står »langt langt« i samme verslinje. -->
+<text id="byberg2026123001" ignore-tests="repeated-adjacent-word" author="byberg">
 <head>
   <title>Kong Gorms Rejse til Geruths Bolig eller Jetternes Land</title>
   <subtitle>(Efter Saxos 8de Bog)</subtitle>
