@@ -131,6 +131,13 @@
     <type>strait</type>
     <parent ref="denmark"/>
   </place>
+  <!-- https://www.alleburgen.de/bd.php?id=17658 -->
+  <place id="altengleichen">
+    <name>Altengleichen</name>
+    <type>castle ruin</type>
+    <alias>Alten-Gleichen</alias>
+    <parent ref="die-gleichen"/>
+  </place>
   <place id="altes-bad-pfaefers">
     <name>Altes Bad Pfäfers</name>
     <type>spa</type>
@@ -1316,6 +1323,13 @@
     <wikidata>Q1653</wikidata>
     <type>river</type>
   </place>
+  <place id="dardanelles">
+    <name>Dardanellerne</name>
+    <wikidata>Q6514</wikidata>
+    <type>strait</type>
+    <alias>Hellespont</alias>
+    <parent ref="turkey"/>
+  </place>
   <place id="darmstadt">
     <name>Darmstadt</name>
     <wikidata>Q2973</wikidata>
@@ -1345,6 +1359,13 @@
     <alias>Danriget</alias>
     <alias>Danevang</alias>
     <alias>Danevangen</alias>
+  </place>
+  <place id="die-gleichen">
+    <name>Die Gleichen</name>
+    <wikidata>Q666153</wikidata>
+    <type>hill</type>
+    <alias>Gleichen</alias>
+    <parent ref="germany"/>
   </place>
   <place id="djurgarden">
     <name>Djurgården</name>
@@ -3403,6 +3424,13 @@
     <parent ref="copenhagen"/>
     <!-- Ude og Hjemme, s. 388-392. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <!-- https://en.wikipedia.org/wiki/Lake_Ram -->
+  <place id="lake-ram">
+    <name>Ramsøen</name>
+    <wikidata>Q26835</wikidata>
+    <type>lake</type>
+    <alias>Phiala</alias>
+  </place>
   <place id="lake-siljan">
     <name>Siljan</name>
     <type>lake</type>
@@ -4243,6 +4271,13 @@
     <alias>Holland</alias>
     <parent ref="europe"/>
   </place>
+  <!-- https://www.alleburgen.de/bd.php?id=17687 -->
+  <place id="neuengleichen">
+    <name>Neuengleichen</name>
+    <type>castle ruin</type>
+    <alias>Neuen-Gleichen</alias>
+    <parent ref="die-gleichen"/>
+  </place>
   <place id="neumuenster">
     <name>Neumünster</name>
     <wikidata>Q3879</wikidata>
@@ -4675,6 +4710,13 @@
     <alias>Palazzo Farneses</alias>
     <parent ref="rome"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="pantheon-rome">
+    <name>Pantheon i Rom</name>
+    <wikidata>Q99309</wikidata>
+    <type>building</type>
+    <alias>Pantheon</alias>
+    <parent ref="rome"/>
   </place>
   <place id="paris">
     <name>Paris</name>

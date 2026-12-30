@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1793-musen-almanach" author="antologierde" status="incomplete" type="anthology">
+<kalliopework id="1793-musen-almanach" author="antologierde" status="incomplete" type="anthology" parent="1770-1804-goettinger-musenalmanach">
 <workhead>
-  <title>Musen-Almanach. Poetische Blumenlese aufs Jahr 1793</title>
+  <title>Göttinger Musenalmanach für 1793</title>
   <year>1793</year>
   <pagebreaks/>
   <errata status="none"/>
   <proofreadings>
     <proofreading model="gpt-6.3-astra" datetime="2026-12-30T17:57:00+01:00"/>
   </proofreadings>
-  <notes>
-    <note editorial="true">Kun Schack Staffeldts fem digte er medtaget fra årgangen <a href="https://musenalm.de/almanach/90/">↬</a>.</note>
-  </notes>
   <pictures>
     <!-- Grafisk titelblad af Ernst Ludwig Riepenhausen, signeret Riep. Se https://musenalm.de/beitrag/4848 -->
     <picture src="1793-musen-almanach-p1.jpg" type="titlepage" primary="true">
@@ -223,6 +220,15 @@ Rastet nur in der betäubten Wunde.
   <title>Der Morgen</title>
   <firstline>Von meinem Auge schmilzt des Schlafes Duft</firstline>
   <source pages="130-135" facsimile-pages="10-15"/>
+  <places>
+    <place ref="ganges" relation="mentioned"/>
+    <place ref="lake-ram" relation="mentioned"/>
+    <place ref="jordan-river" relation="mentioned"/>
+    <place ref="capitoline-hill" relation="mentioned"/>
+    <place ref="pantheon-rome" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -406,6 +412,11 @@ Mich hinüber in der Geister Reich!
   <subtitle>Sonett.</subtitle>
   <firstline>Wankendes Gemäuer, wo der Eulen</firstline>
   <source pages="230" facsimile-pages="18"/>
+  <places>
+    <place ref="altengleichen" relation="subject"/>
+    <place ref="neuengleichen" relation="subject"/>
+    <place ref="goettingen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -438,6 +449,9 @@ Lenke auf der Mühe schwerer Bahn.
   <title>Die Stätte</title>
   <subtitle>Sonnet.</subtitle>
   <firstline>Als mich jüngst die Liebe hier beglückte</firstline>
+  <notes>
+    <note editorial="true">Mottoet er de to sidste vers af <a person="petrarca">Francesco Petrarcas</a> <xref poem="petrarca2026110601" verses="144-145"/>.</note>
+  </notes>
   <source pages="238" facsimile-pages="19"/>
   <keywords>petrarca</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>

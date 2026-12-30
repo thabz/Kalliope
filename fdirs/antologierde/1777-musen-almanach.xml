@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1777-musen-almanach" author="voss" status="incomplete" type="anthology">
+<kalliopework id="1777-musen-almanach" author="antologierde" status="incomplete" type="anthology" parent="1776-1800-hamburger-musenalmanach">
 <workhead>
-  <title>Musen-Almanach für 1777</title>
-  <subtitle>Poetische Blumenlese für das Jahr 1777</subtitle>
+  <title>Hamburger Musenalmanach für 1777</title>
   <year>1776</year>
   <pictures>
     <picture src="1777-musen-almanach-p1.jpg" type="titlepage">
       <transcription>Poetische / Blumenlese / für das Jahr 1777. // Herausgegeben / von / Joh. Heinr. Voß. // Hamburg, / bey Carl Ernst Bohn.</transcription>
     </picture>
   </pictures>
-  <source href="https://plattmakers.de/s/books/16298.pdf" facsimile="1777-musen-almanach" facsimile-pages-num="270">
+  <source href="https://plattmakers.de/s/books/16298.pdf" facsimile-poet="voss" facsimile="1777-musen-almanach" facsimile-pages-num="270">
     <title>Poetische Blumenlese für das Jahr 1777</title>
     <editor id="voss" type="editor">Johann Heinrich Voß</editor>
     <place>Hamburg</place>
@@ -19,7 +18,7 @@
   <pagebreaks/>
 </workhead>
 <workbody>
-<text id="voss2026110201" lang="de">
+<text id="voss2026110201" author="voss" lang="de">
 <head>
   <title>Lied einer Bleicherin</title>
   <firstline>Bleich’ am warmen Stral der Sonnen</firstline>
