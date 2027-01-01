@@ -863,6 +863,16 @@ const findPoemLineFindingsInText = ({
   const checkedData = removeRegionContentKeepingLines(data, /<!--[\s\S]*?-->/gu);
   const lineData = checkedData.split('\n');
 
+  const duplicateMarker = /\*+\)\s*<footnote\b|<footnote\b[^>]*>\s*\*+\)/gu;
+  for (const match of checkedData.matchAll(duplicateMarker)) {
+    const line = checkedData.slice(0, match.index).split('\n').length;
+    issues.push({
+      file, line, rule: 'duplicate-footnote-marker', severity: 'medium',
+      description: 'Remove the printed marker when using a footnote element.',
+      excerpt: lineData[line - 1],
+    });
+  }
+
   for (const rule of regexps) {
     const regexp = rule.regexp;
     const whitelist = rule.whitelist || [];
