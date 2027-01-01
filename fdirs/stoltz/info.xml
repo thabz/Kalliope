@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="stoltz" country="se" lang="sv" type="poet">
+  <!-- https://libris.kb.se/97mqzd6t0pztj28 og https://libris.kb.se/k2vjkxjw5t3hqvv bekræfter rektoratet i Helsingborg, prædikantgerningen ved Ramlösa og den franske ode fra 1802 omtalt i Ei blot til Lyst, bd. I, s. 277. -->
+  <name>
+    <firstname>Matthias</firstname>
+    <lastname>Stoltz</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1768</date>
+    </born>
+    <dead>
+      <date>1814</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-30" reason="LIBRIS dokumenterer Stoltz’ lejlighedsdigte og virke som rektor, men ingen sikker litteraturhistorisk periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q133576966</wikidata>
+    <viaf>1966794</viaf>
+    <gnd>105271742X</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-30">
+    <checked-source id="dbl1">Bind 16 har ingen Matthias Stoltz i navneregistret.</checked-source>
+    <checked-source id="dbl2">Bind 23, s. 12, går fra Stoltenberg til Storch.</checked-source>
+    <checked-source id="salmonsen2">Bind 22 har Friedrich Stoltze og Wilhelm August Stolze, men ingen Matthias Stoltz.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Stoltz i registret til bind 26.</checked-source>
+    <checked-source id="salmonsen4">I S-bindet går rækken fra stolt Henrik til Stolypin.</checked-source>
+    <note>Ingen af opslagene omhandler den svenske rektor i Helsingborg. De danske reserveleksika er fravalgt, da Stoltz virkede i Skåne og bidrog med svenske gendigtninger.</note>
+  </biography-status>
+</person>
