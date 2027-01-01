@@ -24,6 +24,7 @@ const localesByLang = {
   ru: 'ru',
   sv: 'sv-SE',
   uk: 'uk',
+  zh: 'zh',
 };
 
 const localesByCountry = {

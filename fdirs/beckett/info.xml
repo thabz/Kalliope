@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="beckett" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Francis</firstname>
+    <lastname>Beckett</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1868-03-26</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1943-07-12</date>
+      <place>Gentofte</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL og Salmonsen beskriver kunsthistorikeren uden at knytte ham til en bestemt litterær periode."/>
+  <identifiers>
+    <wikidata>Q5568365</wikidata>
+    <wikipedia-da>Francis Beckett</wikipedia-da>
+    <gravsted-dk>francisbeckett</gravsted-dk>
+    <viaf>44947687</viaf>
+    <gnd>1055473394</gnd>
+    <lex-dk>Francis_Beckett</lex-dk>
+    <biografisk-leksikon-lex-dk>Francis_Beckett</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

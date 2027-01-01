@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="felskov" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>N.</firstname>
+    <lastname>Felskov</lastname>
+  </name>
+  <!-- Taarnet, andet bind, indholdsfortegnelsen (PDF 10) har N. Felskov. Signaturen på s. 215 (PDF 228) er N. Filskov. Ingen sikker identifikation. -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Signaturen i Taarnet giver ikke sikker identifikation eller periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Ingen artikel om Felskov i bind 5.</checked-source>
+    <checked-source id="dbl2">Ingen artikel om Felskov i bind 6.</checked-source>
+    <checked-source id="salmonsen2">Bind 7 har et opslag om Felskov-Rev, men intet personopslag om Felskov.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Felskov i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag under Felskov i F-afsnittet.</checked-source>
+    <note>Ingen sikker personartikel fundet til signaturen i Taarnet. Erslew og Ehrencron-Müller dækker ikke perioden.</note>
+  </biography-status>
+</person>

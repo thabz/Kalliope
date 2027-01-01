@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="flaubert" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Gustave</firstname>
+    <lastname>Flaubert</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1821-12-12</date>
+      <place>Rouen</place>
+    </born>
+    <dead>
+      <date>1880-05-08</date>
+      <place>Croisset</place>
+    </dead>
+  </period>
+  <literary-periods>fr-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q43444</wikidata>
+    <wikipedia-da>Gustave Flaubert</wikipedia-da>
+    <wikipedia-en>Gustave Flaubert</wikipedia-en>
+    <wikipedia-fr>Gustave Flaubert</wikipedia-fr>
+    <viaf>9846192</viaf>
+    <gnd>118533754</gnd>
+  </identifiers>
+</person>

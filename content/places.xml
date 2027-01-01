@@ -10,6 +10,12 @@
     <type>city</type>
     <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 71-74. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=85 -->
   </place>
+  <place id="aalholm">
+    <name>Aalholm</name>
+    <wikidata>Q4661399</wikidata>
+    <type>castle</type>
+    <parent ref="lolland"/>
+  </place>
   <place id="aarberg">
     <name>Aarberg</name>
     <wikidata>Q64113</wikidata>
@@ -40,6 +46,12 @@
     <alias>Århus Bugt</alias>
     <parent ref="kattegat"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 69. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="abruzzo">
+    <name>Abruzzerne</name>
+    <wikidata>Q1284</wikidata>
+    <type>region</type>
+    <parent ref="italy"/>
   </place>
   <place id="acheron">
     <name>Acheron</name>
@@ -211,6 +223,12 @@
     <wikidata>Q71617</wikidata>
     <type>municipality</type>
     <parent ref="capri"/>
+  </place>
+  <place id="anatolia">
+    <name>Lilleasien</name>
+    <wikidata>Q51614</wikidata>
+    <type>region</type>
+    <parent ref="asia"/>
   </place>
   <place id="ancient-corinth">
     <name>Det antikke Korinth</name>
@@ -544,6 +562,12 @@
     <alias>Bayerland</alias>
     <parent ref="germany"/>
   </place>
+  <place id="behrenstrasse">
+    <name>Behrenstraße</name>
+    <wikidata>Q814562</wikidata>
+    <type>street</type>
+    <parent ref="berlin"/>
+  </place>
   <place id="belgium">
     <name>Belgien</name>
     <wikidata>Q31</wikidata>
@@ -679,6 +703,12 @@
     <type>city</type>
     <parent ref="france"/>
   </place>
+  <place id="boboli-gardens">
+    <name>Boboli-haven</name>
+    <wikidata>Q888825</wikidata>
+    <type>park</type>
+    <parent ref="florence"/>
+  </place>
   <place id="bohemia">
     <name>Bøhmen</name>
     <canonical-name>Bohemia</canonical-name>
@@ -755,6 +785,12 @@
     <type>city</type>
     <!-- Ude og Hjemme, s. 277-278. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="boulevard-saint-michel">
+    <name>Boulevard Saint-Michel</name>
+    <wikidata>Q895078</wikidata>
+    <type>street</type>
+    <parent ref="paris"/>
+  </place>
   <place id="brahesborg">
     <name>Brahesborg</name>
     <type>manor</type>
@@ -764,6 +800,12 @@
     <name>Braine-l’Alleud</name>
     <type>town</type>
     <!-- Ude og Hjemme, s. 285-286. https://archive.org/details/ude-og-hjemme-aarg-5 -->
+  </place>
+  <place id="brandenburg-gate">
+    <name>Brandenburger Tor</name>
+    <wikidata>Q82425</wikidata>
+    <type>city gate</type>
+    <parent ref="berlin"/>
   </place>
   <place id="bredgade-copenhagen">
     <name>Bredgade</name>
@@ -856,11 +898,23 @@
     <parent ref="flanders"/>
     <!-- Ude og Hjemme, s. 38. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="brussels">
+    <name>Bruxelles</name>
+    <wikidata>Q239</wikidata>
+    <type>city</type>
+    <parent ref="belgium"/>
+  </place>
   <place id="bruttium">
     <name>Bruttium</name>
     <type>historical region</type>
     <parent ref="italy"/>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
+  </place>
+  <place id="bubastis">
+    <name>Bubastis</name>
+    <wikidata>Q603841</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="budapest">
     <name>Budapest</name>
@@ -1320,6 +1374,12 @@
     <alias>Axelstad</alias>
     <parent ref="denmark"/>
   </place>
+  <place id="coptos">
+    <name>Koptos</name>
+    <wikidata>Q935454</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
+  </place>
   <place id="cordoba">
     <name>Córdoba</name>
     <wikidata>Q5818</wikidata>
@@ -1341,6 +1401,12 @@
     <name>Krim</name>
     <type>region</type>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="cuba">
+    <name>Cuba</name>
+    <wikidata>Q241</wikidata>
+    <type>country</type>
+    <parent ref="north-america"/>
   </place>
   <place id="cuenza">
     <name>Cuenza</name>
@@ -1373,6 +1439,12 @@
     <type>square</type>
     <parent ref="amsterdam"/>
     <!-- Ude og Hjemme, s. 360-361. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="damascus">
+    <name>Damaskus</name>
+    <wikidata>Q3766</wikidata>
+    <type>city</type>
+    <parent ref="asia"/>
   </place>
   <place id="damietta">
     <name>Damietta</name>
@@ -2745,6 +2817,12 @@
     <parent ref="hamburg"/>
     <note>Wikidata-entiteten er den nuværende bydel; den var historisk selvstændig by, hvilket passer til 1818-rejsen.</note>
   </place>
+  <place id="harsdorffsvej">
+    <name>Harsdorffsvej</name>
+    <type>street</type>
+    <parent ref="frederiksberg"/>
+    <!-- Taarnet, første bind, s. 72–86. https://archive.org/details/taarnetillustre01jrgoog -->
+  </place>
   <place id="haslital">
     <name>Haslital</name>
     <wikidata>Q689705</wikidata>
@@ -2757,6 +2835,12 @@
     <alias>Haute Savoie</alias>
     <parent ref="france"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="havana">
+    <name>Havana</name>
+    <wikidata>Q1563</wikidata>
+    <type>city</type>
+    <parent ref="cuba"/>
   </place>
   <place id="heaven">
     <name>Himlen</name>
@@ -2830,6 +2914,12 @@
     <type>town</type>
     <parent ref="zealand"/>
     <!-- Kilde: https://trap.lex.dk/Helsing%C3%B8r_Kommune -->
+  </place>
+  <place id="helligaandskirken-kbh">
+    <name>Helligåndskirken i København</name>
+    <wikidata>Q1602873</wikidata>
+    <type>church</type>
+    <parent ref="copenhagen"/>
   </place>
   <place id="helsingborg">
     <name>Helsingborg</name>
@@ -3096,6 +3186,18 @@
     <name>Isola del Cantone</name>
     <type>station</type>
     <!-- Stationsnavn i Rejsebogen, s. 79. Den geografiske identifikation er usikker. -->
+  </place>
+  <place id="israel-kingdom">
+    <name>Kongeriget Israel</name>
+    <wikidata>Q230407</wikidata>
+    <type>kingdom</type>
+    <parent ref="asia"/>
+  </place>
+  <place id="istakhr">
+    <name>Istakhr</name>
+    <wikidata>Q862251</wikidata>
+    <type>city</type>
+    <parent ref="persia"/>
   </place>
   <place id="isted">
     <name>Isted</name>
@@ -3690,10 +3792,28 @@
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
     <!-- https://www.kb.dk/e-mat/dod/130020905396.pdf#page=8 -->
   </place>
+  <place id="landsberg-am-lech">
+    <name>Landsberg am Lech</name>
+    <wikidata>Q494299</wikidata>
+    <type>city</type>
+    <parent ref="bavaria"/>
+  </place>
+  <place id="lange-bruecke">
+    <name>Lange Brücke</name>
+    <wikidata>Q2132660</wikidata>
+    <type>bridge</type>
+    <parent ref="berlin"/>
+  </place>
   <place id="langeland">
     <name>Langeland</name>
     <wikidata>Q27524</wikidata>
     <type>island</type>
+  </place>
+  <place id="langelinie">
+    <name>Langelinie</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Taarnet, første bind, s. 242. https://archive.org/details/taarnetillustre01jrgoog -->
   </place>
   <place id="langesoe">
     <name>Langesø</name>
@@ -3828,6 +3948,12 @@
     <name>Løvenborg</name>
     <wikidata>Q12325428</wikidata>
     <type>manor</type>
+  </place>
+  <place id="loevstraede">
+    <name>Løvstræde</name>
+    <wikidata>Q66209881</wikidata>
+    <type>street</type>
+    <parent ref="copenhagen"/>
   </place>
   <place id="lofoten">
     <name>Lofoten</name>
@@ -4848,6 +4974,12 @@
     <parent ref="zealand"/>
     <!-- H.C. Andersen, Samlede Skrifter XVI, s. 114 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
+  <place id="nysted">
+    <name>Nysted</name>
+    <wikidata>Q1813837</wikidata>
+    <type>city</type>
+    <parent ref="lolland"/>
+  </place>
   <place id="odense">
     <name>Odense</name>
     <wikidata>Q25331</wikidata>
@@ -4935,6 +5067,12 @@
     <name>Østergade</name>
     <type>street</type>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="ostre-anlaeg">
+    <name>Østre Anlæg</name>
+    <type>park</type>
+    <parent ref="copenhagen"/>
+    <!-- Taarnet, første bind, s. 72–86. https://archive.org/details/taarnetillustre01jrgoog -->
   </place>
   <place id="ostra-karup">
     <name>Östra Karup</name>
@@ -5757,6 +5895,12 @@
     <wikidata>Q1970602</wikidata>
     <type>peninsula</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="samarra">
+    <name>Samarra</name>
+    <wikidata>Q170047</wikidata>
+    <type>city</type>
+    <parent ref="asia"/>
   </place>
   <place id="sampi">
     <name>Sápmi</name>
@@ -6762,6 +6906,12 @@
     <type>city</type>
     <parent ref="netherlands"/>
     <!-- A.C. Meyer: »Det store Stævne« (1911), s. 40-41. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
+  <place id="thebes-egypt">
+    <name>Theben</name>
+    <wikidata>Q101583</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="thessaly">
     <name>Thessalien</name>
