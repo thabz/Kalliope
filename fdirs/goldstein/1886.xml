@@ -8,7 +8,7 @@
     <note editorial="true">Senere udgivet i anden udgave <i>Alruner</i>, Jakob H. Mansas Forlag, 1892 og tredje udgave <i>Alruner</i>, Gyldendal, 1916.</note>
   </notes>
   <pictures>
-    <picture src="1886-p1.jpg">Titelbladet til <i>Vekselspillet</i> (1886) lyder ,,Hugo Falck / Vekselspillet / Psykologiske Difte // København / Wulffs Boghandel / 1886.''</picture>
+    <picture src="1886-p1.jpg">Titelbladet til <i>Vekselspillet</i> (1886) lyder ,,Hugo Falck / Vekselspillet / Psykologiske Digte // København / Wulffs Boghandel / 1886.''</picture>
   </pictures>
   <source facsimile-by="Det Kgl. Bibliotek" facsimile="00006.pdf" facsimile-pages-num="59" facsimile-pages-offset="7">
     <author id="goldstein" realname="Emanuel Goldstein">Hugo Falck</author>
@@ -17,15 +17,19 @@
     <publisher>Wulffs Boghandel</publisher>
     <year>1886</year>
   </source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:31:35+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
 <text id="goldstein2019041201">
 <head>
-  <title>Hine illæ lacrymæ</title>
+  <title>Hinc illæ lacrymæ</title>
   <firstline>Der er ingen Sjæl paa Jorden</firstline>
   <source pages="1-2"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -35,12 +39,12 @@ Der er ingen Sjæl paa Jorden,
 jeg elsker saa ømt som Dig.
 
 Jeg kunde kløve Din Pande
-og drikke Dit rygende Blod -
+og drikke Dit rygende Blod —
 kaste mig trælsk i Støvet
 og slikke Din nøgne Fod.
 
-Ledere er Du mig, elskte!
-end det slimede Kryb for min Fod -
+<pb n="2" facs="008.jpg"/>Ledere er Du mig, elskte!
+end det slimede Kryb for min Fod —
 og dog kunde for Din Skyld jeg græde,
 til Taaren blev dryppende Blod.
 
@@ -57,18 +61,18 @@ jeg elsker saa ømt som Dig.
   <title>Forgjort</title>
   <firstline>Du har spundet mig ind</firstline>
   <source pages="3"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Du har spundet mig ind
 i et troldvirket Spind
 af Forjættelsers Jærtegn,
-af Morgengrys Kærtegn -
+af Morgengrys Kærtegn —
 i Skumringlides Hulken
-med Nattergale-Graad -
+med Nattergale-Graad —
 med Ømhedens svovlede
-giftige Braad -
+giftige Braad —
 i elskovslystent Had
 og bristelystent Elskovs
 sviende Taarers
@@ -82,7 +86,7 @@ isnende Bad.
   <title>Tørke</title>
   <firstline>Jeg er som det skøre Lerkar</firstline>
   <source pages="4-5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -98,11 +102,11 @@ fra kærlige Hænder,
 bobler og sluges
 af Glohedens Gab.
 
-Lag for Lag
+<pb n="5" facs="011.jpg"/>Lag for Lag
 skaller Karret
 paa Ildsiden
-og - - - -
-- - - - -
+og — — — —
+— — — — —
 </poetry>
 </body>
 </text>
@@ -112,7 +116,7 @@ og - - - -
   <title>Elskov</title>
   <firstline>En Hede, der isner</firstline>
   <source pages="6-7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -126,11 +130,10 @@ med ætsende Glød
 gabende Flænger
 i Aand og Kød.
 
-En Ømhed, der spejder
+<pb n="7" facs="013.jpg"/>En Ømhed, der spejder
 det saareste Sted
 og hulkende borer
 sin Gifttand derned.
-i
 </poetry>
 </body>
 </text>
@@ -141,7 +144,7 @@ i
   <firstline>I hine Jævndøgnsnætter, da jeg nød</firstline>
   <source pages="8-9"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -155,12 +158,12 @@ i Skær af Dine Øjnes Ildraketter,
 der bored' sig i Kødet som Lancetter.
 Som Nattergales Hulk Din Stemme lød.
 
-Den lød? Aa Snak! den lyd - aa, fy for Fanden!
+<pb n="9" facs="015.jpg"/>Den lød? Aa Snak! den lyd — aa, fy for Fanden!
 Er Kabinettet lejet til en anden?
 Er det min Regning, Du vil præsentere?
 
 For høj! For høj! Jeg kan den ej klarere.
-Erklær mig kun fallit - men Du maa vente
+Erklær mig kun fallit — men Du maa vente
 af mit Konkursbo ringe Dividende!
 </poetry>
 </body>
@@ -171,7 +174,7 @@ af mit Konkursbo ringe Dividende!
   <title>Mandragora</title>
   <firstline>Paa Fjældene, hvor mine Taarer fløde</firstline>
   <source pages="10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -196,7 +199,7 @@ sukkende tungt fra Jordens Skød.
   <title>L'éternel roman</title>
   <firstline>Da jeg mødte Dig allerførste Gang</firstline>
   <source pages="11-13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -205,20 +208,20 @@ der var noget dagligdags-trægt i Trækkene.
 Havde Din Stemme Nattergale-Klang,
 var den daarende-skær og æggende?
 
-Nej! Ordet var tungt, uden Præg og Lød -
+Nej! Ordet var tungt, uden Præg og Lød —
 Dit Blik var sjælløst og trættende;
 der blussed' paa Kinden en hektisk Glød
-- men intet ungdoms-forjættende.
+— men intet ungdoms-forjættende.
 
-Saa fik jeg smurt koglende, troldbrygt Sejd
+<pb n="12" facs="018.jpg"/>Saa fik jeg smurt koglende, troldbrygt Sejd
 paa Nethindens Nervetraadsbue
-- stygt blev gildt og funklende blegt:
+— stygt blev gildt og funklende blegt:
 vaarfrisk var Du at skue.
 
 Din Aande var Rosens; Dit svømmende Blik
 Violens i Morgendugs Taarerne;
 det dødsmærkte syge drog Liv, hvor Du gik,
-- Du fejreste Vaarens Enbaarne:
+— Du fejreste Vaarens Enbaarne!
 
 Jeg knæled' for dette Underværk
 fra Naturens sprudende Esse,
@@ -230,24 +233,24 @@ tærende pint af Længselsbranden,
 nød Du min Jammer, koket og sød,
 som Virak fra Røgelsespanden.
 
-Du flænged' mit Bryst i Latter og Graad,
+<pb n="13" facs="019.jpg"/>Du flænged' mit Bryst i Latter og Graad,
 i Kraft af Din væren-almægtig.
 Til Moro stak Du med giftdyppet Braad,
 naar jeg knæled' troskyldig-andægtig.
 
 Du søled' Din dugfriske Jomfrudragt
-- Du fejreste Vaarens udkaarne!
+— Du fejreste Vaarens udkaarne!
 Du skidned' i Gadesnavset Din Pragt
 og stod som Skarnets enbaarne.
 
 Og jeg river og flænger med Nordvinds Kast
-i det vaarlyse Skrud, jeg gav Dig -
+i det vaarlyse Skrud, jeg gav Dig —
 det klæber som gro't til Kødet fast!
 Jeg mægter ej flænge det af Dig.
 
 Jeg mindes Dig grant, hvordan Du saà ud,
 før jeg glorie-kroned' Dit Billed',
-jeg <i>vèd</i>, hvad der skjules bag Vaarens Skrud -
+jeg <i>véd</i>, hvad der skjules bag Vaarens Skrud —
 
 Og <i>dog</i> er jeg daaret og hildet.
 </poetry>
@@ -260,7 +263,7 @@ Og <i>dog</i> er jeg daaret og hildet.
   <firstline>Ak! mindes Du vort skære Elskovs Gry</firstline>
   <source pages="14-15"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -270,19 +273,18 @@ forklædt som Pulverheks end mere pirred'
 Du friske, syttenaars blufærdig-bly.
 
 Forgæves vilde Du mit Favntag fly.
-Et Sæt - Du stod som Junglens Tiger tirret,
+Et Sæt — Du stod som Junglens Tiger tirret,
 og som den Maanesyge vagt Du stirred'
 i Rummet ud og dirred' vellyst-sky.
 
-Som Lysrefleks paa Brændglas spilled' Blikket;
-i Hysteri Du rev Pistolen ned -
-og hulkende Du trykked' løs - den klikked'.
+<pb n="15" facs="021.jpg"/>Som Lysrefleks paa Brændglas spilled' Blikket;
+i Hysteri Du rev Pistolen ned —
+og hulkende Du trykked' løs — den klikked'.
 
 »Jeg hader Dem, Forfører, Skurk, Forræder!«
-Du stønned', mens Du kradsed', bed og sled -
+Du stønned', mens Du kradsed', bed og sled —
 
 Hvor klang de ømme, hine Elskovs-Eder!
-W
 </poetry>
 </body>
 </text>
@@ -292,28 +294,28 @@ W
   <title>Romance</title>
   <firstline>Dine Træk er grove</firstline>
   <source pages="16-17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Dine Træk er grove,
 Din Hud er som rubbet Læ'r
-- aldrig saa' jeg en Jomfru
+— aldrig saa' jeg en Jomfru
 saa ædelig favr og skær.
 
 Din Gang er sjokkende slatten
 og dertil slaar Du Skank
-- aldrig saa' jeg en Jomfru
+— aldrig saa' jeg en Jomfru
 saa svævende fejr og rank.
 
-Aabner Du Munden, springer
+<pb n="17" facs="023.jpg"/>Aabner Du Munden, springer
 Skrubtudsen kvækkende ud
-- aldrig jeg hørte en Jomfru
+— aldrig jeg hørte en Jomfru
 tale saa daarende prud.
 
 Dorsk er dit Øje som Torskens,
 glansløst og tørt som Sod
-- aldrig jeg følte en Jomfrus Øje
+— aldrig jeg følte en Jomfrus Øje
 saa isnende ildne mit Blod.
 </poetry>
 </body>
@@ -321,10 +323,10 @@ saa isnende ildne mit Blod.
 
 <text id="goldstein2019041210">
 <head>
-  <title>Elskovs Minder</title>
+  <title>Elskovens Minder</title>
   <firstline>Elskovens Minder</firstline>
   <source pages="18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -335,9 +337,9 @@ saareste Flænger,
 det smæltes i Længslernes
 glohede Digel,
 det størkner i Glemselstundernes
-ledsomme Kulde -
-men smæltes og størkner -
-    atter og atter i
+ledsomme Kulde —
+men smæltes og størkner
+    atter og atter
       paa ny.
 </poetry>
 </body>
@@ -349,21 +351,21 @@ men smæltes og størkner -
   <firstline>For Graad og Bønner</firstline>
   <!-- Ikke en variant af goldstein2019041402: Citat eller genbrug i en anden tekst, ikke en tekstvariant. -->
   <source pages="19-20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 For Graad og Bønner
 sviende Hug!
-- Spark og Spot
+— Spark og Spot
 er min Elskovs Suk.
 
 Naar Du krympende vaander Dig
-trælsk under Pisken -
+trælsk under Pisken —
 Din Graad er mig Sang
 fra Drossel og Sisken.
 
-Naar Du kælent slikker
+<pb n="20" facs="026.jpg"/>Naar Du kælent slikker
 min martrende Haand,
 da først er Du besjælet
 af Elskovens Aand.
@@ -381,7 +383,7 @@ fejet af Rosen.
   <title>Til Hende</title>
   <firstline>Du er Vampyren, der suger</firstline>
   <source pages="21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -401,19 +403,19 @@ raser, hvor Blodstrømmen rulled'.
 <text id="goldstein2019041213">
 <head>
   <title>Sic!</title>
-  <subtitle>(Hun til ham).</subtitle>
-  <firstline>Dig har jeg elsket -</firstline>
+  <subtitle>(<w>Hun til ham</w>).</subtitle>
+  <firstline>Dig har jeg elsket —</firstline>
   <source pages="22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Dig har jeg elsket -
+Dig har jeg elsket —
 de andre forlod jeg.
 <i>Du</i> mægted' binde,
-<i>Dit</i> Ord besnæred' -
+<i>Dit</i> Ord besnæred' —
 Du var saa inderlig øm,
-saa god og saa kærlig mod mig -
+saa god og saa kærlig mod mig —
 for <i>Du</i> gjorde ingensinde,
 hvad jeg begæred'.
 </poetry>
@@ -425,7 +427,7 @@ hvad jeg begæred'.
   <title>Naade! Naade!</title>
   <firstline>Misericordia! Du, som flænged' i mit Bryst</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -444,19 +446,19 @@ Misericordia! Du, som flænged' i mit Bryst
   <title>Følelserne</title>
   <firstline>De blev ingensinde til</firstline>
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 De blev ingensinde til
 uden fødte i Tvivlens Vaande;
 de maatte slukne som Ild
-i et lufttomt Rum -
+i et lufttomt Rum —
 hvis de aldrig Tvivl kunde aande.
 
 Og jeg døded' Din Elskov
 hin Aften, jeg gøglet
-sank om - og Du følte
+sank om — og Du følte
 mig bastet og bøjlet.
 </poetry>
 </body>
@@ -467,24 +469,24 @@ mig bastet og bøjlet.
   <title>Akustik</title>
   <firstline>Vort Øre bliver, naar Elskovsdriften gryr</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Vort Øre bliver, naar Elskovsdriften gryr,
 lydbart som Falaris' Kobbertyr:
 
-dér de brandsvedne Ofres Jammershyl klangsom
-pirrende Musik, som vellystig Sang.
+dér de brandsvedne Ofres Jammershyl klang
+som pirrende Musik, som vellystig Sang.
 
-- Vore Bønner, vore Suk, vor hulkende Stønnen
-- Længslen, Attraaen, Graaden og Brynden,
+— Vore Bønner, vore Suk, vor hulkende Stønnen
+— Længslen, Attraaen, Graaden og Brynden,
 
 de slaar mod den tilbedtes Trommehinde
 som liflige Melodier, saa kælne og linde.
 
 Men snart bli'r Tonerne forslidte, for ledsomtvamle,
-- de maa synges af en ny - der synger det gamle.
+— de maa synges af en ny — der synger det gamle.
 </poetry>
 </body>
 </text>
@@ -497,7 +499,7 @@ Men snart bli'r Tonerne forslidte, for ledsomtvamle,
   <places>
     <place ref="golgotha" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -509,33 +511,34 @@ Elskovens Molok sad ved Lejets Side
 og fraadsed' i mit feberbrændte Kød;
 
 bød haarde Stene, naar jeg trygled': Brød!
-og mudret Saltvand til min Ganes Kvide -
+og mudret Saltvand til min Ganes Kvide —
 da knytted' Næven jeg ved Dagmaalstide
 mod ham, hvis Kjortel drypped' blodig rød.
 
-Ak, hvortil denne maalløs-dybe Kummer?
+<pb n="27" facs="033.jpg"/>Ak, hvortil denne maalløs-dybe Kummer?
 Hvor spagt paa Golgatha at tornekrones,
 naar Pinslerne er maalbevidst og rummer
 
-Al-Offer for et Allivs Ve, som sones -
+Al-Offer for et Allivs Ve, som sones —
 mod tomt at spigres fast til Korsets Planker
 med bristet Haab . . .
                 Bryd med din Elskerinde.
 
+---
 
-<nonum><center>II.</center></nonum>
+<pb n="28" facs="034.jpg"/><nonum><center>II.</center></nonum>
 
 Ti Mand og Kvinde er hinandens Fjender,
-naar Kærlighedens Drifter frem er gækket -
+naar Kærlighedens Drifter frem er gækket —
 til brunstig Tvekamp af Naturen ægget,
 hvor Hadets Bavn som Arnelue brænder.
 
 Vàr Dig! Nu gælder det! Ti Kampen ender
 ej, før den ene segner pandeflækket.
-- Som Kamppris rækkes Sejerherren, stækket,
+— Som Kamppris rækkes Sejerherren, stækket,
 en livsgold Lede af Naturens Hænder.
 
-Og kæmpes der en Jævnbyrdsstrid ? Nej! Hunnen
+<pb n="29" facs="035.jpg"/>Og kæmpes der en Jævnbyrdsstrid? Nej! Hunnen
 fik Kampinstinktets hvasse Angrebspil,
 med Giften skjult bag Kærlighedens Smil.
 
@@ -549,15 +552,15 @@ men Hunnens Gift . . .
 
 <text id="goldstein2019041218" ignore-tests="single-circumflex-a-in-text,mixed-aa-circumflex">
 <head>
-  <title>Elskov er som -</title>
+  <title>Elskov er som —</title>
   <firstline>Elskov er som Syfilis</firstline>
   <source pages="30-31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Elskov er som Syfilis:
-den sniger sig - nydelsesbaaren -
+den sniger sig — nydelsesbaaren —
 ud fra Forjættelsens Paradis
         i Vaaren.
 
@@ -566,7 +569,7 @@ gennem Aarekanalernes Strømme
 og naâr sit Naturmaal uden Kompas
         som i Drømme.
 
-Den tærer trædsk paa Marv og Sind,
+<pb n="31" facs="037.jpg"/>Den tærer trædsk paa Marv og Sind,
 naar man tror, man har kuet Onderne;
 . . . . efter Aaringer varsler den atter ind
         med Vunderne.
@@ -589,7 +592,7 @@ Naturen har kun ét Maal, som den vil:
   <title>Elskovs-Elektroskopet</title>
   <firstline>En Trolddoms daarende Masker</firstline>
   <source pages="32-33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -599,24 +602,24 @@ Du kun alene kan løse
 Traadenes filtrede Spind.
 
 Men løser Du Nettevævet,
-Du hildes i selvsamme Nu -
+Du hildes i selvsamme Nu —
 og saa er det kun mig, som kan hugge
 den gordiske Knude itu.
 
-Dog Hekse er sledske og trædske,
-og græd jeg end dryppende Blod -
+<pb n="33" facs="039.jpg"/>Dog Hekse er sledske og trædske,
+og græd jeg end dryppende Blod —
 smilende styrked' Du Nættet
 i Graadens sviende Flod.
 
 Med Vellyst suger Du Taaren
 som Tokajervin til Din Mad.
-- Men vogt Dig! Jeg ejer et Middel,
+— Men vogt Dig! Jeg ejer et Middel,
 som splitter Maskerne ad.
 
 Med Elskovs-Elektroskopet
-gaar jeg Dit Blik forbi --
+gaar jeg Dit Blik forbi —
 Guldbladenes Sitren forraader:
-<i>Du</i> er fangen - og saa er <i>jeg</i> fri.
+<i>Du</i> er fangen — og saa er <i>jeg</i> fri.
 </poetry>
 </body>
 </text>
@@ -624,36 +627,36 @@ Guldbladenes Sitren forraader:
 <text id="goldstein2019041220">
 <head>
   <title>Elskovens Evangelium</title>
-  <firstline>Vaaren var fløiet og min Elskerinde med</firstline>
+  <firstline>Vaaren var fløjet og min Elskerinde med</firstline>
   <source pages="37-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Vaaren var fløiet og min Elskerinde med . . .
+Vaaren var fløjet og min Elskerinde med . . .
 
 Sagen var gaaet ganske naturlig til: jeg var blevet hende led;
-jeg havde tryglet - og naar hun var ond, havde jeg bedt om Naade,
+jeg havde tryglet — og naar hun var ond, havde jeg bedt om Naade,
 og føjed' alle hendes Luner, der ofte var vilde og kaade.
-Jeg var øm og kærlig og bar hende saa at sige paa  Hænderne,
+<pb n="38" facs="044.jpg"/>Jeg var øm og kærlig og bar hende saa at sige paa Hænderne,
 og for hendes Skyld brød jeg baade med Fa'r, med Mo'r og med Vennerne.
-- Var det et Giftermaal? Nej, det var ikke dannet i Samfundets Lignelse,
+— Var det et Giftermaal? Nej, det var ikke dannet i Samfundets Lignelse,
 skønt alt, hvad vi mangled', det var kun Præstens Velsignelse.
 
 Jeg maatte suge paa Labben. Tiden var skral, og de gamle smækked'
-Døren i for min Næse paa Trods - og saa blev jeg end mere ægget.
-- Om hun var smuk, Brunette, Blondine, plump eller sekstenaars-smækker,
-Dame eller Tos - det siger kun lidt! Hun var min Kærligheds Vækker
+Døren i for min Næse paa Trods — og saa blev jeg end mere ægget.
+— Om hun var smuk, Brunette, Blondine, plump eller sekstenaars-smækker,
+Dame eller Tøs — det siger kun lidt! Hun var min Kærligheds Vækker
 og mit Alt.
         Hun var iøvrigt baade knibsk og gamin-agtig.
 Vi lod fem være lige og leved' paa vor Vis bohêmienagtig.
 
-Mit Indbo bestod af en Træstol, et trebenet Bord og en Skuffe;
+<pb n="39" facs="045.jpg"/>Mit Indbo bestod af en Træstol, et trebenet Bord og en Skuffe;
 vor Seng var et brungult Nerzfo'r og vor Hovedpude en Rævehalemuffe.
 Ingen Konge hviled' tryggere paa sine Ederdunspuder
 end vi i de fløjlsblødt-kildrende Dyrehuder.
 
-En Morgenstund tog hun sit Tøj - det blev Slut paa vor Historje;
+En Morgenstund tog hun sit Tøj — det blev Slut paa vor Historje;
 hun sagde ikke andet, end hvad jeg selv kunde se: »Nu gaar jeg!«
 
 Det var i Skumringliden.
@@ -662,16 +665,16 @@ en Lugt som af Tang, blandet med Duften af Hø paa Engen;
 hist laa en Haarnaal, et Bændel; den næsten tandløse Kam
 var gennemfiltret af stride Haar, der dufted' brunstig og ram.
 Overalt laa Minder, der i flimrende Tusmørkestunder
-brød op som i skorpede Saar vidtspilede Vunder;
+<pb n="40" facs="046.jpg"/>brød op som i skorpede Saar vidtspilede Vunder;
 som var Stuen en usynlig Fonograf, der gengav i lyssvøbte,
 henaandte Ord hendes Kærtegn, hendes Haan, hendes taare-døbte,
 elskovsbaarne Hulken . . . .
-- - Da faldt der paa mit Øje som sviende Dug,
+— — Da faldt der paa mit Øje som sviende Dug,
 og det blinked' med gækkende, lysnende Fnug.
 
 ---
 
-Der klang Latter
+<pb n="41" facs="047.jpg"/>Der klang Latter
 som min Elskedes Graad,
 lystelig dyb
 og hulkende kaad.
@@ -681,12 +684,12 @@ med knitrende Skrald
 som i Taager Lyden
 af Piskeknald.
 
-Jeg var ene, forladt. -
+Jeg var ene, forladt. —
 Men rislende fo'r
 som Haan gennem Mørket
 Aabenbaringens Ord:
 
-Jeg nitter en Kæde,
+<pb n="42" facs="048.jpg"/>»Jeg nitter en Kæde,
 som ingen sprænger,
 den hages i Kødets
 spilede Flænger.
@@ -706,7 +709,7 @@ de skænkte mig Guddomskronens
                 glitrende Glorie-Glans
 og gjorde mig blodløs som Maanens
                 sitrende Lysbølge-Dans.
-Det ædleste rene de blanded'
+<pb n="43" facs="049.jpg"/>Det ædleste rene de blanded'
                 med Hjærtets harmoniske Fred;
 derudaf mit Væsen de danned',
                 det kaldte <i>de</i>: Kærlighed.
@@ -729,14 +732,14 @@ ved min nærende Aande gryer
 
 ---
 
-Jeg leder i Mand og Kvinde
+<pb n="44" facs="050.jpg"/>Jeg leder i Mand og Kvinde
                 mit Væsens elektriske Strømme,
 det dirrer i alle Nerver,
                 som i sansegøglende Drømme;
 der sværges, der higes mod Sjælenes
                 sammensmæltende Enhed
-- hver Ed, der smutter fra Læben
-                er, for end den fødes, en Mened.
+— hver Ed, der smutter fra Læben
+                er, før end den fødes, en Mened.
 
 De spræller som fangne Vilddyr
                 og drages en Stund mod hinanden
@@ -744,18 +747,18 @@ i Kraft af mit Væsens Naturlov,
                 som koglende daarer Forstanden.
 Det jubler med knitrende Gnister
                 fra Attraaens flammende Sprud:
-han gøgler hende til Guddom -
+han gøgler hende til Guddom —
                 og hun gøgler ham til sin Gud.
 
-De hader hinanden som Fjender,
+<pb n="45" facs="051.jpg"/>De hader hinanden som Fjender,
                 fordi jeg tvinger paa Skrømt
 de stridske at elske hinanden
                 moderlig hægende-ømt.
 Der hulkes i vaarlys Latter,
-                der smiles i sviende Taarer -
-den Højre knyttes i Dødsangst -
-                mod den elskedes Bryst - og saarer
-- medens den Venstre piller Charpi til
+                der smiles i sviende Taarer —
+den Højre knyttes i Dødsangst —
+                mod den elskedes Bryst — og saarer
+— medens den Venstre piller Charpi til
                 at linde de gabende Vunder.
 
 Der elskes i Hadets Ildhav,
@@ -768,7 +771,7 @@ drages to mod hinanden.
 Jeg leder i Kvinden mit negative
 og mit positive i Manden.
 
-I Øjestraalernes Brydning
+<pb n="46" facs="052.jpg"/>I Øjestraalernes Brydning
 fosforne Flammer knitrer,
 og Legemets traadfine Nerver
 som Lysbølger dirrende sitrer.
@@ -788,11 +791,11 @@ den kolde bliver den ømme.
     En er den søgte,
     fordi En vrages.
 
-Nu begynder det vekslende Tryllespil
+<pb n="47" facs="053.jpg"/>Nu begynder det vekslende Tryllespil
 alt efter Kulde og Hede:
 Glød avler Is, Is avler Glød,
 
-- Kærlighed avler Lede.
+— Kærlighed avler Lede.
 
   Jo mere En trygler,
   des mer' maa En flygte,
@@ -812,7 +815,7 @@ Glød avler Is, Is avler Glød,
   <title>Slutningsfragment</title>
   <firstline>Er De gal, højstærede? Hys! Hvis De offenlig viste Dem</firstline>
   <source pages="51-53" facsimile-pages="56-58"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -820,26 +823,26 @@ Glød avler Is, Is avler Glød,
 Er De gal, højstærede? Hys! Hvis De offenlig viste Dem,
 blev De indlagt paa St. Hans som det inkurableste Daarekistelem,
 De blev revet i Stumper og Stykker, De blev sparket, bespyttet og flængt.
-- Tak De Deres Gud, hvis De slap for saa billigt et Køb, De blev hængt.
-Vort Sjælelivs inderste Marv - det tor De analysere kemisk?
+— Tak De Deres Gud, hvis De slap for saa billigt et Køb, De blev hængt.
+<pb n="52" facs="056.jpg"/>Vort Sjælelivs inderste Marv — det tør De analysere kemisk?
 Betænker De ogsaa vel <i>mon cher</i>, De gaar hen og bliver blasfemisk?
 Mod de agtede Digt'res Moral kommer Deres jo helt paatværs,
 og De indrømmer dog vel sagtens den er andet end aandløse buldrende Vers?
-Det er Vaas, om kølnende Varme og Kulde, der kan binde -
+Det er Vaas, om kølnende Varme og Kulde, der kan binde —
 Hvad siger De, Herr Erkeanarkist, til vor nordiske, trofaste Kvinde?
 Skønt Elskeren flakked' viden om og vendte aldrig tilbage,
 hun vented' paa hans Komme, hun tænkte kun paa ham alle alle de Livsensdage.
 
     Og jeg svarte:
 Deres »skønt«, som De betoner saa hoverende højt,
-sé, det er jo netop Begrundelsen: Han brod sig Pokker en Døjt
-om den elskede. Ja det klinger jo smukt: Hun tilbud Manden,
-skønt han var raa og brutal og elsked' - en anden,
+sé, det er jo netop Begrundelsen: Han brød sig Pokker en Døjt
+<pb n="53" facs="057.jpg"/>om den elskede. Ja det klinger jo smukt: Hun tilbad Manden,
+skønt han var raa og brutal og elsked' — en anden,
 skønt hun trygled' ham med Kærtegn og taarende Blikke
-- skønt han styred' til Søs - hun glemte ham ikke.
-I Daarer! gør »skøntc til »fordi«, saa har I den røde Traad.
+— skønt han styred' til Søs — hun glemte ham ikke.
+I Daarer! gør »skønt« til »fordi«, saa har I den røde Traad.
 
-For Ømhed ofres Haan - Latter avler Graad.
+For Ømhed ofres Haan — Latter avler Graad.
 </poetry>
 </body>
 </text>

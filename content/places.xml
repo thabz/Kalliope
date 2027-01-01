@@ -109,6 +109,10 @@
     <alias>Aix</alias>
     <parent ref="france"/>
   </place>
+  <place id="akkerman">
+    <name>Akkerman</name>
+    <type>city</type>
+  </place>
   <place id="alban-hills">
     <name>Albanerbjergene</name>
     <type>hill range</type>
@@ -336,6 +340,11 @@
     <parent ref="sweden"/>
     <!-- Ude og Hjemme, s. 111-112. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="arles">
+    <name>Arles</name>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="arno">
     <name>Arno</name>
     <wikidata>Q115457</wikidata>
@@ -376,6 +385,11 @@
     <type>monastery</type>
     <parent ref="jutland"/>
     <!-- A.C. Meyer: »Viborg« (1906), s. 61-62. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="asnieres">
+    <name>Asnières</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="assisi">
     <name>Assisi</name>
@@ -464,6 +478,11 @@
     <type>city</type>
     <parent ref="france"/>
   </place>
+  <place id="ayu-dag">
+    <name>Judah</name>
+    <type>mountain</type>
+    <parent ref="crimea"/>
+  </place>
   <place id="babylon">
     <name>Babylon</name>
     <type>ancient city</type>
@@ -501,6 +520,11 @@
     <type>ancient city/human settlement</type>
     <alias>Baia</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="bajdary">
+    <name>Bajdary</name>
+    <type>valley</type>
+    <parent ref="crimea"/>
   </place>
   <place id="bakkehuset">
     <name>Bakkehuset</name>
@@ -1210,6 +1234,11 @@
     <type>castle</type>
     <parent ref="blois"/>
   </place>
+  <place id="chatyr-dag">
+    <name>Tjatyrdah</name>
+    <type>mountain</type>
+    <parent ref="crimea"/>
+  </place>
   <place id="chenonceau">
     <name>Château de Chenonceau</name>
     <type>castle</type>
@@ -1533,6 +1562,10 @@
     <wikidata>Q906866</wikidata>
     <type>peninsula</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="dniester">
+    <name>Dnjestr</name>
+    <type>river</type>
   </place>
   <place id="domodossola">
     <name>Domodossola</name>
@@ -2520,6 +2553,13 @@
     <type>city</type>
     <parent ref="spain"/>
   </place>
+  <place id="grand-trianon">
+    <name>Grand Trianon</name>
+    <type>palace</type>
+    <alias>Store Trianon</alias>
+    <parent ref="versailles"/>
+    <!-- https://en.chateauversailles.fr/discover/estate/estate-trianon/grand-trianon -->
+  </place>
   <place id="grande-chartreuse">
     <name>Grande Chartreuse</name>
     <wikidata>Q180709</wikidata>
@@ -2647,6 +2687,11 @@
     <wikidata>Q70086</wikidata>
     <type>island</type>
     <parent ref="france"/>
+  </place>
+  <place id="gronningen">
+    <name>Grønningen</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
   </place>
   <place id="guadalquivir">
     <name>Guadalquivir</name>
@@ -3229,6 +3274,12 @@
     <name>Jægersborg Dyrehave</name>
     <type>park</type>
     <parent ref="zealand"/>
+  </place>
+  <place id="jakarta">
+    <name>Jakarta</name>
+    <type>city</type>
+    <alias>Batavia</alias>
+    <!-- https://whc.unesco.org/en/tentativelists/6010/ -->
   </place>
   <place id="japan">
     <name>Japan</name>
@@ -3911,6 +3962,10 @@
     <parent ref="moen"/>
     <!-- https://trap.lex.dk/Liselund%2C_Magleby -->
   </place>
+  <place id="lithuania">
+    <name>Litauen</name>
+    <type>country</type>
+  </place>
   <place id="little-belt">
     <name>Lillebælt</name>
     <canonical-name>Little Belt</canonical-name>
@@ -4312,6 +4367,11 @@
     <alias>Mississippi</alias>
     <alias>Meschacebé</alias>
   </place>
+  <place id="missolonghi">
+    <name>Missolonghi</name>
+    <type>city</type>
+    <parent ref="greece"/>
+  </place>
   <place id="missunde">
     <name>Missunde</name>
     <type>village</type>
@@ -4653,6 +4713,11 @@
     <type>city</type>
     <alias>Napoli</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="narbonne">
+    <name>Narbonne</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="nastrond">
     <name>Nåstrand</name>
@@ -5057,6 +5122,11 @@
     <alias>Christianiafiord</alias>
     <alias>Christianiafjorden</alias>
   </place>
+  <place id="ostend">
+    <name>Ostende</name>
+    <type>city</type>
+    <parent ref="belgium"/>
+  </place>
   <place id="osterbro">
     <name>Østerbro</name>
     <type>district</type>
@@ -5416,6 +5486,11 @@
     <alias>Randersby</alias>
     <parent ref="jutland"/>
   </place>
+  <place id="ravenna">
+    <name>Ravenna</name>
+    <type>city</type>
+    <parent ref="italy"/>
+  </place>
   <place id="red-sea">
     <name>Det Røde Hav</name>
     <type>sea</type>
@@ -5692,6 +5767,11 @@
     <alias>Rothenburg</alias>
     <parent ref="germany"/>
   </place>
+  <place id="rotterdam">
+    <name>Rotterdam</name>
+    <type>city</type>
+    <parent ref="netherlands"/>
+  </place>
   <place id="round-tower-copenhagen">
     <name>Rundetårn</name>
     <canonical-name>Rundetaarn</canonical-name>
@@ -5889,6 +5969,11 @@
     <wikidata>Q1083</wikidata>
     <type>city</type>
     <parent ref="italy"/>
+  </place>
+  <place id="salhir">
+    <name>Salhir</name>
+    <type>river</type>
+    <parent ref="crimea"/>
   </place>
   <place id="salling">
     <name>Salling</name>
@@ -6107,6 +6192,11 @@
     <name>Schelde</name>
     <wikidata>Q37620</wikidata>
     <type>river</type>
+  </place>
+  <place id="schiedam">
+    <name>Schiedam</name>
+    <type>city</type>
+    <parent ref="netherlands"/>
   </place>
   <place id="schierensee">
     <name>Schierensee</name>
@@ -6342,6 +6432,16 @@
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 22. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="skanderborg">
+    <name>Skanderborg</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+  </place>
+  <place id="skanderborg-station">
+    <name>Skanderborg Station</name>
+    <type>railway station</type>
+    <parent ref="skanderborg"/>
+  </place>
   <place id="skibelund-krat">
     <name>Skibelund Krat</name>
     <type>park</type>
@@ -6466,6 +6566,11 @@
     <wikidata>Q473434</wikidata>
     <type>castle</type>
     <parent ref="als"/>
+  </place>
+  <place id="sondermarken">
+    <name>Søndermarken</name>
+    <type>park</type>
+    <parent ref="frederiksberg"/>
   </place>
   <place id="sorgenfri-palace">
     <name>Sorgenfri Slot</name>
@@ -7057,6 +7162,11 @@
     <type>city</type>
     <parent ref="france"/>
     <!-- H.C. Andersen, Samlede Skrifter XV, s. 120 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="toulouse">
+    <name>Toulouse</name>
+    <type>city</type>
+    <parent ref="france"/>
   </place>
   <place id="tour-de-constance">
     <name>Tour de Constance</name>

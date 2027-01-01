@@ -5,12 +5,16 @@
   <year>1897</year>
   <notes>
     <note editorial="true">Titelbladets motto »Kind words so short to speak / but whose echo is endless« stammer fra Lord Houghtons <xref poem="houghton2019051301"/>.</note>
-    <note editorial="true">Samlingen bærer tilegnelsen ,,Til / den danske Digter / Statsraad, Dr. phil. <a poet="lange">Thor Lange</a> / R. af Dbrg. Dbmd. p. p. / med ærbødig og venlig hilsen / fra / Aage Matthison-Hansen.''</note>
+    <note editorial="true">Samlingen bærer tilegnelsen ,,Til / den danske Digter / Statsraad, Dr. phil. <a poet="lange">Thor Lange</a> / R. af Dbrg. Dbmd. p. p. / med ærbødig og venlig Hilsen / fra / Aage Matthison-Hansen.''</note>
   </notes>
   <pictures>
-    <picture src="1897-p1.jpg">Titelbladet til <i>Blaaklokke</i> (1897) lyder ,,Blaaklokke / og andre / Diget / af / Aage Matthison-Hansen // »Kind words so short to speak / but whose echo is endless«.» / Lord Houghton // København / Axel Andersen / Laur. Madsens Bogtrykkeri / 1897''.</picture>
+    <picture src="1897-p1.jpg">Titelbladet til <i>Blaaklokke</i> (1897) lyder ,,Blaaklokke / og andre / Digte / af / Aage Matthison-Hansen // »Kind words so short to speak / but whose echo is endless«. / Lord Houghton. // København / Axel Andersen / Laur. Madsens Bogtrykkeri / 1897''.</picture>
   </pictures>
-  <source facsimile="115308078015_color" facsimile-pages-num="58" facsimile-pages-offset="4">Aage Matthison-Hansen: <i>Blaaklokke</i>, Axel Andersen, Kbh., 1897.</source>
+  <source facsimile="115308078015_color" facsimile-pages-num="56" facsimile-pages-offset="4">Aage Matthison-Hansen: <i>Blaaklokke</i>, Axel Andersen, Kbh., 1897.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:25:18+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -24,7 +28,7 @@
   <places>
     <place ref="russia" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -46,14 +50,14 @@ der bor i alle verdenskloge Hjærter -
 
 Tag denne Tak for lykkelige Stunder!
 ifald jeg kunde, gav jeg større Gave
-og bedre Frugter fra min Digterhave,
+og bedre Frugter fra min Digterhave.
 
 ---
 
-<nonum><center>II.</center></nonum>
+<pb n="6" facs="009.jpg"/><nonum><center>II.</center></nonum>
 
 Hvor ægte kunstnerisk din Digtning glider
-- klar som en Bjærgstrøm paa Parnassets Højder!
+- klar som en Bjærgstrøm paa Parnassets Højder! -
 Jeg læser om og om igen de skønne Sider,
 hvor alle Ruslands Nattergale fløjter.
 </poetry>
@@ -65,7 +69,7 @@ hvor alle Ruslands Nattergale fløjter.
   <title>Maj</title>
   <firstline>Nu bruser alle Bølger fri</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -92,7 +96,7 @@ de muntre Fugle synger.
   <title>Til hende</title>
   <firstline>Det lille Brev</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -123,7 +127,7 @@ paa mit Bryst.
   <places>
     <place ref="roskilde" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -150,7 +154,7 @@ mens Solen sank mod Maglevæld dernede.
 
 ---
 
-<nonum><center>II.</center></nonum>
+<pb n="10" facs="013.jpg"/><nonum><center>II.</center></nonum>
 <nonum><center><small>(Med Prospekt af Hørsholm.)</small></center></nonum>
 
 Nær Hørsholm By - i Sjællands skønne Egne -
@@ -183,7 +187,7 @@ bær Hjærtet bort sin første Kærlighed.
   </notes>
   <source pages="11"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -213,7 +217,7 @@ mens Lindens Blomster gennem Løvet dale.
   <title>Vignetter</title>
   <firstline>Paa Straaet bygger Svanen sig sit Hjem</firstline>
   <source pages="12-13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -230,9 +234,9 @@ Livet har fuldtop af Sorger og Brøst
 - klagende Hjærter bag Løvet sig gemme -
 inderst i Skoven den kaldende Stemme
 lokker mod Sollandet fjærnt imod Øst.
-<nonum><right><small>(Mel. af Wennerberg: En månskensnatt på Slottsbacken.)</small></right></nonum>
+<nonum><right><small>(Mel. af Wennerberg: <span lang="sv">En månskensnatt på Slottsbacken</span>.)</small></right></nonum>
 
-<nonum><center>3.</center></nonum>
+<pb n="13" facs="016.jpg"/><nonum><center>3.</center></nonum>
 Lutret og renset i Kval og i Jammer,
 gennem den jordiske Kærligheds Flammer
 flyver vor Sjæl mod det evige Gry!
@@ -255,7 +259,7 @@ og i den Sjæl, hvor Haabets Klokke ringer!
   <title>Foraarsvise</title>
   <firstline>Hvor er dog Løvet friskt og ungt</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -281,7 +285,7 @@ og slaar de gyldne Strænge.
   <title>Blaaklokke</title>
   <firstline>I Solskin paa en frugtbar Eng</firstline>
   <source pages="15-16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -302,7 +306,7 @@ Blaaklokken ligne vil
 dit Sind, der veksler som April
 med Solens Straalespil.
 
-Du Klokke med den milde Klang,
+<pb n="16" facs="019.jpg"/>Du Klokke med den milde Klang,
 dit rene Hjærteslag
 har kimet stærkere hver Gang
 det gjaldt en ædel Sag.
@@ -320,13 +324,13 @@ i Verdens Trylleslot.
   <title>Sørg ej -</title>
   <firstline>Sørg ej, naar Verden Sorger dig bereder</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Sørg ej, naar Verden Sorger dig bereder
 og Døden drager Sværdet fra sin Lænd,
-Idag ej, at Livets Blomster fare hen
+klag ej, at Livets Blomster fare hen
 og Nattens Skygge sig for Øjet breder.
 
 Thi denne Skygge er en Haand, der kæder
@@ -351,7 +355,7 @@ ved Livets Skrift i Solopgangens Skyer.
   <firstline>Ja, jeg har fejlet inderligt - hvorledes?</firstline>
   <source pages="18"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -381,7 +385,7 @@ og vokse som Konvaller i det Dunkle.
   <title>Alle unge Længsler bruse</title>
   <firstline>Alle unge Længsler bruse</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -412,7 +416,7 @@ til en Messe i mit Indre.
   <firstline>Dit Hjærte, siger du, er hos de Døde</firstline>
   <source pages="20"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -428,7 +432,7 @@ med Duft af Evighedens Rosenflor.
 
 Sænk da som Dugg, der Sjælene husvaler,
 den stille Sorg, der slumrer i din Røst,
-om hver en Sjæl, som trænger til din Trøst
+om hver en Sjæl, som trænger til din Trøst -
 
 Hver, som er stedt i Livets tunge Kvaler,
 hvis Hjærte skælver som et Blad i Høst,
@@ -443,13 +447,13 @@ vil takke Ham, som fra dit Hjærte taler.
   <firstline>Ensom jeg gaar paa Axelstadens Volde</firstline>
   <source pages="21"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Ensom jeg gaar paa Axelstadens Volde
 nær Kristianshavn; den morgenkolde Vind
-har sondret alle Illusioners Spind,
+har søndret alle Illusioners Spind,
 de faldne Blade Heksesabbath holde.
 
 Vor Frelsers Kirke ringer Dagen ind
@@ -470,11 +474,11 @@ og Frosten smælter i den lyse Dag -
 
 <text id="matthison2019051114">
 <head>
-  <title>Til hver iblandt os</title>
+  <title>Til hver iblandt os -</title>
   <firstline>Til hver iblandt os bringer Skæbnen Bud</firstline>
   <source pages="22"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -504,11 +508,11 @@ og siger mildt: Kom, lad os være Venner!
   <title>Til min Mo’r</title>
   <firstline>Hjærte har du og Forstand</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><right><i>Julen 1896.</i></right></nonum>
+<nonum><right><small>Julen 1896.</small></right></nonum>
 
 Hjærte har du og Forstand,
 Fantasiens Underland
@@ -537,7 +541,7 @@ flyver lutter gyldne Gnister!
   <subtitle>Mel.: Der er et Land -</subtitle>
   <firstline>Den danske Ungdom samler sig og synger</firstline>
   <source pages="24-25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -547,7 +551,7 @@ naar Solen gennem Bøgeløvet gynger,
 vil danske Mænd forsamle sig paany.
 Har vi haft Sorg og har vi tunge Minder,
 de Unge haaber og er Glædens Tolk
-for dem er Sorgen kun en Drøm, som svinder,
+- for dem er Sorgen kun en Drøm, som svinder,
 Livsmodet lever evigt i vort Folk.
 
 Den Slægt, der haaber, kan ej Mismod kue,
@@ -559,10 +563,10 @@ hint Nederlag bag Thyras gamle Vold,
 det er en Røst, som os til Kampen stævner,
 - et blodigt Smykke paa det danske Skjold.
 
-Kong Kristian, du byggede en Rede,
+<pb n="25" facs="028.jpg"/>Kong Kristian, du byggede en Rede,
 hvor Svaner fløj fra Fædrehjemmet ud,
 hvor Landets Sønner vil i Verden træde,
-dér møder dem den danske Kongebrud.
+dèr møder dem den danske Kongebrud.
 Og hun er mild - den ædle, danske Kvinde,
 som hendes Hjem er lykkeligt og rigt,
 kan hendes Kløgt den hele Verden vinde,
@@ -588,7 +592,7 @@ vi elsker Kongen og vor Fædrejord.
   <places>
     <place ref="turkey" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -620,7 +624,7 @@ og Statsmandskløgten spillet har Fallit
   <title>Fra Gaden</title>
   <firstline>Mellem Huse, graa af Ælde</firstline>
   <source pages="27-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -637,7 +641,7 @@ muntre Børn, som le eg støje
 under Lirekassens Spil.
 
 Disse Børn, mest Piger smaa
-- fem til tolv er deres Alder
+- fem til tolv er deres Alder -
 danser alle, let paa Taa,
 og i Dansen nogle falder,
 
@@ -646,7 +650,7 @@ mens de til Tyrolervals
 løber frem i lange Rader
 - danser i de triste Gader.
 
-Alle smiler saa fornøjet,
+<pb n="28" facs="031.jpg"/>Alle smiler saa fornøjet,
 svinger livligt sig omkring,
 vender sig med raske Sving
 - dygtig slidt er Shirtingstøjet,
@@ -671,8 +675,7 @@ naar Musiken kun er flot,
 og naar Spillemanden blot
 vil med Dansene dem føje.
 
-
-<nonum><center>II.</center></nonum>
+<pb n="29" facs="032.jpg"/><nonum><center>II.</center></nonum>
 
 Naar jeg nedad Gaden gaar,
 - tidlig Morgen, sent paa Kvælden,
@@ -694,7 +697,7 @@ Da idag jeg gaar forbi
 sølet som en Grisesti -
 ser jeg i sit Træskur Ellen.
 
-I sit snævre Indelukke
+<pb n="30" facs="033.jpg"/>I sit snævre Indelukke
 bag en Trævæg, grøn af Fugt,
 sidder hun og sælger Frugt
 - kæler for en pyntet Dukke.
@@ -711,7 +714,7 @@ hver, som ingen Slægtning har.
 <head>
   <title>Th. Bindesbøll</title>
   <subtitle>
-    <line>21.Juli 1896.</line>
+    <line>21. Juli 1896.</line>
     <line>Mel.: Hr. Peder kasted Runer -</line>
   </subtitle>
   <firstline>Langs Himmelranden Skyerne sig løfter</firstline>
@@ -724,7 +727,7 @@ hver, som ingen Slægtning har.
   <source pages="31-32"/>
   <!-- TODO: Find dette særtryk og illustrationerne. -->
   <keywords>bindesboell</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -733,7 +736,7 @@ til høje Fjelde og til dybe Kløfter -
 hvor saa jeg før de Skyer, de kunstneriske Sving,
 har Hammershøj dem malet, har Jerndorff eller Ring -?
     hvem har her tegnet Himlen efter,
-    hvem har øst af Naturens Kræfter?
+    hvem har øst af Naturens Kræfter? -
               Bindesbøll!
 
 Ja, Bindesbøll, vi elsker dine Krukker,
@@ -744,7 +747,7 @@ studerede du Livet, selv hos det mindste Kryb.
     derfor kæk gennem Livet stævner
               Bindesbøll!
 
-Et halvt Aarhundred paa hans Isse daler,
+<pb n="32" facs="035.jpg"/>Et halvt Aarhundred paa hans Isse daler,
 løft Glasset, sving de gyldne Vinpokaler!
 thi ung er stedse Ævnen og ungt er Mandens Værk,
 som Sommeren er ung og Vinen - den er stærk.
@@ -765,7 +768,7 @@ som Sommeren er ung og Vinen - den er stærk.
   </dates>
   <source pages="33-34"/>
   <keywords>drachmann</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -787,14 +790,14 @@ hvor Mennesker Uret maa lide!
   Du har vist, at hvor Sorgerne gæster,
   er Digterne Ypperstepræster.
 
-Ak, hvem der havde dit frie Sind
+<pb n="34" facs="037.jpg"/>Ak, hvem der havde dit frie Sind
 til at flyve som Skyen løftet af Vind
 og vugge sig frem over Havet!
   Vi andre hænge ved Bogen
   som Fiske, der sprælle paa Krogen!
 
 Vi andre er ofte for Verden blind,
-du ser, hvor den Sol, som farver din Kind,
+du ser, hvor den Sol, som farver <i>din</i> Kind,
 belyser den Fisker forude,
 hvem Vandet driver saa lækkert
 af Olietrøje og Pjækkert!
@@ -820,7 +823,7 @@ som Skum over Kysten den hvide.
   </notes>
   <source pages="35"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -857,7 +860,7 @@ og fra dit dunkle Vindu Lyset svinder.
     <note editorial="true">Oversættelse af Houghtons <xref type="translation" poem="houghton2019051501"/>.</note>
   </notes>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -879,7 +882,7 @@ jeg lytted efter Ord,
 mit Hjærte bankede i Trit
 med hver en Lyd paa Jord.
 
-Han kom ej, nej - han kommer ej,
+<pb n="37" facs="040.jpg"/>Han kom ej, nej - han kommer ej,
 alene Natten kom,
 Smaastjærner sad paa Himlens Vej,
 hver i sin Helligdom.
@@ -892,7 +895,7 @@ Og hastigt mine Taarer randt,
 da Noget bag mig stod,
 en Arm sig om min Skulder vandt
 og ildnede mit Blod,
-den drog mig nær, den drog og drog
+den drog mig nær, den drog og drog -
 tavs laa den stille Vang;
 i Jubel vore Hjærter slog
 og døved hver en Klang.
@@ -912,7 +915,7 @@ og døved hver en Klang.
     <note editorial="true" unknown-original-by="macfie" />
   </notes>
   <source pages="38-39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -928,7 +931,7 @@ og blid er din Røst som de Længsler, der blunde,
 og som paa Nattens Vinger sin Hyldest om dig slaar -
 du Nattens stolte Dronning, som over Himlen gaar!
 
-Ingen Skygge er saa mørk som dine Haar er mørke,
+<pb n="39" facs="042.jpg"/>Ingen Skygge er saa mørk som dine Haar er mørke,
 du Nattens stolte Dronning, som over Himlen gaar!
 og ingen Skaal med Vin har rubinfarvet Styrke
 som det straalende Purpur, der paa din Læbe staar,
@@ -962,7 +965,7 @@ mit Hjærtes stolte Dronning, som i mit Hjærte staar.
     <note editorial="true">Oversættelse af Anastasius Grün: <xref type="translation" poem="gruen2019051302"/>.</note>
   </notes>
   <source pages="40-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -986,7 +989,7 @@ og Vaarsæd gul og stærk
 - alt var i saadan Ramme
 et herligt Mesterværk!
 
-Her saa man smukke Hytter
+<pb n="41" facs="044.jpg"/>Her saa man smukke Hytter
 paa Bjærgets grønne Hang,
 hist Segl og Leer glimted
 langs ad den gyldne Vang!
@@ -1026,7 +1029,7 @@ og Menneskenes Land.
     <note editorial="true">Oversættelse af Anastasius Grün: <xref type="translation" poem="gruen2019051501"/>.</note>
   </notes>
   <source pages="42-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1045,7 +1048,7 @@ som hos sig et herligt Billede bar,
 det gengav hans Piges yndige Form
 og tjente som Skjold mod den stærke Storm.
 
-En Digteryngling den Tredje var,
+<pb n="43" facs="046.jpg"/>En Digteryngling den Tredje var,
 som guldlokket Haar om sit Hoved bar,
 Billed og Navn i hans Hjærte laa gemt
 og alle dets Strænge til Sange stemt.
@@ -1075,7 +1078,7 @@ og alle dets Strænge til Sange stemt.
     <note editorial="true" unknown-original-by="houghton" />
   </notes>
   <source pages="44-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1091,7 +1094,7 @@ hvem aldrig Savn og Smærte gav Haab om Lysets Bo, -
 Hvi skulde Dødens Komme udslette med sin Graad
 hvert lykkebaaret Minde om mangen kærlig Daad?
 
-Tro mig - selv efter Døden vi vilde nævnes smukt,
+<pb n="45" facs="048.jpg"/>Tro mig - selv efter Døden vi vilde nævnes smukt,
 ifald vort Hjærtes Skønhed var pletfri i sin Flugt!
 
 Nej, det er ikke Livet, som strængt vi dømme maa,
@@ -1112,7 +1115,7 @@ og hjærtegrebne hviske: Hvorfor er I ej her?
 Saa vi i strænge Tider, naar Sygdom hærger os,
 naar vor Forstand er rystet, vor Vilje kun er Trods,
 
-kan høre dem, vi elsker, med deres Vinger slaa
+<pb n="46" facs="049.jpg"/>kan høre dem, vi elsker, med deres Vinger slaa
 og omsorgsfuldt os lede, den Vej, som vi bør gaa:
 
 at vi paa Rædselsdage, naar Ondskab prøve vil
