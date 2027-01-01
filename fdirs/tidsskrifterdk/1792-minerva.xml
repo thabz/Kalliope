@@ -23,7 +23,7 @@
   <notes>
     <note editorial="true">Årgangen omfatter her februar, maj og juni. Januar, marts–april og juli–december er udeladt. I skanningen af bind 27 mangler s. 130–131 og 392–393 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ">↬</a>. I skanningen af aprilhæftet mangler s. 142–143 <a href="https://books.google.dk/books?id=xGE3AAAAMAAJ&amp;pg=PA141">↬</a>.</note>
   </notes>
-  <source id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472" facsimile-pages-offset="6">
+  <source facsimile-by="Google" id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472" facsimile-pages-offset="6">
     <title>Minerva et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -33,7 +33,7 @@
     <year>1792</year>
   </source>
   <!-- University of Michigan, mdp.39015065142906. Farveskanning. S. 142–143 i april mangler i eksemplarets billedsekvens. Facsimilepositionerne følger hele Google Books-indekset. -->
-  <source id="bd28" href="https://books.google.dk/books?id=xGE3AAAAMAAJ" facsimile="1792-minerva-28" facsimile-pages-num="455">
+  <source facsimile-by="Google" id="bd28" href="https://books.google.dk/books?id=xGE3AAAAMAAJ" facsimile="1792-minerva-28" facsimile-pages-num="455">
     <title>Minerva et Maanedsskrivt</title>
     <editor id="pram" type="editor">Christen Henriksen Pram</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -188,10 +188,13 @@ Kan dandse sig sund og kan dandse sig glad.
 </head>
 <content>
 
-<text id="anonym1700dk2026120701" author="anonym1700dk">
+<text id="anonym1700dk2026120701" author="staffeldt">
 <head>
   <title>Den gyldne Alder<footnote>Dette lille Digt, som paa et andet Sted blev lemlæstet, restaureres her. Forf. Anm.</footnote></title>
   <firstline>Vaarens yndefulde Pragt</firstline>
+  <notes>
+    <note editorial="true">Trykt anonymt i <i>Minerva</i>, maj 1792. Indholdsfortegnelsen angiver samme forfatter som til <xref poem="anonym1700dk2026120702"/> og <xref poem="anonym1700dk2026120703"/> <a href="https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm">↬</a>. En tidligere version står som »Phanine« i Schack Staffeldt, <i>Samlede digte</i>, udg. af Henrik Blicher, bd. 1 (2001), s. 19 <a href="https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=12">↬</a>.</note>
+  </notes>
   <source in="bd28" pages="281-282" facsimile-pages="287-288"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -211,10 +214,13 @@ Til din Elsker, o Gudinde!
 </body>
 </text>
 
-<text id="anonym1700dk2026120702" author="anonym1700dk">
+<text id="anonym1700dk2026120702" author="staffeldt">
 <head>
   <title>Budet</title>
   <firstline>Iil, o Sang, mit ømme Hierte byder</firstline>
+  <notes>
+    <note editorial="true">Trykt anonymt i <i>Minerva</i>, maj 1792. Se Schack Staffeldt, <i>Samlede digte</i>, udg. af Henrik Blicher, bd. 1 (2001), s. 21–22 <a href="https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=14">↬</a>.</note>
+  </notes>
   <source in="bd28" pages="282" facsimile-pages="288"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -248,11 +254,14 @@ Ved Phaninas ømme Svanebryst.
 </body>
 </text>
 
-<text id="anonym1700dk2026120703" author="anonym1700dk">
+<text id="anonym1700dk2026120703" author="staffeldt">
 <head>
   <title>Til Veemodigheden</title>
   <subtitle>Sonnet.</subtitle>
   <firstline>Naar paa Bølgen Aftenrøden bæver</firstline>
+  <notes>
+    <note editorial="true">Trykt anonymt i <i>Minerva</i>, maj 1792. Se Schack Staffeldt, <i>Samlede digte</i>, udg. af Henrik Blicher, bd. 1 (2001), s. 22 <a href="https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=14">↬</a>.</note>
+  </notes>
   <source in="bd28" pages="283" facsimile-pages="289"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>

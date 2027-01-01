@@ -4,6 +4,7 @@ import { parse } from 'yaml';
 const workflow = parse(fs.readFileSync('.github/workflows/stop-tokenspild.yml', 'utf8'));
 const job = workflow.jobs.reservation;
 const alice = { id: 1, login: 'alice', type: 'User' };
+const editor = { id: 3, login: 'thabz', type: 'User' };
 const bob = { id: 2, login: 'bob', type: 'User' };
 
 // Kør samme script som actions/github-script med et lokalt GitHub-API.
@@ -15,7 +16,7 @@ function setup(overrides = {}) {
   const api = {
     get: jest.fn(async () => ({ data: issue })),
     addAssignees: jest.fn(async ({ assignees }) => {
-      issue.assignees.push(...[alice, bob].filter(user => assignees.includes(user.login)));
+      issue.assignees.push(...[alice, bob, editor].filter(user => assignees.includes(user.login)));
       return { data: issue };
     }),
     removeAssignees: jest.fn(async ({ assignees }) => {
@@ -24,11 +25,12 @@ function setup(overrides = {}) {
     }),
   };
   const core = { setFailed: jest.fn() };
-  const send = (body, user = alice) => run({ rest: { issues: api } }, {
+  const receipt = jest.fn();
+  const send = (body, user = alice, id = 10) => run({ rest: { issues: api, reactions: { createForIssueComment: receipt } } }, {
     repo: { owner: 'thabz', repo: 'Kalliope' },
-    payload: { issue: { ...issue, assignees: [] }, comment: { body, user } },
+    payload: { issue: { ...issue, assignees: [] }, comment: { body, user, id } },
   }, core);
-  return { issue, api, core, send };
+  return { issue, api, core, send, receipt };
 }
 
 test('kun nye kommentarer og én kø per issue med begrænset adgang', () => {
@@ -70,4 +72,30 @@ test('opdager når GitHub ignorerer en tildeling', async () => {
   api.addAssignees.mockResolvedValue({ data: { assignees: [] } });
   await send('/claim');
   expect(core.setFailed).toHaveBeenCalled();
+});
+
+test('redaktionen kan reservere og frigive uden mærke', async () => {
+  expect(job.if).toContain("github.event.comment.user.login == 'thabz'");
+  const { issue, send } = setup({ labels: [] });
+  await send('/claim', editor);
+  expect(issue.assignees).toEqual([editor]);
+  await send('/release', editor);
+  expect(issue.assignees).toEqual([]);
+});
+
+test.each([editor, alice])('kun første kommentar får kvittering ved konkurrence med $login', async user => {
+  const { send, receipt } = setup();
+  await send('/claim', editor, 21);
+  await send('/claim', user, 22);
+  expect(receipt).toHaveBeenCalledTimes(1);
+  expect(receipt).toHaveBeenCalledWith({
+    owner: 'thabz', repo: 'Kalliope', comment_id: 21, content: 'rocket',
+  });
+});
+
+test('manglende kvittering frigiver ikke en tildeling', async () => {
+  const { send, receipt, issue } = setup();
+  receipt.mockRejectedValueOnce(new Error('timeout'));
+  await expect(send('/claim')).rejects.toThrow('timeout');
+  expect(issue.assignees).toEqual([alice]);
 });

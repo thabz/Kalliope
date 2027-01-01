@@ -10,6 +10,10 @@ Læs `AGENTS.md`, `docs/style-guide.md`, `docs/alle-danske-digtere.md` og
 Brug midlertidige filer uden for Git. Opret kun issues og kommentarer inden
 for brugerens bestilling. Ved ønske om et udkast leveres teksten og labelvalget.
 
+Ved et særskilt reparationsissue om manglende facsimilesider bruges
+`docs/reparationsissues.md` til titel, label, beskrivelse og besked til KB.
+Reglerne nedenfor om PDF-status gælder selve importissuet.
+
 ## Afgræns værket
 
 - Kontrollér forfatter, medvirkende, originaltitel, historiske stavemåder,

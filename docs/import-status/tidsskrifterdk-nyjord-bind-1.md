@@ -168,12 +168,12 @@ første verslinje.
   C. Hostrup, Frederik Vilhelm Hegel, Chr. K. F. Molbech, Storstad, Byron og
   Rejseminder er forbundet med senere Kalliope-forekomster. Genoptrykket af
   »Rejseminder« fra 1910 peger allerede på 1899-versionen.
-- Den åbne Jørgensen-PR #1002 indeholder genoptryk af »Solbrand«, »Stjærner«
-  og »Don Juan II, 177« i *Stemninger* (1892). De kan forbindes, når begge
-  udgaver er i korpus. Personmetadata er identiske på de to grene.
-  Biografien i #1002 gengiver DBL og har links til udgaver i samme PR.
-  Når #1002 indarbejdes, skal den version afstemmes med den korte biografi
-  i #2480, som også har en kilde til Jørgensens senere liv.
+- Efter #1002 er Jørgensens personpost og fulde DBL-biografi bevaret fra
+  master. »Solbrand« og »Don Juan II, 177« er knyttet som varianter til
+  [*Stemninger* (1892)](https://www.kb.dk/e-mat/dod/115208037312.pdf),
+  s. 53–54 og 64–65. »Stjærner« på s. 75 svarer kun til afsnit III af
+  »Augustnætter« (s. 31–32). Henvisningen er afgrænset til vers 57–84.
+  Byron-henvisningen markerer vers 1409 i anden sang, strofe 177.
 
 ## Beslutninger under korrekturen
 

@@ -12,7 +12,7 @@
     <picture type="frontpage" src="1793-nytaarsgave-frontpage.jpg" primary="true"/>
   </pictures>
   <!-- TODO: Opdatér det lokale facsimile, når KB har repareret PDF’ens rækkefølge af siderne 197–200. KB er kontaktet 22/10 2027; afventer svar. Se https://github.com/thabz/Kalliope/issues/2010. -->
-  <source href="https://www.kb.dk/e-mat/dod/115208002918-color.pdf" facsimile="115208002918-color-ordered.pdf" facsimile-pages-num="225">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/115208002918-color.pdf" facsimile="115208002918-color-ordered.pdf" facsimile-pages-num="225">
     <title>Nytaarsgave for Damer 1793</title>
     <editor type="editor">Simon Poulsen</editor>
     <publisher>Simon Poulsen</publisher>
@@ -2890,7 +2890,7 @@ Lee Din Morgen, Dag og Aften hen!
 </body>
 </text>
 
-<text id="anonym1700dk2026102125" author="anonym1700dk">
+<text id="baggesen2026102131" aliases="anonym1700dk2026102125" author="baggesen" variant="baggesen2002092905">
 <head>
   <title>Til Psyche</title>
   <firstline>Skal jeg da skylde dig hver Tilvært til mit Vel?</firstline>
@@ -2950,6 +2950,7 @@ At over dig jeg ei skal glemme Gud.
 </body>
 </text>
 
+<!-- Muligvis Jens Baggesen. Fire andre digte i rækken med signaturen »X.« (s. 149–157) genfindes i hans Samtlige Værker, I (1801), bl.a. »Til Psyche« som »Til Fanny« (s. 250–252). -->
 <text id="anonym1700dk2026102126" author="anonym1700dk">
 <head>
   <title>Til Doris</title>
@@ -2973,7 +2974,7 @@ Du hos en anden Klode laaner samme.
 </body>
 </text>
 
-<text id="anonym1700dk2026102127" author="anonym1700dk">
+<text id="baggesen2026102132" aliases="anonym1700dk2026102127" author="baggesen" variant="baggesen2002092703">
 <head>
   <title>Til en Ven, som reiste til Norge</title>
   <firstline>Vee Støvet, hvis bag denne Livets Scene</firstline>
@@ -3014,6 +3015,7 @@ Jeg troer et andet Liv, hvor den, som var mig kier
 </body>
 </text>
 
+<!-- Muligvis Jens Baggesen. Fire andre digte i rækken med signaturen »X.« (s. 149–157) genfindes i hans Samtlige Værker, I (1801), bl.a. »Til Psyche« som »Til Fanny« (s. 250–252). -->
 <text id="anonym1700dk2026102128" author="anonym1700dk">
 <head>
   <title>En Bogs Gravskrift over sin Forfatter</title>
@@ -3038,7 +3040,7 @@ Et vittigt Indfald: efter Fædres Skik
 </body>
 </text>
 
-<text id="anonym1700dk2026102129" author="anonym1700dk">
+<text id="baggesen2026102129" aliases="anonym1700dk2026102129" author="baggesen" variant="baggesen2002092702">
 <head>
   <title>Til Marylli paa Hendes Confirmations-Dag</title>
   <firstline>Skiøn er Purpur-Rosen, naar dens Mund</firstline>
@@ -3091,7 +3093,7 @@ Han, som dig og Rosen rødme bød,
 </body>
 </text>
 
-<text id="anonym1700dk2026102130" author="anonym1700dk">
+<text id="baggesen2026102130" aliases="anonym1700dk2026102130" author="baggesen" variant="baggesen2002092201">
 <head>
   <title>Rhapsodie</title>
   <subtitle>efter Ramler.</subtitle>
@@ -3207,7 +3209,7 @@ Den Blomst jeg <w>Dig</w> udkaarer:
 O <w>Suhm!</w> en bedre værd <w>Du</w> var;
 Men, ak! jeg ikkun denne har.
 
-<nonum><center>*          *          *</center></nonum>
+<asterism variant="flat"/>
 
     Kong Olaf sad i Vermeland,
 Og styred’ Fædres Rige,
@@ -3720,7 +3722,7 @@ Bedre kan ei ønskes dig.
 </body>
 </text>
 
-<text id="anonym1700dk2026102131" author="anonym1700dk">
+<text id="rahbek2026102131" aliases="anonym1700dk2026102131" author="rahbek" variant="rahbek2020010439">
 <head>
   <title>Til en Piges Fødselsdag</title>
   <firstline>Er det den sande Lykke her paa Jorden</firstline>

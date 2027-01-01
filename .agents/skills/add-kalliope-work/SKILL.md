@@ -8,19 +8,28 @@ description: Indsæt et nyt værk på Kalliope, kontrollér struktur, tekst, met
 Indsæt et nyt værk ensartet, kildebaseret og valideret, og gør det resterende
 menneskelige arbejde konkret og let at finde i pull requesten.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Ansvar og afgrænsning
 
 Løs selv alt, der kan afgøres pålideligt ud fra repositoryets struktur, den
 angivne kilde, klare bibliografiske oplysninger eller maskinel validering.
 Gæt ikke ved redaktionelle eller filologiske tvivlsspørgsmål.
 
-Når kilden er en komplet scannet PDF, skal `$pdf-to-kalliope` også bruges. Dens
+Når kilden er en scannet PDF, skal `$pdf-to-kalliope` også bruges. Dens
 krav styrer PDF-inventar, OCR, transskription, facsimilekontrol og korrektur;
 denne skill styrer den generelle værkindsættelse, PR-checklisten og den tydelige
 overdragelse til brugeren.
 
-Når værket oprettes for at indsætte en konkret originaltekst til en
-oversættelse, skal `$add-translation-original` også bruges. Dens krav styrer
+Brug `$add-translation-original`, så snart et bidrag kan være oversat eller
+bearbejdet, og når en originaltekst indsættes. Afstem alle kandidater og
+redegør for uløste tekster efter skillens tjekliste. Dens krav styrer
 identifikation, versionsvalg, kildeprioritering og den præcise
 oversættelsesrelation.
 
@@ -115,6 +124,9 @@ node tools/find-variant-candidates.js fdirs/<digter>/<værk>.xml
 
 Værktøjet læser inputværket direkte og søger i det eksisterende JSONL-korpus
 hos hver teksts effektive forfatter, også ved antologier med flere digtere.
+For anonyme bidrag skal du også gennemgå rapportens særskilte par med
+identiske normaliserede førstelinjer hos andre digtere. Sammenhold hele
+teksterne og kontrollér kilderne, før du ændrer ophav eller variantlinks.
 Der kræves intet build. Se `docs/corpus-dataset.md` for søgegrundlag og
 begrænsninger; `--json` giver en maskinlæsbar rapport.
 
@@ -211,3 +223,14 @@ Når opgaven omfatter kunstbilleder, illustrationer eller kunstneriske forsider,
 brug [fælles billedarbejde](../add-kalliope-picture/SKILL.md)
 (`$add-kalliope-picture`). Titelbladsbehandling følger fortsat
 `$prepare-kalliope-titlepage`.
+
+## Udeladte bidrag
+
+Følg afsnittet »Udeladte bidrag i ufuldstændige værker« i
+`docs/xml-work-format.md` ved manglende facsimilesider eller bidrag,
+som redaktøren har bedt om at udelade. Kun redaktøren afgør ophavsret.
+Agenten skal ikke undersøge rettigheder. Fortsæt med alle øvrige selvstændige,
+komplette tekster. Begge korrekturer kræves. Importen kan afleveres i en
+mergeklar PR med `status="incomplete"` og særskilt opfølgning. Følg redaktørens
+anvisninger om facsimiler frem for generelle krav om fuld synkronisering.
+Hvis ingen tekst kan publiceres, dokumenteres blokeringen i en draft-PR.

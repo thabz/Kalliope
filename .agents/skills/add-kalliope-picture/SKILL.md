@@ -10,6 +10,10 @@ Læs `AGENTS.md`, `docs/style-guide.md`, `docs/alle-danske-digtere.md` og
 Læs desuden `docs/xml-portraits-format.md` ved portrætregistrering og
 `docs/xml-work-format.md` ved billeder i værker.
 
+Ved scannede helsider på værksiden, herunder grafiske forsider, skal du også
+bruge `$prepare-kalliope-titlepage` og følge `docs/titelbladsbilleder.md`
+for hver visningskopi.
+
 ## Kilde og registrering
 
 Find et sikkert identificeret billede hos museum, Wikidata eller en anden
@@ -43,15 +47,21 @@ visuelt. Generér ikke et erstatningsbillede for det dokumenterede værk.
 
 ## Billedtekst og metadatakontrol
 
-Skriv en kort, kildebaseret billedtekst. Medtag dokumenterede fysiske mål som
+Brug kun dokumenterede fakta i redaktionelle billedtekster. Undlad
+motivbeskrivelser og fortolkninger. Udelad billedteksten, hvis den ikke
+tilføjer fakta. Medtag dokumenterede fysiske mål som
 højde × bredde med enhed, og skeln mellem billedflade, blad og ramme. Hvis målene
 ikke kan dokumenteres, notér det i en XML-kommentar; pixelmål er ikke fysiske mål.
 Bevar eksisterende sikre oplysninger, og gentag ikke museum eller numre, som
 visningen tilføjer fra metadata.
 
-Ved et originalt fotografi vises fotografen som kunstner. Beskriv et dokumenteret
-fotografisk forlæg i billedteksten, inklusive forlægsfotografen. Oplysninger om
-senere affotografering samt rettigheder og licens gemmes i XML-kommentarer,
+Vis kun fotografens navn som kunstner, når selve værket er et fotografi.
+Skriv fx `Frederik Riise: <i>Peter Hansen</i>, 1888–1905, fotografi.`
+Ved affotografering af et maleri eller et andet værk gemmes fotografens
+navn i en XML-kommentar ved billedet. Det samme gælder fotografen bag et
+forlæg. Selve forlægget og dets datering kan beskrives i billedteksten.
+Gem altid inventarnumre i `invnr`, også når museet mangler et id.
+Gem rettigheder og licens i XML-kommentarer,
 aldrig i offentligt viste felter.
 
 Afslut kildegennemgangen med `<!-- metadata checked: YYYY-MM-DD -->` inde i den

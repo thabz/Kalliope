@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ueltzen" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Hermann Wilhelm Franz</firstname>
+    <lastname>Ueltzen</lastname>
+  </name>
+  <!-- Heinrich Pröhle, ADB 39, s. 271–272, angiver udtrykkeligt 5. april, ikke 8. april. https://de.wikisource.org/wiki/ADB:Ueltzen,_Hermann_Wilhelm_Franz -->
+  <period>
+    <born>
+      <date>1759-09-29</date>
+    </born>
+    <dead>
+      <date>1808-04-05</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-24" reason="Salmonsen og ADB knytter ikke utvetydigt Ueltzen til en bestemt litterær retning."/>
+  <identifiers>
+    <wikidata>Q55126847</wikidata>
+    <viaf>13080530</viaf>
+    <gnd>117266159</gnd>
+  </identifiers>
+</person>

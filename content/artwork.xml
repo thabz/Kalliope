@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pictures>
+  <picture id="sonne-slaget-ved-fredericia-1849" year="1849" museum="fnm" invnr="A 2406" href="https://www.marinehist.dk/orlogsbib/p/Paulsen-TREAAR.pdf#page=263">
+    Jørgen V. Sonne: <i>Slaget ved Fredericia</i>, 1849. Oliemaleri, 104 × 174 cm.
+    <!-- https://frederiksborg.dk/kunstvaerk/slaget-ved-fredericia/ angiver Jørgen Valentin Sonne, 1849 og A 2406. Adressen viderestiller nu til en periodeoversigt. Kunstneren er ikke fundet i Kalliopes personregister. Intet sikkert Wikidata-id for maleriet. -->
+    <!-- Jørgen Paulsen, Billeder fra Treaarskrigen (1952), nr. 216, s. 116, signatur, mål og inventarnummer: https://www.marinehist.dk/orlogsbib/p/Paulsen-TREAAR.pdf#page=114. Fotoet er sammenholdt med gengivelsen øverst s. 265. -->
+    <!-- Udstillingskataloget 1850, nr. 27, s. 4–5, erobringen af de to første skanser ved vejen til Igum den 6. juli 1849. https://kunstbiblioteket.kb.dk/objekter/udstillingskataloger/Udst_0686.pdf#page=4 -->
+    <!-- Foto Saddhiyama, frigivet til public domain. Uændret farvefoto fra https://commons.wikimedia.org/wiki/File:Udfaldet_fra_Fredericia_6._juli_1849.jpg. Commons angiver teknikken som olie og kunstneren som ukendt. -->
+    <!-- metadata checked: 2026-12-28 -->
+  </picture>
   <picture id="gamborg-havetrappen" href="https://slaegtsbibliotek.dk/2025/944291.pdf#page=33">
     <description>
       Knud Gamborg: <i>Havetrappen til Heibergs bolig i Søkvæsthuset</i>. Tegning. Teatermuseet.
@@ -272,6 +280,15 @@
   </picture>
   <picture id="daniel-dupre-civita-castellana-1792-1809" year="1792–1809" museum="rijksmuseum" objid="SK-A-5014" invnr="SK-A-5014">
     Daniël Dupré: View of Civita Castellana, 1792–1809, olie på lærred.
+  </picture>
+  <picture id="venus-de-medici" museum="uffizi" objid="venere-dei-medici" invnr="1914 n. 224">
+    <i>Venus de’ Medici</i>, slutningen af 2. eller begyndelsen af 1. årh. f.Kr. Parisk marmor på en sokkel af pentelisk marmor, højde 153 cm.
+    <identifiers>
+      <wikidata>Q774967</wikidata>
+    </identifiers>
+    <!-- https://www.uffizi.it/opere/venere-dei-medici. Kleomenes’ signatur på soklen tilhører ifølge museet et andet værk. Kunstneren er ukendt. Kun højden er oplyst. -->
+    <!-- Kalliopes eksisterende foto fra Hertz, En Drøm, og Ingemann, Florenz. De to filer var identiske. Fotograf og licens er ikke dokumenteret i de oprindelige registreringer. -->
+    <!-- metadata checked: 2026-12-28 -->
   </picture>
   <picture id="venus-fra-milo" museum="louvre" objid="cl010277627" invnr="LL 299; N 527; Ma 399">
     Ukendt kunstner: <i>Venus fra Milo</i>, ca. 150–125 f.Kr., parisk marmor, 204 cm.
@@ -551,5 +568,16 @@
     <!-- Året gælder boggengivelsen. Forlæggets datering, teknik, fysiske mål, nuværende samling, inventarnummer og Wikidata-id er ikke verificeret. -->
     <!-- Wikimedia Commons, Public Domain Mark 1.0. Original JPEG bevaret uændret, 730 × 1000 pixels. -->
     <!-- metadata checked: 2026-12-23 -->
+  </picture>
+  <picture id="gleyre-le-soir-1843" year="1843" museum="louvre" objid="cl010065885" invnr="INV 10039">
+    <description>
+      Charles Gleyre: <i>Le Soir</i>, også kaldet <i>Les Illusions perdues</i>, ca. 1843, olie på lærred, 157 × 238 cm.
+    </description>
+    <!-- Louvre: https://collections.louvre.fr/ark:/53355/cl010065885. Mål uden ramme. Udstillet på Salonen i 1843. -->
+    <!-- Eksisterende gengivelse fra Drachmanns Dæmpede Melodier på Kalliope, tidligere drachmann2018012928-p1.jpg. Fotograf og særskilt billedlicens er ikke oplyst. -->
+    <!-- metadata checked: 2026-12-17 -->
+    <identifiers>
+      <wikidata>Q24413307</wikidata>
+    </identifiers>
   </picture>
 </pictures>

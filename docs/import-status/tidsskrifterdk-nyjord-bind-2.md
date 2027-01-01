@@ -149,7 +149,10 @@ prosa og fravalgt efter samme afgrænsning.
 - Claussens »Zu den Hunden übergegangen« citerer Heinrich Heines
   `Deutschland. Ein Wintermärchen` (1844), Caput XII, vers 36, i titlen.
   Henvisningen går til verset i Kalliope.
-- Ti tekster er knyttet til genoptryk i korpus. »Notturno« til
+- Jørgensens »Marine« på s. 412 er knyttet til »Marine« i
+  [*Stemninger* (1892)](https://www.kb.dk/e-mat/dod/115208037312.pdf),
+  s. 58–59 (`joergensen2024060328`), ligesom 1904-trykket (`joergensen2026072914`).
+- Ti andre tekster er knyttet til genoptryk i korpus. »Notturno« til
   `michaelis2017091456`, »Sommer« til `bang2001052602`, »Selvfølgeligt«
   til `claussen2001031926` (»Høstsol«), Claussens »Marine« til
   `claussen2001031925` og »Mellem Grave« til `madsen2026111706`. De nye

@@ -7,8 +7,8 @@
     <picture src="1836-p1.jpg" type="titlepage" primary="true" href="https://archive.org/download/homersiliade00wilsgoog/homersiliade00wilsgoog.pdf#page=9"><transcription>Homers Iliade / oversat / af / Christian Wilster. // Første Deel. // Kjøbenhavn 1836. / Forlagt af Universitetsboghandler C. A. Reitzel. / Trykt i det Poppske Officin.</transcription></picture>
     <picture src="1836-p2.jpg" type="titlepage" href="https://archive.org/download/homersiliade00wilsgoog/homersiliade00wilsgoog.pdf#page=235"><transcription>Homers Iliade / oversat / af / Christian Wilster. // Anden Deel. // Kjøbenhavn 1836. / Forlagt af Universitetsboghandler C. A. Reitzel. / Trykt i det Poppske Officin.</transcription></picture>
   </pictures>
-  <source id="bd1" href="https://archive.org/details/homersiliade00wilsgoog" facsimile="homersiliade00wilsgoog" facsimile-pages-num="510" facsimile-pages-offset="20">Homer: <i>Homers Iliade</i>, oversat af Christian Wilster, C.A. Reitzel, Kjøbenhavn, 1836, første del.</source>
-  <source id="bd2" href="https://archive.org/details/homersiliade00wilsgoog" facsimile="homersiliade00wilsgoog" facsimile-pages-num="510">Homer: <i>Homers Iliade</i>, oversat af Christian Wilster, C.A. Reitzel, Kjøbenhavn, 1836, anden del.</source>
+  <source facsimile-by="Google" id="bd1" href="https://archive.org/details/homersiliade00wilsgoog" facsimile="homersiliade00wilsgoog" facsimile-pages-num="510" facsimile-pages-offset="20">Homer: <i>Homers Iliade</i>, oversat af Christian Wilster, C.A. Reitzel, Kjøbenhavn, 1836, første del.</source>
+  <source facsimile-by="Google" id="bd2" href="https://archive.org/details/homersiliade00wilsgoog" facsimile="homersiliade00wilsgoog" facsimile-pages-num="510">Homer: <i>Homers Iliade</i>, oversat af Christian Wilster, C.A. Reitzel, Kjøbenhavn, 1836, anden del.</source>
   <errata status="applied" in="bd1" pages="[upagineret]" facsimile-pages="18"/>
   <errata status="applied" in="bd2" pages="[upagineret]" facsimile-pages="504"/>
   <pagebreaks/>
@@ -662,6 +662,9 @@ Der opsteg han til Roe med den guldstolthronende Here.
   </notes>
   <source in="bd1" pages="18-41"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4082,6 +4085,9 @@ Naar vi har jaget af Landet de pladebedækte Danaer.
   </notes>
   <source in="bd1" pages="110-123"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5171,6 +5177,7 @@ Byg, og vented bag Vogn paa den stoltelig thronende Dagning.
   <keywords>heksameter</keywords>
   <places>
     <place ref="thrace" relation="mentioned"/>
+    <place ref="dardanelles" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -7379,6 +7386,9 @@ Stilled; da standsede Blodet sit Løb, og Saaret sig lukked.
   </notes>
   <source in="bd1" pages="199-211"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9275,6 +9285,9 @@ Fienden paa Flugten, naar Zeus har vakt Forvirring og Rædsel.
   </notes>
   <source in="bd2" pages="43-63" facsimile-pages="279-299"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10928,6 +10941,9 @@ Født' af udødeligt Kuld, dem Guder forærede Peleus.
   </notes>
   <source in="bd2" pages="88-108" facsimile-pages="362-382"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -11711,6 +11727,7 @@ Prægtige Vaaben i Mængde, og Rast ei Krigerne undtes.
   <keywords>heksameter</keywords>
   <places>
     <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="dardanelles" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -14485,6 +14502,9 @@ Lad dem da vorde din Hæder for Troer og Troiske Qvinder!
   </notes>
   <source in="bd2" pages="183-207" facsimile-pages="457-481"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -15405,6 +15425,9 @@ Flyede han Kongens Herold Talthybios, hjem den at bære.
   </pictures>
   <source in="bd2" pages="208-229" facsimile-pages="482-503"/>
   <keywords>heksameter</keywords>
+  <places>
+    <place ref="dardanelles" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -12,7 +12,7 @@
   <pictures>
     <picture type="titlepage" src="1878-1879-ude-og-hjemme-p1.jpg" primary="true"><transcription>Ude og Hjemme. / Nordisk illustreret Ugeblad. // Udgivet af / F. Hendriksen. // Anden Aargang. 1878–1879. // Kjøbenhavn. / Hovedkommission: Gyldendalske Boghandels Sortiment (Lehmann &amp; Stage). / Trykt hos J. Jørgensen &amp; Co.</transcription></picture>
   </pictures>
-  <source href="https://archive.org/details/ude-og-hjemme-aarg-2" facsimile="ude-og-hjemme-aarg-2" facsimile-pages-num="547">
+  <source facsimile-by="Niels Jensen" href="https://archive.org/details/ude-og-hjemme-aarg-2" facsimile="ude-og-hjemme-aarg-2" facsimile-pages-num="547">
     <title>Ude og Hjemme. Nordisk illustreret Ugeblad</title>
     <editor type="editor">F. Hendriksen</editor>
     <volume>2. Aargang</volume>
@@ -101,7 +101,7 @@ I gamle Dage var det ikke saa let at bo i Finmarken som nu omstunder. Nu fare Da
 </body>
 </text>
 
-<text id="drachmann2026120472" author="drachmann">
+<text id="drachmann2026120472" author="drachmann" variant="drachmann20261026127">
 <head>
   <title>En Sang til en Søster</title>
   <firstline>Du staar med Ziffre skrevet</firstline>
@@ -3159,7 +3159,7 @@ i Kunstens Bog, mens Tider rinde.
   <dates><published>1879-03-02</published></dates>
 </head>
 <content>
-<text id="boysen2026120508" author="boysen" aliases="anonym1800dk20261204524">
+<text id="boysen2026120508" author="boysen">
 <head>
   <title>Leonora</title>
   <subtitle>Af E. A. Poe. Oversat af A. B.</subtitle>
@@ -3167,7 +3167,7 @@ i Kunstens Bog, mens Tider rinde.
   <dates><published>1879-03-02</published></dates>
   <notes>
     <!-- Trykt oversætterangivelse: Oversat af A. B. -->
-    <note editorial="true" type="translation-source">Oversættelse af Edgar Allan Poe: <xref type="translation" poem="poe2001070301"/>, in: <i>The Raven and Other Poems</i>, 1845.</note>
+    <note editorial="true">Oversættelse af Edgar Allan Poe: <xref type="translation" poem="poe2001070301"/>, in: <i>The Raven and Other Poems</i>, 1845.</note>
   </notes>
   <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Af E. A. Poe. Oversat af A. B. -->
@@ -3683,14 +3683,14 @@ imod Syden de fri Longobarder.
   <dates><published>1879-04-13</published></dates>
 </head>
 <content>
-<text id="boysen2026120506" author="boysen" aliases="anonym1800dk20261204516">
+<text id="boysen2026120506" author="boysen">
 <head>
   <title>Fra min Lænestol</title>
   <firstline>Er jeg en Drot? Har Fødslen banet mig</firstline>
   <dates><published>1879-04-13</published><written>1879-02-27</written></dates>
   <notes>
     <!-- Trykt oversætterangivelse: Oversat af A. B. -->
-    <note editorial="true" type="translation-source">Oversættelse af Henry Wadsworth Longfellow: <xref type="translation" poem="longfellow2026120302"/>, in: <i>Ultima Thule</i>, 1880, s. 17–20 (senere tekstudgave).</note>
+    <note editorial="true">Oversættelse af Henry Wadsworth Longfellow: <xref type="translation" poem="longfellow2026120302"/>, in: <i>Ultima Thule</i>, 1880, s. 17–20 (senere tekstudgave).</note>
   </notes>
   <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Henry W. Longfellow. -->
@@ -4492,7 +4492,7 @@ Det viste sig snart, at Jean-Maries Stilling var bleven betydelig forbedret, og 
   <dates><published>1879-05-18</published></dates>
 </head>
 <content>
-<text id="boysen2026120507" author="boysen" aliases="anonym1800dk20261204521">
+<text id="boysen2026120507" author="boysen">
 <head>
   <title>Forsvaret af Lucknow</title>
   <subtitle>Af Alfred Tennyson. Oversat af A. Boysen.</subtitle>
@@ -4500,7 +4500,7 @@ Det viste sig snart, at Jean-Maries Stilling var bleven betydelig forbedret, og 
   <dates><published>1879-05-18</published></dates>
   <notes>
     <note>Anm. Efter Aprilhæftet af „The Nineteenth Century“, hvor Digtet indledes med et „Dedicatory Poem to the Princess Alice“. — Da i Maj 1857 Opstanden i Indien udbrød, og der viste sig Tegn til Frafald blandt de indfødte Tropper i Lucknow, begyndte Sir Henry Lawrence, som var Øverstbefalende dér, at forberede sig paa at forsvare sin Embedsbolig og de nærmest liggende Bygninger, som han befæstede, saa godt det lod sig gjøre. Den 30. Maj brød Opstanden ud i Lucknow. Oprørerne indesluttede Sir Henry’s i Hast opkastede Forskansninger og begyndte en Belejring, som Besætningen, der bestod af Englændere og af de indfødte Soldater, som vare blevne Englænderne tro, udholdt uden Hjælp til Slutningen af September. Hvad der gjorde Forsvarernes Stilling saa meget desto farligere, var Angribernes store Nærhed og den Omstændighed, at de med stor Fordel kunde benytte den omgivende Bys Bygninger, navnlig de højere, f. Ex. Moskeerne, til at skyde fra. Den 1. Juli faldt en Bombe ned i Sir Henry’s Værelse uden at skade ham; paa sine Venners indstændige Opfordring indvilligede han nu i at flytte til en mindre udsat Del af Bygningen; men inden Flytningen blev iværksat, faldt igjen en Bombe ned i hans Værelse, og dens Sprængning saarede ham dødeligt. Den 4. døde han. At der under Belejringen herskede stor Knaphed i Lucknow, kan sés af efterfølgende Priser. Den 10. Septbr. betaltes en Flaske Kognac med 31 Kroner, den 12. en lille Kylling med 36 Kr., en Flaske Curaçao 29 Kr., 2 Pund Sukker 29 Kr., en ny Flonelskjorte 52 Kr., 5 gamle Flonelskjorter 202 Kr.; den 19. Septbr. betaltes en Flaske Kognac med 36 Kr. Den 25. Septbr. lykkedes det Sir Henry Havelock og Sir James Outram at slaa sig igjennem Belejrerne og undsætte Forsvarerne, som imidlertid først bleve befriede i November af Sir Collin Campbell. — Næsten alle de Træk, Tennyson har benyttet i Digtet, ere historiske; Flaget blev saaledes virkelig gjentagne Gange skudt ned og atter hejst. (Se G. B. Malleson: History of the Indian Mutiny 1857—1858. London 1878.) <right><w>Oversætteren.</w></right></note>
-    <note editorial="true" type="translation-source">Oversættelse af Alfred Lord Tennyson: <xref type="translation" poem="tennyson2026120302"/>, in: <i>The Nineteenth Century</i>, bind 5, nr. 26, 1879, s. 576–582.</note>
+    <note editorial="true">Oversættelse af Alfred Lord Tennyson: <xref type="translation" poem="tennyson2026120302"/>, in: <i>The Nineteenth Century</i>, bind 5, nr. 26, 1879, s. 576–582.</note>
   </notes>
   <!-- Oversætter identificeret som Adolph Boysen (Malthe Adolph Boysen, 1857–1935): https://danskforfatterleksikon.dk/1850/BABoysen.htm og https://danskforfatterleksikon.dk/1850bib/BABoysen.htm . Signaturen i trykket er bevaret. -->
   <!-- Trykt byline: Af Alfred Tennyson. Oversat af A. Boysen. -->

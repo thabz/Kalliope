@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="grosse" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Julius</firstname>
+    <lastname>Grosse</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q88970 -->
+  <period>
+    <born>
+      <date>1828-04-25</date>
+      <place>Erfurt</place>
+    </born>
+    <dead>
+      <date>1902-05-09</date>
+      <place>Torbole</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q88970</wikidata>
+    <wikipedia-en>Julius Grosse</wikipedia-en>
+    <wikipedia-fr>Julius Grosse</wikipedia-fr>
+    <wikipedia-de>Julius Grosse</wikipedia-de>
+    <viaf>45097148</viaf>
+    <gnd>118718983</gnd>
+  </identifiers>
+</person>

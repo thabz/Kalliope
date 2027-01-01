@@ -5,6 +5,11 @@
     <type>settlement</type>
     <!-- Ude og Hjemme, s. 150-155. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="aachen">
+    <name>Aachen</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 71-74. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=85 -->
+  </place>
   <place id="aarberg">
     <name>Aarberg</name>
     <wikidata>Q64113</wikidata>
@@ -42,6 +47,12 @@
     <parent ref="greek-underworld"/>
     <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
+  <place id="acropolis-athens">
+    <name>Akropolis i Athen</name>
+    <type>citadel</type>
+    <parent ref="athens"/>
+    <!-- Nye Digtninger (1868), s. 308-311. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="adriatic-sea">
     <name>Adriaterhavet</name>
     <canonical-name>Adriatic Sea</canonical-name>
@@ -56,6 +67,12 @@
     <type>sea</type>
     <alias>Ægæerhavet</alias>
     <parent ref="mediterranean-sea"/>
+  </place>
+  <place id="aeroe">
+    <name>Ærø</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="africa">
     <name>Afrika</name>
@@ -73,11 +90,30 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="aix-en-provence">
+    <name>Aix-en-Provence</name>
+    <wikidata>Q47465</wikidata>
+    <type>city</type>
+    <alias>Aix</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="alban-hills">
+    <name>Albanerbjergene</name>
+    <type>hill range</type>
+    <parent ref="italy"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Beatrice Cenci (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="albano-laziale">
     <name>Albano Laziale</name>
     <wikidata>Q191115</wikidata>
     <type>town</type>
     <alias>Albano</alias>
+  </place>
+  <place id="alexandria">
+    <name>Alexandria</name>
+    <wikidata>Q87</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="algiers">
     <name>Algier</name>
@@ -100,6 +136,13 @@
     <type>strait</type>
     <parent ref="denmark"/>
   </place>
+  <!-- https://www.alleburgen.de/bd.php?id=17658 -->
+  <place id="altengleichen">
+    <name>Altengleichen</name>
+    <type>castle ruin</type>
+    <alias>Alten-Gleichen</alias>
+    <parent ref="die-gleichen"/>
+  </place>
   <place id="altes-bad-pfaefers">
     <name>Altes Bad Pfäfers</name>
     <type>spa</type>
@@ -107,6 +150,12 @@
     <alias>Bad Pfäfers</alias>
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
+  </place>
+  <place id="altona">
+    <name>Altona</name>
+    <wikidata>Q1630</wikidata>
+    <type>district</type>
+    <parent ref="hamburg"/>
   </place>
   <place id="amager">
     <name>Amager</name>
@@ -157,6 +206,12 @@
     <parent ref="netherlands"/>
     <!-- Ude og Hjemme, s. 333-334. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="anacapri">
+    <name>Anacapri</name>
+    <wikidata>Q71617</wikidata>
+    <type>municipality</type>
+    <parent ref="capri"/>
+  </place>
   <place id="ancient-corinth">
     <name>Det antikke Korinth</name>
     <wikidata>Q1363688</wikidata>
@@ -183,6 +238,11 @@
     <type>city</type>
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 112-116. https://archive.org/details/ude-og-hjemme-aarg-7 -->
+  </place>
+  <place id="ansbach">
+    <name>Ansbach</name>
+    <type>town</type>
+    <parent ref="germany"/>
   </place>
   <place id="antwerp">
     <name>Antwerpen</name>
@@ -299,6 +359,12 @@
     <parent ref="jutland"/>
     <!-- A.C. Meyer: »Viborg« (1906), s. 61-62. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="assisi">
+    <name>Assisi</name>
+    <wikidata>Q20103</wikidata>
+    <type>town/comune</type>
+    <parent ref="italy"/>
+  </place>
   <place id="assistens-cemetery">
     <name>Assistens Kirkegård</name>
     <type>cemetery</type>
@@ -315,6 +381,11 @@
     <name>Atlanterhavet</name>
     <type>ocean</type>
   </place>
+  <place id="augsburg">
+    <name>Augsburg</name>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="augustenborg-palace">
     <name>Augustenborg Slot</name>
     <canonical-name>Augustenborg Palace</canonical-name>
@@ -327,6 +398,13 @@
     <name>Auran</name>
     <type>biblical place</type>
     <!-- Minerva 1789, bind 17, »Paradisets Beskrivelse«, s. 246-250. -->
+  </place>
+  <place id="auray-sainte-anne">
+    <name>Sainte-Anne-d’Auray</name>
+    <wikidata>Q127862</wikidata>
+    <type>commune</type>
+    <alias>Sancta Anna i Auray</alias>
+    <parent ref="france"/>
   </place>
   <place id="austerlitz">
     <name>Austerlitz</name>
@@ -422,6 +500,10 @@
     <type>region</type>
     <parent ref="europe"/>
   </place>
+  <place id="balkans">
+    <name>Balkan</name>
+    <type>region</type>
+  </place>
   <place id="baltic-sea">
     <name>Østersøen</name>
     <canonical-name>Baltic Sea</canonical-name>
@@ -466,6 +548,17 @@
     <name>Belgien</name>
     <wikidata>Q31</wikidata>
     <type>country</type>
+  </place>
+  <place id="belgrade">
+    <name>Belgrad</name>
+    <type>city</type>
+    <parent ref="serbia"/>
+  </place>
+  <place id="bellevue-klampenborg">
+    <name>Bellevue ved Klampenborg</name>
+    <type>locality</type>
+    <alias>Bellevue</alias>
+    <parent ref="klampenborg"/>
   </place>
   <place id="bellevue-schierensee">
     <name>Bellevue ved Schierensee</name>
@@ -515,6 +608,16 @@
     <canonical-name>Bethlehem</canonical-name>
     <wikidata>Q5776</wikidata>
     <type>city</type>
+  </place>
+  <place id="beuron">
+    <name>Beuron</name>
+    <type>village</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 87-94. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=101 -->
+  </place>
+  <place id="beuron-abbey">
+    <name>Abtei St. Martin zu Beuron</name>
+    <type>monastery</type>
+    <parent ref="beuron"/>
   </place>
   <place id="biarritz">
     <name>Biarritz</name>
@@ -583,6 +686,12 @@
     <type>historical-region</type>
     <alias>Bøhmens</alias>
     <!-- Identifikation: https://www.wikidata.org/wiki/Q39193 ; omtalt i Minerva 1790, s. 365 og 367. -->
+  </place>
+  <place id="bois-de-boulogne">
+    <name>Bois de Boulogne</name>
+    <wikidata>Q209626</wikidata>
+    <type>park</type>
+    <parent ref="paris"/>
   </place>
   <place id="bois-de-la-batie">
     <name>Bois de la Bâtie</name>
@@ -662,6 +771,17 @@
     <type>street</type>
     <parent ref="copenhagen"/>
   </place>
+  <place id="bregentved">
+    <name>Bregentved</name>
+    <type>estate</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Bregentved (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="bregenz">
+    <name>Bregenz</name>
+    <type>town</type>
+    <parent ref="austria"/>
+  </place>
   <place id="brenner-pass">
     <name>Brennerpasset</name>
     <canonical-name>Brenner Pass</canonical-name>
@@ -697,6 +817,11 @@
     <parent ref="france"/>
     <!-- Ude og Hjemme, s. 278-282. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="brixen">
+    <name>Brixen</name>
+    <type>town</type>
+    <parent ref="italy"/>
+  </place>
   <place id="broager">
     <name>Broager</name>
     <type>town</type>
@@ -715,6 +840,12 @@
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12994 -->
+  <place id="brooklyn">
+    <name>Brooklyn</name>
+    <wikidata>Q18419</wikidata>
+    <type>borough</type>
+    <parent ref="new-york-city"/>
+  </place>
   <place id="bruges">
     <name>Brugge</name>
     <canonical-name>Bruges</canonical-name>
@@ -769,6 +900,12 @@
     <alias>Cadiz</alias>
     <parent ref="spain"/>
   </place>
+  <place id="calais">
+    <name>Calais</name>
+    <wikidata>Q6454</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="california">
     <name>Californien</name>
     <type>state</type>
@@ -793,6 +930,12 @@
     <wikidata>Q163329</wikidata>
     <type>historical region</type>
   </place>
+  <place id="cannes">
+    <name>Cannes</name>
+    <wikidata>Q39984</wikidata>
+    <type>city</type>
+    <parent ref="france"/>
+  </place>
   <place id="canton-neuchatel">
     <name>Neuchâtel</name>
     <wikidata>Q12738</wikidata>
@@ -800,10 +943,23 @@
     <alias>Kanton Neuchâtel</alias>
     <parent ref="switzerland"/>
   </place>
+  <place id="cap-esterel">
+    <name>Kap Esterel</name>
+    <type>headland</type>
+    <parent ref="france"/>
+  </place>
   <place id="cap-frehel">
     <name>Cap Fréhel</name>
     <type>cape</type>
     <!-- Ude og Hjemme, s. 278-282. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="cape-arkona">
+    <name>Kap Arkona</name>
+    <type>cape</type>
+    <alias>Arcone</alias>
+    <alias>Arcona</alias>
+    <parent ref="rugen"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 43–48 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="cape-colony">
     <name>Kaplandet</name>
@@ -857,12 +1013,24 @@
     <alias>Karthago</alias>
     <alias>Carthago</alias>
   </place>
+  <place id="casino-copenhagen">
+    <name>Casino i København</name>
+    <wikidata>Q3481351</wikidata>
+    <type>theatre</type>
+    <alias>Casino</alias>
+    <parent ref="copenhagen"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 63–65 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- https://lex.dk/Casino -->
+  </place>
   <place id="castalian-spring">
     <name>Kastaliakilden</name>
     <canonical-name>Castalian Spring</canonical-name>
+    <wikidata>Q152348</wikidata>
     <type>spring</type>
+    <alias>Kastalias kilde</alias>
+    <alias>Kastales Kilde</alias>
     <alias>Castales Væld</alias>
-    <parent ref="greece"/>
+    <parent ref="delphi"/>
   </place>
   <place id="castel-gandolfo">
     <name>Castel Gandolfo</name>
@@ -902,6 +1070,14 @@
     <wikidata>Q3933</wikidata>
     <type>city</type>
   </place>
+  <place id="cenci-castle">
+    <name>Cencis Borg</name>
+    <type>castle</type>
+    <alias>Borgen Cenci</alias>
+    <parent ref="alban-hills"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 22–24 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- Andersen omtaler borgen ved Frascati i Mit Livs Eventyr, kap. 6. https://tekstnet.dk/books/andersen-hc_mit-livs-eventyr-inklusive-fortsaettelse-og-tillaeg-1855-1877/007/ -->
+  </place>
   <place id="central-jutland">
     <name>Midtjylland</name>
     <type>region</type>
@@ -911,6 +1087,13 @@
   <place id="cevennes">
     <name>Cevennerne</name>
     <type>mountain range</type>
+    <parent ref="france"/>
+  </place>
+  <place id="chalons-en-champagne">
+    <name>Châlons-en-Champagne</name>
+    <wikidata>Q47135</wikidata>
+    <type>city</type>
+    <alias>Châlons</alias>
     <parent ref="france"/>
   </place>
   <place id="chambord">
@@ -934,6 +1117,13 @@
     <type>building</type>
     <alias>Kunsthal Charlottenborg</alias>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="charlottenborg-palace">
+    <name>Charlottenborg Slot</name>
+    <wikidata>Q1280223</wikidata>
+    <type>palace</type>
+    <parent ref="copenhagen"/>
+    <!-- Kunstakademiet på Charlottenborg. https://lex.dk/Charlottenborg -->
   </place>
   <place id="charlottenburg">
     <name>Charlottenburg</name>
@@ -970,6 +1160,11 @@
     <name>Château de Chenonceau</name>
     <type>castle</type>
     <parent ref="france"/>
+  </place>
+  <place id="chianti">
+    <name>Chianti</name>
+    <type>region</type>
+    <parent ref="italy"/>
   </place>
   <place id="chiese">
     <name>Chiese</name>
@@ -1063,6 +1258,12 @@
     <parent ref="greek-underworld"/>
     <!-- Homer, Odysseen 10, vers 513–515. -->
   </place>
+  <place id="colchis">
+    <name>Kolchis</name>
+    <type>historical region</type>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 128–132 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- https://lex.dk/Kolchis -->
+  </place>
   <place id="collinske-gaard">
     <name>Den Collinske Gård</name>
     <canonical-name>Collin House</canonical-name>
@@ -1087,6 +1288,12 @@
     <alias>Collossæum</alias>
     <alias>Colosseo</alias>
     <parent ref="rome"/>
+  </place>
+  <place id="como">
+    <name>Como</name>
+    <wikidata>Q1308</wikidata>
+    <type>city</type>
+    <parent ref="italy"/>
   </place>
   <place id="conciergerie">
     <name>Conciergerie</name>
@@ -1193,6 +1400,13 @@
     <wikidata>Q1653</wikidata>
     <type>river</type>
   </place>
+  <place id="dardanelles">
+    <name>Dardanellerne</name>
+    <wikidata>Q6514</wikidata>
+    <type>strait</type>
+    <alias>Hellespont</alias>
+    <parent ref="turkey"/>
+  </place>
   <place id="darmstadt">
     <name>Darmstadt</name>
     <wikidata>Q2973</wikidata>
@@ -1222,6 +1436,18 @@
     <alias>Danriget</alias>
     <alias>Danevang</alias>
     <alias>Danevangen</alias>
+  </place>
+  <place id="detwang">
+    <name>Detwang</name>
+    <type>village</type>
+    <parent ref="rothenburg-ob-der-tauber"/>
+  </place>
+  <place id="die-gleichen">
+    <name>Die Gleichen</name>
+    <wikidata>Q666153</wikidata>
+    <type>hill</type>
+    <alias>Gleichen</alias>
+    <parent ref="germany"/>
   </place>
   <place id="djurgarden">
     <name>Djurgården</name>
@@ -1276,6 +1502,15 @@
     <type>town</type>
     <parent ref="france"/>
   </place>
+  <place id="dronningestolen">
+    <name>Dronningestolen</name>
+    <wikidata>Q23748893</wikidata>
+    <type>cliff</type>
+    <alias>Dronningstolen</alias>
+    <parent ref="mons-klint"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 43–48 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- https://lex.dk/Dronningestolen -->
+  </place>
   <place id="dronninggaard">
     <name>Dronninggård</name>
     <type>estate</type>
@@ -1292,6 +1527,16 @@
     <type>historical region</type>
     <alias>Schleswig</alias>
     <note>Historisk sted-entitet passende til Oehlenschlägers »I Slesvig«.</note>
+  </place>
+  <place id="duelmen">
+    <name>Dülmen</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 27-52. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=41 -->
+  </place>
+  <place id="duesseldorf">
+    <name>Düsseldorf</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 55-59. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=69 -->
   </place>
   <place id="dybbol">
     <name>Dybbøl</name>
@@ -1321,6 +1566,12 @@
     <name>Ebro</name>
     <type>river</type>
   </place>
+  <place id="ebro-valley">
+    <name>Ebrodalen</name>
+    <type>valley</type>
+    <parent ref="spain"/>
+    <!-- Nye Digtninger (1868), s. 16-34. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="eckernfoerde-bay">
     <name>Eckernförde Fjord</name>
     <wikidata>Q524958</wikidata>
@@ -1336,10 +1587,21 @@
     <alias>Edens Have</alias>
     <note>Det bibelske paradis; ingen moderne geografisk stedfæstelse.</note>
   </place>
+  <place id="edinburgh">
+    <name>Edinburgh</name>
+    <type>city</type>
+    <parent ref="scotland"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 77 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="egeloekke">
     <name>Egeløkke</name>
     <type>estate</type>
     <!-- Ude og Hjemme, s. 403-404. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="egoe">
+    <name>Egø</name>
+    <type>locality</type>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="egypt">
     <name>Egypten</name>
@@ -1356,6 +1618,12 @@
     <alias>Ejd'ren</alias>
     <parent ref="germany"/>
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
+  </place>
+  <place id="eidsvoll">
+    <name>Eidsvoll</name>
+    <type>town</type>
+    <alias>Eidsvold</alias>
+    <parent ref="norway"/>
   </place>
   <place id="eiger">
     <name>Eiger</name>
@@ -1385,6 +1653,12 @@
     <alias>Puerto de Santa Maria</alias>
     <parent ref="andalusia"/>
   </place>
+  <place id="elba">
+    <name>Elba</name>
+    <type>island</type>
+    <parent ref="italy"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 119–122 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="elbe">
     <name>Elben</name>
     <type>river</type>
@@ -1403,6 +1677,24 @@
     <parent ref="greek-underworld"/>
     <!-- Vergil, Æneiden 6, vers 637–641. -->
   </place>
+  <place id="ema">
+    <name>Ema</name>
+    <type>stream</type>
+    <parent ref="tuscany"/>
+  </place>
+  <place id="emiliekilde">
+    <name>Emiliekilde</name>
+    <type>monument</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 200, Emilies Kilde (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="engadin">
+    <name>Engadin</name>
+    <wikidata>Q22883</wikidata>
+    <type>valley</type>
+    <alias>Engadina</alias>
+    <parent ref="switzerland"/>
+  </place>
   <place id="england">
     <name>England</name>
     <wikidata>Q21</wikidata>
@@ -1413,7 +1705,9 @@
   </place>
   <place id="ephesus">
     <name>Efesos</name>
+    <wikidata>Q47611</wikidata>
     <type>ancient city</type>
+    <alias>Ephesus</alias>
     <alias>Ephesos</alias>
     <!-- Ude og Hjemme, s. 336-337. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
@@ -1477,11 +1771,22 @@
     <parent ref="langeland"/>
     <note>Fårevejle på Langeland.</note>
   </place>
+  <place id="faenza">
+    <name>Faenza</name>
+    <type>city</type>
+    <parent ref="italy"/>
+  </place>
   <place id="fakkegrav">
     <name>Fakkegrav</name>
     <type>locality</type>
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 28. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="falster">
+    <name>Falster</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="fano">
     <name>Fanø</name>
@@ -1519,8 +1824,8 @@
   <place id="fiesole">
     <name>Fiesole</name>
     <wikidata>Q82670</wikidata>
-    <type>city</type>
-    <parent ref="italy"/>
+    <type>town/comune</type>
+    <parent ref="tuscany"/>
   </place>
   <place id="finderup-lade">
     <name>Finderup Lade</name>
@@ -1551,6 +1856,18 @@
     <wikidata>Q234</wikidata>
     <type>region</type>
   </place>
+  <place id="flensburg">
+    <name>Flensborg</name>
+    <canonical-name>Flensburg</canonical-name>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="flensburg-fjord">
+    <name>Flensborg Fjord</name>
+    <canonical-name>Flensburg Fjord</canonical-name>
+    <type>fjord</type>
+    <parent ref="baltic-sea"/>
+  </place>
   <place id="florence">
     <name>Firenze</name>
     <canonical-name>Florence</canonical-name>
@@ -1578,6 +1895,24 @@
     <alias>Santa Maria del Fiore</alias>
     <alias>Duomo di Firenze</alias>
     <parent ref="florence"/>
+  </place>
+  <place id="florence-san-tommaso">
+    <name>San Tommaso i Firenze</name>
+    <wikidata>Q3672120</wikidata>
+    <type>former church</type>
+    <alias>San Tommasos Port</alias>
+    <parent ref="florence"/>
+  </place>
+  <place id="florida">
+    <name>Florida</name>
+    <wikidata>Q812</wikidata>
+    <type>region</type>
+  </place>
+  <place id="foehr">
+    <name>Föhr</name>
+    <type>island</type>
+    <parent ref="germany"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 75 og 120 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="folketeatret">
     <name>Folketeatret</name>
@@ -1641,6 +1976,11 @@
     <type>town/comune</type>
     <parent ref="italy"/>
   </place>
+  <place id="frauenkirche-nuremberg">
+    <name>Frauenkirche</name>
+    <type>church</type>
+    <parent ref="nuremberg"/>
+  </place>
   <place id="fraugde-church">
     <name>Fraugde Kirke</name>
     <canonical-name>Fraugde Church</canonical-name>
@@ -1697,6 +2037,12 @@
     <parent ref="zealand"/>
     <note>Lokaliteten ved Furesøen nordvest for København.</note>
   </place>
+  <place id="frederikshavn">
+    <name>Frederikshavn</name>
+    <type>town</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 215-216. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="frederikssund">
     <name>Frederikssund</name>
     <type>town</type>
@@ -1708,6 +2054,13 @@
     <type>town</type>
     <!-- Ude og Hjemme, s. 45-49. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="freiburg-im-breisgau">
+    <name>Freiburg im Breisgau</name>
+    <wikidata>Q2833</wikidata>
+    <type>city</type>
+    <alias>Freiburg</alias>
+    <parent ref="germany"/>
+  </place>
   <place id="frejus-rail-tunnel">
     <name>Mont-Cenis-tunnelen</name>
     <wikidata>Q537800</wikidata>
@@ -1715,6 +2068,11 @@
     <alias>Fréjus-tunnelen</alias>
     <alias>Mont-Cenis</alias>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="fribourg">
+    <name>Fribourg</name>
+    <type>city</type>
+    <parent ref="switzerland"/>
   </place>
   <place id="fribourg-prealps">
     <name>Freiburgeralperne</name>
@@ -1730,6 +2088,12 @@
     <type>district</type>
     <parent ref="berlin"/>
     <!-- Ude og Hjemme, s. 53-58. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="friedrichstadt">
+    <name>Friedrichstadt</name>
+    <type>town</type>
+    <parent ref="germany"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 174, Frederiksstad (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="funen">
     <name>Fyn</name>
@@ -1761,6 +2125,12 @@
     <alias>Fyrisaaen</alias>
     <parent ref="uppsala"/>
   </place>
+  <place id="gaeta">
+    <name>Gaeta</name>
+    <wikidata>Q128089</wikidata>
+    <type>city</type>
+    <parent ref="italy"/>
+  </place>
   <place id="galdhopiggen">
     <name>Galdhøpiggen</name>
     <wikidata>Q203942</wikidata>
@@ -1776,7 +2146,15 @@
   <place id="galilee">
     <name>Galilæa</name>
     <canonical-name>Galilee</canonical-name>
+    <wikidata>Q83241</wikidata>
     <type>historical region</type>
+    <alias>Galilaea</alias>
+  </place>
+  <place id="galluzzo">
+    <name>Galluzzo</name>
+    <wikidata>Q1062876</wikidata>
+    <type>locality</type>
+    <parent ref="florence"/>
   </place>
   <place id="gammel-dok">
     <name>Gammel Dok</name>
@@ -1818,6 +2196,13 @@
     <parent ref="paris"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
+  <place id="gare-saint-lazare">
+    <name>Gare Saint-Lazare</name>
+    <wikidata>Q747506</wikidata>
+    <type>railway station</type>
+    <alias>Vestbanegaarden</alias>
+    <parent ref="paris"/>
+  </place>
   <place id="garigliano-river">
     <name>Garigliano</name>
     <wikidata>Q287568</wikidata>
@@ -1847,6 +2232,11 @@
     <alias>Gaverslund Kirkegaard</alias>
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 63. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="gedser">
+    <name>Gedser</name>
+    <type>town</type>
+    <parent ref="denmark"/>
   </place>
   <place id="geel">
     <name>Geel</name>
@@ -1879,6 +2269,12 @@
     <alias>Gensano</alias>
     <parent ref="italy"/>
   </place>
+  <place id="georgsfortet">
+    <name>Georgsfortet</name>
+    <type>fort</type>
+    <parent ref="india"/>
+    <!-- Nye Digtninger (1868), s. 324-334. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="germany">
     <name>Tyskland</name>
     <canonical-name>Germany</canonical-name>
@@ -1909,6 +2305,7 @@
   </place>
   <place id="gibraltar">
     <name>Gibraltar</name>
+    <wikidata>Q1410</wikidata>
     <type>territory</type>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
@@ -1923,6 +2320,8 @@
     <canonical-name>Giotto's Campanile</canonical-name>
     <wikidata>Q1140023</wikidata>
     <type>bell tower</type>
+    <alias>Giottos klokketårn</alias>
+    <alias>Giottos Taarn</alias>
     <alias>Campanile di Giotto</alias>
     <parent ref="florence"/>
   </place>
@@ -1945,10 +2344,21 @@
     <wikidata>Q11922</wikidata>
     <type>canton</type>
   </place>
+  <place id="glorup">
+    <name>Glorup</name>
+    <type>manor</type>
+    <parent ref="funen"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 177 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="glucksburg-castle">
     <name>Lyksborg Slot</name>
     <type>castle</type>
     <parent ref="germany"/>
+  </place>
+  <place id="goeschenen">
+    <name>Göschenen</name>
+    <type>village</type>
+    <parent ref="switzerland"/>
   </place>
   <place id="goettingen">
     <name>Göttingen</name>
@@ -1973,6 +2383,11 @@
     <type>historical site</type>
     <alias>Golgatha</alias>
     <parent ref="jerusalem"/>
+  </place>
+  <place id="gomorrah">
+    <name>Gomorra</name>
+    <type>biblical settlement</type>
+    <alias>Gomorrha</alias>
   </place>
   <place id="goose-tower">
     <name>Gåsetårnet</name>
@@ -2069,6 +2484,20 @@
     <alias>Bretland</alias>
     <parent ref="europe"/>
   </place>
+  <place id="great-wall-of-china">
+    <name>Den Kinesiske Mur</name>
+    <wikidata>Q12501</wikidata>
+    <type>fortification</type>
+    <alias>den chinesiske Muur</alias>
+    <parent ref="china"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 100–104 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="greccio">
+    <name>Greccio</name>
+    <wikidata>Q224144</wikidata>
+    <type>town</type>
+    <parent ref="italy"/>
+  </place>
   <place id="greece">
     <name>Grækenland</name>
     <canonical-name>Greece</canonical-name>
@@ -2141,11 +2570,22 @@
     <alias>Grünau</alias>
     <note>Handlingsstedet i Voß’ Luise og Ribers danske Lovise; ikke identificeret med en virkelig landsby. Den danske navneform fremgår af Nytaarsgave for Damer 1795, s. 99-152; Grünau står i originalen i Der Teutsche Merkur, 1784, s. 97-136.</note>
   </place>
+  <place id="groix">
+    <name>Groix</name>
+    <wikidata>Q70086</wikidata>
+    <type>island</type>
+    <parent ref="france"/>
+  </place>
   <place id="guadalquivir">
     <name>Guadalquivir</name>
     <wikidata>Q14309</wikidata>
     <type>river</type>
     <parent ref="spain"/>
+  </place>
+  <place id="gubbio">
+    <name>Gubbio</name>
+    <type>town</type>
+    <parent ref="umbria"/>
   </place>
   <place id="gudbrandsdalen">
     <name>Gudbrandsdalen</name>
@@ -2162,6 +2602,12 @@
     <alias>Gudenaae</alias>
     <alias>Gudenåen</alias>
     <parent ref="jutland"/>
+  </place>
+  <place id="gulf-of-guinea">
+    <name>Guineabugten</name>
+    <type>bay</type>
+    <parent ref="africa"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 149 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="gulf-of-naples">
     <name>Napolibugten</name>
@@ -2333,6 +2779,11 @@
     <parent ref="heidelberg"/>
   </place>
   <!-- Kilde: https://trap.lex.dk/Sankt_Helene_Kilde -->
+  <place id="heilsbronn">
+    <name>Heilsbronn</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
   <place id="hekla">
     <name>Hekla</name>
     <type>volcano</type>
@@ -2449,6 +2900,12 @@
     <type>palace</type>
     <alias>Hirschholm</alias>
   </place>
+  <place id="hjortholm-furesoe">
+    <name>Hjortholm</name>
+    <type>castle ruin</type>
+    <parent ref="zealand"/>
+    <!-- Nye Digtninger (1868), s. 42-45. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="hjorungavag">
     <name>Hjørungavåg</name>
     <type>bay</type>
@@ -2458,6 +2915,11 @@
     <!-- Sagafortællingens Hjorungevaag, ikke en sikker bestemmelse af den omstridte slagplads. Kilder: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=122 og https://lex.dk/Hj%C3%B8rungav%C3%A5g -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q12317772 -->
+  <place id="hoch-eppan">
+    <name>Hoch-Eppan</name>
+    <type>castle</type>
+    <parent ref="italy"/>
+  </place>
   <place id="hojbro">
     <name>Højbro</name>
     <type>bridge</type>
@@ -2540,6 +3002,10 @@
     <parent ref="moen"/>
     <!-- A.C. Meyer: »Møen« (1906), s. 59. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="hvidbjerg-vejle">
+    <name>Hvidbjerg ved Vejle Fjord</name>
+    <type>hill</type>
+  </place>
   <place id="iceland">
     <name>Island</name>
     <canonical-name>Iceland</canonical-name>
@@ -2555,6 +3021,14 @@
     <parent ref="italy"/>
     <!-- Ude og Hjemme, s. 553-560. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="ile-saint-honorat">
+    <name>Île Saint-Honorat</name>
+    <wikidata>Q292148</wikidata>
+    <type>island</type>
+    <alias>Ile Saint-Honorat</alias>
+    <alias>Ile Saint-Honorat ved Cannes</alias>
+    <parent ref="cannes"/>
+  </place>
   <place id="ile-saint-louis">
     <name>Île Saint-Louis</name>
     <type>island</type>
@@ -2568,6 +3042,11 @@
     <type>country</type>
     <alias>Indieland</alias>
     <parent ref="asia"/>
+  </place>
+  <place id="indian-ocean">
+    <name>Det Indiske Ocean</name>
+    <wikidata>Q1239</wikidata>
+    <type>ocean</type>
   </place>
   <place id="ingelheim-am-rhein">
     <name>Ingelheim am Rhein</name>
@@ -2612,6 +3091,11 @@
     <alias>Issefiorden</alias>
     <alias>Isefiorden</alias>
     <alias>Isefiord</alias>
+  </place>
+  <place id="isola-del-cantone">
+    <name>Isola del Cantone</name>
+    <type>station</type>
+    <!-- Stationsnavn i Rejsebogen, s. 79. Den geografiske identifikation er usikker. -->
   </place>
   <place id="isted">
     <name>Isted</name>
@@ -2749,6 +3233,11 @@
     <!-- Kilde: https://kaerehave-skov.dk/ -->
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q26345 -->
+  <place id="kalemegdan">
+    <name>Kalemegdan</name>
+    <type>park</type>
+    <parent ref="belgrade"/>
+  </place>
   <place id="kalmar">
     <name>Kalmar</name>
     <wikidata>Q26345</wikidata>
@@ -2865,6 +3354,13 @@
     <type>mountain / locality</type>
     <alias>Knibis</alias>
   </place>
+  <place id="knippelsbro">
+    <name>Knippelsbro</name>
+    <wikidata>Q491808</wikidata>
+    <type>bridge</type>
+    <parent ref="copenhagen"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 69–71 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="koblenz">
     <name>Koblenz</name>
     <wikidata>Q3104</wikidata>
@@ -2885,6 +3381,11 @@
     <type>bay</type>
     <alias>Kjøgebugt</alias>
     <parent ref="zealand"/>
+  </place>
+  <place id="kolding">
+    <name>Kolding</name>
+    <type>town</type>
+    <parent ref="jutland"/>
   </place>
   <place id="koldinghus">
     <name>Koldinghus</name>
@@ -2980,6 +3481,13 @@
     <name>Kværkeby</name>
     <type>village</type>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="l-estaque">
+    <name>L’Estaque</name>
+    <wikidata>Q1229951</wikidata>
+    <type>district</type>
+    <alias>Estaque</alias>
+    <parent ref="marseille"/>
   </place>
   <place id="la-scala">
     <name>Teatro alla Scala</name>
@@ -3119,6 +3627,13 @@
     <parent ref="copenhagen"/>
     <!-- Ude og Hjemme, s. 388-392. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <!-- https://en.wikipedia.org/wiki/Lake_Ram -->
+  <place id="lake-ram">
+    <name>Ramsøen</name>
+    <wikidata>Q26835</wikidata>
+    <type>lake</type>
+    <alias>Phiala</alias>
+  </place>
   <place id="lake-siljan">
     <name>Siljan</name>
     <type>lake</type>
@@ -3205,6 +3720,12 @@
     <alias>Locle</alias>
     <parent ref="canton-neuchatel"/>
   </place>
+  <place id="legnano">
+    <name>Legnano</name>
+    <wikidata>Q42782</wikidata>
+    <type>town/comune</type>
+    <parent ref="italy"/>
+  </place>
   <place id="leipzig">
     <name>Leipzig</name>
     <type>city</type>
@@ -3225,6 +3746,12 @@
     <name>Lethe</name>
     <type>mythical river</type>
     <parent ref="greek-underworld"/>
+  </place>
+  <place id="leuven">
+    <name>Leuven</name>
+    <wikidata>Q118958</wikidata>
+    <type>city</type>
+    <alias>Louvain</alias>
   </place>
   <place id="lier-belgium">
     <name>Lier</name>
@@ -3271,10 +3798,22 @@
     <type>strait</type>
     <alias>det lille Bælt</alias>
   </place>
+  <place id="liverpool">
+    <name>Liverpool</name>
+    <wikidata>Q24826</wikidata>
+    <type>city</type>
+    <parent ref="england"/>
+  </place>
   <place id="livorno">
     <name>Livorno</name>
     <wikidata>Q6761</wikidata>
     <type>city</type>
+  </place>
+  <place id="lodi-lombardy">
+    <name>Lodi</name>
+    <wikidata>Q6244</wikidata>
+    <type>town/comune</type>
+    <parent ref="italy"/>
   </place>
   <place id="loeberoed-castle">
     <name>Löberöds slott</name>
@@ -3325,6 +3864,19 @@
     <type>town</type>
     <alias>Loretto</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="lorraine">
+    <name>Lothringen</name>
+    <wikidata>Q1137</wikidata>
+    <type>region</type>
+    <alias>Lorraine</alias>
+    <parent ref="france"/>
+  </place>
+  <place id="louvre">
+    <name>Louvre</name>
+    <wikidata>Q19675</wikidata>
+    <type>museum</type>
+    <parent ref="paris"/>
   </place>
   <place id="lovstakken">
     <name>Løvstakken</name>
@@ -3388,6 +3940,12 @@
     <alias>Mæonien</alias>
     <parent ref="turkey"/>
   </place>
+  <place id="lyngby">
+    <name>Kongens Lyngby</name>
+    <type>town</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 176 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="lyon">
     <name>Lyon</name>
     <type>city</type>
@@ -3421,6 +3979,11 @@
     <name>Main</name>
     <wikidata>Q1670</wikidata>
     <type>river</type>
+  </place>
+  <place id="mainau">
+    <name>Mainau</name>
+    <type>island</type>
+    <parent ref="lake-constance"/>
   </place>
   <place id="mainz">
     <name>Mainz</name>
@@ -3458,6 +4021,18 @@
     <type>town</type>
     <parent ref="greece"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="mariager">
+    <name>Mariager</name>
+    <type>city</type>
+    <parent ref="denmark"/>
+  </place>
+  <place id="maribo">
+    <name>Maribo</name>
+    <wikidata>Q386402</wikidata>
+    <type>town</type>
+    <parent ref="lolland"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 100–104 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="marienlyst-helsingor">
     <name>Marienlyst</name>
@@ -3548,6 +4123,19 @@
     <alias>Maasfloden</alias>
     <!-- Ude og Hjemme, s. 513-515. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="mexico">
+    <name>Mexico</name>
+    <wikidata>Q96</wikidata>
+    <type>country</type>
+    <parent ref="north-america"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 65–66 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="mikkel-bryggers-gade">
+    <name>Mikkel Bryggers Gade</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 4-6. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="milan">
     <name>Milano</name>
     <canonical-name>Milan</canonical-name>
@@ -3563,6 +4151,21 @@
     <alias>Duomo di Milano</alias>
     <parent ref="milan"/>
   </place>
+  <place id="milan-porta-nuova-gate">
+    <name>Porta Nuova i Milano</name>
+    <wikidata>Q3398707</wikidata>
+    <type>city gate</type>
+    <alias>Porta Nova</alias>
+    <alias>Archi di Porta Nuova</alias>
+    <parent ref="milan"/>
+  </place>
+  <place id="milan-sant-ambrogio">
+    <name>Sant’Ambrogio i Milano</name>
+    <wikidata>Q1071570</wikidata>
+    <type>basilica</type>
+    <alias>Sant’Ambrogio</alias>
+    <parent ref="milan"/>
+  </place>
   <place id="minnewater">
     <name>Minnewater</name>
     <type>lake</type>
@@ -3574,6 +4177,20 @@
     <wikidata>Q18170298</wikidata>
     <type>ancient city/archaeological site</type>
     <parent ref="italy"/>
+  </place>
+  <place id="mississippi-river">
+    <name>Mississippifloden</name>
+    <wikidata>Q1497</wikidata>
+    <type>river</type>
+    <alias>Mississippi River</alias>
+    <alias>Mississippi</alias>
+    <alias>Meschacebé</alias>
+  </place>
+  <place id="missunde">
+    <name>Missunde</name>
+    <type>village</type>
+    <parent ref="germany"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 174, Midsunde (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="mjosa">
     <name>Mjøsa</name>
@@ -3616,6 +4233,13 @@
     <alias>Molsland</alias>
     <parent ref="djursland"/>
   </place>
+  <place id="monferrato">
+    <name>Monferrato</name>
+    <wikidata>Q19868</wikidata>
+    <type>historical region</type>
+    <alias>Montferrat</alias>
+    <parent ref="italy"/>
+  </place>
   <place id="mons-klint">
     <name>Møns Klint</name>
     <wikidata>Q1517331</wikidata>
@@ -3623,17 +4247,38 @@
     <alias>Möens Klint</alias>
     <parent ref="denmark"/>
   </place>
+  <place id="monte-amiata">
+    <name>Monte Amiata</name>
+    <type>mountain</type>
+    <parent ref="italy"/>
+  </place>
   <place id="monte-cavo">
     <name>Monte Cavo</name>
     <wikidata>Q1729630</wikidata>
     <type>mountain</type>
     <alias>Albanerbjerg</alias>
   </place>
+  <place id="monte-nicola">
+    <name>Monte Nicola</name>
+    <type>mountain</type>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
+  <place id="monte-solaro">
+    <name>Monte Solaro</name>
+    <wikidata>Q3322117</wikidata>
+    <type>mountain</type>
+    <parent ref="capri"/>
+  </place>
   <place id="monte-somma">
     <name>Monte Somma</name>
     <type>mountain</type>
     <alias>Somma</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="montefalco">
+    <name>Montefalco</name>
+    <type>town</type>
+    <parent ref="umbria"/>
   </place>
   <place id="montefiascone">
     <name>Montefiascone</name>
@@ -3788,6 +4433,22 @@
     <alias>Timolos</alias>
     <parent ref="lydia"/>
   </place>
+  <place id="muehlberg-sigmaringen">
+    <name>Mühlberg</name>
+    <type>mountain</type>
+    <parent ref="sigmaringen"/>
+  </place>
+  <place id="muenster">
+    <name>Münster</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 13-26. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=27 -->
+  </place>
+  <place id="mugnone">
+    <name>Mugnone</name>
+    <wikidata>Q913286</wikidata>
+    <type>stream</type>
+    <parent ref="tuscany"/>
+  </place>
   <place id="munich">
     <name>München</name>
     <type>city</type>
@@ -3817,6 +4478,11 @@
     <type>town</type>
     <alias>Morat</alias>
     <parent ref="switzerland"/>
+  </place>
+  <place id="naaege">
+    <name>Naaege</name>
+    <type>locality</type>
+    <parent ref="jutland"/>
   </place>
   <place id="nabolos">
     <name>Naboløs</name>
@@ -3849,6 +4515,11 @@
     <parent ref="japan"/>
     <!-- Ude og Hjemme, s. 136-140. https://archive.org/details/ude-og-hjemme-aarg-5 -->
   </place>
+  <place id="nakskov">
+    <name>Nakskov</name>
+    <type>town</type>
+    <parent ref="lolland"/>
+  </place>
   <place id="naples">
     <name>Neapel</name>
     <canonical-name>Naples</canonical-name>
@@ -3864,8 +4535,10 @@
     <alias>Nastrond</alias>
   </place>
   <place id="nazareth">
-    <name>Nazareth</name>
+    <name>Nazaret</name>
+    <wikidata>Q430776</wikidata>
     <type>city</type>
+    <alias>Nazareth</alias>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
   </place>
   <place id="nete">
@@ -3881,6 +4554,18 @@
     <type>country</type>
     <alias>Holland</alias>
     <parent ref="europe"/>
+  </place>
+  <place id="nettuno">
+    <name>Nettuno</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 137-142. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=151 -->
+  </place>
+  <!-- https://www.alleburgen.de/bd.php?id=17687 -->
+  <place id="neuengleichen">
+    <name>Neuengleichen</name>
+    <type>castle ruin</type>
+    <alias>Neuen-Gleichen</alias>
+    <parent ref="die-gleichen"/>
   </place>
   <place id="neumuenster">
     <name>Neumünster</name>
@@ -3904,6 +4589,12 @@
     <type>state</type>
     <!-- Ude og Hjemme, s. 270-271. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="new-york-city">
+    <name>New York</name>
+    <wikidata>Q60</wikidata>
+    <type>city</type>
+    <alias>New-York</alias>
+  </place>
   <place id="newport-isle-of-wight">
     <name>Newport (Isle of Wight)</name>
     <type>town</type>
@@ -3917,6 +4608,13 @@
     <alias>Niagaravandfaldene</alias>
     <alias>Niagara Falls</alias>
     <parent ref="america"/>
+  </place>
+  <place id="nidaros-cathedral">
+    <name>Nidarosdomen</name>
+    <type>cathedral</type>
+    <alias>Trondhjems Kirke</alias>
+    <parent ref="trondheim"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 208 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="nidau">
     <name>Nidau</name>
@@ -3988,6 +4686,12 @@
     <wikidata>Q52062</wikidata>
     <type>region</type>
   </place>
+  <place id="nordmandsdalen">
+    <name>Nordmandsdalen</name>
+    <type>garden</type>
+    <alias>Normandsdal</alias>
+    <parent ref="fredensborg-palace-gardens"/>
+  </place>
   <place id="normandy">
     <name>Normandiet</name>
     <type>region</type>
@@ -4020,6 +4724,12 @@
     <parent ref="copenhagen"/>
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="norregade-copenhagen">
+    <name>Nørregade i København</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="norreport-copenhagen">
     <name>Nørreport</name>
     <type>historical site</type>
@@ -4033,10 +4743,22 @@
     <parent ref="vejle"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 28, 67, 101. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="norrevold-copenhagen">
+    <name>Nørrevold</name>
+    <type>fortification</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="north-america">
     <name>Nordamerika</name>
     <type>continent</type>
     <!-- Ude og Hjemme, s. 258-260. https://archive.org/details/ude-og-hjemme-aarg-2 -->
+  </place>
+  <place id="north-cape">
+    <name>Nordkap</name>
+    <type>cape</type>
+    <alias>Nordcap</alias>
+    <parent ref="norway"/>
   </place>
   <place id="north-pole">
     <name>Nordpolen</name>
@@ -4091,6 +4813,13 @@
     <alias>Holmgård</alias>
     <parent ref="russia"/>
   </place>
+  <place id="nuremberg">
+    <name>Nürnberg</name>
+    <canonical-name>Nuremberg</canonical-name>
+    <wikidata>Q2090</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="ny-carlsberg-glyptotek">
     <name>Ny Carlsberg Glyptotek</name>
     <type>museum</type>
@@ -4112,6 +4841,12 @@
     <type>street</type>
     <parent ref="copenhagen"/>
     <!-- Ude og Hjemme, s. 340-343. https://archive.org/details/ude-og-hjemme-aarg-7 -->
+  </place>
+  <place id="nysoe">
+    <name>Nysø</name>
+    <type>manor</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 114 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="odense">
     <name>Odense</name>
@@ -4155,6 +4890,12 @@
     <name>Øresund</name>
     <wikidata>Q104662</wikidata>
     <type>strait</type>
+  </place>
+  <place id="orient">
+    <name>Orienten</name>
+    <type>region</type>
+    <alias>Østerland</alias>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 17 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="orleans">
     <name>Orléans</name>
@@ -4266,6 +5007,13 @@
     <parent ref="rome"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="pantheon-rome">
+    <name>Pantheon i Rom</name>
+    <wikidata>Q99309</wikidata>
+    <type>building</type>
+    <alias>Pantheon</alias>
+    <parent ref="rome"/>
+  </place>
   <place id="paris">
     <name>Paris</name>
     <wikidata>Q90</wikidata>
@@ -4290,11 +5038,23 @@
     <parent ref="athens"/>
     <!-- A.C. Meyer: »Hellas« (1906), s. 90-93. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
   </place>
+  <place id="patras">
+    <name>Patras</name>
+    <type>city</type>
+    <parent ref="greece"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 182 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="pavia">
     <name>Pavia</name>
     <wikidata>Q6259</wikidata>
     <type>city</type>
     <parent ref="italy"/>
+  </place>
+  <place id="peder-hvitfeldts-straede">
+    <name>Peder Hvitfeldts Stræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 9-11. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="pere-lachaise">
     <name>Père Lachaise</name>
@@ -4351,6 +5111,11 @@
     <parent ref="rome"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
   </place>
+  <place id="pilatus">
+    <name>Pilatus</name>
+    <type>mountain</type>
+    <parent ref="switzerland"/>
+  </place>
   <place id="pincian-hill">
     <name>Pincio</name>
     <canonical-name>Pincian Hill</canonical-name>
@@ -4387,6 +5152,12 @@
     <alias>Grevepladsen</alias>
     <parent ref="paris"/>
   </place>
+  <place id="place-de-la-concorde">
+    <name>Place de la Concorde</name>
+    <wikidata>Q189503</wikidata>
+    <type>square</type>
+    <parent ref="paris"/>
+  </place>
   <place id="poland">
     <name>Polen</name>
     <wikidata>Q36</wikidata>
@@ -4420,6 +5191,12 @@
     <alias>Agro Pontino</alias>
     <parent ref="italy"/>
   </place>
+  <place id="ponza">
+    <name>Ponza</name>
+    <type>island</type>
+    <parent ref="italy"/>
+    <!-- Nye Digtninger (1868), s. 39-41. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="port-arthur">
     <name>Port Arthur</name>
     <type>city</type>
@@ -4444,11 +5221,23 @@
     <alias>Puzzuoli</alias>
     <parent ref="italy"/>
   </place>
+  <place id="praestoe">
+    <name>Præstø</name>
+    <type>town</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 60 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="prague">
     <name>Prag</name>
     <canonical-name>Prague</canonical-name>
     <wikidata>Q1085</wikidata>
     <type>city</type>
+  </place>
+  <place id="procida">
+    <name>Procida</name>
+    <type>island</type>
+    <parent ref="italy"/>
+    <!-- Nye Digtninger (1868), s. 45-48. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="provence">
     <name>Provence</name>
@@ -4470,6 +5259,11 @@
     <name>Quartier Latin</name>
     <type>quarter</type>
     <parent ref="paris"/>
+  </place>
+  <place id="radolfzell">
+    <name>Radolfzell</name>
+    <type>town</type>
+    <parent ref="germany"/>
   </place>
   <place id="randbol">
     <name>Randbøl</name>
@@ -4514,6 +5308,11 @@
     <alias>Rendsburg</alias>
     <parent ref="holstein"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=68 -->
+  </place>
+  <place id="reuss">
+    <name>Reuss</name>
+    <type>river</type>
+    <parent ref="switzerland"/>
   </place>
   <place id="reykjavik">
     <name>Reykjavík</name>
@@ -4636,6 +5435,20 @@
     <parent ref="bornholm"/>
     <!-- A.C. Meyer: »Misundelse« (1911), s. 51-52. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
+  <place id="roervig-kirke">
+    <name>Rørvig Kirke</name>
+    <type>church</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, Bruden i Rørvig Kirke (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="roman-campagna">
+    <name>Den Romerske Campagne</name>
+    <type>region</type>
+    <alias>Campagna Romana</alias>
+    <alias>Campagnen</alias>
+    <parent ref="italy"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 63–65 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="roman-forum">
     <name>Forum Romanum</name>
     <canonical-name>Roman Forum</canonical-name>
@@ -4677,6 +5490,16 @@
     <type>town/comune</type>
     <parent ref="italy"/>
   </place>
+  <place id="ronhave-barracks">
+    <name>Rønhave Barakker</name>
+    <type>barracks</type>
+    <parent ref="als"/>
+  </place>
+  <place id="ronne">
+    <name>Rønne</name>
+    <type>city</type>
+    <parent ref="bornholm"/>
+  </place>
   <place id="rorschach">
     <name>Rorschach</name>
     <type>town</type>
@@ -4690,6 +5513,12 @@
     <type>castle</type>
     <alias>Rosenborg</alias>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="rosengaarden-copenhagen">
+    <name>Rosengården</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 9-11. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="rosenvold">
     <name>Rosenvold</name>
@@ -4712,6 +5541,18 @@
     <alias>Roeskilde Domkirke</alias>
     <alias>Roeskilde-Domkirke</alias>
     <parent ref="roskilde"/>
+  </place>
+  <place id="rostock">
+    <name>Rostock</name>
+    <wikidata>Q2861</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="rothenburg-ob-der-tauber">
+    <name>Rothenburg ob der Tauber</name>
+    <type>town</type>
+    <alias>Rothenburg</alias>
+    <parent ref="germany"/>
   </place>
   <place id="round-tower-copenhagen">
     <name>Rundetårn</name>
@@ -4768,6 +5609,12 @@
     <alias>Rygen</alias>
     <parent ref="baltic-sea"/>
   </place>
+  <place id="ruhla">
+    <name>Ruhla</name>
+    <type>town</type>
+    <parent ref="thuringia"/>
+    <!-- Nye Digtninger (1868), s. 317-324. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="rungsted">
     <name>Rungsted</name>
     <type>locality</type>
@@ -4791,6 +5638,24 @@
     <wikidata>Q1678</wikidata>
     <type>river</type>
     <parent ref="germany"/>
+  </place>
+  <place id="sabine-mountains">
+    <name>Sabinerbjergene</name>
+    <wikidata>Q3861847</wikidata>
+    <type>mountain range</type>
+    <alias>Monti Sabini</alias>
+    <parent ref="italy"/>
+  </place>
+  <place id="sacramento">
+    <name>Sacramento</name>
+    <wikidata>Q18013</wikidata>
+    <type>city</type>
+    <parent ref="california"/>
+  </place>
+  <place id="saentis">
+    <name>Säntis</name>
+    <type>mountain</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 80-81. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=94 -->
   </place>
   <place id="sahara">
     <name>Sahara</name>
@@ -4861,6 +5726,13 @@
     <alias>St. Thomas</alias>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
+  <place id="sainte-menehould">
+    <name>Sainte-Menehould</name>
+    <wikidata>Q213307</wikidata>
+    <type>city</type>
+    <alias>St. Menehould</alias>
+    <parent ref="france"/>
+  </place>
   <place id="saksogade">
     <name>Saxogade</name>
     <type>street</type>
@@ -4916,6 +5788,11 @@
     <type>city</type>
     <!-- Ude og Hjemme, s. 395. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="san-galgano-abbey">
+    <name>San Galgano</name>
+    <type>abbey</type>
+    <parent ref="italy"/>
+  </place>
   <place id="san-jose-california">
     <name>San José</name>
     <type>city</type>
@@ -4941,6 +5818,7 @@
     <canonical-name>Convent San Marco</canonical-name>
     <wikidata>Q13453381</wikidata>
     <type>monastery</type>
+    <alias>San Marco i Firenze</alias>
     <alias>St. Marco</alias>
     <parent ref="florence"/>
   </place>
@@ -4957,12 +5835,27 @@
     <parent ref="copenhagen"/>
     <!-- Kilde: https://tidsskrift.dk/fundogforskning/article/download/41221/46993/92518 -->
   </place>
+  <place id="sankt-maergen">
+    <name>Sankt Märgen</name>
+    <wikidata>Q550625</wikidata>
+    <type>municipality</type>
+    <alias>Sanct Märgen</alias>
+    <parent ref="black-forest"/>
+  </place>
   <place id="sanremo">
     <name>Sanremo</name>
     <type>city</type>
     <alias>Sant Remo</alias>
     <parent ref="italy"/>
     <!-- Ude og Hjemme, s. 304-306. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="sant-onofrio-monastery">
+    <name>Sant’Onofrio-klostret</name>
+    <type>monastery</type>
+    <alias>Sant Onophrii Kloster</alias>
+    <parent ref="rome"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 115 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- https://www.turismoroma.it/it/luoghi/museo-del-tasso -->
   </place>
   <place id="santa-clara-valley">
     <name>Santa Clara-dalen</name>
@@ -4975,6 +5868,37 @@
     <canonical-name>Basilica of Santa Croce</canonical-name>
     <wikidata>Q51177</wikidata>
     <type>basilica</type>
+    <parent ref="florence"/>
+  </place>
+  <place id="santa-lucia-naples">
+    <name>Santa Lucia i Napoli</name>
+    <type>district</type>
+    <alias>St. Luzia</alias>
+    <alias>Borgo Santa Lucia</alias>
+    <parent ref="naples"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 27 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+    <!-- https://fondoambiente.it/luoghi/monte-echia -->
+  </place>
+  <place id="santa-maria-degli-angeli-assisi">
+    <name>Santa Maria degli Angeli ved Assisi</name>
+    <wikidata>Q2530053</wikidata>
+    <type>basilica</type>
+    <alias>Santa Maria degli Angeli</alias>
+    <parent ref="assisi"/>
+  </place>
+  <place id="santa-maria-della-rocca-umbria">
+    <name>Santa Maria della Rocca</name>
+    <type>monastery</type>
+    <alias>La Rocca</alias>
+    <parent ref="umbria"/>
+  </place>
+  <place id="santa-maria-novella">
+    <name>Santa Maria Novella</name>
+    <canonical-name>Basilica of Santa Maria Novella</canonical-name>
+    <wikidata>Q51175</wikidata>
+    <type>basilica</type>
+    <alias>S. Maria Novella</alias>
+    <alias>St. Maria Novella</alias>
     <parent ref="florence"/>
   </place>
   <place id="sardis">
@@ -4995,6 +5919,10 @@
     <type>waterfall</type>
     <alias>Sarpen</alias>
     <parent ref="norway"/>
+  </place>
+  <place id="sava">
+    <name>Sava</name>
+    <type>river</type>
   </place>
   <place id="savoy">
     <name>Savojen</name>
@@ -5070,6 +5998,12 @@
     <type>country</type>
     <parent ref="great-britain"/>
   </place>
+  <place id="sea-of-aland">
+    <name>Ålands Hav</name>
+    <type>sea</type>
+    <alias>Aalands Hav</alias>
+    <parent ref="baltic-sea"/>
+  </place>
   <place id="sea-of-galilee">
     <name>Genesaret Sø</name>
     <type>lake</type>
@@ -5134,6 +6068,12 @@
     <type>wetland</type>
     <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
   </place>
+  <place id="sete">
+    <name>Sète</name>
+    <type>town</type>
+    <parent ref="france"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 75, Cette (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="seville">
     <name>Sevilla</name>
     <canonical-name>Seville</canonical-name>
@@ -5179,6 +6119,16 @@
     <wikidata>Q259552</wikidata>
     <type>parish</type>
     <note>Sognet bruges som stabil entitet for digtets Sigersted.</note>
+  </place>
+  <place id="sigmaringen">
+    <name>Sigmaringen</name>
+    <type>town</type>
+    <parent ref="germany"/>
+  </place>
+  <place id="sigmaringendorf">
+    <name>Sigmaringendorf</name>
+    <type>village</type>
+    <parent ref="germany"/>
   </place>
   <place id="sigtuna">
     <name>Sigtuna</name>
@@ -5306,6 +6256,12 @@
     <type>fictional</type>
     <!-- Den fiktive by i Fristrups Snolderød Avis og Vadums Harpe. Se fdirs/fristrup/bio.xml og Vadums Harpe, s. 49–50 og 76–77. -->
   </place>
+  <place id="sodom">
+    <name>Sodoma</name>
+    <type>biblical settlement</type>
+    <alias>Sodom'</alias>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 56–58 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="soebaekhuset">
     <name>Søbækshuset</name>
     <type>building</type>
@@ -5318,6 +6274,12 @@
     <name>Søbækshuse</name>
     <type>locality</type>
     <parent ref="zealand"/>
+  </place>
+  <place id="soelleroed">
+    <name>Søllerød</name>
+    <type>settlement</type>
+    <parent ref="zealand"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, Grethes Glæde over Sommeren (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="sofiero-palace">
     <name>Sofiero</name>
@@ -5428,6 +6390,13 @@
     <alias>Lakedaimon</alias>
     <parent ref="greece"/>
   </place>
+  <place id="spitsbergen">
+    <name>Spitsbergen</name>
+    <wikidata>Q21162</wikidata>
+    <type>island</type>
+    <alias>Spidsberg</alias>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 59–60 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
   <place id="spoleto">
     <name>Spoleto</name>
     <wikidata>Q20571</wikidata>
@@ -5451,6 +6420,13 @@
     <name>Springforbi</name>
     <type>locality</type>
     <!-- Ude og Hjemme, s. 341-342. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="sprogoe">
+    <name>Sprogø</name>
+    <wikidata>Q2298709</wikidata>
+    <type>island</type>
+    <parent ref="great-belt"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 59–60 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="st-canutes-cathedral">
     <name>Sankt Knuds Kirke</name>
@@ -5581,6 +6557,12 @@
     <type>city</type>
     <!-- Ude og Hjemme, s. 162-169. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="stones-of-mora">
+    <name>Mora Stenar</name>
+    <type>monument</type>
+    <alias>Mora-Sten</alias>
+    <parent ref="sweden"/>
+  </place>
   <place id="stormgade">
     <name>Stormgade</name>
     <type>street</type>
@@ -5592,6 +6574,12 @@
     <type>city</type>
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 16-20. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="strandvejen">
+    <name>Strandvejen</name>
+    <type>road</type>
+    <parent ref="denmark"/>
+    <!-- Nye Digtninger (1868), s. 229-230. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
   <place id="strasbourg">
     <name>Strasbourg</name>
@@ -5606,6 +6594,12 @@
     <parent ref="copenhagen"/>
     <!-- A.C. Meyer: »Don Juan i Saksogade« (1911), s. 105-106. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
   </place>
+  <place id="studiestraede">
+    <name>Studiestræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="stuttgart">
     <name>Stuttgart</name>
     <wikidata>Q1022</wikidata>
@@ -5617,6 +6611,11 @@
     <wikidata>Q8843276</wikidata>
     <type>mythical river</type>
     <note>Underverdenens flod i græsk mytologi; ikke en moderne flod af samme navn.</note>
+  </place>
+  <place id="subasio">
+    <name>Monte Subasio</name>
+    <type>mountain</type>
+    <parent ref="umbria"/>
   </place>
   <place id="svaertegade-copenhagen">
     <name>Sværtegade</name>
@@ -5661,6 +6660,12 @@
     <alias>Schweitz</alias>
     <parent ref="europe"/>
   </place>
+  <place id="sybaris">
+    <name>Sybaris</name>
+    <wikidata>Q220583</wikidata>
+    <type>ancient city</type>
+    <parent ref="italy"/>
+  </place>
   <place id="taarbaek">
     <name>Taarbæk</name>
     <type>town</type>
@@ -5704,6 +6709,11 @@
     <type>city</type>
     <alias>Tangier</alias>
     <parent ref="morocco"/>
+  </place>
+  <place id="tauber">
+    <name>Tauber</name>
+    <type>river</type>
+    <parent ref="germany"/>
   </place>
   <place id="tay">
     <name>Tay</name>
@@ -5766,6 +6776,11 @@
     <parent ref="copenhagen"/>
     <!-- Byggeriet 1906–1928 er beskrevet af Folketinget: https://www.ft.dk/folkestyret/folketinget-og-christiansborg/christiansborgs-historie -->
   </place>
+  <place id="thisted">
+    <name>Thisted</name>
+    <type>town</type>
+    <parent ref="jutland"/>
+  </place>
   <place id="thorvaldsen-museum">
     <name>Thorvaldsens Museum</name>
     <canonical-name>Thorvaldsen Museum</canonical-name>
@@ -5778,6 +6793,11 @@
     <type>historical region</type>
     <alias>Tracien</alias>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
+  </place>
+  <place id="thule-legendary">
+    <name>Thule</name>
+    <type>legendary place</type>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 175–176 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="thuringia">
     <name>Thüringen</name>
@@ -5796,6 +6816,16 @@
     <name>Tiberen</name>
     <type>river</type>
     <alias>Tiber</alias>
+  </place>
+  <place id="ticino-river">
+    <name>Ticino</name>
+    <type>river</type>
+  </place>
+  <place id="tierra-del-fuego">
+    <name>Ildlandet</name>
+    <type>archipelago</type>
+    <alias>Ildland</alias>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 56–59 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="tigris">
     <name>Tigris</name>
@@ -5860,11 +6890,23 @@
     <parent ref="norway"/>
     <note>Stedet er sikkert fra titlen, men et egnet Wikidata-item for landskabet/lokaliteten blev ikke verificeret; stationen og sanatoriet er andre entiteter og bruges ikke.</note>
   </place>
+  <place id="tornio">
+    <name>Torneå</name>
+    <wikidata>Q214021</wikidata>
+    <type>town</type>
+    <alias>Tornio</alias>
+  </place>
   <place id="torre-del-oro">
     <name>Torre del Oro</name>
     <wikidata>Q943873</wikidata>
     <type>tower</type>
     <parent ref="seville"/>
+  </place>
+  <place id="toulon">
+    <name>Toulon</name>
+    <type>city</type>
+    <parent ref="france"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 120 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="tour-de-constance">
     <name>Tour de Constance</name>
@@ -5889,6 +6931,12 @@
     <alias>Arnolfos Taarn</alias>
     <parent ref="florence"/>
     <!-- Kilde: Musei Civici Fiorentini, https://bigliettimusei.comune.fi.it/31_torre-di-arnolfo/. -->
+  </place>
+  <place id="tower-of-babel">
+    <name>Babelstårnet</name>
+    <type>biblical landmark</type>
+    <alias>Babels-Taarn</alias>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 91–93 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="tower-of-london">
     <name>Tower of London</name>
@@ -5946,6 +6994,13 @@
     <alias>Nidaros</alias>
     <parent ref="norway"/>
   </place>
+  <place id="trouville-sur-mer">
+    <name>Trouville-sur-Mer</name>
+    <wikidata>Q272320</wikidata>
+    <type>municipality</type>
+    <alias>Trouville</alias>
+    <parent ref="france"/>
+  </place>
   <place id="troy">
     <name>Troja</name>
     <type>ancient city</type>
@@ -5958,6 +7013,18 @@
     <type>river</type>
     <alias>Tude Aa</alias>
     <!-- Ude og Hjemme, s. 479-485. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="tugendbrunnen">
+    <name>Tugendbrunnen</name>
+    <type>fountain</type>
+    <parent ref="nuremberg"/>
+  </place>
+  <place id="tuileries-garden">
+    <name>Tuilerihaven</name>
+    <wikidata>Q818517</wikidata>
+    <type>garden</type>
+    <alias>Tuileriehaven</alias>
+    <parent ref="paris"/>
   </place>
   <place id="tula">
     <name>Tula</name>
@@ -5987,6 +7054,11 @@
     <wikidata>Q153809</wikidata>
     <type>historical region</type>
   </place>
+  <place id="ueberlingen">
+    <name>Überlingen</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 97-105. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=111 -->
+  </place>
   <place id="ufenau">
     <name>Ufenau</name>
     <wikidata>Q303431</wikidata>
@@ -6001,6 +7073,11 @@
     <type>palace</type>
     <alias>Ulriksdal</alias>
     <parent ref="stockholm"/>
+  </place>
+  <place id="umbria">
+    <name>Umbrien</name>
+    <type>region</type>
+    <parent ref="italy"/>
   </place>
   <place id="unterwalden">
     <name>Unterwalden</name>
@@ -6040,6 +7117,11 @@
     <alias>Utgard</alias>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q177860 -->
+  <place id="vadstena">
+    <name>Vadstena</name>
+    <type>town</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 3-10. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=17 -->
+  </place>
   <place id="valby">
     <name>Valby</name>
     <type>district</type>
@@ -6208,6 +7290,20 @@
     <parent ref="copenhagen"/>
     <!-- Ude og Hjemme, s. 205-208. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="vestergade-copenhagen">
+    <name>Vestergade i København</name>
+    <wikidata>Q12009460</wikidata>
+    <type>street</type>
+    <alias>Vestergade</alias>
+    <parent ref="copenhagen"/>
+    <!-- H.C. Andersen, Samlede Skrifter XV, s. 199 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="vesterport-copenhagen">
+    <name>Vesterport</name>
+    <type>fortification</type>
+    <parent ref="copenhagen"/>
+    <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
+  </place>
   <place id="vestervig">
     <name>Vestervig</name>
     <type>town</type>
@@ -6249,6 +7345,18 @@
     <parent ref="rome"/>
     <!-- Kilde: Comune di Roma, Dizionario topografico di Roma (1913), https://www.comune.roma.it/web-resources/cms/documents/Dizionario_topografico_di_Roma_1913.pdf. -->
   </place>
+  <place id="via-del-corso-rome">
+    <name>Via del Corso</name>
+    <type>street</type>
+    <alias>Corso</alias>
+    <parent ref="rome"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 63–65 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="via-di-sette-sale">
+    <name>Via di Sette Sale</name>
+    <type>street</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 123-127. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=137 -->
+  </place>
   <place id="via-sacra">
     <name>Via Sacra</name>
     <wikidata>Q655172</wikidata>
@@ -6262,6 +7370,12 @@
     <wikidata>Q21176</wikidata>
     <type>city</type>
     <parent ref="jutland"/>
+  </place>
+  <place id="vicenza">
+    <name>Vicenza</name>
+    <type>city</type>
+    <parent ref="italy"/>
+    <!-- H.C. Andersen, Samlede Skrifter XVI, s. 180 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
   <place id="vienna">
     <name>Wien</name>
@@ -6423,6 +7537,11 @@
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
+  <place id="warnemuende">
+    <name>Warnemünde</name>
+    <type>district</type>
+    <parent ref="rostock"/>
+  </place>
   <place id="wartenstein-castle">
     <name>Wartenstein</name>
     <type>castle</type>
@@ -6480,6 +7599,12 @@
     <alias>Winkeln</alias>
     <note>Den historiske kommune Winkel; siden 1972 bydel i Oestrich-Winkel.</note>
   </place>
+  <place id="wismar">
+    <name>Wismar</name>
+    <wikidata>Q7030</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
+  </place>
   <place id="wittenberg">
     <name>Wittenberg</name>
     <type>city</type>
@@ -6496,12 +7621,21 @@
     <wikidata>Q3852</wikidata>
     <type>city</type>
   </place>
+  <place id="wuerzburg">
+    <name>Würzburg</name>
+    <type>city</type>
+    <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 63-67. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=77 -->
+  </place>
   <place id="yvorne">
     <name>Yvorne</name>
     <wikidata>Q70240</wikidata>
     <type>village</type>
     <parent ref="switzerland"/>
     <!-- Stedidentifikation ved gennemgang af Sophus Schandorph: Samlede Digte (1882), især digtene Fra Udlandet, Landliggeri og de romerske digte. -->
+  </place>
+  <place id="zagreb">
+    <name>Zagreb</name>
+    <type>city</type>
   </place>
   <place id="zaragoza">
     <name>Zaragoza</name>
@@ -6521,6 +7655,11 @@
     <alias>Siæland</alias>
     <alias>Solund</alias>
     <parent ref="denmark"/>
+  </place>
+  <place id="zemun">
+    <name>Zemun</name>
+    <type>district</type>
+    <parent ref="belgrade"/>
   </place>
   <place id="zion">
     <name>Zion</name>

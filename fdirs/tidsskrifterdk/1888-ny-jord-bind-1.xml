@@ -271,7 +271,7 @@ til dig, vor Dronning, vor Moder, du nye Jerusalem.
 </body>
 </text>
 
-<text id="joergensen2026112905" author="joergensen">
+<text id="joergensen2026112905" author="joergensen" variant="joergensen2024060326">
 <head>
   <title>Solbrand</title>
   <firstline>Jeg længes mod dig i den middagshede</firstline>
@@ -314,6 +314,9 @@ jeg véd saa godt, du kender mig ej længer . . .
 <head>
   <title>Stjærner</title>
   <firstline>Der suser Natteblæst i Havens Trær —</firstline>
+  <notes>
+    <note editorial="true">Se afsnit III af <xref poem="joergensen2024060315" verses="57-84"/> i <i>Stemninger</i> (1892).</note>
+  </notes>
   <source pages="75" facsimile-pages="83"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -565,12 +568,12 @@ hilse kjære gamle Hegels Grav.
 </body>
 </text>
 
-<text id="joergensen2026112910" author="joergensen">
+<text id="joergensen2026112910" author="joergensen" variant="joergensen2024060330">
 <head>
   <title>Don Juan II, 177</title>
   <firstline>It was a wild and breakerbeaten shore —</firstline>
   <notes>
-    <note editorial="true">Det danske motto og den engelske førstelinje gengiver vers 1409 i anden sang af Byrons <xref poem="byron1999040902,1409"/>, strofe 177. Jørgensen har »shore«, hvor Byron har »coast«.</note>
+    <note editorial="true">Det danske motto og den engelske førstelinje gengiver vers 1409 i anden sang af Byrons <xref poem="byron1999040902" target-verses="1409"/>, strofe 177. Jørgensen har »shore«, hvor Byron har »coast«.</note>
   </notes>
   <source pages="99" facsimile-pages="107"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -629,7 +632,7 @@ en ensom Kyst lig den, hvor Juan vandred med Haidee.
   <title>Byron</title>
   <firstline>Jeg savner ingen Helt, har ej behov</firstline>
   <notes>
-    <note editorial="true">Første vers hentyder til begyndelsen af Byrons <xref poem="byron1999040901,1"/>.</note>
+    <note editorial="true">Første vers hentyder til begyndelsen af Byrons <xref poem="byron1999040901" target-verses="1"/>.</note>
   </notes>
   <source pages="109-116" facsimile-pages="117-124"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -899,7 +902,7 @@ vil sé en Dør paa Klem og ind sig snige
 <w>hun</w>, som i Viddets salte Havbris gød
 sin Duft af Land, sin fine Morgenglød.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="raised"/>
 
 Det er ved Foraar i det friske Græs
   blandt grønne Banker, hvor det ikke blæser,

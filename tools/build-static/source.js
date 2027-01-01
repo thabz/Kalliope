@@ -118,6 +118,12 @@ export const resolveSourceDigitalUrlForText = ({
   });
 };
 
+export const facsimileOwner = (sourceNode, inheritedSource) => {
+  const poetId = safeGetAttr(sourceNode, 'facsimile-poet') ??
+    (safeGetAttr(sourceNode, 'facsimile') == null ? inheritedSource?.facsimilePoetId : null);
+  return poetId == null ? {} : { facsimilePoetId: poetId };
+};
+
 export const resolveSourceFacsimileForText = ({
   sourceNode,
   sourceForText,
@@ -131,6 +137,7 @@ export const resolveSourceFacsimileForText = ({
   const pagesOffset = safeGetAttr(sourceNode, 'facsimile-pages-offset');
   return {
     facsimile,
+    ...facsimileOwner(sourceNode, sourceForText),
     facsimilePageCount:
       pageCount == null
         ? (sourceForText?.facsimilePageCount ?? null)

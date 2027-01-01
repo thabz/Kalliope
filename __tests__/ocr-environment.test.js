@@ -8,7 +8,7 @@ describe('tools/ocr-environment --check', () => {
   const stub = (name, body) => {
     fs.writeFileSync(path.join(bin, name), `#!/bin/sh\n${body}\n`, { mode: 0o755 });
   };
-  const check = (models = 'dan\nfrk\nosd\nFraktur') => spawnSync('tools/ocr-environment', ['--check'], {
+  const check = (models = 'dan\ndan_frak\nfrk\nosd\nFraktur') => spawnSync('tools/ocr-environment', ['--check'], {
     env: { PATH: bin, MODELS: models },
     encoding: 'utf8',
   });
@@ -25,11 +25,11 @@ describe('tools/ocr-environment --check', () => {
   afterEach(() => fs.rmSync(bin, { recursive: true, force: true }));
 
   it.each(['Fraktur', 'script/Fraktur'])('accepts %s without Kraken', model => {
-    expect(check(`dan\nfrk\nosd\n${model}`).status).toBe(0);
+    expect(check(`dan\ndan_frak\nfrk\nosd\n${model}`).status).toBe(0);
   });
 
-  it.each(['dan', 'osd', 'frk', 'Fraktur'])('reports missing %s', model => {
-    const result = check(['dan', 'osd', 'frk', 'Fraktur', 'dan_old', 'OtherFraktur']
+  it.each(['dan', 'dan_frak', 'osd', 'frk', 'Fraktur'])('reports missing %s', model => {
+    const result = check(['dan', 'dan_frak', 'osd', 'frk', 'Fraktur', 'dan_old', 'OtherFraktur']
       .filter(name => name !== model).join('\n'));
     expect(result.status).toBe(1);
     expect(result.stderr).toContain(model);

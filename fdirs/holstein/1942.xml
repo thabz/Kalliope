@@ -1,7 +1,1511 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1942" author="holstein" status="incomplete" type="poetry">
+<kalliopework id="1942" author="holstein" status="complete" type="poetry">
 <workhead>
   <title>Spredte Blade</title>
+  <subtitle>Digte</subtitle>
   <year>1942</year>
+  <pagebreaks/>
+  <errata status="none"/>
+  <proofreadings>
+    <proofreading model="GPT-6" datetime="2026-12-31T15:34:27+01:00"/>
+  </proofreadings>
+  <pictures>
+    <picture type="titlepage" src="1942-p1.jpg">
+      <transcription>Ludvig Holstein / Spredte Blade // Digte // København / Gyldendalske Boghandel / Nordisk Forlag / 1942</transcription>
+    </picture>
+    <picture type="frontpage" src="1942-p2.jpg">
+      <!-- Originalomslag fra 1942, faksimile 004.jpg. Tegner, originalteknik og fysiske mål er ikke oplyst i bogen. -->
+      <!-- metadata checked: 2026-12-31 -->
+    </picture>
+  </pictures>
+  <paratext type="half-title" facsimile-pages="7"><transcription>Spredte Blade</transcription></paratext>
+  <paratext type="colophon" facsimile-pages="10"><transcription>Copyright 1942 by Gyldendalske / Boghandel Nordisk Forlag - Copenhagen // Oplag: 1000 Eksemplarer // Printed in Denmark / Gyldendals Forlagstrykkeri / København // Alle Rettigheder til mekanisk og anden Gengivelse / af Digtene i denne Bog tilhører Forfatteren. // Aftryk som Text til musikalske Kompositioner / uden Forfatterens Tilladelse forbydes.</transcription></paratext>
+  <paratext type="contents" facsimile-pages="13-14"/>
+  <source facsimile="spredte-blade-1942" facsimile-pages-num="96" facsimile-pages-offset="6">
+    Ludvig Holstein: <i>Spredte Blade. Digte</i>, Gyldendalske Boghandel Nordisk Forlag, København, 1942.
+  </source>
 </workhead>
+<workbody>
+
+<text id="holstein2026123101" skip-index="true">
+<head>
+  <title>Forord</title>
+  <source pages="5"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+    De her udgivne Vers har i Aarenes Løb været trykt i Dagblade, Tidsskrifter, Ugeblade, Illustrerede Hæfter o. s. v. Ingen af dem har nogensinde været optaget i nogen under mit Navn udsendt Digtsamling. Tanken om Udgivelse har længe været mig nærværende, men først den unge Kjeld Balslevs Bog om mine hidtil udsendte Digte gav Stødet til, at den blev realiseret. Den Helhedsvirkning, som i Almindelighed tilstræbes ved Udgivelse af Vers, kan naturligvis ikke forventes af disse fra højst forskellige Tider stammende „Spredte Blade“.
+
+<right><i>L. H.</i></right>
+</prose>
+</body>
+</text>
+
+<text id="holstein2026123102">
+<head>
+  <title>De to Sommerfugle</title>
+  <subtitle>Vise</subtitle>
+  <firstline>Der hang paa et Straa en tør gul Sæk</firstline>
+  <source pages="9-10"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der hang paa et Straa en tør gul Sæk,
+og pludselig fik denne Sæk en Læk —
+og saa var en Sommerfugl født og væk.
+
+Den mødte en anden Sommerfugl,
+som ogsaa krøb ud af et Puppeskjul.
+Den ene var blaa, den anden var gul.
+
+<pb n="10" facs="015.jpg"/>Gul saa paa Blaa med stum Foragt
+og sluttede saa en Solskinspagt
+med en, der ogsaa var gul selvsagt.
+
+Blaa flagrede om paa maa og faa,
+indtil den mødte en anden Blaa;
+de giftede sig paa et Havrestraa.
+
+Saa fløj de to over Høj og Dal —
+og nu skulde Visen vel ha’ en Moral;
+men fandt jeg én, saa var den nok gal.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123103">
+<head>
+  <title>Duen</title>
+  <subtitle>Vise</subtitle>
+  <firstline>Rruhu, rruhu kvad Duen</firstline>
+  <source pages="11-12"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Rruhu, rruhu kvad Duen
+med Struben fuld af Vaar,
+men Pigen stod ved Gruen
+og sang som sejsten Aar.
+
+Hør Tøsen, sa’e Mo’ren
+men Faren bare lo:
+Naar Frosten gaar af Jorden,
+har Piger ingen Ro — —
+
+<pb n="12" facs="017.jpg"/>Rruhu, rruhu kvad Duen
+med Vaaren i sin Røst.
+Men Pigen stod i Stuen
+med Sløjfer paa sit Bryst.
+
+Se Tøsen, sa’e Moren
+men Faren lo igen:
+Den Klemsel bagom Gjorden
+husker du ikke den?
+
+Rruhu, rruhu kvad Duen
+med Struben dyb af Vaar.
+men Pigen sprang paa Tuen
+og sang som sejsten Aar.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123104">
+<head>
+  <title>Ulven kvad</title>
+  <firstline>Den gamle Ulv i Hulen kvad</firstline>
+  <source pages="13-16"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den gamle Ulv i Hulen kvad,
+haa hej, den var læns for Mad,
+et Drapa om sit første Lam,
+haa hej, uden Sky og Skam.
+
+„Det var en Nat i Maaneskin,
+haa hej, jeg faar Graad paa Kind;
+jeg sprang paa mine lange Ben,
+haa hej, over Stok og Sten.
+
+<pb n="14" facs="019.jpg"/>Min Tarm var som en slunken Sæk,
+haa hej, over Grøft og Hæk.
+Da var mit Ulvehjerte ungt,
+haa hej, som det nu er tungt.
+
+Et Lam jeg saa i Uldsærk klædt,
+haa hej, aa, saa hvidt og spædt.
+Jeg ser det grant den Dag i Dag,
+haa hej, men det gør mig svag.
+
+Paa Halen faldt jeg ned og sang,
+haa hej, som saa mangen Gang.
+I Græsset drap det klare Vand,
+haa hej, fra min Hjørnetand.
+
+O, kom til dette Hjærte, Skat,
+haa hej, i den mørke Nat!
+Tvæt denne Sjæl for Stank og Skarn,
+haa hej, i din Uskyld, Barn.
+
+<pb n="15" facs="020.jpg"/>Jeg elsker dig til evig Tid,
+haa hej, for du er saa hvid.
+Men naar der bliver én af to,
+haa hej, saa faar Sjælen Ro.
+
+Det lille Lam var ikke trygt,
+haa hej, hvor det skreg af Frygt!
+Det sprang, jeg sprang, vi sprang omkap,
+haa hej, mens jeg nev og nap.
+
+Ind til min laadne Favn det faldt,
+haa hej, det var hastig kvalt.
+Hvor var jeg fyldt af Kærlighed,
+haa hej, mens jeg bed og sled.
+
+Jeg aad det op med Uld og Klov,
+haa hej, i den mørke Skov.
+Beholdt kun Halen som Trofæ,
+haa hej, af det lille Kræ.
+
+<pb n="16" facs="021.jpg"/>Der hænger den paa Hulens Knag,
+haa hej, til min sidste Dag,
+blandt andre Lammehaler gemt,
+haa hej, som forlængst er glemt.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123105">
+<head>
+  <title>Hilsen til Mester P. N. Bjerrum</title>
+  <subtitle>Paa hans 70 Aars Fødselsdag</subtitle>
+  <firstline>Paa tværs og Kryds, paa Kryds og tværs</firstline>
+  <source pages="17-19"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa tværs og Kryds, paa Kryds og tværs,
+paa haandfast Prosa og paa Vers
+man runder Hjørnet om Halvfjerds.
+
+Tro Tidens Tegn, de slaar ej fejl!
+Dens Skrift du ser i Mesters Spejl,
+dit Ansigt ridset af dens Negl.
+
+Til Mesters Stue tidt jeg kom
+og læste i hans Spejl min Dom,
+den ingen kommer udenom.
+
+<pb n="18" facs="023.jpg"/>Mens Saksen sang og Kniven skar,
+fik vi en sindig Passiar
+om Ting, som er, og Ting, som var.
+
+Om Tidens Folk og Tidens Kaar,
+om Tiden selv, som bare gaar,
+mens Mester studsed Skæg og Haar.
+
+Tak, Mester, tag min Tak paa Vers!
+Det sømmer sig paa Kryds og tværs,
+naar Mester runder Kap Halvfjerds.
+
+De var en Mand med Tømmer i,
+og jeg Ekspert i Rimeri — — —
+De Sko, man har, dem gaar man i.
+
+Forskellig Hverv, forskellig Id —
+men sammen sled vi samme Tid,
+mens De blev blank, og jeg blev hvid.
+
+<pb n="19" facs="024.jpg"/>Men lige støt ved Hellig Gæst
+De stod og staar trods Tidens Blæst,
+solid i hvid og hvælvet Vest.
+
+Jeg drikker Mesters Skaal i Vin.
+De passer Deres Dont, jeg min,
+og Tiden, ja, den passer sin.
+
+Det var et Faktum vi lod staa,
+at det er Tidens Sag at gaa,
+hvad Maal den nu kan ha’ at naa.
+
+Vi lod den gaa, paa Kryds og tværs,
+paa Prosa De, og jeg paa Vers,
+om Kap Halvtreds, om Kap Halvfjerds.
+
+Fra Maj til Jul, fra Jul til Maj — —
+Jeg følger Dem, De pacer mig,
+Vi skal jo dog den samme Vej.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123106">
+<head>
+  <title>Frederiksberg Allé</title>
+  <firstline>O, din melankolske Nar! Hvad hjælper din Sorg og dit Suk</firstline>
+  <source pages="20-24"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+O, din melankolske Nar! Hvad hjælper din Sorg og dit Suk?
+Snegl, som Du er, kryb ud af dit Hus! Glem hvad Du drømte i Vinter!
+Villahaverne grønnes! Det vrimler med Hyacinther
+og tindrende unge Crocus! Alverden er blevet saa smuk!
+
+Se dig om! Luk Øjnene op! Her i den gamle Allé
+gik vi i Ungdommens Dage. Ak ja, det var skralt med Fornuften!
+Men Hjerterne blev saa rige, naar Foraaret var i Luften!
+Det skønneste, som vi drømte, vi tænkte, det kunde dog ske.
+
+<pb n="21" facs="026.jpg"/>Ungdom og Daarskab, de følges! Men uudtømmeligt rigt
+flyder de evige Kilder. Og det er en Trøst for os Stakler
+at se de nye Kolonner af Ungdom, som venter Mirakler
+og kræver Alverdens Lykke og tror paa det skønneste Digt.
+
+Vær glad i Solen! Se Gubben! Hans Ansigt lyser af Fryd,
+hans Ben er tunge, han puster. Han standser to unge Piger,
+som lér ham ind i hans Øjne. Jeg vædder paa, at han siger:
+Vor Herre har skabt dem begge alene til Glæde og Pryd.
+
+Jenny — det er den høje, hun, som er klædt i blaat.
+Olga — det er den mørke med gule Eranthis paa Hatten,
+hun hilser just paa Studenten — nu drømmer han hele Natten
+om mørke Haar og Eranthis, det kender jeg selv saa godt.
+
+Der kommer Fru Ellen — skøn Ellen! Aa, Gud hvilket dejligt Vejr!
+Ja, det har De rigtignok Ret i! — desværre min Mand er daarlig!
+Hvad fejler han? Influenza! — Jeg haaber dog ikke alvorlig?
+Aa nej, men han ligger derhjemme og gør mig saa meget Besvær!
+
+<pb n="22" facs="027.jpg"/>Hils ham! — Nej, det er jo Lisbeth! med Petermand! Peter med Hat
+og gule Støvler! Og Kinder som Boller i Fastelavnen!
+Og Peter er træt! Og Peter vil op! Saa tager hun ham i Favnen
+og slæber sin dejlige Unge, som Foraarssolen gør mat.
+
+Alle maa ud at spadsere. Her ser Du et sladrende Hold
+af Piger, som kommer fra Præsten! Gud ved, hvad det er de fortæller?
+Og Tante Jette, min sandten! I Kaschemirs Sjal og Bruneller
+og Silkeposen! Nej, se dog! Hun løfter sin Parasol
+
+og vinker til Konduktøren — halløj! — Tante Jette skal med!
+O — Tante Jette kan løbe! Nu rækker hun Konduktøren
+sin sirligt behandskede højre og vender sig om i Døren
+og nikker og takker ham venligt, mens Sporvognen ruller afsted.
+
+<pb n="23" facs="028.jpg"/>Studenter! Og Officerer! Og gamle, trippende Mænd,
+som møder hverandre og standser og aabner en Smule for Pelsen,
+saa kan de puste saa længe — og snakke om deres Helsen
+og Vejret, som er saa dejligt — og Ungdom! og Ungdom igen!
+
+Og den lille Avismand paa Hjørnet! Her stod han i ti Graders Frost,
+blaa og svullen af Kulde — og Brændevin! Se, hvor i Dag han griner
+gemytlig mod Solen, mens Glæden staar skrevet i alle Miner,
+fordi den skinner saa naadigt og varmer ham paa hans Post.
+
+Solen, som skinner paa alle! paa den, som er glad og sund,
+paa den, som er syg og bedrøvet for Ting, som han ikke kan sige,
+paa Syndere og retfærdige, paa fattige og paa rige,
+paa den, som Lykken gør dejlig, og den, som Sorgen gør ond.
+
+<pb n="24" facs="029.jpg"/>O, din melankolske Nar, hvad hjælper din Sorg og dit Suk?
+Se dig om! Slaa Øjnene op! Glem hvad Du drømte i Vinter!
+Villahaverne grønnes! Det vrimler med Hyacinther
+og tindrer af unge Piger! Alverden er blevet saa smuk!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123107">
+<head>
+  <title>Foraarsaften</title>
+  <firstline>Der sitrer noget i mig saa lykkeligt, som ler</firstline>
+  <source pages="25-26"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der sitrer noget i mig saa lykkeligt, som ler,
+det høres, som smaa Sølvklokker ringer,
+og der er noget dejligt langt borte, som jeg ser,
+det suser fra usynlige Vinger.
+
+En Aandeskare flyver i Nat fra Syd til Nord,
+det er, som fjerne Orgeltoner bruser.
+Langt borte ved Firenze staar Roserne i Flor,
+forunderlige Verden, som vi huser!
+
+<pb n="26" facs="031.jpg"/>Al Livets Løndom, ved jeg, kan drømme paa en Mund,
+som Vaarens Drøm i Vinternatten blunder,
+som Verden om mig drømmer i denne Aftenstund
+i sitrende Forventning om et Under.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123108">
+<head>
+  <title>Pilealléen</title>
+  <firstline>Aa, Herre min Gud, hvor de Dage dog gaar</firstline>
+  <source pages="27-29"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Aa, Herre min Gud, hvor de Dage dog gaar!
+men Længslerne vaagner hver evige Vaar — —
+
+Her gaar jeg paany i den gamle Allé
+hvor Lindene endnu er vaade af Sne.
+
+Lidt gryende grønt over alle Busketter.
+Og unge Piger i Foraarsjaketter. —
+
+I Luften en Duft, en Duft af Violer,
+som stryger forbi mig i flagrende Kjoler. —
+
+<pb n="28" facs="033.jpg"/>Her gaar jeg paany, og vi er i April,
+og Luften er lys som et længselsfuldt Smil.
+
+Der kommer Mimi, hendes Gang er saa let,
+med en Crocusblomst i sin Foraarsjaket. —
+
+Den lille Mimi med det hørblonde Haar
+og den leende Mund, hun er sytten Aar.
+
+Nydeligt løfter hun op i Kjolen
+og ler med Øjne, som misser mod Solen.
+
+Og smutter forbi med et Nik og et Smil
+som en Duft, som et Digt, som en Drøm i April.
+
+Jeg tænker paa noget, jeg en Gang har drømt,
+noget legende lyst og forunderlig ømt.
+
+En Drøm, jeg havde for længe siden,
+førend mit Hjerte fik Mærker af Tiden,
+
+<pb n="29" facs="034.jpg"/>en levende Drøm med Øjne, som lo,
+en Drøm i Foraarsjaket og Sko,
+
+og en Crocusblomst ved sin syttenaars Barm
+og en sød lille Haand, som var øm og varm. —
+
+Den kom mig imøde en Dag i Alléen,
+hvor Lindene endnu stod vaade af Sneen.
+
+Den rakte mig Haanden og rakte mig Munden,
+da troede jeg, Livet og Lykken var funden. —
+
+Det var i April, ak ja, i April!
+og Luften var lys som et længselsfuldt Smil.
+
+Aa, Herre min Gud, hvor de Dage dog gaar. —
+men Længslerne vaagner hver evige Vaar.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123109">
+<head>
+  <title>Den gamle Spillemand</title>
+  <firstline>Denne ilende Gniden paa de skurrende Strenge</firstline>
+  <source pages="30-31"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Denne ilende Gniden paa de skurrende Strenge
+og hans skælvende Røst, jeg vil huske det længe,
+det lød, som naar Træerne klagende gnide
+deres Grene mod hverandre ved Efteraarstide.
+
+Det lød, som naar Vindene piber gennem Sprækker
+i de ældgamle Huse, hvor det ryger og trækker.
+Det lød som en Sjæl, der forvirret og forjaget
+sine raadvilde Spørgsmaal for Skyerne klaged.
+
+<pb n="31" facs="036.jpg"/>Hvorfor skal jeg dog leve? Hvorfor fødtes jeg til Møje?
+Og hvor meget skal min mødige Sjæl endnu døje?
+Hans Stemme lød som Klangen af Glasskaars sprukne Klirren,
+
+og mod Himlen han vendte sine brustne Blikkes Stirren
+mens han sang med sin mimrende Mund uden Tænder
+og Violinen græd i hans rystende Hænder.
+
+Og jeg hører hans Røst i den sludfulde Gade
+naar Høstvinden hvirvler de visnende Blade
+mit Sind maa ha’ gemt den en Gang i sin Lade.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123110">
+<head>
+  <title>Pigen i Sommernatten</title>
+  <firstline>Jeg stjal mig bort fra Lyset og Lamperne og Larmen</firstline>
+  <source pages="32-33"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Jeg stjal mig bort fra Lyset og Lamperne og Larmen. —
+Nu aabner jeg mit Vindu’ og læner mig til Karmen
+og drikker Nattens Aande i lange, dybe Drag.
+Mit Hjerte! Hvor du hamrer med længselsfulde Slag!
+
+Hvor alting dog er stille! Min Kind, hvor du dog brænder!
+Nu hvisker jeg i Natten et Navn, som ingen kender.
+Jeg ved en Plet derude — — men hyss! Hvad dér er sket,
+har Blomsterne i Græsset og Stjernerne kun set.
+
+<pb n="33" facs="038.jpg"/>Og Blomsten røber intet og Stjernen tier stille.
+Aa, vidste I, Veninder, af hvilken Trolddomskilde
+mit Blik har øst i Aften den ømme, dybe Fryd,
+hvorom I alle sagde, den var min bedste Pryd!
+
+Som én der gaar i Søvne, jeg gik blandt mine Gæster —
+og spurgte de i Øster, saa svarte jeg i Vester.
+Men saa jeg mig i Spejlet, da spurgte jeg saa tit:
+det lykkelige Ansigt derinde — — er det mit?
+
+Saa var det, at jeg stjal mig fra Lamperne og Legen. —
+Nu hvisker jeg i Natten: Min Elskede! Min Egen!
+Din Mund! Og dine Øjne! Og begges stumme Bøn!
+Aa, det er sandt, at Lykke og Kærlighed gør skøn!
+
+Mit Hjerte, hvor du hamrer! Min Kind, hvor du dog brænder!
+Nu kysser jeg dit Ansigt, som ingen anden kender. — —
+Min Egen! Om du vidste — —! Aa, var du her min Skat!
+Men hvor du er — jeg sender dig tusende Godnat!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123111">
+<head>
+  <title>Snevejr</title>
+  <firstline>Nu daler Sneen tyst og stor</firstline>
+  <source pages="34-35"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Nu daler Sneen tyst og stor,
+giv Tid!
+Nu bliver snart den brune Jord
+saa hvid.
+Naar Vintren med sin hvide Kunst
+faar skabt af Høstens Taagedunst
+sin rene Marmorramme,
+er hele Verden blevet ny,
+den før saa graa og skidne By
+er ikke mer den samme.
+
+<pb n="35" facs="040.jpg"/>Nu leger Millioner Fnugg
+Tagfat,
+de skænker dig saa bred og smuk
+en Hat,
+dit Øje straaler dobbelt rigt,
+og du er selv et Vinterdigt,
+der fødes midt paa Gaden,
+mens Sneen svæver om dit Haar
+og smelter paa din Mund og slaar
+sin Kaabe over Staden.
+
+Og Staden ligger dobbelt lun
+og ler
+bag Vinterkaabens kolde Dun
+og Fjer.
+Karetens Rumlen høres hult,
+og Lygteskæret falder gult
+paa Gadens hvide Klæde
+saa lydløs er din lette Gang,
+din Stemme som en dæmpet Sang
+og stille al min Glæde.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123112">
+<head>
+  <title>Sne i By</title>
+  <firstline>Hvad er det I hvisker, i flyvende Fnugg</firstline>
+  <source pages="36-37"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvad er det I hvisker, i flyvende Fnugg,
+som smelter og dør for en Pigemunds Suk,
+som daler paa Kongens og Tiggerens Hat
+og bygger en Æventyrstad paa en Nat?
+
+Hvad er det I hvisker paa Flugt mod vor By,
+I talløse Bud fra den iskolde Sky?
+Hvad hvisker I om under Stjernernes Net,
+I Frostnattens Alfer, som sværmer saa tæt?
+
+<pb n="37" facs="042.jpg"/>Hvad er det I hvisker, I puslende smaa?
+Jeg staar ved mit Vindu og undres derpaa.
+I Vinternatsblomster, som smælter saa tyst,
+Hvad er det I hvisker med leende Røst?
+
+Mens rastløs I tætter vor Julekvældshal,
+der ligger saa lunt i sin iskolde Skal,
+baade munter og tyst, baade kølig og varm,
+en levende Mø i en Marmorguds Arm — —!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123113" ignore-tests="space-before-exclamation">
+<head>
+  <title>Vort Hjerte</title>
+  <subtitle>Jul 1941</subtitle>
+  <firstline>Hvorfor lukker du dit Hjertes Dør</firstline>
+  <dates>
+    <event>1941-12</event>
+  </dates>
+  <source pages="38-40"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvorfor lukker du dit Hjertes Dør?
+Svar Anna, svar — — —
+Vil du aldrig aabne det som før?
+Svar Anna, svar — — —
+Slukte er vor Sommers Minder vendt tilbage
+som et Skyggetog af lysforladte Dage
+og igen er Solen slugt af Mørkets Drage.
+Hører du det Anna, svar — — — !
+
+<pb n="39" facs="044.jpg"/>Kommer du den gamle Bøn i Hu?
+Svar Anna, svar — — —
+midt i Hadets Nat og Hjertets Gru
+svar Anna, svar — — —
+I den Mørkets Brønd, hvor Haabet ej kan bunde
+skal dog ej vor Hjertes Verden gaa til Grunde.
+Husker du din Barndoms: „Fri os fra det Onde“.
+Hører du det Anna, svar — — —
+
+Glem dit Hjertes lille Saar og Trods.
+Svar Anna, svar — — —
+Ingenting kan skille dig og os.
+Svar Anna, svar — — —
+Saadan var det jo fra den Gang du var lille,
+at vort Hjerte vidste, hvad dit Hjerte vilde.
+Der har nu som før Fornyelsen sin Kilde.
+Hører du det Anna, svar — — —
+
+<pb n="40" facs="045.jpg"/>Kan du, Lysets Pige, være ond?
+Svar Anna, svar — — —!
+Saaret var dit Hjerte uden Grund.
+Svar Anna, svar — — —!
+Blindt mod Ragnarok det gamle Aar henskrider,
+har dit Hjertes Kilde aabnet sig omsider?
+Lysets Brønde flyder nu og alle Tider — — —
+Hører du det Anna, svar — — — !
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123114">
+<head>
+  <title>Juleaften</title>
+  <subtitle>Jul 1896</subtitle>
+  <firstline>Paa „lille Juleaften“ begyndte det — dog nej</firstline>
+  <dates>
+    <event>1896-12</event>
+  </dates>
+  <source pages="41-44"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa „lille Juleaften“ begyndte det — dog nej,
+Begyndelsen var Sneen og Kanerne og Frosten.
+Saa var der „Ønskesedlen“. Saa rejste Far sin Vej.
+Saa kom der store Pakker hver Formiddag med Posten.
+
+Og saa? Saa var der Dage, hvor alle fo’r med Svig.
+Og Skabe, som blev fyldte, og Skuffer, som blev lukket,
+og hvor man kom, fo’r nogen i Vejret med et Skrig,
+og Klejnerne blev dyppet og Grisene blev stukket.
+
+<pb n="42" facs="047.jpg"/>Men „lille Juleaften“, O, hvem der da fik Lov
+at følge Far til Skoven. Man glemmer jo og ældes,
+men mon man skulde glemme den højtidsfulde Skov
+paa „lille Juleaften“, naar Granen skulde fældes?
+
+Der stod de strunke Graner i Række og Geled
+og bar paa deres Grene en Julesne, hvis Mage
+(saa ren og dejlig var den) jeg intet andet Sted
+kan huske, nogensinde jeg saa’ i mine Dage.
+
+Saa fin, saa festlig var den. Da klang det første Hug,
+og Øksen skar i Barken og Saven bed i Veddet,
+og Granen stod og rysted og drog sit sidste Suk
+og segned som en Kriger, der falder i Geleddet.
+
+Et glimrende Triumftog, da den blev baaret hjem.
+En Tur igennem Driver, hvor man sank i til Knæet.
+Og se, fra alle Vinduer stak Barneho’der frem
+og jublede — Hurra’a, der kommer Juletræet.
+
+<pb n="43" facs="048.jpg"/>Og siden, kan Du huske? Naar Lamperne blev tændt
+og Stuen blev et Værksted, hvor Æbler blev forgyldte
+og Figenkasser aabnet og Svedskeposer vendt
+og Roser sat paa Stilke og Kræmmerhuse fyldte.
+
+Og husker Du saa Natten? Din hede Barnekind,
+og hvad Du saa i Drømme, nu kender Du jo Sorgen
+og Skuffelsen og Verden. Men tænk at slumre ind
+og hviske til sit Hjerte: Nu kommer det, i Morgen.
+
+Da vaagnede Du tidlig. Alt var saa sælsomt tyst.
+Dit Hjerte slog af Lykke. Du laa med Smil om Munden
+og hørte Huset vaagne, og saa’ det blive lyst
+og vidste, at nu kom det. Thi Julen var oprunden.
+
+Ja Julen, Juleaften! Ak, Æventyrets Ord!
+Jul, Juleaften, sig dem, og fyld din Sjæl med Minder.
+Og syng Din Barndoms Salmer. Og husk Din Fa’r og Mo’r,
+og se de klare Øjne omkring Dig, hvor de skinner.
+
+<pb n="44" facs="049.jpg"/>Den Dreng, Du dunkelt husker, maaske han nu er Fa’r.
+Den Pige, som sang Salmer engang om Juletræet,
+kan hænde, nu hun synger de samme, mens hun har
+en krøllet Purk i Haanden og endnu en paa Knæet.
+
+Kan hænde — og kan hænde, det kun blev graat i graat.
+Hvem veed, hvad der kan skjules i Hjerter og i Hjerner?
+Men sæt, at der nu ogsaa er mere ondt end godt —
+var Julenattens Himmel saa mindre fuld af Stjerner?
+
+Og slap Du ikke gerne et Øjeblik den Skat
+af surt erhvervet Visdom, Du samled Dig i Tiden,
+i Fald Du kunde sove som Barn en Julenat
+og vaagne Julemorgen som den Gang, Du var liden?
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123115">
+<head>
+  <title>Mørke Dage</title>
+  <subtitle>Jul 1918</subtitle>
+  <firstline>Roser blomstrer i Julesne</firstline>
+  <dates>
+    <event>1918-12</event>
+  </dates>
+  <source pages="45-46"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Roser blomstrer i Julesne
+midt i de mørke Dage.
+Underligt var det Syn at se!
+Hærd dit Hjerte i Gru og Ve,
+se dig aldrig tilbage!
+
+Frygteligt var dit Aasyn, Gud
+midt i de mørke Dage!
+Død hed Englen du sendte ud,
+Hævn og Had var dit Julebud,
+fyldte Verden med Klage.
+
+<pb n="46" facs="051.jpg"/>Døden gik over Vredens Jord
+midt i de mørke Dage.
+Ingen ved dog, forgrædte Mo’r,
+hvad der under dit Hjerte gror,
+se dig aldrig tilbage!
+
+Græd et Barn i et plyndret Hjem
+midt i de mørke Dage?
+Staar en Stalddør i Nat paa Klem?
+Hyrder stirrer mod Betlehem,
+Stjerner staar over Tage.
+
+Lyt, o lyt, gennem Angst og Nød
+midt i de mørke Dage!
+Kærligheden, Maria sød,
+o, bered den dit Foraarsskød,
+bring os Vaaren tilbage!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123116">
+<head>
+  <title>Adam</title>
+  <subtitle>Et Julekvad</subtitle>
+  <firstline>Det var en Morgen ved Edens Flod</firstline>
+  <source pages="47-50"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det var en Morgen ved Edens Flod —
+Paa Græsset nøgne ung Eva stod.
+    Sit Haar hun løfter,
+    fra blanke Kløfter
+    ja, blanke Kløfter
+    af Kød og Blod.
+
+I Morgenlyset al Verden svam —
+ung Eva løfter sit Blik mod ham,
+    ja, hun og Manden
+    saa’ paa hinanden
+    og rejste Panden
+    urørt af Skam.
+
+<pb n="48" facs="053.jpg"/>Det var en Morgen i Edens Vaar,
+før Adam kendte sin Hverdags Kaar —
+    Men Slangen bed ham
+    og Giften sved ham,
+    ja, sved og sled ham
+    i tusend Aar.
+
+Der kom en Morgen, hans Øjne saa’
+en slidt Morlille for Spejlet staa —
+    Ak, over Issen
+    var Kransen vissen,
+    ja, hærget Issen
+    og Totten graa.
+
+For Nornen træder sin løbske Rok,
+og Tiden plyndrer den friske Lok.
+    Ja, uden Naade,
+    og uden Maade,
+    til denne Vaade
+    har varet nok.
+
+<pb n="49" facs="054.jpg"/>Da er der, Adam, kun et du ved:
+du kom af Jorden, du skal derned
+    at sove, sove,
+    det er Guds Love
+    for Kød og Skove
+    i Evighed.
+
+Men Nornerokken har Tenen fuld,
+og sunkne Skove saar Frø i Muld,
+    og Søn skal arve
+    sin Faders Harve
+    og Datter farve
+    sin Moders Uld.
+
+Dø skal du, Adam, berøvet alt.
+Din Sagas Plager blev aldrig talt.
+    Men fra din Svange
+    gaar Hymneklange.
+    Ej Død og Slange
+    din Sæd fik kvalt.
+
+<pb n="50" facs="055.jpg"/>En Stjerne over dit Telttag staar —
+O, Verdens yngste og blide Vaar!
+    Det leer og lokker,
+    hvor Vuggen rokker,
+    mens Julens Klokker
+    i Mulmet slaar —
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123117">
+<head>
+  <title>Det gamle Træ i Strædet</title>
+  <firstline>Det gamle Træ i Strædet</firstline>
+  <source pages="51-53"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det gamle Træ i Strædet,
+det kønne, gamle Træ,
+som har saa mange glædet
+og ydet Spurve Læ,
+det Træ, som ej var ældet,
+trods Seklerne, det saa,
+det blev i Aftes fældet
+med Foraarsknopper paa.
+
+Det var, mens Vintren flygter
+og Dagen dvæle vil,
+og Strædets tavse Lygter
+saa tankefulde til.
+<pb n="52" facs="057.jpg"/>Men Kirketaarnets Malme
+istemte, da det faldt,
+saa skøn en Aftensalme,
+og Bedeslag blev talt.
+
+De kendte mange Rygter
+om Lykkens Tærningspil,
+de Strædets tavse Lygter,
+som tankefuldt saa til;
+Sagn, som i Skrifter findes
+om Pest og Ildebrand —
+en kunde dunkelt mindes
+et Æventyr om Tran.
+
+En anden kunde melde
+om Krig og Hungersaar.
+Men hvem skal nu fortælle
+om Evighed og Vaar,
+nu Spurven husvild føjter,
+og ingen Solsort glad
+sin Aftentrille fløjter,
+skjult af det svale Blad —?
+
+<pb n="53" facs="058.jpg"/>Gud ved, hvorfor de gjorde
+det gamle Træ Fortræd?
+Med Foraarsknopper store
+de slæbte det afsted.
+Det var blandt blege Synder
+en Salmetone from,
+en brusende Forkynder,
+hver Gang et Foraar kom.
+
+Da steg dets Solsorttrille
+mod Aftenhimlen blank.
+Det stod og brændte stille,
+naar Bølgen atter sank.
+Det havde Slægter glædet,
+mens Tiden gik sin Gang.
+Hvem skal nu minde Strædet
+om Alnaturens Sang?
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123118">
+<head>
+  <title>Slyng ud din Sæd</title>
+  <firstline>Slyng ud din Sæd, du danske Mand</firstline>
+  <source pages="54-57"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Slyng ud din Sæd, du danske Mand,
+og se dig ud langs Himmelrand.
+Saa langt din Sjæl henflyver frit,
+er Landet under Solen dit.
+
+En Arv, som gik fra Slægt til Slægt,
+er givet dig i Varetægt
+og hvo, der værner Arven tro,
+i Eftertid hans Sjæl skal gro.
+
+<pb n="55" facs="060.jpg"/>Men den, der for Minutters Tarv
+opofrer Slægtens ædle Arv,
+hans Sønner skal fornægte ham
+og Døtre mindes ham med Skam.
+
+Værn, danske Mand, din Arv med Lov,
+kun Dyret nærer sig ved Rov.
+Lad aldrig dem, der kun er Krop,
+faa Lov at æde Arven op.
+
+Den gamle Pil ved Aaens Bred
+lad den faa Lov at staa i Fred.
+I hundred Aar mod Storm den stred,
+den er en Arv af Trofasthed.
+
+Forvar den Høj, hvor Fædres Ben
+blev gravlagt under Kampesten.
+Der rækker os vor Oldtids Aand
+henover tusind Aar sin Haand.
+
+<pb n="56" facs="061.jpg"/>Beskyt det vilde Svanepar.
+En Svanerede Danmark <i>var</i>.
+Lad Sønner skue højt i Sky
+den vilde Svaneflok paany.
+
+Hvi vil du, Mand, som selv er mæt,
+udrydde Luftens stolte Æt,
+fordi en Rovfugl henter sig
+udi din Hønsesti en Steg?
+
+Det er en grum og graadig Slægt,
+som vejer alt paa Vindings Vægt.
+Hvad hjælper velfyldt Pung og Vom,
+naar Sønnen finder Marken tom?
+
+Det er dog skønt ved Vig og Bugt
+at følge Hejrens Aftenflugt
+og lytte til den Agerkok,
+som kagler for sin Hønseflok.
+
+<pb n="57" facs="062.jpg"/>Hver Birkelund, hver Poppelrad
+med Søstretrær, som følges ad,
+er Templer for en evig Aand,
+som virker skjult sit Klædebon.
+
+Træd ind og slut den gamle Pagt
+med Alnaturens Skabermagt,
+luk op din Sans og løs din Sjæl
+fra Egennyttens Tøjerpæl.
+
+Kun den er rig, hvis Sjæl er fri,
+han høster Skønhed paa hver Sti,
+det er kun sjælfuld Kærlighed,
+som ejer Danmarks Herlighed.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123119">
+<head>
+  <title>Violin</title>
+  <firstline>Din Stemme er saa lille</firstline>
+  <source pages="58-60"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Din Stemme er saa lille,
+saa bristende spæd og fin,
+og Aftenen er saa stille — —
+Hvem er du, Violin?
+
+En elsket Røst, jeg glemte?
+En Graad, jeg hørte? Hvor?
+En Streng mit Hjerte stemte?
+Naar? Naar?
+
+<pb n="59" facs="064.jpg"/>Jeg taaler ikke at græde.
+Ti! Ti!
+Hører du, lille spæde,
+bristende Melodi.
+
+Du burde tie stille
+baade Dag og Nat
+og aldrig mere spille
+saa ensom og forladt.
+
+For jeg havde glemt, hvor det hændte
+og naar vi fulgtes ad.
+Men der hvor Vejen endte
+grønnes i Nat et Blad.
+
+Risler det? Er det en Kilde?
+Rørte du ved mit Haar?
+Hvor dine Hænder er milde!
+Vaar! Vaar! Vaar!
+
+<pb n="60" facs="065.jpg"/>Jamen, lille spæde,
+bristende Melodi,
+jeg taaler ikke den Glæde —
+Ti! Ti! Ti!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123120">
+<head>
+  <title>Dugg</title>
+  <subtitle>Vise</subtitle>
+  <firstline>Du sad i grønne Sale</firstline>
+  <source pages="61-62"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du sad i grønne Sale
+og spredte blid og mat
+Duggdraaber fra din svale
+Kvindeligheds Nat.
+
+Der stod en støvet Burre
+hvis Blomst var gaaet i Frø
+den hørte Duer kurre
+fjernt fra Cytheres Ø.
+
+<pb n="62" facs="067.jpg"/>Du spandt en sølvgraa Kaabe
+omkring dens tusend Fnugg
+der tindrer Draabe ved Draabe
+din Kvindeaandes Dugg.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123121">
+<head>
+  <title>Siesta</title>
+  <firstline>Den unge Frue bader sig i Solen</firstline>
+  <source pages="63-64"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den unge Frue bader sig i Solen,
+Spirea staar i Blomster rundt omkring,
+med Nakken hvilende paa Havestolen
+hun drømmer blot og siger ingen Ting.
+
+Hun hører Plask og atter Plask fra Søen,
+mens Svalen fanger Fluer rundt omkring,
+en Glente gaar i Kredse over Øen,
+hun drømmer blot og siger ingen Ting.
+
+<pb n="64" facs="069.jpg"/>Hun hører Vinden suse over Skoven,
+og Blikket svæver langt og vidt omkring,
+hist Himmelbjerget med sit Taarn foroven,
+hun drømmer blot og siger ingen Ting.
+
+Og fra Spireabuskens Blomster strømmer
+en flygtig Duft af Honning rundt omkring.
+Om nogen anede, hvad Fruen drømmer!
+Hun drømmer — — men hun siger ingen Ting.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123122">
+<head>
+  <title>Til Olaf Hansen</title>
+  <subtitle>28. December 1930</subtitle>
+  <firstline>Med Sæde paa en Stente</firstline>
+  <dates>
+    <event>1930-12-28</event>
+  </dates>
+  <source pages="65-66"/>
+  <keywords>hanseno</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med Sæde paa en Stente
+fjernt fra den brede Vej
+en ensom Sanger rører
+sin rene Strengeleg
+
+Blidt tolker han den Vunde
+som skjult i Sjælen groer;
+den stumme Ve faar Stemme
+i høstlig stille Ord
+
+<pb n="66" facs="071.jpg"/>Det er som dulgt det bløder
+naar Strengene han slaar.
+Vi mindes Aage og Else
+og Svend i Rosengaard
+
+Saa simpel er hans Vise,
+saa adelig hans Æt
+Og derfor er du elsket,
+Olaf fra Videslet.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123123">
+<head>
+  <title>Til Vinen efter Novalis</title>
+  <firstline>Han blev paa grønne Bjerge baaret</firstline>
+  <notes>
+    <note editorial="true">Gendigtning af Novalis’ <xref type="translation" poem="novalis2005060501"/>.</note>
+  </notes>
+  <source pages="67-70"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Han blev paa grønne Bjerge baaret,
+den Gud, som har os Himlen bragt,
+og Solen har til Søn ham kaaret
+og indgydt ham sin Flammes Magt.
+
+Mens tusend Lærketriller klinger
+undfanges han i Vaarens Skød,
+men Barnet mellem Frugter springer
+guldkindet under Høstens Glød
+
+<pb n="68" facs="073.jpg"/>I dybe, dunkle Kældergange
+hans trange Barnevugge staar.
+Der drømmer han om Sejerssange,
+mens brusende hans Hjerte slaar.
+
+Men ingen nærmer sig hans Fængsel,
+naar Ungdomskraften presser paa
+den sprænger i ubændig Længsel,
+ukuelig, hver Bolt og Slaa
+
+Thi rundt omkring den drømmebundne
+usynlige Drabanter staar
+og svinger Lanser, luftomvundne,
+mod hver som over Tærsklen naar
+
+Lad hvo, som vil, hans Præster smæde!
+Han skal dog høre deres Bøn
+og sejrrig ud i Lyset træde
+en straaleøjet Solens Søn
+
+<pb n="69" facs="074.jpg"/>Udløst af Drømmens dunkle Ulmen
+han aabenbarer dem sin Aand,
+klædt i Krystal. En Roses Svulmen
+er Pagtens Tegn i Gudens Haand
+
+Begejstret hans Disciple sjunger
+paa jublende Bakkanters Vis,
+og om ham laller tusend Tunger
+berusede hans Lov og Pris
+
+Hans Sjæl udsprudler Væld og Straaler,
+som gennemfunkler Verdens Krans.
+Og Elskov nipper af hans Skaaler
+og er for alle Tider hans
+
+Højt Digteren hans Almagt priser
+for evigt med hans Aand i Pagt
+udsjungende i drukne Viser
+sit Herskabs Liflighed og Pragt
+
+<pb n="70" facs="075.jpg"/>Sin Sangerløn til Gudens Ære
+han kræver af hver dejlig Mund.
+For denne Ret han selv skal være
+Herold til Tidens sidste Stund.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123124">
+<head>
+  <title>Til Sophus Claussen</title>
+  <subtitle>Evoe!</subtitle>
+  <firstline>Skum og skyomhyllet</firstline>
+  <source pages="71-74"/>
+  <keywords>claussen</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Skum og skyomhyllet,
+med sin Vrist beskyllet,
+strækker Pileøen
+Taaen ud i Søen.
+
+Med dens Gren for Munden
+sprang en Faun fra Lunden.
+Eros skal nu eje
+Falsters Foraarsveje.
+
+<pb n="72" facs="077.jpg"/>Tys! Der bliver dæmpet
+kysset, leet og kæmpet
+Hyrdefløjtens Triller
+blander sig med Kilder.
+
+Kækt skal her en jordisk,
+østersøsk og nordisk
+Muse rosekranses —
+Evoe! Her danses!
+
+Smæld af unge Faner!
+Gry og Gal af Haner!
+Skanser bliver stormet
+Skønhed skabt og formet.
+
+Men nu rejser hornet
+Pan sig op af Kornet.
+Pan vil hed i Panden
+stanges, helst med Fanden.
+
+<pb n="73" facs="078.jpg"/>Helved vil han storme,
+nye Syner forme,
+favne, gennemgløde
+selv det golde Øde.
+
+Paradis maa tabes
+for at ny kan skabes.
+Pan vil i sin Kumme
+se en ny Vin skumme.
+
+Farver lig Opalen
+skifter i Pokalen.
+Asien og Antiken
+blander Blod i Drikken.
+
+Søn af Pan vi mødes
+der, hvor Vaaren fødes,
+genses midt i Riget
+under Pilediget.
+
+<pb n="74" facs="079.jpg"/>Myst du var ved Messen
+Gudens Smed ved Essen,
+Svinger af hans Fakkel,
+Præst ved hans Orakel.
+
+Den, som i hans Haller
+sleb af Bjergkrystaller
+Versets ædle Kummer,
+hvor hans Drue skummer.
+
+Se! Et evigt Rige
+udgaar fra dit Dige!
+Skønt dets Skygger vokser
+over Græs og Okser.
+
+Kom! Din Lok skal kranses,
+Evoe! her danses!
+Før dit Rør for Munden!
+Fager lyser Lunden —
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123125">
+<head>
+  <title>Med i Vaaren</title>
+  <subtitle>Til Johs. V. Jensen. 1913</subtitle>
+  <firstline>Og det var Efteraar udi Danmark</firstline>
+  <dates>
+    <event>1913</event>
+  </dates>
+  <source pages="75-76"/>
+  <keywords>jensenjv</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Og det var Efteraar udi Danmark.
+Og det var Vinter i Danmarks Skov.
+Faafængte Farver, o, saa diskrete,
+med Kløgt og Finhed blev tilberedte,
+men under Mulden et Foraar sov.
+
+Og der var Krager, som skreg i Danmark
+om varig Kulde og Vinternød.
+Men gennem Vintrenes Stjernenætter
+Urasken endnu sin Krone fletter,
+og Vaar besejrer den blege Død.
+
+<pb n="76" facs="081.jpg"/>Men Skaden skræpper saa stygt i Danmark
+Og Kragen skriger af sulten Savn.
+Lad Skader skræppe, lad Krager skrige
+To Øjne saa jeg saa sødmerige,
+og det var Freja med udbredt Favn.
+
+O, hulde Vaar i det svale Danmark!
+Du kalder, Due, i Danmarks Skov!
+Den Haglvejrsstormer, saa haardt han sejler,
+han er, o Danmark, i Nat din Bejler —
+se, Mulden yngler om Bondens Plov.
+
+Rigt yngler Muld i det nye Danmark.
+Nu vandrer Vaar i den danske Skov.
+Men hendes Hjerte vil ikke vente;
+thi Vaar i Danmark er <i>Sakramente</i>,
+og hvo, som tøver, faar ikke Lov.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123126">
+<head>
+  <title>Til Marinus Børup</title>
+  <firstline>Over Marker og muldrige Enge</firstline>
+  <source pages="77-78"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Over Marker og muldrige Enge
+fløj den Due, du sendte mig, Ven.
+Der staar Høstsol i Dag om min Længe.
+Men jeg lytter til vaarlige Strenge,
+hvor min Ungdomsdrøm blomstrer igen.
+
+Vi skal miste den Mark, vi har mejet,
+og velsigne et kommende Gry.
+Vi skal græde for Toner, vi ejed — —
+men paa Marker, som Storme har fejet,
+skal vi møde vor Ungdom paany.
+
+<pb n="78" facs="083.jpg"/>Vær velsignet, du Søn af en Glæde,
+som jeg ejed i Gryet en Gang!
+Over Danmark gaar Toner i Kæde — —
+Vi er med, vi er lønlig til Stede,
+hver Gang Danmark udløser sin Sang.
+
+Jeg annammer den Due, du sender
+fra en Rede af Græs i dit Sind.
+For du staar jo med Dræet i Hænder
+paa den grønneste Græsmark, jeg kender —
+Du har vundet mit Hjerte — træd ind!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123127">
+<head>
+  <title>Til Jeppe Aakjær</title>
+  <subtitle>Ved hans Død</subtitle>
+  <firstline>Saa tog den Jord, han havde kær</firstline>
+  <source pages="79-81"/>
+  <keywords>aakjaer</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Saa tog den Jord, han havde kær,
+sin djærve Søn tilbage!
+Thi altid var han Jorden nær
+til nu fra Barndoms Dage.
+Blandt Klydeklynk og Vibeskrig
+var Hyrdedrengen hovedrig.
+Et Kongerige var hans Kjær
+fordi hans Sjæl var Jorden nær.
+
+<pb n="80" facs="085.jpg"/>Naturen som vi lever i,
+har Kilder, vi skal drikke,
+Men mangen Sjæl gaar kold forbi
+og ænser dem slet ikke.
+Han drak sig hos sin Moder karsk
+og ingen Vinter var saa barsk,
+at Kilden i hans Sjæl frøs til ...
+Det rækker langt, det Strengespil.
+
+De vante Ting, vi trives blandt,
+ved ham blev ny og unge.
+Den stumme Aand sin Stemme fandt
+og fødtes paa hans Tunge.
+Han gav sig til Naturen hen,
+sin Sundhed gav den ham igen.
+Af dette Favntag fødtes Kvad,
+som har gjort Danmarks Hjerte glad.
+
+Nu har du lagt dig, djærve Bror,
+forladt os for at sove.
+Men Livet bliver ved paa Jord
+og lyder visse Love.
+<pb n="81" facs="086.jpg"/>Den Vej, hvor du har traadt din Gang,
+staar blomstrende af Digt og Sang.
+Thi skal din Sæd i Danmark gro,
+fordi din Sjæl blev Danmark tro!
+
+Ja, Jorden tog, hvad Jorden gav,
+og ham blev meget givet.
+Og langs vor Vej staar Grav ved Grav
+og om os bruser Livet.
+Men over os en Tavshed staar,
+hvor Stjerner mellem Stjerner gaar.
+Der sænker vi de Faldne ned ...
+Sov vel! I Altets Evighed.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123128">
+<head>
+  <title>Til Erik Axel Karlfeldt</title>
+  <subtitle>Ved hans Død</subtitle>
+  <firstline>En Hilsen fra Danmark til Dalarnes Søn</firstline>
+  <source pages="82"/>
+  <keywords>karlfeldt</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Hilsen fra Danmark til Dalarnes Søn ....
+    Fortryllende Sanger! Din Røst er forstummet!
+Før Birken fik Rakler og Engen blev grøn,
+    forsvandt du blandt straalende Stjerner i Rummet!
+Men er du end vandret blandt Stjernerne ind,
+    dit Folk skal dog kende sig selv i dit Sind;
+og smuldrer dit Ler under Gravhøjens Laag,
+    for stedse dog toner i Fædrenes Sprog
+din stolte og frie og sangglade Røst ....
+    En Hilsen fra Danmark! En Krans paa hans Bryst!
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123129">
+<head>
+  <title>Ved Georg Brandes’ Død</title>
+  <firstline>En Flamme talte fra Tjørnens Stamme</firstline>
+  <source pages="83-84"/>
+  <keywords>brandes</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+En Flamme talte fra Tjørnens Stamme
+og Jahve var i den blanke Brand.
+Han var i Danmark en Tjørn i Flamme,
+en Jahvegnist paa en nordisk Strand.
+Mod Døgnets Graasind hans Ildsjæl stred.
+Nu er det knitrende Baal brændt ned.
+En Bane trodsig mod Graaet trukket
+med Guld og Gnister!
+                    Nu er den slukket.
+
+<pb n="84" facs="089.jpg"/>Tag mod ham, Pan, i de dunkle Skove,
+hvor Kilder risler og Græsset gror!
+Utrættelige, der skal du sove
+imellem Tavshedens Stjernebroer.
+Men knebles Tanke og knægtes Aand,
+og sukker Sandhed i Trællebaand,
+skal Frygtløsheden mod Mørket svinge
+hans lynende Damascenerklinge.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123130">
+<head>
+  <title>Harald Høffding</title>
+  <firstline>Tanken som Persiens Adel har sanddrue Læber</firstline>
+  <source pages="85-86"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Tanken som Persiens Adel har sanddrue Læber,
+Klarhed er Maalet, mod hvilket uselvisk den stræber.
+
+Ædlest blandt Glæder er den, Erkendelsen skænker,
+den skal Sandheden unde den frygtløse Tænker.
+
+Ingen skal røre dens straalende Stjerne med Haanden,
+men den skal adle sin viede Tjener i Aanden.
+
+<pb n="86" facs="091.jpg"/>Rense hans Sjæl og præge hans Træk med sit Stempel,
+saa et forkrænkeligt Leer vorder det Eviges Tempel.
+
+Freden skal bo, hvor tugtede Tanker har stormet —
+Intet er skønt som et Aasyn, Aand har udformet.
+</poetry>
+</body>
+</text>
+
+<text id="holstein2026123131">
+<head>
+  <firstline>Ja, jeg er Troende</firstline>
+  <source pages="87"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ja, jeg er Troende,
+jeg tror paa det groende,
+min Tro kan blive svag
+men aldrig briste.
+Alt gror
+Nat og Dag.
+Og jeg tror
+til det sidste.
+</poetry>
+</body>
+</text>
+
+</workbody>
 </kalliopework>

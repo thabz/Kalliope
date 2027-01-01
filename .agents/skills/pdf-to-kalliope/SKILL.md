@@ -11,13 +11,26 @@ required review checkpoint, deliver it as a complete GitHub pull request.
 The task is not merely to extract readable text. The result must be a faithful,
 complete, source-backed and validated Kalliope edition.
 
+## Faksimilens ophav
+
+Kontrollér hver PDF fra første side, før omslag og krediteringssider
+eventuelt udelades. Se også skanningsmetadata. Registrér dokumenteret
+ophav i `source/@facsimile-by` efter `docs/xml-work-format.md`.
+Kontrollér forslag fra `tools/facsimile-credits` mod kilden. Vært og
+uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
+
 ## Scope
 
-The input is always a PDF representing a complete physical publication.
+For an issue-based import, read the issue and its comments before deciding
+what to include. Check both the GitHub parent relationship and links in the
+description for a parent issue. Read the parent and its comments even when
+the user supplied only the subissue. Record the issue numbers and the rules
+that affect selection, identifiers, facsimiles and continuations in the
+working checklist. If the issues conflict, flag the specific discrepancy
+before processing the affected material.
 
-The normal output is a complete Kalliope work XML. If facsimile pages are
-missing, stop the import immediately and deliver a blocked-import PR as
-specified below. Documenting the gap does not permit continued transcription.
+Inventory the entire available PDF, including imperfect scans. For omitted
+contributions follow the exceptions below and docs/xml-work-format.md.
 
 The normal deliverables are:
 
@@ -145,13 +158,22 @@ another edition, an existing transcription, memory, inference, metre or model
 generation. Marking a reconstruction in a note does not make it permissible.
 Record uncertainty without inventing a reading.
 
-### Missing facsimile pages: stop the import and deliver a PR
+### Missing facsimile pages and copyright
 
-As soon as a missing facsimile page or spread is discovered, stop all further
-OCR, transcription and proofreading for the import. This applies at every
-stage, including the initial inventory and final review. Do not continue with
-the remaining pages, fill the gap from another edition or declare the work
-complete. Resume only after the source gap has been resolved.
+Apply docs/xml-work-format.md § Udeladte bidrag i ufuldstændige værker.
+Continue inventory, OCR and both reviews for every publishable independent
+text. Never split a text or publish gaps caused by scanning. Check another
+copy of the same edition. Track unresolved omissions separately.
+
+These exceptions override all later completion, asset and checklist steps:
+deliver a mergeable PR for fully reviewed included texts, retain their quality
+flags and reviewer attestation, but keep the work incomplete. Never attest
+unseen pages. Only the editor identifies copyright restrictions. Do not
+investigate or assess rights. Apply the editor’s explicit exclusions to texts
+and images, including shared pages, uploads, sync and public links.
+Report exclusions, review scope and follow-up issues explicitly.
+
+Only if no independent text can be published, use this blocked handoff:
 
 Preserve the work already done as incomplete and document:
 
@@ -213,8 +235,7 @@ Do not invent a new person or work ID before searching the corpus.
 
 Inspect the entire publication before transcription.
 
-Check for missing pages and spreads. If any are discovered, immediately use
-the blocked-import handoff above instead of continuing the inventory or import.
+Record missing pages and affected texts throughout the inventory.
 
 Create a temporary page inventory covering every PDF page. Record at least:
 
@@ -271,6 +292,11 @@ Do not create Kalliope text entries for:
 
 - advertisements
 - the table of contents
+
+Record original contents pages and subscriber lists as facsimile links
+using `paratext` in the work or section head. Check the printed pages and
+transcribe other eligible leaves according to `docs/xml-work-format.md`.
+Keep literary dedications that are complete poems as texts.
 
 The table of contents may be used as supporting evidence for titles, ordering,
 authorship and completeness, but it is not itself included as a text.
@@ -369,7 +395,11 @@ save it at:
 public/images/<poet-id>/<work-id>-p2.jpg
 ```
 
-Preserve colour when the source is coloured.
+Preserve colour when the source is coloured. For `p2` and every other scanned
+full-page graphic shown on the work page, run `$prepare-kalliope-titlepage`
+separately as for `p1`. Check the design visually and promote only on QA
+`pass`, using each image's own destination. Never remove stamps from these
+graphics.
 
 Reference it from the work header using the current Kalliope image format. The
 established type for a front cover is `frontpage`:
@@ -379,6 +409,10 @@ established type for a front cover is `frontpage`:
   ...
 </picture>
 ```
+
+Editorial captions may contain verified facts only. Omit descriptions and
+interpretations of the image. Leave the caption empty when there are no
+additional facts to record.
 
 Do not create `p2` merely because the PDF contains an additional preliminary
 page. It must be a genuine cover or a clearly distinct graphic presentation of
@@ -462,6 +496,33 @@ Use the exact model if available, otherwise the documented model family.
 Use `model="unknown"` if the name is unavailable or cannot be published.
 Missing model details alone must never block attestation or completion.
 Still verify the independent review, its scope, outcome and completion time.
+
+### Coordinating a volume across fresh contexts
+
+For large imports, follow the single-volume and workload rules in
+`AGENTS.md`. The coordinator keeps the scope of the whole assignment and
+tracks progress outside the conversation. Use the existing page inventory,
+findings register and review checkpoint below. Keep a short record of the
+active volume, assigned ranges, outstanding checks and next action alongside
+them. Update it at handoffs and consult it after context compaction.
+
+- Start each delegated task with a fresh context when available. Give the
+  agent the issue, worktree, source and page mapping, relevant instructions,
+  precise scope, editing permissions and expected output. Assign one owner
+  to local processing so overlapping queues cannot start.
+- Keep page images and full OCR logs with the agents inspecting them. Ask
+  for a short account of coverage, findings with page references, unresolved
+  questions and paths to evidence. Inspect disputed readings directly.
+- Give the independent reviewer the draft and facsimiles without the
+  producer's preferred readings. If splitting the review, cover every page
+  and assign responsibility for text spanning range boundaries. Keep the
+  reviewer read-only and have the same reviewer recheck corrections.
+- Before moving on, reconcile the ranges and findings against the current
+  XML, verify the checkpoint and check the requested deliverables. Record
+  any concrete blocker and continue independent work under `AGENTS.md`.
+
+If delegation is unavailable, retain the same records and arrange the
+independent pass in a different session or model as required above.
 
 ## 4. Ignore the PDF's existing OCR layer
 
@@ -983,9 +1044,11 @@ poem. Never transcribe an ornament printed after the poem's final verse; in
 particular, do not add `---` or other ornament markup immediately before
 `</poetry>`.
 
-Always encode a printed row of separated asterisks as the centered non-verse
-line `<nonum><center>* * *</center></nonum>`, with a blank line on both sides.
-Never preserve OCR-dependent spacing between the asterisks.
+Check the scan for a single star, multiple ornaments or a single triangle
+split across OCR lines. Use `<asterism/>` for ⁂ and variant="raised",
+"lowered" or "flat" for spaced triples according to the middle star.
+Keep each group on one line with exactly one blank line on each side.
+Follow docs/xml-work-format.md for local, sourced spacing exceptions.
 
 ### Use stanza structure as a diagnostic
 
@@ -1475,8 +1538,7 @@ relevant information for the reader, following
 
 Continue processing the rest of the publication after recording a local
 uncertainty. Do not stop the entire import for an isolated doubt that can be
-reviewed manually later. Missing facsimile pages are not a local uncertainty;
-apply the immediate stop and blocked-import PR procedure above.
+reviewed manually later. Apply the missing-page procedure above to affected texts.
 
 Do not use the handoff as a substitute for ordinary research or proofreading.
 
@@ -1522,9 +1584,9 @@ not after every build.
 
 ## 17. Investigate translations and originals
 
-When the task includes inserting an identified original text for a translation,
-also use `$add-translation-original`; its rules govern version selection,
-source priority and the exact translation relation.
+Use `$add-translation-original` as soon as a possible translation or
+adaptation is discovered, even if the original is unknown. Follow its
+per-text inventory, second search for unresolved texts and final accounting.
 
 When a text appears to be translated, adapted or based on another work,
 actively investigate:
@@ -1561,6 +1623,9 @@ node tools/find-variant-candidates.js fdirs/<poet>/<work>.xml
 
 The work file is mandatory. The tool searches only for pairs involving that
 work, under each text's effective author, including anthology occurrences.
+For anonymous contributions also review the separate cross-author matches
+on identical normalized first lines. Check full texts and sources before
+changing attribution or variant links.
 It reads the XML directly and the existing JSONL corpus without a static build.
 See `docs/corpus-dataset.md` for the search rules and dataset limitations;
 `--json` produces a machine-readable report. Do not run a global corpus audit.
@@ -1904,7 +1969,7 @@ The complete pull request is the final deliverable.
 
 ## Definition of done
 
-For a stopped import with missing facsimile pages, completion of the handoff
+For an import with no publishable independent text, completion of the handoff
 means a draft PR documenting the gap and the preserved incomplete work, as
 specified above. The import itself remains blocked.
 
@@ -1991,6 +2056,8 @@ For a complete import, all applicable items below must be true:
       `$prepare-kalliope-titlepage`, and its final QA status is `pass`.
 - [ ] A genuine separate graphic front cover, when present, was extracted as
       `public/images/<poet-id>/<work-id>-p2.jpg`.
+- [ ] Each additional scanned work-page graphic, including `p2`, passed the
+      same geometry checks and visual inspection before promotion.
 - [ ] `p1` is the title page and `p2` is the optional front cover regardless of
       their order in the PDF.
 - [ ] The XML references the correct image basenames and current image types.

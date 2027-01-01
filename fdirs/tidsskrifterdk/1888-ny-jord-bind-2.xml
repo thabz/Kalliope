@@ -344,7 +344,7 @@ Er ble'et Frøkenpoet for Salonerne.
   <subtitle>Et Slutningskapitel.</subtitle>
   <firstline>Og endelig kom Bogen ud</firstline>
   <notes>
-    <note editorial="true">Titlen citerer vers 36 af Caput XII i Heinrich Heines <i>Deutschland. Ein Wintermärchen</i> (1844), <xref poem="heine2001102274,36"/>.</note>
+    <note editorial="true">Titlen citerer vers 36 af Caput XII i Heinrich Heines <i>Deutschland. Ein Wintermärchen</i> (1844), <xref poem="heine2001102274" target-verses="36"/>.</note>
   </notes>
   <source pages="165-168" facsimile-pages="171-174"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -525,7 +525,7 @@ med Digtere, Præster og ansete Mænd. —
 Det fattige Par slængte Værktøjet hen
 og faldt saa i Søvn, mens det talte de tjente Dukater.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 Gyngende Karme ruller ad parkbrede Veje,
 og Klokker af klingende Malm synger Solen til Ro; —
@@ -726,7 +726,7 @@ under sig gemmer
 Torsogudernes
 søndrede Lemmer. — —
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 — Jeg er ikke ene:
 trindt om jeg kender
@@ -776,7 +776,7 @@ Kartagos Ruiner?
 </content>
 </section>
 
-<text id="joergensen2026112911" author="joergensen" ignore-tests="comma-period">
+<text id="joergensen2026112911" author="joergensen" variant="joergensen2024060328" ignore-tests="comma-period">
 <head>
   <title>Marine</title>
   <firstline>Hav i Flager mod Stranden</firstline>

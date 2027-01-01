@@ -53,6 +53,11 @@ fejlagtig kreditering i `<source>` afklares, før signaturen fjernes.
 
 ## Kildevalg
 
+Biografier må kun indsættes som gengivelser af eksisterende biografitekster
+fra Kalliopes godkendte kilder. AI må aldrig forfatte, omskrive eller
+sammenstykke en biografi, heller ikke på grundlag af verificerede kilder.
+Hvis der ikke findes en biografitekst i en godkendt kilde, udelades biografien.
+
 For danske forfattere er <i>Dansk Biografisk Leksikon</i> (DBL) den foretrukne
 biografikilde. Hvis DBL ikke har et relevant opslag eller ikke giver en
 tilstrækkelig biografisk fremstilling, bruges en artikel fra Salmonsens
@@ -121,3 +126,8 @@ redaktionel markør, som fjernes ved rendering uden at ændre indholdet.
 Tilladte biografikilder er de ovennævnte leksika efter den angivne
 prioritering. Andre kræver brugerens godkendelse. Eksisterende biografier gennemgås ved bearbejdning,
 ikke som en automatisk global omskrivning.
+
+### Vershenvisninger i biografier
+
+Bevar kildens linktekst. Brug fx `<a poem="id" target-verses="15-16">V. 15–16</a>`.
+Hold `id` og `poem` fri for side- og versangivelser. Brug kun `verses` i Kalliope-noter.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="paludanmueller" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Jens</firstname>
+    <lastname>Paludan-Müller</lastname>
+  </name>
+  <!-- https://biografiskleksikon.lex.dk/Jens_Paludan-M%C3%BCller_-_teolog og https://www.gravsted.dk/person.php?navn=jenspaludan-muller -->
+  <period>
+    <born>
+      <date>1813-02-08</date>
+      <place>Kerteminde</place>
+    </born>
+    <dead>
+      <date>1899-06-29</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-28" reason="Dansk Biografisk Leksikon dokumenterer den posthume samling af digte uden entydig periodetilknytning."/>
+  <identifiers>
+    <gravsted-dk>jenspaludan-muller</gravsted-dk>
+  </identifiers>
+</person>

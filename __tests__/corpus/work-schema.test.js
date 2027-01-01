@@ -31,6 +31,13 @@ describe('kalliopework RELAX NG schema', () => {
     expect(() => validate(work.replace('<workhead>', '<workhead debut="true">'))).toThrow();
   });
 
+  it('requires a calendar date for unsuccessful searches on text', () => {
+    const dated = date => poetryWork('Vers').replace('<text ', `<text original-not-found-on="${date}" `);
+    expect(() => validate(dated('2024-02-29'))).not.toThrow();
+    expect(() => validate(dated('2025-02-29'))).toThrow();
+    expect(() => validate(dated('2025-01-01Z'))).toThrow();
+  });
+
   it('validates all tracked works', () => {
     const files = trackedWorkFilenames();
     expect(files.length).toBeGreaterThan(0);
@@ -281,7 +288,7 @@ describe('kalliopework RELAX NG schema', () => {
     }).not.toThrow();
   });
 
-  it('accepts one or more model proofreading attestations', () => {
+  it('accepts preserved model and manual proofreading attestations', () => {
     const xml = `
       <kalliopework id="1900" author="digter">
         <workhead>
@@ -289,6 +296,7 @@ describe('kalliopework RELAX NG schema', () => {
           <proofreadings>
             <proofreading model="gpt-5.6-sol" datetime="2026-09-01T21:00:00+02:00"/>
             <proofreading model="future-model" datetime="2027-01-02T03:04:05Z"/>
+            <proofreading reviewer="Jesper Christensen" datetime="2026-10-16T08:00:00+02:00"/>
           </proofreadings>
         </workhead>
       </kalliopework>
@@ -302,6 +310,9 @@ describe('kalliopework RELAX NG schema', () => {
     '<proofreading datetime="2026-09-01T21:00:00+02:00"/>',
     '<proofreading model="gpt-5.6-sol"/>',
     '<proofreading model="" datetime="2026-09-01T21:00:00+02:00"/>',
+    '<proofreading reviewer="" datetime="2026-10-16T08:00:00+02:00"/>',
+    '<proofreading reviewer="Jesper Christensen"/>',
+    '<proofreading model="gpt-6" reviewer="Jesper Christensen" datetime="2026-10-16T08:00:00+02:00"/>',
     '<proofreading model="gpt-5.6-sol" datetime="ikke-en-dato"/>',
     '<proofreading model="gpt-5.6-sol" datetime="2026-09-01T21:00:00+02:00" extra="nej"/>',
     '<proofreading model="gpt-5.6-sol" datetime="2026-09-01T21:00:00+02:00">tekst</proofreading>',
@@ -624,5 +635,21 @@ describe('kalliopework RELAX NG schema', () => {
         { input: xml, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] }
       );
     }).toThrow();
+  });
+});
+
+describe('missing-text', () => {
+  const validate = item => execFileSync('xmllint',
+    ['--noout', '--relaxng', 'schemas/kalliopework.rng', '-'], {
+      input: `<kalliopework id="1900" author="digter" status="incomplete"><workhead><title>Digte</title></workhead><workbody>${item}</workbody></kalliopework>`,
+      stdio: 'pipe',
+    });
+  it('kræver sider ved manglende digitalisering og forfatter ved ophavsret', () => {
+    const item = '<missing-text reason="facsimile" pages="158-159" issue="12"><title>Krigerfesten</title></missing-text>';
+    expect(() => validate(item)).not.toThrow();
+    expect(() => validate(item.replace(' pages="158-159"', ''))).toThrow();
+    const copyright = item.replace('facsimile" pages="158-159', 'copyright" review-year="2032');
+    expect(() => validate(copyright)).toThrow();
+    expect(() => validate(copyright.replace('</title>', '</title><author id="a">A</author>'))).not.toThrow();
   });
 });

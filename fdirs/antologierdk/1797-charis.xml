@@ -5,7 +5,6 @@
   <year>1797</year>
   <notes>
     <note editorial="true">Værkets indhold er gengivet i sin helhed med undtagelse af den indledende almanak.</note>
-    <note editorial="true">Facsimilen er udarbejdet af Niels Jensen fra Dansk Forfatterleksikon.</note>
   </notes>
   <errata status="none"/>
   <pagebreaks/>
@@ -14,7 +13,7 @@
       <transcription>Charis / for / 1797. // A. Flint del. et Sculp. / Kiöbenhavn hos J. F. Schultz.</transcription>
     </picture>
   </pictures>
-  <source href="https://archive.org/download/charis-1797/Charis_1797.pdf" facsimile="Charis_1797.pdf" facsimile-pages-num="213" facsimile-pages-offset="24">
+  <source facsimile-by="Niels Jensen" href="https://archive.org/download/charis-1797/Charis_1797.pdf" facsimile="Charis_1797.pdf" facsimile-pages-num="213" facsimile-pages-offset="24">
     <title>Charis for 1797</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <place>Kiöbenhavn</place>
@@ -382,7 +381,7 @@ vor Skiebne hviler tryg i Herrens Hænder!
 Vær sønlig fro, skiøndt alt kun Uvejr spaaer!
 En venlig Aften Tordendagen ender.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 O Tode! der med aldrig udtømt Aand
 fra Pindi Top nedsendte Spøg og Glæde!
@@ -485,7 +484,7 @@ Min Frydhavns stille Havblik, speilt i dig.
 </body>
 </text>
 
-<text id="anonym1700dk202610281001" author="anonym1700dk">
+<text id="rahbek202610281015" aliases="anonym1700dk202610281001" author="rahbek" variant="rahbek2020010457">
 <head>
   <title>Pollys Minde</title>
   <firstline>Nei! bort med Sange, bort med Dands</firstline>
@@ -906,7 +905,7 @@ han draabeviis har rækket mig i Livet,
 da smiil til ham i qvalfuldt Øjeblik:
 ”den Slumrende har ærlig Dig tilgivet!”
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 Dit Venneaasyn, Skiald! mit Hjerte spaaer:
 at ej selv lille Gave Du forskyder.
@@ -1518,6 +1517,7 @@ saa sømmer det Mænd i vort Norden.
     <place ref="mount-lebanon" relation="mentioned"/>
     <place ref="elbe" relation="mentioned"/>
     <place ref="tiber" relation="mentioned"/>
+    <place ref="dardanelles" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -1742,7 +1742,7 @@ Hver Blomst, som spirer paa dens Bred, er hans.
 Hans Skytsaand fletter ham en Myrtekrands,
 Som evig grønnes, evig ham skal pryde.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 Iil, Ven! hvor Pligter’s Stemme kalder dig!
 For Dig skal Glæder blomstre allevegne;
@@ -1968,7 +1968,7 @@ O Held mig! at dens hele Værd jeg kiender!
 Til Glæders Hjem forvandler sig vor Jord
 For den, der fandt en Kreds af ædle Venner.
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
 Ved Muser’s Altar fandt jeg ogsaa Dig,
 Retskafne Ven, som ærlig Haand mig rakte!
@@ -3055,7 +3055,7 @@ og stirre søsterlig mod Graven ned.
 En Taare trille skal fra hendes Øje,
 mens rørt hun sukker: ”hviil i Herrens Fred!”
 
-<nonum><center>* * *</center></nonum>
+<asterism variant="lowered"/>
 
     Jeg veed det, <w>Line!</w> Du Dig før udbeder,
 at til en Brudekrands det grønnes maae.

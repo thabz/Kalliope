@@ -126,9 +126,9 @@ export const samplePages = async (count, seed, scout, size = 5) => {
 const renderPage = async (pdf, root, number) => {
   const id = `page-${String(number).padStart(4, '0')}`;
   const prefix = path.join(root, '.render');
-  runCommand('pdftoppm', ['-f', String(number), '-singlefile', '-r', '300', '-png', pdf, prefix]);
-  const page = await preparePageImage(prefix + '.png', root, id, { dpi: 300 });
-  fs.unlinkSync(prefix + '.png');
+  runCommand('pdftoppm', ['-f', String(number), '-singlefile', '-r', '300', '-tiff', '-tiffcompression', 'none', pdf, prefix]);
+  const page = await preparePageImage(prefix + '.tif', root, id, { dpi: 300 });
+  fs.unlinkSync(prefix + '.tif');
   return { ...page, pdf_page: number };
 };
 
