@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schmidtphiseldeck" country="de" lang="de" type="poet">
+  <!-- Navneform og livsdata: https://biografiskleksikon.lex.dk/C.F._von_Schmidt-Phiseldeck
+       Tysk navneform Konrad Friedrich von Schmidt-Phiseldeck: https://www.deutsche-biographie.de/sfz78701.html -->
+  <name>
+    <firstname>C.F. von</firstname>
+    <lastname>Schmidt-Phiseldeck</lastname>
+    <fullname>Conrad Georg Friedrich Elias von Schmidt-Phiseldeck</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1770-07-03</date>
+      <place>Braunschweig</place>
+    </born>
+    <!-- DBL 1 har 15. november. DBL 3 og https://www.gravsted.dk/person.php?navn=cfvschmidt-phiseldeck har 16. november. -->
+    <dead>
+      <date>1832-11-16</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Dansk biografisk Lexikon og Allgemeine Deutsche Biographie omtaler digtsamlingerne uden en sikker litterær periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q1782466</wikidata>
+    <wikipedia-fr>Konrad von Schmidt-Phiseldeck</wikipedia-fr>
+    <wikipedia-de>Konrad von Schmidt-Phiseldeck</wikipedia-de>
+    <gravsted-dk>cfvschmidt-phiseldeck</gravsted-dk>
+    <viaf>20022379</viaf>
+    <gnd>100266193</gnd>
+    <biografisk-leksikon-lex-dk>C.F._von_Schmidt-Phiseldeck</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>SCFvSchmidtPhiseldeck</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
