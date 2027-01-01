@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="cicero" country="ancrom" nationality="it" lang="la" type="poet">
+  <name>
+    <firstname>Marcus Tullius</firstname>
+    <lastname>Cicero</lastname>
+  </name>
+  <!-- https://runeberg.org/salmonsen/2/4/0989.html og https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/tomba-di-cicerone/ -->
+  <period>
+    <born>
+      <date>-0106-01-03</date>
+      <place>Arpinum</place>
+    </born>
+    <dead>
+      <date>-0043-12-07</date>
+      <place inon="by">Formiae</place>
+    </dead>
+  </period>
+  <literary-periods>la-romersk-litteratur</literary-periods>
+  <!-- https://www.wikidata.org/wiki/Q1541 og https://catalog.digitallatin.org/dll-author/a5129 -->
+  <identifiers>
+    <wikidata>Q1541</wikidata>
+    <wikipedia-da>Marcus Tullius Cicero</wikipedia-da>
+    <wikipedia-en>Cicero</wikipedia-en>
+    <wikipedia-fr>Cicéron</wikipedia-fr>
+    <wikipedia-de>Marcus Tullius Cicero</wikipedia-de>
+    <viaf>78769600</viaf>
+    <bnf>cb11885977m</bnf>
+    <isni>0000000139322910</isni>
+    <gnd>118520814</gnd>
+    <lex-dk>Marcus_Tullius_Cicero</lex-dk>
+    <runeberg-org>cicermar</runeberg-org>
+    <gutenberg-org>128</gutenberg-org>
+  </identifiers>
+</person>
