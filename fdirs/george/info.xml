@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="george" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Stefan</firstname>
+    <lastname>George</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1868-07-12</date>
+      <place>Büdesheim</place>
+    </born>
+    <dead>
+      <date>1933-12-04</date>
+      <place>Minusio</place>
+    </dead>
+  </period>
+  <literary-periods>de-fin-de-siecle</literary-periods>
+  <identifiers>
+    <wikidata>Q57187</wikidata>
+    <wikipedia-da>Stefan George</wikipedia-da>
+    <wikipedia-en>Stefan George</wikipedia-en>
+    <wikipedia-fr>Stefan George</wikipedia-fr>
+    <wikipedia-de>Stefan George</wikipedia-de>
+    <viaf>46761592</viaf>
+    <gnd>11853856X</gnd>
+  </identifiers>
+</person>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="dumur" country="un" nationality="ch" lang="fr" type="poet">
+  <name>
+    <firstname>Louis</firstname>
+    <lastname>Dumur</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1863-01-05</date>
+      <place>Vandœuvres</place>
+    </born>
+    <dead>
+      <date>1933-03-28</date>
+      <place>Neuilly-sur-Seine</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Kataloget dækker ikke den fransksprogede schweiziske litteratur."/>
+  <identifiers>
+    <wikidata>Q3261798</wikidata>
+    <wikipedia-fr>Louis Dumur</wikipedia-fr>
+    <viaf>66487522</viaf>
+    <gnd>101145772</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="salmonsen2">I bind VI følger Dun efter dum spiro, spero.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Louis Dumur i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag om Louis Dumur i D-bindet.</checked-source>
+    <note>Fransksproget forfatter uden for de danske og nordiske biografiske leksikas dækningsområde.</note>
+  </biography-status>
+</person>

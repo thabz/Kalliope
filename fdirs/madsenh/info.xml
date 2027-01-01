@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="madsenh" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Henry</firstname>
+    <lastname>Madsen</lastname>
+  </name>
+  <!-- Signatur i Taarnet, andet bind, 1894, s. 74 og 221. Ingen sikker identifikation ud over det trykte navn. -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Signaturen i Taarnet giver ikke sikker identifikation eller periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Ingen Henry Madsen i bind 11.</checked-source>
+    <checked-source id="dbl2">Rækken under Madsen i bind 15 omfatter ikke Henry Madsen.</checked-source>
+    <checked-source id="salmonsen2">Ingen artikel om Henry Madsen i bind 16.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen af tilføjelserne under Madsen i bind 26 angår Henry Madsen.</checked-source>
+    <checked-source id="salmonsen4">M-afsnittet har en artikel om skolemanden Henrik Madsen. Ingen sikker identifikation af Henry Madsen.</checked-source>
+    <note>Ingen sikker personartikel fundet til signaturen i Taarnet. Erslew og Ehrencron-Müller dækker ikke perioden.</note>
+  </biography-status>
+</person>

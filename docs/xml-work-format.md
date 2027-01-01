@@ -193,7 +193,11 @@ Almindelige felter i `<workhead>`:
 - `<subtitle>`: valgfri undertitel. Kan ogsaa bestaa af flere `<line>` elementer.
 - `<toctitle>`: titel i indholdsfortegnelser, hvis den skal afvige fra `<title>`.
 - `<linktitle>`: titel i links, hvis den skal afvige.
-- `<breadcrumbtitle>`: titel i breadcrumbs, hvis den skal afvige.
+- `<breadcrumbtitle>` angiver en særskilt titel i brødkrummestien. Skriv
+  normalt kun bindbetegnelsen, fx `Første Bind`. Visningen tilføjer `<year>`.
+  Et årstal eller årsspænd, der allerede står i titlen, må kun vises én gang.
+  Har tidsskrift og bind samme årsspænd, vises det kun ved bindet. Bevar
+  forskellige tidsrum, fx `Taarnet (1893–1894) → Andet Bind (1894)`.
 - `<notes>`: noter om hele vaerket. `<note>` i `<workhead>` må ikke være tom;
   whitespace, kommentarer og tom typografisk markup tæller ikke som indhold.
   Korpustesten håndhæver reglen.

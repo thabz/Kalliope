@@ -104,6 +104,7 @@ Sprogkoder, som buildet accepterer i dag:
 - `fo`
 - `cs`
 - `hu`
+- `zh`
 - `un`
 - `it`
 

@@ -693,4 +693,16 @@
     <link>https://www.carnavalet.paris.fr/</link>
     <deep-link>https://www.parismuseescollections.paris.fr/en/node/${objId}</deep-link>
   </museum>
+  <museum id="skovgaard-museet">
+    <name>Skovgaard Museet, Viborg</name>
+    <country>dk</country>
+    <link>https://www.skovgaardmuseet.dk/</link>
+    <deep-link>https://samlinger.slks.dk/samlinger/${objId}</deep-link>
+  </museum>
+  <museum id="vejen-kunstmuseum">
+    <name>Vejen Kunstmuseum</name>
+    <country>dk</country>
+    <link>https://vejenkunstmuseum.dk/</link>
+    <deep-link>https://samlinger.slks.dk/samlinger/${objId}</deep-link>
+  </museum>
 </museums>
