@@ -1165,30 +1165,9 @@ da hvisker jeg: Barmhjærtighed! og skælver.
 </body>
 </text>
 
-<section>
-<head>
-  <title>Efterretninger</title>
-</head>
-<content>
-
-<text id="anonym1800dk2027010148" author="anonym1800dk" lang="da" skip-index="true">
-<head>
-  <firstline>Taarnet vil i følgende Hæfter bl. a. bringe Kapitler af Herman Bangs og</firstline>
-  <source pages="48" facsimile-pages="65"/>
-  <quality>korrektur1,korrektur2,kilde,side</quality>
-</head>
-<body>
-<prose>
-    <i>Taarnet</i> vil i følgende Hæfter bl. a. bringe Kapitler af Herman Bangs og Sophus Claussens nye Bøger samt Bidrag af Erik Skram, Henrik Pontoppidan og Helge Rode.
-
----
-</prose>
-</body>
-</text>
-
 <text id="buhl2027010148" author="buhl" lang="da">
 <head>
-  <title>Fra det franske Bogmarked</title>
+  <title>Efterretninger</title>
   <source pages="48" facsimile-pages="65"/>
   <keywords>mallarme</keywords>
   <places>
@@ -1198,6 +1177,12 @@ da hvisker jeg: Barmhjærtighed! og skælver.
 </head>
 <body>
 <prose>
+    <i>Taarnet</i> vil i følgende Hæfter bl. a. bringe Kapitler af Herman Bangs og Sophus Claussens nye Bøger samt Bidrag af Erik Skram, Henrik Pontoppidan og Helge Rode.
+
+---
+
+<center>Fra det franske Bogmarked</center>
+
     Den væsenligste Begivenhed af mere moderne Interesse i den franske Bogverden i Sommer har Genoptrykningen af Vathek været. Denne ypperlige og fantasirige Fortælling, som en fornem engelsk Landstryger, William Beckford, skrev i Slutningen af forrige Aarhundrede paa fransk, har den kyndige Bogelsker og Digter Mallarmé besørget atterudgivet i netop det samme Udstyr, som den originale Lauzanneudgave havde. Den er optrykt Side for Side med sin store, smukke Elzevirtype, som vistnok intet dansk Bogtrykkeri er i Besiddelse af.
     Rémy de Gourmonts: <span lang="fr"><i>Le latin mystique</i></span> er kommen i andet Oplag, som desværre atter er udsolgt, vistnok dog hovedsagelig kun ved større Opkøb af Antikvarer, hvad der ikke gør den i Forvejen ret dyre Bog billigere.
     Stéphane Mallarmé’s lille <span lang="fr"><i>Florilège</i></span>, som udkom i Slutningen af forrige Aar og har været udsolgt en Tid, er ligeledes kommen i andet Oplag. Dens Titel er <span lang="fr">«Vers et Prose»</span>, den er forsynet med et Træsnit, der forestiller Digteren, af den amerikanske Maler Whistler, og den indeholder det væsentlige af, hvad den lidet produktive Kunstner har frembragt. Den koster kun de 2 Kr. 56, man bør indskrænke sig til at betale for 3,50 frc.
@@ -1209,9 +1194,6 @@ da hvisker jeg: Barmhjærtighed! og skælver.
 </prose>
 </body>
 </text>
-
-</content>
-</section>
 
 </content>
 </section>
@@ -4335,7 +4317,8 @@ Paradisets Herlighed.
   <suptitle>Thu-Fu</suptitle>
   <title>Foraarsregnen</title>
   <notes>
-    <note editorial="true">Gendigtning af Du Fus <xref type="translation" poem="du2027010101"/>.</note>
+    <note editorial="true">Gendigtning efter Léon d’Hervey de Saint-Denys’ <xref type="translation" poem="herveydesaintdenys2027010101"/>.</note>
+    <note editorial="true">I <xref poem="matthison2027010101"/> (s. 600) nævner Matthison-Hansen d’Hervey-Saint-Denys’ <i>Poésies de l’époque des Thang</i> som kilde til studiet af kinesisk digtekunst.</note>
   </notes>
   <source pages="233" facsimile-pages="254"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -4354,6 +4337,8 @@ Paradisets Herlighed.
   <title>Huset i Hjærtet</title>
   <notes>
     <note editorial="true">Gendigtning af <xref type="translation" poem="gautierj2027010101"/> fra Judith Walters (Judith Gautiers) <i>Le Livre de jade</i> (1867).</note>
+    <note editorial="true">I en fodnote i <xref poem="matthison2027010101"/> (s. 600) henviser Matthison-Hansen til J. Walters <i>Le Livre de jade</i>.</note>
+    <note editorial="true">Gautier tilskriver digtet Du Fu. Ifølge Pauline Yu kendes intet tilsvarende digt af ham. Se <i>Chinese Songs in a French Key</i>, citeret i <i>The Complete Review</i>. <a href="https://www.complete-review.com/reviews/books/book_of_jade.htm">↬</a></note>
   </notes>
   <source pages="233" facsimile-pages="254"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -4376,7 +4361,8 @@ Paradisets Herlighed.
   <suptitle>Thu-Fu</suptitle>
   <title>Efteraarssang<footnote>Digtet i et mongolsk Exil, hvortil Thu-fu som en kinesisk Ovid var forvist.</footnote></title>
   <notes>
-    <note editorial="true">Gendigtning af Du Fus <xref type="translation" poem="du2027010102"/>.</note>
+    <note editorial="true">Gendigtning efter Léon d’Hervey de Saint-Denys’ <xref type="translation" poem="herveydesaintdenys2027010102"/>.</note>
+    <note editorial="true">I <xref poem="matthison2027010101"/> (s. 600) nævner Matthison-Hansen d’Hervey-Saint-Denys’ <i>Poésies de l’époque des Thang</i> som kilde til studiet af kinesisk digtekunst.</note>
   </notes>
   <source pages="234-236" facsimile-pages="255-257"/>
   <places>
@@ -4689,6 +4675,7 @@ Kvindens Kærlighed sidder i hendes Øje og i Spidsen af hendes Brystvorte og i 
     Det blev ikke sidste Gang, vi talte med hinanden. I Onsdags gik vi en lang, lang Tur og idag fik jeg et Brev fra hende, hvori hun næsten med klare Ord siger mig, at hun elsker mig, og at vi kan mødes imorgen.»
 
     Saaledes sluttede Povl sin Fortælling. Vi var imidlertid naaet ind til Bredgade, og der skiltes vi. Kort Tid efter forlod jeg Byen og jeg hørte nu kun sjældent fra min Ven; hans Breve blev kortere og kortere. — Saa, sidste Efteraar skrev jeg ham et Brev til, hvori <pb n="253" facs="273.jpg"/>jeg alvorligt læste ham Teksten, fordi jeg aldrig fik et ordentligt Brev fra ham. Det hjalp, et Par Dage efter fik jeg følgende Epistel som indeholder Slutningen paa hans Kærligheds Historie.
+
 <pb n="254" facs="274.jpg"/>    <right><i>København, d. 17. Oktober.</i></right>
             Kære Ven!
     Hvor Du dog er naiv! Du længes efter at høre Nyt herinde fra Hovedstaden, og saa henvender Du Dig til mig. Som om jeg kunde fortælle Nyheder, — jeg, der nærer en formelig Rædsel for alt, hvad der hedder Aviser, og som daglig arbejder paa at indskrænke min Omgang til det mindst mulige. Men jeg gør Dig nok forresten Uret, da Du rejste fra Byen, var jeg jo endnu en glad og haabefuld Ungersvend, der gik paa Baller og Buler, skrev Billetter til unge Piger og talte om Æsthetik paa Knejperne. Alligevel maa Du dog have mærket paa mine Breve, at der er sket en Forandring med mig.
@@ -4707,6 +4694,7 @@ Kvindens Kærlighed sidder i hendes Øje og i Spidsen af hendes Brystvorte og i 
     Saa gik han langsomt ned gennem den øde Gade.
 <pb n="259" facs="279.jpg"/>    Næste Morgen fik Povl et Brev fra Astrid. Da han havde læst det, gik han et Par Gange op og ned ad Gulvet og kastede sig saa i Sofahjørnet. Der blev han siddende længe med Haanden under Kinden.
     Om Eftermiddagen skrev han følgende Brev:
+
     <right><small>17/7</small></right>
     Hermed sender jeg Dem Deres Breve tilbage. Skal de brændes, maa De gøre det, jeg kan ikke. Men læs dem engang igennem først og forsøg at bringe dem i Harmoni med hinanden, læs særlig det, hvori De skriver: «jeg er trofast mod dem, jeg holder af. Selv om alle taler derimod, bliver jeg dog ved mit.»
     De har selvfølgelig Ret til at handle, som det behager Dem, men samtidig har De ogsaa en Forpligtelse til at forklare, hvorfor De handler, som De gør, og opfylder De ikke den, paadrager De Dem et Ansvar, som muligvis kan blive vel tungt at bære.
@@ -4721,16 +4709,19 @@ Kvindens Kærlighed sidder i hendes Øje og i Spidsen af hendes Brystvorte og i 
     Næste Dag fik jeg Brevet tilbage. Nederst paa sidste Side stod, skrevet med hendes Haand:
     «En Forklaring finder jeg overflødig. Tænk hvad De vil, om mig, jeg har gjort min Pligt.»
     <right><i>A. K.</i></right>
+
     <right><small>18/7</small></right>
     Forargelsen er en gusten Mandsling med Øjne i Nakken, som man siger, Øjne, der tindrer af indbildt sand Retfærdigheds Harme. De er smaa og stikkende og borer sig med samme brutale Haardhed ned i det sarteste Fine som i det fladeste Grove og Usaarbare. Han gaar altid klædt i ulasteligt Sort, og hans Halsklud er hvid og ærefrygtindgydende som en Alterdug. Han sover kun med et Øje ad Gangen, han har Bisselæder i de velpudsede Støvler, og han under sig aldrig Hvile. Hans Røst er selvbehagelig salvelsesfuld, og gennem hvert Ord lyder det fra hans Farisæersjæl: «Jeg takker Dig, Gud, at jeg ikke er som en af disse.»
 <pb n="261" facs="281.jpg"/>    I Hælene paa ham løber altid en gammel Kælling, hun er gul som Safran, og hendes Øjne er store og døde som Fiskeøjne. Munden er stor som en Sæk og myldrende fuld af spidse, giftiggrønne Tunger. Kæberne er stærke og Musklerne om Munden uforholdsmæssigt stærkt udviklede. Det er Sladren, hun er født en Time senere end Forargelsen.
     Begge er de fødte Fjender af alt det stærke og oprindelige i os, og ved enhver Lejlighed søger de at kvæle det. Det gælder blot at kunne se dem fast ind i Øjnene, saa mister de deres Magt over os, — for de er saa fejge, saa fejge.
+
     <right><small>19/7</small></right>
     «De finder en Forklaring overflødig, og jeg begynder at forstaa det. Jeg er jo kun en Mand, en haardhudet Person, hvem man kan sparke og fornærme saa meget man lyster, uden at han mærker det.
     Men i dette Tilfælde stiller Sagen sig dog noget anderledes. Naar jeg forlangte en Forklaring, var det ikke blot for en Forms Skyld, det var fordi jeg virkelig ønskede en saadan. Havde De ikke i sin Tid vist mig Sympathi, skulde jeg aldrig have forlangt denne Forklaring af Dem, nu derimod bilder jeg mig ind at kunne gøre Fordring derpaa.
     Jeg ønsker kun at vide, om det er <i>mig</i>, der har forbrudt mig, eller om det pludselige Omslag skyldes andre Omstændigheder.
     Som sagt, De paadrager Dem et Ansvar, dersom De ikke gør det, — det, som den maa tage, der leger med Menneskeliv.
     <right><i>Povl Tange.</i></right>
+
     <right><small>20/7</small></right>
     Jeg har ingen Forklaring at give Dem, De morer mig ikke længer.
     Hvis De for Fremtiden vover at skrive mig til, faar De det tilbage i samme Tilstand som indlagte. (Der laa nogle ynkelige Smaalapper indeni). Det Ansvar, De mener, jeg har paadraget mig, bærer jeg med Lethed. Førstkommende Mandag Kl. 5 rejser jeg til Odense, og jeg haaber ikke, vi to ses mere, jeg vil ikke have noget med Dem at gøre. Efter foreløbig Bestemmelse bliver jeg borte en Maaned.
@@ -4744,29 +4735,35 @@ Kvindens Kærlighed sidder i hendes Øje og i Spidsen af hendes Brystvorte og i 
 wenn man den Abschied giebt.»
 </poetry>
 <prose>
+
 <pb n="263" facs="283.jpg"/>    <right><small>5/9</small></right>
     Jeg var iaften i Kasino. Astrid var der. — Astrid, hvor det Navn dog klinger godt mod hele hendes Ydre. Astrid, det lyder saa rankt og stolt.
     Hvor hun dog tager sig ud mellem andre unge Piger, — et Portræt af Rembrandt mellem Bertha-Wegmannske Ingenuer.
+
     <right><small>6/9</small></right>
     De har frabedt Dem mine Skriverier, jeg husker det godt, og har trolig erindret det, hver Gang Lysten er kommet over mig. Maaden, hvorpaa De afskar vort Bekendtskab, har ogsaa hjulpet mig til at modstaa Fristelsen.
     Men da vi nu har faaet Begivenhederne paa Afstand fra os, kan vi vel tale roligt om Sagen.
     Jeg har resigneret, og alt, hvad jeg ønsker, er kun at vide Grunden til det pludselige Brud. De behøver kun at svare mig med et Par Ord, og De skal ikke risikere noget derved. Deres Brev skal jeg sende Dem tilbage eller brænde, ganske som De ønsker.
     Svar mig, det er sidste Gang, jeg beder Dem derom.
     <right><i>Povl Tange.</i></right>
+
 <pb n="264" facs="284.jpg"/>    <right><small>7/11</small></right>
     Jeg har været paa «Varieté» iaften. Der optraadte en Sangerinde, som lignede A. Det gjorde et forunderligt Indtryk paa mig, at se denne Wienerinde. Hendes Kostume var lilla, noget mørkere end den Kjole, jeg i den sidste Tid har set «hende» gaa med.
     Jeg har jo altid forbundet noget urørligt, dydsiret med Tanken om hende, og saa at se dette kortskørtede, frække Fruentimmer, der lignede hende saa paafaldende, — det var, som at se en Nonne danse Kankan.
+
     <right><small>2/12</small></right>
     Idag var jeg oppe paa Juleudstillingen. A. var der, vi mødtes i Vestibulen. Jeg hilste ikke paa hende, — et Sekund saa vi hinanden ind i Øjnene, koldt og fremmed.
     Udstillingen bragte mig forresten til at tænke paa Æventyret om «Tornerose». Den gamle Akademigaard, det er den høje Tjørnehæk, der sejg og filtret er skudt op foran Slottet, hvor den skønne Prinsesse med sit hele Hof ligger syg af Nona. I Forhallen slumrede blideligt en gammel rødkjolet Dørvogter, og ovenfor Trappen sad nok en og hængte over en Stabel gule Bøger. Der var en forfærdelig Ro i hans Træk, som var det Salmebøger, han bevogtede.
     Hvad jeg saa i Salene, nægter min Pen at beskrive udførligt. Kort og godt: Dyb Slummer over det hele, muggen Luft og tykke Spindelvæv i Krogene.
     Stakkels lille Tornerose! Det er kun i Æventyret, der kommer en ung, smuk Prinds og hugger sit blanke Sværd gennem Tjørnehækken og vækker Dig tillive med sit friske Kys. I den strænge, brutale Virkelighed findes ikke den Prinds og ikke det Sværd, der mægter at hugge gennem den filtrede Tjørnehæk, som kaldes «Det kgl. Akademi for de skønne Kunster.»
     Da jeg igen kom udenfor, sad der en spættet Hønsehund og ventede paa sin Herre. Den logrede ad mig, for at komme ind, og saa bedende paa mig med sine smukke Øjne. — Jeg nænnede saagu’ ikke at lukke den ind.
+
     <right><small>6/1</small></right>
     I Dagmartheatret. — Saa et lille Stykke, der handler om en ung Mand og en ung Pige, der engang har været gode Venner. <pb n="265" facs="285.jpg"/>Saa har <i>han</i> gjort et eller andet, som hun er blevet vred over, og siden da, har de ikke talt med hinanden. Nu er de kommet sammen i et Selskab, og nu <i>vil</i> han tale med hende. Hun vil ikke høre ham, men han tvinger hende dertil.
     De er begge lige forpinte og hidsede mod hinanden.
     Den unge Pige var bedst, hvor hendes Vrede begynder at tø bort, og hvor hun forsoner sig med sin Ven. Maaden, hvorpaa hun krympede sig ved at tilstaa, at hun elskede ham, — fortrinlig. Hun bøjede sig forover og lagde Armene paa Knæene, Blikket søgte uroligt mod Gulvet, og Ordene sneg sig skamfulde op fra det bølgende Bryst. —
     Jeg mærkede, hvorledes jeg levede med i Situationen, jeg lænede mig frem i Stolen og lod ikke et Ord slippe bort. Mod Slutningen var jeg ikke langt fra at faa Taarer i Øjnene, men da Gassen blev skruet op, skyndte jeg mig at lægge Ansigtet i de ligegyldigste Folder.
+
 <pb n="266" facs="286.jpg"/>    <right><small>21/3</small></right>
     Jeg saa Dig idag, Du Elskede. Jeg sad ved Vinduet i Kafféen. En Time havde jeg siddet der og ventet, Du skulde komme forbi.
     Jeg saa Din Søster komme alene og tænkte saa, Du var ikke ude idag. Jeg opgav ethvert Haab og sad længe og saa paa Folk, der gik forbi.
@@ -4775,6 +4772,7 @@ wenn man den Abschied giebt.»
     Stolte Kvinde, jeg elsker Dig, men jeg tager Dig ikke helt au sérieux.. Din Stolthed er en lille Smule komisk — Pardon!
     — Hvad kunde det gøre, om Du kendte mig og talte med mig? Det hele er jo dog igrunden saa rasende ubetydeligt.
     Det <i>kunde</i> jo dog ske, at jeg kom ind i en Selskabssal og blev præsenteret for Dig. Du gjorde min Salighed ikke Skandale, Du talte saamænd ganske roligt med mig om Vejret og Theatrene. For <pb n="267" facs="287.jpg"/>Du er jo dog — naar jeg kan luske mig uden om Forelskelsen og se nøgternt paa Dig — kun en ganske almindelig lille københavnsk Frøken.
+
     <right><small>29/5</small></right>
     Det lille hvide Hus har den høje, lyse Bøgeskov i Ryggen.
     Foran, en Mark, der med grønne og gule Flager strækker sig helt ned til Fjorden. Ovre paa den anden Side ligger Byens rødtagede Fiskerhuse og daser i Soldisen.
@@ -4810,6 +4808,7 @@ Hvad jeg begæred!
 <pb n="268" facs="288.jpg"/>    — Sæt hun nu alligevel kom ind ad Laagen der! Jeg saa den mørke Renæssanceskikkelse staa dernede, hun havde den store Hat med Strudsfjerene paa, og i Haanden en mørkrød Rose.
     Jeg følte Hjertet slaa hurtigere, — der var dog alligevel ingen, jeg havde holdt saa meget af, ingen, der havde haft en saadan Magt over mig. Og kom hun nu og satte sig der lige over for mig, — jeg tror, jeg vilde kaste mig ned for hende og trygle om hendes Kærlighed . . . .
     — Jeg hørte slæbende Skridt inde fra Stuen, det var Pigen som kom for at tage af Bordet.
+
 <pb n="269" facs="289.jpg"/>    <right><small>14/8</small></right>
     Inat drømte jeg om Astrid. —
     Sammen med flere Mennesker, — jeg husker ikke hvem, men Mennesker, der staar mig meget nær, syntes jeg, — kom jeg til et stort, smukt Hus. Vi standsede et Øjeblik udenfor, og jeg saae ved et af de gammeldags, herskabelige Vinduer en Kvinde, der samtidig med at hun hæftede det tunge Atlaskes Gardin tilside, betragtede os.
@@ -4861,6 +4860,7 @@ Hvad jeg begæred!
   <title>Af «Funker»</title>
   <notes>
     <note editorial="true">Oversættelse af uddrag af Charles Baudelaires <xref type="translation" poem="baudelaire2027010101"/>.</note>
+    <note editorial="true">Franske afsnit i den danske teksts rækkefølge: <a href="/da/text/baudelaire2027010101#i-dieu">I (Gud)</a>, <a href="/da/text/baudelaire2027010101#i-art">I (Kunsten)</a> og <a href="/da/text/baudelaire2027010101#i-amour">I (Prostitution)</a>, <a href="/da/text/baudelaire2027010101#i-locutions">I (Folkemunde)</a>, <a href="/da/text/baudelaire2027010101#iii">III</a>, <a href="/da/text/baudelaire2027010101#viii">VIII</a>, <a href="/da/text/baudelaire2027010101#ix">IX</a>, <a href="/da/text/baudelaire2027010101#x-amis">X</a>, <a href="/da/text/baudelaire2027010101#xi">XI</a>, <a href="/da/text/baudelaire2027010101#xiii">XIII</a>, <a href="/da/text/baudelaire2027010101#xv">XV</a>, <a href="/da/text/baudelaire2027010101#xvii">XVII</a>, <a href="/da/text/baudelaire2027010101#xviii">XVIII</a>, <a href="/da/text/baudelaire2027010101#xix-priere">XIX (Bønnen)</a>, <a href="/da/text/baudelaire2027010101#xix-poete">XIX (Digteren)</a>, <a href="/da/text/baudelaire2027010101#xxi">XXI</a>, <a href="/da/text/baudelaire2027010101#xxiii">XXIII</a>, <a href="/da/text/baudelaire2027010101#xxiv">XXIV</a>, <a href="/da/text/baudelaire2027010101#xxvi">XXVI</a>.</note>
   </notes>
   <source pages="273-277" facsimile-pages="294-298"/>
   <keywords>aforisme</keywords>
@@ -4922,6 +4922,7 @@ Hvad jeg begæred!
   <title>Af «Mit Hjærte nøgent»</title>
   <notes>
     <note editorial="true">Oversættelse af uddrag af Charles Baudelaires <xref type="translation" poem="baudelaire2027010102"/>.</note>
+    <note editorial="true">Franske afsnit i den danske teksts rækkefølge: <a href="/da/text/baudelaire2027010102#iv">IV</a>, <a href="/da/text/baudelaire2027010102#x-politique">X (Politik)</a>, <a href="/da/text/baudelaire2027010102#x-curiosites">X (Nysgærrighed)</a>, <a href="/da/text/baudelaire2027010102#xii">XII</a>, <a href="/da/text/baudelaire2027010102#xv">XV</a>, <a href="/da/text/baudelaire2027010102#xix-ames">XIX</a>, <a href="/da/text/baudelaire2027010102#xxii">XXII</a> og <a href="/da/text/baudelaire2027010102#xxiii">XXIII</a>, <a href="/da/text/baudelaire2027010102#xxiv">XXIV</a> og <a href="/da/text/baudelaire2027010102#xxv">XXV</a>, <a href="/da/text/baudelaire2027010102#xxvii">XXVII</a>, <a href="/da/text/baudelaire2027010102#xxxiii">XXXIII</a>, <a href="/da/text/baudelaire2027010102#xxxv">XXXV</a>, <a href="/da/text/baudelaire2027010102#xxxvi">XXXVI</a>, <a href="/da/text/baudelaire2027010102#xxxix">XXXIX</a>, <a href="/da/text/baudelaire2027010102#xlviii">XLVIII</a>, <a href="/da/text/baudelaire2027010102#xlvii">XLVII</a>, <a href="/da/text/baudelaire2027010102#xlix">XLIX</a>, <a href="/da/text/baudelaire2027010102#liv">LIV</a>, <a href="/da/text/baudelaire2027010102#lx">LX</a>, <a href="/da/text/baudelaire2027010102#lxii">LXII</a>, <a href="/da/text/baudelaire2027010102#lxvi">LXVI</a>, <a href="/da/text/baudelaire2027010102#lxviii">LXVIII</a>, <a href="/da/text/baudelaire2027010102#lxxiv">LXXIV</a>, <a href="/da/text/baudelaire2027010102#lxxix">LXXIX</a>.</note>
   </notes>
   <source pages="278-282" facsimile-pages="299-303"/>
   <keywords>aforisme,voltaire</keywords>
