@@ -3,15 +3,15 @@
 <workhead>
   <title>Ny Jord, første Bind</title>
   <subtitle>14 Dags Skrift for Literatur, Videnskab og Kunst</subtitle>
-  <breadcrumbtitle>Første Bind (1888)</breadcrumbtitle>
+  <breadcrumbtitle>Første Bind</breadcrumbtitle>
   <year>1888</year>
-  <pagebreaks/>
+  <pagebreaks order="text"/>
   <errata status="none"/>
   <proofreadings>
     <proofreading model="gpt-6.2-sol" datetime="2026-11-30T16:05:13Z"/>
   </proofreadings>
   <notes>
-    <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder oversættelser og gendigtninger. Øvrige prosabidrag, verscitater i artikler og anmeldelser er udeladt; jf. #2341 og docs/import-status/tidsskrifterdk-nyjord-bind-1.md.</note>
+    <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder oversættelser og gendigtninger. Øvrige prosabidrag, verscitater i artikler og anmeldelser er udeladt.</note>
     <note editorial="true">Hæfteomslag, forord og bagsiden af juniomslaget er suppleret fra en Google-skanning ifølge kildeoversigten.</note>
   </notes>
   <pictures>
@@ -32,7 +32,8 @@
 <head>
   <title>Landskab</title>
   <firstline>En Egn med øde Markers milevide</firstline>
-  <source pages="6" facsimile-pages="14"/>
+  <source pages="6" facsimile-pages="14" facsimile-sequence="14"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -79,7 +80,8 @@ en trælsom Stenhugger ved Vejen slider.
 <head>
   <title>Solguld</title>
   <firstline>Naar Solen gaar ned</firstline>
-  <source pages="7" facsimile-pages="15"/>
+  <source pages="7" facsimile-pages="15" facsimile-sequence="15"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -127,7 +129,8 @@ og brudt det i tusende Stjærner.
   <notes>
     <note editorial="true">Mottoet er fra Franz Grillparzers »Weihegesang«, skrevet til indvielsen af Gesellschaft der Musikfreundes nye sal 4. november 1831. Se teksten i <i>Sämtliche Werke</i>, bd. 1, München, 1960, s. 195.</note>
   </notes>
-  <source pages="45-46" facsimile-pages="53-54"/>
+  <source pages="45-46" facsimile-pages="53-54" facsimile-sequence="53 54"/>
+  <keywords>allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -225,7 +228,13 @@ skal ryddes måske af de næste.
   <notes>
     <note editorial="true">Se <xref bible="bibelsalme137"/>.</note>
   </notes>
-  <source pages="60" facsimile-pages="68"/>
+  <source pages="60" facsimile-pages="68" facsimile-sequence="68"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="babylon" relation="setting"/>
+    <place ref="jerusalem" relation="mentioned"/>
+    <place ref="zion" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -244,7 +253,7 @@ hvis Kongeslægter er døde, mens Folket er splittet ad.
 En Klippe med stejltskaarne Rande, gold som en tiende Sorg,
 hvor Zion kroned sin Pande med Davids gyldene Borg.
 Og hvor Morias Søjler de slanke en Gang sig løfted mod Sky
-som Hymner af Mennéskets Tanke mod Guddommens straalendeRy,
+som Hymner af Mennéskets Tanke mod Guddommens straalende Ry,
 dér Livet pjalleklædt træller i Hytter om Murenes Fod,
 og kun Askedyngerne melder, hvor fordum Alterne stod.
 
@@ -275,7 +284,8 @@ til dig, vor Dronning, vor Moder, du nye Jerusalem.
 <head>
   <title>Solbrand</title>
   <firstline>Jeg længes mod dig i den middagshede</firstline>
-  <source pages="74" facsimile-pages="82"/>
+  <source pages="74" facsimile-pages="82" facsimile-sequence="82"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -317,7 +327,8 @@ jeg véd saa godt, du kender mig ej længer . . .
   <notes>
     <note editorial="true">Se afsnit III af <xref poem="joergensen2024060315" verses="57-84"/> i <i>Stemninger</i> (1892).</note>
   </notes>
-  <source pages="75" facsimile-pages="83"/>
+  <source pages="75" facsimile-pages="83" facsimile-sequence="83"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -362,7 +373,8 @@ blanke og blaa, som den Gang jeg var Dreng.
 <head>
   <title>Storstad</title>
   <firstline>Der nede for mine Vinduer vælder</firstline>
-  <source pages="76-77" facsimile-pages="84-85"/>
+  <source pages="76-77" facsimile-pages="84-85" facsimile-sequence="84 85"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -427,22 +439,25 @@ hver susende Nat den brogede Stad.
 </body>
 </text>
 
-<text id="tolstoj2026112908" author="tolstoj">
+<section author="berlin">
 <head>
   <title>To Digte af Alexis Tolstoj</title>
+</head>
+<content>
+
+<text id="berlin2027010101" author="berlin">
+<head>
+  <title><num>I.</num>Aftnen slukner, ud i Purpur flydende</title>
   <firstline>Aftnen slukner, ud i Purpur flydende</firstline>
   <notes>
-    <note editorial="true">Det første digt er Knud Berlins oversættelse af Aleksej K. Tolstojs »Запад гаснет в дали бледно-розовой…«, først trykt i <i>Русский вестник</i>, juni 1858, første hæfte, s. 458. Se også <i>Собрание сочинений</i>, bd. 1, Художественная литература, Moskva, 1969, s. 138 <a href="https://imwerden.de/pdf/tolstoy_a_k_sobranie_tom1_1969_text.pdf#page=140">↬</a>.</note>
-    <note editorial="true">Det andet digt er Knud Berlins oversættelse af Aleksej K. Tolstojs »Тебя так любят все! Один твой тихий вид…«, først trykt i <i>Русская беседа</i>, nr. 3, 1858, s. 4. Se også <i>Собрание сочинений</i>, bd. 1, Художественная литература, Moskva, 1969, s. 169 <a href="https://imwerden.de/pdf/tolstoy_a_k_sobranie_tom1_1969_text.pdf#page=171">↬</a>.</note>
-    <note unknown-original-by="tolstoj"/>
+    <note editorial="true">Oversættelse af Aleksej K. Tolstojs <xref type="translation" poem="tolstoj2027010101"/>.</note>
   </notes>
-  <source pages="78" facsimile-pages="86"/>
+  <source pages="78" facsimile-pages="86" facsimile-sequence="86"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>I.</center></nonum>
-
 Aftnen slukner, ud i Purpur flydende;
 Stjærner funkler frem paa Himlen flammende;
 Nattergalen synger højt og lydende,
@@ -462,9 +477,23 @@ Medens Nattergalen klager syngende,
 Lad kun dine Taarer vælde strømmende,
 Græd, mit Liv, græd ud det saare, tyngende!
 — Ene Natten hører dig, den drømmende!
+</poetry>
+</body>
+</text>
 
-<nonum><center>II.</center></nonum>
-
+<text id="berlin2027010102" author="berlin">
+<head>
+  <title><num>II.</num>Alle dig har saa kær, et Blik fra dig formaar</title>
+  <firstline>Alle dig har saa kær, et Blik fra dig formaar</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Aleksej K. Tolstojs <xref type="translation" poem="tolstoj2027010102"/>.</note>
+  </notes>
+  <source pages="78" facsimile-pages="86" facsimile-sequence="86"/>
+  <keywords>lyrik</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Alle dig har saa kær, et Blik fra dig formaar
 At løfte andres Mod og læge andres Saar.
 Men sorrigfuld du er, som bar du paa en Gaade,
@@ -483,20 +512,26 @@ Som evnede det alt at øge kun din Jammer?
 </body>
 </text>
 
-<text id="schandorph2026112909" author="schandorph" ignore-tests="mixed-aa-ring" variant="schandorph2018080217">
+</content>
+</section>
+
+<text id="schandorph2026112909" author="schandorph" variant="schandorph2018080217">
 <head>
   <title>Frederik Vilhelm Hegel</title>
+  <subtitle>1817—1887.</subtitle>
   <firstline>Sikre Pæle ned han havde rammet</firstline>
   <dates>
     <written>1888-01-16</written>
   </dates>
-  <source pages="97-98" facsimile-pages="105-106"/>
+  <source pages="97-98" facsimile-pages="105-106" facsimile-sequence="105 106"/>
+  <keywords>lejlighedsdigtning,elegi</keywords>
+  <places>
+    <place ref="asnieres" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>1817—1887.</center></nonum>
-
 Sikre Pæle ned han havde rammet,
 Grunden, hvor han stod, var fuldt hans egen.
 Dog var han saa dæmpet, fast forlegen
@@ -519,7 +554,7 @@ til den smerterige Aandens Kamp.
 
 Alting skete tyst, og daarlig led han
 Tak fra disse mange hjulpne Venner.
-Naar han saå, at de med sikre Hænder
+Naar han saâ, at de med sikre Hænder
 brugte Vaabnene, han smilte glad.
 
 Overbærende til alle Sider,
@@ -572,10 +607,14 @@ hilse kjære gamle Hegels Grav.
 <head>
   <title>Don Juan II, 177</title>
   <firstline>It was a wild and breakerbeaten shore —</firstline>
+  <dates>
+    <written>1887-08-02</written>
+  </dates>
   <notes>
-    <note editorial="true">Det danske motto og den engelske førstelinje gengiver vers 1409 i anden sang af Byrons <xref poem="byron1999040902" target-verses="1409"/>, strofe 177. Jørgensen har »shore«, hvor Byron har »coast«.</note>
+    <note editorial="true">Det danske motto og den engelske førstelinje gengiver vers 1409 i Byrons <i>Don Juan</i>, <xref poem="byron1999040902" target-verses="1409"/>, strofe 177. Jørgensen har »shore«, hvor Byron har »coast«.</note>
   </notes>
-  <source pages="99" facsimile-pages="107"/>
+  <source pages="99" facsimile-pages="107" facsimile-sequence="107"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -630,21 +669,33 @@ en ensom Kyst lig den, hvor Juan vandred med Haidee.
 <text id="claussen2026112911" author="claussen" variant="claussen20050508114">
 <head>
   <title>Byron</title>
+  <subtitle>22. Jan. 1788—19. Apr. 1824.</subtitle>
   <firstline>Jeg savner ingen Helt, har ej behov</firstline>
+  <dates>
+    <event>1788-01-22</event>
+    <event>1824-04-19</event>
+  </dates>
   <notes>
-    <note editorial="true">Første vers hentyder til begyndelsen af Byrons <xref poem="byron1999040901" target-verses="1"/>.</note>
+    <note editorial="true">Første vers hentyder til begyndelsen af Byrons <i>Don Juan</i>, <xref poem="byron1999040901" target-verses="1"/>.</note>
   </notes>
-  <source pages="109-116" facsimile-pages="117-124"/>
+  <source pages="109-116" facsimile-pages="117-124" facsimile-sequence="117 118 119 120 121 122 123 124"/>
+  <keywords>lejlighedsdigtning,ottave-rime</keywords>
+  <places>
+    <place ref="london" relation="mentioned"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="ravenna" relation="mentioned"/>
+    <place ref="missolonghi" relation="mentioned"/>
+    <place ref="rhodes" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>22. Jan. 1788—19. Apr. 1824.</center></nonum>
-
-Jeg savner ingen Helt*)<footnote>Begyndelsen til Byrons »Don Juan«: <span lang="en">I want a hero; an uncommon want, etc.</span></footnote>, har ej behov
+Jeg savner ingen Helt<footnote>Begyndelsen til Byrons »Don Juan«: <span lang="en">I want a hero; an uncommon want, etc.</span></footnote>, har ej behov
   at rode i en Dynge muldne Kranier.
 Napoleon og Nelson gi'r jeg Lov
-  med samt Juan, den vidtherejste Spanjer.
+  med samt Juan, den vidtberejste Spanjer.
 Lad Videnskabens tungt beslagne Plov
   kun fure dér! Men jeg vil uden Plan Jer
 berette — da det enkelte gør dum —
@@ -693,7 +744,7 @@ men bli’r til Is — og klager, at et rigt
 Saa græd han over <w>troløst svegen Pligt</w>,
   derpaa han <w>trodsed</w>, selv i Helvedbrøde;
 en falden Engel, Lucifer, han svor ved,
-og Sorg blev Hælvten af hans Verdensstorhed.*)<footnote><span lang="en">Sorrow seems half of his immortality.</span> Kains Ord om Lucifer. Byron: Cain. I Act.</footnote>
+og Sorg blev Hælvten af hans Verdensstorhed.<footnote><span lang="en">Sorrow seems half of his immortality.</span> Kains Ord om Lucifer. Byron: Cain. I Act.</footnote>
 
 Den stakkels Lord, saa mange Duers Høg,
   og alle uden Sans for Næstens Ret!
@@ -729,7 +780,7 @@ der brast hvert Baand, hver Smaaligheds-Akkord,
 at være énsom, var det ikke haardt?
   men dog, hvor frit og fast man kunde staa!
 . . . Snart saas kun Hav omkring, hør Bølgelyden!
-Helt sydlandsk er mit Blod — vi gaar mod Syden.*)<footnote><span lang="en">My blood is all meridian.</span> Byron: „Stanzas to the Po.“</footnote>
+Helt sydlandsk er mit Blod — vi gaar mod Syden.<footnote><span lang="en">My blood is all meridian.</span> Byron: „Stanzas to the Po.“</footnote>
 
 Venezia! forvitret Marmor — Aske
   af Romerglød, som endnu Kinden bruner —
@@ -774,7 +825,7 @@ og størst din Ven du saa’, o Thomas Moore!
 Du traf ham i Venedig: Mand og stor,
   højt over alt det smaa, som fordum drev ham,
 og fatted ej midt i din Tales Flom
-  hans lette: „Bliv nu ej poetisk, Tom!“ *)<footnote><span lang="en">Don’t be poetical, Tom.</span></footnote>
+  hans lette: „Bliv nu ej poetisk, Tom!“<footnote><span lang="en">Don’t be poetical, Tom.</span></footnote>
 
 <pb n="113" facs="120.jpg"/>Saa var det, Byron mødte sin Grevinde,
   <w>et</w> af de gode Børn, hvis milde Øjne
@@ -786,13 +837,13 @@ du bli’r en Syttenaarigs Bytte, Stymper!
 din svage Sjæl i Solens Væld sig krymper.
 
 „Hans ædle, skønne Aasyn, søde Røst,
-  hans Væsen, Ynde“ *)<footnote><w>Teresa Guicciolis Brev</w> om hendes første Møde med Byron: <span lang="it">„La nobile e bellissima sua fisonomia, il suono della sua voce, le sue maniere, i mille incanti che lo circondavano lo rendevano un essere così superiore a tutti quelli che io aveva sino allora veduti che non potei a meno di non provarne la più profonda impressione“</span> etc.</footnote> gjorde, at hun gav ham
+  hans Væsen, Ynde“<footnote><w>Teresa Guicciolis Brev</w> om hendes første Møde med Byron: <span lang="it">„La nobile e bellissima sua fisonomia, il suono della sua voce, le sue maniere, i mille incanti che lo circondavano lo rendevano un essere così superiore a tutti quelli che io aveva sino allora veduti che non potei a meno di non provarne la più profonda impressione“</span> etc.</footnote> gjorde, at hun gav ham
 sin unge Iver og kun fandt sin Lyst
   at maatte elske ham og . . . holde af ham.
 Saa skrev hun fra Ravenna efter Trøst,
   og som i Angst, at hun var altfor lav ham:
 „Jeg skal nok læse, spille, undgaa tomme
-Veninder . . . hvad du vil — men du skal <i>komme</i>.“ **)<footnote><span lang="en">„She will, according to his wish, avoid all general society, and devote herself to reading, music, domestic occupations, riding on horseback — every thing, in short, that she knew he would most like.“</span></footnote>
+Veninder . . . hvad du vil — men du skal <i>komme</i>.“<footnote><span lang="en">„She will, according to his wish, avoid all general society, and devote herself to reading, music, domestic occupations, riding on horseback — every thing, in short, that she knew he would most like.“</span></footnote>
 
 Og Byron, denne primus blandt Galaner,
   snart lige kær af Aandedræt og Død
@@ -918,21 +969,30 @@ mens Slægten end har Marv i sine Knogler.
 </body>
 </text>
 
-<text id="byron2026112912" author="byron">
+<text id="claussen2027010101" author="claussen" variant="claussen2003060301">
 <head>
   <title>Italien</title>
+  <subtitle>
+    <line>Af Byrons Beppo: st. XLI—XLVI.</line>
+    <line>Fra Engelsk ved S. Cl.</line>
+  </subtitle>
   <firstline>Italien tykkes mig — trods alle Synder —</firstline>
   <notes>
-    <note editorial="true">Sophus Claussens oversættelse af strofe 41–46 i Byrons <xref type="translation" poem="byron2003060601"/>.</note>
+    <note editorial="true">Oversættelse af strofe 41–46 i Byrons <xref type="translation" poem="byron2003060601" target-verses="320-367"/>.</note>
   </notes>
-  <source pages="125-126" facsimile-pages="133-134"/>
+  <source pages="125-126" facsimile-pages="133-134" facsimile-sequence="133 134"/>
+  <keywords>ottave-rime</keywords>
+  <places>
+    <place ref="italy" relation="subject" primary="true"/>
+    <place ref="london" relation="mentioned"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="canaan" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>Af Byrons Beppo: st. XLI—XLVI.</center></nonum>
-<nonum><center>Fra Engelsk ved S. Cl.</center></nonum>
-
 Italien tykkes mig — trods alle Synder —
   et Kanans Land for skønhedssyge Sjæle,
 især for mig, som Sol til Hverdag ynder
@@ -994,10 +1054,14 @@ hvortil Canovas <i>Formning</i> var fornøden —?
 <head>
   <title>Kain</title>
   <firstline>Jeg havde ædt mit Brød i Ansigtssved</firstline>
+  <dates>
+    <written>1888-01-22</written>
+  </dates>
   <notes>
     <note editorial="true">Mottoet er fra første akt, første scene af Lord Byrons <i>Cain, a Mystery</i>, John Murray, London, 1821 <a href="https://archive.org/details/sardanapalustrag01byro">↬</a>.</note>
   </notes>
-  <source pages="139-140" facsimile-pages="147-148"/>
+  <source pages="139-140" facsimile-pages="147-148" facsimile-sequence="147 148"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1013,7 +1077,7 @@ dets Moder tog det, gik, thi stærkt det skumred;
 jeg selv mig slængte træt i Græsset ned.
 
 Og atter var forbi et Dagværks Dont,
-der måtter Øjet, slapper Led og Lemmer.
+der matter Øjet, slapper Led og Lemmer.
 Dog ej jeg Hvilens søde Krav fornemmer:
 Jeg stirrer mod en stænget Horisont.
 
@@ -1027,9 +1091,9 @@ og Blodet brændte hedt og frøs, i Flæng.
 Jeg vakled ind bag Teltets Hudehæng:
 Dér sov de andre — Dyrets Søvn — hver én.
 
-Dér sov de alle -- med og uden Mæle --
-kvalmt Åndedrættets Dunster stødvist strømme --
-en natlang Glemsels tomme Tågedrømme --
+Dér sov de alle — med og uden Mæle —
+kvalmt Åndedrættets Dunster stødvist strømme —
+en natlang Glemsels tomme Tågedrømme —
 sovende Sorgen bort, de bange Sjæle . . .
 
 Igen jeg Dyrehuden slog til Side
@@ -1088,25 +1152,34 @@ af Livets Druer, — har på Bunden Død.
 </body>
 </text>
 
-<text id="mickiewicz2026112914" author="mickiewicz">
+<section id="berlin2027010109" author="berlin">
 <head>
   <title>Fem krimske Sonetter</title>
+  <subtitle>
+    <line>af</line>
+    <line><i>Adam Mickiewicz</i><footnote>Polens berømteste Digter, „Grażynas“, „Konrad Wallenrods“, „Driadys“ og „Pan Tadeusz’s“ Forfatter (1798—1855). Skrev de „krimske Sonetter“ under sin Forvisning fra Polen paa en Rejse i Krim i Aaret 1825.</footnote></line>
+  </subtitle>
+</head>
+<content>
+
+<text id="berlin2027010103" author="berlin">
+<head>
+  <title><num>I.</num>De akermanske Stepper</title>
   <firstline>Et Græshav vugger vidt til alle Sider</firstline>
   <notes>
-    <note editorial="true">Knud Berlins oversættelser af Adam Mickiewicz’ »Stepy akermańskie«, »Bajdary«, »Pielgrzym«, »Grób Potockiéj« og »Ajudah« i <i>Sonety Adama Mickiewicza</i>, Drukarnia Uniwersytetu, Moskva, 1826, s. 28, 37, 41, 35 og 45 <a href="https://bcul.lib.uni.lodz.pl/dlibra/publication/83824/edition/75308?language=pl">↬</a>. »Pielgrzym« er trykt under titlen »Tjatyrdah« i <i>Ny Jord</i>.</note>
-    <note unknown-original-by="mickiewicz"/>
+    <note editorial="true">Oversættelse af Adam Mickiewicz’ <xref type="translation" poem="mickiewicz2027010101"/>.</note>
   </notes>
-  <source pages="217-220" facsimile-pages="225-228"/>
+  <source pages="217" facsimile-pages="225" facsimile-sequence="225"/>
+  <keywords>sonnet</keywords>
+  <places>
+    <place ref="akkerman" relation="setting"/>
+    <place ref="dniester" relation="mentioned"/>
+    <place ref="lithuania" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>af</center></nonum>
-<nonum><center><i>Adam Mickiewicz</i> *)<footnote>Polens berømteste Digter, „Grażynas“, „Konrad Wallenrods“, „Driadys“ og „Pan Tadeusz’s“ Forfatter (1798—1855). Skrev de „krimske Sonetter“ under sin Forvisning fra Polen paa en Rejse i Krim i Aaret 1825.</footnote></center></nonum>
-
-<nonum><center>I.</center></nonum>
-<nonum><center>De akermanske Stepper.</center></nonum>
-
 Et Græshav vugger vidt til alle Sider,
 Og Vognen trækker trægt sin Kølvandsfure.
 Langs gyldentgule Markers Bølgemure,
@@ -1123,11 +1196,27 @@ Og Snogen frem med sagte Raslen skyder.
 
 En saadan Fred! Spændt lytter til mit Øre,
 Om ej en Stemmes Klang jeg skulde høre
-Fra Litwas Land **)<footnote>Litwa ɔ: Litauen.</footnote> — Dog vidre! ingen lyder!
+Fra Litwas Land<footnote>Litwa ɔ: Litauen.</footnote> — Dog vidre! ingen lyder!
+</poetry>
+</body>
+</text>
 
-<pb n="218" facs="225.jpg"/><nonum><center>II.</center></nonum>
-<nonum><center>Bajdary.</center></nonum>
-
+<text id="berlin2027010104" author="berlin">
+<head>
+  <title><num>II.</num>Bajdary</title>
+  <firstline>Paa Stormens Vinger frem min Ganger suser</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Adam Mickiewicz’ <xref type="translation" poem="mickiewicz2027010103"/>.</note>
+  </notes>
+  <source pages="218" facsimile-pages="226" facsimile-sequence="226"/>
+  <keywords>sonnet</keywords>
+  <places>
+    <place ref="bajdary" relation="setting"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Paa Stormens Vinger frem min Ganger suser,
 Saa Skov og Dal og Fjæld forbi mig danser.
 Som Fossens Flom, den ingen Dæmning standser,
@@ -1145,10 +1234,29 @@ Og mens det vaade Stænk min Pande køler,
 Jeg knæler, helt i Fraadeskum begravet,
 For som et Lys i Stormens Blæst at slukne
 Og al min Sjæl en Stund i Glemsel drukne.
+</poetry>
+</body>
+</text>
 
-<nonum><center>III.</center></nonum>
-<nonum><center>Tjatyrdah.</center></nonum>
-
+<text id="berlin2027010105" author="berlin">
+<head>
+  <title><num>III.</num>Tjatyrdah</title>
+  <firstline>Et Skønhedsflor, hvorhen mit Øje glider</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Adam Mickiewicz’ <xref type="translation" poem="mickiewicz2027010104"/>.</note>
+  </notes>
+  <source pages="218-219" facsimile-pages="226-227" facsimile-sequence="226 227"/>
+  <keywords>sonnet</keywords>
+  <places>
+    <place ref="crimea" relation="setting"/>
+    <place ref="lithuania" relation="mentioned"/>
+    <place ref="salhir" relation="mentioned"/>
+    <place ref="chatyr-dag" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Et Skønhedsflor, hvorhen mit Øje glider,
 Og Blomsterduft, saa myg og kryddersød —
 — Og dog jeg længes som i Feberglød.
@@ -1166,10 +1274,27 @@ Jeg éngang elsked' i min Ungdoms Dage?
 <pb n="219" facs="226.jpg"/>Ak, mens jeg her fra Hjemmet fjærnt maa vanke,
 Gaar hun, hvor hvert et Spor om mig kan minde;
 Vil hun da ej mig unde vel en Tanke?
+</poetry>
+</body>
+</text>
 
-<nonum><center>IV.</center></nonum>
-<nonum><center>Potockas Grav *)<footnote>En i orientalsk Stil opført, kuplet Gravbygning, der efter Folketraditionen er rejst over en Polakinde af Potockiernes berømte Slægt, som bragt i Fangenskab og gjort til Slavinde ved et tatarisk Strejftog, senere blev den krimske Khan Kerim Girajs Yndlingshustru. Hun er ogsaa besunget af den russiske Digter Alexander Pusjkin, M’s Samtidige, i Digtet „Springvandet Baktsjsaraj.“</footnote>.</center></nonum>
-
+<text id="berlin2027010106" author="berlin">
+<head>
+  <title><num>IV.</num>Potockas Grav<footnote>En i orientalsk Stil opført, kuplet Gravbygning, der efter Folketraditionen er rejst over en Polakinde af Potockiernes berømte Slægt, som bragt i Fangenskab og gjort til Slavinde ved et tatarisk Strejftog, senere blev den krimske Khan Kerim Girajs Yndlingshustru. Hun er ogsaa besunget af den russiske Digter Alexander Pusjkin, M’s Samtidige, i Digtet „Springvandet Baktsjsaraj.“</footnote></title>
+  <firstline>Du unge Rose, midt i Vaarens Flor</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Adam Mickiewicz’ <xref type="translation" poem="mickiewicz2027010102"/>.</note>
+  </notes>
+  <source pages="219" facsimile-pages="227" facsimile-sequence="227"/>
+  <keywords>sonnet</keywords>
+  <places>
+    <place ref="crimea" relation="setting"/>
+    <place ref="poland" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Du unge Rose, midt i Vaarens Flor
 Du visned', og din korte Livsdrøms Dage
 Fløj bort lig Sommerfugle, der tilbage
@@ -1187,10 +1312,26 @@ Saa ensom til min Grav med Sorg i Sinde. — —
 Da hører jeg vel Ord fra Landsmænds Læber,
 Og i den stille Nat en Skjald vil finde
 Din Grav og om dig, fagre, for mig synge.
+</poetry>
+</body>
+</text>
 
-<nonum><center>V.</center></nonum>
-<nonum><center>Judah.</center></nonum>
-
+<text id="berlin2027010107" author="berlin">
+<head>
+  <title><num>V.</num>Judah</title>
+  <firstline>Paa Judahs Fjæld jeg vælger helst mit Stade</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af Adam Mickiewicz’ <xref type="translation" poem="mickiewicz2027010105"/>.</note>
+  </notes>
+  <source pages="219-220" facsimile-pages="227-228" facsimile-sequence="227 228"/>
+  <keywords>sonnet</keywords>
+  <places>
+    <place ref="ayu-dag" relation="setting"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Paa Judahs Fjæld jeg vælger helst mit Stade,
 Hvor Havet tidt jeg ser i Oprør syde
 Og atter bort med Sølvskums-Blomster flyde,
@@ -1216,11 +1357,18 @@ Som dig engang med evige Laurbær kroner!
 </body>
 </text>
 
+</content>
+</section>
+
 <text id="michaelis2026112915" author="michaelis" variant="michaelis201709149">
 <head>
   <title>Forårs-Karmen</title>
   <firstline>Ej dybblå som den unge Martsviol</firstline>
-  <source pages="234" facsimile-pages="242"/>
+  <dates>
+    <written>1886-03-16</written>
+  </dates>
+  <source pages="234" facsimile-pages="242" facsimile-sequence="242"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1266,7 +1414,8 @@ med Vårens lyse, farvefine Lød
 <head>
   <title>Sonnet</title>
   <firstline>Ad lange Veje kom din trætte Slave</firstline>
-  <source pages="235" facsimile-pages="243"/>
+  <source pages="235" facsimile-pages="243" facsimile-sequence="243"/>
+  <keywords>sonnet</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1298,7 +1447,11 @@ blegrøde Blomster, elskovsbløde Sange.
 <head>
   <title>Henrik Ibsen</title>
   <firstline>Der stryger fra Synskredsens Søndenbræm</firstline>
-  <source pages="241-243" facsimile-pages="249-251"/>
+  <dates>
+    <written>1888-03-10</written>
+  </dates>
+  <source pages="241-243" facsimile-pages="249-251" facsimile-sequence="249 250 251"/>
+  <keywords>ibsen,lejlighedsdigtning</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1393,21 +1546,23 @@ og Ørneblik under Brynet.
 </body>
 </text>
 
-<text id="herwegh2026112918" author="herwegh">
+<text id="michaelis2027010101" author="michaelis">
 <head>
   <title>Georg Herwegh: Opråb</title>
+  <subtitle>1841.</subtitle>
   <firstline>Rykker Korsene af Mulde</firstline>
   <notes>
-    <note editorial="true">Sophus Michaëlis’ oversættelse af Georg Herweghs »Aufruf« i <i>Gedichte eines Lebendigen</i>, Literarisches Comptoir, Zürich og Winterthur, 1841, s. 53–55 <a href="https://www.e-rara.ch/download/pdf/18306012.pdf#page=59">↬</a>.</note>
-    <note unknown-original-by="herwegh"/>
+    <note editorial="true">Oversættelse af Georg Herweghs <xref type="translation" poem="herwegh2027010101"/>.</note>
   </notes>
-  <source pages="289-290" facsimile-pages="297-298"/>
+  <source pages="289-290" facsimile-pages="297-298" facsimile-sequence="297 298"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="rhine" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>1841.</center></nonum>
-
 Rykker Korsene af Mulde,
 nu til Sværd de skærpes skulle,
 Himlens Herre, tilgiv du.
@@ -1463,16 +1618,22 @@ vi vil være Præster nu!
 </body>
 </text>
 
-<text id="zellin2026112919" author="zellin" lang="sv">
+<section author="zellin">
 <head>
   <title>Två Dikter</title>
+</head>
+<content>
+
+<text id="zellin2027010101" author="zellin" lang="sv">
+<head>
+  <title><num>I.</num>Säg, mins du, vi skulle ligga</title>
   <firstline>Säg, mins du, vi skulle ligga</firstline>
-  <source pages="320" facsimile-pages="328"/>
+  <source pages="320" facsimile-pages="328" facsimile-sequence="328"/>
+  <keywords>lyrik,enderim</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>I.</center></nonum>
 Säg, mins du, vi skulle ligga
 inunder lufva, vi två,
 och öfver oss skulle minnet
@@ -1482,8 +1643,20 @@ Säg, mins du, vi skulle ligga
 och hviska den natt så lång,
 när öfver vårt hufvud tiden
 gled fram sin snigelgång? — —
+</poetry>
+</body>
+</text>
 
-<nonum><center>II.</center></nonum>
+<text id="zellin2027010102" author="zellin" lang="sv">
+<head>
+  <title><num>II.</num>Man säger, att döden lagt sig</title>
+  <firstline>Man säger, att döden lagt sig</firstline>
+  <source pages="320" facsimile-pages="328" facsimile-sequence="328"/>
+  <keywords>lyrik,enderim</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
 Man säger, att döden lagt sig
 på dina lungor, du kära,
 man säger, på sina läppar
@@ -1509,22 +1682,29 @@ att snart jag för alltid somnar.
 </body>
 </text>
 
-<text id="chevalier2026112920" author="chevalier">
+</content>
+</section>
+
+<text id="chevalier2027010101" author="chevalier" lang="fr">
 <head>
   <title>Le cri des flots</title>
   <firstline>Ainsi le Révolté parlait au bord des flots! —</firstline>
+  <dates>
+    <written>1888-03-24</written>
+  </dates>
   <notes>
-    <note editorial="true">Den danske gengivelse ved Ivar Berendsen er trykt sammen med det franske manuskriptuddrag, jf. indledningen på s. 337 <a href="https://archive.org/details/ny-jord-bind-1/page/n344/mode/1up">↬</a>.</note>
+    <note>Brudstykke af den hermed debuterende Forfatters Digtsamling, „Les Révoltés“, der udkommer hos Lemerre i Paris i disse Dage. Her efter Forfatterens Manuskript. Den danske Gjengivelse ved Ivar Berendsen.</note>
+    <note editorial="true"><i>Ny Jord</i> trykte digtet efter forfatterens manuskript. Samlingen udkom som <i>Les Révoltes, 1886–1887</i> <a href="https://catalogue.bnf.fr/ark:/12148/cb30235632t">↬</a> hos Alphonse Lemerre i Paris i 1888. Trods betegnelsen »debuterende« havde Chevalier allerede udgivet <i>La Chanson du vin</i> <a href="https://catalogue.bnf.fr/ark:/12148/cb30235628k">↬</a> (1884) og <i>Le Livre des parias</i> <a href="https://catalogue.bnf.fr/ark:/12148/cb30235631g">↬</a> (1886).</note>
   </notes>
-  <source pages="337-341" facsimile-pages="345-349"/>
+  <source pages="337-341" facsimile-pages="345-349" facsimile-sequence="345 346 347 348 349"/>
+  <keywords>fragment,enderim</keywords>
+  <places>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="bordeaux" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<prose>
-Brudstykke af den hermed debuterende Forfatters Digtsamling, „Les Révoltés“, der udkommer hos Lemerre i Paris i disse Dage. Her efter Forfatterens Manuskript.
-<w>Den danske Gjengivelse ved Ivar Berendsen.</w>
-</prose>
-
 <poetry lang="fr">
 Ainsi le Révolté parlait au bord des flots! —
 Répercutant au loin ses tragiques sanglots,
@@ -1542,12 +1722,6 @@ L'homme entendit la mer parler à ses pensées.
 Or voici ce qu'au fond de l'abîme béant
 Affirmait la clameur rauque de l'Océan:
 </poetry>
-
-<prose>
-<center>Hvad bølgerne sang.</center>
-Således talte oprøreren ved bølgernes bred. Og fjerntfra sendte havets echo, svingende mod de høje klipper, hans sørgeligt klagende hulken tilbage. Og knuget af den sydende bevidsthed om sine fejl, opfyldt af sin bristende evne til at læge vore smerter, blandede manden sine tårer med det skvættende skum. Fugle, der med mat vinge besværede luften, krydsedes i det vide rum med skarpe skrig. Vildsomt støjende lyde hævede sig overaltfra, og udefra det stedse sortere mørke, helt bortefra horisonten hørte manden havet vuggende, bølgende tale sine tanker til.
-Hør hvad oceanet i hæse skrig fra det gabende afgrundsdyb lagde ham på hjerte:
-</prose>
 
 <poetry lang="fr">
 <pb n="338" facs="345.jpg"/>„— Puisqu'aux brises d'hiver les fleurs se sont fanées,
@@ -1576,12 +1750,6 @@ L'avenir ne gît pas dans la lutte des castes,
 Les hommes pour fonder doivent s'unir entre eux. —
 </poetry>
 
-<prose>
-„Nu, da vinterens isvind har visnet blomsterne; nu da strandbredden er kold, markerne stivfrosne; nu da sommeren sover ind i årenes skygge; nu da intet står tilbage af fordums solskin, men lundene er døde, hvor sommerfuglene i solens nedgangsrødme kyssede de skjælvende bægre; nu da drømmene dø bort i klager, og strandmågerne flyve langt fra vore egne; nu da Du har set din evneløshed og din sjæl forbløder, menneske! hvem tom stolthed rejste mod det onde, præk nu ikke mere krig, men kjæmp, lær selv og lær andre! Fød idealet til verden for at dræbe virkeligheden!
-„Lad andre tanker end den vanvittige lyst til hævn åbne nye vidder for de oprørte sind, gid dog forhåbningen må rejse sig efter fortvivlelsen og frihed fødes af det døde slaveri. Nederlagenes dage har deres sejrrige næstedag, man må have lidt for at forstå at være lykkelig.
-„Fremtiden hviler ikke paa kasternes kamp; forat kunne grundlægge må menneskene fylke sig sammen.
-</prose>
-
 <poetry lang="fr">
 <pb n="339" facs="346.jpg"/>„— Regarde mes flots verts hourlés de houppes blanches,
 Renforcés l'un par l'autre, ils s'en vont droit au but,
@@ -1594,7 +1762,7 @@ Il faut chercher ailleurs la quiétude ancienne,
 Les gens reviendront bons sous des climats plus doux. —
 
 „— Écoute ce que dit mon baiser aux rivages,
-Au rythme de la brise il chante mollement,
+Au rhythme de la brise il chante mollement,
 Et, par delà le mur épaissi des nuages,
 Fait miroiter l'essor d'un étincellement!
 
@@ -1608,13 +1776,6 @@ Autour d'un feu rustique allumé dans la nuit,
 Est pareil au désir dont les âmes sont pleines,
 Et qui pousse le corps vers tout ce qui reluit. —
 </poetry>
-
-<prose>
-„Se på mine grønne, hvidskumtoppede bølger!
-Ved at støtte-hinanden styrkes de til at gaa den lige vej mod målet. „Ligedan skulle menneskene, om den nære gjengjældelse skal lykkes, springe lige løs på den livssvangre natur. Der er rundet for meget blod til, at freden kan komme nu; en lang dvale er nødvendig for alle; andetsteds må man opsøge den svundne tids sindsro: Under blidere klimater godnes mennesket.
-„Lyt til, hvad jeg i mit kys siger strandbredden, hvorledes jeg i takt med søvinden blødelig synger den til og hinsides skyernes tætbyggede mur lader skimte som gjenskinnet af en vingelet glans.
-„Følg din drøm, tænkende ånd! Virkeligheden, ledens moder, gnaver uden stans og slut mennesket i hjertets rod; det er den, som graver smerten dybere ind; det er den, som lader sejren nedbøje sejrherren. Følg din drøm! Natsværmerne, der svirrende flyve omkring en landlig ild, tændt i nattens mørke, ligner den trang, der fylder sjælen og driver legemet mod alt, hvad som lyser.
-</prose>
 
 <poetry lang="fr">
 <pb n="340" facs="347.jpg"/>„— Souvent dans cette soif des lointaines extases,
@@ -1643,12 +1804,6 @@ Il est comme le chêne à la puissante écorce,
 Qui sous les ouragans se tend comme un ressort.
 </poetry>
 
-<prose>
-„Ofte falder ånden ligesom sværmeren ned fra sin højde i sin higende tørst efter den fjerne lysglans, men hvor gives det håb, som ikke har haft vexlende vilkår? Ved paladsets fod rejser skafottet sig.
-„Følg Din drøm! Den ene er den store trøster, der lader den hellige illusion stråle for alle, det er gjennem den, man elsker, den er det, som væxner, thi den knuger med vælde livet i sin favn. Lyt til dens rørelser i Dit væsens grund, den taler til Dig om kjærlighed, glæde, varme; den tvinger Dig til at ville, den befaler Dig at erkjende, den vugger Din søvn i besnærende drømmebilleder. Den afmaler Dig hemmelighedsfulde, utydelige lande, hvor solen flammer, hvor fuglene synge; den græder med vinden, den brummer med havet og går som en lang skjælven gjennem sivene.
-„Lyt til dens stemme; den ene giver kraft til at vove det umulige, til at besejre skjæbnen, den er som den mægtig barkede eg, der bøjer sig som en fjeder under uvejret.
-</prose>
-
 <poetry lang="fr">
 <pb n="341" facs="348.jpg"/>„— Il est l'Éther sans fin, il est le ciel intense,
 Il tient ce qu'il promet plus souvent qu'on ne croit,
@@ -1665,12 +1820,48 @@ Et fais la liberté des murs de ta prison!“ —
 Bordeaux 24. Mars 88.
 <right>Omer Chevalier.</right>
 </prose>
+</body>
+</text>
 
+<text id="berendsenim2027010101" author="berendsenim">
+<head>
+  <title>Hvad bølgerne sang</title>
+  <notes>
+    <note editorial="true">Prosagengivelse af Omer Chevaliers <xref type="translation" poem="chevalier2027010101"/>.</note>
+  </notes>
+  <source pages="337-341" facsimile-pages="345-349" facsimile-sequence="345 346 347 348 349"/>
+  <keywords>prosa</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
 <prose>
-„Den er den endeløse æther, den umålelige himmel; den holder sine løfter oftere end man tror, den udvider ånden, den opsluger afstandene, og hæver op mod det lys, som den udpeger Dig.
-„Derfor følg Din drøm, ven, følg den gjennem det vide rum, over mine rejste bølger, udover den skummeltavse horisont, følg den som Christus gjorde og rev racerne med sig; skab frihed fra Dit fængsels mure.“
+Således talte oprøreren ved bølgernes bred. Og fjerntfra sendte havets echo, svingende mod de høje klipper, hans sørgeligt klagende hulken tilbage. Og knuget af den sydende bevidsthed om sine fejl, opfyldt af sin bristende evne til at læge vore smerter, blandede manden sine tårer med det skvættende skum. Fugle, der med mat vinge besværede luften, krydsedes i det vide rum med skarpe skrig. Vildsomt støjende lyde hævede sig overaltfra, og udefra det stedse sortere mørke, helt bortefra horisonten hørte manden havet vuggende, bølgende tale sine tanker til.
+Hør hvad oceanet i hæse skrig fra det gabende afgrundsdyb lagde ham på hjerte:
 </prose>
 
+<prose>
+<pb n="338" facs="345.jpg"/>„Nu, da vinterens isvind har visnet blomsterne; nu da strandbredden er kold, markerne stivfrosne; nu da sommeren sover ind i årenes skygge; nu da intet står tilbage af fordums solskin, men lundene er døde, hvor sommerfuglene i solens nedgangsrødme kyssede de skjælvende bægre; nu da drømmene dø bort i klager, og strandmågerne flyve langt fra vore egne; nu da Du har set din evneløshed og din sjæl forbløder, menneske! hvem tom stolthed rejste mod det onde, præk nu ikke mere krig, men kjæmp, lær selv og lær andre! Fød idealet til verden for at dræbe virkeligheden!
+„Lad andre tanker end den vanvittige lyst til hævn åbne nye vidder for de oprørte sind, gid dog forhåbningen må rejse sig efter fortvivlelsen og frihed fødes af det døde slaveri. Nederlagenes dage har deres sejrrige næstedag, man må have lidt for at forstå at være lykkelig.
+„Fremtiden hviler ikke paa kasternes kamp; forat kunne grundlægge må menneskene fylke sig sammen.
+</prose>
+
+<prose>
+<pb n="339" facs="346.jpg"/>„Se på mine grønne, hvidskumtoppede bølger!
+Ved at støtte hinanden styrkes de til at gaa den lige vej mod målet. „Ligedan skulle menneskene, om den nære gjengjældelse skal lykkes, springe lige løs på den livssvangre natur. Der er rundet for meget blod til, at freden kan komme nu; en lang dvale er nødvendig for alle; andetsteds må man opsøge den svundne tids sindsro: Under blidere klimater godnes mennesket.
+„Lyt til, hvad jeg i mit kys siger strandbredden, hvorledes jeg i takt med søvinden blødelig synger den til og hinsides skyernes tætbyggede mur lader skimte som gjenskinnet af en vingelet glans.
+„Følg din drøm, tænkende ånd! Virkeligheden, ledens moder, gnaver uden stans og slut mennesket i hjertets rod; det er den, som graver smerten dybere ind; det er den, som lader sejren nedbøje sejrherren. Følg din drøm! Natsværmerne, der svirrende flyve omkring en landlig ild, tændt i nattens mørke, ligner den trang, der fylder sjælen og driver legemet mod alt, hvad som lyser.
+</prose>
+
+<prose>
+<pb n="340" facs="347.jpg"/>„Ofte falder ånden ligesom sværmeren ned fra sin højde i sin higende tørst efter den fjerne lysglans, men hvor gives det håb, som ikke har haft vexlende vilkår? Ved paladsets fod rejser skafottet sig.
+„Følg Din drøm! Den ene er den store trøster, der lader den hellige illusion stråle for alle, det er gjennem den, man elsker, den er det, som væxner, thi den knuger med vælde livet i sin favn. Lyt til dens rørelser i Dit væsens grund, den taler til Dig om kjærlighed, glæde, varme; den tvinger Dig til at ville, den befaler Dig at erkjende, den vugger Din søvn i besnærende drømmebilleder. Den afmaler Dig hemmelighedsfulde, utydelige lande, hvor solen flammer, hvor fuglene synge; den græder med vinden, den brummer med havet og går som en lang skjælven gjennem sivene.
+„Lyt til dens stemme; den ene giver kraft til at vove det umulige, til at besejre skjæbnen, den er som den mægtig barkede eg, der bøjer sig som en fjeder under uvejret.
+</prose>
+
+<prose>
+<pb n="341" facs="348.jpg"/>„Den er den endeløse æther, den umålelige himmel; den holder sine løfter oftere end man tror, den udvider ånden, den opsluger afstandene, og hæver op mod det lys, som den udpeger Dig.
+„Derfor følg Din drøm, ven, følg den gjennem det vide rum, over mine rejste bølger, udover den skummeltavse horisont, følg den som Christus gjorde og rev racerne med sig; skab frihed fra Dit fængsels mure.“
+</prose>
 </body>
 </text>
 
@@ -1678,7 +1869,8 @@ Bordeaux 24. Mars 88.
 <head>
   <title>Jeg tror kun paa én Gud</title>
   <firstline>Jeg tror kun paa én Gud, og det er Dig!</firstline>
-  <source pages="404-405" facsimile-pages="412-413"/>
+  <source pages="404-405" facsimile-pages="412-413" facsimile-sequence="412 413"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1736,14 +1928,20 @@ Gud eller Dæmon jeg tilhører Dig!
 <text id="michaelis2026112922" author="michaelis" variant="michaelis2017091449">
 <head>
   <title>C. Hostrup</title>
+  <subtitle>1818 — 20. Maj — 1888.</subtitle>
   <firstline>Jeg ser en Have så sommerfrodig</firstline>
-  <source pages="441-444" facsimile-pages="449-452"/>
+  <dates>
+    <event>1888-05-20</event>
+  </dates>
+  <source pages="441-444" facsimile-pages="449-452" facsimile-sequence="449 450 451 452"/>
+  <keywords>hostrup,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>1818 — 20. Maj — 1888.</center></nonum>
-
 <nonum><center>I.</center></nonum>
 
 Jeg ser en Have så sommerfrodig
@@ -1868,15 +2066,20 @@ der flyver frit over Land og Ø.
 </body>
 </text>
 
-<text id="heine2026112923" author="heine">
+<text id="claussen2027010102" author="claussen" variant="claussen20010414b61">
 <head>
   <title>Marketenderskens Sang</title>
   <subtitle>Fra Trediveaarskrigen.</subtitle>
   <firstline>Og alle Husarer elsker jeg</firstline>
   <notes>
-    <note editorial="true">Sophus Claussens oversættelse af Heinrich Heines <xref type="translation" poem="heine2001052501"/>.</note>
+    <note editorial="true">Oversættelse af Heinrich Heines <xref type="translation" poem="heine2001052501"/>.</note>
   </notes>
-  <source pages="485-486" facsimile-pages="493-494"/>
+  <source pages="485-486" facsimile-pages="493-494" facsimile-sequence="493 494"/>
+  <keywords>vise</keywords>
+  <places>
+    <place ref="genoa" relation="mentioned"/>
+    <place ref="schiedam" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1930,14 +2133,17 @@ af en friskanstukken Tønde.
 <text id="schandorph2026112924" author="schandorph" variant="schandorph2018080216">
 <head>
   <title>Chr. K. F. Molbech</title>
+  <subtitle>1821—1888.</subtitle>
   <firstline>Hvad ondt der groede frem imellem os</firstline>
-  <source pages="489" facsimile-pages="497"/>
+  <source pages="489" facsimile-pages="497" facsimile-sequence="497"/>
+  <keywords>molbech,elegi</keywords>
+  <places>
+    <place ref="ravenna" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><center>1821—1888.</center></nonum>
-
 Hvad ondt der groede frem imellem os
     vil helst jeg glemme,
 vil mindes helst al Uvenskab tiltrods
@@ -1945,7 +2151,7 @@ vil mindes helst al Uvenskab tiltrods
 fra Tiden, da han kom saa mangen Gang
     til mig og malte
 med Røstens dumpe moll-beslørte Klang
-    sin Vandringsfærd i Sydens Bjerg og Vang,
+sin Vandringsfærd i Sydens Bjerg og Vang,
     og varmt han talte
 om skjønne Steder, som vi to holdt af,
 om stille Graad ved gamle Dantes Grav
@@ -1981,7 +2187,8 @@ hans Kamp det var en ærlig, kyndig Fjendes.
 <head>
   <title>Kirkegang</title>
   <firstline>Jeg traadte fra den morgenlyse Plads</firstline>
-  <source pages="515" facsimile-pages="523"/>
+  <source pages="515" facsimile-pages="523" facsimile-sequence="523"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2022,7 +2229,8 @@ for dem, som have Kummer og lide ilde.
 <head>
   <title>Foraarsnat</title>
   <firstline>En Villavej — en Nat midt i April</firstline>
-  <source pages="516" facsimile-pages="524"/>
+  <source pages="516" facsimile-pages="524" facsimile-sequence="524"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2064,7 +2272,13 @@ og skærm mit Øje mod den nye Dag.
 <head>
   <title>Rejseminder</title>
   <firstline>Og det var paa Skanderborg-Station</firstline>
-  <source pages="534-535" facsimile-pages="542-543"/>
+  <source pages="534-535" facsimile-pages="542-543" facsimile-sequence="542 543"/>
+  <keywords>lyrik</keywords>
+  <places>
+    <place ref="skanderborg-station" relation="setting"/>
+    <place ref="skanderborg" relation="mentioned"/>
+    <place ref="himmelbjerget" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

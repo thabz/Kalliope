@@ -1,7 +1,11 @@
 # Ny Jord, bind 1 (januar–juni 1888): kildegennemgang og importstatus
 
-Status 30. november 2026. Alle 27 tekstposter med selvstændig lyrik er
+Status 1. januar 2027. De oprindelige 27 tekstposter med selvstændig lyrik er
 transskriberet og korrekturlæst i `fdirs/tidsskrifterdk/1888-ny-jord-bind-1.xml`.
+Bindet har nu 34 poster. Begge digte i Zellins »Två Dikter« har egen post. Berlins to Tolstoj-digte og fem Mickiewicz-sonetter
+har hver sin post. Chevaliers franske vers og Berendsens danske prosa har
+ligeledes hver sin post. Oversættelserne er registreret hos oversætterne.
+
 Afgrænsningen til selvstændig lyrik følger #2341. Den første gennemgang
 dækkede hele skanningen. En anden session genlæste alle 55 tekstsider og
 titelbladet, genkontrollerede rettelserne og registrerede de 31 versblokkes
@@ -159,15 +163,20 @@ første verslinje.
 - Originalteksterne til Tolstojs to digte er identificeret via den
   kommenterede udgave fra 1969, som også angiver førstetrykkene fra 1858.
   Claussens *Beppo*-uddrag og Heine-oversættelse er forbundet med eksisterende
-  originaltekster i Kalliope. Herweghs »Aufruf« er kontrolleret i
-  *Gedichte eines Lebendigen* fra 1841.
+  originaltekster i Kalliope. Herweghs »Aufruf« er indsat som `herwegh2027010101` efter
+  [*Gedichte eines Lebendigen* (1841), s. 53–55](https://www.e-rara.ch/download/pdf/18306012.pdf#page=59).
 - Berlins fem Mickiewicz-oversættelser henviser til *Sonety Adama Mickiewicza*
-  fra 1826. Den trykte titel »Tjatyrdah« er bevaret. Teksten svarer til
+  fra 1826, s. 29, 38, 42, 36 og 46 i dansk rækkefølge. Den trykte titel »Tjatyrdah« er bevaret. Teksten svarer til
   »Pielgrzym« i den polske udgave.
 - Henrik Ibsen, Ved Babylons Floder, Landskab, Ny Jord, Forårs-Karmen, Kain,
   C. Hostrup, Frederik Vilhelm Hegel, Chr. K. F. Molbech, Storstad, Byron og
   Rejseminder er forbundet med senere Kalliope-forekomster. Genoptrykket af
   »Rejseminder« fra 1910 peger allerede på 1899-versionen.
+- Claussens »Italien« svarer til `claussen2003060301`. Strofe 41–46
+  af »Beppo« begynder og slutter på Kalliopes vers 320 og 367.
+  »Marketenderskens Sang« svarer til `claussen20010414b61` (1930).
+  Den senere version har en ny begyndelse og ændrede soldaterbetegnelser,
+  men bevarer bl.a. stroferne om Genua og Schidam, fædreland og religion.
 - Efter #1002 er Jørgensens personpost og fulde DBL-biografi bevaret fra
   master. »Solbrand« og »Don Juan II, 177« er knyttet som varianter til
   [*Stemninger* (1892)](https://www.kb.dk/e-mat/dod/115208037312.pdf),
@@ -185,7 +194,24 @@ første verslinje.
   Rimene og strofegrænsen i den registrerede 1898-udgave støtter læsningen.
 - »Le cri des flots« veksler mellem franske vers og dansk prosa. Sideskiftene
   ved s. 340–341 står ved de franske åbningsvers. Indledningen i trykket
-  angiver Chevaliers manuskript som kilde.
+  angiver Chevaliers manuskript som kilde. De 82 vers er samlet fra s. 337–341
+  (14, 20, 20, 20 og 8 vers). [BnF](https://catalogue.bnf.fr/ark:/12148/cb30235632t)
+  registrerer bogen som *Les Révoltes, 1886–1887*, Paris, A. Lemerre, 1888.
+  Bogteksten er ikke verificeret. Søgninger i Internet Archive, Open Library
+  og webindekser for Google Books og HathiTrust på forfatter og bogtitel samt
+  »Ainsi le Révolté« og »Puisqu’aux brises d’hiver« gav ingen komplet udgave.
+  Næste spor er BnF’s eksemplar 8-YE-1928 (in-16, 120 s.).
+  [Bibliographie de la France](https://archive.org/details/BibliographieDeLaFrance1888Part1/mode/2up?q=3693),
+  nr. 16, 21. april 1888, nr. 3693, anfører 127 s. og 11. april i
+  parentes. Den præcise salgsdato er uvis. S. 337 svarer ved 48 sider
+  pr. hæfte til begyndelsen af hæfte VIII i april. Hæfte og dag er
+  ikke bekræftet. 24. marts er digtets datering i Bordeaux.
+  [L’Art moderne, 6. maj, s. 147](https://fr.wikisource.org/wiki/Page:Revue_L%E2%80%99Art_moderne-3,_1887-1889-2.pdf/151)
+  nævner »Révoltes« uden forfatternavn. Intet sikkert belæg for førstetryk.
+  [Georges Normandy, s. 106–108](https://archive.org/details/articlesdeparish00norm_0/page/106/mode/2up)
+  citerer på s. 108 vers 25 og 33–34. Det dokumenterer ikke hele bogteksten.
+  [BnF’s autoritetspost](https://catalogue.bnf.fr/ark:/12148/cb12733624n)
+  angiver 1860–19.., men ikke præcise livsdatoer eller fødested.
 - Trykt s. 140 har sidehoved 140 i farveskanningen. »Forårs-Karmen« følger
   den trykte titel, og den afsluttende tegnsætning i Wieds titel følger
   Kalliopes titelfelters normalisering.

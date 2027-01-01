@@ -144,7 +144,7 @@ prosa og fravalgt efter samme afgrænsning.
 
 - Herman Anakreon Rings »Ej saknar jag« er en fri gendigtning af Jean
   Richepins »Le Bon Temps«, sonet II i »Sonnets amers«, `Les Blasphèmes`,
-  Maurice Dreyfous, Paris, 1884, s. 39.
+  Maurice Dreyfous, Paris, 1884, s. 39. Originalen er indsat som `richepin2027010101`.
   [Skanning af s. 39](https://archive.org/details/lesblasphmes01richgoog/page/n50/mode/1up).
 - Claussens »Zu den Hunden übergegangen« citerer Heinrich Heines
   `Deutschland. Ein Wintermärchen` (1844), Caput XII, vers 36, i titlen.

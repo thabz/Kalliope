@@ -310,6 +310,8 @@ Almindelige felter:
 - `<wikidata>`
 - `<wikipedia-da>`, `<wikipedia-en>`, `<wikipedia-fr>` og `<wikipedia-de>`
 - `<viaf>`
+- `<bnf>` (autoritetspost med cb-præfiks, fx `cb12733624n`)
+- `<isni>` (16 tegn uden mellemrum, fx `0000000112847135`)
 - `<gnd>`
 - `<gravsted-dk>`
 - `<lex-dk>`

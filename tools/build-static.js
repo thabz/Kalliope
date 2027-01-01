@@ -1454,6 +1454,7 @@ const build_redirects_json = (collected) => {
   let redirects = {};
   buildTextAliasRedirects(redirects, collected.texts);
   supportedLanguages.forEach(lang => {
+    redirects[`/${lang}/work/baudelaire/1869`] = `/${lang}/work/baudelaire/1868-1870-oeuvres-completes-4`;
     redirects[`/${lang}/work/aasen/1863`] = `/${lang}/work/aasen/1875`;
     for (const year of [1777, 1781, 1783, 1784]) {
       const workId = `${year}-musen-almanach`;

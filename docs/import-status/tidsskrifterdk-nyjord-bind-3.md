@@ -58,10 +58,10 @@ Efter #2341 medtages selvstændig lyrik, herunder oversættelser og
 gendigtninger. Prosadigtene »Et Digt i Prosa« af Sophus Michaëlis og
 Baudelaire-suiten »Digte i Prosa« i Johannes Marers oversættelse står i
 trykkets digtafdeling og er transskriberet som prosatekster, ikke som vers;
-deres indre overskrifter er bevaret som centrerede mellemoverskrifter.
+de 21 prosadigte i Marers udvalg står som selvstændige tekster under fællestitlen.
 »Aandsbrødre« er trykt under pseudonymet Antonius Gynt, som i bind 2 er
 dokumenteret som Sophus Claussen; teksten er derfor knyttet til `claussen` med
-den trykte signatur bevaret i brødteksten. Vers citater i artikler og
+den trykte signatur bevaret i brødteksten. Verscitater i artikler og
 anmeldelser er udeladt. Selvstændig prosa er ikke aftalt for bind 3 og er
 registreret nedenfor som fravalgt.
 
@@ -154,7 +154,7 @@ afvist med dokumentation: `facsimile-pages` er et enbaseret interval
 `facsimile-pages="7"`. De nuværende værdier følger samme offset på 6, mens
 `<pb facs>`-filnavnene er nulbaserede (trykt s. 43 → `048.jpg`).
 
-Helværksstrukturalysen meldte kandidater i Wieds og Clausens frie vers, i
+Helværksstrukturalysen meldte kandidater i Wieds og Claussens frie vers, i
 Schandorphs uregelmæssige strofer og i de lange strofer i Lermontov. Alle
 kandidater er vurderet mod facsimilet af den uafhængige læser og afvist som
 bevidste, trykte former. Korrekturattest: `hy4-flash-free`,
@@ -164,19 +164,19 @@ bevidste, trykte former. Korrekturattest: `hy4-flash-free`,
 
 »Romeo synger til Julie« er knyttet som variant til `madsen2026111708`
 (1891-udgaven); relationen er fastslået ud fra identisk førstelinje og
-tekstforløb, ikke alene titlen. I »Københavnske Vers«
-genkendes første afdeling, »Københavnsk.«, i `claussen20010413b49`
-(»Evaslægt«, 1917), men da 1889-suiten indeholder yderligere tre afdelinger,
-som ikke findes som selvstændige tekster dér, er der ikke oprettet en
-variantrelation. Der er ikke fundet sikre korpusforekomster af de øvrige
-bidrag; de nævnte førstelinjer er søgt i korpussets XML-kilder, fordi det
-genererede JSONL-datasæt ikke findes i arbejdstræet.
+tekstforløb, ikke alene titlen. Efter opdelingen af »Københavnske Vers« er
+»Københavnsk« knyttet til »Evaslægt« (1917, `claussen20010413b49`)
+og »Balnat« til »Balaften« (1899, `claussen2001031933`), der også er
+forbundet med 1910-trykket. Første og tredje strofe af »Aaret rundt«
+svarer til »Københavnsk« (1899), anden og fjerde til »Aarstider« (1912).
+De to delvise sammenfald er markeret med henvisninger i stedet for at
+samle de to senere digte i én variantgruppe.
 
 Nye personposter er oprettet for Carl Behrens (redaktør; ID genbrugt fra
 bind-1-branchen), Knud Berlin (oversætter; ID genbrugt fra bind-1-branchen),
 Marcus Wesenberg (ID genbrugt fra bind-2-branchen), Daniel Fallström,
-Mikhail Lermontov og Johannes Marer. Oversætterne Marer og Berlin er knyttet
-til deres tekster med personnøgleord. »Antonius Gynt« er ikke oprettet som
+Mikhail Lermontov og Johannes Marer. Marer og Berlin er registreret som
+oversættere med deres egne tekst-id’er. »Antonius Gynt« er ikke oprettet som
 separat person; teksten er knyttet til `claussen` med den trykte signatur
 bevaret.
 
@@ -267,12 +267,12 @@ originals første trykte side i denne udgave.
 | Den Fattiges Legetøj | Le Joujou du pauvre | XIX | 53 |
 | En Spøgefugl | Un Plaisant | IV | 11 |
 | En Racehest | Un Cheval de race | XXXIX | 117 |
-| Any where out of the world | Any where out of the world. — N’importe où hors du monde | XLVIII | 140 |
+| Any where out of the world | Any where out of the world — N’importe où hors du monde | XLVIII | 140 |
 
 Knud Berlins »Vor Tid« er Lermontovs »Дума«. Den første trykte russiske
 version i *Отечественные записки*, 1839, bd. I, nr. 2, afd. III, s. 148–149,
 mangler de to vers om frygt for faren og trældom over for magten, som Berlin
-oversætter. [Digitalisering af førstetrykket](https://books.google.com/books?id=dLJiAAAAcAAJ&pg=PA148). Henvisningen bruger den fulde version i *Сочинения М. Ю.
+oversætter. [Digitalisering af førstetrykket](https://books.google.com/books?id=dLJiAAAAcAAJ&pg=PA148). `berlin2027010108` henviser til `lermontov2027010101`, den fulde version i *Сочинения М. Ю.
 Лермонтова*, udg. Pavel Viskovatov, bind I, V. F. Richter, Moskva, 1891,
 s. 272–273. Den danske oversættelse og denne udgave har begge 44 vers.
 [Trykt russisk udgave](https://imwerden.de/pdf/lermontov_sochineniya_tom1_1891_text.pdf#page=297).
@@ -294,13 +294,20 @@ Den uafhængige genkorrektur er attesteret i XML'en den 30. november 2026.
 - Indryk og typografi er rettet i blandt andet »Aaret rundt« og
   »Aandsbrødre«. Skillelinjerne i »Foraarskantate« og de to afstande
   mellem versgrupperne i »Romeo synger til Julie« er gengivet.
-- Variantkontrollen fandt igen kun »Evaslægt« som mulig ekstra forbindelse.
-  Korpusposten rummer første del af »Københavnske Vers« og er dokumenteret
-  som et delvist match. Den eksisterende forbindelse for »Romeo synger til
-  Julie« er bevaret.
-
 ## Sammenlægning med bind 1 og 2
 
-Bindets fællesværk konflikter med #2480 og #2484 i
-`fdirs/tidsskrifterdk/1888-1889-ny-jord.xml`. Når grenene flettes,
-skal fællesværkets indholdsfortegnelse bevare de tre bind.
+De 14 poster fra genkorrekturen er fordelt på 36 tekster. »Københavnske Vers«
+er delt efter de tre trykte overskrifter på s. 257, 258 og 261. Marers 21
+prosadigte har hver sin titel, sit eget sidetal og sin egen forlægsnote
+under fællesrubrikken »Digte i Prosa« (s. 213–237). »Den Fremmede« linker
+til `baudelaire2026112216`. Alle 21 har nu et internt oversættelseslink.
+Den [digitale udgave](https://fr.wikisource.org/wiki/Petits_Po%C3%A8mes_en_prose)
+er sammenholdt med de 52 tekster i `baudelaire/1868-1870-oeuvres-completes-4` på tekstniveau
+(brevet, nr. I–L og epilogen). De tre eksisterende id’er er bevaret.
+Der er ikke udført OCR eller to nye facsimilekorrekturer. Derfor står
+værket fortsat som `incomplete`. Samlingen står som sektion i bind IV i
+[BnF’s syvbindsudgave](https://catalogue.bnf.fr/ark:/12148/cb30066456s).
+Undtagelsen for »Torneå« gælder alene `marer2027010121`.
+
+Dateringerne »Jan.-Febr. 1889.« og »1885.« hos Sophus Claussen er bevaret
+i teksten. Ingen af dem angiver en bestemt dag.

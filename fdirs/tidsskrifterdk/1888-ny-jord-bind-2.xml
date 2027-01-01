@@ -3,7 +3,7 @@
 <workhead>
   <title>Ny Jord, andet Bind</title>
   <subtitle>Nordisk Tidsskrift for Literatur, Videnskab og Kunst</subtitle>
-  <breadcrumbtitle>Andet Bind (1888)</breadcrumbtitle>
+  <breadcrumbtitle>Andet Bind</breadcrumbtitle>
   <year>1888</year>
   <pagebreaks/>
   <errata status="none"/>
@@ -12,8 +12,8 @@
     <proofreading model="gpt-6.2-sol" datetime="2026-11-30T16:28:56Z"/>
   </proofreadings>
   <notes>
-    <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder oversættelser og gendigtninger. Selvstændig prosa, herunder »Sult« (s. 413), og vers indlejret i artikler og anmeldelser er udeladt; jf. #2341 og docs/import-status/tidsskrifterdk-nyjord-bind-2.md.</note>
-    <note editorial="true">Trykt s. 557–558 er i skanningen hentet fra et andet eksemplar, fordi de oprindelige sider var stærkt beskadigede ifølge kildeoversigten. De to sider indgår ikke i de medtagne digte.</note>
+    <note editorial="true">Kun bindets selvstændige digte er medtaget, herunder oversættelser og gendigtninger. Selvstændig prosa, herunder »Sult« (s. 413), og vers indlejret i artikler og anmeldelser er udeladt.</note>
+    <note editorial="true">Side 557–558 var stærkt beskadigede og er i skanningen erstattet med sider fra et andet eksemplar <a href="https://uforbederlig.dk/tidsskrifter/Nyjord1888.htm">↬</a>.</note>
   </notes>
   <pictures>
     <picture type="titlepage" src="1888-ny-jord-bind-2-p1.jpg" primary="true"><transcription>NY JORD. // Nordisk Tidsskrift for Literatur, / Videnskab og Kunst. // Redigeret af / CARL BEHRENS. // 2det Bind. // (Juli—December 1888.) // KØBENHAVN. / P. Hauberg &amp; Komp. / Hoffensberg &amp; Trap's Etabl.</transcription></picture>
@@ -41,6 +41,7 @@
   <title>Metamorfose</title>
   <firstline>Dansende Farvestøv i Solens Stribe</firstline>
   <source pages="1" facsimile-pages="7"/>
+  <keywords>apostrofe,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -73,6 +74,7 @@ ad Skaberlysets lette Regnbubro.
   <title>Kunstnerdaab</title>
   <firstline>Ud mod det yppig-røde Efteraar</firstline>
   <source pages="1-2" facsimile-pages="7-8"/>
+  <keywords>metafor,enjambement</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -116,6 +118,7 @@ en fængende Gnist af Aarets sidste Emmer.
   <title>Foraar</title>
   <firstline>Jeg har fundet dit Spor i den fugtige Muld</firstline>
   <source pages="97" facsimile-pages="103"/>
+  <keywords>alliteration,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -156,6 +159,7 @@ levende, lysende Gud!
   <title>Sommernat</title>
   <firstline>Nu sænker Taagen sig og Solen slukkes</firstline>
   <source pages="98" facsimile-pages="104"/>
+  <keywords>metafor,alliteration</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -188,6 +192,7 @@ i Nattens Favn paa Nattens Leje hviler — —
   <title>Jeg har drømt —</title>
   <firstline>Jeg har drømt dig i mine drømme</firstline>
   <source pages="113-114" facsimile-pages="119-120"/>
+  <keywords>metafor,alliteration</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -231,9 +236,10 @@ med Rafaels fantasi?
   <subtitle>(Fritt efter »de bon Temps« af Jean Richepin.)</subtitle>
   <firstline>Ack icke saknar jag min barndoms tid den tunga</firstline>
   <notes>
-    <note editorial="true">Herman Anakreon Rings frie gendigtning af Jean Richepins »Le Bon Temps« i <i>Les Blasphèmes</i>, Maurice Dreyfous, Paris, 1884, s. 39 <a href="https://archive.org/details/lesblasphmes01richgoog/page/n50/mode/1up">↬</a>.</note>
+    <note editorial="true">Fri gendigtning af Jean Richepins <xref type="translation" poem="richepin2027010101"/>.</note>
   </notes>
   <source pages="139" facsimile-pages="145"/>
+  <keywords>richepin,sonnet,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -266,6 +272,12 @@ Jag låg ett foster blott uti min moders lif!
   <title>Til Holger Drachmann</title>
   <firstline>Vi hilste paa Ungdommens Sanger</firstline>
   <source pages="153-154" facsimile-pages="159-160"/>
+  <keywords>drachmann,satire,apostrofe</keywords>
+  <places>
+    <place ref="bruges" relation="mentioned"/>
+    <place ref="ostend" relation="mentioned"/>
+    <place ref="garderhoj-fort" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -347,6 +359,7 @@ Er ble'et Frøkenpoet for Salonerne.
     <note editorial="true">Titlen citerer vers 36 af Caput XII i Heinrich Heines <i>Deutschland. Ein Wintermärchen</i> (1844), <xref poem="heine2001102274" target-verses="36"/>.</note>
   </notes>
   <source pages="165-168" facsimile-pages="171-174"/>
+  <keywords>satire,parodi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -506,6 +519,10 @@ Saa ønskes ham da Lykke paa hans Bane!«
   <title>Perspektiv</title>
   <firstline>Paradiset blev stængt og Keruber plantet for Porten</firstline>
   <source pages="187" facsimile-pages="193"/>
+  <keywords>allegori,satire</keywords>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -552,6 +569,7 @@ med Sol over Springvand og Plæner og kobrede Tage.
   <title>Notturno</title>
   <firstline>Der bliver levende i Hegn og Krat</firstline>
   <source pages="264" facsimile-pages="270"/>
+  <keywords>metafor,alliteration</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -592,6 +610,7 @@ og dør som Klangen af et klingert Glas.
   <title>En mærket Mand</title>
   <firstline>Han tog mod saarende Blikke</firstline>
   <source pages="387" facsimile-pages="393"/>
+  <keywords>epigram</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -619,6 +638,10 @@ over sin egen Skam.
   <title>Fra Esromsø</title>
   <firstline>Snart er den endt, den lyse, varme Dag</firstline>
   <source pages="387-388" facsimile-pages="393-394"/>
+  <keywords>metafor</keywords>
+  <places>
+    <place ref="lake-esrum" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -655,6 +678,7 @@ som Moders Kys paa Barnets lukte Øjne.
   <title>Saa tit paa dig jeg tænker — —</title>
   <firstline>Saa tit paa dig jeg tænker</firstline>
   <source pages="388-389" facsimile-pages="394-395"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -687,6 +711,11 @@ i duftende Rosers Bad.
   <title>Mellem Grave</title>
   <firstline>Over sunkne Mure</firstline>
   <source pages="389-391" facsimile-pages="395-397"/>
+  <keywords>allegori,enjambement</keywords>
+  <places>
+    <place ref="carthage" relation="mentioned"/>
+    <place ref="babylon" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -781,6 +810,7 @@ Kartagos Ruiner?
   <title>Marine</title>
   <firstline>Hav i Flager mod Stranden</firstline>
   <source pages="412" facsimile-pages="418"/>
+  <keywords>alliteration,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -815,6 +845,7 @@ og en Sol, der gaar ned.
   <title>Sommer</title>
   <firstline>Du, Sommer</firstline>
   <source pages="460-461" facsimile-pages="466-467"/>
+  <keywords>apostrofe,vers-libres</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -883,6 +914,7 @@ smykker, Mænade, dit Haar..
   <firstline>Hvad er det, der gærer og fylder min hu med et væld af klang</firstline>
   <dates><written>1888-08-26</written></dates>
   <source pages="541" facsimile-pages="547"/>
+  <keywords>anafor,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -930,6 +962,7 @@ vældet kan ikke standses, — ti klangen bor dybest inde.
   <title>Selvfølgeligt</title>
   <firstline>Og derfor tændtes den koglende Sol</firstline>
   <source pages="554" facsimile-pages="560"/>
+  <keywords>anafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -957,6 +990,10 @@ for <i>min</i> Takt at tromme i Ørene ind.
   <title>Marine</title>
   <firstline>Saa briseblaa mod den klinthøje Kyst</firstline>
   <source pages="554-555" facsimile-pages="560-561"/>
+  <keywords>metafor,alliteration</keywords>
+  <places>
+    <place ref="great-belt" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
