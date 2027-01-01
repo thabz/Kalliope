@@ -1,5 +1,7 @@
 # Minerva 1798 · bind 51–54
 
+[PR #3287](https://github.com/thabz/Kalliope/pull/3287) tilføjer bind 51–53 og december i bind 54. Alle fire kontrolpunkter og sidekontroller er bestået. De 44 fund om digtenes struktur og indryk er efterprøvet i trykkene.
+
 [Årgangsværket](https://kalliope.org/da/work/tidsskrifterdk/1798-minerva) samler januar–december under *Minerva* med fire kilder. [#2410](https://github.com/thabz/Kalliope/issues/2410) omfatter bind 51–53. [#2454](https://github.com/thabz/Kalliope/issues/2454) omfatter december i bind 54. Den tidligere standsning er dokumenteret i [PR #2498](https://github.com/thabz/Kalliope/pull/2498). Værket står som `incomplete` på grund af de manglende s. 294–295 i decemberhæftet.
 
 ## Afgrænsning og kontrol
