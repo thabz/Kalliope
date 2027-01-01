@@ -6,7 +6,11 @@
   <pictures>
     <picture src="1910-p1.jpg">Titelbladet til <i>Nogle Digte</i> (1910) lyder ,,Nogle Digte / af / Emanuel Goldstein // København / Gyldendalske Boghandel / Nordisk Forlag / MCMX''.</picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122321263105763" facsimile="115308056794_color.pdf" facsimile-pages-num="62" facsimile-pages-offset="10">Emanuel Goldstein: <i>Nogle Digte</i>, Gyldendalske Boghandel, Nordisk Forlag, Kbh., 1910.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122321263105763" facsimile="115308056794_color.pdf" facsimile-pages-num="60" facsimile-pages-offset="10">Emanuel Goldstein: <i>Nogle Digte</i>, Gyldendalske Boghandel, Nordisk Forlag, Kbh., 1910.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:31:23+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -15,7 +19,7 @@
   <title>Til et Par lægende Hænder</title>
   <firstline>Hvert et Strøg af Deres kloge Hænder</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -36,16 +40,17 @@ Disse underfulde, kloge Hænder.
 <head>
   <title>Ved Skærsommertid</title>
   <firstline>Du var kun min lille</firstline>
-  <source pages="9-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <source pages="9-10"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph lang="en">
+I am but mad north-north-west.
+When the wind is southerly, I know
+a hawk from a handsaw.
+<right><sc>Shakespeare: Hamlet II. 2.</sc></right>
+</epigraph>
 <poetry>
-<nonum><right><small>I am but mad north-north-west.</small></right></nonum>
-<nonum><right><small>When the wind is southerly, I know</small></right></nonum>
-<nonum><right><small>a hawk from a handsaw.</small></right></nonum>
-<nonum><right><small><sc>Shakespeare: Hamlet II. 2.</sc></small></right></nonum>
-
 Du var kun min lille
 Skærsommerbrud.
 Ej skabt for min Hverdag
@@ -58,10 +63,10 @@ Og Solfaldsbrand.
 
 Og hver Gang sig viser
 Skærsommerens Gry,
-Aa - bliv da min lille
+Aa — bliv da min lille
 Kærest paany.
 
-Men er du blevet
+<pb n="10" facs="019.jpg"/>Men er du blevet
 En andens Brud,
 Saa send mig en Sommersøster
 Her ud.
@@ -80,7 +85,7 @@ Taageland
   <title>Ildprøven</title>
   <firstline>De gik ved Fjorden</firstline>
   <source pages="11-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -99,15 +104,15 @@ Gaar hun og grunder,
 Imens min dejlige
 Verden gaar under.«
 
-Han stemte Foden
+<pb n="12" facs="021.jpg"/>Han stemte Foden
 Haardt imod Jorden
 Og kasted Ringen
 Langt ud i Fjorden.
 
 Da stamped hun og raabte:
-,,Jeg hader dig! Jeg hader dig!''
+„Jeg hader dig! Jeg hader dig!“
 Og svang sig om hans Hals:
-,,Jeg dør, hvis du forlader mig!''
+„Jeg dør, hvis du forlader mig!“
 </poetry>
 </body>
 </text>
@@ -117,7 +122,7 @@ Og svang sig om hans Hals:
   <title>Billedstormeren</title>
   <firstline>Du fyldte min Sjæl med Elskov</firstline>
   <source pages="13-16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -136,8 +141,8 @@ Jeg knytted i Smerte min Haand.
 Længslen maatte jeg kue,
 Der hærged mit Legem og Aand.
 
-Blev der blot Rum for en Tanke
-Imellem dit Billed og mig -
+<pb n="14" facs="023.jpg"/>Blev der blot Rum for en Tanke
+Imellem dit Billed og mig —
 Hver Tanke blev til et Vaaben,
 Hvis Spids var rettet mod dig.
 
@@ -148,10 +153,10 @@ I Purpur og Hermelin.
 
 Jeg analysered min Elskov,
 Jeg sønderdelte hvert Træk.
-- Men strøg du forbi mig paa Gaden
+— Men strøg du forbi mig paa Gaden
 Var Videnskabsmanden væk.
 
-Jeg aned, dit Væsens evige
+<pb n="15" facs="024.jpg"/>Jeg aned, dit Væsens evige
 Rytme forbød dig paany
 At føle til mig en Elskov,
 Der blussed i rødmende Gry.
@@ -163,10 +168,10 @@ Hvert Træk jeg lagde for Had.
 
 Til sidst fik jeg Bugt med det hele,
 Med Purpur og Helgenskrud,
-Med din Duft, med dit Blik, med din Stemme -
+Med din Duft, med dit Blik, med din Stemme —
 Alt var som bleget ud.
 
-Jeg møder dig uden at skælve
+<pb n="16" facs="025.jpg"/>Jeg møder dig uden at skælve
 Og ser dig i Øjet ind.
 Nu vækker du ingen Minder
 Om Purpur og Hermelin.
@@ -184,7 +189,7 @@ Min unge Tro havde skabt.
   <title>Berenike</title>
   <firstline>Hvorfor gav du dig helt!</firstline>
   <source pages="17-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -202,7 +207,7 @@ Og ikke efter dine Tanker.
 Jeg véd Ord, der faar dine Kinder til at blusse,
 Og Ord, der faar dine Hænder til at ryste.
 
-Hvorfor gav du dig dog helt
+<pb n="18" facs="027.jpg"/>Hvorfor gav du dig dog helt
 Og beholdt intet tilbage?
 Hvorfor slog du Sjælens Dør paa vid Gab!
 Og derinde saa’ jeg kun mit eget Billed
@@ -214,12 +219,12 @@ Og saa vilde min Sjæl tiltuske sig din Sjæl
 Ved at give sig selv i Bytte.
 Og saa var der en Sødme i at give,
 I at lægge sig blot for dig.
-Alt - alt, hvad der rørte sig i mig,
+Alt — alt, hvad der rørte sig i mig,
 Det skulde du kende,
 Du, som for mig er Livet og Døden.
 
-  <nonum><i>Hun:</i></nonum>
-Betyder min Elskov Liv - min Lede Død,
+<pb n="19" facs="028.jpg"/>  <nonum><i>Hun:</i></nonum>
+Betyder min Elskov Liv — min Lede Død,
 Saa har du selv revet dig til Blods paa dine Kærtegn.
 Du har drukket Gift af dine egne Kys.
 Og du har forbrændt dig paa dine hede Ord.
@@ -237,12 +242,12 @@ Og du har forbrændt dig paa dine hede Ord.
 
 <text id="goldstein2019041006">
 <head>
-  <title><num>I.</num>Engang fordred jeg grænseløst af dig</title>
+  <title><num>I</num>Engang fordred jeg grænseløst af dig</title>
   <indextitle>Engang fordred jeg grænseløst af dig</indextitle>
   <linktitle>Engang fordred jeg grænseløst af dig</linktitle>
   <firstline>Engang fordred jeg grænseløst af dig</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -251,7 +256,7 @@ Taalte ikke dit Ansigt lyste af Glæde,
 Uden at jeg var Glædens Bringer.
 Satte dig Stævne, naar du var syg,
 For at føle Styrken i din Kærlighed.
-Og jeg var glad, naar du led - for min Skyld.
+Og jeg var glad, naar du led — for min Skyld.
 Og min Kærlighed var uden Grænse.
 </poetry>
 </body>
@@ -259,12 +264,12 @@ Og min Kærlighed var uden Grænse.
 
 <text id="goldstein2019041007">
 <head>
-  <title><num>II.</num>Nu nænner jeg ikke engang at sætte dig Stævne i Regn</title>
+  <title><num>II</num>Nu nænner jeg ikke engang at sætte dig Stævne i Regn</title>
   <indextitle>Nu nænner jeg ikke engang at sætte dig Stævne i Regn</indextitle>
   <linktitle>Nu nænner jeg ikke engang at sætte dig Stævne i Regn</linktitle>
   <firstline>Nu nænner jeg ikke engang at sætte dig Stævne i Regn</firstline>
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -279,12 +284,12 @@ Nu føler jeg, det vilde være syndigt ikke at holde af dig.
 
 <text id="goldstein2019041008">
 <head>
-  <title><num>III.</num>Af dit Kys suger jeg kun Livsenslede</title>
+  <title><num>III</num>Af dit Kys suger jeg kun Livsenslede</title>
   <indextitle>Af dit Kys suger jeg kun Livsenslede</indextitle>
   <linktitle>Af dit Kys suger jeg kun Livsenslede</linktitle>
   <firstline>Af dit Kys suger jeg kun Livsenslede</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -296,19 +301,19 @@ Jeg gyser hver Gang, du sætter mig Stævne,
 Men krymper mig feigt for at svigte et Møde.
 
 Sæt du sprang i Søen!
-                - Jeg blev <i>jaget</i> til Døde.
+                — Jeg blev <i>jaget</i> til Døde.
 </poetry>
 </body>
 </text>
 
 <text id="goldstein2019041009">
 <head>
-  <title><num>IV.</num>Gispende som et saaret Dyr hun slæber</title>
+  <title><num>IV</num>Gispende som et saaret Dyr hun slæber</title>
   <indextitle>Gispende som et saaret Dyr hun slæber</indextitle>
   <linktitle>Gispende som et saaret Dyr hun slæber</linktitle>
   <firstline>Gispende som et saaret Dyr hun slæber</firstline>
   <source pages="26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -317,9 +322,9 @@ Sig mat henad den endeløse Vej;
 Og hvert et Ord har Sørgebud til mig
 Fra hendes bitre, unge Læber.
 
-,,<i>Din</i> Skyld er det, hvis jeg gaar fra Forstanden,''
+„<i>Din</i> Skyld er det, hvis jeg gaar fra Forstanden,“
 Hulker hun saarende og stønner.
-Mens jeg staar raadløs - led ved hendes Bønner -
+Mens jeg staar raadløs — led ved hendes Bønner —
 Truer hun med at springe ud i Stranden.
 </poetry>
 </body>
@@ -327,12 +332,12 @@ Truer hun med at springe ud i Stranden.
 
 <text id="goldstein2019041010">
 <head>
-  <title><num>V.</num>Kan jeg da juble glødende elskovsdrukken</title>
+  <title><num>V</num>Kan jeg da juble glødende elskovsdrukken</title>
   <indextitle>Kan jeg da juble glødende elskovsdrukken</indextitle>
   <linktitle>Kan jeg da juble glødende elskovsdrukken</linktitle>
   <firstline>Kan jeg da juble glødende elskovsdrukken</firstline>
   <source pages="27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -355,15 +360,15 @@ Skønt uden Brøde nages jeg af Anger.
   <title>Efter Bruddet</title>
   <firstline>Sér jeg hende paa Gaden, bleg og udtæret</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Sér jeg hende paa Gaden, bleg og udtæret
-- Øjet dugget af Vemod,
-- Da aander jeg lettet og føler mig tryg.
+— Øjet dugget af Vemod,
+— Da aander jeg lettet og føler mig tryg.
 Men kommer hun kæk og livssvulmende,
-Med trodsig Frejdighed -
+Med trodsig Frejdighed —
 Lægger der sig en Taage af Forladthed
 Ud over Jorden,
 Og min Sjæl fyldes med grænseløs Lede.
@@ -373,10 +378,10 @@ Og min Sjæl fyldes med grænseløs Lede.
 
 <text id="goldstein2019041012">
 <head>
-  <title>At jeg aldrig mere kan naa ham ...</title>
+  <title>At jeg aldrig mere kan naa ham . . .</title>
   <firstline>At jeg aldrig mere kan naa ham</firstline>
   <source pages="31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -390,10 +395,10 @@ Ræd, han har mærket, hvor Foden skjalv,
 Og følt, at Stemmen fik dugget Klang
 Fra de Kilder, som dybest i Sjælen sprang.
 
-Jeg maa gaa, naar helst jeg blev hos ham
+— Jeg maa gaa, naar helst jeg blev hos ham
 Og maa lyve min Hilsen saa kold.
 Jeg tør aldrig jublende trykke hans Haand
-Og bruge mit Kælenavn ,,Trold''.
+Og bruge mit Kælenavn „Trold“.
 Fordi jeg er ræd for at miste
 Ham og mig selv og hans Kærlighed,
 Maa jeg med blødende Hjerte
@@ -410,7 +415,7 @@ Volde os begge Fortræd.
   <places>
     <place ref="samso" relation="setting"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -440,7 +445,7 @@ Fra et Taarn paa en Ø i Kattegat.
   <title>Forløsning</title>
   <firstline>Den Sorg, som hulker i Rytmernes Spil</firstline>
   <source pages="35-36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -451,14 +456,14 @@ Og sprede dem ud i Billed og Rim.
 
 En Verden af smertefyldt Attraa og Gru
 Giver tusindfold Genlyd i Digterens Hu.
-Hvis derfor han led med alt, hvad han saa,
+Hvis derfor han led med alt, hvad han saa’,
 Da maatte hans Verden i Tungsind forgaa;
 Thi da laa Aanden i Lidelsens Mørke,
 Og Hjertet blev stumt og goldt af Tørke.
 
 Først naar han ser al Jammer og Nød
 I Skær af Erkendelsens evige Glød,
-Og ikke vil bytte Aandens Vækst
+<pb n="36" facs="045.jpg"/>Og ikke vil bytte Aandens Vækst
 Mod det, som er skrevet med Dagens Tekst,
 Saa har Stoffet naaet sit kritiske Punkt,
 Og <i>det</i> faar Vinger, som før var tungt.
@@ -466,7 +471,7 @@ Og <i>det</i> faar Vinger, som før var tungt.
 Og hans Harme og Sorg og hans hellige Ild,
 Hans Længsler, hans Anger og Bod . . .
 
-- I Undfangelsens Fryd blev de Lidelser til,
+— I Undfangelsens Fryd blev de Lidelser til,
 Som griber saa varmt om Ens Hjerterod.
 </poetry>
 </body>

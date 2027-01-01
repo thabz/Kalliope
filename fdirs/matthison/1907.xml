@@ -3,13 +3,20 @@
 <workhead>
   <title>Billeder fra Kina</title>
   <year>1907</year>
+  <paratext type="colophon" facsimile-pages="8"><transcription>Titelvignet tegnet af Gudmund Hentze.</transcription></paratext>
+  <paratext type="dedication" facsimile-pages="9"><transcription>Sophus og Karin Michaëlis / venskabeligst tilegnet.</transcription></paratext>
   <notes>
-    <note editorial="true">Samlingen bærer tilegnelsen ,,Sophus og Karin Michaëlis venskabeligt tilegnet.''</note>
+    <note><span lang="en"><i>,,The shadow of melancholy / haunts the poetic soul.''</i></span> W. Sharp.</note>
   </notes>
+  <paratext type="contents" facsimile-pages="57"/>
   <pictures>
-    <picture src="1907-p1.jpg">Titelbladet til <i>Billeder fra Kina</i> (1907) lyder ,,Billeder fra Kina / og andre Digte // 11 Samling / København. Axel Andersen. / Chr. Justesens Bogtrykkeri. 1907''.</picture>
+    <picture src="1907-p1.jpg" type="titlepage" primary="true"><transcription>Aage Matthison-Hansen: // BILLEDER FRA / KINA / OG / AN- / DRE / DIG- / TE // 11 / SAM / LING // KØBENHAVN. AXEL ANDERSEN / CHR. JUSTESENS BOGTRYKKERI. 1907</transcription></picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122706733905763" facsimile="115308078077_color" facsimile-pages-num="64" facsimile-pages-offset="6">Aage Matthison-Hansen: <i>Billeder fra Kina</i>, Axel Andersen, Kbh., 1907</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122706733905763" facsimile="115308078077_color" facsimile-pages-num="62" facsimile-pages-offset="6">Aage Matthison-Hansen: <i>Billeder fra Kina</i>, Axel Andersen, Kbh., 1907</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:37:47+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -23,7 +30,7 @@
   </dates>
   <source pages="3"/>
   <keywords>michaelis,sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -32,7 +39,7 @@ og Solen bryder bag de fjærne Skyer -
 du hejser Anker, Sejlet fanger Vind,
 den skarpe Stævn igennem Bølgen flyer.
 
-Du har din Skat ombord - dit gyldne Skind
+Du har din Skat ombord - dit gyldne Skind -
 din Digterhustru spiller, digter, syer,
 har viltre Lokker om en fager Kind,
 en Kvindesjæl, der som en Vaardag gryer.
@@ -55,7 +62,7 @@ Solkongen stiger - Taagesløret letter.
   <firstline>Sjældent skrev jeg; thi Apollo skænked sjældent mig sin Gunst</firstline>
   <source pages="5"/>
   <keywords>ibsen</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -80,7 +87,7 @@ og du selv var Landets Herre, du var ene, du var Mand.
   <firstline>Den, som kan synge</firstline>
   <source pages="6"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -92,7 +99,7 @@ af Roser i sit Bryst.
 Hjertet maa bløde
 af Tornene de bær;
 Roserne, de røde,
-er til hans Hjertenskær
+er til hans Hjertenskær.
 </poetry>
 </body>
 </text>
@@ -106,7 +113,7 @@ er til hans Hjertenskær
     <note editorial="true">Der alluderes til Holsteins digte som <xref poem="holstein2017110120"/> og <xref poem="holstein2017101501"/>.</note>
   </notes>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -136,7 +143,7 @@ med Solskin og Blomster, Æble og Drue.
   <title>Aften ved Havet</title>
   <firstline>Solfaldets Luftning har kruset</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -145,7 +152,7 @@ Havfladens skumrende Vand,
 Sølvfingre tegner i Gruset
 udover Strandbreddens Rand.
 
-Skyer som lldroser svømme
+Skyer som Ildroser svømme
 over den blege Azur,
 Rester af Kærlighedsdrømme
 gennem en kølnet Natur.
@@ -162,7 +169,7 @@ gennem en kølnet Natur.
   </dates>
   <source pages="9-10"/>
   <keywords>drachmann</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -184,7 +191,7 @@ medens Fjeldenes Sider
 staar en Kaskade af Perler
   ud fra det bristende Skum.
 
-Det er de livfyldte Sange,
+<pb n="10" facs="015.jpg"/>Det er de livfyldte Sange,
   tusinde Slægter har følt dem,
 Skjaldene finde det Ord,
   der fører dem frem paa vor Læbe;
@@ -193,7 +200,7 @@ Du, som i Aarenes Kredsløb
 Vandfald fra Tidernes Morgen,
   tag mod vor Hilsen og Tak!
 
-<nonum><small>9. Oktbr. 1906.</small></nonum>
+<nonum>    <small>9. Oktbr. 1906.</small></nonum>
 </poetry>
 </body>
 </text>
@@ -207,7 +214,7 @@ Vandfald fra Tidernes Morgen,
   <firstline>Vi er Fuglene paa Havet</firstline>
   <source pages="11-12"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -231,7 +238,7 @@ mod en ofte stenet Kyst,
   vi er Maagerne, der følge
   Rhytmen i dit Sangerbryst.
 
-Vi er Fuglene paa Havet,
+<pb n="12" facs="017.jpg"/>Vi er Fuglene paa Havet,
 du var Hav og Bølge selv,
   ofte syntes vi begravet,
   naar du steg mod Himlens Hvælv.
@@ -246,7 +253,7 @@ du var Hav og Bølge selv,
   <firstline>Trofast og ren i al din Færd</firstline>
   <source pages="13-14"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -270,7 +277,7 @@ fra Hellas’ fjerne Old,
 du skildred’ Dagene, der svandt
 bag Ørkenteltets Fold.
 
-Det skønne Hellas til dig kom
+<pb n="14" facs="019.jpg"/>Det skønne Hellas til dig kom
 som en arkadisk Drøm
 og Isralitterpigen, som
 bevæger Teltets Søm.
@@ -288,7 +295,7 @@ thi du var tro og ren!
   <title>Smaavers 1-2</title>
   <firstline>En Skuespillerinde, der er Barn</firstline>
   <source pages="15-16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -301,8 +308,8 @@ kan kun i barnlig Kunst os ret fornøje,
 hvor maa vi fryde os ifald en Voksen
 med voksen Kunst kan glæde Barnets Øje.
 
-<nonum><center>2.</center></nonum>
-<nonum><center><i>Salomo's Segl.</i></center></nonum>
+<pb n="16" facs="021.jpg"/><nonum><center>2.</center></nonum>
+<nonum><center><i>Salomo’s Segl.</i></center></nonum>
 
 Et Kildedyb man kunde kaldt
 hans Hjerte imod Kvæld,
@@ -323,7 +330,7 @@ den blomstred i hans Hjem.
   <firstline>Og hvis du en Uret har lidt</firstline>
   <source pages="17"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -346,7 +353,7 @@ med Foden i Bølgen træder.
   <firstline>Jeg véd det vel, at mange ædle Venner</firstline>
   <source pages="18"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -376,7 +383,7 @@ kun Øjets Form fraviger det Normale.
   <title>Folkeviser 1-2</title>
   <firstline>Smiler tvende Øjne</firstline>
   <source pages="19-20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -399,7 +406,7 @@ høje Bølger gaar,
   blaa og røde Blomster
   midt i Kornet staar.
 
-I den gyldne Hvede
+<pb n="20" facs="025.jpg"/>I den gyldne Hvede
 høje Bølger gaar,
   tvende unge Piger
   gennem Kornet gaar.
@@ -422,7 +429,7 @@ i det gyldne Haar,
   <title>Gadeviser 1-2</title>
   <firstline>Jeg er sytten Aar, jeg er ung og varm</firstline>
   <source pages="21-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -438,12 +445,13 @@ Hvad er den Verden, hvad er det Liv,
 jeg ender som Jomfru Tidsfordriv.
 
 <nonum><center>2.</center></nonum>
+
     O, gid du var mit Hjertebarn,
     og jeg saa var din bedste Skat,
     jeg var et utaknemligt Skarn,
     hvis ej jeg elsked dig hver Nat.
 
-    Men du er ej mit Hjertebarn,
+<pb n="22" facs="027.jpg"/>    Men du er ej mit Hjertebarn,
     og jeg er ej din bedste Skat,
     og det er dig, som er et Skarn,
     og derfor græder jeg hver Nat.
@@ -456,7 +464,7 @@ jeg ender som Jomfru Tidsfordriv.
   <title>Studier i Antiken 1-4</title>
   <firstline>Til Tider skriver du Vers, det er stort, ifald du er Digter</firstline>
   <source pages="23-24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -465,24 +473,21 @@ jeg ender som Jomfru Tidsfordriv.
 Til Tider skriver du Vers, det er stort, ifald du er Digter,
 men hvis du ikke det er, mindre end intet det er.
 
-
 <nonum><center>2.</center></nonum>
 
 Lidet er Digtningen værd, hvis Guder ej Gærningen lønne,
 lønner Guder dit Værk, hvi skal da Mængden det lønne?
 
-
 <nonum><center>3.</center></nonum>
 
 Skæbnesvanger og tung er Digtningens herlige Gave,
-,,hvad der i Kunsten skal leve, ofte i Livet gaar under''.<note>Schiller: <a poem="schiller2018011501">,,Die Götter Griechenlands''</a>.</note>
-
+,,hvad der i Kunsten skal leve, ofte i Livet gaar under''.<footnote>Schiller: <a poem="schiller2018011501">,,Die Götter Griechenlands''</a>.</footnote>
 
 <nonum><center>4.</center></nonum>
 
 Dybt i mit Oldinge-Hjertes af Kvaler forsinkede Slummer.
 føler jeg Attraaen vaagne, Sangene fødes paany,
-skal jeg bestandig da pines, ogsaa naar Blodet i Aaren
+<pb n="24" facs="029.jpg"/>skal jeg bestandig da pines, ogsaa naar Blodet i Aaren
 banker med svagere Takt, naar jeg er ældet af Aar.
 
 Ofte bønfalder jeg Phøbos at stanse de rindende Strømme
@@ -506,13 +511,13 @@ fylder dit Bæger med Vin, tøm det, drik og vær glad!
     <note editorial="true">Matthías Jochumsson (1835-1920), islandsk forfatter og oversætter.</note>
   </notes>
   <source pages="25-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Venlige, kærlige Ord og trofaste Haandtryk dig følger,
 smilende Læber, der ømt sige det sidste Farvel,
-trofast er Dagen idag, og ikke du véd om i morgen
+trofast er Dagen idag, og ikke du véd om imorgen
 Dagen glider saa kærligt ind i den blinkende Kvæld.
 
 Afskedsminuttet er nær, snart piler Toget afsted,
@@ -520,7 +525,7 @@ kaster en skiftende Sky af Røg over Markernes Felter,
 Byer og Egne du ser og aldrig tilforn du har set dem;
 men om du Vennerne sér, ikke med Vished du véd.
 
-Sé, der staar han den gamle Sanger fra Sagaens Ø,<note>Matthias Jochumsson.</note>
+<pb n="26" facs="031.jpg"/>Sé, der staar han den gamle Sanger fra Sagaens Ø,<footnote>Matthias Jochumsson.</footnote>
 midt i den støjende Travlhed Taarerne blænde hans Blikke,
 Fader, Moder og Brødre - hør, hvor det knager og fløjter,
 nu ruller Toget afsted - farvel! farvel og farvel!
@@ -539,7 +544,7 @@ nu ruller Toget afsted - farvel! farvel og farvel!
   <places>
     <place ref="denmark" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -563,9 +568,9 @@ der Kulturens Pionerer huse,
 rigt med Mindesmærker prydet staar
 og melodisk høje Træer suse.
 
-Fredfyldt er her - i et gyldent Nu
+<pb n="28" facs="033.jpg"/>Fredfyldt er her - i et gyldent Nu
 flammer Solen bag Cypressens Krone,
-og fra Klostret Kuo Ên Tan Ssu<note>Kuo Ên Tan Ssu er Navnet paa et Buddhistkloster, der ligger skraas overfor den franske Kirkegaard i Shanghaj.</note>
+og fra Klostret Kuo Ên Tan Ssu<footnote>Kuo Ên Tan Ssu er Navnet paa et Buddhistkloster, der ligger skraas overfor den franske Kirkegaard i Shanghaj.</footnote>
 bæres hid en spinkel Klokketone.
 
 Aftnens Stilhed kvæger mine Sanser,
@@ -581,16 +586,16 @@ om den andagtsfyldte Vandringsmand.
   <title>En Regnvejrsaften</title>
   <firstline>Taagen gør Gaderne dunkle</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Taagen gør Gaderne dunkle,
 Skibene sove paa Floden,
 Regndryp fra Træerne funkle
-i Lvs fra Kineserboden.
+i Lys fra Kineserboden.
 
-Êrh-hsien<note>Den kinesiske tostrengede Violin.</note> klager sig stille
+Êrh-hsien<footnote>Den kinesiske tostrengede Violin.</footnote> klager sig stille
 etsteds i det taagede Fjerne,
 Drømme og Taager forvilde
 Opiumsrygernes Hjerne.
@@ -608,7 +613,7 @@ under de trøskede Pile.
   <title>Paa en Flod i Kina</title>
   <firstline>De vildtforrevne Skyer over Maanens Lysning jager</firstline>
   <source pages="30-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -624,7 +629,7 @@ høres en snøvlende Sang fra en Opiumskippe.
 Pfu! hvor skummelt lyser i Mørke den fattige Hytte,
 dens hvide, takkede Gavle spidse Ørene og lytte.
 
-Djonkernes Masteskove flænge Taagerne og rager
+<pb n="31" facs="036.jpg"/>Djonkernes Masteskove flænge Taagerne og rager
 frem igennem Natten som truende Stager.
 
 Og gennem det flade Landskab med de forladte Dokker
@@ -639,7 +644,7 @@ Skikkelser færdes ombord - som sorte forvildede Prikker.
 De farer frem og tilbage i Skæret fra Maanens Rige,
 da lyder et Pladsk i Mørket, et Barn jeg hører skrige.
 
-Og medens jeg bøjer mig frem for bedre at se og høre,
+<pb n="32" facs="037.jpg"/>Og medens jeg bøjer mig frem for bedre at se og høre,
 en Kineser, der staar ved min Side, hvisker ind i mit Øre:
 
 ,,Moderen dræber sit Barn!'' - og atter Baaden forsvinder,
@@ -653,7 +658,7 @@ Natten er søvnløs og klar - Floden mod Havdybet rinder.
   <title>Egnen ved Shanghaj</title>
   <firstline>Kina er en Dødens Have</firstline>
   <source pages="33-34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -677,7 +682,7 @@ staar der som Kulisser kun,
 bagom Hegnet Grave flokker
 sig mod Horisontens Bund.
 
-Hegnet var de sidste Rester
+<pb n="34" facs="039.jpg"/>Hegnet var de sidste Rester
 af en Skønhedsmelodi,
 sunget ud for fuldt Orkester
 i en Oldtid længst forbi.
@@ -701,12 +706,12 @@ om Kulissen - Skoven faldt.
   <toctitle>F. I. Tjutsjèv: Vandspringet</toctitle>
   <firstline>Se her en Søjle, der tillive bragt</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Se her en Søjle, der tillive bragt
-som Springvand glad mod Himlens Højde hige
+som Springvand glad mod Himlens Højde higer,
 dens spinkle Lynildsstraale trodsigt stiger
 igennem fugtig Røg mod Toppens Pragt.
 Men blev først Søjlens flammespundne Glød
@@ -737,7 +742,7 @@ og løser i fortyndet Røg dig op.
   <toctitle>Li-tai-pé: Ved mit Bæger</toctitle>
   <firstline>En blomstersmykket Hytte</firstline>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -759,7 +764,7 @@ de Gutter ved min Bolle,
 nej, jeg vil Nuet vælge
 og muntert vil jeg solde.
 
-Se, Maanen, der bekranser
+<pb n="37" facs="042.jpg"/>Se, Maanen, der bekranser
 Pokalen til min Sang,
 og Skyggen - den danser
 med mimisk Talang!
@@ -784,13 +789,13 @@ i Himlens høje Blaa.
     <line>Anastasius Grün</line>
     <line>østerrigsk Digter 1806-1876.</line>
   </subtitle>
-  <toctitle>Anast. Grün: Legende</toctitle>
+  <toctitle>Anast Grün: Legende</toctitle>
   <firstline>Højt paa en Alpekæde</firstline>
   <notes>
     <note editorial="true">Gendigtning af Anastasius Grün: <xref type="translation" poem="gruen2019051301"/>.</note>
   </notes>
   <source pages="38-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -809,7 +814,7 @@ han aandede Blomsterduft
 og hørte Fuglesang klinge
 i gylden Morgenluft.
 
-Da smilte han fornøjet
+<pb n="39" facs="044.jpg"/>Da smilte han fornøjet
 til Dalens Blomster smaa,
 der flimred Guld for Øjet,
 naar Folk paa Bjerget saa.
@@ -829,7 +834,7 @@ til Jorden, der blomstred rigt,
 igennem hans Indre ilte
 en Klang af et himmelsk Digt.
 
-Da vilde i Ord han klæde
+<pb n="40" facs="045.jpg"/>Da vilde i Ord han klæde
 og skrive paa Pergament
 den store Skaberglæde
 hans Hjerte har følt og kendt.
@@ -849,7 +854,7 @@ men rev det istykker rapt,
 saa atter med glade Blikke
 den Jord han havde skabt.
 
-Men alt som Stykkerne flagre
+<pb n="41" facs="046.jpg"/>Men alt som Stykkerne flagre
 og Vinden dem med sig drev,
 udover Dalstrøgets Agre
 en Blomsterregn saaet blev! -
@@ -875,14 +880,14 @@ og Blomster over mig snét.
     <line>N. Lenau</line>
     <line>østerrigsk Digter 1802-1850.</line>
   </subtitle>
-  <toctitle>Nic. Lenau: Den tunge aften</toctitle>
+  <toctitle>Nic. Lenau: Den tunge Aften</toctitle>
   <firstline>De dunkle Skyers Dække</firstline>
   <notes>
     <note editorial="true">Gendigtning af Nikolaus Lenaus <xref type="translation" poem="lenau2019051403"/>.</note>
   </notes>
   <source pages="42"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -917,7 +922,7 @@ en snar, barmhjertig Død.
     <note editorial="true">Gendigtning af Nikolaus Lenau: <xref type="translation" poem="lenau2019051402"/>.</note>
   </notes>
   <source pages="43-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -936,7 +941,7 @@ Efter de flygtige, dybt dit skønne Aasyn,
 Som greb dig den hviskende Lyd af dunkle
         Fremtidens Stemmer.
 
-Smertelig rørt af din Tavshed, spurgte jeg:
+<pb n="44" facs="049.jpg"/>Smertelig rørt af din Tavshed, spurgte jeg:
 Fatted du Ordet mit Hjerte udtalte?
 Og du nikked huldt; skønt det tyktes mig du
         Nikked for sagte. -
@@ -968,7 +973,7 @@ Var jeg, fik jeg som Svar paa min Smerte din
   </notes>
   <source pages="45"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1003,7 +1008,7 @@ søger ved din Barm mit Hjem.
     <note editorial="true">Gendigtning af Nikolaus Lenau: <xref type="translation" poem="lenau2019051404"/>.</note>
   </notes>
   <source pages="46-49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1019,8 +1024,8 @@ bærer den Bladene bort med en Lyd som den græde kunde.
 Aldrig jeg hørte en Kilde risle saa sørgende ene,
 Pilene staa ved Bredden og vride de bløde Grene.
 
-Tænkende paa en død Ven, jeg bøjer mig over Randen
-af Kilden, der stedse mumler: Aldrig vi gense hinanden.
+<pb n="47" facs="052.jpg"/>Tænkende paa en død Ven, jeg bøjer mig over Randen
+af Kilden, der stedse mumler: Aldrig vi gensé hinanden.
 
 Hej! da lyder med ét i Luften en pludrende Gækken,
 Vildgæs drevne paa Flugt, grebne af Vinterskrækken.
@@ -1034,7 +1039,7 @@ alt er de sporløst svundne i Himmelbuens Blaanen.
 Deres varslende Røst endnu i Luften høres,
 for at Vandrerens Bryst af Vemod kan oprøres.
 
-Sydværts med ilsom Snakken sig Fuglene fortrækker;
+<pb n="48" facs="053.jpg"/>Sydværts med ilsom Snakken sig Fuglene fortrækker;
 men Døden ogsaa Syden med Fangenettet dækker.
 
 Naturen det Evige skuer i urofyldte Drømme,
@@ -1049,7 +1054,7 @@ Tvivlen i mit Bryst sin Nattesang begynder:
 Er Jordelivet Skin? - er det et omaddrejet
 Fata Morgana kun, hvormed det Evige har lejet?
 
-Hvorfor da denne Angst, som alt Jordisk maa fornemme,
+<pb n="49" facs="054.jpg"/>Hvorfor da denne Angst, som alt Jordisk maa fornemme,
 og hvorfor vil et Genskin sig af Døden lade skræmme?
 
 Er denne Angst et Genskin af hvad vi evigt ere,
