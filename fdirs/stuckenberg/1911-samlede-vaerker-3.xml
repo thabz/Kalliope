@@ -535,7 +535,8 @@ I Dag er det sket.
 </body>
 </text>
 
-<text id="stuckenberg20270101603">
+<!-- Kontrolleret mod trykket: »Og og« (s. 60), »det det« (s. 91). -->
+<text id="stuckenberg20270101603" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Anden Fortælling</title>
   <source pages="52-113"/>
@@ -1922,7 +1923,8 @@ Der var engang to Mænd, som Livet havde ført sammen og gjort til Venner. Det v
 </head>
 <content>
 
-<text id="stuckenberg20270101606">
+<!-- Kontrolleret mod trykket: »De de« (s. 177). -->
+<text id="stuckenberg20270101606" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Første Bog</title>
   <source pages="167-206"/>
@@ -3006,7 +3008,8 @@ Nu tænder du Lampen.
 </content>
 </section>
 
-<text id="stuckenberg20270101608">
+<!-- Kontrolleret mod trykket: »En en« (s. 362), »det det« (s. 371), »det det« (s. 379), »det det« (s. 387), »Græs Græs« (s. 426). -->
+<text id="stuckenberg20270101608" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Asmadæus</title>
   <subtitle>Roman</subtitle>

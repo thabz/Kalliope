@@ -32,7 +32,8 @@
 </workhead>
 <workbody>
 
-<text id="stuckenberg20270101001">
+<!-- Kontrolleret mod trykket: »det det« (s. 43), »Kjære kjære« (s. 125). -->
+<text id="stuckenberg20270101001" ignore-tests="repeated-adjacent-word">
 <head>
   <title>I Gennembrud</title>
   <source pages="9-129"/>
@@ -1441,7 +1442,8 @@ Held for dem, der blev Studenter
 </body>
 </text>
 
-<text id="stuckenberg20270101002">
+<!-- Kontrolleret mod trykket: »til til« (s. 149), »det det« (s. 164), »det det« (s. 205). -->
+<text id="stuckenberg20270101002" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Messias</title>
   <source pages="131-277"/>
@@ -5938,7 +5940,8 @@ din Vilje tæt til min — —
 </body>
 </text>
 
-<text id="stuckenberg20270101205" variant="stuckenberg2026100405">
+<!-- Kontrolleret mod trykket: »det det« (s. 323). -->
+<text id="stuckenberg20270101205" variant="stuckenberg2026100405" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Tredje Akt</title>
   <firstline>Ak ja!</firstline>
@@ -7277,7 +7280,8 @@ Ondt rammer Himlen den, som ondt forbrød!
 </head>
 <content>
 
-<text id="stuckenberg20270101212">
+<!-- Kontrolleret mod trykket: »det det« (s. 354). -->
+<text id="stuckenberg20270101212" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Pontia</title>
   <source pages="351-368"/>
@@ -7645,7 +7649,8 @@ Ondt rammer Himlen den, som ondt forbrød!
 </body>
 </text>
 
-<text id="stuckenberg20270101213">
+<!-- Kontrolleret mod trykket: »det det« (s. 380). -->
+<text id="stuckenberg20270101213" ignore-tests="repeated-adjacent-word">
 <head>
   <title>Ælia</title>
   <source pages="369-404"/>
@@ -8242,7 +8247,8 @@ Hvor her er stille inde ...
 </section>
 
 <!-- Trykket har »forstaaa« på s. 525, facsimile 532.jpg. -->
-<text id="stuckenberg20270101301" ignore-tests="smaa">
+<!-- Kontrolleret mod trykket: »det det« (s. 511). -->
+<text id="stuckenberg20270101301" ignore-tests="repeated-adjacent-word,smaa">
 <head>
   <title>Fagre Ord</title>
   <subtitle>En Mosaik</subtitle>
