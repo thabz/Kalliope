@@ -191,6 +191,7 @@ første verslinje.
 - Fodnoterne til »Byron« og »Fem krimske Sonetter« følger trykket.
   Claussens underskrift på s. 116 fastslår ophavet til »Byron«.
 - Sideskiftet s. 97–98 i Schandorphs Hegel-digt er læst som to kvartetter.
+  [S. 97](https://kalliope.org/facsimiles/tidsskrifterdk/ny-jord-bind-1/104.jpg) har »Naar han saâ« med cirkumfleks. Derfor er `mixed-aa-circumflex` og `single-circumflex-a-in-text` undtaget på dette digt.
   Rimene og strofegrænsen i den registrerede 1898-udgave støtter læsningen.
 - »Le cri des flots« veksler mellem franske vers og dansk prosa. Sideskiftene
   ved s. 340–341 står ved de franske åbningsvers. Indledningen i trykket
