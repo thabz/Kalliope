@@ -4,6 +4,7 @@
   <title>Hertha</title>
   <subtitle>En Samling af Digte</subtitle>
   <year>1817</year>
+  <dates><published>1816-12</published></dates>
   <pictures>
     <picture type="titlepage" src="1817-hertha-p1.jpg" primary="true"><transcription>Hertha. // En Samling af Digte. // Udgivet / af / Rasmus Nyerup, / Professor. // Kjøbenhavn. / Forlagt af Brødrene Thiele. / 1817.</transcription></picture>
   </pictures>
@@ -14,13 +15,21 @@
     <place>Kjøbenhavn</place>
     <publisher>Brødrene Thiele</publisher>
     <year>1817</year>
+    <publication-year>1816</publication-year>
     <identifiers><kb-alma>99124013346705763</kb-alma></identifiers>
   </source>
+  <notes>
+    <note editorial="true"><i>Hertha</i> udkom i december 1816 med årstallet 1817. <a href="https://danskforfatterleksikon.dk/1850/sk1850aar1817.htm#titelnr193966">↬</a> Samlingen omtales i <i>Dagen</i> nr. 306, 23. december 1816, s. 2–3. <a href="https://hdl.handle.net/109.3.1/uuid:03397af9-8a0c-4e88-8866-ae43d3720506">↬</a></note>
+  </notes>
   <paratext type="half-title" facsimile-pages="22"><transcription>Hertha.</transcription></paratext>
   <paratext type="contents" facsimile-pages="210-211"/>
   <errata status="none"/>
   <pagebreaks/>
   <proofreadings>
+    <proofreading model="GPT-6" datetime="2026-12-30T14:52:13+01:00"/>
+    <proofreading model="GPT-6" datetime="2026-12-30T14:54:30+01:00"/>
+    <proofreading model="GPT-6" datetime="2026-12-30T14:56:02+01:00"/>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-30T14:56:05+01:00"/>
     <proofreading model="gpt-6.3-astra" datetime="2027-01-01T20:40:42+01:00"/>
   </proofreadings>
 </workhead>
@@ -2171,7 +2180,7 @@ Tanken sig opsvinger frit.
 </body>
 </text>
 
-<text id="anonym1800dk2027010107" author="anonym1800dk">
+<text id="byberg2026123001" ignore-tests="repeated-adjacent-word" author="byberg">
 <head>
   <title>Kong Gorms Rejse til Geruths Bolig eller Jetternes Land</title>
   <subtitle>(Efter Saxos 8de Bog).</subtitle>
