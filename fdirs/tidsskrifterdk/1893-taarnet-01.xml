@@ -692,15 +692,26 @@ ingen i Verden kan dig beskære.
 <head>
   <title>Ludvig Find</title>
   <dates><event>1869-05-16</event></dates>
+  <notes>
+    <note editorial="true">»En ung Mand« er Ludvig Finds portræt af Aage Bertelsen (s. 26). <a href="https://vejenkunstmuseum.dk/Dansk/udstillinger/ludvig%20find/aagebertelsen.html">↬</a></note>
+    <note editorial="true">På s. 29 citeres Thor Langes <xref poem="lange2002033001" verses="1-2"/> og <xref poem="lange2002033001" verses="9-12"/>.</note>
+  </notes>
   <pictures>
-    <picture type="illustration" src="1893-taarnet-01-036.jpg">
-      Ludvig Find: <i>Selvportræt</i>.
-      <!-- https://archive.org/download/taarnetillustre01jrgoog/taarnetillustre01jrgoog.pdf#page=36 Billedliste i samme bind. Ingen sikker personpost for kunstneren. Originalmål, samling, inventarnummer og særskilt licens ikke oplyst. -->
+    <picture type="illustration" src="1893-taarnet-01-036.jpg" invnr="VKV 03758" museum="vejen-kunstmuseum" objid="116a0757-43e9-4f05-b057-bca812cffd0c">
+      L. FIND: <i>Selvportræt.</i> Sandsynligvis Ludvig Finds <i>Selvportræt i profil mod venstre</i>, 1893, olie på lærred, 57 × 46 cm, erhvervet 2022.
+      <!-- https://archive.org/download/taarnetillustre01jrgoog/taarnetillustre01jrgoog.pdf#page=36. Ludvig Find er ikke i personregistret. Fotograf og særskilt licens ikke oplyst. -->
+      <!-- Samling, inventarnummer, teknik og mål gælder kandidaten. Profil, år og format stemmer, men https://samlinger.slks.dk/api/es_artworks/116a0757-43e9-4f05-b057-bca812cffd0c mangler en gengivelse til direkte sammenligning. Købt fra John Hunovs bo, https://vejenkunstmuseum.dk/Dansk/aarsberetninger/2022_Aarsberetning.pdf#page=10. -->
       <!-- metadata checked: 2027-01-01 -->
     </picture>
     <picture type="illustration" src="1893-taarnet-01-042.jpg">
-      Ludvig Find: <i>En ung Mand</i>.
-      <!-- https://archive.org/download/taarnetillustre01jrgoog/taarnetillustre01jrgoog.pdf#page=42 Billedliste i samme bind. Ingen sikker personpost for kunstneren. Originalmål, samling, inventarnummer og særskilt licens ikke oplyst. -->
+      L. FIND: <i>En ung Mand.</i>
+      <!-- https://archive.org/download/taarnetillustre01jrgoog/taarnetillustre01jrgoog.pdf#page=42. Sammenholdt med kunst/find-aage-bertelsen-1893, hvor originalens metadata står. Fotograf og særskilt licens ikke oplyst. -->
+      <!-- metadata checked: 2027-01-01 -->
+    </picture>
+    <picture artwork="kunst/find-aage-bertelsen-1893"/>
+    <picture type="illustration" src="1893-taarnet-01-046.jpg" href="https://archive.org/download/taarnetillustre01jrgoog/taarnetillustre01jrgoog.pdf#page=46">
+      Ludvig Find: Illustration til »Skin ud du klare Solskin«, <i>Taarnet</i>, 1893, s. 29.
+      <!-- Google-scanning, PDF 46. Koch s. 28–29 og Kleis nr. 46, https://kunstbiblioteket.kb.dk/objekter/udstillingskataloger/Udst_0571.pdf#page=6. Tegningens oprindelige mål, datering, nuværende samling, inventarnummer, fotograf og særskilt licens er ikke dokumenteret. -->
       <!-- metadata checked: 2027-01-01 -->
     </picture>
   </pictures>
@@ -1217,6 +1228,9 @@ da hvisker jeg: Barmhjærtighed! og skælver.
   <title>I det Fjærne</title>
   <subtitle>(Motiv af Maurice Maëterlinck)</subtitle>
   <firstline>En Sølverklang af Regn luller ind min Fantasi</firstline>
+  <notes>
+    <note editorial="true">Fri gendigtning af Maurice Maeterlincks <xref type="translation" poem="maeterlinck2027010102"/>.</note>
+  </notes>
   <source pages="49" facsimile-pages="66"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
