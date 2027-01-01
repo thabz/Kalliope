@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="dalberg" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Johann Friedrich Hugo von</firstname>
+    <lastname>Dalberg</lastname>
+    <fullname>Johann Friedrich Hugo Nepomuk Eckenbert von Dalberg</fullname>
+  </name>
+  <!-- https://mmm2.mugemir.de/doku.php?id=dalberg angiver 17. maj 1760 som fødselsdag. Neue Deutsche Biographie angiver samme dato som dåbsdag, se https://www.deutsche-biographie.de/116028203.html. GND's alternative fødselsår 1752 er derfor fravalgt. -->
+  <period>
+    <born>
+      <date>1760-05-17</date>
+      <place>Mainz</place>
+    </born>
+    <baptized>
+      <date>1760-05-17</date>
+      <place>Mainz</place>
+    </baptized>
+    <dead>
+      <date>1812-07-26</date>
+      <place>Aschaffenburg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Neue Deutsche Biographie behandler Dalbergs musikskrifter og kompositioner uden at placere hans lyrik i en litterær periode."/>
+  <identifiers>
+    <wikidata>Q215517</wikidata>
+    <wikipedia-fr>Johann Friedrich Hugo von Dalberg</wikipedia-fr>
+    <wikipedia-de>Johann Friedrich Hugo von Dalberg</wikipedia-de>
+    <viaf>71668844</viaf>
+    <bnf>cb14981675q</bnf>
+    <isni>0000000080022525</isni>
+    <gnd>116028203</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind 4 har et opslag om Carl Anton Sciawitsky Dalberg.</checked-source>
+    <checked-source id="salmonsen2">Slægtsartiklen Dalberg i bind 5 behandler Karl Theodor Anton Maria og Emerich Josef.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Dalberg i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag mellem Dalayrac og Dalbosjön.</checked-source>
+    <note>Ingen biografi om Johann Friedrich Hugo von Dalberg fundet. DBL 2, Erslew og Ehrencron-Müller er fravalgt, da den tyske domherre og komponist ikke har nogen kendt tilknytning til Danmark ud over oversættelser af hans værker.</note>
+  </biography-status>
+</person>
