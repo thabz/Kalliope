@@ -29,6 +29,45 @@
       ]
     },
     {
+      "id": "baourlormian-canon-d-alarme",
+      "poetId": "baourlormian",
+      "title": "Canon d’alarme",
+      "source": "S. Ms.: »Baour Lormian«, Salmonsens Konversationsleksikon, 2. udgave, bind II (1915), s. 641. https://runeberg.org/salmonsen/2/2/0687.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/baourlormian/bio.xml",
+          "text": "Canon d’alarme"
+        }
+      ]
+    },
+    {
+      "id": "baourlormian-le-classique-et-le-romantique",
+      "poetId": "baourlormian",
+      "title": "Le classique et le romantique",
+      "source": "S. Ms.: »Baour Lormian«, Salmonsens Konversationsleksikon, 2. udgave, bind II (1915), s. 641. https://runeberg.org/salmonsen/2/2/0687.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/baourlormian/bio.xml",
+          "text": "Le classique et le romantique"
+        }
+      ]
+    },
+    {
+      "id": "baourlormian-mahomet-ii",
+      "poetId": "baourlormian",
+      "title": "Mahomet II",
+      "source": "S. Ms.: »Baour Lormian«, Salmonsens Konversationsleksikon, 2. udgave, bind II (1915), s. 641. https://runeberg.org/salmonsen/2/2/0687.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/baourlormian/bio.xml",
+          "text": "Mahomet II"
+        }
+      ]
+    },
+    {
       "id": "dahlgren-a-janta-a-ja",
       "poetId": "dahlgren",
       "title": "Å jänta å ja’",
@@ -1545,8 +1584,9 @@
       "id": "andrieux-le-meunier-de-sans-souci",
       "poetId": "andrieux",
       "title": "Le meunier de Sans-Souci",
-      "source": "Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 736: https://runeberg.org/salmonsen/2/1/0780.html . Ingen tekstforekomst i Kalliopes korpus ved oprettelsen af Andrieux 2026-11-25.",
-      "status": "open",
+      "source": "Salmonsens Konversationsleksikon, 2. udgave, bind I (1915), s. 736: https://runeberg.org/salmonsen/2/1/0780.html . Forfatteren og titlen svarer til fortællingen i Andrieux’ Œuvres, bind III, s. 205–208.",
+      "targetId": "andrieux2027010101",
+      "status": "fulfilled",
       "mentions": [
         {
           "file": "fdirs/andrieux/bio.xml",
@@ -2872,6 +2912,104 @@
         {
           "file": "fdirs/jensenwe/bio.xml",
           "text": "Navnløs Længsel"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-aias",
+      "poetId": "sofokles",
+      "title": "Aias",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Aias"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-kong-oidipus",
+      "poetId": "sofokles",
+      "title": "Kong Oidipus",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Kong Oidipus"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-antigone",
+      "poetId": "sofokles",
+      "title": "Antigone",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Antigone"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-trachinierinderne",
+      "poetId": "sofokles",
+      "title": "Trachinierinderne",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Trachinierinderne"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-filoktetes",
+      "poetId": "sofokles",
+      "title": "Filoktetes",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Filoktetes"
+        },
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Philoktetes"
+        }
+      ],
+      "aliases": [
+        "Philoktetes"
+      ]
+    },
+    {
+      "id": "sofokles-oidipus-i-kolonos",
+      "poetId": "sofokles",
+      "title": "Oidipus i Kolonos",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Oidipus i Kolonos"
+        }
+      ]
+    },
+    {
+      "id": "sofokles-sporhundene",
+      "poetId": "sofokles",
+      "title": "Sporhundene",
+      "source": "K. H.: »Sofokles«, Salmonsens Konversationsleksikon, 2. udgave, bind XXI (1926), s. 883–884. https://runeberg.org/salmonsen/2/21/0912.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/sofokles/bio.xml",
+          "text": "Sporhundene"
         }
       ]
     },

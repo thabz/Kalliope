@@ -341,7 +341,9 @@
   </place>
   <place id="argos">
     <name>Argos</name>
+    <wikidata>Q189901</wikidata>
     <type>city</type>
+    <parent ref="greece"/>
     <!-- Ny Minerva 1807. -->
   </place>
   <place id="ariccia">
@@ -733,6 +735,12 @@
     <alias>Bjørnkjær Slot</alias>
     <parent ref="jutland"/>
     <note>Voldstedet ved Hou nær Gersdorffslund i Jylland.</note>
+  </place>
+  <place id="blaagaard">
+    <name>Blaagaard</name>
+    <type>building</type>
+    <parent ref="copenhagen"/>
+    <!-- Minerva 1797, bd. 50, s. 216–217 og 231–232. https://books.google.dk/books?id=k2w3AAAAMAAJ -->
   </place>
   <place id="blaavand">
     <name>Blåvand</name>
@@ -1181,6 +1189,11 @@
     <type>town/comune</type>
     <alias>Castellamare</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="castile">
+    <name>Kastilien</name>
+    <wikidata>Q173063</wikidata>
+    <type>region</type>
   </place>
   <place id="catalonia">
     <name>Catalonien</name>
@@ -1651,6 +1664,11 @@
     <parent ref="italy"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
   </place>
+  <place id="don-river">
+    <name>Don</name>
+    <wikidata>Q1229</wikidata>
+    <type>river</type>
+  </place>
   <place id="dover">
     <name>Dover</name>
     <wikidata>Q179224</wikidata>
@@ -1852,6 +1870,12 @@
     <name>Elben</name>
     <type>river</type>
     <alias>Elbe</alias>
+  </place>
+  <place id="eleusis">
+    <name>Eleusis</name>
+    <wikidata>Q204905</wikidata>
+    <type>city</type>
+    <parent ref="greece"/>
   </place>
   <place id="elis">
     <name>Elis</name>
@@ -2471,6 +2495,12 @@
     <type>city</type>
     <alias>Genova</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="gentofte-church">
+    <name>Gentofte Kirke</name>
+    <type>church</type>
+    <parent ref="denmark"/>
+    <!-- Minerva 1797, bd. 49, s. 84–86, Gientofte Kirke. https://books.google.dk/books?id=Jmg3AAAAMAAJ -->
   </place>
   <place id="genzano-di-roma">
     <name>Genzano di Roma</name>
@@ -3251,6 +3281,11 @@
   <place id="hvidbjerg-vejle">
     <name>Hvidbjerg ved Vejle Fjord</name>
     <type>hill</type>
+  </place>
+  <place id="iberian-peninsula">
+    <name>Den Iberiske Halvø</name>
+    <wikidata>Q12837</wikidata>
+    <type>peninsula</type>
   </place>
   <place id="iceland">
     <name>Island</name>
@@ -4827,6 +4862,12 @@
     <alias>Morat</alias>
     <parent ref="switzerland"/>
   </place>
+  <place id="mycenae">
+    <name>Mykene</name>
+    <wikidata>Q132564</wikidata>
+    <type>ancient city</type>
+    <parent ref="greece"/>
+  </place>
   <place id="naaege">
     <name>Naaege</name>
     <type>locality</type>
@@ -5453,6 +5494,11 @@
     <parent ref="copenhagen"/>
     <!-- Nye Digtninger (1868), s. 9-11. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
+  <place id="pennsylvania">
+    <name>Pennsylvania</name>
+    <wikidata>Q1400</wikidata>
+    <type>state</type>
+  </place>
   <place id="pere-lachaise">
     <name>Père Lachaise</name>
     <type>cemetery</type>
@@ -5560,6 +5606,12 @@
     <type>mountain</type>
     <!-- Thomas Gray, The Bard. -->
   </place>
+  <place id="po-river">
+    <name>Po</name>
+    <wikidata>Q643</wikidata>
+    <type>river</type>
+    <parent ref="italy"/>
+  </place>
   <place id="poland">
     <name>Polen</name>
     <wikidata>Q36</wikidata>
@@ -5615,6 +5667,12 @@
     <name>Portugal</name>
     <type>country</type>
     <!-- Ude og Hjemme, s. 110-113. https://archive.org/details/ude-og-hjemme-aarg-6 -->
+  </place>
+  <place id="potsdam">
+    <name>Potsdam</name>
+    <wikidata>Q1711</wikidata>
+    <type>city</type>
+    <parent ref="germany"/>
   </place>
   <place id="pozzuoli">
     <name>Pozzuoli</name>
@@ -6293,6 +6351,12 @@
     <parent ref="italy"/>
     <!-- Ude og Hjemme, s. 304-306. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="sanssouci">
+    <name>Sanssouci</name>
+    <wikidata>Q151330</wikidata>
+    <type>palace</type>
+    <parent ref="potsdam"/>
+  </place>
   <place id="sant-onofrio-monastery">
     <name>Sant’Onofrio-klostret</name>
     <type>monastery</type>
@@ -6589,6 +6653,11 @@
     <wikidata>Q3183470</wikidata>
     <type>town</type>
     <parent ref="sweden"/>
+  </place>
+  <place id="silesia">
+    <name>Schlesien</name>
+    <wikidata>Q81720</wikidata>
+    <type>region</type>
   </place>
   <place id="silkeborg">
     <name>Silkeborg</name>
@@ -7278,7 +7347,9 @@
   </place>
   <place id="thebes-greece">
     <name>Theben i Grækenland</name>
+    <wikidata>Q5760</wikidata>
     <type>city</type>
+    <parent ref="greece"/>
     <!-- Ny Minerva 1807. -->
   </place>
   <place id="thessaly">
@@ -7503,6 +7574,12 @@
     <parent ref="copenhagen"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 18, 44-45. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
     <!-- Ewalds grav ved Trinitatis Kirke: https://danmarkskirker.natmus.dk/uploads/tx_tcchurchsearch/KobenhavnBy2_225-398.pdf -->
+  </place>
+  <place id="tripoli-libya">
+    <name>Tripoli</name>
+    <wikidata>Q3579</wikidata>
+    <type>city</type>
+    <alias>Tripolis</alias>
   </place>
   <place id="trollhattan">
     <name>Trollhättan</name>
@@ -8008,6 +8085,11 @@
     <alias>Weichsel</alias>
     <alias>Weichselfloden</alias>
     <parent ref="poland"/>
+  </place>
+  <place id="volga">
+    <name>Volga</name>
+    <wikidata>Q626</wikidata>
+    <type>river</type>
   </place>
   <place id="volta-river">
     <name>Volta</name>

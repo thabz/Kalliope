@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="sofokles" country="ancgr" nationality="gr" lang="grc" type="poet">
+  <name>
+    <lastname>Sofokles</lastname>
+    <christened>Σοφοκλῆς</christened>
+  </name>
+  <!-- Salmonsens Konversationsleksikon, 2. udgave, XXI, s. 883 angiver 496 f. Kr.
+       https://lex.dk/Sofokles angiver ca. 495 f. Kr. -->
+  <period>
+    <born>
+      <date>ca. -0496</date>
+      <place>Kolonos</place>
+    </born>
+    <dead>
+      <date>-0406</date>
+      <place>Athen</place>
+    </dead>
+  </period>
+  <literary-periods>grc-arkaisk-og-klassisk-tid</literary-periods>
+  <identifiers>
+    <wikidata>Q7235</wikidata>
+    <wikipedia-da>Sofokles</wikipedia-da>
+    <wikipedia-en>Sophocles</wikipedia-en>
+    <wikipedia-fr>Sophocle</wikipedia-fr>
+    <wikipedia-de>Sophokles</wikipedia-de>
+    <viaf>101760867</viaf>
+    <gnd>118615688</gnd>
+    <lex-dk>Sofokles</lex-dk>
+    <gutenberg-org>26</gutenberg-org>
+  </identifiers>
+</person>
