@@ -10,6 +10,12 @@
     <type>city</type>
     <!-- Johannes Jørgensen, Rejsebilleder fra Nord og Syd (1905), s. 71-74. https://www.kb.dk/e-mat/dod/11280802354E-color.pdf#page=85 -->
   </place>
+  <place id="aalholm">
+    <name>Aalholm</name>
+    <wikidata>Q4661399</wikidata>
+    <type>castle</type>
+    <parent ref="lolland"/>
+  </place>
   <place id="aarberg">
     <name>Aarberg</name>
     <wikidata>Q64113</wikidata>
@@ -40,6 +46,12 @@
     <alias>Århus Bugt</alias>
     <parent ref="kattegat"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 69. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
+  </place>
+  <place id="abruzzo">
+    <name>Abruzzerne</name>
+    <wikidata>Q1284</wikidata>
+    <type>region</type>
+    <parent ref="italy"/>
   </place>
   <place id="acheron">
     <name>Acheron</name>
@@ -167,6 +179,12 @@
     <type>island</type>
     <parent ref="denmark"/>
   </place>
+  <place id="amager-faelled">
+    <name>Amager Fælled</name>
+    <type>common</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 288. -->
+  </place>
   <place id="amalfi">
     <name>Amalfi</name>
     <wikidata>Q80563</wikidata>
@@ -216,6 +234,12 @@
     <type>municipality</type>
     <parent ref="capri"/>
   </place>
+  <place id="anatolia">
+    <name>Lilleasien</name>
+    <wikidata>Q51614</wikidata>
+    <type>region</type>
+    <parent ref="asia"/>
+  </place>
   <place id="ancient-corinth">
     <name>Det antikke Korinth</name>
     <wikidata>Q1363688</wikidata>
@@ -236,6 +260,11 @@
     <name>Anduze</name>
     <type>town</type>
     <parent ref="france"/>
+  </place>
+  <place id="anglesey">
+    <name>Anglesey</name>
+    <type>island</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="anklam">
     <name>Anklam</name>
@@ -309,6 +338,11 @@
     <name>Arezzo</name>
     <wikidata>Q13378</wikidata>
     <type>city</type>
+  </place>
+  <place id="argos">
+    <name>Argos</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="ariccia">
     <name>Ariccia</name>
@@ -394,6 +428,17 @@
   <place id="atlantic-ocean">
     <name>Atlanterhavet</name>
     <type>ocean</type>
+  </place>
+  <place id="atlas-mountains">
+    <name>Atlasbjergene</name>
+    <type>mountain range</type>
+    <parent ref="africa"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
+  </place>
+  <place id="attica">
+    <name>Attika</name>
+    <type>region</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="augsburg">
     <name>Augsburg</name>
@@ -568,6 +613,17 @@
     <alias>Bayerland</alias>
     <parent ref="germany"/>
   </place>
+  <place id="beersheba">
+    <name>Beersheba</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
+  <place id="behrenstrasse">
+    <name>Behrenstraße</name>
+    <wikidata>Q814562</wikidata>
+    <type>street</type>
+    <parent ref="berlin"/>
+  </place>
   <place id="belgium">
     <name>Belgien</name>
     <wikidata>Q31</wikidata>
@@ -609,6 +665,11 @@
     <type>city</type>
     <alias>Bjørgvin</alias>
     <parent ref="norway"/>
+  </place>
+  <place id="berkeley-castle">
+    <name>Berkeley Castle</name>
+    <type>castle</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="berlin">
     <name>Berlin</name>
@@ -703,6 +764,18 @@
     <type>city</type>
     <parent ref="france"/>
   </place>
+  <place id="boboli-gardens">
+    <name>Boboli-haven</name>
+    <wikidata>Q888825</wikidata>
+    <type>park</type>
+    <parent ref="florence"/>
+  </place>
+  <place id="bogo">
+    <name>Bogø</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 83. -->
+  </place>
   <place id="bohemia">
     <name>Bøhmen</name>
     <canonical-name>Bohemia</canonical-name>
@@ -779,6 +852,17 @@
     <type>city</type>
     <!-- Ude og Hjemme, s. 277-278. https://archive.org/details/ude-og-hjemme-aarg-2 -->
   </place>
+  <place id="boulevard-saint-michel">
+    <name>Boulevard Saint-Michel</name>
+    <wikidata>Q895078</wikidata>
+    <type>street</type>
+    <parent ref="paris"/>
+  </place>
+  <place id="boulogne-sur-mer">
+    <name>Boulogne-sur-Mer</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="brahesborg">
     <name>Brahesborg</name>
     <type>manor</type>
@@ -788,6 +872,12 @@
     <name>Braine-l’Alleud</name>
     <type>town</type>
     <!-- Ude og Hjemme, s. 285-286. https://archive.org/details/ude-og-hjemme-aarg-5 -->
+  </place>
+  <place id="brandenburg-gate">
+    <name>Brandenburger Tor</name>
+    <wikidata>Q82425</wikidata>
+    <type>city gate</type>
+    <parent ref="berlin"/>
   </place>
   <place id="bredgade-copenhagen">
     <name>Bredgade</name>
@@ -880,11 +970,23 @@
     <parent ref="flanders"/>
     <!-- Ude og Hjemme, s. 38. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="brussels">
+    <name>Bruxelles</name>
+    <wikidata>Q239</wikidata>
+    <type>city</type>
+    <parent ref="belgium"/>
+  </place>
   <place id="bruttium">
     <name>Bruttium</name>
     <type>historical region</type>
     <parent ref="italy"/>
     <!-- Stednavn i L. C. Nielsen: Tre Mænd, 1897. Kilde: https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122943409205763 -->
+  </place>
+  <place id="bubastis">
+    <name>Bubastis</name>
+    <wikidata>Q603841</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="budapest">
     <name>Budapest</name>
@@ -924,6 +1026,11 @@
     <alias>Cadiz</alias>
     <parent ref="spain"/>
   </place>
+  <place id="caernarfonshire">
+    <name>Caernarfonshire</name>
+    <type>county</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="calais">
     <name>Calais</name>
     <wikidata>Q6454</wikidata>
@@ -959,6 +1066,11 @@
     <wikidata>Q39984</wikidata>
     <type>city</type>
     <parent ref="france"/>
+  </place>
+  <place id="canterbury">
+    <name>Canterbury</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="canton-neuchatel">
     <name>Neuchâtel</name>
@@ -1335,6 +1447,11 @@
     <type>city</type>
     <!-- Ude og Hjemme, s. 53-58. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="conwy-river">
+    <name>Conwy</name>
+    <type>river</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="copenhagen">
     <name>København</name>
     <canonical-name>Copenhagen</canonical-name>
@@ -1348,6 +1465,12 @@
     <alias>Kjöbenhaun</alias>
     <alias>Axelstad</alias>
     <parent ref="denmark"/>
+  </place>
+  <place id="coptos">
+    <name>Koptos</name>
+    <wikidata>Q935454</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
   </place>
   <place id="cordoba">
     <name>Córdoba</name>
@@ -1371,6 +1494,12 @@
     <type>region</type>
     <!-- Ude og Hjemme, s. 326-331. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="cuba">
+    <name>Cuba</name>
+    <wikidata>Q241</wikidata>
+    <type>country</type>
+    <parent ref="north-america"/>
+  </place>
   <place id="cuenza">
     <name>Cuenza</name>
     <!-- Minerva 1789, bind 17, »Til — —«, s. 264-268. -->
@@ -1382,6 +1511,11 @@
     <alias>Cuma</alias>
     <alias>Cumæ</alias>
     <parent ref="italy"/>
+  </place>
+  <place id="cumberland">
+    <name>Cumberland</name>
+    <type>county</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="custoza">
     <name>Custoza</name>
@@ -1403,12 +1537,23 @@
     <parent ref="amsterdam"/>
     <!-- Ude og Hjemme, s. 360-361. https://archive.org/details/ude-og-hjemme-aarg-1 -->
   </place>
+  <place id="damascus">
+    <name>Damaskus</name>
+    <wikidata>Q3766</wikidata>
+    <type>city</type>
+    <parent ref="asia"/>
+  </place>
   <place id="damietta">
     <name>Damietta</name>
     <type>city</type>
     <alias>Damiata</alias>
     <parent ref="egypt"/>
     <!-- Minerva 1789, bind 17, »Samme beskrives videre i anden Bog«, s. 242-244. -->
+  </place>
+  <place id="dan-biblical">
+    <name>Dan</name>
+    <type>biblical place</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="dangleterre">
     <name>Hotel d’Angleterre</name>
@@ -1465,6 +1610,11 @@
     <alias>Danriget</alias>
     <alias>Danevang</alias>
     <alias>Danevangen</alias>
+  </place>
+  <place id="derbyshire">
+    <name>Derbyshire</name>
+    <type>county</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="detwang">
     <name>Detwang</name>
@@ -1552,6 +1702,12 @@
     <alias>Næsseslottet</alias>
     <parent ref="denmark"/>
     <!-- Drevons gravskrift i parken: https://museer.rudersdal.dk/drevon-obelisken ; identifikation med Næsseslottet: https://lex.dk/Dronningg%C3%A5rd -->
+  </place>
+  <place id="drottningholm">
+    <name>Drottningholm</name>
+    <type>locality</type>
+    <parent ref="sweden"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 145. -->
   </place>
   <place id="duchy-schleswig">
     <name>Slesvig</name>
@@ -1821,6 +1977,11 @@
     <parent ref="denmark"/>
     <!-- Nye Digtninger (1868), s. 373-391. https://www.kb.dk/e-mat/dod/115208005238-color.pdf -->
   </place>
+  <place id="fanefjord-parish">
+    <name>Fanefjord Sogn</name>
+    <type>parish</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="fano">
     <name>Fanø</name>
     <type>island</type>
@@ -1884,6 +2045,12 @@
     <parent ref="sweden"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q234 -->
+  <place id="fiolstraede">
+    <name>Fiolstræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 37–38. -->
+  </place>
   <place id="flanders">
     <name>Flandern</name>
     <wikidata>Q234</wikidata>
@@ -1979,6 +2146,11 @@
     <type>fort</type>
     <alias>Fort l’Ecluse</alias>
     <parent ref="france"/>
+  </place>
+  <place id="fotheringhay-castle">
+    <name>Fotheringhay Castle</name>
+    <type>castle</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="franangr">
     <name>Franangerfjord</name>
@@ -2266,6 +2438,11 @@
     <parent ref="jutland"/>
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 63. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
   </place>
+  <place id="geddington">
+    <name>Geddington</name>
+    <type>village</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="gedser">
     <name>Gedser</name>
     <type>town</type>
@@ -2466,6 +2643,12 @@
     <type>railway tunnel</type>
     <alias>Gotthardtunnel</alias>
     <parent ref="switzerland"/>
+  </place>
+  <place id="gottorp-castle">
+    <name>Gottorp Slot</name>
+    <type>castle</type>
+    <parent ref="germany"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 257–258. -->
   </place>
   <place id="grafsnas-castle">
     <name>Gräfsnäs slot</name>
@@ -2790,6 +2973,12 @@
     <parent ref="hamburg"/>
     <note>Wikidata-entiteten er den nuværende bydel; den var historisk selvstændig by, hvilket passer til 1818-rejsen.</note>
   </place>
+  <place id="harsdorffsvej">
+    <name>Harsdorffsvej</name>
+    <type>street</type>
+    <parent ref="frederiksberg"/>
+    <!-- Taarnet, første bind, s. 72–86. https://archive.org/details/taarnetillustre01jrgoog -->
+  </place>
   <place id="haslital">
     <name>Haslital</name>
     <wikidata>Q689705</wikidata>
@@ -2802,6 +2991,12 @@
     <alias>Haute Savoie</alias>
     <parent ref="france"/>
     <!-- Adolf Langsted, Asters (1915). https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99124396753705763 -->
+  </place>
+  <place id="havana">
+    <name>Havana</name>
+    <wikidata>Q1563</wikidata>
+    <type>city</type>
+    <parent ref="cuba"/>
   </place>
   <place id="heaven">
     <name>Himlen</name>
@@ -2875,6 +3070,12 @@
     <type>town</type>
     <parent ref="zealand"/>
     <!-- Kilde: https://trap.lex.dk/Helsing%C3%B8r_Kommune -->
+  </place>
+  <place id="helligaandskirken-kbh">
+    <name>Helligåndskirken i København</name>
+    <wikidata>Q1602873</wikidata>
+    <type>church</type>
+    <parent ref="copenhagen"/>
   </place>
   <place id="helsingborg">
     <name>Helsingborg</name>
@@ -3137,10 +3338,27 @@
     <alias>Isefiorden</alias>
     <alias>Isefiord</alias>
   </place>
+  <place id="isles-of-the-blessed">
+    <name>De saliges øer</name>
+    <type>mythical place</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="isola-del-cantone">
     <name>Isola del Cantone</name>
     <type>station</type>
     <!-- Stationsnavn i Rejsebogen, s. 79. Den geografiske identifikation er usikker. -->
+  </place>
+  <place id="israel-kingdom">
+    <name>Kongeriget Israel</name>
+    <wikidata>Q230407</wikidata>
+    <type>kingdom</type>
+    <parent ref="asia"/>
+  </place>
+  <place id="istakhr">
+    <name>Istakhr</name>
+    <wikidata>Q862251</wikidata>
+    <type>city</type>
+    <parent ref="persia"/>
   </place>
   <place id="isted">
     <name>Isted</name>
@@ -3314,6 +3532,11 @@
     <!-- Stednavn i Andreas Dolleris: Sonetter, 1904, s. 69. Kilde: https://www.kb.dk/e-mat/dod/115308051539-color.pdf -->
     <!-- Identitet og navneform: https://lex.dk/Kalø_Vig. Wikidata: https://www.wikidata.org/wiki/Q1722802 -->
   </place>
+  <place id="kalvehave-ferry">
+    <name>Kalvehave Færgebro</name>
+    <type>landing stage</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="kalverstraat">
     <name>Kalverstraat</name>
     <type>street</type>
@@ -3343,6 +3566,12 @@
     <type>citadel</type>
     <alias>Kastelsvolden</alias>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="kastrup-amager">
+    <name>Kastrup</name>
+    <type>settlement</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
   </place>
   <place id="kattegat">
     <name>Kattegat</name>
@@ -3451,6 +3680,12 @@
     <alias>Kongeaaen</alias>
     <alias>Kongeåen</alias>
     <parent ref="jutland"/>
+  </place>
+  <place id="kongelunden">
+    <name>Kongelunden</name>
+    <type>forest</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
   </place>
   <place id="kongens-nytorv">
     <name>Kongens Nytorv</name>
@@ -3741,10 +3976,34 @@
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
     <!-- https://www.kb.dk/e-mat/dod/130020905396.pdf#page=8 -->
   </place>
+  <place id="landemaerket">
+    <name>Landemærket</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
+  </place>
+  <place id="landsberg-am-lech">
+    <name>Landsberg am Lech</name>
+    <wikidata>Q494299</wikidata>
+    <type>city</type>
+    <parent ref="bavaria"/>
+  </place>
+  <place id="lange-bruecke">
+    <name>Lange Brücke</name>
+    <wikidata>Q2132660</wikidata>
+    <type>bridge</type>
+    <parent ref="berlin"/>
+  </place>
   <place id="langeland">
     <name>Langeland</name>
     <wikidata>Q27524</wikidata>
     <type>island</type>
+  </place>
+  <place id="langelinie">
+    <name>Langelinie</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Taarnet, første bind, s. 242. https://archive.org/details/taarnetillustre01jrgoog -->
   </place>
   <place id="langesoe">
     <name>Langesø</name>
@@ -3803,6 +4062,11 @@
     <wikidata>Q118958</wikidata>
     <type>city</type>
     <alias>Louvain</alias>
+  </place>
+  <place id="levant">
+    <name>Levanten</name>
+    <type>region</type>
+    <!-- Nær og Fjern, første bind, 1872, s. 37–38. -->
   </place>
   <place id="lier-belgium">
     <name>Lier</name>
@@ -3884,11 +4148,23 @@
     <wikidata>Q12325428</wikidata>
     <type>manor</type>
   </place>
+  <place id="loevstraede">
+    <name>Løvstræde</name>
+    <wikidata>Q66209881</wikidata>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+  </place>
   <place id="lofoten">
     <name>Lofoten</name>
     <type>archipelago</type>
     <alias>Lofod</alias>
     <parent ref="norway"/>
+  </place>
+  <place id="logstor">
+    <name>Løgstør</name>
+    <type>town</type>
+    <parent ref="jutland"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 96. -->
   </place>
   <place id="loire">
     <name>Loire</name>
@@ -3913,6 +4189,13 @@
     <wikidata>Q84</wikidata>
     <type>city</type>
     <parent ref="england"/>
+  </place>
+  <place id="london-bridge">
+    <name>London Bridge</name>
+    <type>bridge</type>
+    <alias>Londons Bro</alias>
+    <parent ref="london"/>
+    <!-- Ny Minerva 1807, Kindgreens oversættelse af Maria Stuart. -->
   </place>
   <place id="loreto">
     <name>Loreto</name>
@@ -4159,6 +4442,11 @@
     <type>town</type>
     <alias>Mentona</alias>
     <parent ref="france"/>
+  </place>
+  <place id="merionethshire">
+    <name>Merionethshire</name>
+    <type>county</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="messina">
     <name>Messina</name>
@@ -4700,6 +4988,11 @@
     <type>mountain</type>
     <parent ref="switzerland"/>
   </place>
+  <place id="niflheim">
+    <name>Niflheim</name>
+    <type>mythical place</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="nikolaj-church">
     <name>Sankt Nikolaj Kirke</name>
     <canonical-name>Nikolaj, Copenhagen Contemporary Art Center</canonical-name>
@@ -4840,6 +5133,11 @@
     <parent ref="denmark"/>
     <!-- Ude og Hjemme, s. 45-49. https://archive.org/details/ude-og-hjemme-aarg-3 -->
   </place>
+  <place id="northampton">
+    <name>Northampton</name>
+    <type>town</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="northumberland">
     <name>Northumberland</name>
     <type>county</type>
@@ -4912,6 +5210,17 @@
     <type>manor</type>
     <parent ref="zealand"/>
     <!-- H.C. Andersen, Samlede Skrifter XVI, s. 114 (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
+  </place>
+  <place id="nysted">
+    <name>Nysted</name>
+    <wikidata>Q1813837</wikidata>
+    <type>city</type>
+    <parent ref="lolland"/>
+  </place>
+  <place id="oceanus">
+    <name>Okeanos</name>
+    <type>mythical river</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="odense">
     <name>Odense</name>
@@ -5005,6 +5314,18 @@
     <name>Østergade</name>
     <type>street</type>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="osterport-copenhagen">
+    <name>Østerport</name>
+    <type>city gate</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 229. -->
+  </place>
+  <place id="ostre-anlaeg">
+    <name>Østre Anlæg</name>
+    <type>park</type>
+    <parent ref="copenhagen"/>
+    <!-- Taarnet, første bind, s. 72–86. https://archive.org/details/taarnetillustre01jrgoog -->
   </place>
   <place id="ostra-karup">
     <name>Östra Karup</name>
@@ -5120,6 +5441,11 @@
     <type>city</type>
     <parent ref="italy"/>
   </place>
+  <place id="peak-district">
+    <name>Peak District</name>
+    <type>region</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="peder-hvitfeldts-straede">
     <name>Peder Hvitfeldts Stræde</name>
     <type>street</type>
@@ -5228,6 +5554,11 @@
     <type>square</type>
     <parent ref="paris"/>
   </place>
+  <place id="plinlimmon">
+    <name>Plynlimon</name>
+    <type>mountain</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="poland">
     <name>Polen</name>
     <wikidata>Q36</wikidata>
@@ -5330,6 +5661,12 @@
     <type>quarter</type>
     <parent ref="paris"/>
   </place>
+  <place id="raadvad">
+    <name>Rådvad</name>
+    <type>settlement</type>
+    <parent ref="denmark"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
+  </place>
   <place id="radolfzell">
     <name>Radolfzell</name>
     <type>town</type>
@@ -5371,6 +5708,11 @@
     <type>city</type>
     <alias>Reggio</alias>
   </place>
+  <place id="reims">
+    <name>Reims</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="remiremont">
     <name>Remiremont</name>
     <wikidata>Q504853</wikidata>
@@ -5395,6 +5737,11 @@
     <type>city</type>
     <alias>Reykjavik</alias>
     <parent ref="iceland"/>
+  </place>
+  <place id="rhamnous">
+    <name>Rhamnus</name>
+    <type>settlement</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="rhine">
     <name>Rhinen</name>
@@ -5843,6 +6190,17 @@
     <type>peninsula</type>
     <parent ref="jutland"/>
   </place>
+  <place id="samarra">
+    <name>Samarra</name>
+    <wikidata>Q170047</wikidata>
+    <type>city</type>
+    <parent ref="asia"/>
+  </place>
+  <place id="samos">
+    <name>Samos</name>
+    <type>island</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="sampi">
     <name>Sápmi</name>
     <wikidata>Q62132</wikidata>
@@ -6164,6 +6522,11 @@
     <parent ref="france"/>
     <!-- H.C. Andersen, Samlede Skrifter XVI, s. 75, Cette (1854). https://www.kb.dk/e-mat/dod/115208016110-color.pdf -->
   </place>
+  <place id="severn">
+    <name>Severn</name>
+    <type>river</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="seville">
     <name>Sevilla</name>
     <canonical-name>Seville</canonical-name>
@@ -6238,6 +6601,11 @@
     <wikidata>Q471166</wikidata>
     <type>mountain pass</type>
     <alias>Simplon</alias>
+  </place>
+  <place id="sinope">
+    <name>Sinope</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="sistine-chapel">
     <name>Det Sixtinske Kapel</name>
@@ -6351,10 +6719,21 @@
     <type>lighthouse</type>
     <parent ref="helgenaes"/>
   </place>
+  <place id="slippen-copenhagen">
+    <name>Slippen</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
+  </place>
   <place id="snolderod">
     <name>Snolderød</name>
     <type>fictional</type>
     <!-- Den fiktive by i Fristrups Snolderød Avis og Vadums Harpe. Se fdirs/fristrup/bio.xml og Vadums Harpe, s. 49–50 og 76–77. -->
+  </place>
+  <place id="snowdonia">
+    <name>Snowdonia</name>
+    <type>region</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="sodom">
     <name>Sodoma</name>
@@ -6668,11 +7047,23 @@
     <alias>Mora-Sten</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="store-magleby">
+    <name>Store Magleby</name>
+    <type>settlement</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
+  </place>
   <place id="stormgade">
     <name>Stormgade</name>
     <type>street</type>
     <alias>Stormens Gade</alias>
     <parent ref="copenhagen"/>
+  </place>
+  <place id="stortorget-stockholm">
+    <name>Stortorget</name>
+    <type>square</type>
+    <parent ref="stockholm"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 257–258. -->
   </place>
   <place id="stralsund">
     <name>Stralsund</name>
@@ -6721,6 +7112,11 @@
     <name>Monte Subasio</name>
     <type>mountain</type>
     <parent ref="umbria"/>
+  </place>
+  <place id="susa">
+    <name>Susa</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="svaertegade-copenhagen">
     <name>Sværtegade</name>
@@ -6820,6 +7216,11 @@
     <type>river</type>
     <parent ref="germany"/>
   </place>
+  <place id="taurus-mountains">
+    <name>Taurusbjergene</name>
+    <type>mountain range</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="tay">
     <name>Tay</name>
     <type>river</type>
@@ -6867,6 +7268,17 @@
     <type>city</type>
     <parent ref="netherlands"/>
     <!-- A.C. Meyer: »Det store Stævne« (1911), s. 40-41. https://www.kb.dk/e-mat/dod/130023203147-color.pdf -->
+  </place>
+  <place id="thebes-egypt">
+    <name>Theben</name>
+    <wikidata>Q101583</wikidata>
+    <type>city</type>
+    <parent ref="egypt"/>
+  </place>
+  <place id="thebes-greece">
+    <name>Theben i Grækenland</name>
+    <type>city</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="thessaly">
     <name>Thessalien</name>
@@ -7283,6 +7695,11 @@
     <parent ref="denmark"/>
     <!-- Ude og Hjemme, s. 465-467. https://archive.org/details/ude-og-hjemme-aarg-7 -->
   </place>
+  <place id="vardohus">
+    <name>Vardøhus</name>
+    <type>fortress</type>
+    <!-- Ny Minerva 1807. -->
+  </place>
   <place id="vatican-city">
     <name>Vatikanstaten</name>
     <canonical-name>Vatican City</canonical-name>
@@ -7647,6 +8064,16 @@
     <parent ref="switzerland"/>
     <!-- Stednavn i Fortællinger og Vers, 1858. Kilde: https://www.kb.dk/e-mat/dod/115208004902-color.pdf#page=40 -->
   </place>
+  <place id="wales">
+    <name>Wales</name>
+    <type>country</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
+  <place id="waltham-cross">
+    <name>Waltham Cross</name>
+    <type>town</type>
+    <!-- Thomas Gray, The Bard. -->
+  </place>
   <place id="warnemuende">
     <name>Warnemünde</name>
     <type>district</type>
@@ -7680,6 +8107,11 @@
     <wikidata>Q5933</wikidata>
     <type>abbey</type>
     <parent ref="london"/>
+  </place>
+  <place id="westmorland">
+    <name>Westmorland</name>
+    <type>county</type>
+    <!-- Thomas Gray, The Bard. -->
   </place>
   <place id="wetterhorn">
     <name>Wetterhorn</name>
@@ -7725,6 +8157,11 @@
     <name>Wolowce</name>
     <type>fictional</type>
     <!-- Ude og Hjemme, s. 74-76. https://archive.org/details/ude-og-hjemme-aarg-1 -->
+  </place>
+  <place id="woodstock-oxfordshire">
+    <name>Woodstock i Oxfordshire</name>
+    <type>town</type>
+    <!-- Ny Minerva 1807. -->
   </place>
   <place id="worms">
     <name>Worms</name>

@@ -104,6 +104,7 @@ Sprogkoder, som buildet accepterer i dag:
 - `fo`
 - `cs`
 - `hu`
+- `zh`
 - `un`
 - `it`
 
@@ -134,6 +135,10 @@ Understøttede felter:
 
 - `<firstname>`: fornavn(e) eller forled.
 - `<lastname>`: efternavn eller hovednavn.
+- `<name note-form="lastname">`: brug normalt efternavnet alene i redaktionelle
+  digthenvisninger, fx »Goethes«. Det er en redaktionel præference, som også
+  styrer korpustestens navneforslag. Den ændrer ikke personens visningsnavn,
+  sorteringsnavn eller den trykte ordlyd.
 - `<fullname>`: fuldt navn, hvis det ikke bare skal konstrueres af fornavn + efternavn.
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.

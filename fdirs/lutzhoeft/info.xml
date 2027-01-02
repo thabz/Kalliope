@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lutzhoeft" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Nicolaus</firstname>
+    <lastname>Lützhøft</lastname>
+    <fullname>Laurids Nicolaus Holten Lützhøft</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1864-08-19</date>
+      <place>Lendemark ved Tønder</place>
+    </born>
+    <dead>
+      <date>1928-06-08</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL beskriver maleren og kunstkritikeren uden at placere ham i en litterær periode."/>
+  <identifiers>
+    <wikidata>Q109447988</wikidata>
+    <wikipedia-de>Nicolaus Lützhøft</wikipedia-de>
+    <viaf>309692946</viaf>
+    <gnd>105546574X</gnd>
+    <biografisk-leksikon-lex-dk>Nicolaus_Lützhøft</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>LNicolausLutzhoeft</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind 10 har ingen artikel om Nicolaus Lützhøft.</checked-source>
+    <checked-source id="dbl2">Bind 15, s. 70–71, har en artikel i Rosekamps OCR-gengivelse med fejl i bl.a. efternavnet. Ingen fuldstændig facsimile fundet til kontrol.</checked-source>
+    <checked-source id="salmonsen2">Ingen personartikel i bind 16 under Lützhøft.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Lützhøft i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag om Nicolaus Lützhøft i L-afsnittet.</checked-source>
+    <note>DBL-artiklen afventer kontrol mod trykket. Erslew og Ehrencron-Müller dækker ikke forfatterens tid.</note>
+  </biography-status>
+</person>

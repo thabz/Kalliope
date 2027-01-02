@@ -236,3 +236,61 @@ ingen `right`-attributioner uden denne indpakning.
 Bind 5 er nu importeret særskilt i #2421. Den tidligere kildestopstatus for
 dette bind er afløst af [importstatus for bind 5 og 70](tidsskrifterdk-minerva-bind-5-70.md).
 Bind 6 behandles fortsat selvstændigt i #2448.
+
+## Bind 6, overgangen fra oktober til november (#2448)
+
+Efter [trykt s. 518](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA518)
+viser [PA525](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA525) og
+[PA526](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA526) en foldet
+portrætplanche. Billednumrene dokumenterer ingen trykte sidetal.
+
+[Novemberhæftets første side](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA527)
+har månedsoverskriften og begyndelsen af *Thormod Torfesens Biographie*.
+Siden er unummereret. Kustoden »hos« svarer til første ord på
+[trykt s. 528](https://books.google.dk/books?id=62A3AAAAMAAJ&pg=PA528).
+Åbningssiden [527] er dermed bevaret. Søgningen efter oktobertillægget
+gælder fortsat foreløbigt s. 519–526. Tillæggets omfang og forhold til
+særtrykket er uafklaret.
+
+### Tekster og billedkontrol af bind 6
+
+[PR #3204](https://github.com/thabz/Kalliope/pull/3204) omfatter 18 tekster.
+Alle 442 billeder i [bind 6](https://kalliope.org/facsimiles/tidsskrifterdk/1786-minerva-06.pdf)
+er gennemset. Intet rettelsesark fundet. [#3207](https://github.com/thabz/Kalliope/issues/3207)
+følger op på oktobertillægget. Årgangen beholder status `incomplete`.
+
+| Hæfte | Trykte sider | Billednumre fra 0 | Indhold |
+| --- | --- | --- | --- |
+| Oktober | 458–481 | 077–100 | 13 bidrag, herunder to olympiske oder i prosa og fablen *Bonden og Hesten* |
+| November | 597–614, 623–624 | 210–227, 236–237 | To sange af *Emma* og *Elegie* |
+| December | 771–777 | 408–410, 413–416 | *Adams og Evas Morgensang* og *Lyksalighed, dog ikke min* |
+
+Gentagelserne af s. 610–633 og 772–773 er bevaret i PDF'en.
+S. 495 og 595 citerer vers. Den latinske taksigelse på s. 498–499 er
+uddraget af et længere brev (»iblandt andet«). De engelske vers s. 771
+afslutter prosafortællingen *Arilds Historie*. Disse uddrag er udeladt.
+
+Begge korrekturer er udført i særskilte sessioner mod billederne.
+Den uafhængige gennemgang blev afsluttet med genkontrol af bl.a.
+»opvoxende« s. 466 og de tre stjerner s. 481. I *Emma* er indrykket
+ved »Hans Elskov« s. 605 bevaret uden ekstra strofeafstand.
+
+### Forlæg i bind 6
+
+Bindesbøll gengiver begge olympiske oder i hele afsnit med trykte
+strofebetegnelser. De er medtaget som selvstændige digtoversættelser
+med deres forerindringer. Trykkets afsnit er bevaret uden konstruerede
+verslinjer. De græske paralleltekster til ode 12 og 14 følger
+[Perseus Digital Library](https://www.perseus.tufts.edu/), Tufts University,
+[Ὀλυμπιονῖκαι](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0033/tlg001/tlg0033.tlg001.perseus-grc2.xml),
+1992, efter John Sandys’ udgave fra 1937.
+
+Weiers *Adams og Evas Morgensang* er knyttet til morgensangen i
+John Miltons *Paradise Lost*, bog V, vers 153–208. Mottoet er af Pope.
+De første 22 vers af *Lyksalighed, dog ikke min* svarer til Popes
+*Ode on Solitude*.
+
+Stenersens *Den Syges Suk* er en fri oversættelse af Johann Wilhelm
+Ludwig Gleims *Seufzer eines Kranken*. Den tyske tekst er kontrolleret
+mod [Körtes udgave, bind 1, 1811, s. 111](https://archive.org/download/10108857bsb/10108857bsb.pdf#page=155).
+Stenersens eget eksemplar er ikke identificeret.

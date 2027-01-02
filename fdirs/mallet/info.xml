@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="mallet" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>David</firstname>
+    <lastname>Mallet</lastname>
+    <christened>David Malloch</christened>
+  </name>
+  <!-- Dictionary of National Biography, Mallet, David (1705?–1765).
+  https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mallet,_David -->
+  <period>
+    <born>
+      <date>1705 ca.</date>
+      <place>Perthshire, Skotland</place>
+    </born>
+    <dead>
+      <date>1765-04-21</date>
+      <place>London</place>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q137534</wikidata>
+    <wikipedia-en>David Mallet (writer)</wikipedia-en>
+    <wikipedia-fr>David Mallet</wikipedia-fr>
+    <viaf>59092312</viaf>
+    <gnd>118800922</gnd>
+  </identifiers>
+</person>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ballin" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Mogens</firstname>
+    <lastname>Ballin</lastname>
+    <fullname>Francesco Mogens Hendrik Ballin</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1871-03-20</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1914-01-27</date>
+      <place>Hellerup</place>
+    </dead>
+  </period>
+  <literary-periods>dk-halvfemserne-og-symbolismen</literary-periods>
+  <identifiers>
+    <wikidata>Q2176832</wikidata>
+    <wikipedia-da>Mogens Ballin</wikipedia-da>
+    <wikipedia-en>Mogens Ballin</wikipedia-en>
+    <wikipedia-fr>Mogens Ballin</wikipedia-fr>
+    <gravsted-dk>mogensballin</gravsted-dk>
+    <viaf>81730785</viaf>
+    <gnd>137554680</gnd>
+    <lex-dk>Mogens_Ballin</lex-dk>
+    <biografisk-leksikon-lex-dk>Mogens_Ballin</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind 1 har opslag om Joel og Samuel Jacob Ballin.</checked-source>
+    <checked-source id="dbl2">Georg Nygaards artikel i bind 2, s. 58–59, findes hos Rosekamp i en OCR-udgave med fejl i oplysningerne om forældrene. Ingen facsimile fundet til kontrol.</checked-source>
+    <checked-source id="salmonsen2">Bind 2 har opslag om Joel og Max Ballin.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har opslag om Albert Ballin.</checked-source>
+    <checked-source id="salmonsen4">Efter Albert Ballin følger byen Balling.</checked-source>
+    <note>DBL-artiklen afventer kontrol mod trykket. Erslew og Ehrencron-Müller dækker ikke Ballins tid.</note>
+  </biography-status>
+</person>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="limkilde" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Christian Gorm</firstname>
+    <lastname>Limkilde</lastname>
+  </name>
+  <!-- Navn, fødested og datoer efter Erslew, bind II, s. 140–141, https://runeberg.org/almiforf/2/0148.html. -->
+  <period>
+    <born>
+      <date>1771-08-15</date>
+      <place>Odense</place>
+    </born>
+    <dead>
+      <date>1840-08-30</date>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid,dk-guldalder-og-romantik</literary-periods>
+</person>

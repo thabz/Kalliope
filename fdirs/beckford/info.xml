@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="beckford" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>William</firstname>
+    <lastname>Beckford</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1760-10-01</date>
+      <place>London</place>
+    </born>
+    <dead>
+      <date>1844-05-02</date>
+      <place>Bath</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Den gotiske roman Vathek giver ikke i sig selv en sikker placering i britisk romantik."/>
+  <identifiers>
+    <wikidata>Q361026</wikidata>
+    <wikipedia-da>William Thomas Beckford</wikipedia-da>
+    <wikipedia-en>William Beckford (novelist)</wikipedia-en>
+    <wikipedia-fr>William Thomas Beckford</wikipedia-fr>
+    <wikipedia-de>William Beckford</wikipedia-de>
+    <viaf>4926466</viaf>
+    <gnd>118997858</gnd>
+  </identifiers>
+</person>

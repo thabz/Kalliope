@@ -70,6 +70,7 @@ export const buildTextBlocks = (text, collected, context = {}) => {
       lines: htmlToXml(withPageBreaks(rawBlock),
         collected, type === 'poetry', { ...context, blockType: type }),
       options: {
+        ...(safeGetAttr(block, 'writing-mode') === 'horizontal-tb' ? { writingMode: 'horizontal-tb' } : {}),
         fontSize: safeGetAttr(block, 'font-size'),
         maxWidth: safeGetAttr(block, 'max-width'),
       },

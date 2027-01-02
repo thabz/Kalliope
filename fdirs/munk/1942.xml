@@ -13,9 +13,30 @@
     <picture src="1942-p6.jpg">Titelbladet til <i>Det unge Nord</i> (1942) lyder ,,Kaj Munk / Det unge Nord / Nyt Nordisk Forlag''.</picture>
   </pictures>
   <!-- TODO: Indsæt en tegning 1942-p1.jpg, ... foran hvert tegning. -->
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122319190705763" facsimile="115308079750_color.pdf" facsimile-pages-num="44" facsimile-pages-offset="4">Kaj Munk: <i>Det unge Nord</i>, Nyt Nordisk Forlag, Ringkjøbing, 1942.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122319190705763" facsimile="115308079750_color.pdf" facsimile-pages-num="42" facsimile-pages-offset="4">Kaj Munk: <i>Det unge Nord</i>, Nyt Nordisk Forlag, Ringkjøbing, 1942.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:16:09+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
+
+<!-- 008.jpg: Usikker håndskriftlæsning af »Sejden« og »viss«. -->
+<text id="munk2026122901">
+<head>
+  <firstline>Dampen er lidt mat. For Sejden koges</firstline>
+  <source facsimile-pages="9"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Dampen er lidt mat. For Sejden koges under Laag.
+Men vær viss paa, at den koges.
+
+<right>Kaj Munk.</right>
+</prose>
+</body>
+</text>
 
 <text id="munk2020011301">
 <head>
@@ -24,86 +45,86 @@
     <picture src="1942-p1.jpg"/>
   </pictures>
   <source pages="9-11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Hvem er den Kvinde, høj og streng,
-der uden Blik hen for sig ser,
-mens over Himlens frosne Eng
-de kolde Diamanter ler
-af Jordens hede Vaande?
-Hun har en Dronnings Majestæt,
-men kun i en forreven Flig
-og i sin Bleghed er hun klædt -
-som lever, mens hun selv er Lig,
-kun hendes hvide Aande.
+<i>Hvem er den Kvinde, høj og streng,</i>
+<i>der uden Blik hen for sig ser,</i>
+<i>mens over Himlens frosne Eng</i>
+<i>de kolde Diamanter ler</i>
+<i>af Jordens hede Vaande?</i>
+<i>Hun har en Dronnings Majestæt,</i>
+<i>men kun i en forreven Flig</i>
+<i>og i sin Bleghed er hun klædt —</i>
+<i>som lever, mens hun selv er Lig,</i>
+<i>kun hendes hvide Aande.</i>
 
-Kom, Kvinde, rejs dig, søg dit Hjem.
-Snart stivner selv dit Aandedræt.
-Det vilde Nordlys farer frem
-og dækker Himlen hist med Net
-af istillagte Floder.
-Hun svarer med et Klagestøn.
-Aah ve! jeg kender denne Røst
-og kaster mig med Graad og Bøn
-fortvivlet ind mod hendes Bryst,
-min egen Moders Moder.
+<i>Kom, Kvinde, rejs dig, søg dit Hjem.</i>
+<i>Snart stivner selv dit Aandedræt.</i>
+<i>Det vilde Nordlys farer frem</i>
+<i>og dækker Himlen hist med Net</i>
+<i>af istillagte Floder.</i>
+<i>Hun svarer med et Klagestøn.</i>
+<i>Aah ve! jeg kender denne Røst</i>
+<i>og kaster mig med Graad og Bøn</i>
+<i>fortvivlet ind mod hendes Bryst,</i>
+<i>min egen Moders Moder.</i>
 
-Jeg ved, hvorfor du sidder her
-i denne grumme Vinternat,
-hvorfor du uden Stav og Klæder
-som hjemløs har dit Hus forladt
-med Døden i dit Hjerte,
-hvorfor, som under Kransens Tjørn
-vor Frelsers Tinding, din er bleg.
-Af Kummer over dine Børn,
-fordi de sveg, fordi de sveg
-og sank i Tort og Smerte.
+<pb n="10" facs="013.jpg"/><i>Jeg ved, hvorfor du sidder her</i>
+<i>i denne grumme Vinternat,</i>
+<i>hvorfor du uden Stav og Klæder</i>
+<i>som hjemløs har dit Hus forladt</i>
+<i>med Døden i dit Hjerte,</i>
+<i>hvorfor, som under Kransens Tjørn</i>
+<i>vor Frelsers Tinding, din er bleg.</i>
+<i>Af Kummer over dine Børn,</i>
+<i>fordi de sveg, fordi de sveg</i>
+<i>og sank i Tort og Smerte.</i>
 
-Men, Moder, vil du høre mig,
-staa op og atter stævne frem,
-saa skal jeg til dem gaa fra dig,
-skal ile til dem alle fem,
-og hilse dem og sige:
-»Om Sammenhold har jeg jer bedt.
-I spildte Kræfter, spildte Tid.
-Nu ligger I, som I har redt;
-nu lyder Ordren: ti og lid!
-javist; men: haab tillige!
+<i>Men, Moder, vil du høre mig,</i>
+<i>staa op og atter stævne frem,</i>
+<i>saa skal jeg til dem gaa fra dig,</i>
+<i>skal ile til dem alle fem,</i>
+<i>og hilse dem og sige:</i>
+<i>»Om Sammenhold har jeg jer bedt.</i>
+<i>I spildte Kræfter, spildte Tid.</i>
+<i>Nu ligger I, som I har redt;</i>
+<i>nu lyder Ordren: ti og lid!</i>
+<i>javist; men: haab tillige!</i>
 
-Og spejder Ørn, og snuser Bjørn
-i Morgen til mit Hjerte koldt,
-saa er det mine egne Børn,
-som deres Moders Død har voldt.
-I vilde ikke høre.
-Men har I tømt saa besk en Skaal,
-at I omsider tilstaar rent,
-I nu fik Øre for mit Maal,
-er det vel endnu ej for sent
-til Haand paa Værk at føre.
+<i>Og spejder Ørn, og snuser Bjørn</i>
+<i>i Morgen til mit Hjerte koldt,</i>
+<i>saa er det mine egne Børn,</i>
+<i>som deres Moders Død har voldt.</i>
+<i>I vilde ikke høre.</i>
+<i>Men har I tømt saa besk en Skaal,</i>
+<i>at I omsider tilstaar rent,</i>
+<pb n="11" facs="014.jpg"/><i>I nu fik Øre for mit Maal,</i>
+<i>er det vel endnu ej for sent</i>
+<i>til Haand paa Værk at føre.</i>
 
-Kun husk, der er raabt Hurra nok
-og talet mer end rigeligt
-og holdt Banketter Skok paa Skok
-og skrevet Alenvis af Digt
-- og det gav Skaar og Splinter.
-Nu gælder det, med praktisk Tag,
-med Viljen fast og Troen stærk
-at forberede Vaarens Dag,
-da Dækket falder for det Værk,
-I skaber denne Vinter.«
+<i>Kun husk, der er raabt Hurra nok</i>
+<i>og talet mer end rigeligt</i>
+<i>og holdt Banketter Skok paa Skok</i>
+<i>og skrevet Alenvis af Digt</i>
+<i>— og det gav Skaar og Splinter.</i>
+<i>Nu gælder det, med praktisk Tag,</i>
+<i>med Viljen fast og Troen stærk</i>
+<i>at forberede Vaarens Dag,</i>
+<i>da Dækket falder for det Værk,</i>
+<i>I skaber denne Vinter.«</i>
 
-Og Moders Moder, Dronning stolt,
-nu tror jeg, at de dog forstaar.
-Har aldrig før de sammen holdt,
-nu bygger de den brede Gaard
-i søskendtrofast Enhed
-og hjælpes smukt i hver en Tørn,
-om end de stadig frit tør le,
-og du skal bo hos dine Børn
-og hele Verden faa at se
-dit Ansigts Kraft og Renhed.
+<i>Og Moders Moder, Dronning stolt,</i>
+<i>nu tror jeg, at de dog forstaar.</i>
+<i>Har aldrig før de sammen holdt,</i>
+<i>nu bygger de den brede Gaard</i>
+<i>i søskendtrofast Enhed</i>
+<i>og hjælpes smukt i hver en Tørn,</i>
+<i>om end de stadig frit tør le,</i>
+<i>og du skal bo hos dine Børn</i>
+<i>og hele Verden faa at se</i>
+<i>dit Ansigts Kraft og Renhed.</i>
 </poetry>
 </body>
 </text>
@@ -118,44 +139,44 @@ dit Ansigts Kraft og Renhed.
   <places>
     <place ref="france" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Man siger for et muntert Ord:
-to Fædrelande har man jo,
-det første er ens eget,
-og Frankrig Nr. 2.
+<i>Man siger for et muntert Ord:</i>
+<i>to Fædrelande har man jo,</i>
+<i>det første er ens eget,</i>
+<i>og Frankrig Nr. 2.</i>
 
-Er Ordet ej det bare Lyv,
-da kan som Herremænd vi le,
-da er vi Danske nemlig
-saa flotte at ha’ 3.
+<i>Er Ordet ej det bare Lyv,</i>
+<i>da kan som Herremænd vi le,</i>
+<i>da er vi Danske nemlig</i>
+<i>saa flotte at ha’ 3.</i>
 
-For naar vi kom fra Sletten her,
-hvor alting bølged jævnt og blødt,
-did op, hvor Havet rejste
-sig brat og blev Granit,
+<i>For naar vi kom fra Sletten her,</i>
+<i>hvor alting bølged jævnt og blødt,</i>
+<i>did op, hvor Havet rejste</i>
+<i>sig brat og blev Granit,</i>
 
-og naar vi stod paa Klippegrund
-og mødte Sproget fast og haardt,
-fra vort saa helt forskelligt,
-endskønt det dog var vort,
+<i>og naar vi stod paa Klippegrund</i>
+<i>og mødte Sproget fast og haardt,</i>
+<i>fra vort saa helt forskelligt,</i>
+<i>endskønt det dog var vort,</i>
 
-saa følte vi helt underligt,
-vi var som paa en Drømmefærd,
-paa eengang langt fra Hjemmet
-og saa dog hjemme her.
+<pb n="16" facs="019.jpg"/><i>saa følte vi helt underligt,</i>
+<i>vi var som paa en Drømmefærd,</i>
+<i>paa eengang langt fra Hjemmet</i>
+<i>og saa dog hjemme her.</i>
 
-Forlad mig, norske Broderfolk,
-jeg siger det, jeg er saa fri,
-med hvad vi Danske mangler,
-det ejer netop I.
+<i>Forlad mig, norske Broderfolk,</i>
+<i>jeg siger det, jeg er saa fri,</i>
+<i>med hvad vi Danske mangler,</i>
+<i>det ejer netop I.</i>
 
-Og føler I det omvendt lidt,
-da vexler Haandtryk vi paa Stand,
-vi er to Folk, der ejer
-hinandens Fædreland.
+<i>Og føler I det omvendt lidt,</i>
+<i>da vexler Haandtryk vi paa Stand,</i>
+<i>vi er to Folk, der ejer</i>
+<i>hinandens Fædreland.</i>
 </poetry>
 </body>
 </text>
@@ -167,29 +188,29 @@ hinandens Fædreland.
     <picture src="1942-p3.jpg"/>
   </pictures>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-At vi har været Fjender
-og gjort hinanden grov Fortræd,
-at vi har været Fjender,
-det staar i Dag vi rolig ved.
+<i>At vi har været Fjender</i>
+<i>og gjort hinanden grov Fortræd,</i>
+<i>at vi har været Fjender,</i>
+<i>det staar i Dag vi rolig ved.</i>
 
-Thi alt det Blod, vi ødte,
-forlanger, at det ej blev ødt.
-Af Blodet, som vi ødte,
-vor fælles Fremtid bliver født.
+<i>Thi alt det Blod, vi ødte,</i>
+<i>forlanger, at det ej blev ødt.</i>
+<i>Af Blodet, som vi ødte,</i>
+<i>vor fælles Fremtid bliver født.</i>
 
-Saa stærkt som i vor Fortid
-vi bar hinanden Vaaben paa,
-saa stærkt skal i vor Fremtid
-vi Nordens Mænd tilsammen staa.
+<i>Saa stærkt som i vor Fortid</i>
+<i>vi bar hinanden Vaaben paa,</i>
+<i>saa stærkt skal i vor Fremtid</i>
+<i>vi Nordens Mænd tilsammen staa.</i>
 
-Vor Ungdoms Storbedrifter
-vil aldrig vi os skamme ved.
-Vor Ungdoms Krigsbedrifter
-skal sætte Manddoms Frugt af Fred.
+<i>Vor Ungdoms Storbedrifter</i>
+<i>vil aldrig vi os skamme ved.</i>
+<i>Vor Ungdoms Krigsbedrifter</i>
+<i>skal sætte Manddoms Frugt af Fred.</i>
 </poetry>
 </body>
 </text>
@@ -204,63 +225,63 @@ skal sætte Manddoms Frugt af Fred.
   <places>
     <place ref="nordic-countries" relation="subject" primary="true"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Mit Fædreland er Norden, hele Norden,
-min Smerte og min Længsel og min Lyst,
-et Land af Kraft og Smil - saa varm er Jorden,
-at hede Kilder springer af dens Bryst;
-blandt Klippers Stejlhed smyger ind sig Fjorden,
-blidt gynger Kornet sig fra Kyst til Kyst;
-med trodsig Travlhed knuser Elven Freden,
-i Søer og Skove blunder Evigheden.
+<i>Mit Fædreland er Norden, hele Norden,</i>
+<i>min Smerte og min Længsel og min Lyst,</i>
+<i>et Land af Kraft og Smil — saa varm er Jorden,</i>
+<i>at hede Kilder springer af dens Bryst;</i>
+<i>blandt Klippers Stejlhed smyger ind sig Fjorden,</i>
+<i>blidt gynger Kornet sig fra Kyst til Kyst;</i>
+<i>med trodsig Travlhed knuser Elven Freden,</i>
+<i>i Søer og Skove blunder Evigheden.</i>
 
-Den hugger haardt, gør Norsken. Islandsk springer
-med faste Takter over Stok og Sten.
-Vidt breder Svensken sine bløde Vinger,
-men Dansken trilrer over Agerren.
-I Blæsten Finsken langelig sig svinger
-fast som en japanesisk Blomstergren.
-Og Grønlandsk - Færøsk, hver en Bølgegave.
-I Nordens Modersmaal, saa rig en Have!
+<i>Den hugger haardt, gør Norsken. Islandsk springer</i>
+<i>med faste Takter over Stok og Sten.</i>
+<i>Vidt breder Svensken sine bløde Vinger,</i>
+<i>men Dansken trilrer over Agerren.</i>
+<i>I Blæsten Finsken langelig sig svinger</i>
+<i>fast som en japanesisk Blomstergren.</i>
+<i>Og Grønlandsk — Færøsk, hver en Bølgegave.</i>
+<i>I Nordens Modersmaal, saa rig en Have!</i>
 
-Hvor er du spredt, mit Fædreland! du ligger
-end ikke i den samme Verdensdel.
-Som Rav i Havet, feltvis og i Prikker,
-mod Polens nordlys funklende Juvel.
-Men dette Nordens Folk er Perlestikker,
-den lange Kæde er nu een og hel.
-Amerika - Europa - ligemeget!
-her er vi selv, og dette er vort eget.
+<i>Hvor er du spredt, mit Fædreland! du ligger</i>
+<i>end ikke i den samme Verdensdel.</i>
+<pb n="24" facs="027.jpg"/><i>Som Rav i Havet, feltvis og i Prikker,</i>
+<i>mod Polens nordlysfunklende Juvel.</i>
+<i>Men dette Nordens Folk er Perlestikker,</i>
+<i>den lange Kæde er nu een og hel.</i>
+<i>Amerika — Europa — ligemeget!</i>
+<i>her er vi selv, og dette er vort eget.</i>
 
-Helst smiler Nordens Søn. Med Smilet vinder
-han mer end andre Folk med Bajonet.
-Sundhedens Roser blomstrer paa hans Kinder.
-Og Ret og Frihed er hans Aandedræt.
-Hvor de forgiftes, brat hans Smil forsvinder,
-og da betales Fjenden paa et Brædt.
-Thi Korsets Mærke brænder i hans Banner,
-og Korsets Mærke sine Kæmper danner.
+<i>Helst smiler Nordens Søn. Med Smilet vinder</i>
+<i>han mer end andre Folk med Bajonet.</i>
+<i>Sundhedens Roser blomstrer paa hans Kinder.</i>
+<i>Og Ret og Frihed er hans Aandedræt.</i>
+<i>Hvor de forgiftes, brat hans Smil forsvinder,</i>
+<i>og da betales Fjenden paa et Brædt.</i>
+<i>Thi Korsets Mærke brænder i hans Banner,</i>
+<i>og Korsets Mærke sine Kæmper danner.</i>
 
-Hans Ry hen over Verdens Have toner
-for Daad af Haand og Aand, som aldrig dør.
-I Mænd af knudret Eg, bøgsatte Koner,
-granvoxne Kale, birkesvaje Møert
-naar Blæstens Sang i høje Skoves Kroner
-og Havets Salme under Kyst jeg hør,
-da kender jeg min egen Moders Stemme
-og ved, jeg er i Norden, jeg er hjemme.
+<i>Hans Ry hen over Verdens Have toner</i>
+<i>for Daad af Haand og Aand, som aldrig dør.</i>
+<i>I Mænd af knudret Eg, bøgsatte Koner,</i>
+<i>granvoxne Ka’le, birkesvaje Møer,</i>
+<i>naar Blæstens Sang i høje Skoves Kroner</i>
+<i>og Havets Salme under Kyst jeg hør,</i>
+<i>da kender jeg min egen Moders Stemme</i>
+<i>og ved, jeg er i Norden, jeg er hjemme.</i>
 
-I Tak til ham, der spændte Naadesnoren
-for Folkestammerne paa Klodens Bræm,
-at han os gav af Landene paa Jorden
-et saa mangfoldigt krævende til Hjem,
-staa frem til Værn for Fædrelandet Norden!
-for alle en og en for alle, frem!
-at vi i Stormens Brag og Havets Brusen
-kan staa, eet Folk, et nyt og stort Aar tusind!
+<i>I Tak til ham, der spændte Naadesnoren</i>
+<i>for Folkestammerne paa Klodens Bræm,</i>
+<i>at han os gav af Landene paa Jorden</i>
+<i>et saa mangfoldigt krævende til Hjem,</i>
+<pb n="25" facs="028.jpg"/><i>staa frem til Værn for Fædrelandet Norden!</i>
+<i>for alle en og en for alle, frem!</i>
+<i>at vi i Stormens Brag og Havets Brusen</i>
+<i>kan staa, eet Folk, et nyt og stort Aartusind!</i>
 </poetry>
 </body>
 </text>
@@ -276,65 +297,65 @@ kan staa, eet Folk, et nyt og stort Aar tusind!
     <place ref="europe" relation="mentioned"/>
     <place ref="denmark" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Bag Bloddamps Taage, bag Mordbrands Røg,
-bag vredne Jerntog, bag Dødninggrin,
-bag al vor Tidsalders raa Ruin
+<i>Bag Bloddamps Taage, bag Mordbrands Røg,</i>
+<i>bag vredne Jerntog, bag Dødninggrin,</i>
+<i>bag al vor Tidsalders raa Ruin</i>
 
-jeg griber efter det fjerne Syn,
-det fjerne Syn af den nye Jord,
-hvor endelig Menneskeværdighed bor.
+<i>jeg griber efter det fjerne Syn,</i>
+<i>det fjerne Syn af den nye Jord,</i>
+<i>hvor endelig Menneskeværdighed bor.</i>
 
-Der ser jeg ogsaa dig, Fædreland,
-et Danmark rejsende sig fra Fald
-til vaagen Klarhed over sit Kald.
+<i>Der ser jeg ogsaa dig, Fædreland,</i>
+<i>et Danmark rejsende sig fra Fald</i>
+<i>til vaagen Klarhed over sit Kald.</i>
 
-Forstod omsider du Livets Lov,
-beredt paa Mark og beredt paa Sø
-det Land skal leve, hvis Folk kan dø!
+<i>Forstod omsider du Livets Lov,</i>
+<i>beredt paa Mark og beredt paa Sø</i>
+<i>det Land skal leve, hvis Folk kan dø!</i>
 
-Den strenge Lov blev nu ogsaa din.
-Men hvad har, inden du kom saa vidt,
-o, dyrebare, du ikke lidt!
+<i>Den strenge Lov blev nu ogsaa din.</i>
+<i>Men hvad har, inden du kom saa vidt,</i>
+<i>o, dyrebare, du ikke lidt!</i>
 
-Dog om de fletted dig Tornekrans,
-ja, om de spigrede dig til Fjæl,
-hvad gjorde det, blot du vandt din Sjæl?
+<pb n="30" facs="033.jpg"/><i>Dog om de fletted dig Tornekrans,</i>
+<i>ja, om de spigrede dig til Fjæl,</i>
+<i>hvad gjorde det, blot du vandt din Sjæl?</i>
 
-Bag Bloddamps Taage, bag Mordbrands Røg
-jeg aner Glimt af Guds nye Dag.
-Der vajer ogsaa det røde Flag,
+<i>Bag Bloddamps Taage, bag Mordbrands Røg</i>
+<i>jeg aner Glimt af Guds nye Dag.</i>
+<i>Der vajer ogsaa det røde Flag,</i>
 
-det røde Flag med det hvide Kors,
-der overstreger al blodig Lyst
-og lover Verden Guds Naades Trøst.
+<i>det røde Flag med det hvide Kors,</i>
+<i>der overstreger al blodig Lyst</i>
+<i>og lover Verden Guds Naades Trøst.</i>
 
-Aah, Danmark, Danmark, du milde Land,
-der aldrig kendte til Hadets Brunst,
-lær du Europa den nye Kunst:
+<i>Aah, Danmark, Danmark, du milde Land,</i>
+<i>der aldrig kendte til Hadets Brunst,</i>
+<i>lær du Europa den nye Kunst:</i>
 
-- at dyrke Kærligheds store Gud
-ved Ofring af Hævn og Begær og Nid,
-ved broderligt Virke i Fredens Id.
+<i>at dyrke Kærligheds store Gud</i>
+<i>ved Ofring af Hævn og Begær og Nid,</i>
+<i>ved broderligt Virke i Fredens Id.</i>
 
-Sig ikke, Landsmænd, vi er kun faa!
-et lidet Land med Sandhed i Pagt
-har, mere end alle de store, Magt.
+<i>Sig ikke, Landsmænd, vi er kun faa!</i>
+<i>et lidet Land med Sandhed i Pagt</i>
+<i>har, mere end alle de store, Magt.</i>
 
-Ejheller tør vi helt ene staa.
-Hvad ser jeg der i den fjerne Dag?
-nu blev til eet alle Korsets Flag.
+<i>Ejheller tør vi helt ene staa.</i>
+<i>Hvad ser jeg der i den fjerne Dag?</i>
+<i>nu blev til eet alle Korsets Flag.</i>
 
-Thi Islands Vidsyn og Finlands Mod
-og Sverrigs Vilje og Norges Trods
-husk, det er os, det er ogsaa os.
+<pb n="31" facs="034.jpg"/><i>Thi Islands Vidsyn og Finlands Mod</i>
+<i>og Sverrigs Vilje og Norges Trods</i>
+<i>husk, det er os, det er ogsaa os.</i>
 
-Bag Bloddamps Taage, bag Mordbrands Røg
-jeg hilser dig, lægende Fred paa Jord,
-jeg hilser som Fører det unge Nord.
+<i>Bag Bloddamps Taage, bag Mordbrands Røg</i>
+<i>jeg hilser dig, lægende Fred paa Jord,</i>
+<i>jeg hilser som Fører det unge Nord.</i>
 </poetry>
 </body>
 </text>

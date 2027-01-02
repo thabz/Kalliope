@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rose" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>L.</firstname>
+    <lastname>Rose</lastname>
+  </name>
+  <!-- Signatur i Taarnet, andet bind, 1894, s. 171. Ingen sikker identifikation ud over det trykte navn. -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Signaturen i Taarnet giver ikke sikker identifikation eller periodetilknytning."/>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind 14 har fire andre artikler under Rose.</checked-source>
+    <checked-source id="dbl2">Bind 20 har opslag om Christian, Christopher Pauli, Elisabeth og Mette Marie Rose.</checked-source>
+    <checked-source id="salmonsen2">Ingen L. Rose blandt artiklerne om Rose i bind 20.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om L. Rose i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Ingen sikker identifikation i R-afsnittet.</checked-source>
+    <note>Ingen sikker personartikel fundet til signaturen i Taarnet. Erslew og Ehrencron-Müller dækker ikke perioden.</note>
+  </biography-status>
+</person>
