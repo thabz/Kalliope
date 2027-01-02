@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="koebkejp" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan Peter</firstname>
+    <lastname>Købke</lastname>
+  </name>
+  <!-- Livsdata: Fødselsdato efter Købkes selvbiografi https://slaegtsbibliotek.dk/925012.pdf#page=73 frem for litografiets afvigende fødselsdato på PDF-side 69. Dødsdato efter Jørgen Swane på PDF-side 71. Fødested efter Nyerup https://www.kb.dk/e-mat/dod/130020877678.pdf#page=148 -->
+  <period>
+    <born>
+      <date>1763-07-25</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1829-02-01</date>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind IX har en navnebror født i 1824.</checked-source>
+    <!-- Register til Dansk Biografisk Leksikon: https://www.litteraturpriser.dk/hbog/dblk.htm -->
+    <checked-source id="dbl2">Registeret har slægten og andre familiemedlemmer, ingen særartikel om præsten.</checked-source>
+    <checked-source id="salmonsen2">Bind XV har officeren Johan Peter Købke (1824–1898).</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har intet Købke-opslag i registeret.</checked-source>
+    <checked-source id="salmonsen4">Sp. 2617–2619 har maleren Christen Købke.</checked-source>
+    <note>Ingen af disse opslag giver en biografi af præsten i Egtved og Mern. Hans selvbiografi ligger uden for de tilladte biografikilder.</note>
+  </biography-status>
+</person>

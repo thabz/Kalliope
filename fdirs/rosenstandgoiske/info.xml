@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rosenstandgoiske" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Johan Philip Kneyln</firstname>
+    <lastname>Rosenstand-Goiske</lastname>
+  </name>
+  <!-- Livsdata: https://runeberg.org/dbl/6/0123.html og https://www.gravsted.dk/person.php?navn=philiprosenstand-goiske -->
+  <period>
+    <born>
+      <date>1754-12-06</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1815-05-29</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q12331810</wikidata>
+    <wikipedia-da>Philip Rosenstand-Goiske</wikipedia-da>
+    <gravsted-dk>philiprosenstand-goiske</gravsted-dk>
+    <viaf>181760798</viaf>
+    <biografisk-leksikon-lex-dk>Philip_Rosenstand-Goiske</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

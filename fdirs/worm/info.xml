@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="worm" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Oluf</firstname>
+    <lastname>Worm</lastname>
+    <realname>Oluf Bagge</realname>
+  </name>
+  <!-- Også Ole Worm. Navne og livsdata efter https://runeberg.org/dbl/19/0285.html til og med https://runeberg.org/dbl/19/0287.html. Nyerups register https://www.kb.dk/e-mat/dod/130020877678.pdf#page=289 identificerer forfatteren til gravskriften som rektoren i Horsens. -->
+  <period>
+    <born>
+      <date>1757-10-22</date>
+      <place>Tved</place>
+    </born>
+    <dead>
+      <date>1830-09-12</date>
+      <place>Horsens</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL dokumenterer filologisk virksomhed og oversættelser uden sikker litteraturperiodetilknytning."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Oluf_Worm</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

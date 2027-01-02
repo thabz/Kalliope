@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="rosenkrantz" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Iver</firstname>
+    <lastname>Rosenkrantz</lastname>
+  </name>
+  <!-- https://biografiskleksikon.lex.dk/Iver_Rosenkrantz_-_politiker -->
+  <period>
+    <born>
+      <date>1674-12-05</date>
+      <place>Rosenholm</place>
+    </born>
+    <dead>
+      <date>1745-11-13</date>
+      <place>Rosenholm</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-02" reason="Nyerups tilskrivning og E. Holms omtale af latinske digte dokumenterer ingen sikker litteraturperiode."/>
+  <identifiers>
+    <wikidata>Q4992284</wikidata>
+    <wikipedia-da>Iver Rosenkrantz (gehejmeråd)</wikipedia-da>
+    <wikipedia-en>Iver Rosenkrantz</wikipedia-en>
+    <viaf>904163513747811230003</viaf>
+    <gnd>1243949740</gnd>
+  </identifiers>
+</person>
