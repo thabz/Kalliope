@@ -45,6 +45,7 @@
 
   <define name="name">
     <element name="name">
+      <optional><attribute name="note-form"><value>lastname</value></attribute></optional>
       <zeroOrMore>
         <choice>
           <ref name="firstname"/>

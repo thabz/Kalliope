@@ -1,3 +1,5 @@
+import { resolveAuthorId } from './build-static/anthologies.js';
+
 // Inspect the prose around references, never the title supplied by their target.
 const linksIn = node => Array.from(node.getElementsByTagName('*')).filter(
   child => ['xref', 'a'].includes(child.tagName),
@@ -49,36 +51,40 @@ export const collectTranslationNoteIssues = (filename, document, authorForText) 
       if (note.hasChildNodes()) issues.push(`${location}en note med unknown-original-by skal være tom.`);
       continue;
     }
+    const editorial = note.getAttribute('editorial') === 'true';
     const prose = note.cloneNode(true);
     for (const link of linksIn(prose).filter(link => link.hasAttribute('poem'))) link.parentNode.removeChild(link);
     if (/\p{L}/u.test(prose.textContent) === false && poemLinks.every(link => link.textContent.trim().length === 0)) {
-      issues.push(`${location}digtlink i note mangler forklarende tekst og digternavn.`);
+      issues.push(`${location}digtlink i note mangler forklarende tekst.`);
       continue;
     }
     const translations = poemLinks.filter(link => link.getAttribute('type') === 'translation');
-    if (translations.length === 0) continue;
-    if (links.some(link => link.tagName !== 'xref' || link.hasAttribute('poem') === false)) {
+    if (translations.length > 0 && links.some(link => link.tagName !== 'xref' || link.hasAttribute('poem') === false)) {
       issues.push(`${location}kun <xref poem="..."/> må være klikbare i en forlægsnote; skriv digternavnet som almindelig tekst.`);
     }
-    let explanation = normalize(prose.textContent);
-    for (const link of translations) {
+    const sourceAuthor = resolveAuthorId(note.parentNode, null);
+    const surroundingText = normalize(prose.textContent);
+    let explanation = surroundingText;
+    for (const link of poemLinks) {
+      const isTranslation = link.getAttribute('type') === 'translation';
+      if (!editorial && !isTranslation) continue;
       const author = authorForText(link.getAttribute('poem').split(',')[0]);
       if (author == null) {
-        issues.push(`${location}kan ikke finde forfatter til forlæg ${link.getAttribute('poem')}.`);
+        issues.push(`${location}kan ikke finde forfatter til digt ${link.getAttribute('poem')}.`);
         continue;
       }
       let namedAuthor = false;
       for (const name of author.names) {
         if (name.trim().length === 0) continue;
         const pattern = new RegExp(`(?<![\\p{L}])${escapeRegex(normalize(name))}(?:s|['’])?(?![\\p{L}])`, 'gu');
-        if (pattern.test(normalize(prose.textContent))) namedAuthor = true;
-        explanation = explanation.replace(pattern, ' ');
+        if (pattern.test(surroundingText)) namedAuthor = true;
+        if (isTranslation) explanation = explanation.replace(pattern, ' ');
       }
-      if (author.anonymous !== true && namedAuthor === false) {
-        issues.push(`${location}forlægsnote mangler digternavn (${author.names[0]}).`);
+      if (editorial && author.anonymous !== true && author.id !== sourceAuthor && namedAuthor === false) {
+        issues.push(`${location}note mangler digternavn (${author.noteName ?? author.names[0]}) ved ${link.getAttribute('poem')}.`);
       }
     }
-    if ((explanation.match(/\p{L}+/gu) ?? []).some(word => ['af', 'og', 's'].includes(word) === false) === false) {
+    if (translations.length > 0 && (explanation.match(/\p{L}+/gu) ?? []).some(word => ['af', 'og', 's'].includes(word) === false) === false) {
       issues.push(`${location}forlægsnote mangler en forklaring af relationen.`);
     }
   }

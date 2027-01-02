@@ -160,12 +160,14 @@ describe('tracked work corpus', () => {
         const names = [
           [firstname, lastname].filter(value => value.length > 0).join(' '),
           lastname, lastname.split(/\s+/u).at(-1) ?? '',
-          ...['fullname', 'realname', 'pseudonym', 'christened'].map(part),
+          ...getElementsByTagNames(name, ['fullname', 'realname', 'pseudonym', 'christened', 'alternative'])
+            .map(element => element.textContent.trim()),
         ];
         // Single given names also serve as established author names (e.g. Dante).
-        if (/^\p{L}+$/u.test(firstname)) names.push(firstname);
+        if (firstname.toLocaleLowerCase('da') === poetId) names.push(firstname);
         authorCache.set(poetId, {
           id: poetId, names,
+          noteName: name.getAttribute('note-form') === 'lastname' ? lastname : names[0],
           lang: info.documentElement.getAttribute('lang'),
           anonymous: info.documentElement.getAttribute('type') === 'collection',
         });
@@ -230,6 +232,12 @@ describe('tracked work corpus', () => {
           }
         }
       }
+      // A poem link can point to an entire section, e.g. Aladdin.
+      for (const section of getElementsByTagNames(workDocument, ['section'])) {
+        if (section.hasAttribute('id')) {
+          textAuthors.set(section.getAttribute('id'), resolveAuthorId(section, filename.split('/')[1]));
+        }
+      }
       for (const text of getElementsByTagNames(workDocument, ['text', 'prose'])) {
         if (text.tagName === 'text') {
           const titleIssue = repeatedTitleIssue(text);
@@ -257,6 +265,7 @@ describe('tracked work corpus', () => {
         while (owner != null && owner.hasAttribute?.('id') !== true) owner = owner.parentNode;
         const entry = referenceDocument.createElement('text');
         entry.setAttribute('id', owner?.getAttribute('id') ?? 'work');
+        entry.setAttribute('author', resolveAuthorId(note.parentNode, filename.split('/')[1]));
         entry.appendChild(referenceDocument.importNode(note, true));
         referenceDocument.documentElement.appendChild(entry);
       }
@@ -401,7 +410,7 @@ describe('tracked work corpus', () => {
     expect(originalSearchIssues).toEqual([]);
   });
 
-  it('requires empty unknown-original-by notes and explained poem references with translation authors', () => {
+  it('requires named target poets in editorial notes and footnotes and explained translation references', () => {
     expect(translationNoteIssues).toEqual([]);
   });
 
