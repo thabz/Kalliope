@@ -1788,7 +1788,7 @@ typemærkede rettelser fra trykte rettelsesark. Linkmetadata som
 skal den ligesom `<a>` placeres i en note eller fodnote:
 
 ```xml
-<note>Se <xref poem="schiller2018011501"/>.</note>
+<note editorial="true">Se Schillers <xref poem="schiller2018011501"/>.</note>
 <note>Gendigtning af Heines <xref type="translation" poem="heine..."/>.</note>
 <note>Se <xref keyword="romantikken"/>.</note>
 <note>Se <xref dict="..."/>.</note>
@@ -1797,14 +1797,24 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 
 I Kalliopes egne noter og fodnoter (`editorial="true"`) står værktitler i
 kursiv og digttitler i »…« uden kursiv. Brug `<xref poem="…"/>` til digte.
-Det indsætter selv titlen og anførselstegnene. Hvis en anden
-titelform er nødvendig, skal en XML-kommentar umiddelbart før `<a poem="…">`
-begrunde undtagelsen. Typografien gælder stadig.
+Det indsætter selv titlen og anførselstegnene. I Kalliope-noter
+(`<note editorial="true">` og `<footnote editorial="true">`) skrives digterens
+navn som almindelig tekst ved henvisningen. Navnet kan undlades, når det
+digt, der henvises til, er anonymt eller har samme digter som kildeteksten.
+Kildens egne noter bevarer deres ordlyd. Ét navn kan dække flere digte af
+samme digter i en opremsning.
+
+Brug normalt for- og efternavn i nye redaktionelle henvisninger.
+Står der `<name note-form="lastname">` i digterens `info.xml`, bruges normalt
+kun efternavnet, fx »Goethes«, »Shakespeares« og »Oehlenschlägers«.
+
+Hvis en anden titelform er nødvendig, skal en XML-kommentar umiddelbart
+før `<a poem="…">` begrunde undtagelsen. Typografien gælder stadig.
 
 ```xml
-<note editorial="true">Se <xref poem="horats2026010401" verses="351"/>.</note>
+<note editorial="true">Se Horats’ <xref poem="horats2026010401" verses="351"/>.</note>
 <footnote editorial="true">Se <a work="liebenberg/1894"><i>Nogle Optegnelser om mit Levned</i></a> (1894).</footnote>
-<note editorial="true">Se <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
+<note editorial="true">Se Schillers <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
 ```
 
 **Vershenvisninger.** På både `xref` og `a` indeholder `poem` kun tekstens id.
