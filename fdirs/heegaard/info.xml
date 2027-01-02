@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="heegaard" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Sophus</firstname>
+    <lastname>Heegaard</lastname>
+    <fullname>Poul Sophus Vilhelm Heegaard</fullname>
+    <pseudonym>B. C.</pseudonym>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="De undersøgte kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- https://www.danskforfatterleksikon.dk/1850/HSophusHeegaard.htm -->
+  <period>
+    <born>
+      <date>1835-01-19</date>
+      <place>Slangerup</place>
+    </born>
+    <dead>
+      <date>1884-03-27</date>
+      <place>Frederiksberg</place>
+    </dead>
+  </period>
+  <identifiers>
+    <wikidata>Q5796734</wikidata>
+    <wikipedia-da>Sophus Heegaard</wikipedia-da>
+    <biografisk-leksikon-lex-dk>Sophus_Heegaard</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>HSophusHeegaard</danskforfatterleksikon-dk>
+  </identifiers>
+</person>
