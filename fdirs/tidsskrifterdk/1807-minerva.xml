@@ -86,6 +86,13 @@
   <linktitle>Themistokles, Første Act</linktitle>
   <firstline>Hvad er din Agt</firstline>
   <source in="bd87" pages="73-101" facsimile-pages="81-109" facsimile-sequence="81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109"/>
+  <places>
+    <place ref="susa" relation="setting" primary="true"/>
+    <place ref="persia" relation="mentioned"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="argos" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1057,6 +1064,11 @@ Forvovenhed og Lykke Haand i Haand.
     <note editorial="true">Forrige sang: <xref poem="martini2026121301"/> · Næste sang: <xref poem="martini2026121303"/></note>
   </notes>
   <source in="bd87" pages="141-156" facsimile-pages="149-164" facsimile-sequence="149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164"/>
+  <places>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="heaven" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1806,6 +1818,27 @@ Kommer, o kommer, Veninder! og skuer!
     <note editorial="true">Fodnote 1 citerer Laurence Sternes <i>A Sentimental Journey through France and Italy</i>, »In the Street. Calais« <a href="https://www.gutenberg.org/cache/epub/804/pg804-images.html#:~:text=I%20pity%20the%20man">↬</a>.<br/>Fodnote 2 citerer første bog af Wielands <xref poem="wieland2001102407"/> i Claus Fastings oversættelse <a href="https://urn.nb.no/URN:NBN:no-nb_digibok_2018031928003">↬</a>.<br/>De engelske vers i fodnote 3 står uden forfatternavn i <i>Ny Minerva</i>, 1807, bd. 88, s. 91 <a href="https://books.google.com/books?id=Goc3AAAAMAAJ&amp;pg=PA91">↬</a>.<br/>Fodnote 4 citerer Oehlenschlægers <xref poem="oehlen1999062834"/>, en oversættelse af Petrarcas <xref poem="petrarca2018051201"/>.<br/>Fodnote 5 citerer Vergils <xref poem="vergil2026121401"/>, vers 225–226, 262 og 214–218.<br/>Fodnote 6 citerer Ælians <i>Varia historia</i> I, 17 <a href="https://penelope.uchicago.edu/aelian/varhist1.html#chap17">↬</a>, Plinius den Ældres <i>Naturalis historia</i> XXXIV, 83 <a href="https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/34*.html#83">↬</a> og Martials <xref poem="martial2026121401"/>, vers 9–10.</note>
   </notes>
   <source in="bd88" pages="77-97" facsimile-pages="85-105" facsimile-sequence="85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105"/>
+  <places>
+    <place ref="mount-etna" relation="mentioned"/>
+    <place ref="dan-biblical" relation="mentioned"/>
+    <place ref="beersheba" relation="mentioned"/>
+    <place ref="boulogne-sur-mer" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="naples" relation="mentioned"/>
+    <place ref="venice" relation="mentioned"/>
+    <place ref="vienna" relation="mentioned"/>
+    <place ref="dresden" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="dover" relation="mentioned"/>
+    <place ref="vesuvius" relation="mentioned"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="india" relation="mentioned"/>
+    <place ref="sinope" relation="mentioned"/>
+    <place ref="samos" relation="mentioned"/>
+    <place ref="thessaly" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -2347,6 +2380,17 @@ K. R.<right>A. Hennings.</right>
   <linktitle>Themistokles, Anden Act</linktitle>
   <firstline>Du seer dig nu da i en anden Tilstand</firstline>
   <source in="bd88" pages="188-217" facsimile-pages="196-225" facsimile-sequence="196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225"/>
+  <places>
+    <place ref="susa" relation="setting" primary="true"/>
+    <place ref="persia" relation="mentioned"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="ancient-corinth" relation="mentioned"/>
+    <place ref="argos" relation="mentioned"/>
+    <place ref="sparta" relation="mentioned"/>
+    <place ref="thebes-greece" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3316,6 +3360,10 @@ Og Hiertet skiælver! —
     <note editorial="true">Oversættelse af uddrag af tredje og fjerde scene i første akt af Schillers <xref type="translation" poem="schiller2026121402"/>.</note>
   </notes>
   <source in="bd88" pages="234-248" facsimile-pages="242-256" facsimile-sequence="242 243 244 245 246 247 248 249 250 251 252 253 254 255 256"/>
+  <places>
+    <place ref="messina" relation="setting" primary="true"/>
+    <place ref="mount-etna" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -3732,6 +3780,11 @@ Jeg vil ikke dennesinde bebyrde Publikum med mere, og blot med Hensyn paa Overs�
     <note editorial="true">Forrige sang: <xref poem="martini2026121302"/> · Næste sang: <xref poem="martini2026121201"/></note>
   </notes>
   <source in="bd88" pages="264-276" facsimile-pages="272-284" facsimile-sequence="272 273 274 275 276 277 278 279 280 281 282 283 284"/>
+  <places>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+    <place ref="peru" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4153,6 +4206,10 @@ Lær i Kamp det Mulige mig at fuldende!
 <head>
   <firstline>Wo ist ein Land, deß Himmel nährt den Fleiß</firstline>
   <source in="bd88" pages="324-324" facsimile-pages="332-332" facsimile-sequence="332"/>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="norway" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4196,6 +4253,16 @@ Du segnest uns! und dich, dich segnen wir!<footnote>Vaterlandslied am Geburtstag
   <firstline>Op, I Bragas begeistrede Sønner</firstline>
   <source in="bd89" pages="2-7" facsimile-pages="10-15" facsimile-sequence="10 11 12 13 14 15"/>
   <keywords>christian7</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="asgard" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+    <place ref="elbe" relation="mentioned"/>
+    <place ref="niflheim" relation="mentioned"/>
+    <place ref="nastrond" relation="mentioned"/>
+    <place ref="valhalla" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4338,6 +4405,14 @@ Styrtede ned over bævende Fyrster
   <firstline>Danske Halvguders værdige Sanger</firstline>
   <source in="bd89" pages="32-36" facsimile-pages="40-44" facsimile-sequence="40 41 42 43 44"/>
   <keywords>christian7</keywords>
+  <places>
+    <place ref="denmark" relation="subject" primary="true"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+    <place ref="asgard" relation="mentioned"/>
+    <place ref="poland" relation="mentioned"/>
+    <place ref="elbe" relation="mentioned"/>
+    <place ref="greenland" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4446,6 +4521,12 @@ Styrtede ned over bævende Fyrster
   <firstline>Vov, Muse! at røre den hellige Lire</firstline>
   <source in="bd89" pages="36-39" facsimile-pages="44-47" facsimile-sequence="44 45 46 47"/>
   <keywords>christian7</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="alps" relation="mentioned"/>
+    <place ref="dovrefjell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -4536,6 +4617,13 @@ Stolt skal det staae opreist, naar Atlasser styrte —
     <note editorial="true">Frit efter Pietro Metastasios <xref type="translation" poem="metastasio2026123001"/>.</note>
   </notes>
   <source in="bd89" pages="56-78" facsimile-pages="64-86" facsimile-sequence="64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86"/>
+  <places>
+    <place ref="susa" relation="setting" primary="true"/>
+    <place ref="persia" relation="mentioned"/>
+    <place ref="athens" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5250,6 +5338,9 @@ Langt, langt din Gave overveier min.
   <title>Ynglingens Længsel</title>
   <firstline>Uden Fred jeg flakker om</firstline>
   <source in="bd89" pages="90-92" facsimile-pages="98-100" facsimile-sequence="98 99 100"/>
+  <places>
+    <place ref="heaven" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5328,6 +5419,9 @@ O! vi fatte Skiebnen ej!
   <subtitle>ved P. M. Trojel.</subtitle>
   <firstline>Min Chloe! dyreste Veninde</firstline>
   <source in="bd89" pages="132-137" facsimile-pages="140-145" facsimile-sequence="140 141 142 143 144 145"/>
+  <places>
+    <place ref="heaven" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5475,6 +5569,9 @@ I Eenighed, som intet skal forandre
   <linktitle>Til Chloe, rettet efter de indkomne Critiker</linktitle>
   <firstline>Min Chloe! dyreste Veninde</firstline>
   <source in="bd89" pages="152-156" facsimile-pages="160-164" facsimile-sequence="160 161 162 163 164"/>
+  <places>
+    <place ref="heaven" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -5603,6 +5700,20 @@ I Enighed, som intet skal forandre,
     <note editorial="true">Oversættelse af Friedrich Schillers <xref type="translation" poem="schiller2026123001"/>.</note>
   </notes>
   <source in="bd89" pages="156-190" facsimile-pages="164-198" facsimile-sequence="164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198"/>
+  <places>
+    <place ref="fotheringhay-castle" relation="setting" primary="true"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="scotland" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="reims" relation="mentioned"/>
+    <place ref="london" relation="mentioned"/>
+    <place ref="spain" relation="mentioned"/>
+    <place ref="canterbury" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="heaven" relation="mentioned"/>
+    <place ref="london-bridge" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -6658,6 +6769,25 @@ At hun ei Ondt skal giøre eller lide. —
     <note editorial="true">Bindets <a href="https://kalliope.org/facsimiles/tidsskrifterdk/1807-minerva-89/007.jpg">indholdsfortegnelse</a> anfører »De sidste Scener ere af Udgiveren.«</note>
   </notes>
   <source in="bd89" pages="193-243" facsimile-pages="201-251" facsimile-sequence="201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251"/>
+  <places>
+    <place ref="palace-of-westminster" relation="setting" primary="true"/>
+    <place ref="england" relation="mentioned"/>
+    <place ref="scotland" relation="mentioned"/>
+    <place ref="france" relation="mentioned"/>
+    <place ref="london" relation="mentioned"/>
+    <place ref="paris" relation="mentioned"/>
+    <place ref="amiens" relation="mentioned"/>
+    <place ref="calais" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="reims" relation="mentioned"/>
+    <place ref="fotheringhay-castle" relation="mentioned"/>
+    <place ref="woodstock-oxfordshire" relation="mentioned"/>
+    <place ref="tower-of-london" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="spain" relation="mentioned"/>
+    <place ref="vatican-city" relation="mentioned"/>
+    <place ref="great-britain" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8211,6 +8341,11 @@ Af frie Gunst, selv hvad den ei bifalder.
   <firstline>Roma, qvid magnos memoras Catones</firstline>
   <source in="bd89" pages="247-252" facsimile-pages="255-260" facsimile-sequence="255 256 257 258 259 260"/>
   <keywords>christian5,griffenfeld</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="fanefjord-parish" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8326,6 +8461,27 @@ Et sonat raucum, digitos &amp; inter
     <note editorial="true">Frit efter <xref type="translation" poem="anonym1800fr2026123019"/> fra <i>Moniteuren</i>.</note>
   </notes>
   <source in="bd89" pages="283-290" facsimile-pages="291-298" facsimile-sequence="291 292 293 294 295 296 297 298"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+    <place ref="tusculum" relation="mentioned"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="carthage" relation="mentioned"/>
+    <place ref="africa" relation="mentioned"/>
+    <place ref="kalvehave-ferry" relation="mentioned"/>
+    <place ref="copenhagen" relation="mentioned"/>
+    <place ref="zealand" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="vardohus" relation="mentioned"/>
+    <place ref="rhone" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="russia" relation="mentioned"/>
+    <place ref="sweden" relation="mentioned"/>
+    <place ref="egypt" relation="mentioned"/>
+    <place ref="rhamnous" relation="mentioned"/>
+    <place ref="attica" relation="mentioned"/>
+    <place ref="fanefjord-parish" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8441,6 +8597,15 @@ Kom! bo iblandt os! bo paa hele Jorden!
   <title>Ad Marcum Porcium Catonem</title>
   <firstline>Virtus perennem cui meruit tua</firstline>
   <source in="bd89" pages="283-290" facsimile-pages="291-298" facsimile-sequence="291 292 293 294 295 296 297 298"/>
+  <places>
+    <place ref="great-britain" relation="subject" primary="true"/>
+    <place ref="tusculum" relation="mentioned"/>
+    <place ref="rome" relation="mentioned"/>
+    <place ref="spain" relation="mentioned"/>
+    <place ref="carthage" relation="mentioned"/>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="rhamnous" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8518,6 +8683,14 @@ Regna Amphitrites sed pateant jugo;
     <note editorial="true">Oversættelse af vers 108–201 af Hesiodos’ <xref type="translation" poem="hesiodos2026123001"/>, med udeladelse af vers 169.</note>
   </notes>
   <source in="bd90" pages="77-82" facsimile-pages="85-90" facsimile-sequence="85 86 87 88 89 90"/>
+  <places>
+    <place ref="mount-olympus" relation="mentioned"/>
+    <place ref="greek-underworld" relation="mentioned"/>
+    <place ref="thebes-greece" relation="mentioned"/>
+    <place ref="troy" relation="mentioned"/>
+    <place ref="isles-of-the-blessed" relation="mentioned"/>
+    <place ref="oceanus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -8670,6 +8843,13 @@ Det 169 Vers har jeg udeladt som senere interpoleret. Derimod kan jeg ingenlunde
     <note editorial="true">Oversættelse af William Shakespeares <xref type="translation" poem="shakespeare2026123041"/>.</note>
   </notes>
   <source in="bd90" pages="141-190" facsimile-pages="149-198" facsimile-sequence="149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198"/>
+  <places>
+    <place ref="athens" relation="setting" primary="true"/>
+    <place ref="india" relation="mentioned"/>
+    <place ref="greece" relation="mentioned"/>
+    <place ref="eden" relation="mentioned"/>
+    <place ref="hell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -9574,6 +9754,9 @@ Iil da til eders Pligt, og lad mig hvile.
     <note editorial="true">Oversættelse af William Shakespeares <xref type="translation" poem="shakespeare2026123042"/>.</note>
   </notes>
   <source in="bd90" pages="172-173" facsimile-pages="180-181" facsimile-sequence="180 181"/>
+  <places>
+    <place ref="athens" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10076,6 +10259,9 @@ Bind nu min Elsktes Tunge, leed ham taust.
     <note editorial="true">Frit efter <xref type="translation" poem="anonymuk2026123001"/>, den anonymt udvidede heksesang fra William Davenants bearbejdelse af <i>Macbeth</i>, anden akt, og begyndelsen af den følgende sang.</note>
   </notes>
   <source in="bd90" pages="218-221" facsimile-pages="226-229" facsimile-sequence="226 227 228 229"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10160,6 +10346,9 @@ Vi vente meer Liv, ved Død og Fald.
     <note editorial="true">Frit efter Thomas Grays <xref type="translation" poem="gray2026090501" verses="61-90"/>.</note>
   </notes>
   <source in="bd90" pages="221-222" facsimile-pages="229-230" facsimile-sequence="229 230"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10204,6 +10393,9 @@ Med tunge Iishaand Fattigdom,
     <note editorial="true">Frit efter Thomas Grays <xref type="translation" poem="gray2026123001" verses="1-8"/> og 135–142.</note>
   </notes>
   <source in="bd90" pages="222" facsimile-pages="230" facsimile-sequence="230"/>
+  <places>
+    <place ref="england" relation="subject" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -10247,6 +10439,11 @@ At seire eller døe vor Lod skal være.
     <note editorial="true">Oversættelse af William Shakespeares <xref type="translation" poem="shakespeare2026123043"/>.</note>
   </notes>
   <source in="bd90" pages="277-300" facsimile-pages="285-308" facsimile-sequence="285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308"/>
+  <places>
+    <place ref="athens" relation="setting" primary="true"/>
+    <place ref="taurus-mountains" relation="mentioned"/>
+    <place ref="hell" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
