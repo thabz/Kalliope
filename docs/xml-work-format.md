@@ -993,8 +993,9 @@ metadata angiver et andet sprog end `da`.
 
 Kinesiske vers vises som udgangspunkt lodret. Brug
 `<poetry writing-mode="horizontal-tb">` på hver blok, når kilden har vandret
-skrift. Sæt nummererede dele i hver sin blok med fx `<nonum><b>一</b></nonum>`
-på første linje, så overskriften ikke tælles som vers.
+skrift. Nummererede dele kan stå i samme blok med en blanklinje imellem.
+Sæt fx `<nonum><b>一</b></nonum>` på sin egen linje, så overskriften ikke
+tælles som vers.
 
 ### Automatisk strukturanalyse
 
