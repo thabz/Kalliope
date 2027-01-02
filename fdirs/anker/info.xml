@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="anker" country="no" lang="da" type="poet">
+  <name>
+    <firstname>Bernt</firstname>
+    <lastname>Anker</lastname>
+  </name>
+  <!-- Livsdata: https://snl.no/Bernt_Anker -->
+  <period>
+    <born>
+      <date>1746-11-22</date>
+      <place>Christiania</place>
+    </born>
+    <dead>
+      <date>1805-04-22</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>no-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q37139</wikidata>
+  </identifiers>
+</person>

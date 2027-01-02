@@ -4,9 +4,13 @@
   <title>Digte for Børn</title>
   <year>1845</year>
   <pictures>
-    <picture src="1845-p1.jpg">Titelbladet til <i>Digte for Børn</i> (1845) lyder ,,Digte for børn / af / Julius. // Kjøbenhavn. / Forlagt af H. C. Klein. / Trykt hos Louis Klein. / 1845.''.</picture>
+    <picture src="1845-p1.jpg">Titelbladet til <i>Digte for Børn</i> (1845) lyder ,,Digte for Børn / af / Julius. // Kjøbenhavn. / Forlagt af H. C. Klein. / Trykt hos Louis Klein. / 1845.''.</picture>
   </pictures>
-  <source facsimile="11530805633B_color" facsimile-pages-num="72" facsimile-pages-offset="4">Julius Christian Gerson: <i>Digte for Børn</i>, H.C. Klein, Kbh., 1845.</source>
+  <source facsimile="11530805633B_color" facsimile-pages-num="70" facsimile-pages-offset="4">Julius Christian Gerson: <i>Digte for Børn</i>, H.C. Klein, Kbh., 1845.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:50:21+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -18,7 +22,7 @@
   <places>
     <place ref="kidron-valley" relation="setting"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -37,10 +41,10 @@ Han løfted det op til sin Barm,
 Han kyssed dets kolde Læber
 Og aandede Kinden varm.
 
-Han talede Trøst i dets Øre,
+<pb n="6" facs="009.jpg"/>Han talede Trøst i dets Øre,
 Han talede kjærlige Ord,
 Og den, som var nær ved Graven,
-Blev siden munter og stor. -
+Blev siden munter og stor. —
 
 Nu sees ingen Frelser paa Jorden;
 Men der, hvor et Barn lider Savn,
@@ -56,7 +60,7 @@ Og trykker det mildt i sin Favn.
   <firstline>Nu vaagne alle Blomster</firstline>
   <source pages="7-8"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -75,7 +79,7 @@ For Solens milde Glands,
 De aabne deres Hjerte
 Og deres Sands.
 
-O, hør os, kjære Skaber,
+<pb n="8" facs="011.jpg"/>O, hør os, kjære Skaber,
 Vi Børn, vi gaae i Blomsters Sted,
 O, hør os, kjære Skaber,
 Vi bede med!
@@ -88,7 +92,7 @@ Vi bede med!
   <title>Nattergalen</title>
   <firstline>Hvor det klinger smukt fra Busken</firstline>
   <source pages="9-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -104,7 +108,7 @@ Naar hun kjærligt sad og vugged
 Mig i Søvn saa mangen Gang.
 Tirrilli o. s. v.
 
-Det er dem, jeg hørte lyde,
+<pb n="10" facs="013.jpg"/>Det er dem, jeg hørte lyde,
 Naar jeg leged og var fro;
 Gjerne dandsed jeg om Busken,
 Men jeg styrrer vel dens Ro.
@@ -124,7 +128,7 @@ Tirrilli o. s. v.
   <title>Til Fuglen</title>
   <firstline>Lille Fugl, som flagrer</firstline>
   <source pages="11-12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -141,9 +145,9 @@ Mod den lette Sky.
 Flyve med mig opad
 Fra den travle Jord,
 Flyve til de Steder,
-Hvor vor Herre døer.
+Hvor vor Herre boer.
 
-Lille Fugl, o frygt ei,
+<pb n="12" facs="015.jpg"/>Lille Fugl, o frygt ei,
 At jeg ikke kan
 Flyve med Dig opad
 Over Bjerg og Strand.
@@ -161,12 +165,12 @@ Voxe de nok ud.
   <title>Trompetblæseren</title>
   <firstline>Imorges gik jeg ad Skoven til</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Imorges gik jeg ad Skoven til;
-Der skulde I kun have seet -
+Der skulde I kun have seet —
 Ved Skovhuset sad der en lille Dreng
 Og blæste i Trompet.
 
@@ -191,7 +195,7 @@ Han blæste Trompet for Brød.
     <note editorial="true" type="credits">Bidrag fra Jannick Olsen.</note>
   </notes>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -224,7 +228,7 @@ At længes mod ham saa smaat.
   <firstline>Svunden er den friske Sommer</firstline>
   <source pages="15"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -239,7 +243,7 @@ Og den kolde Grav sig lukker
 Over det, som smilte før.
 
 Jeg er ung som disse Blade,
-Og min Sommertid er kort; -
+Og min Sommertid er kort; —
 Maatte jeg, min Gud, ei lade
 Den unyttet svinde bort!
 </poetry>
@@ -251,7 +255,7 @@ Den unyttet svinde bort!
   <title>Den største Mand</title>
   <firstline>En lille Nisse reiste</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -266,7 +270,7 @@ Men mellem alle Kæmper
 Ham tyktes Ingen stor.
 
 Da gik han hen til Havet,
-Og stirred i det klare Vand; -
+Og stirred i det klare Vand; —
 Han smilte, thi nu havde
 Han seet den største Mand.
 </poetry>
@@ -278,7 +282,7 @@ Han seet den største Mand.
   <title>Manden med Træbenet</title>
   <firstline>Fuldmaanen skinner saa deiligt</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -292,7 +296,7 @@ Paa Kjolens pjaltede Flig,
 Han tænker: Hvor jeg dog er fattig
 Og Gud uendelig riig.
 
-Han tænker: Hvor jeg dog er fattig! -
+Han tænker: Hvor jeg dog er fattig! —
 Men Du, saameget er Dit,
 Du Rige, ei sandt, Du kunde
 Dog gjerne hjelpe ham lidt!
@@ -305,7 +309,7 @@ Dog gjerne hjelpe ham lidt!
   <title>Faderkjærlighed</title>
   <firstline>See! see! der er Storken paa grønne Vang</firstline>
   <source pages="18-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -324,12 +328,12 @@ Dog gjerne hjelpe ham lidt!
 ,,Og har, før Du spredte Din Vinge, ei
 ,,Først faa't Dine Børn i Tale?''
 
-,,At tale, min Ven, er ei Mandens Sag,
+<pb n="19" facs="022.jpg"/>,,At tale, min Ven, er ei Mandens Sag,
 ,,Han elsker sit Barn i sin Tanke;
 ,,Men føl paa mit Bryst, ikke sandt, dets Slag
 ,,Fortælle, at det kan banke.''
 
-Saa talede Storken og knejsede stolt,
+Saa talede Storken og kneisede stolt,
 Og fløi over Dal og Høie;
 Men Barnet studsed', og sagde koldt:
 ,,Nei, hør kun hvor den kan støie!''
@@ -342,12 +346,12 @@ Men Barnet studsed', og sagde koldt:
   <title>Til vor Herre om Vinteren</title>
   <firstline>Blomsten lukker sit Øie</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Blomsten lukker sit Øie,
-Sænkes taust i sin Grav; -
+Sænkes taust i sin Grav; —
 Herre Gud i det Høie,
 Skjærm det Du holder af!
 
@@ -369,7 +373,7 @@ Skjærm Din fattige Flok!
   <title>Hinden</title>
   <firstline>Moder, see dog bag Busken</firstline>
   <source pages="21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -384,7 +388,7 @@ Skjærm Din fattige Flok!
 ,,Snart saa og snart saa.''
 
 ,,Moder, see dog bag Busken
-,,Løber den lette Hind;'' -
+,,Løber den lette Hind;'' —
 ,,Barn, den saae jeg alt længe,
 ,,Det er Dit muntre Sind!''
 </poetry>
@@ -396,7 +400,7 @@ Skjærm Din fattige Flok!
   <title>Drømmen</title>
   <firstline>Paa Grønsværet sad jeg</firstline>
   <source pages="22-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -407,16 +411,16 @@ De kjølte min Kind.
 
 Da saae jeg i Drømme,
 Vidunderligt nok,
-De dejligste Engle,
+De deiligste Engle,
 En mageløs Flok.
 
-De sang, saa det klang
+De sang, saa det klang i
 Det dybeste Bryst,
 De spilled paa Harpe,
 Saa det var en Lyst.
 
-De dandsed omkring mig
-Og sagde: ''Kom med,
+<pb n="23" facs="026.jpg"/>De dandsed omkring mig
+Og sagde: ,,Kom med,
 ,,Deroppe, der har vi
 ,,Beredet Dig Sted.
 
@@ -425,7 +429,7 @@ Og sagde: ''Kom med,
 ,,For hver Gang vi synge,
 ,,Saa stemmer Du i.''
 
-Jeg vaagned af Drømmen
+Jeg vaagned af Drømmen; —
 Men nu er det Nat,
 Og jeg er saa syg, ak,
 Saa dødssyg, saa mat!
@@ -439,7 +443,7 @@ Saa dødssyg, saa mat!
   <firstline>Solen gaaer saa deiligt ned</firstline>
   <!-- Ikke en variant af gerson2019121418: Forskellige digte med genbrugt indledning. -->
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -448,7 +452,7 @@ Bag den brune Hede,
 Storken flagrer langveis fra
 Hjemad til sin Rede;
 I den lille Lyngtops Skjul
-Synger der en een som Fugl,
+Synger der en eensom Fugl,
 Synger nok saa deiligt
 
 Hjemme bag det høie Krat
@@ -467,7 +471,7 @@ Huse min Fader og Moder!
   <title>Ønsket</title>
   <firstline>Over Mark og Enge</firstline>
   <source pages="25-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -482,12 +486,12 @@ Alle vare lige
 Store for mit Blik.
 
 Søde Frugter stilled
-Skabningens Begjær; -
+Skabningens Begjær; —
 Himlens Engle fulgte
-Kjærligt med Enhver. -
+Kjærligt med Enhver. —
 
-Natten gik tilende
-Trommen var forbi,
+<pb n="26" facs="029.jpg"/>Natten gik tilende
+Drømmen var forbi,
 Synerne dog fulgte
 Mig paa Vei og Sti.
 
@@ -504,14 +508,14 @@ Mig at vorde god!
   <title>Alfredlille</title>
   <firstline>Alfredlille sad i Skoven</firstline>
   <source pages="27-28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Alfredlille sad i Skoven
 Med sit Hoved mod et Træ,
 Alle Fugle sang foroven
-I det skyggefuldt Læ:
+I det skyggefulde Læ:
 ,,Alfredlille, Du har Kummer,
 ,,Vi vil dysse Dig i Slummer
 ,,Alfredlille!
@@ -524,7 +528,7 @@ I det skyggefuldt Læ:
 ,,Til det Fjerne vi Dig bringer,
 ,,Alfredlille!
 
-Alfredlille sad og drømte
+<pb n="28" facs="031.jpg"/>Alfredlille sad og drømte
 Som han aldrig drømte før,
 Og de gyldne Lokker strømte
 Over Øiet som et Slør;
@@ -532,7 +536,7 @@ Og hans Øienlaag blev svære:
 ,,Skal vi flyve nu, Du kjære
 ,,Alfredlille?''
 
-Alfredlille lukte Øiet -
+Alfredlille lukte Øiet —
 Alle Fugle sang paa Ny,
 Alfredlille fløi fornøiet
 Til sin Moder over Sky;
@@ -548,7 +552,7 @@ Lød det inderligt bedrøvet.
   <title>Det eensomme Træ</title>
   <firstline>Seer Du hist det lille Træ</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -562,7 +566,7 @@ Bruser hen i Løvet,
 See, hvordan det bøier sig
 Hjerteligt bedrøvet.
 
-Ak, det er som Fattigbarn, -
+Ak, det er som Fattigbarn, —
 Ly og Læ det fattes,
 Alle Vinde storme om
 Stedet, hvor det sattes.
@@ -575,8 +579,8 @@ Stedet, hvor det sattes.
   <title>Sommeraften</title>
   <firstline>Solen gaaer saa deiligt ned</firstline>
   <!-- Ikke en variant af gerson2019121414: Forskellige digte med genbrugt indledning. -->
-  <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <source pages="30-31"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -595,8 +599,8 @@ Slaaer endnu en Trille,
 Flyver derpaa fra sit Skjul
 Til sit Hjem, det stille.
 
-Alnaturen gaaer til Ro,
-Eet - ei følger efter;
+<pb n="31" facs="034.jpg"/>Alnaturen gaaer til Ro,
+Eet — ei følger efter;
 Det er Hjertets fromme Tro,
 Som faaer friske Kræfter.
 
@@ -613,7 +617,7 @@ Om en bedre Verden.
   <title>Moders Fødselsdag</title>
   <firstline>Min Søster og jeg vi flette en Krands</firstline>
   <source pages="32-33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -627,12 +631,12 @@ Os kunde trykke,
 Hun vaager Natten med Dagen for
 Vor Liv og Lykke.
 
-Saa god! - Hun har til at sige Alt
+Saa god! — Hun har til at sige Alt
 En egen Maade,
 Saa mild, om hun vil befale os
 Hvad eller raade.
 
-Imorgen bliver hun tredive Aar;
+<pb n="33" facs="036.jpg"/>Imorgen bliver hun tredive Aar;
 Vor Herre give:
 Hun altid maatte som nu med os
 Fornøiet blive!
@@ -645,7 +649,7 @@ Fornøiet blive!
   <title>Aftenbøn</title>
   <firstline>Lyset slukkes, Alt er stille</firstline>
   <source pages="34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -675,7 +679,7 @@ Tilgiv os! God Nat, vor Herre!
   <title>Morgenbøn</title>
   <firstline>Natten er svundet, Mørket er endt</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -705,7 +709,7 @@ Kjære Vorherre, gjør Dagen let!
   <title>Rosentræet</title>
   <firstline>Min Søster har et Rosentræ</firstline>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -724,13 +728,13 @@ Det bedste Blomsterbed,
 Det hvisker tidt saa mange Ting,
 Som ingen Andre veed.
 
-Igaar, det blæste høstlig-koldt,
+<pb n="37" facs="040.jpg"/>Igaar, det blæste høstlig-koldt,
 Og Alt var mørkt og bart,
 Da tænkte jeg igjen: ak, var
 Det Dit, hvor det var rart.
 
 Men saa faldt det mig ind paa Ny,
-Det hjalp dog ikkun lidt.
+Det hjalp dog ikkun lidt,
 Saa sad min Søster jo som jeg
 Og ønskte det som sit!
 </poetry>
@@ -742,7 +746,7 @@ Og ønskte det som sit!
   <title>Nytaarsdagen</title>
   <firstline>Hver Nytaarsdag, naar Solen døer i de sidste Flammer</firstline>
   <source pages="38-39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -755,7 +759,7 @@ Og hører til vor Glæde, og spørger hvad vi lide.
 Og beder os fortælle hvad Godt vi har udrettet,
 Hvor redebon, hvor rask, hvor stadigt, hvor utrættet.
 
-Og regner han da sammen en Mængde af det Gode,
+<pb n="39" facs="042.jpg"/>Og regner han da sammen en Mængde af det Gode,
 Saa smiler han fornøiet og er saa veltilmode.
 
 Men er der intet Godt, han til Regningen kan føie,
@@ -769,7 +773,7 @@ Saa gaaer han bort bedrøvet, med Taarer i sit Øie.
   <title>Efteraar</title>
   <firstline>Løvet dækker Græsset til</firstline>
   <source pages="40-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -789,7 +793,7 @@ Ingen af dem kommer meer;
 Bag den trange Væg af Leer
 De forknytte staae.
 
-Nu er det den Aarstid da,
+<pb n="41" facs="044.jpg"/>Nu er det den Aarstid da,
 Røvet hver en Lyst,
 Fattigfolk ei veed hvorfra
 De skal hente Trøst,
@@ -813,7 +817,7 @@ Vi ham takke ret!
   <title>Sælgekonen</title>
   <firstline>Kan Du see den gamle Mutter</firstline>
   <source pages="42-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -825,14 +829,14 @@ Sælger Jordbær paa en Pind.
 Ak, hvo skulde see paa hende,
 Saadan som hun sidder der,
 At hun, nogle Aar tilbage,
-Kneiset har i Fløiel og Fjer
+Kneiset har i Fløiel og Fjer.
 
 Ja, hvo skulde see paa hende,
 At hun var en adlig Frue,
 Der i hiint Palais paa Torvet
 Har beboet den smukke Stue.
 
-Hendes Mand var svag og daarlig,
+<pb n="43" facs="046.jpg"/>Hendes Mand var svag og daarlig,
 Sygdom endte snart hans Dage,
 Børnene, de riigt opdragne,
 Ødte hvad han lod tilbage.
@@ -842,9 +846,9 @@ Sukkede i trange Kaar,
 Fattigdom og andre Plager
 Grebe om sig Aar for Aar.
 
-Snart var der kun Eet tilbage! -
+Snart var der kun Eet tilbage! —
 Det er Enken, Du har seet.
-Børnene - ih, see, der kjøre
+Børnene — ih, see, der kjøre
 De i deres Stadskareth.
 </poetry>
 </body>
@@ -855,7 +859,7 @@ De i deres Stadskareth.
   <title>Skibet i Storm</title>
   <firstline>Regnen synker, Stormen fløiter</firstline>
   <source pages="44-45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -874,8 +878,8 @@ Staaer dets Fører uforsagt,
 Alle hans Matroser holde
 Uafbrudt, aarvaagent Vagt.
 
-Stakkels Folk, de vil desværrre
-Neppe naae det kjære Hjem! -
+<pb n="45" facs="048.jpg"/>Stakkels Folk, de vil desværre
+Neppe naae det kjære Hjem! —
 Lad os bede til vor Herre,
 At han vil bevare dem.
 </poetry>
@@ -887,7 +891,7 @@ At han vil bevare dem.
   <title>Pindse</title>
   <firstline>Paa Mark og Enge Solen strøede</firstline>
   <source pages="46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -906,7 +910,7 @@ Og saae sig overrasket om.
 ,,Hvi er dog Alt saa smukt idag?
 ,,Hvi lyder dobbelt Lærkens Slag?
 
-,,Hvi mon de første Blomster glindse? -
+,,Hvi mon de første Blomster glindse? —
 ,,O, lød det trindt, det er jo Pindse.''
 </poetry>
 </body>
@@ -917,7 +921,7 @@ Og saae sig overrasket om.
   <title>Juul</title>
   <firstline>Velkommen Guds Engle, med Blomster i Haar</firstline>
   <source pages="47-48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -936,7 +940,7 @@ Og saae sig overrasket om.
 ,,Vi komme i Guds, den Almægtiges Navn,
 ,,Vi komme til hver, som har Sorg og Savn.
 
-,,Vi komme saa langveis fra fjerne Kyst,
+<pb n="48" facs="051.jpg"/>,,Vi komme saa langveis fra fjerne Kyst,
 ,,Hvor Frelseren fødtes til Menneskets Trøst.
 
 ,,Vi komme til dem, Guds Søn har kjær,
@@ -951,7 +955,7 @@ Og saae sig overrasket om.
   <firstline>Jeg holder af mit Fædreland</firstline>
   <source pages="49-50"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -965,12 +969,12 @@ Saameget til dets Ære,
 Saameget, der kan glæde mig,
 Hvoraf jeg stolt kan være.
 
-Og saa - saa er, det føler jeg,
+Og saa — saa er, det føler jeg,
 Der Noget i det Hele,
 Der uvilkaarligt nærmer mig
 Hver enkelt af dets Dele.
 
-Og er endogsaa Alting smaat,
+<pb n="50" facs="053.jpg"/>Og er endogsaa Alting smaat,
 Hvad Kortet mig kan lære,
 Man rummes jo dog der saa godt
 Med alle sine Kjære.
@@ -987,8 +991,8 @@ Saa vil jeg kæmpe for det!
 <head>
   <title>Trolden</title>
   <firstline>Der var engang en hæslig Trold</firstline>
-  <source pages="51-52"/>
-  <quality>korrektur1,kilde,side</quality>
+  <source pages="51-53"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1005,9 +1009,9 @@ At bringe det Fortræd.
 Og det var Gammel, det var Ung,
 Enhver, som han fik fat,
 Den piinte han fra Morgenstund
-Ind til den mørke Nat
+Indtil den mørke Nat
 
-Saa kom han ogsaa seent engang,
+<pb n="52" facs="055.jpg"/>Saa kom han ogsaa seent engang,
 Som Solen just gik ned,
 Hen til et lille, landligt Huus
 Ved Søens stille Bred.
@@ -1025,10 +1029,10 @@ Ham kjærligt læste for.
 Og Trolden saae og hørte til,
 Og glemte reent sin Harm,
 Og følte der for første Gang
-Hvordan hans Kind blev varm
+Hvordan hans Kind blev varm.
 
-Og sank, han vidste knap det selv,
-Paa Knæ ved Hyttens Dør; -
+<pb n="53" facs="056.jpg"/>Og sank, han vidste knap det selv,
+Paa Knæ ved Hyttens Dør; —
 Fra den Tid af er han ei meer
 En Trold som han var før!
 </poetry>
@@ -1040,7 +1044,7 @@ En Trold som han var før!
   <title>De to Blade</title>
   <firstline>Forleden Morgen gik min Gang jeg i det Grønne</firstline>
   <source pages="54"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1056,7 +1060,7 @@ Indjog dem heftig Skræk og gjorde dem bedrøvet.
 Saa frygtede de for, at næste Vindpust vilde,
 Hvad nu forenet var, grumt fra hinanden skille.
 
-Det var et yndigt Lyn, jeg veed kun eet dets Mage:
+Det var et yndigt Syn, jeg veed kun eet dets Mage:
 Naar Sødskende staae Arm i Arm i Sorgens Dage.
 </poetry>
 </body>
@@ -1067,7 +1071,7 @@ Naar Sødskende staae Arm i Arm i Sorgens Dage.
   <title>Solformørkelsen</title>
   <firstline>Solen er formørket</firstline>
   <source pages="55"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1079,10 +1083,10 @@ Blomsten det er fat.
 Stakkels Blomst i Bedet,
 Hvor den savne maa
 Straalerne, der skinned
-Varmt paa Blad og Straa.
+Varmt paa Blad og Straa. —
 
 Moder er bedrøvet,
-Hun er vred paa mig; -
+Hun er vred paa mig; —
 Jeg gad vidst, om Blomsten
 Har det ei som jeg?
 </poetry>
@@ -1093,8 +1097,8 @@ Har det ei som jeg?
 <head>
   <title>Skytten og Ørnen</title>
   <firstline>Over Skovens visne Løv</firstline>
-  <source pages="56-57"/>
-  <quality>korrektur1,kilde,side</quality>
+  <source pages="56-58"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1110,7 +1114,7 @@ Ligger paa hans Vams og Hat.
 Over Skovens aabne Plet
 Flyver Ørnen stolt og let.
 
-Kredser derpaa sagte, stum
+<pb n="57" facs="060.jpg"/>Kredser derpaa sagte, stum
 Om det skovbekrandste Rum.
 
 Skytten smiler, i en Fart
@@ -1131,7 +1135,7 @@ Bøssen synker fra hans Kind.
 ,,Er det Dine, disse Børn,
 ,,Saa vær fri, Du raske Ørn.
 
-,,Skille Barn og Moder ad.
+<pb n="58" facs="061.jpg"/>,,Skille Barn og Moder ad.
 ,,Det kan aldrig gjøre glad.
 
 ,,Flyv til Reden kjækt og frit
@@ -1145,7 +1149,7 @@ Bøssen synker fra hans Kind.
   <title>Lygtemanden</title>
   <firstline>Søster, tag dig dog iagt</firstline>
   <source pages="59-60"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1164,8 +1168,8 @@ Bøssen synker fra hans Kind.
 ,,Thi jeg har den faste Tro,
 ,,At han ikke mig skal fange.
 
-,,Og desuden, Søster, kan
-,,Du vel Faders Ord erindre
+<pb n="60" facs="063.jpg"/>,,Og desuden, Søster, kan
+,,Du vel Faders Ord erindre:
 ,,Der er ingen Lygtemand
 ,,Uden i vort eget Indre.''
 </poetry>
@@ -1177,7 +1181,7 @@ Bøssen synker fra hans Kind.
   <title>Englen</title>
   <firstline>Man siger, at Englen vaager</firstline>
   <source pages="61-62"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1189,15 +1193,15 @@ Og dækker Blomster over.
 Forleden Morgen aabned
 Jeg endnu søvnig Øiet,
 Og løftede mit Hoved
-Lidt hen ad Siden bøiet.
+Lidt henad Siden bøiet.
 
 Da saae jeg foran Sengen,
 Med smukke, hvide Vinger
 En nydelig Guds Engel,
 Der kyssed paa sin Finger.
 
-Jeg kyssede til Gjengjeld -
-Da vakte mig min Moder,
+<pb n="62" facs="065.jpg"/>Jeg kyssede til Gjengjeld —
+Da vakte mig min Moder, —
 Og da, da saae jeg tydeligt
 Det var min egen Broder.
 
@@ -1215,7 +1219,7 @@ Og lagt paa Kirkegaar'en.
   <firstline>Dit Modersmaal, mit Barn, er smukt</firstline>
   <source pages="63-64"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1234,7 +1238,7 @@ Da Sprog han sammenligned;
 Og han har Ret, thi det er vist
 Det klinger saa velsignet.
 
-Thi vil jeg lægge Kræfter til,
+<pb n="64" facs="067.jpg"/>Thi vil jeg lægge Kræfter til,
 For rigtigt det at kjende;
 Og naar jeg bliver stor, saa vil
 Jeg kæmpe med dets Fjende.

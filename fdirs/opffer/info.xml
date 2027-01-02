@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="opffer" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Emil</firstname>
+    <lastname>Opffer</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1863-02-17</date>
+      <place>Køge</place>
+    </born>
+    <dead>
+      <date>1924-09-13</date>
+      <place>New York</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL beskriver redaktørens journalistiske virke uden en litterær periodisering."/>
+  <identifiers>
+    <wikidata>Q137477070</wikidata>
+    <gravsted-dk>emilopffer</gravsted-dk>
+    <viaf>6173665391907390100</viaf>
+    <biografisk-leksikon-lex-dk>Emil_Opffer_-_redaktør</biografisk-leksikon-lex-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Ingen artikel om Opffer i bind 12.</checked-source>
+    <checked-source id="dbl2">A. Kamps artikel i bind 17, s. 467–468, findes i Rosekamps OCR-gengivelse med læsefejl. Ingen fuldstændig facsimile fundet til kontrol.</checked-source>
+    <checked-source id="salmonsen2">Intet opslag under Opffer i bind 18.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag under Opffer i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Ingen artikel om Opffer i O-afsnittet.</checked-source>
+    <note>Ingen verificerbar gengivelse af artiklen fundet. Erslew og Ehrencron-Müller dækker ikke perioden.</note>
+  </biography-status>
+</person>

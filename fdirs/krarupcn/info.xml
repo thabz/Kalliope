@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="krarupcn" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Christian Nielsen</firstname>
+    <lastname>Krarup</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1768-01-05</date>
+      <place>Vinkel Præstegård</place>
+    </born>
+    <!-- DBL I, IX, s. 456 og H. F. Blichfeldts sørgetale https://slaegtsbibliotek.dk/925052.pdf#page=13 angiver 20. juni. Erslew II, s. 59 og Wiberg https://wiberg-net.dk/1352-Vivild.htm angiver 13. juni. -->
+    <dead>
+      <date>1833-06-20</date>
+      <place>Constantinsborg</place>
+    </dead>
+  </period>
+  <literary-periods>dk-oplysningstid,dk-guldalder-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q140194204</wikidata>
+    <wikipedia-da>Christian Nielsen Krarup</wikipedia-da>
+  </identifiers>
+</person>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="du" country="un" nationality="cn" lang="zh" type="poet">
+  <name>
+    <lastname>Du Fu</lastname>
+  </name>
+  <period>
+    <born>
+      <date>0712</date>
+    </born>
+    <dead>
+      <date>0770</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Kataloget dækker ikke Tang-dynastiets kinesiske digtning."/>
+  <identifiers>
+    <wikidata>Q33772</wikidata>
+    <wikipedia-da>Du Fu</wikipedia-da>
+    <wikipedia-en>Du Fu</wikipedia-en>
+    <wikipedia-fr>Du Fu</wikipedia-fr>
+    <viaf>108727755</viaf>
+    <gnd>118928619</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="salmonsen2">Ingen selvstændig artikel under Tu Fu, Tu-fu eller Tou-fou i bind XXIII.</checked-source>
+    <checked-source id="salmonsen-supplement">Ingen artikel om digteren i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">Intet personopslag fundet under Tu Fu eller Tu-fu i T-bindet.</checked-source>
+    <note>Kinesisk digter fra Tangdynastiet uden for de nordiske biografiske leksikas dækningsområde.</note>
+  </biography-status>
+</person>
