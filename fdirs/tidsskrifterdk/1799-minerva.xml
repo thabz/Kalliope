@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1799-minerva" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1785-1807-minerva">
+<kalliopework id="1799-minerva" author="tidsskrifterdk" status="complete" type="periodical" parent="1785-1807-minerva">
 <workhead>
   <title>Minerva</title>
   <year>1799</year>
-  <pagebreaks/>
+  <!-- Hærsangen på s. 104–108 i bind 55 er trykt på fransk og dansk på samme sider. -->
+  <pagebreaks order="text"/>
+  <errata in="bd55" status="reviewed" pages="[256]" facsimile-pages="264"/>
   <!-- Bind 57: intet rettelsesark. -->
   <errata in="bd58" status="reviewed" pages="169" facsimile-pages="185"/>
   <proofreadings>
+    <!-- Bind 55, januar–marts. -->
+    <proofreading model="GPT-6" datetime="2027-01-01T08:53:50Z"/>
+    <!-- Bind 56, maj. -->
+    <proofreading model="GPT-6" datetime="2027-01-01T09:03:10Z"/>
     <!-- Bind 56, juni. -->
     <proofreading model="gpt-6.2-sol" datetime="2026-11-28T07:50:29Z"/>
     <!-- Bind 57. -->
@@ -15,19 +21,19 @@
     <proofreading model="gpt-6.1-sol" datetime="2026-11-06T22:41:59Z"/>
   </proofreadings>
   <pictures>
+    <picture src="1799-minerva-55-p1.jpg" type="titlepage" primary="true">
+      <transcription>Minerva / et / Maanedsskrivt. // Januarii Februarii Martii. / 1799. // Kiøbenhavn, / Trykt hos Directeur Johan Frederik Schultz</transcription>
+    </picture>
     <picture src="1799-minerva-56-p1.jpg" type="titlepage">
       <transcription>Minerva / et / Maanedsskrivt. // April, Maj og Junii. / 1799. // Kiøbenhavn, / Trykt hos Directeur Johan Frederik Schultz</transcription>
     </picture>
-    <picture src="1799-minerva-57-p1.jpg" type="titlepage" primary="true">
+    <picture src="1799-minerva-57-p1.jpg" type="titlepage">
       <transcription>Maanedskriftet / Minerva. // Juli, August og September. / 1799. // Udgivet / de tvende første Hæfter / ved / P. Collet og K. L. Rahbek, / det sidste / ved / Knud Lyne Rahbek, / forhen Professor ved Kiøbenhavns Universitet. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz. / Kongelig og Universitets-Bogtrykker.</transcription>
     </picture>
     <picture src="1799-minerva-58-p1.jpg" type="titlepage">
       <transcription>Maanedskriftet / Minerva. // October, November og December. / 1799. // Udgivet / ved / Knud Lyne Rahbek, / forhen Professor ved Kiøbenhavns Universitet. // Kiøbenhavn, / Trykt og forlagt af Directeur Johan Frederik Schultz, / Kongelig og Universitets-Bogtrykker.</transcription>
     </picture>
   </pictures>
-  <notes>
-    <note editorial="true">Januar–marts og maj er udeladt. S. 200–201 mangler i skanningen af majhæftet <a href="https://books.google.dk/books?id=FVw3AAAAMAAJ&amp;pg=PA199">↬</a>.</note>
-  </notes>
   <!-- Bind 57: Facsimilet kombinerer sider fra samme tryk i University of Michigans eksemplar (Google Books) og Nasjonalbibliotekets farveskanninger: 1799-07 https://urn.nb.no/URN:NBN:no-nb_digitidsskrift_2022072880009_004, 1799-08 https://urn.nb.no/URN:NBN:no-nb_digitidsskrift_2022072880009_005, 1799-09 https://urn.nb.no/URN:NBN:no-nb_digitidsskrift_2022072880009_006. 343 sider er erstattet med individuelt verificerede farvesider; øvrige sider og den samlede siderækkefølge følger Michigan-eksemplaret. -->
   <source id="bd57" href="https://books.google.com/books?id=Zlw3AAAAMAAJ" facsimile="1799-minerva-57.pdf" facsimile-pages-num="392">
     <title>Maanedskriftet Minerva</title>
@@ -49,13 +55,18 @@
     <printer>Directeur Johan Frederik Schultz, Kongelig og Universitets-Bogtrykker</printer>
     <year>1799</year>
   </source>
-  <source id="bd55" href="https://uforbederlig.dk/tidsskrifter/Minerva-14aarg.htm">
-    <title>Minerva</title>
-    <volume>55</volume>
+  <!-- Michigan-eksemplaret. S. 53–62 følger efter 50, derefter følger atter 61–62. S. 297 er trykt som 267. -->
+  <source facsimile-by="Google" id="bd55" href="https://books.google.com/books?id=BVs3AAAAMAAJ" facsimile="1799-minerva-55.pdf" facsimile-pages-num="400">
+    <title>Minerva et Maanedsskrivt</title>
+    <editor id="collett" type="editor">Peter Collett</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>55 (14. årgangs 3. bind)</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Directeur Johan Frederik Schultz</printer>
     <year>1799</year>
   </source>
-  <!-- University of Michigan, mdp.39015065140892, farveskanning. Trykt s. 138 er aprils logiske s. 136. S. 200–201 i maj mangler i billedsekvensen. Bindets facsimilepositioner følger Google Books-indekset. -->
-  <source facsimile-by="Google" id="bd56" href="https://books.google.dk/books?id=FVw3AAAAMAAJ" facsimile="1799-minerva-56" facsimile-pages-num="412">
+  <!-- University of Michigan, mdp.39015065140892, farveskanning. Trykt s. 138 er aprils logiske s. 136. Trykt 199 og 202 er for- og bagside af syvende blad i ark N. Bindets facsimilepositioner følger Google Books-indekset. -->
+  <source facsimile-by="Google" id="bd56" href="https://books.google.dk/books?id=FVw3AAAAMAAJ" facsimile="1799-minerva-56.pdf" facsimile-pages-num="412">
     <title>Minerva et Maanedsskrivt</title>
     <editor id="collett" type="editor">Peter Collett</editor>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
@@ -67,6 +78,965 @@
   <errata in="bd56" status="reviewed" pages="[upagineret]" facsimile-pages="7"/>
 </workhead>
 <workbody>
+
+<section level="1">
+<head>
+  <title>Januar 1799</title>
+</head>
+<content>
+<text id="rahbek2027010101" author="rahbek">
+<head>
+  <title>Drengene og Frøerne</title>
+  <subtitle><w>(Efter Nivernois 3 Bogs 17 Fabel.)</w></subtitle>
+  <subtitle>Nytaarsgave til visse Regenter 1799.</subtitle>
+  <firstline>Der leeged en Flok Drenge ved et Kiær</firstline>
+  <notes>
+    <note editorial="true">Efter Louis-Jules Mancini-Mazarini, duc de Nivernais, <xref type="translation" poem="nivernais2027010101"/>.</note>
+  </notes>
+  <source in="bd55" pages="83-84" facsimile-pages="91-92" facsimile-sequence="91 92"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der leeged en Flok Drenge ved et Kiær,
+Og under Leegen kom i Trætte;
+Det langtfra ingen Nyhed er,
+Thi alt for ofte hænder dette,
+Og ikke altid er’ det Bagattel.
+Men til de Smaaspringfirers Held
+De havde hverken Pidske eller Kiæppe,
+Og følgelig leed Mangel paa Gevær,
+Thi selv en ærlig Steen man havde neppe
+Opdaget deres Valplads nær.
+Den hele Bund en mosklædt Jordbund var,
+Hvor Siv og Røer i Mængde voxe;
+En skyldfrie Frøeslægt der sin Boelig har,
+Hidbragt af høivelbaarne Peder Oxe,
+<pb n="84" facs="091.jpg"/>Og uden Frygt, som uden Kiv
+Henleved’ det fredeligste Liv.
+Men dem blev denne Strid til megen Meen;
+En Dreng faldt paa at tage een,
+Og som en Bold at sende den med Fart
+I Fiæset paa sin Contrapart.
+Snart giorde alle ligesaa
+Nu gaaer det Slag i Slag, den halve Vandslægt maae
+I den retfærdige fornødne Krig forgaae.
+En Frøe ærværdig ved dens Viisdom og dens Dage
+Til Kiæmperne nu hørtes Ordet tage:
+O mine Herrer! bad hun, naar vil I
+Dog ende et unyttigt Slagterie?
+En Strid, som koster kun os Stakler dyre!
+Thi skiøndt I slaaes for Eders Harm at styre,
+I ei hinanden giør Fortræd,
+Vi miste kun vort Liv derved.
+Saa talte dette Kiærs Sandsigerinde
+Jeg veed just ikke, hvad Gehør
+Hos de krigførende den Tale kunde finde;
+Men vel jeg veed, at saa man kan, og bør,
+Tiltale somme Stormænd dennesinde.
+
+      <nonum>K. R.</nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700fr2026123051" author="anonym1700fr" lang="fr">
+<head>
+  <title><num>d)</num>Chant de l’Armée de Rome</title>
+  <subtitle><i>Sur l’air: La victoire en chantant.</i></subtitle>
+  <firstline>Des rochérs de Terni le fier oiseau du Tibre</firstline>
+  <source in="bd55" pages="104-108" facsimile-pages="112-116" facsimile-sequence="112 113 114 115 116"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Des rochérs de Terni le fier oiseau du Tibre
+       réprend son vol audacieux.
+Naples tombe et fremit; son roi fuit; Rome est libre,
+       vils esclaves! baissés les yeux:
+<pb n="105" facs="112.jpg"/>       en six jours, six fois la victoire
+       a ceint le front de nos guerriérs;
+       ils marchent encore, et leur gloire
+       va chercher plus loin ses lauriers.
+
+  <w>Chor.</w> Ouvre ta porte triomphale;
+          Rome! accours, vole à tes amis,
+          qu’aujourd’hui ton orgueil egale
+          la honte de nos ennemis.
+
+Sortez de vos tombeaux, soutiens de Rome antique,
+       rélevez vos fronts triomphans,
+de l’amour des vertus et de la République
+       venez enivrer vos Enfans.
+<pb n="106" facs="113.jpg"/>       Romains! fondéz au Capitole
+       le temple de la liberté,
+       et qu’un instant venge et consolle
+       vingt siecles de captivité.
+
+  <w>Chor.</w> Ouvre ta porte triomphale;
+          Rome! &amp;c.
+
+Justice des Français! o, justice celeste!
+       saisis ton glaive étincellant!
+perissent ceux, qui font dans leur rage funeste
+       du Dieu de paix, un Dieu de sang.
+<pb n="107" facs="114.jpg"/>       race de Haine et d’imposture,
+       pretres! sur vous seront vengés
+       et l’evangile, et la nature,
+       par vous si longtems outragés.
+
+  <w>Chor.</w> Ouvre ta porte triomphale;
+          Rome! &amp;c.
+
+Mais quels nouveaux transports! voyes dans la poussiére,
+       ces derniers thrones renversés;
+ces esclaves tremblans, et l’Italie entière
+       punir ses tirans disperses
+<pb n="108" facs="115.jpg"/>       leur troupe impure se dissipe
+       devant le peuple souverain,
+       et des Alpes au Pausilippe
+       tout est libre, et Républicain.
+
+  <w>Chor.</w> Ouvre ta porte triomphale;
+          Rome! accours, vole à tes amis,
+          qu’aujourd’hui ton orgueil égale
+          la honte de nos ennemis.
+</poetry>
+</body>
+</text>
+
+<text id="rahbek2027010102" author="rahbek">
+<head>
+  <title><num>d)</num>Den italienske Armees Seierssang</title>
+  <subtitle>til Melodien af Krigernes Afskeed.</subtitle>
+  <firstline>See fra terniske Field stolt Tibrens Ørn at tage</firstline>
+  <notes>
+    <note editorial="true">Oversættelse af <xref type="translation" poem="anonym1700fr2026123051"/>.</note>
+  </notes>
+  <source in="bd55" pages="104-108" facsimile-pages="112-116" facsimile-sequence="112 113 114 115 116"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+See fra terniske Field stolt Tibrens Ørn at tage
+       Sin forvovne Flugt nu paa ny,
+Fienden zittred’ og faldt! hver nedrig Træl forsage!
+       Rom er frit! den Konge maae flye.
+<pb n="105" facs="112.jpg"/>       Sex Gange Seierens Gudinde’
+       I sex Døgn har bekrandset vor Hær!
+       End gaaer den frem, ny Krandse at vinde,
+       Os ei Laurbær nu groe saa nær!
+
+  <w>Chor.</w> Rom, din Triumphport paa ny sig oplade!
+          Iil dine Venner med Jubel imod!
+          Deres Skiændsel, som dig og os hade
+          Nu ligne din Stolthed, dit Mod!
+
+Til fornyet Triumph det gamle Romas Helte
+       Iiler glade af Gravenes Giem!
+Ild for Kiækhed og Dyd, som Eders Bryst besiælte
+       Kalder hos eders Børnebørn frem!
+<pb n="106" facs="113.jpg"/>       Paa Capitol et Tempel kneise,
+       Det o Roma til Frihed indvie!
+       Den Dag dig hævne og opreise
+       To Aartusinde af Slaverie.
+
+  <w>Chor.</w> Rom, din Triumphport paa nye sig oplade!
+          Iil dine Venner o. s. v.
+
+Frankrigs Retfærd! og du! du Himlens Hævnerinde!
+       grib, o grib dit flammende Sværd!
+De forgaae! de, der har af Vredens Afsind blinde,
+       Giort til Blodgud, hvo Fredens Gud er!
+<pb n="107" facs="114.jpg"/>       Bedrags og Haddets Børn I ere!
+       Klærker! Hævn nu paa Eder skal faae
+       Natur og Evangeliets Lære,
+       Dem I begge krænkede saa.
+
+  <w>Chor.</w> Rom, din Triumphport paa ny du oplade!
+          Iil dine Venner o. s. v.
+
+Men hvad ny Jubellyd! den sidste Throne raver!
+       Snart i Velskland ingen er meer!
+Snart sig hævnet paa dem og deres feige Slaver
+       Det ældgamle Frihedsland seer.
+<pb n="108" facs="115.jpg"/>       Bort de ureene Horder svinde
+       for et Folk enevældigt og franskt.
+       Og fra Alpers til Pausilips Tinde
+       Alt er frit, alt republikansk.
+
+  <w>Chor.</w> Rom, din Triumphport paa ny du oplade!
+          Iil dine Venner med Jubel imod,
+          Deres Skiændsel, som dig og os hade
+          Nu ligne din Stolthed, dit Mod.
+
+          <nonum>K. R.</nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Februar 1799</title>
+</head>
+<content>
+<!-- Debut: https://forfatterweb.dk/oversigt/zoehlenschlaeger00 -->
+<text id="oehlenschlaeger2026123051" author="oehlenschlaeger" debut="true">
+<head>
+  <title>Fanden tog ham</title>
+  <subtitle><w>En Fortælling.</w></subtitle>
+  <firstline>I fordums Tid, da Satans Magt var stor</firstline>
+  <source in="bd55" pages="215-223" facsimile-pages="223-231" facsimile-sequence="223 224 225 226 227 228 229 230 231"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I fordums Tid, da Satans Magt var stor,
+og han husered’ hæsligt paa vor Jord,
+(jeg haaber dog min Læser veed
+om denne Sag fuldkommen god Beskeed;
+thi vore Ammer, Gud dem lønne
+fortælle sligt, saasnart vi kunne skiønne —
+<pb n="216" facs="223.jpg"/>i fordums Tid der levede en Mand.
+Hvad Aarstal han er fød,
+og hvilket han er død,
+jeg ei erindre kan;
+det giør ei heller stort til Sagen
+om jeg just ei kan bringe frem for Dagen
+saa overmaade nøie Tiden,
+nok — det er grumme længe siden.
+Den gode Herre leved flot.
+Traktere giorde han, og høit han spilled’
+og Folk af Profession ham saadan pilled’
+at sidste Spil blev — Bankerot!
+(Heraf man seer, at denne Mode
+er meget gammel paa vor Klode,
+og det kan tydeligt giendrive
+den Mening, som jeg hørte tit:
+at Moderne kan ikke gamle blive.
+Her er det jo beviist med sort paa hvidt).
+Da Manden nu var lends for Penge,
+og skiøtted’ ikke om at hænge,
+saa reiste han; og hvor han reiste hen,
+det skal du strax at høre faae min Ven.
+    Der i Germanien saa vide
+et Bierg skal staae, hvortil de onde Aander ride
+paa Kosteskaft. De der Forsamling have,
+og Fanden selv med Borgermestermave,
+er Præsident.
+<pb n="217" facs="224.jpg"/>Det kaldes Bloksbierg, og er vel bekiendt.
+Nu var det just til Bloksbierg Manden
+i Hast fik sat sin Kaas; og see, han kom
+i Biergets Hule ind, da selve Fanden
+just sad, og fældte Dom.
+Med bange Skridt han ind i Salen traadde,
+til Satans Lænestoel dog endelig han vandt.
+”O — raabte han — o Eders Naade!
+forskyd dog ei en stakkels Supplikant!„
+Her reiste Satan sig. ”Bliv ikke bange,
+min kiere Ven — saa taled’ han —
+dersom jeg kan,
+saa skal du vist erlange,
+hvad du begierer, siig kun frem!„
+”Jeg maa da ydmygst sige Dem,
+— var Fyrens Svar —
+at Lykken dievleblændt
+sin Kaabe fra mig vendt
+har;
+og da jeg intet andet Middel veed,
+saa er jeg strax bereed
+en Pagt med dem, Herr Satan! at oprette,
+ifald saa er, De mine Kaar kan lette.
+I Skiegget Satan loe ved disse Ord;
+thi det var paa hans Mølle Vand.
+”O! — raabte han —
+min hierte Broer!
+<pb n="218" facs="225.jpg"/>er det ei andet,
+det maatte være reent forbandet,
+om derimod et Raad man ikke skulde vide,
+men ellers maa jeg gierne lide,
+at du om Hielp hos mig holdt an;
+jeg skal Dig hielpe som en ærlig Mand.
+Om Fanden nu er ærlig,
+den Troe vist falder mange lidt besværlig;
+nu, da man ei engang vil troe,
+at Knegten har en Hesteskoe.
+Dog ligemeget med de mindre Dele,
+naar ei i Fare stod det Hele.
+Vor Mand ham troede paa sit Ord;
+da Fanden kaldte ham sin Bro’er,
+saa blev han ganske stolt. Det er ei liden Ære,
+med Fanden Kammerat at være —
+og eftersom jo alle veed,
+at Satan er Professor i Veltalenhed,
+saa er det ikke underligt, at Manden
+i samme Øieblik
+en Pagt indgik
+med Fanden.
+Men noget maa jeg ikke glemme.
+Man veed, at Fanden er ei mere hjemme,
+end naar han giøre kan Fortræd,
+saa gik det her paa dette Sted.
+Han havde nemlig en Methode
+<pb n="219" facs="226.jpg"/>som ikke just var af de gode
+(For godt var Satan aldrig Tolk)
+de maatte nemlig underskrive,
+at de et Haandværk vilde drive,
+hvorved de kunde plage Folk.
+Det maatte vores Mand nu ogsaa giøre,
+og — sagde Satan — det kan dig
+stort Gavn paaføre,
+ifald du piner mesterlig!
+thi viid: jo meer du andre pine kan,
+jo mindre selv du pines, kiere Mand.
+Deroppe eier jeg en Ven,
+ja han forstaaer at pine med sin Pen,
+han lovede at skrive Ugeblade,
+det har han holdt tilgavns. O det er Skade,
+om han ei skulde blive længe ved,
+thi han veed paa min Siel beskeed.
+Med Vaas og med Dumdristighed
+at ærgre Folk til døde.
+Mit Hierte derfor tit maa bløde,
+naar helst jeg seer at Gadens Steen,
+hans Støvler slider, matter ud hans Been.
+Som sagt han er min største Trøst.
+I Nord og Syd og Vest, ja selv i Øst
+jeg finder ei en Dosmer, som giør mere.
+Nei han er bedst blandt dem, som kan krepere.
+Men Episoden er for lang,
+<pb n="220" facs="227.jpg"/>og hører ikke til min Sang,
+thi vil jeg ende,
+og i en Hast tilbagevende
+til Helten i Historien.
+Han valgte sig: Dagdriveren!
+Jeg, sagde han, vil være dum og doven,
+men strunk, hovmodig og forvoven.
+Jeg vil ei giøre Gavn for mindste Hvid;
+men dog fortære mange tusind Daler,
+og giøre Nar af den, som ved en sparsom Vid
+er tusend Gange mere stor,
+end jeg elendige og usle Praler,
+som duer plat til ingen Ting paa Jord.
+O pas kun paa! Ved Guldet og min Stand
+skal jeg nedtrykke mangen ædel Mand.
+En fattig Digter, som giør Landet Ære,
+hvis Navn udødeligt om tusend Aar vil være,
+naar mit er glemt i mindre end en Stund,
+ham vil jeg lade sulte, som en Hund
+O de skal ei fortryde Deres Penge
+og Titelen, jeg faaer. Farvel saa længe.
+    Nu kommer Manden hiem, og strax han seer
+en gandske uskateerlig Skat.
+Med et Patent, hvad kan man ønske meer
+end Fortunatus Pung og Ønskehat?
+O raabte han i fuld Henrykkelse
+nu seer jeg, Dievlene
+<pb n="221" facs="228.jpg"/>ei Mennesker, som mange sige,
+svige.
+Herr Far (saa hedde netop Helten, som
+er Aarsag til Historien fortælles,
+og tosset nok, nu Navnet først tales om,
+da i Begyndelsen det burde mældes).
+Han leved nu i Herlighed og Flor.
+Alt faaer han ved den sieldne Gave:
+et nydeligt Palais, et yndigt Noer,
+et Landgods, Eqvipage, prægtig Have.
+Med hvert et Anker Viin han kiøbte sig en Ven.
+(Det værste er: de dunste bort med den)
+Han levede i Herlighed og Glæde.
+Han kunde elske, drikke, æde,
+fra Dag til Nat og Nat til Dag
+alt efter ønskeligt Behag.
+Men det han loved Satanas at giøre,
+det glemte han.
+Han søgte ingen at besøre
+af ringe Stand.
+Hvorfor? Han lod det ei af Pligt,
+men Manden var en fornem Dogenicht.
+Han giorde aldrig godt, ei ondt, engang han gad;
+han tænkte kun paa Piger, Viin, og Mad
+men allermindst paa Tiden, som behænde
+svandt Dag fra Dag, og giorde snart en Ende
+<pb n="222" facs="229.jpg"/>paa al den Glæde, Herren nød
+i Lykkens Skiød.
+    Een Dag, han sad ved Bordet roelig,
+da Tieneren fortalte ham i Hast:
+en gammel Mand stod uden for hans Bolig.
+”Og — sagde Tieneren — han paastaaer fuldt og fast,
+at han vil selv med Deres Naade tale,
+og De behøver mig kun at befale
+saa skal jeg strax ham føre frem.„
+”Jeg troer min Siel du er fra dine fem —
+udbrød Herr Far med dæmpet Stemme —
+o, veed du ei et Sted, jeg mig kan giemme!„
+Men neppe disse Ord udtalte var’
+før Satan ind ad Døren traadde.
+”Hvad — raabte han — du holde mig for Nar?„
+”O — skreg Herr Fir, o Naade, Naade!„
+”Nei, tugte vil jeg dig! — saa Fanden svoer —
+Hvordan, Halunk! er det at holde Ord?
+Du loved ondt og slet at handle
+Troe ei, at det var nok, du giorde intet godt!
+for at udøve Ondt jeg skienked dig et Slot
+og derfor monne jeg din Lykke saa forvandle.
+Men bie! Nu skal jeg dig belønne,
+fordi du vidste saa min Godhed at paaskiønne.„
+Derpaa han tog Seur Far i Nakken
+og bragte ham til Bloksbergs Bakken.
+<pb n="223" facs="230.jpg"/>Hvad Staklens Skiebne siden blev,
+kan jeg just ei med Vished sige,
+dog troer jeg vist, at Satan drev
+ham til sit eget mørke Rige.
+
+Nu Læser! dersom Fanden fandt for godt
+at skienke dig et Slot
+træd paa de Smaae, saa meget du kan træde;
+ifald du hisset ei vil græde.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Marts 1799</title>
+</head>
+<content>
+<text id="oehlenschlaeger2026123052" author="oehlenschlaeger">
+<head>
+  <title>Sverting</title>
+  <subtitle><w>(En Ballade.)</w></subtitle>
+  <firstline>Paa Norriges Klippe staaer Asathor</firstline>
+  <notes>
+    <note editorial="true">Balladen er trykt anonymt. F. L. Liebenberg sammenholdt manuskriptet hos Oehlenschlägers efterladte med trykket, jf. <i>Nogle Optegnelser om mit Levned</i> (1894), s. 116 <a href="https://www.kb.dk/e-mat/dod/130020700514.pdf#page=133">↬</a>.</note>
+  </notes>
+  <source in="bd55" pages="295-303" facsimile-pages="303-311" facsimile-sequence="303 304 305 306 307 308 309 310 311"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa Norriges Klippe staaer Asathor
+med lynsvangre Miølner i Haand.
+Han Meigingarder om Lænderne snoer
+med stærke og smidige Baand.
+De stride i Dalen med frygteligt Skrig,
+Men glad han beskuer de blødende Liig.
+”Frem!„ tordner den stridbare Gud
+og Kiemperne lyde hans Bud.
+
+Ung Sverting han strider saa gram og kiek,
+til Odin han sender de Mænd.
+Hans Løsting den hviner, og dødelig Skræk
+indjages de Helte for den.
+Han svinger sit Glavind mod sortnende Skye,
+men feige de Fiender til Biergene flye.
+Nu nedsmiler Solen saa skiøn,
+og Sverting er Seierens Søn.
+
+<pb n="296" facs="303.jpg"/>Ung Sverting af Vintre kun nitten saae,
+men syv Gange Fienden han jog
+Kong Hagbarth hans Fader var gammel og graae,
+men Sønnen for Faderen slog.
+Den Gamle nu vaklede Sverting imod,
+de zittrende Taarer i Øinene stod,
+Han trykte sin Søn til sit Bryst,
+og døde i Asernes Lyst.
+
+See Solen neddaler ved Granernes Rod
+og farver den kneisende Tint,
+See sørgende Maane saa rød, som et Blod,
+den stiger bag ragende Klint,
+den smiler saa mildt giennem løvfulde Green
+til Høien, som indhyller Konningens Been,
+hvor Sverting har kastet sig hen,
+og kalder sin Fader igien.
+
+Nu storme de Vinde om kneisende Tint,
+nu sortner den Maane saa rød.
+Nu revner den nøgne udhængende Klint,
+og styrter i Vandenes Skiød.
+Nu tuder den Ugle i gyngende Top;
+og Aanden den stiger af Gravhøien op,
+omstraalet af dødblege Skimt
+og Stiernernes zittrende Glimt.
+
+<pb n="297" facs="304.jpg"/>O Sverting! min Ære, o Sverting! min Lyst
+for Dig Jeg Valhalla forlod.
+Og ved det saa varme og troefaste Bryst
+saa hærdet af Styrke og Mod
+Du gav mig den bedste den herligste Død,
+jeg blegned i Sønnens i Seirerens Skiød.
+O! Sverting for dig er jeg her.
+Du var mig saa inderlig kier.
+
+Ei passer det lidet indskrænkede Land
+til din saa betvingende Arm.
+O Sverting! du ruste dig straxen paa Stand,
+Du kiøle min billige Harm!
+Den stolte Kong Halfdan han føle dit Sværd
+da er du Valhallas Lyksalighed værd!
+da nyder du Heltenes Løn,
+udødelig vorder min Søn.
+
+Ung Sverting han river med drabelig Haand
+sin Glavind fra Siden, og svær.
+Saa vist som jeg elsker dig mægtige Aand,
+saa vist jeg Valhalla har kier,
+saa sikkert skal Halfdan erkiende mit Mod
+din Hævn skal jeg kiøle i Voldsmandens Blod,
+Jo! Fader! ved dette mit Sværd,
+jeg lover at vorde dig værd.
+
+<pb n="298" facs="305.jpg"/>De tapperste Helte sig ruste til Strid,
+de hidse til Seil udi Raae;
+saa lade de tause ved Midnattens Tid
+de Snekker fra Strandene staae,
+Før Solen den skimter paa kneisende Flag
+er Helten paa Landet og færdig til Slag.
+”Jo Fader! ved dette mit Sværd,
+jeg lover at vorde dig værd.„
+
+Saa lyder hans kiekke og mandige Ord;
+de indgive Heltene Mod.
+De sværge at gieste Kong Halfdan saa stor,
+at udøse Røverens Blod.
+Saa ile de alle med Gram udi Hu:
+”Kom, modige Halfdan! nu gielder det, nu.
+See Hagbarths den modige Søn
+Han bringer dig frække din Løn.„
+
+Forbausede vaagne de Kiemper, og see
+en Fiende i Seirernes Land.
+”Op Brødre! vi ville os drabelig tee —
+saa raaber Kong Halfdan paa Stand. —
+Den dunede Yngling er Asernes Giest.
+Op Kiemper! det er en Einheriars Fest.
+Bekrandste med Egenes Løv
+vi knuse de Svage i Støv.„
+
+<pb n="299" facs="306.jpg"/>Paa Norriges Klippe staaer Asathor
+med lynsvangre Miølner i Haand.
+Han Meigingarder om Lænderne snoer
+med stærke og smidige Baand.
+Kong Sverting fremfarer med frygteligt Skrig,
+ved fremmede Arne han træder paa Liig.
+”Frem!„ tordner den stridbare Gud,
+og Kiemperne lyder hans Bud.
+
+Som zittrende Smaafisk for slugende Hval
+saa flygtede Konningen her.
+Men Sverting ham følger til Høielofts Sael,
+og hæver sit blodige Sværd.
+Da styrted den yndige Ingerlid ind
+med dødelig Bleghed, med Taare paa Kind.
+”O spar ham, see her! har du Blod.
+Saa skreeg hun, og sank for hans Fod.
+
+Han saae hende ikke, men — stødte sit Sværd
+i Oldingens hærdede Bryst!
+”Jeg lovede, Fader! at vorde dig værd!
+nu nyder du Asernes Lyst.
+Saa skreeg han, og foer fra det blodige Liig,
+og Heltene jubled: ”Den første i Krig
+er Hagbarths den modige Søn.
+Nu nyder han Kiempernes Løn!„
+
+<pb n="300" facs="307.jpg"/>Den blegnende Ingerlid bæres nu hen
+af Tærner til eensomme Buur,
+mens Sverting og alle hans krigerske Mænd
+sig fryde ved Piber og Luur.
+Det Miødbægger vandrer ad Bænken saa lang,
+og Skialdene siunge ved Harpernes Klang
+Kong Sverting den Tapperstes Priis
+paa gammel høitidelig Viis.
+
+See! Solen forgylder den rolige Strand,
+som kruses af duftende Vand.
+Hør Løvene vifte og rislende Vind,
+der sider i Engene ind.
+Paa moosgroete Stene sig Sverting har sat,
+at tage sig Hvile i kiølige Nat;
+da lyder en klagende Røst
+som smelter hans hærdede Bryst.
+
+Han fulgte den Stemme ad speilklare Aae
+beskygget af Buskenes Grønt.
+Blandt Graner saa høie og ranke han saae
+et Syn baade rædsomt og skiønt.
+En Skioldmøe sad eene paa nyekastet Høi,
+de guldgule Lokker om Skuldrene fløi;
+de Hænder saa hvide og smaae
+hun strakte mod Himmelens Blaae.
+
+<pb n="301" facs="308.jpg"/>”Hil være dig, Jomfrue! hvi sørger du her
+i denne saa eensomme Lund?
+Maaskee du begræder din Beiler saa kier,
+som faldt udi Kampenes Stund;
+men trøst dig, han døde den herligste Død
+hans troefaste Blod for hans Fædreneland flød.
+Søssvorne<footnote>Frejas Sal.</footnote> vist bliver hans Løn.
+Der finder du Heltenes Søn.„
+
+Ei græder jeg — svared den yndige Møe
+for Elsker, der segned’ i Krig
+da skulde det været en Vellyst at døe
+paa Elskerens blødende Liig.
+Her giemmes min Fader, og raaber om Blod,
+Han segnede ned for den Grummestes Fod
+Men Hævn jeg min Fader tilsvor
+ved Freia! jeg holder mit Ord.
+
+Som Freia du Hulde er deilig og hold
+udsukkede Sverting saa varm —
+Ei passer til vægtige Glavind og Skiold
+din spæde og uvante Arm;
+men giv mig dit Hierte, blaaeøiede Møe!
+den Jordedes Bane skal græsseligt døe.
+Han brænde paa høieste Bavn,
+thi Sverting, o Møe! er mit Navn.
+
+<pb n="302" facs="309.jpg"/>”Og Ingerlid mit! — var den Rasendes Ord.
+Hun uddrog hans hvæssede Sværd.
+See her hviler Halfdan en Konge i Nord
+og Grumme, hans Datter er her.
+Dit Sværd det er farvet med Faderens Blod,
+men zittrende Nidding, hans Datter har Mod!
+saa skreeg hun med rasende Lyst,
+og jog det i Elskerens Bryst!
+
+Det funklende Øie formørkes nu brat.
+Han synker til Ingerlids Fod.
+Nu haaber jeg, Hulde! du har mig forladt
+du slukte din Hævn i mit Blod.
+Jeg hævned min Fader! Du vilde min Død,
+velan, o ved dig er den bleven mig sød.
+O Elskte! — — Jeg mægter ei meer!
+Hos Freia igien jeg dig seer!
+
+Skiøn Ingerlid stirrer paa Elskerens Liig,
+de Taarer i Øinene staae
+O — hulked hun — ja, vist tilgiver jeg dig
+hun segnede ned, hvor han laae.
+O Sverting! din Død den var ædel og skiøn
+At see mig hos Freia det var jo din Bøn.
+Ja! snart skal du skue mig der,
+saa skreeg hun, og sank i hans Sværd.
+
+<pb n="303" facs="310.jpg"/>Brat Solen neddaler, og Fuglene flye
+fra mørke og eensomme Lund.
+Huult Tordenen rulled paa fiernede Skye
+og Lynene oplyste kun.
+Men Skyerne snarligen skilde sig ad,
+og Maanen igiennem det skielvende Blad
+begræd de saa elskede Liig,
+som blødte ved skummende Viig.
+</poetry>
+</body>
+</text>
+
+<text id="falsen2026123051" author="falsen">
+<head>
+  <title>Til Hr. General Krigs-Commissair Peder Anker fra E. Falsen, ved dennes Nærværelse paa Bærums Værk d. 3 Martii 1799</title>
+  <subtitle>Melodie: Ung Adelsteen paa Tinget stod, &amp;c.</subtitle>
+  <firstline>Dig Anker, Dig min Muse vil</firstline>
+  <dates><event>1799-03-03</event></dates>
+  <source in="bd55" pages="347-349" facsimile-pages="355-357" facsimile-sequence="355 356 357"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Dig Anker, Dig min Muse vil
+En Vennesang til Afskeed qvæde,
+Og, om Du gunstig hører til,
+Dit Biefald vorder Skialdens Glæde.
+Stem Muse da, saa godt du kan
+En Sang om Norges Hædersmand.
+
+<pb n="348" facs="355.jpg"/>Til Venskab fød, Dit ædle Bryst
+Slog høit ved Syn af Brødres Smerte,
+Dit Smiil var tit min Ungdoms Lyst,
+Dit Haandslag fryder Mandens Hierte;
+Rundt om din Boelig Glæden groer,
+Din Haand har Hielp, Trøst er dit Ord.
+
+Ei hilder Daarens Fryd din Siel,
+Kun rene Glæder den behager,
+At plante Skov paa nøgne Fiæld,
+Ved Flid at svangre golde Ager;
+At lette stræbsom Bondes Kaar,
+Var Mandens Iid, saa randt hans Aar.
+
+Nu virkes Last for Saugens Tand
+Til Pryd for Brittens stolte Borge,
+Nu smelter driftig Marsovns Brand
+Den Rigdom, Stenen yder Norge,
+Og Bærums Malme, Bogstads Plov,
+Forkynde virksom Brugers Lov.
+
+Med Normands Mod for Fædreland,
+Du trossed’ vrede Jetters Vælde,
+Du bød, og der fra Holmestrand
+Blev Vey paa Skrent af bratte Fiælde;
+Dybt under møisom Angersklev
+En appisk Vei opmuret blev.
+
+<pb n="349" facs="356.jpg"/>Hist, hvor ved Dølens Rifleknald
+Herr Sinclars Skotter maatte gyse,
+Hvor Uglas Foss i stride Fald
+Om konstigt Broekar høres fnyse,
+I Valders, over Gallerne,
+Din Konst os Veien banede.
+
+Hvor lette Geed knap fæsted’ Fod,
+Jeg brede Vey saae Karme bære,
+Men ingensteds et Minde stod,
+Af Brødre reist til Mesters Ære!
+Udarter Norge? fattes Raad
+At hædre Landsmands Rommerdaad?
+
+Dog, Ankers Virken intet Prent
+Hans Dyd ei Mindesteen begierte,
+Den har et varigt Monument,
+I hver en ædel Borgers Hierte,
+Og gavnfuld Daad i Manddoms Aar
+Bandt Hæderskrands om sølvgraa Haar.
+
+I Vennekreds, hos blide Viv,
+Jeg seer da ædle Olding smile
+Og, glad ved idrætfulde Liv,
+Paa velfortiente Palmer hvile.
+Men ved hans Grav, naar Timen slaaer,
+Hver Norges Ven i Taarer staaer.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Maj 1799</title>
+</head>
+<content>
+<text id="rahbek2027010103" author="rahbek">
+<head>
+  <title>Den uheldige og dog heldige Cathekisation</title>
+  <subtitle>(En lavcomisk Fortælling).</subtitle>
+  <firstline>Der var en Velærværdighed</firstline>
+  <notes>
+    <note editorial="true">Rasmus Nyerup anfører fortællingen under Knud Lyne Rahbek og nævner <a poet="limkilde">Christian Gorm Limkildes</a> medvirken i <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 141 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=156">↬</a> og 203 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=218">↬</a>.</note>
+  </notes>
+  <source in="bd56" pages="232-239" facsimile-pages="236-243" facsimile-sequence="236 237 238 239 240 241 242 243"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Der var en Velærværdighed
+Af de godt Folk der gives mange —
+Der for sit dyre Liv var bange,
+Og da han havde læst et Sted:
+See Døden lurer ved din Dør.
+Saa tænkte han: jeg klogest giør,
+Ifald jeg smukt mig holder inde.
+Den slemme Giest mig i min Krog
+Blandt Lænestolens Puder dog
+Vel ei saa lettelig skal finde.
+Men for i Gierning at beviise
+At han paa Hierte havde lagt,
+Hvad salig Moder havde sagt:
+Man døer ei, medens man kan spise,
+Han tærede i Roe og Mag
+Sin drøie Landsbyekost hver Dag,
+Og blev — som een dem kaldte nys —
+Af Kirkens drøie Tællelys.
+    Nu kom den Dag, som han saa gierne
+Udslettede af Almanak!
+Det Søndag var; thi — Alvor Snak!
+<pb n="233" facs="236.jpg"/>Skiøndt han just ikke brød sin Hierne
+For Kost til Kirkens Faareflok,
+Saa var det dog besværligt nok,
+At kiolet og parykket blive,
+Og tolv Skridt bort sig at begive —
+Thi saa langt borte Kirken laae —
+Og der to stive Timer staae.
+Jeg siger, staae: thi under Solen
+Dog ingen er, som nægter det,
+At Præstens Plage, Prækestolen
+Til Navn af Stoel har ingen Ret;
+Og høit er kun, som Hogarth veed,
+Til Hvile for en Menighed.
+    Den Søndag just det frøs, og blæste;
+Præstinden sagde: lille Mand!
+O bliv dog hiemme: Nei min bedste!
+Var Præstens Svar: det ei gaaer an.
+Vel elsker jeg min varme Stue,
+Men Herrens Viingaard rygtes maae;
+Og Degnen nys har mældt, han laae
+Til Sengs af Snive, eller Snue,
+Jeg fik ei Tid det ret at læse —
+Nok han mig mældte, at hans Næse
+Tillod ham ei engang at læse
+I Korets Dør, som han var vant,
+End sige, synge sin Discant,
+Thi bring du mig kun mine Klæder.
+<pb n="234" facs="237.jpg"/>Flux Konen alting sammenleder,
+Og klæder sukkende sin Skat
+I velærværdige Ornat.
+    Da tager han af støvet Krog
+En gammel muldnet Alterbog
+For Dagens Text at giennemlæse,
+Og gaaer med Gravitetisk Fied
+Tre Gange Gulvet op og ned
+Med Pegefinger paa sin Næse.
+Nu har han fundet Textens Sands,
+Thi tager han en Concordants
+Fra eensomme og øde Hylde;
+Og vel befaren i sin Bog,
+Udpiller der de Bibelsprog,
+Han i sin Menighed vil tylde.
+    Hermed og med sin Dram beredt
+Han vralter, skiøndt ei glad, afsted;
+Og neppe han paa Gaarden er,
+Før Klokkens hule Klang begynder,
+Og Hiordens Faar og Lam forkynder,
+At Præst og Præken nu var nær.
+    De Bymænd alt forsamled’ vare
+Og Qvinderne i talrig Skare
+I Vaabenhuset tyed ind,
+Med andagtsfulde sagte Trin;
+Hinanden Hænderne de gav,
+Paa Baaren lægges deres Kyser.
+<pb n="235" facs="238.jpg"/>En tramper sine Træeskoe af,
+En hoster, og en anden nyser.
+Men neppe Præstens store Taae,
+Og Mavenæsset ligesaa
+Man inden Kirkedørren saae,
+Før strax saa tause samtlig staae,
+Som havde de for Munden Laase,
+Og alle daled ydmyg ned
+For tykke Velærværdighed,
+Ret ligesom man støber Praase.
+    Vor Præst nu med et Fader-Nik,
+Og Hyldest-Smiil til alle Sider,
+I Kirken sagtelig fremskrider;
+Og uden Særk for Altrets gik.
+    I Korsdør blev der ikke læst,
+Kort Degn var syg, og for en Præst
+Sligt <span lang="la"><i>infra dignitatem</i></span> er,
+Det fatter lettelig enhver,
+Som ikke er en siælisk Mand;
+Nu vældig Bas Niels Smed slog an
+Saa Præsten vendte sig forfærdet,
+Men Smedden uforstyrret sang,
+Thi Hammerslag og Ambolts Klang
+Hans Smeddeøre havde hærdet,
+Til Lykke Hvælvingen var stærk
+Thi ellers Kirken vist stod Fare
+Nu et Dacapo at erfare
+<pb n="236" facs="239.jpg"/>Af gideonske Underværk;
+Da Larmen af et Mølleværk
+Ved fire Qværnes rappe Gang
+Var ingen Ting mod Smeddesang.
+    Før reent sin Hørelse man misted’,
+Sin Svededug og Alterbog
+Og Daase, Præstemanden tog,
+Og sig ad Prækestolen listed.
+Dens svage Trin ynkværdig knarked,
+Ved Byrden af ærværdig Krop,
+Dog Præsten lykkelig slap op,
+Og snød sig, rømmed sig, og harked!
+Og vendte Øinene, og sukked’
+Og Menigheden sukked med,
+Før end hans Velærværdighed
+Til noget Ord sin Mund oplukked.
+Dog hvad den Gudsmand sagde nu,
+Det kiere Læser! maae ei du
+Forlange, jeg dig skal berette,
+Hvo kan i Vers fortælle det,
+Som selv i Prosa klinger slet;
+Desuden har jeg ingen fundet,
+Som derom vidste noget ret,
+Hvad og begribes meget let,
+Da — hver og een — de havde blundet.
+Nok at hans Velærværdighed
+Omsider var i Skum og Sveed,
+Og sagde Amen, og gik ned.
+<pb n="237" facs="240.jpg"/>    Men med utrættet Aand og Lunge
+Han nu paa Kirkegulvet gaaer,
+At overhøre Sognets Unge.
+Et Lam af Sognets bedste Faar
+Var Smeddens lille tolv Aars Pige;
+Hun spurgdes: Sidse! kan du sige
+Hvad det har været for en Stige,
+Som Jacob udi Drømme saae?
+Var det en Brand- en Tække-stige?
+Det var en Himmel.... Nu min Pige
+Naar pleier du, at saadan staae?
+I Skiægget mumler Sidse noget;
+For det at høre, Præsten maae
+Sig bøie overmaade kroget;
+Men nu er det, som hver Mand veed,
+Ei godt, naar man er tyk og feed.
+Thi traf hans Velærværdighed
+Og en Malheur, som ret var slem,
+Da en ham høistfornøden Rem,
+Som gammel var og mæt af Dage,
+Sin Byrde nødtes at forsage,
+Og Afskeed med hans Mave tage.
+Kort sagt! den gik itu; og som
+Et Vanheld sielden eene kom,
+De Buxer, Remmen havde baaret,
+Den stakkels Mand faldt ned om Laaret.
+<pb n="238" facs="241.jpg"/>    Der han nu i en Maade stod;
+Til Held besinder sig Prælaten,
+Det Vanheld dølges af Ornaten;
+Der dog i saadan Nød er god,
+Thi uden sig at mærke lade,
+Han gav Beviis, at han forstod
+Med sandt Feldmarschals Klygt og Mod
+At giøre her en Retirade.
+    Thi sagde han til Pigen saa:
+Ja ganske ret, min lille Pige!
+Den Stige var en Himmelstige,
+Som Jacob udi Drømme saae.
+Enhver derfor maae leve saa,
+At naar han op af den skal gaae,
+Han ei skal Hovedsvimmel faae,
+Og falde ned, og sig forslaae,
+Som nys I Tækkemanden saae.
+Nu kan I gaae!
+    Flux trampede hans Menighed
+Af Kirken ud, og Præsten med,
+Men fra den Stund og Time han
+Fik saadan Skræk, den Stakkels Mand,
+For alt, hvad Embedsbyrder kaldes kan,
+At han sig fik paa Stund en Capellan
+Der, sultet selv, sultføder Kirkens Faar,
+Da Præsten klipper dem allene,
+<pb n="239" facs="242.jpg"/>Skiøndt Ondskab stundum vel tør mene —
+Men det er Ondskab — han dem flaaer.
+
+  Hvad vi af den Fortælling lære?
+  Først: hold den lange Kiol i Ære,
+  Thi den sin Nytte have kan!
+      Dernæst:
+      Til mæsket Præst
+  Maae maver Capellan.
+
+<right>γ†. K. R.</right>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
 
 <section level="1">
 <head>
@@ -85,7 +1055,7 @@
     <note editorial="true">Rasmus Nyerup tilskriver balladen Johan Michael Lund i <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 147 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=162">↬</a>.</note>
     <note editorial="true">Omarbejdelse af <xref poem="folkeviser20261114108"/> i Peder Syvs visebog, fjerde part, nr. 17, som anført i trykkets note.</note>
   </notes>
-  <source in="bd56" pages="334-341" facsimile-pages="338-345"/>
+  <source in="bd56" pages="334-341" facsimile-pages="338-345" facsimile-sequence="338 339 340 341 342 343 344 345"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -301,7 +1271,7 @@ Den Lykke vender saa ofte sig om.
   <notes>
     <note editorial="true">Oversættelse af Gudmund Jöran Adlerbeths <xref type="translation" poem="adlerbeth2026112801"/>.</note>
   </notes>
-  <source in="bd56" pages="341-347" facsimile-pages="345-351"/>
+  <source in="bd56" pages="341-347" facsimile-pages="345-351" facsimile-sequence="345 346 347 348 349 350 351"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -470,7 +1440,7 @@ Til Tempel vier du hans marmorklædde Grav.
   <notes>
     <note>Et saadant Qvatrain findes over hver af Arreboes Psalmer.</note>
   </notes>
-  <source in="bd57" pages="167" facsimile-pages="175"/>
+  <source in="bd57" pages="167" facsimile-pages="175" facsimile-sequence="175"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -486,7 +1456,7 @@ Bed derfor, vist du Trøsten naaer.
 <text id="bording2026110601" author="bording">
 <head>
   <firstline>Den salig her og hisset er, som sig</firstline>
-  <source in="bd57" pages="177-178" facsimile-pages="185-186"/>
+  <source in="bd57" pages="177-178" facsimile-pages="185-186" facsimile-sequence="185 186"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -525,7 +1495,7 @@ Og derfor dem evindelig skal lønne,
 <text id="arrebo2026110602" author="arrebo">
 <head>
   <firstline>Ret salig er forvist den Mand</firstline>
-  <source in="bd57" pages="178-179" facsimile-pages="186-187"/>
+  <source in="bd57" pages="178-179" facsimile-pages="186-187" facsimile-sequence="186 187"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -581,7 +1551,7 @@ Deres Idræt skal forderfvis.
   <notes>
     <note editorial="true">Cf. Baggesens <xref poem="baggesen2026102703"/>, Minerva, juli 1785.</note>
   </notes>
-  <source in="bd58" pages="89-94" facsimile-pages="103-108"/>
+  <source in="bd58" pages="89-94" facsimile-pages="103-108" facsimile-sequence="103 104 105 106 107 108"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -734,7 +1704,7 @@ See her oprigtigt Svar paa et fornuftigt Brev.
 <text id="thaarup2026110601" author="thaarup" variant="thaarup1999101801">
 <head>
   <firstline>I Dalens Skiød en Hytte laae</firstline>
-  <source in="bd58" pages="207-208" facsimile-pages="223-224"/>
+  <source in="bd58" pages="207-208" facsimile-pages="223-224" facsimile-sequence="223 224"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -790,7 +1760,7 @@ Men der er ingen Mindesteen.
   <notes>
     <note editorial="true">Oversættelse af Gyllenborgs <xref type="translation" poem="gyllenborg2026110701"/>.</note>
   </notes>
-  <source in="bd58" pages="341-347" facsimile-pages="357-363"/>
+  <source in="bd58" pages="341-347" facsimile-pages="357-363" facsimile-sequence="357 358 359 360 361 362 363"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
