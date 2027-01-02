@@ -2,18 +2,27 @@
 <kalliopework id="1913" author="lyhne" status="complete" type="poetry">
 <workhead>
   <title>Provinsbyens Sange</title>
+  <subtitle>En Samling Digte</subtitle>
   <year>1913</year>
   <pictures>
     <picture src="1913-p2.jpg">Forsiden til <i>Provinsbyens Sange</i> (1913).</picture>
     <picture src="1913-p1.jpg">Titelbladet til <i>Provinsbyens Sange</i> (1913) lyder ,,Knud Lyhne / Provinsbyens Sange / En Samling Digte. // Edelmannske Boghandels Forlag. / 1913.''</picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122627168505763" facsimile="115308077073_color.pdf" facsimile-pages-num="62" facsimile-pages-offset="6">Knud Lyhne: <i>Provinsbyens Sange</i>, Edelmannske Boghandels Forlag, Horsens, 1913.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122627168505763" facsimile="115308077073_color.pdf" facsimile-pages-num="60" facsimile-pages-offset="6">Knud Lyhne: <i>Provinsbyens Sange</i>, Edelmannske Boghandels Forlag, Horsens, 1913.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:31:24+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
 <section>
 <head>
   <title>Provinsbyens Sange</title>
+  <subtitle>
+    <line>tilegnet min Fødeby</line>
+    <line>Horsens</line>
+  </subtitle>
 </head>
 <content>
 
@@ -22,7 +31,7 @@
   <title>Forspil</title>
   <firstline>Jeg har en Vulkan i mit Bryst</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -45,7 +54,7 @@ og har vist mig den rette Vej.
   <firstline>Jeg ligger alene bag Hækken</firstline>
   <source pages="6"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -67,7 +76,7 @@ og blinker som Fjordens Strøm.
   <title>Aprilsvejr</title>
   <firstline>En trykkende Stemning ruger</firstline>
   <source pages="7-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -100,13 +109,13 @@ Truende Uvejr kommer,
 Stormen i vældige Hoser,
 rasende Byger bruser
 ind over Dalens Moser.
-<nonum><right>- - -</right></nonum>
+<nonum><right>— — —</right></nonum>
 
-Lynild saver i Skyen.
+<pb n="8" facs="013.jpg"/>Lynild saver i Skyen.
 Hagel smelder og fejer.
-Stormen hyler - - det tordner!
+Stormen hyler — — det tordner!
 — Træerne knirker og nejer.
-<nonum><right>- - -</right></nonum>
+<nonum><right>— — —</right></nonum>
 
 Saa klarer det atter i Vester,
 Aaens Strømninger syder.
@@ -121,7 +130,7 @@ mens Sol gennem Skyerne bryder.
   <title>Valborgblus</title>
   <firstline>Jeg staar paa Bjergelide</firstline>
   <source pages="9-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -130,7 +139,7 @@ og stirrer imod Nord —
 mens Nattemulmet svøber
 sig om min Fødejord;
 og ude rundt i Landet
-opdukker Blus ved Blus - -
+opdukker Blus ved Blus — —
 der larmer gennem Luften
 et Hekseridningsbrus.
 
@@ -152,7 +161,7 @@ der drøftes om Fortræd,
 saa selve Æresgæsten
 til Tider bliver ræd.
 
-Men Jydelandet sover —
+<pb n="10" facs="015.jpg"/>Men Jydelandet sover —
 med god Samvittighed;
 den tavse Foraarsnat har
 en egen stille Fred.
@@ -169,7 +178,7 @@ over Frejas gamle Sal.
   <title>Majsang</title>
   <firstline>Nu klædes Vaaren i lyse Skrud</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -184,7 +193,7 @@ hvor Hjerterne taler, naar Tungerne tier:
 
 Naar Natten sænker sit Mørke ned
 til skovklædte Bakker ved Fjordens Bred,
-og Maanen bag Skyen ta r Sigte,
+og Maanen bag Skyen tar Sigte,
 da lytter vi tavse — Kind imod Kind
 til Bølgernes Hvisken med Fred i vort Sind,
 vi skuer derud over Havet i Drømme,
@@ -208,7 +217,7 @@ mens Halvmaanen blegner paa Himlen foroven:
   <title>Hjemkomst</title>
   <firstline>Nu staar jeg igen i mit Fødeland</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -224,7 +233,7 @@ med fine Rytmer og sælsom Klang.
 
 Jeg lægger mig ned bag den blomstrende Hæk,
 der kvidrer en Spurv, der risler en Bæk.
-Jeg stirre r dybt i den blinkende Strøm —
+Jeg stirrer dybt i den blinkende Strøm —
 til alt svinder hen i en herlig Drøm.
 
 O, Danmark, du frodigste, skønneste Jord;
@@ -240,7 +249,7 @@ da styrk mig, at jeg kan blive din Skjald!
   <title>I Haven</title>
   <firstline>Jeg ligger blandt Havens Blomsterflor</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -257,7 +266,7 @@ og synger i Linden et Kvad.
 Skærsommer med Sol og Luft og Lys
 i Dag er Naturens Sjæl,
 et Blomstertæppe som Silkeplyds
-omkrandser min Taa og Iiæl.
+omkrandser min Taa og Hæl.
 </poetry>
 </body>
 </text>
@@ -267,7 +276,7 @@ omkrandser min Taa og Iiæl.
   <title>Ved Hansted Aa</title>
   <firstline>I Dag er det Sommer ved Hansted Aa —</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -278,10 +287,10 @@ Der er Fuglesang i den høje Luft:
 I Dag er det Sommer ved Hansted Aa!
 
 En Søndagsfisker med Stang og Krog,
-fornylig en Ørred fra Dybet drog.
+fornylig en Ørred fra Dybet drog. —
 Drengene vader med bare Ben
 og finder ved Bred smaa, flade Sten —
-som drives med Smut hen ad Hansted Aa!
+som drives med Smut henad Hansted Aa!
 
 Smaa sorgløse Piger vanker omkring
 i Engen, og drømmer om ingen Ting,
@@ -303,7 +312,7 @@ Ja, saa er der himmelsk ved Hansted Aa!
   <title>Martssol</title>
   <firstline>Der er Liv, der er Sol i Bygholms Park</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -313,7 +322,7 @@ det damper fra Træernes fugtige Bark —
 der er sprudlende Kraft i Naturen der haaber;
 og Svanerne ror med Sølvskum om Bov,
 mens Bogfinken kvidrer til Foraarets Lov:
-Der er Vaar i Naturen - Illusion i mit Bryst!
+Der er Vaar i Naturen — Illusion i mit Bryst!
 
 Lærkerne jubler i duftsvanger Luft:
 Herlige krydrede Grødeduft!
@@ -322,22 +331,22 @@ mens Vinden synger det ventede Bud:
 Nu kommer Vaaren saa stille og tyst!
 
 Endnu er alt blot en Anelse, Drøm,
-der gærer i Solens Guldstraalestrøm. - -
+der gærer i Solens Guldstraalestrøm. — —
 Mit Indre gribes af samme Længsel,
 mit Bryst er for trangt, for Hjertet et Fængsel.
 O, sælsomme Vaar, o, sælsomme Lyst!
-  - - - -
+<nonum>  — — — —</nonum>
 
 I Dag fandt jeg den første Viol
-paa en Plet i Haven med Læ og Sol. - -
+paa en Plet i Haven med Læ og Sol. — —
 I Aften jeg fæster den ved dit Bryst —
 der pynter en bly, lille Vaarametyst.
 O, elskede Kvinde, hvor Livet er lyst!
-  - - - -
+<nonum>  — — — —</nonum>
 
 Jeg griber min Pen, og jeg standser min Gang,
 jeg sætter mig ned og skriver en Sang. —
-Naturen er fyldt med Rytmer og Rim - -
+Naturen er fyldt med Rytmer og Rim — —
 Poesi — Poesi i det mindste Kim —
 Der er Sang i Naturen — Sang i mit Bryst!
 </poetry>
@@ -349,7 +358,7 @@ Der er Sang i Naturen — Sang i mit Bryst!
   <title>Bækken risler</title>
   <firstline>Inde dybt i Skoven</firstline>
   <source pages="16-17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -388,7 +397,9 @@ Skovens Duer kurrer, —
 mellem høje Bregner
 Myg og Bier surrer.
 
-Vinden hvisker sælsomt
+---
+
+<pb n="17" facs="022.jpg"/>Vinden hvisker sælsomt
 mellem Løv foroven,
 Freden ligger dyb
 over hele Skoven.
@@ -411,7 +422,7 @@ de mørke Tanker svinder. —
   <title>Tordenluft</title>
   <firstline>Engene dufter ved Søens Bred</firstline>
   <source pages="18-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -427,7 +438,7 @@ og hvidner den flyvende Sommer.
 
 Maanen hæver sig langsomt op
 bag mørke hvælvede Sky’r,
-bræmmende gulbleg hver svulmende Top.
+bræmmende gulbleg hver svulmende Top. —
 — Et Lyn over Himlen flyr.
 
 Vinden hvisker i Siv og Flæg,
@@ -436,11 +447,11 @@ inde paa Marken græsser der Kvæg —
 saa anende bange det brummer.
 
 Uvejret kommer med buldrende Fjed
-fra Horisonten i Øst -
+fra Horisonten i Øst –
 Søvandet syder, naar Lynet slaar ned,
 mens Tordenen hæver sin Røst.
 
-Det er saa stille — det er saa tyst
+<pb n="19" facs="024.jpg"/>Det er saa stille — det er saa tyst
 imellem Tordenens Brag, —
 Bølgerne skvulper saa sagte mod Kyst
 med blide, melodiske Slag.
@@ -463,7 +474,7 @@ der er Liv over blomstrende Vænge.
   <title>Efter Solnedgang</title>
   <firstline>Der bølger krydret Duft over Horsens By og Egn</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -490,7 +501,7 @@ for at vandre hjem i Morgen med dugget Korn i Hat.
   <title>Høstmorgen</title>
   <firstline>Sol staar op i Øst —</firstline>
   <source pages="21-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -524,7 +535,7 @@ der hviskes med saa mange sære Tunger,
 der pylrer et fiskende Rylepar med sine
         flyvefærdige Unger.
 
-        Se hvad Søen har
+<pb n="22" facs="027.jpg"/>        Se hvad Søen har
         nede i sit Glar,
 et Maleri, som vugger sig i Drømme;
 det dønner og blinker nu slettes det ud
@@ -556,14 +567,14 @@ Fra Himmelbuen der luer en Brand, —
   <title>Kornmod</title>
   <firstline>Natten er saa stille, Kjærene damper</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Natten er saa stille, Kjærene damper,
 Foreller slaar op i den klukkende Aa. —
 Paa fjerne Veje Hestene tramper,
-mens Lynstrimer hen over Plimlen gaa.
+mens Lynstrimer hen over Himlen gaa.
 
 Natten er stille, Oxerne brummer,
 gylper, og tygger Drøvet saa trægt —
@@ -589,7 +600,7 @@ gulligt det glimter bag Skyernes Tinder,
   <firstline>Jeg æntrer Holger Danskes Høj</firstline>
   <source pages="24-25"/>
   <keywords>kipling</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -598,14 +609,14 @@ i kold Novemberblæst,
 mens Byger langsomt trækker Vaad
 fra Dalen i Nordvest,
 som ligger i en graalig Dis,
-der er saa klam og kold
+der er saa klam og kold —
 og Emen driver af hvert Ris
 paa Danske Kæmpens Vold.
 
 Jeg skuer over Markerne
 og over øde Kjær,
 og Nørrestrand jeg skimter
-bag ved Nørbules Trær,
+bag ved Nørhules Trær,
 og gennem Dalen skrider
 Hanstedaaens tunge Strøm:
 O, Hanstedaa, du blinker
@@ -620,7 +631,7 @@ Kæmpehøjene paa Rad. —
 Og østerude ligger
 Horsens — du min Fødestad.
 
-Og midt i Dalen ligger
+<pb n="25" facs="030.jpg"/>Og midt i Dalen ligger
 Løghøj, du min Barndomsskov,
 hvor Kiplings stolte Jungledyr,
 jeg tro’de, gik paa Rov. —
@@ -646,7 +657,7 @@ du et Billed med dig faar!
   <title>Ved Nørrebro Mølle</title>
   <firstline>Omkring den mørke Mølle Stormen raser</firstline>
   <source pages="26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -665,7 +676,7 @@ med Iltogsfart—nej atten Meters Vind —
 Paa Himlen flakker Skær fra Byens Lygter,
 som spejler sig paa Møllehattens Tind.
 
-<nonum><center>- - - - - -</center></nonum>
+<nonum><center>— — — — — —</center></nonum>
 
 Nu slukkes Lysene bag Byens Ruder
 og Stormen synger Borgersøvnen ind.
@@ -675,10 +686,11 @@ og Stormen synger Borgersøvnen ind.
 
 <text id="lyhne2019082117">
 <head>
-  <title>Ved Bygholm Vandmølle</title>
+  <title>Ved Bygholms Vandmølle</title>
+  <toctitle>Ved Bygholm Vandmølle</toctitle>
   <firstline>Oktobernatten er kølig</firstline>
   <source pages="27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -720,7 +732,7 @@ og skærer paa Strømmen Riler.
   <title>Løvfaldsstemning</title>
   <firstline>Nu Sommerens gyldne Tid er endt</firstline>
   <source pages="28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -750,7 +762,7 @@ med Smerte Du mærker, Somren dør,
   <title>Tunge Melodier</title>
   <firstline>Mørke Nætters barske Sus</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -777,7 +789,7 @@ af mit syge Hjertes Løn.
   <title>Vinterstemning</title>
   <firstline>I klingrende Frost imod Midnatstund</firstline>
   <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -788,11 +800,11 @@ Maanelyset mod Snetæppet gnistrer.
 
 Det er saa stille, det er saa tyst,
 jeg hører Hjertets Slag i mit Bryst.
-Naturen er tavs og alting tier
+Naturen er tavs og alting tier — —
 det funkler fra Grenenes Isdrapperier.
 
 Under Skærsommerens Løvbaldakin,
-her vi mødtes, da hun var min - -
+her vi mødtes, da hun var min — —
 hvor var hendes Kinder dog fløjelsbløde —
 som Sne paa Grene i Morgenrøde.
 
@@ -802,13 +814,13 @@ O, vig fra min Sjæl, I skønne Minder,
 som Solglød slukkes paa Bjergets Tinder.
 
 Og Maanen lyser paa Sneen ned,
-som knirker for hvert af mine Fjed -
-Det sukker i Sørgebirkenes Kroner - -
+som knirker for hvert af mine Fjed —
+Det sukker i Sørgebirkenes Kroner — —
 Musik til bristede Illusioner. —
 
 Orion straaler med vekslende Skær,
 det hvisler og ringler i Krat og Trær,
-her vandrer jeg ud fra Lunden alene - -
+her vandrer jeg ud fra Lunden alene — —
 blot een Person paa Naturens Scene. —
 </poetry>
 </body>
@@ -829,7 +841,7 @@ blot een Person paa Naturens Scene. —
   <firstline>Her sad de ude mens Løvet var grønt</firstline>
   <source pages="32"/>
   <keywords>kuplet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -856,7 +868,7 @@ et Offer for lysten Uslings Svig!
   <title>Samvittighedsnag</title>
   <firstline>Stormen suser i Fyrrenes Toppe</firstline>
   <source pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -872,7 +884,7 @@ naar Bølgerne splittes i rasende Fraad.
 
 Uglerne tuder i Kløftens Spalter —
 han styrter sig ud i Afgrunden sort.
-Strømmen river i Kystens Pjalter - -
+Strømmen river i Kystens Pjalter — —
 og fører det livløse Legeme bort.
 </poetry>
 </body>
@@ -883,7 +895,7 @@ og fører det livløse Legeme bort.
   <title>I Bageriet</title>
   <firstline>I disse Aftentimer, mørke, silde</firstline>
   <source pages="34-35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -897,23 +909,23 @@ spiller Xylofon mod Strippebunden;
 men saa saare Midnatsklokken lyder,
 Arbejdslarmen gennem Luften bryder.
 
-Vækkeuret lydt i Natten ringer - -
-Svend og Dreng af Sengene nu springer.
+Vækkeuret lydt i Natten ringer — —
+Svend og Dreng af Sengene nu springer. —
 Yngstedrengen vender sig paa Siden,
 han skal op omkring ved fire Tiden.
 
 Mester brummer, mens han Lyset tænder,
 morgengnaven sig mod Drengen vender:
-Faa nu Fyret tændt, det er paa Tiden - -
+Faa nu Fyret tændt, det er paa Tiden — —
 under Kedlen kan du fyre siden.
 
 Svenden ælter løs paa Wienerdejgen,
-Mester gør i Stand til Sigtedejgen
+Mester gør i Stand til Sigtedejgen —
 Drengen rager op i Fyrets Flammer —
 røde Gnister Fliseglulvet rammer.
-<nonum><right>- - - -</right></nonum>
+<nonum><right>— — — —</right></nonum>
 
-<nonum><center>II</center></nonum>
+<pb n="35" facs="040.jpg"/><nonum><center>II</center></nonum>
 
 Nu er Dejgen slaaet op.
 Bordet ligger fyldt med Brød,
@@ -922,19 +934,19 @@ mens det dæmrer imod Dag,
 kniber vi vor Dejg med Slag,
 og nu hentes Yngstedreng
 fra sin varme Seng.
-<nonum><right>- - - -</right></nonum>
+<nonum><right>— — — —</right></nonum>
 
 <nonum><center>III</center></nonum>
 
 Nu staar Mester nok saa bovn
 ved sin egen Bagerovn,
-synger af et frejdigt Sind - -
+synger af et frejdigt Sind — —
 skyder Skydslen ud og ind.
 Ovnen Mesters Kinder varmer —
 Raskningsdampen volsomt larmer.
 Nu det fra Butiken ringer —
 Drengen op med Brødet springer.
-<nonum><right>- - - -</right></nonum>
+<nonum><right>— — — —</right></nonum>
 
 <nonum><center>IV</center></nonum>
 
@@ -946,7 +958,6 @@ Og han bringer Brød til Kaffen
 lysebrunt og dejlig varmt, —
 det vi nyder, før vi styrer
 vore Fjed mod Dagens Larm.
-<nonum><right>- - - -</right></nonum>
 </poetry>
 </body>
 </text>
@@ -956,10 +967,14 @@ vore Fjed mod Dagens Larm.
   <title>Barcarole</title>
   <firstline>Naturen hviler saa stille</firstline>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><right>Musik af</right></nonum>
+<nonum><right>Sextus Miskow</right></nonum>
+<pb n="37" facs="042.jpg"/><nonum><right>(Skandinavisk Musikforlag Kbh.)</right></nonum>
+
 Naturen hviler saa stille,
 Verden er gaaet til Ro;
 lydløst Dugperler trille;
@@ -973,7 +988,7 @@ synes forunderlig nær.
 Aaens Strømninger sitrer,
 klukker melodisk og klar;
 Maanestraalerne glitrer
-hen Over Sølvstribens Glar.
+hen over Sølvstribens Glar.
 </poetry>
 </body>
 </text>
@@ -987,10 +1002,11 @@ hen Over Sølvstribens Glar.
     <written>1908-02-20</written>
   </dates>
   <notes>
-    <note>Maa’e <w> Eng, Skaa’e </w> Skade.</note>
+    <note>Maa’e = Eng.</note>
+    <note>Skaa’e = Skade.</note>
   </notes>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1037,18 +1053,18 @@ men det hjælper jo et aa klaw.
   <firstline>En Sommeraften silde</firstline>
   <source pages="39"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 En Sommeraften silde
 jeg laa i det gule Sand
-ved Kamps hellige Kilde
+ved Karups hellige Kilde
 i Lynghedens ensomme Land.
 
 Over den mørke Hede
 sig lagde en blaalig Dis,
-og klare Dugperler giede
+og klare Dugperler glede
 ned ad Blaabærrets Ris.
 
 Jeg drømte langt tilbage
@@ -1060,7 +1076,7 @@ Jeg saa en Skare, hellig —
 de Syge med Haab og Tro.
 Jeg saa hvor ydmygt de knæled’
 mod Vandet for sig at to.
-<nonum><right>- - - -</right></nonum>
+<nonum><right>— — — —</right></nonum>
 
 Lammede fik deres Førelse,
 Halte stod op og gik.
@@ -1071,7 +1087,7 @@ Jeg saa de Karske bøje
 Knæ for Madonnas Fod
 og takke Gud i det høje
 før de Helligkilden forlod.
-<nonum><right>- - - -</right></nonum>
+<nonum><right>— — — —</right></nonum>
 
 Jeg vaagnede af Drømmen,
 da Solen paa Himlen stod,
@@ -1086,7 +1102,7 @@ med Tro, før jeg Kilden forlod.
   <title>Til Rachel</title>
   <firstline>Sylfidelet som Svalens Flugt i Luften er din Gang</firstline>
   <source pages="40-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1095,7 +1111,7 @@ saa ren som Morgenbækkens Klang er rene dine Tanker —
 Som Foraarsvindens Hymne gennem Løvet er din Sang:
   O, elskede Rachel, for dig mit Hjerte banker!
 
-Saa rød og frisk som vilde Mogenroser er din Kind
+Saa rød og frisk som vilde Mogenroser er din Kind,
 dit Haar er blødt og glinsende som Silkespind i Ranker,
 saa hellig og saa ædel som Madonna er dit Sind:
   O, elskede Rachel, for dig mit Hjerte banker!
@@ -1104,16 +1120,17 @@ Hvert Blik fra dine Øjne er en lys og hellig Ild
 som blødt afspejler Tusinde af høje, stærke Tanker;
 du tvinger alt det onde fra mit Sind, du gør mig mild:
   O, elskede Rachel, for dig mit Hjerte banker!
+<nonum><right>— — — — — — — — —</right></nonum>
 
 Kom da Rachel med din lille, rene, marmorhvide Haand,
 lad os morgenvandre sammen over Livets stejle Banker,
-lad os knytte vore Sjæle sammen i et evigt Baand - - -:
-  — Nu for ét og samme Maal vort Hjerte banker!
+lad os knytte vore Sjæle sammen i et evigt Baand — — —:
+  — Nu for èt og samme Maal vort Hjerte banker!
 
-Lad os morgenvandre sammen mod det morgenrøde Land,
+<pb n="41" facs="046.jpg"/>Lad os morgenvandre sammen mod det morgenrøde Land,
 hvor der risler gyldne Kilder mellem eviggrønne Ranker.
 Lad os synge os til Himlen, til den solblanke Strand,
-  hvor for ét og samme alle Hjerter banker!
+  hvor for èt og samme alle Hjerter banker!
 </poetry>
 </body>
 </text>
@@ -1123,7 +1140,7 @@ Lad os synge os til Himlen, til den solblanke Strand,
   <title>Ved Høslætstid</title>
   <firstline>Jeg soler ved Søen i Midsommersol</firstline>
   <source pages="42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1137,7 +1154,7 @@ mod Bakker i Kimmingens Rand,
 Graaænderne snadre i Velbehag
 paa Søens forsølvede Vand.
 
-Det dufter af Hyld fra det nære Hegn
+Det dufter af Hyld fra det nære Hegn —
 det dufter af nyslaaet Hø.
 Det sukker i dødsdømt Hjertegræs
 omkring ved min himmelske Sø.
@@ -1160,7 +1177,7 @@ Det er Høslætstid for i Aar!
   <title>Flyvende Sommer</title>
   <firstline>Over violette Høje</firstline>
   <source pages="43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1171,7 +1188,7 @@ har sig mellem Lyngen lagt.
 
 Se det funkler, se det glitrer —
 Sommerflygtigheds Symbol
-flimrer, lyner og changerer
+flimrer, lyner og changerer:
 Farvespil — Septembersol!
 
 Kære Kvinde i dit Øje
@@ -1195,11 +1212,11 @@ skygges af den mørke Sky.
   <places>
     <place ref="jutland" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg sidder alene i Earls Court,<note>Earls Courts = Londons Tivoli</note>
+Jeg sidder alene i Earls Court,<footnote>(Earls Courts = Londons Tivoli)</footnote>
 hvor Tusinder Lyde summer,
 og over mit Hoved, med Mellemrum
 Luftbanevognene brummer.
@@ -1216,7 +1233,7 @@ man flirter og kurtiserer.
 
 Fra Dansesalene bølger Musik
 saa dæmpet som Midsommervinden —
-med bævende Bryst, til Vals »Kiss of Spring«
+med bævende Bryst, til Vals »Kiss of Spring«,
 danser hun — Londonerinden.
 
 Hvad vil jeg i det Gøglespil?
@@ -1237,18 +1254,18 @@ og Hovslag fra Vejene lyder.
   <title>Septembersol</title>
   <firstline>Det lufter sommerligt, mildt gennem Haven</firstline>
   <source pages="45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Det lufter sommerligt, mildt gennem Haven.
 En Edderkop spinder sin Traad i Sol,
-og Luften sitr er imod mig af Varme
+og Luften sitrer imod mig af Varme
 saa svanger af Duft fra Septemberviol.
 
 Safirblaa Himmel med lyse Skyer —
 Mariehøns som flyvende Guld.
-Frugttræ er med fristende røde Frugter,
+Frugttræer med fristende røde Frugter,
 og Mælkebøtter med hvidgraa Uld.
 
 Koncert paa Plænen af graa Cikader
@@ -1258,7 +1275,7 @@ synger en Stær: Hy di vi! Hy di vi!
 
 Suset fra falmede Træers Kroner
 vugger mit Sind i lykkelig Drøm —
-- - - - - - - - - -
+<nonum>— — — — — — — — — —</nonum>
 alt svinder hen i utydelig Hvisken
 i Sommersolgudens solgyldne Strøm.
 </poetry>
@@ -1270,7 +1287,7 @@ i Sommersolgudens solgyldne Strøm.
   <title>Hedehytten der var</title>
   <firstline>Her midt i den øde Hede</firstline>
   <source pages="46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hannover" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Emil</firstname>
+    <lastname>Hannover</lastname>
+    <fullname>Emil Viggo Hannover</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1864-09-27</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1923-03-08</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL og Salmonsen beskriver det kunsthistoriske forfatterskab uden en entydig litterær periodisering."/>
+  <identifiers>
+    <wikidata>Q5788058</wikidata>
+    <wikipedia-da>Emil Hannover</wikipedia-da>
+    <wikipedia-de>Emil Hannover</wikipedia-de>
+    <gravsted-dk>emilhannover</gravsted-dk>
+    <viaf>76679806</viaf>
+    <gnd>1055129014</gnd>
+    <lex-dk>Emil_Hannover</lex-dk>
+    <biografisk-leksikon-lex-dk>Emil_Hannover</biografisk-leksikon-lex-dk>
+  </identifiers>
+</person>

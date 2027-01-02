@@ -9,7 +9,7 @@ describe('poet language validation', () => {
     expect(isKnownPoetLanguage('nl')).toBe(true);
   });
 
-  it.each(['is', 'cs', 'fo', 'ar'])('allows imported poet language %s', language => {
+  it.each(['is', 'cs', 'fo', 'ar', 'zh'])('allows imported poet language %s', language => {
     expect(isKnownPoetLanguage(language)).toBe(true);
   });
 
@@ -22,6 +22,7 @@ describe('poet nationality validation', () => {
   it('accepts a supported nationality and preserves a missing optional nationality', () => {
     expect(parsePoetNationality('runeberg', 'un', 'fi')).toBe('fi');
     expect(parsePoetNationality('koran', 'un', 'sa')).toBe('sa');
+    expect(parsePoetNationality('du', 'un', 'cn')).toBe('cn');
     expect(parsePoetNationality('kinck', 'no', null)).toBeNull();
   });
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="andersence" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Clara</firstname>
+    <lastname>Andersen</lastname>
+    <fullname>Clara Elisabeth Andersen</fullname>
+    <pseudonym>Paul Winther</pseudonym>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/AClaraAndersen.htm https://runeberg.org/dbl/1/0243.html dokumenterer pseudonymet Paul Winther. -->
+  <period>
+    <born>
+      <date>1826-05-13</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1895-08-28</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Dansk Forfatterleksikons registrering af bidragene i Nye Digtninger dokumenterer ingen sikker periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q4935638</wikidata>
+    <wikipedia-da>Clara Andersen</wikipedia-da>
+    <danskforfatterleksikon-dk>AClaraAndersen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

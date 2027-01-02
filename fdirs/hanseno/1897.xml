@@ -4,10 +4,14 @@
   <title>Digte</title>
   <year>1897</year>
   <pictures>
-    <picture type="titlepage" src="1897-p1.jpg"><transcription>Olaf Hansen / Digte / I Landet Nod – Saul og David / Ischariot // København / Th. Lindes Efterfølger / Hans Frandsen / 1897</transcription></picture>
+    <picture type="titlepage" src="1897-p1.jpg"><transcription>Olaf Hansen / Digte / I Landet Nod – Saul og David / Ischariot // København / Th. Linds Efterfølger / Hans Frandsen / 1897</transcription></picture>
   </pictures>
-  <source facsimile="115308059561_color" facsimile-pages-num="74" facsimile-pages-offset="4">Olaf Hansen: <i>Digte</i>, Th. Linds Efterfølger, Kbh., 1897.</source>
-  <quality>korrektur1,kilde,side</quality>
+  <source facsimile="115308059561_color" facsimile-pages-num="72" facsimile-pages-offset="4">Olaf Hansen: <i>Digte</i>, Th. Linds Efterfølger, Kbh., 1897.</source>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:57:12+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -16,24 +20,24 @@
   <title>Prolog</title>
   <firstline>Hvis nogen skulde spørge, Barn og Bog</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Hvis nogen skulde spørge, Barn og Bog,
-derude: »Hvad er egentlig din Fader?«
-Saa svar, at han er aldrig rigtig klog
-og holder fjærnt sig fra de brede Gader.
+<i>Hvis nogen skulde spørge, Barn og Bog,</i>
+<i>derude: »Hvad er egentlig din Fader?«</i>
+<i>Saa svar, at han er aldrig rigtig klog</i>
+<i>og holder fjærnt sig fra de brede Gader.</i>
 
-Og vejes Du og findes Du for let
-og spørges der: »Hvi blev Du ej derhjemme?«
-saa skal Du svare et dybsindigt: »Gæt!«
-men endelig med tung, alvorlig Stemme.
+<i>Og vejes Du og findes Du for let</i>
+<i>og spørges der: »Hvi blev Du ej derhjemme?«</i>
+<i>saa skal Du svare et dybsindigt: »Gæt!«</i>
+<i>men endelig med tung, alvorlig Stemme.</i>
 
-Skulde da en forbavset sige: »Hæ!
-hør, lille Ven, din Mening ej jeg fatter,«
-saa frygt kun ikke for at svare: »Fæ,«
-og jeg skal le en sund, fornuftig Latter.
+<i>Skulde da en forbavset sige: »Hæ!</i>
+<i>hør, lille Ven, din Mening ej jeg fatter,«</i>
+<i>saa frygt kun ikke for at svare: »Fæ,«</i>
+<i>og jeg skal le en sund, fornuftig Latter.</i>
 </poetry>
 </body>
 </text>
@@ -41,10 +45,10 @@ og jeg skal le en sund, fornuftig Latter.
 <text id="hanseno2017111802">
 <head>
   <title>Tilegnelse</title>
-  <subtitle>Amicus amico</subtitle>
+  <subtitle lang="la"><i>Amicus amico</i></subtitle>
   <firstline>De gamle Breve med blegede Træk</firstline>
   <source pages="7-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -68,7 +72,7 @@ som nu vandrer ad andre Veje,
 vandrer i fine og grove Klæ’r,
 øgende Arv og Eje.
 
-Med sig de bærer Eksamensslid,
+<pb n="8" facs="011.jpg"/>Med sig de bærer Eksamensslid,
 og jeg nyder de vragede Spiser,
 den gamle Vergil og den unge Ovid
 og Heltenes Kamp i Heroernes Tid,
@@ -92,7 +96,7 @@ Men mest dog Savn af det lyse Sind,
 den yngste har Ret til at eje,
 med Mod saa stejlt som en Bjærgetind
 og Lykke saa let som et Edderkopspind
-og Drift mod de vinkende Veje —
+<pb n="9" facs="012.jpg"/>og Drift mod de vinkende Veje —
 den Tid, saa fjærn, at jeg næsten tror,
 jeg selv mine Sorger skabte,
 og saa kær ved de første beundrende Ord,
@@ -118,7 +122,7 @@ til brede Sletter og vide,
 hvor Kornet mumled en Maanenat
 ved Rosenhavernes Side.
 
-Og den gamle Lyst kunde falde mig ind
+<pb n="10" facs="013.jpg"/>Og den gamle Lyst kunde falde mig ind
 til at tage min Stok og min Hue
 og løbe fra Hjemmet med Smil paa Kind,
 fra Varmen ud i den kolde Vind,
@@ -131,7 +135,7 @@ og høre den kendte Stemme.
 Men nu mødes vi kun i en ensom Stund,
 naar jeg læser de gamle Breve.
 Nu mødes vi kun i en ensom Stund,
-og Blade har vekslet i løvrig. Lund,
+og Blade har vekslet i løvrig Lund,
 de samme Stammerne bleve.
 Jeg ved, han hører til dem, der er Mænd,
 hans Tanke har faste Steder,
@@ -144,68 +148,73 @@ en Konge for Muligheder.
 <section>
 <head>
   <title>I Landet Nod</title>
+  <subtitle>
+    <line>En Fortælling om Jubal, Lamechs Søn, hvorledes</line>
+    <line>han længtes mod Eden</line>
+  </subtitle>
 </head>
 <content>
 
 <text id="hanseno2017111803" skip-index="true">
 <head>
-  <title><num>I</num>Tubalkain var bleven hundrede Aar, og hans unge Broder Jubal gik ham til Haande i Smedjen, hvor han var ham til megen Nytte; men naar Jubal arbejdede alene, faldt han tit saa dybt i Tanker, at han lod Ilden gaa ud</title>
+  <title><num>I.</num>Tubalkain var bleven hundrede Aar, og hans unge Broder Jubal gik ham til Haande i Smedjen, hvor han var ham til megen Nytte; men naar Jubal arbejdede alene, faldt han tit saa dybt i Tanker, at han lod Ilden gaa ud</title>
   <linktitle>I Landet Nod, I</linktitle>
   <notes>
     <note editorial="true">Cf. <xref bible="bibel1mose04,22" /></note>
   </notes>
   <source pages="13-18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
     Tubalkain var bleven hundrede Aar, og hans unge Broder Jubal gik ham til Haande i Smedjen, hvor han var ham til megen Nytte; men naar Jubal arbejdede alene, faldt han tit saa dybt i Tanker, at han lod Ilden gaa ud.
     Men ingen vidste, hvorpaa Jubal tænkte.
     En Aften, da Solen var gaaet ned, stod Jubal længe og saa mod det Sted, hvor den var forsvunden. Ilden paa Essen var slukket; han havde lænet Hammeren mod Ambolten og sin Kind mod Hammerens Jærn, og han sagde til sig selv:
-
-    Ja, jeg vil gaa, som Solen gaar, tilbage
-    til svundne Tiders og til Livsens Jord.
-    Did hulker mig min egen tunge Klage —
-    det eneste, der nu i Eden bor.
-    Det fandt jeg paa min gamle Faders Læbe,
-    at dette Land skal ligge vest for Nod,
-    det fandt jeg paa min gamle Faders Læbe,
-    at ingen levende min Sjæl forstod.
-    Men dog — det Land er til — jeg ser det vides
-    mod Øst og Vester og mod Nord og Syd;
-    dér aandes let, og dér kan intet strides —
-    men aldrig er der nogen Læbes Lyd.
-    Nu falder Aftensol derpaa og svales
-    i høje Liders rene, klare Luft,
-    og den er dragen fra de dybe Dales
-    frodige Grønt og store Blomsters Duft.
-    Der bruser Bølger gennem friske Sletter,
-    den fyldte Flod bærer den lette Vind;
-    dens Dyb er klart som maanerene Nætter
-    og kølt som Jærn, jeg lægger mod min Kind.
-    Det suser venligt i den vide Have,
-    der yded mine Fædres Fader Læ,
-    da han var fri for Synd og god for Jahve —
-    men der er Stilhed omkring Livsens Træ.
+</prose>
+<poetry>
+Ja, jeg vil gaa, som Solen gaar, tilbage
+til svundne Tiders og til Livsens Jord.
+Did hulker mig min egen tunge Klage —
+det eneste, der nu i Eden bor.
+Det fandt jeg paa min gamle Faders Læbe,
+<pb n="14" facs="017.jpg"/>at dette Land skal ligge vest for Nod,
+det fandt jeg paa min gamle Faders Læbe,
+at ingen levende min Sjæl forstod.
+Men dog — det Land er til — jeg ser det vides
+mod Øst og Vester og mod Nord og Syd;
+dér aandes let, og dér kan intet strides —
+men aldrig er der nogen Læbes Lyd.
+Nu falder Aftensol derpaa og svales
+i høje Liders rene, klare Luft,
+og den er dragen fra de dybe Dales
+frodige Grønt og store Blomsters Duft.
+Der bruser Bølger gennem friske Sletter,
+den fyldte Flod bærer den lette Vind;
+dens Dyb er klart som maanerene Nætter
+og kølt som Jærn, jeg lægger mod min Kind.
+Det suser venligt i den vide Have,
+der yded mine Fædres Fader Læ,
+da han var fri for Synd og god for Jahve —
+men der er Stilhed omkring Livsens Træ.
 
 <nonum><center><w>Tubalkain</w> <small>(kommer).</small></center></nonum>
 Du staar igen og stirrer som forleden,
 Ilden er slukket, Jærnet koldt — og Du?
 
-<nonum><center><w>Jubal.</w></center></nonum>
+<pb n="15" facs="018.jpg"/><nonum><center><w>Jubal.</w></center></nonum>
 Jeg tænker.
 
 <nonum><center><w>Tubalkain.</w></center></nonum>
-    Hvorpaa tænker Du?
+           Hvorpaa tænker Du?
 
 <nonum><center><w>Jubal.</w></center></nonum>
-        Paa Eden.
+                             Paa Eden.
 
 <nonum><center><w>Tubalkain.</w></center></nonum>
-Saa slaar Gud Herren Dig med Sorg og Gru
+Saa slaar Gud Herren Dig med Sorg og Gru.
 O Jubal, tænk paa Slægtens lange Jammer,
 den stred med Marken, førend Du blev fød.
-Jeg lod mit Hoved tjene Haand og Hammer -
+Jeg lod mit Hoved tjene Haand og Hammer —
 det er vor Lod at skaffe Munden Brød.
 
 <nonum><center><w>Jubal.</w></center></nonum>
@@ -218,7 +227,7 @@ og Eders Tale om det lyse Land.
 Jeg husker, dengang jeg var ganske lille,
 vi sov paa Jorden og gik klædt i Skind.
 Jeg mindes, tit naar det var sort og silde,
-at trætte, uden Føde vi sov ind.
+<pb n="16" facs="019.jpg"/>at trætte, uden Føde vi sov ind.
 Dreng blev jeg, og jeg mødte Angst i Øje
 for Rov, naar Lykken var den ene god —
 jeg hørte Skrig mod Herren i det høje,
@@ -241,7 +250,7 @@ søg ej de svundne, hvor kun Sorgen bor.
 <nonum><center><w>Jubal.</w></center></nonum>
 Nej, jeg vil gaa, som Solen gaar, tilbage
 til svundne Tiders og til Livsens Jord.
-Jeg er som Blomsten paa den haarde Ager,
+<pb n="17" facs="020.jpg"/>Jeg er som Blomsten paa den haarde Ager,
 naar ingen Vande siver om dens Rod,
 for Eders Glæder, det er mine Plager,
 og Eders Braad er Tornen i min Fod.
@@ -264,12 +273,13 @@ at dette Land skal ligge vest for Nod.
 Min Sjæl er stille Smil, naar jeg det tænker,
 den gaar foran mig til det fjærne Land,
 og tit, naar Aftensolen ned sig sænker,
-jeg synes, at jeg er den første Mand,
+<pb n="18" facs="021.jpg"/>jeg synes, at jeg er den første Mand,
 jeg hører Susen fra den store Have,
 sorgløs jeg grunder under gamle Trær —
 og naar jeg takker varmt for Drømmens Gave,
 da føler jeg, Gud Herren er mig nær.
-
+</poetry>
+<prose>
     Næste Morgen drog Jubal ud for at opsøge Eden.
 </prose>
 </body>
@@ -280,12 +290,13 @@ da føler jeg, Gud Herren er mig nær.
   <title><num>II</num>Jubal vandrede længe fremad, men han kunde intetsteds finde Landet, han søgte. Han kom til en Skov, hvor mange Fugle sang, og han sagde</title>
   <linktitle>I Landet Nod, II</linktitle>
   <source pages="19-20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
     Jubal vandrede længe fremad, men han kunde intetsteds finde Landet, han søgte. Han kom til en Skov, hvor mange Fugle sang, og han sagde:
-
+</prose>
+<poetry>
 Saavist som Saalen paa Sandalen flænges
 af Stok og Sten, er Vejen mer end lang.
 Saavist jeg aldrig mindre maatte længes
@@ -298,9 +309,11 @@ som naar jeg drømmer om den store Have,
 der yded mine Fædres Fader Læ,
 hvori jeg vaagner, fuld af Tak mod Jahve,
 og Solen skinner over Livsens Træ.
-
-    Og hans Øje fulgte en enkelt Fugl, og han sagde:
-
+</poetry>
+<prose>
+<pb n="20" facs="023.jpg"/>    Og hans Øje fulgte en enkelt Fugl, og han sagde:
+</prose>
+<poetry>
 Den bygger Rede i en runken Stamme,
 den samler Bær og Frø — den kender Frygt;
 dens Dag og Mandens Dag er jo den samme,
@@ -309,7 +322,8 @@ Det er som Edens Lunde med den drage,
 som deres Fryd i Brystets Boblen bor —
 men jeg maa gaa den lange Vej tilbage
 til svundne Tiders og til Livsens Jord.
-
+</poetry>
+<prose>
     Jubal sad længe og grundede; derpaa sagde han: »Jeg vil tage Fuglens Stemme og blive lykkelig som den.« Og han greb en Sten og dræbte Fuglen og dannede sig en Fløjte efter dens Strubes Lignelse.
 </prose>
 </body>
@@ -320,12 +334,13 @@ til svundne Tiders og til Livsens Jord.
   <title><num>III</num>En Dag kom Jubal til en stor Flod, og han stillede sin Tørst ved dens Vand og tvættede sine Fødder. Dernæst tog han sin Fløjte frem og spillede alle Skovens og Markens Melodier — og Edens Fred var i hans Hjerte. Men da han havde endt sit Spil, brast han i Graad, og han hulkede længe og sagde</title>
   <linktitle>I Landet Nod, III</linktitle>
   <source pages="21-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
     En Dag kom Jubal til en stor Flod, og han stillede sin Tørst ved dens Vand og tvættede sine Fødder. Dernæst tog han sin Fløjte frem og spillede alle Skovens og Markens Melodier — og Edens Fred var i hans Hjerte. Men da han havde endt sit Spil, brast han i Graad, og han hulkede længe og sagde:
-
+</prose>
+<poetry>
 Er Fred da Løgn? Jeg saa den jo med Øjet
 og hørte den, som om min Vej var endt;
 nu stirrer Sjælen vaandetung og bøjet
@@ -334,7 +349,7 @@ For Legen løfted den til Edens Have
 og fuld og stor den steg som Sol i Øst;
 nu støtter den sig oldingtræt ved Stave
 og hører kun sin Længsels høje Røst.
-Den skriger angst, og mere lydt den klager,
+<pb n="22" facs="025.jpg"/>Den skriger angst, og mere lydt den klager,
 end da jeg hjemme var i Landet Nod,
 som Sulten stærkere den trætte nager,
 naar han erindrer Føden, han forlod.
@@ -342,9 +357,10 @@ Den raaber, at det Land, hvortil den higer,
 som vakte den og som den ofte saa,
 tvinges den mod som Svende imod Piger —
 og at den dog ej mere tror derpaa.
-
+</poetry>
+<prose>
     Derpaa greb han atter sin Fløjte og spillede derpaa, som om Fløjten var Længselen selv.
-    Men da kom en ung Kvinde gaaende, hvem Tonerne drog; og da hun saa Jubal, stansede hun og spurgte: »Hvem er Du?« Han svarede: »Jeg er Jubal, Lamechs Søn i Landet Nod.« Da blev Pigen bleg og veg bort fra ham; men da han saa, at hun frygtede, spurgte han: »Hvorfor ræddes Du for mig?« Hun svarede: »Fordi Kain slog Abel ihjæl.« Da blev Jubal bedrøvet, og han udbrød: »Hvad kan vel jeg derfor, og hvad ved vel jeg derom?« Hun svarede: »Er Du fra Landet Nod, da er Du visselig af Kains Slægt, og det, at Kain dræbte Abel, er det værste, der er sket blandt Menneskene, siden Gud udjog dem af Edens Have.« »Det maa være hændet for længe siden.« »Ja,« sagde hun, »det er længe siden.« Men Jubal undredes og sagde: »Hvem er da Du og af hvad Slægt, siden Du mindes saa langt.« Hun svarede: Jeg er Noomi og er af Seths Slægt; men denne Søn gav Gud Eva, fordi Kain havde dræbt Abel; men hvorfor kommer Du her?« »Jeg søger tilbage til Eden ; ved Du, hvor det ligger?« Hun svarede: »Der er et Sted, hvor een Flod spredes i fire; der begynder Landet; men her sidder Du ved Pisons Bred, som er en af de fire; og gaar Du mod dens Vande, kommer du derhen.« Men Jubal svarede: »Jeg vil ikke til Eden nu, men før mig til din Faders Hus og lær mig din Slægts Visdom.« Og Kvinden førte ham til sin Faders Hus.
+    Men da kom en ung Kvinde gaaende, hvem Tonerne drog; og da hun saa Jubal, stansede hun og spurgte: »Hvem er Du?« Han svarede: »Jeg er Jubal, Lamechs Søn i Landet Nod.« Da blev Pigen bleg og veg bort fra ham; men da han saa, at hun frygtede, spurgte han: »Hvorfor ræddes Du for mig?« Hun svarede: »Fordi Kain slog Abel ihjæl.« Da blev Jubal bedrøvet, og han udbrød: »Hvad kan vel jeg derfor, og hvad ved vel jeg derom?« Hun svarede: »Er Du fra Landet Nod, da er Du visselig af Kains Slægt, og det, at Kain dræbte Abel, er det værste, der er sket blandt Menneskene, siden Gud udjog dem af Edens <pb n="23" facs="026.jpg"/>Have.« »Det maa være hændet for længe siden.« »Ja,« sagde hun, »det er længe siden.« Men Jubal undredes og sagde: »Hvem er da Du og af hvad Slægt, siden Du mindes saa langt.« Hun svarede: Jeg er Noomi og er af Seths Slægt; men denne Søn gav Gud Eva, fordi Kain havde dræbt Abel; men hvorfor kommer Du her?« »Jeg søger tilbage til Eden; ved Du, hvor det ligger?« Hun svarede: »Der er et Sted, hvor een Flod spredes i fire; der begynder Landet; men her sidder Du ved Pisons Bred, som er en af de fire; og gaar Du mod dens Vande, kommer du derhen.« Men Jubal svarede: »Jeg vil ikke til Eden nu, men før mig til din Faders Hus og lær mig din Slægts Visdom.« Og Kvinden førte ham til sin Faders Hus.
 </prose>
 </body>
 </text>
@@ -354,12 +370,13 @@ og at den dog ej mere tror derpaa.
   <title><num>IV</num>Dér blev Jubal længe, og Noomi fortalte ham om Verdens Skabelse, Menneskets Fald og Kains Brodermord og at der skulde komme en Mand, som var Herren, og Jubal frydede sig over hendes Visdom og sagde til hende</title>
   <linktitle>I Landet Nod, IV</linktitle>
   <source pages="24-26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
     Dér blev Jubal længe, og Noomi fortalte ham om Verdens Skabelse, Menneskets Fald og Kains Brodermord og at der skulde komme en Mand, som var Herren, og Jubal frydede sig over hendes Visdom og sagde til hende:
-
+</prose>
+<poetry>
 Se, Jorden var mig mørk og tom og øde,
 hungrig min Sjæl alt følte Dødens Gys —
 da kom din Aand, svanger paa Morgenrøde
@@ -369,7 +386,7 @@ mit Øje traadte paa den faste Grund;
 jeg skued store, vaade Taager glide
 paa Himlen i den første Morgenstund.
 Jeg følte Livet røre sig i Lunde,
-hvor Løv sprang ud og dækked spæde Dyr,
+<pb n="25" facs="028.jpg"/>hvor Løv sprang ud og dækked spæde Dyr,
 og Fisken spejded Vej i Hav og Sunde
 og Fugle suste frem saa tæt som Sky’r,
 og Lyset samled sig til Sol om Dagen,
@@ -392,7 +409,7 @@ og søge Landet, vi engang forlod.
 <nonum><center><w>Jubal.</w></center></nonum>
 Nej, jeg vil gaa den lange Vej tilbage
 til mine Fædres Jord, til Landet Nod;
-for Du, der viste Vejen mig til Eden,
+<pb n="26" facs="029.jpg"/>for Du, der viste Vejen mig til Eden,
 har ogsaa lært mig, hvor Keruben staar;
 men visselig engang vi vandrer heden,
 som Du har sagt, den store Skaber spaar.
@@ -408,7 +425,8 @@ Men jeg vil lege sødt for Jahves Øre,
 som Haabet han har givet os er sødt,
 og det skal træde ind ad aabne Døre
 til Kains Børn og gøre Hjærtet blødt.
-
+</poetry>
+<prose>
     Og Jubal tog Noomis Haand, og han tog hendes Faders og Brødres Hænder og bød dem Farvel. Derpaa gik han bort til Landet Nod.
     Men Noomi blev blegere Dag for Dag.
 </prose>
@@ -420,15 +438,16 @@ til Kains Børn og gøre Hjærtet blødt.
   <title><num>V</num>Da Jubal kom hjem, undredes Folket saare, og alle vilde vide, hvad han havde set. Han viste dem Fløjten og sagde: »Se, denne har jeg fundet,« og han spillede paa den, tænkende paa Noomi og hendes Ord, og sagde: »Se, dette har jeg hørt« — og de gik forundrede hver til sit</title>
   <linktitle>I Landet Nod, V</linktitle>
   <source pages="27-31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <prose>
     Da Jubal kom hjem, undredes Folket saare, og alle vilde vide, hvad han havde set. Han viste dem Fløjten og sagde: »Se, denne har jeg fundet,« og han spillede paa den, tænkende paa Noomi og hendes Ord, og sagde: »Se, dette har jeg hørt« — og de gik forundrede hver til sit.
     Derpaa gik Jubal til Tubalkains, sin Broders, Smedje og dannede sin Fløjte i Metal — og hver Dag gik han til Smedjen og udførte, hvad hans Broder paalagde ham.
-    Men en Dag, da mange vare til Stede og glædede sig ved hans Spil, sagde Tubalkain til ham': »Var Du i Eden?« og Jubal svarede: »Nej, for Keruben staar ved Indgangen og spærrer Vejen med sit Sværd,« og han fortalte dem alle Noomis Ord. Og Tubalkain sagde: »Jeg vidste vel, at derhen fører der ingen Vej«; men da rejste Jubal sig:
-
-Hør mig, I Sønner af Kain,
+    Men en Dag, da mange vare til Stede og glædede sig ved hans Spil, sagde Tubalkain til ham: »Var Du i Eden?« og Jubal svarede: »Nej, for Keruben staar ved Indgangen og spærrer Vejen med sit Sværd,« og han fortalte dem alle Noomis Ord. Og Tubalkain sagde: »Jeg vidste vel, at derhen fører der ingen Vej«; men da rejste Jubal sig:
+</prose>
+<poetry>
+<pb n="28" facs="031.jpg"/>Hør mig, I Sønner af Kain,
 der skal fødes en Mand som er Herren.
 
 Engang i de gryende Tider
@@ -441,7 +460,7 @@ han har Læber, der aldrig har dømt,
 han har Arme, der støtter den svage,
 og Hænder, der tage saa ømt.
 
-Han villøfte sin Røst for at kalde,
+Han vil løfte sin Røst for at kalde,
 fra Ager vi gaa og fra Fæ,
 ved Vejen vi samle os alle,
 for at se ham og falde paa Knæ.
@@ -451,7 +470,7 @@ og følge den skridendes Spor.
 Han vandrer fra Lande til Lande,
 og Skaren vil blande sig stor.
 
-Han giver os Brødet, vi spise,
+<pb n="29" facs="032.jpg"/>Han giver os Brødet, vi spise,
 han læger den saarede Fod,
 hans Ord er talende vise,
 hans Løfter er Lise og Mod.
@@ -463,13 +482,15 @@ Keruben vil sænke sit Sværd.
 
 Han hilser og viger til Side,
 vi staa paa den gamle Jord.
-Jeg svnger for Verden vide,
+Jeg synger for Verden vide,
 at Trøst af Kvide der gror.
-
+</poetry>
+<prose>
     Da sagde Tubalkain: »Saa ville vi bie,« og der kom nu stor Forventning blandt Folket.
-    Men naar Jubal fik de Tanker, at han kunde dø, forinden han blev ført til Eden, blev hans Sjæl greben af Sorg. Og i ensomme Stunder kom det ham under  tiden for, som om alt hvad han havde oplevet, kun var Drømme, og han forfærdedes for sig selv.
-    Men der kom ogsaa den Tid, da Jubal begyndte at anse sin Færd for Tant, og han forbandede det Haab, han selv havde faaet og givet andre, at det ikke vilde dø, men altid voksede frem i hans Sjæl igen. Og paa denne Tid kom en ung Mand til ham, der dyrkede sin Jord, og sagde, at han ligesom Jubal vilde drage ud, om ikke han kunde finde Eden. Da udbrød Jubal:
-
+    Men naar Jubal fik de Tanker, at han kunde dø, forinden han blev ført til Eden, blev hans Sjæl greben af Sorg. Og i ensomme Stunder kom det ham undertiden for, som om alt hvad han havde oplevet, kun var Drømme, og han forfærdedes for sig selv.
+    Men der kom ogsaa den Tid, da Jubal begyndte <pb n="30" facs="033.jpg"/>at anse sin Færd for Tant, og han forbandede det Haab, han selv havde faaet og givet andre, at det ikke vilde dø, men altid voksede frem i hans Sjæl igen. Og paa denne Tid kom en ung Mand til ham, der dyrkede sin Jord, og sagde, at han ligesom Jubal vilde drage ud, om ikke han kunde finde Eden. Da udbrød Jubal:
+</prose>
+<poetry>
 Bliv i dit Hus, læg bort din Vandringsstav,
 ti bedre er at raadne i sin Grav
 end bæres bort af Længslen i sit Bryst
@@ -485,7 +506,7 @@ Der vokser op en Urt i hver Mands Sind;
 den er saa fagergrøn og myg og lind,
 den er saa spæd, men dog saa frisk at se,
 naar skælvende den staar i Vintersne.
-Ryk op med Rode, Jord maa ikke nære den,
+<pb n="31" facs="034.jpg"/>Ryk op med Rode, Jord maa ikke nære den,
 tramp ned for Fode, hen paa Ild Du bære den,
 for allerlængst er dog de lange Stunder,
 man venter, Haabets Urt skal bære Frugt.
@@ -502,7 +523,8 @@ og allermørkest er de sene Stunder,
 naar Himlen over Taget ligger graa.
 Du har ej Høst at bringe ind derunder
 og fletter Svøber for Dig selv at slaa.
-
+</poetry>
+<prose>
     Jubal blev en gammel Mand, og den, han ventede, kom ikke i hans Dage, og han fik aldrig Edens Land at se. Men da han lukkede sine Øjne i Døden, sagde han: »Dog var Eden min Lykke.«
 </prose>
 </body>
@@ -524,7 +546,7 @@ og fletter Svøber for Dig selv at slaa.
   <linktitle>Stum Sorgen sad i Seerlæbens Viger</linktitle>
   <firstline>Stum Sorgen sad i Seerlæbens Viger</firstline>
   <source pages="35-36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -544,7 +566,7 @@ Og Saul gik ud til Sur og slog sin Fjende
 og fanged Mænd og Kvinder, Børn og Kvæg;
 han dræbte Mand, han dræbte Barn og Kvinde,
 men spared Kongen og det fede Kvæg.
-Og han, hvis Hoved over Folket knejste,
+<pb n="36" facs="039.jpg"/>Og han, hvis Hoved over Folket knejste,
 bøjed det her for Folkestormens Brus —
 da varsled Samuel, og bort han rejste,
 og aldrig mer han kom til Kongens Hus.
@@ -563,7 +585,7 @@ salv Isais, Bethlehemitens, Søn.«
   <linktitle>Tung Vreden hang — og mørk — paa Kongens Pande</linktitle>
   <firstline>Tung Vreden hang — og mørk — paa Kongens Pande</firstline>
   <source pages="37-38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -583,7 +605,7 @@ Nu er den Stund, da det er svært at raade;
 hvo, der kan tænke Frelse, sige frem.«
 »Jeg kender en, som være kan til Baade,
 han er hos Isai i Bethlehem.
-Det er en Mand, som er i Leg forfaren,
+<pb n="38" facs="041.jpg"/>Det er en Mand, som er i Leg forfaren,
 han spiller, saa de onde Aander flyr,
 han kender hvert et Lam i hele Skaren,
 han vogter imod Markens vilde Dyr.«
@@ -597,7 +619,7 @@ han kender hvert et Lam i hele Skaren,
 han vogter for sin Far i Bethlehem.«
 Og Kongen hævede den tunge Pande,
 læste i Blikket hele Folkets Bøn.
-»Saa lad ham komme hid til disse Lande
+»Saa lad ham komme hid til disse Lande;
 hent Isais, Bethlehemitens, Søn.«
 </poetry>
 </body>
@@ -610,7 +632,7 @@ hent Isais, Bethlehemitens, Søn.«
   <linktitle>Om Kongens Mund der laa et Smil og drømte</linktitle>
   <firstline>Om Kongens Mund der laa et Smil og drømte</firstline>
   <source pages="39-40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -629,7 +651,7 @@ skønt han var runden af den mindste Rod.
 Han hørte Tvivlen fra sin Tunge lyde
 og tie for den gamles faste Tro;
 og Tegn han saa og fik, der kunde byde
-hans Uro vorde fast og sikker Ro.
+<pb n="40" facs="043.jpg"/>hans Uro vorde fast og sikker Ro.
 Det var den Tid, da paa hans Læbe brændte
 viede Ord med ny og voldsom Glød,
 og undrende, hvorhen han Foden vendte,
@@ -644,7 +666,7 @@ og det var dette, Davids Strænge tolked,
 naar han slog Harpen med sin flinke Haand.
 Men naar han tav, strøg Kongen over Panden
 sin svære Haand, som om han vaagned brat,
-og alle syntes, at han blev en- anden;
+og alle syntes, at han blev en anden;
 vild var hans Tale, og hans Sjæl var Nat.
 »Hvor kan en Hyrde vække disse Minder,
 som ene bag den kaarnes Pande bor?
@@ -661,7 +683,7 @@ og vredt hans Næve til hans Værge for.
   <linktitle>Der fløj et Rygte indtil Rigets Grænse</linktitle>
   <firstline>Der fløj et Rygte indtil Rigets Grænse</firstline>
   <source pages="41-42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -683,8 +705,7 @@ han skued Davids Fryd, da han blev fejret,
 og vredt hans Næve til hans Værge fo’r.
 Blandt Mændene der var ej længer Glæde;
 de hørte, han om Natten vaagned brat,
-
-og sagde, naar han ikke var til Stede:
+<pb n="42" facs="045.jpg"/>og sagde, naar han ikke var til Stede:
 »En ond Guds Aand hans Legem har besat.«
 Men David kom, og Strængelegen slog han,
 og Drotten lytted med sin hele Hu:
@@ -703,7 +724,7 @@ og vilde Syner gennem Hjærnen fo’r;
 hans Blik blev skummelt og hans Sjæl forvirret,
 og for sig selv han mumled disse Ord:
 »Hvor kan en Hyrde vække disse Tanker?
-- - - - - - - - - - - - - - -
+— — — — — — — — — — — — — — —
 Han har dem selv — han kaaret er af Gud,«
 og Spydet fløj og spalted Væggens Planker,
 men ridsed ingen Rift i Davids Hud.
@@ -723,13 +744,13 @@ men ridsed ingen Rift i Davids Hud.
 <text id="hanseno2017111812">
 <head>
   <title><num>I</num>Søn, hvor Du er bleven gammel</title>
-  <subtitle>Judas og hans Moder</subtitle>
+  <subtitle><b>Judas og hans Moder</b></subtitle>
   <toctitle><num>I</num>Judas og hans Moder</toctitle>
   <indextitle>Judas og hans Moder</indextitle>
   <linktitle>Judas og hans Moder</linktitle>
   <firstline>Søn, hvor Du er bleven gammel</firstline>
   <source pages="45-48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -749,7 +770,7 @@ graanet har den Haar og Bryn.
 Moder, det er ikke Tiden,
 jeg har set et sælsomt Syn.
 
-<nonum><center><w>Moderen.</w></center></nonum>
+<pb n="46" facs="049.jpg"/><nonum><center><w>Moderen.</w></center></nonum>
 Syner har Dig aldrig skræmmet,
 selv Du skræmmer med din Sjæl.
 
@@ -772,7 +793,7 @@ Hvad der sov for sent at vækkes
 i min Sjæl i stille Haab,
 som naar brede Vinger strækkes,
 fra hans Læber fløj som Raab.
-Jeg var Frø blandt Sten paa Fjældet
+<pb n="47" facs="050.jpg"/>Jeg var Frø blandt Sten paa Fjældet,
 han var som et vældigt Træ.
 »Mester«, skreg jeg overvældet,
 og jeg kasted mig paa Knæ.
@@ -792,16 +813,16 @@ Og jeg tænkte, at Elias
 var kun lille som Profet,
 naar man Israels Messias
 med sit Øje havde set.
-Og min Sjæl var som forrevet,
+Og min Sjæl var som forrevet.
 og mit lyse Mod var kvalt.
-Jeg har-drømt, men han har levet,
+<pb n="48" facs="051.jpg"/>Jeg har drømt, men han har levet,
 jeg har tænkt, men han har talt.
 
 <nonum><center><w>Moderen.</w></center></nonum>
 Tal da, Søn!
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Jeg kan det ikke.
+            Jeg kan det ikke.
 Moder, jeg har set min Sjæl
 se paa mig med døde Blikke,
 syg og mørk og ond og fæl.
@@ -824,7 +845,7 @@ ham.
 <text id="hanseno2017111813">
 <head>
   <title><num>II</num>Er Du endnu hos den Mester</title>
-  <subtitle>Judas og Caiphas</subtitle>
+  <subtitle><b>Judas og Caiphas</b></subtitle>
   <toctitle><num>II</num>Judas og Caiphas</toctitle>
   <indextitle>Judas og Caiphas</indextitle>
   <linktitle>Judas og Caiphas</linktitle>
@@ -833,7 +854,7 @@ ham.
   <places>
     <place ref="nazareth" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -851,7 +872,7 @@ lyve har han lært Dig slet.
 Du er hos hin Galilæer,
 Josephs Søn fra Nazareth.
 
-<nonum><center><w>Judas.</w></center></nonum>
+<pb n="50" facs="053.jpg"/><nonum><center><w>Judas.</w></center></nonum>
 Josephs Søn? O hil Dig, vise!
 Sig mig, Caiphas, hvem er jeg?
 
@@ -859,11 +880,11 @@ Sig mig, Caiphas, hvem er jeg?
 Du er Judas.
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Hil Dig, vise!
+            Hil Dig, vise!
 Kender Du min Fader?
 
 <nonum><center><w>Caiphas.</w></center></nonum>
-                 Nej!
+                     Nej!
 
 <nonum><center><w>Judas.</w></center></nonum>
 Hans Du kender, alle kender
@@ -875,7 +896,7 @@ se, der kommer Guds Profet,
 Se, der kommer han, Elias,
 stor som før vi har ham set.
 
-<nonum><center><w>Caiphas.</w></center></nonum>
+<pb n="51" facs="054.jpg"/><nonum><center><w>Caiphas.</w></center></nonum>
 Folket fabler. Tør det prise
 ham, som kun bespotter Gud.
 
@@ -889,13 +910,13 @@ Djævle driver han ej ud.
 <text id="hanseno2017111814">
 <head>
   <title><num>III</num>Simon Peter, Simon Peter</title>
-  <subtitle>Judas</subtitle>
+  <subtitle><b>Judas</b></subtitle>
   <toctitle><num>III</num>Judas</toctitle>
   <indextitle>Judas</indextitle>
   <linktitle>Judas</linktitle>
   <firstline>Simon Peter, Simon Peter</firstline>
   <source pages="52-54"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -913,20 +934,20 @@ skulde dø med ham og mig.
 Ve mig, Ve, for hvad jeg haabed!
 O, nu standser man ham ej.
 »Hvem tror Verden mig at være,
-som den ser af Kød og Blod?«
+<pb n="53" facs="056.jpg"/>som den ser af Kød og Blod?«
 saa han spurgte sin kære —
 og jeg smilte, hvor jeg stod.
 »Snart Johannes, snart Elias
 kaldes Du af dette Folk,
 snart Profeten Jeremias,
 snart en anden Herrens Tolk.
-»1, hvem tror I mig at være,
+»I, hvem tror I mig at være,
 lad mig høre Eders Tro,«
 saa han spurgte sine kære
 og jeg vendte mig og lo,
 til jeg hørte, Simon talte
 lydende sit Indres Bud
-— at min Haand ham ikke kvalte
+— at min Haand ham ikke kvalte —
 »Du er Kristus, Søn af Gud.«
 Skreg jeg? eller skreg jeg ikke?
 Hørte nogen mine Ord?
@@ -936,8 +957,8 @@ Intet ved jeg, intet ved jeg,
 kun at Græsset var forbrændt,
 og jeg ved, at derfor led jeg,
 at mit Liv mig syntes endt.
-Og jeg ved, at <w>han</w> velsigned
-med en Røst saa fuld og skøn
+<pb n="54" facs="057.jpg"/>Og jeg ved, at <w>han</w> velsigned
+med en Røst saa fuld og skøn,
 at den ej hans egen ligned:
 »Salig Simon, Jonas’ Søn!
 Dette har Du selv ej fundet,
@@ -951,7 +972,7 @@ dette er Dig aabenbart.«
 <text id="hanseno2017111815">
 <head>
   <title><num>IV</num>Bylder slaa den unge Kvinde</title>
-  <subtitle>Judas</subtitle>
+  <subtitle><b>Judas</b></subtitle>
   <toctitle><num>IV</num>Judas</toctitle>
   <indextitle>Judas</indextitle>
   <linktitle>Judas</linktitle>
@@ -960,7 +981,7 @@ dette er Dig aabenbart.«
   <places>
     <place ref="jerusalem" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -978,7 +999,7 @@ paa sin Arm hun fremad skred.
 Døren ej jeg nænned lukke —
 og jeg stod saa nær derved.
 »Søger en af Simons Gæster,«
-sagde hun, »o, vis mig ham,
+<pb n="56" facs="059.jpg"/>sagde hun, »o, vis mig ham,
 ham, I kalder Eders Mester, —
 og jeg viste hende ham.
 Bylder slaa den unge Kvinde:
@@ -998,10 +1019,10 @@ for den Kærlighed, han nød.
 For hans Vælde over Sjæle
 gav jeg baade Liv og Død.
 Aa, de mumled og de stirred
-vredt paa Kvinden, hvor hun stod
+vredt paa Kvinden, hvor hun stod;
 og hun saa det, blev forvirret
 og krøb ind ved Mestrens Fod.
-»Mester«, sagde de, »hun kunde
+<pb n="57" facs="060.jpg"/>»Mester«, sagde de, »hun kunde
 Salven solgt for Penges Værd,
 mættet mange, mange Munde
 i Jerusalem og her.«
@@ -1024,13 +1045,13 @@ Du skal aldrig salves mer.
 <text id="hanseno2017111816">
 <head>
   <title><num>V</num>Skal Du holde Paaskehøjtid</title>
-  <subtitle>Judas og Caiphas</subtitle>
+  <subtitle><b>Judas og Caiphas</b></subtitle>
   <toctitle><num>V</num>Judas og Caiphas</toctitle>
   <indextitle>Judas og Caiphas</indextitle>
   <linktitle>Judas og Caiphas</linktitle>
   <firstline>Skal Du holde Paaskehøjtid</firstline>
   <source pages="58-60"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1050,11 +1071,11 @@ Du er vel endnu hos ham.
 Sært er Lammet jeg vil æde.
 Det er just dit Offerlam.
 
-<nonum><center><w>Caiphas.</w></center></nonum>
+<pb n="59" facs="062.jpg"/><nonum><center><w>Caiphas.</w></center></nonum>
 Jeg forstaar Dig ikke.
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Hil Dig,
+                   Hil Dig,
 vise! snart Du vil forstaa.
 Du har søgt mig længe, hvil Dig,
 længer skal Du ikke gaa.
@@ -1072,13 +1093,13 @@ Nu forstaar jeg, nu forstaar jeg,
 Du forlanger.
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Ingen Ting.
+            Ingen Ting.
 
-<nonum><center><w>Caiphas</w> <small>(tæller Penge op, rækker Judas).</small></center></nonum>
+<pb n="60" facs="063.jpg"/><nonum><center><w>Caiphas</w> <small>(tæller Penge op, rækker Judas).</small></center></nonum>
 Tag dem, tag dem kun.
 
 <nonum><center><w>Judas</w> <small>(ler).</small></center></nonum>
-Saa gaar jeg.
+                    Saa gaar jeg.
 
 <nonum><center><w>Caiphas.</w></center></nonum>
 Gaa kun, gaa kun — gaa og bring.
@@ -1087,7 +1108,7 @@ Gaa kun, gaa kun — gaa og bring.
 Hent ham!
 
 <nonum><center><w>Caiphas.</w></center></nonum>
-        Hvor skal vi ham hente?
+          Hvor skal vi ham hente?
 Skynd Dig, sig os Tid og Sted.
 
 <nonum><center><w>Judas.</w></center></nonum>
@@ -1095,7 +1116,7 @@ Til i Aften maa I vente —
 I Gethsemane.
 
 <nonum><center><w>Caiphas</w> <small>(gaar).</small></center></nonum>
-        Guds Fred.
+             Guds Fred.
 </poetry>
 </body>
 </text>
@@ -1103,13 +1124,13 @@ I Gethsemane.
 <text id="hanseno2017111817">
 <head>
   <title><num>VI</num>Søn, Du lider</title>
-  <subtitle>Judas og hans Moder</subtitle>
+  <subtitle><b>Judas og hans Moder</b></subtitle>
   <toctitle><num>VI</num>Judas og hans Moder</toctitle>
   <indextitle>Judas og hans Moder</indextitle>
   <linktitle>Judas og hans Moder</linktitle>
   <firstline>Søn, Du lider</firstline>
   <source pages="61-63"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1117,7 +1138,7 @@ I Gethsemane.
 Søn, Du lider.
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Moder, Moder.
+             Moder, Moder.
 
 <nonum><center><w>Moderen.</w></center></nonum>
 Søn, hvor er din Mester nu?
@@ -1125,17 +1146,19 @@ Søn, hvor er din Mester nu?
 <nonum><center><w>Judas.</w></center></nonum>
 Jeg har taget Afsked, Moder,
 jeg har ingen Mester nu.
-Moderen. Hvordan skiltes I?
-
-<nonum><center><w>Judas.</w></center></nonum>
-        Jeg kyssed
-ham — han saa bedrøvet ud.
 
 <nonum><center><w>Moderen.</w></center></nonum>
+Hvordan skiltes I?
+
+<nonum><center><w>Judas.</w></center></nonum>
+                Jeg kyssed
+ham — han saa bedrøvet ud.
+
+<pb n="62" facs="065.jpg"/><nonum><center><w>Moderen.</w></center></nonum>
 Hvad var sket forinden Kysset?
 
 <nonum><center><w>Judas.</w></center></nonum>
-Han blev kaldt for Søn af Gud.
+<w>Han</w> blev kaldt for Søn af Gud.
 
 <nonum><center><small>(Pause).</small></center></nonum>
 
@@ -1143,7 +1166,7 @@ Han blev kaldt for Søn af Gud.
 Kys mig, Judas.
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Moder, Moder.
+              Moder, Moder.
 
 <nonum><center><small>(Pause).</small></center></nonum>
 
@@ -1151,24 +1174,24 @@ Kys mig, Judas.
 Bort han jog Dig?
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Nej, — jeg — blev.
+                Nej, — jeg — blev.
 
 <nonum><center><w>Moderen.</w></center></nonum>
 Gik da han?
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Han førtes, Moder,
+           Han førtes, Moder,
 mange Mænd med Spyd ham drev.
 
-<nonum><center><w>Moderen.</w></center></nonum>
+<pb n="63" facs="066.jpg"/><nonum><center><w>Moderen.</w></center></nonum>
 Hjalp da ingen?
 
 <nonum><center><w>Judas.</w></center></nonum>
-        Han forbød det.
+              Han forbød det.
 Peter slog.
 
 <nonum><center><w>Moderen.</w></center></nonum>
-        Og ingen fler?
+          Og ingen fler?
 
 <nonum><center><w>Judas.</w></center></nonum>
 Ingen fler — ti han forbød det.
@@ -1189,24 +1212,24 @@ Judas, kys mig aldrig mer.
   <title>Epilog</title>
   <firstline>Ved Aakandesøen laa jeg</firstline>
   <source pages="64"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Ved Aakandesøen laa jeg,
-mens Timerne stille stod,
-med Skyggen omkring mit Hoved
-og Solen ved min Fod.
+<i>Ved Aakandesøen laa jeg,</i>
+<i>mens Timerne stille stod,</i>
+<i>med Skyggen omkring mit Hoved</i>
+<i>og Solen ved min Fod.</i>
 
-Og Støv havde hvid mig malet
-og Vejene gjort mig træt,
-og Skoven havde mig svalet
-med Løvets Aandedræt.
+<i>Og Støv havde hvid mig malet</i>
+<i>og Vejene gjort mig træt,</i>
+<i>og Skoven havde mig svalet</i>
+<i>med Løvets Aandedræt.</i>
 
-Og er jeg træt, saa bær mig,
-Du kølige Moder Jord.
-Jeg ligger jo ganske stille,
-og paa mig selv jeg tror.
+<i>Og er jeg træt, saa bær mig,</i>
+<i>Du kølige Moder Jord.</i>
+<i>Jeg ligger jo ganske stille,</i>
+<i>og paa mig selv jeg tror.</i>
 </poetry>
 </body>
 </text>

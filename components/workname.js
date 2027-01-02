@@ -5,6 +5,15 @@ import LangContext from '../common/LangContext.js';
 import _ from '../common/translations.js';
 import { formattedYear } from '../components/formatteddate.js';
 
+// Compare complete year labels so a single year never hides a wider span.
+const breadcrumbIncludesYear = (title, label) => {
+  const normalize = value => value.replace(/(\d{2})(\d{2})[-–](\d{2})\b/g, '$1$2–$1$3')
+    .replaceAll('-', '–');
+  const years = title?.match(/\b\d{4}(?:[-–](?:\d{4}|\d{2}))?\b/g) ?? [];
+  return title === label || title?.endsWith(` ${label}`) ||
+    years.some(year => normalize(year) === normalize(label));
+};
+
 const WorkName = ({ work, cursive = false, useTitle = 'title' }) => {
   const { year } = work;
   var titleTranslated = work[useTitle];
@@ -21,7 +30,7 @@ const WorkName = ({ work, cursive = false, useTitle = 'title' }) => {
     const label = formattedYear(year, lang);
     const yearInCrumb =
       useTitle === 'breadcrumbtitle' &&
-      (titleTranslated === label || titleTranslated?.endsWith(` ${label}`));
+      breadcrumbIncludesYear(titleTranslated, label);
     if (!yearInCrumb) {
       yearPart = <span>({label})</span>;
     }

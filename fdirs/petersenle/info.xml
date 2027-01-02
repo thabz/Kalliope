@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="petersenle" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Lauritz</firstname>
+    <lastname>Petersen</lastname>
+    <fullname>Lauritz Emil Petersen</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1868-03-20</date>
+      <place>Aalborg</place>
+    </born>
+    <dead>
+      <date>1951-09-29</date>
+      <place>Gentofte</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL beskriver både naturalistiske og lyriske fortællinger uden en entydig placering i en af katalogets perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Lauritz_Petersen</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>PLauritzPetersenf1868</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Ingen artikel om Lauritz Emil Petersen i bind 13.</checked-source>
+    <checked-source id="dbl2">Bind 18, s. 235–236, har en artikel om forfatteren i Rosekamps OCR-gengivelse. Ingen fuldstændig facsimile fundet til kontrol.</checked-source>
+    <checked-source id="salmonsen2">Intet opslag om Lauritz Emil Petersen i bind 19.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har et opslag om Peter Lauritz Petersen, en anden person.</checked-source>
+    <checked-source id="salmonsen4">Ingen artikel om Lauritz Emil Petersen i rækken under Petersen.</checked-source>
+    <note>DBL-artiklen afventer kontrol mod trykket. Erslew og Ehrencron-Müller dækker ikke forfatterens tid.</note>
+  </biography-status>
+</person>

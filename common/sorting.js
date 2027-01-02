@@ -21,9 +21,11 @@ const localesByLang = {
   nl: 'nl',
   no: 'nb-NO',
   oc: 'en',
+  pl: 'pl',
   ru: 'ru',
   sv: 'sv-SE',
   uk: 'uk',
+  zh: 'zh',
 };
 
 const localesByCountry = {

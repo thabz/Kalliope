@@ -193,7 +193,11 @@ Almindelige felter i `<workhead>`:
 - `<subtitle>`: valgfri undertitel. Kan ogsaa bestaa af flere `<line>` elementer.
 - `<toctitle>`: titel i indholdsfortegnelser, hvis den skal afvige fra `<title>`.
 - `<linktitle>`: titel i links, hvis den skal afvige.
-- `<breadcrumbtitle>`: titel i breadcrumbs, hvis den skal afvige.
+- `<breadcrumbtitle>` angiver en særskilt titel i brødkrummestien. Skriv
+  normalt kun bindbetegnelsen, fx `Første Bind`. Visningen tilføjer `<year>`.
+  Et årstal eller årsspænd, der allerede står i titlen, må kun vises én gang.
+  Har tidsskrift og bind samme årsspænd, vises det kun ved bindet. Bevar
+  forskellige tidsrum, fx `Taarnet (1893–1894) → Andet Bind (1894)`.
 - `<notes>`: noter om hele vaerket. `<note>` i `<workhead>` må ikke være tom;
   whitespace, kommentarer og tom typografisk markup tæller ikke som indhold.
   Korpustesten håndhæver reglen.
@@ -203,8 +207,8 @@ Almindelige felter i `<workhead>`:
 - `<pagebreaks/>`: erklærer, at alle interne sideskift i de inkluderede
   tekstkroppe er registreret med `<pb>`.
 - `<errata>`: eksplicit sidekontrol og eventuelle indførte trykte rettelsesark.
-- `<proofreadings>`: modelattester fra afsluttende, uafhængige
-  facsimilekorrekturer.
+- `<proofreadings>`: attester fra afsluttende facsimilekorrekturer med
+  modelnavn eller navn på den manuelle korrekturlæser.
 
 Et værks metadata kan have typevaliderede eksterne identifikatorer:
 
@@ -320,11 +324,27 @@ beholder med én eller flere attester:
 </proofreadings>
 ```
 
-Hver attest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
+En modelattest indeholder kun `model` og slutkontrollens tidspunkt i ISO 8601
 med tidszone. Brug det præcise modelnavn, hvis det kendes, ellers den
 dokumenterede modelfamilie, fx `Claude`. Brug `model="unknown"`, hvis navnet
 er ukendt eller ikke må offentliggøres. Manglende modelnavn alene forhindrer
 ikke attestation af en dokumenteret, bestået anden korrektur.
+
+Afsluttet manuel korrektur kan attesteres af redaktøren med `reviewer`
+i stedet for `model`:
+
+```xml
+<proofreadings>
+  <proofreading reviewer="Jesper Christensen"
+                datetime="2026-10-16T08:00:00+02:00"/>
+</proofreadings>
+```
+
+Angiv præcis én af `model` og `reviewer` pr. attest. Ved en senere bekræftelse
+af tidligere manuel korrektur er `datetime` bekræftelsens tidspunkt; det
+oprindelige korrekturtidspunkt må ikke gættes. En manuel attest angiver ikke,
+at en ny modelkorrektur er udført. Kontrol af rettelsesark registreres fortsat
+særskilt i `<errata>`.
 
 Der tilføjes ingen hash eller reference til en sidecarfil. En senere,
 bedre model kan tilføje en ny `<proofreading>`; tidligere attester bevares, og
@@ -968,6 +988,14 @@ manuelt kurateret og overskrives ikke af analyseværktøjet.
 kuraterede oplysninger altid tekster med eksisterende `<metre>` over. Den
 danske trykheuristik springer desuden tekster over, når tekstens eller digterens
 metadata angiver et andet sprog end `da`.
+
+### Kinesiske vers
+
+Kinesiske vers vises som udgangspunkt lodret. Brug
+`<poetry writing-mode="horizontal-tb">` på hver blok, når kilden har vandret
+skrift. Nummererede dele kan stå i samme blok med en blanklinje imellem.
+Sæt fx `<nonum><b>一</b></nonum>` på sin egen linje, så overskriften ikke
+tælles som vers.
 
 ### Automatisk strukturanalyse
 

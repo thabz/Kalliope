@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="herveydesaintdenys" country="fr" lang="fr" type="poet">
+  <!-- Navn, virke som sinolog og oversættelser: https://aibl.fr/academiciens-1663/hervey-de-saint-denys-marie-jean-leon-marquis-d/ -->
+  <!-- Livsdata og identifikatorer: https://www.wikidata.org/wiki/Q4786 -->
+  <name>
+    <firstname>Léon</firstname>
+    <lastname>d’Hervey de Saint-Denys</lastname>
+    <fullname>Marie-Jean-Léon, marquis d’Hervey de Saint-Denys</fullname>
+    <sortname>Hervey de Saint-Denys, Léon d’</sortname>
+  </name>
+  <period>
+    <born>
+      <date>1822-05-06</date>
+      <place>Paris</place>
+    </born>
+    <dead>
+      <date>1892-11-02</date>
+      <place>Paris</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Académie des Inscriptions et Belles-Lettres dokumenterer hans arbejde som sinolog og oversætter uden at placere ham i en fransk litterær retning."/>
+  <identifiers>
+    <wikidata>Q4786</wikidata>
+    <wikipedia-en>Marie-Jean-Léon, Marquis d'Hervey de Saint Denys</wikipedia-en>
+    <wikipedia-fr>Léon d'Hervey de Saint-Denys</wikipedia-fr>
+    <wikipedia-de>Léon d’Hervey de Saint-Denys</wikipedia-de>
+    <viaf>61651735</viaf>
+    <gnd>120315505</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <!-- https://runeberg.org/salmonsen/2/11/0377.html -->
+    <checked-source id="salmonsen2">Opslagsrækken har Hervey-Øerne mellem Hervé og Hervieu.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/26/0509.html -->
+    <checked-source id="salmonsen-supplement">Opslagsrækken går fra Herve til Herzberg.</checked-source>
+    <!-- https://runeberg.org/salmonsen/4/0713.html -->
+    <checked-source id="salmonsen4">Opslagsrækken har Hervey-øerne mellem Hervé og Hervieu.</checked-source>
+    <note>Ingen af de tre navnefølger har et personopslag om den franske sinolog Léon d’Hervey de Saint-Denys.</note>
+  </biography-status>
+</person>

@@ -45,9 +45,11 @@ const knownPoetLanguages = new Set([
   'is',
   'fo',
   'cs',
+  'pl',
   'hu',
   'ru',
   'uk',
+  'zh',
   'un',
   'it',
 ]);

@@ -493,6 +493,7 @@
 
   <define name="poetry">
     <element name="poetry">
+      <optional><attribute name="writing-mode"><value>horizontal-tb</value></attribute></optional>
       <optional><attribute name="facs"><text/></attribute></optional>
       <optional><attribute name="lang"><text/></attribute></optional>
       <optional><attribute name="font-size"><text/></attribute></optional>
@@ -656,9 +657,14 @@
   </define>
   <define name="proofreading">
     <element name="proofreading">
-      <attribute name="model">
-        <data type="string"><param name="minLength">1</param></data>
-      </attribute>
+      <choice>
+        <attribute name="model">
+          <data type="string"><param name="minLength">1</param></data>
+        </attribute>
+        <attribute name="reviewer">
+          <data type="string"><param name="minLength">1</param></data>
+        </attribute>
+      </choice>
       <attribute name="datetime"><data type="dateTime"/></attribute>
       <empty/>
     </element>
