@@ -4880,6 +4880,7 @@
     <name>Narbonne</name>
     <type>city</type>
     <parent ref="france"/>
+    <!-- Kilde: Andreas Munch, Kongedatterens Brudefart (1878), »Kjærlighedshoffet i Narbonne«. -->
   </place>
   <place id="nastrond">
     <name>Nåstrand</name>
@@ -7407,6 +7408,13 @@
     <parent ref="norway"/>
     <note>Stedet er sikkert fra titlen, men et egnet Wikidata-item for landskabet/lokaliteten blev ikke verificeret; stationen og sanatoriet er andre entiteter og bruges ikke.</note>
   </place>
+  <place id="tonsberg">
+    <name>Tønsberg</name>
+    <type>city</type>
+    <alias>Tunsberg</alias>
+    <parent ref="norway"/>
+    <!-- Kilde: Andreas Munch, Kongedatterens Brudefart (1878), »Kong Haakon bortlover sin Datter«. -->
+  </place>
   <place id="tornio">
     <name>Torneå</name>
     <wikidata>Q214021</wikidata>
@@ -7657,6 +7665,12 @@
     <alias>Valhalle</alias>
     <alias>Valhalla</alias>
     <alias>Walhalla</alias>
+  </place>
+  <place id="valladolid">
+    <name>Valladolid</name>
+    <type>city</type>
+    <parent ref="spain"/>
+    <!-- Kilde: Andreas Munch, Kongedatterens Brudefart (1878), »I Valladolid«. -->
   </place>
   <place id="vallekilde">
     <name>Vallekilde</name>
