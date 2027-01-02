@@ -1,5 +1,7 @@
 # Minerva 1792, bind 27–30
 
+[PR #3304](https://github.com/thabz/Kalliope/pull/3304)
+
 Årgangen rummer nu 65 hele bidrag fra alle tolv hæfter. Ni tidligere poster i februar, maj og juni er bevaret. Der er tilføjet 56. Fem bidrag er markeret som manglende i værkets indholdsfortegnelse og følges i [#3300](https://github.com/thabz/Kalliope/issues/3300) og [#3302](https://github.com/thabz/Kalliope/issues/3302). Derfor har årgangen fortsat status `incomplete`.
 
 Afgrænsningen følger [#2091](https://github.com/thabz/Kalliope/issues/2091). Alle fire bind er gennemgået for hele digte, versbidrag og fabler. Korte verscitater i udeladt prosa og eventuelle digte på omslag er ikke medtaget i noget af de fire bind. Omslag er ikke rekonstrueret efter registre.
