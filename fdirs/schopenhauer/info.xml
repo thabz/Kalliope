@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="schopenhauer" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Arthur</firstname>
+    <lastname>Schopenhauer</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1788-02-22</date>
+      <place>Danzig</place>
+    </born>
+    <dead>
+      <date>1860-09-21</date>
+      <place>Frankfurt am Main</place>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik</literary-periods>
+  <identifiers>
+    <wikidata>Q38193</wikidata>
+    <wikipedia-da>Arthur Schopenhauer</wikipedia-da>
+    <wikipedia-en>Arthur Schopenhauer</wikipedia-en>
+    <wikipedia-fr>Arthur Schopenhauer</wikipedia-fr>
+    <wikipedia-de>Arthur Schopenhauer</wikipedia-de>
+    <viaf>17229367</viaf>
+    <gnd>118610465</gnd>
+  </identifiers>
+</person>

@@ -83,8 +83,9 @@ gh issue list -R thabz/Kalliope --state open --label 'Stop tokenspild' \
   --search 'no:assignee' --limit 100 --json number,title,url
 ```
 
-Genoptag først en eventuel egen reservation og dens eksisterende gren eller
-PR. Ellers vælg tilfældigt blandt de ledige issues. Læs beskrivelse og
+Har du allerede en reservation, så vis linket og stop. Genoptag kun på
+udtrykkelig anmodning, og brug da den eksisterende gren eller PR.
+Uden reservation vælg tilfældigt blandt de ledige issues. Læs beskrivelse og
 kommentarer med `gh issue view NUMMER -R thabz/Kalliope --json title,body,comments,assignees`.
 Spring opgaver med igangværende arbejde eller utilgængelig kilde over.
 Stop med en kort besked, hvis ingen er ledige.
@@ -115,20 +116,9 @@ ved importen.
 
 ### 3. Reservér før du begynder
 
-Erstat NUMMER med issue-nummeret. Brug præcis én linje uden linjeskift.
-
-```sh
-besked=$(mktemp)
-printf '%s' '/claim' > "$besked"
-gh issue comment NUMMER -R thabz/Kalliope --body-file "$besked"
-rm "$besked"
-gh issue view NUMMER -R thabz/Kalliope --json state,labels,assignees
-```
-
-Gentag kun opslaget hvert tiende sekund i op til to minutter. Start først,
-når issuet fortsat er åbent, har mærket og kun du er tildelt. Fik en anden
-opgaven, så prøv en anden ledig opgave. Ved timeout eller uklar status skal
-du stoppe og oplyse issue-linket, så du ikke får to reservationer.
+Følg [reservation af issues i AGENTS.md](AGENTS.md#reservation-af-issues).
+Send `/claim`, og afvent både tildeling og 🚀 fra `github-actions[bot]` på
+din egen kommentar. Ved manglende bekræftelse stop og vis issue-linket.
 
 ### 4. Indsæt værket
 
@@ -172,4 +162,6 @@ Sæt mærket [Stop tokenspild](https://github.com/thabz/Kalliope/labels/Stop%20t
 på ét issue pr. værk med afklarede rettigheder, direkte offentlig kilde,
 digter-id og værk-id. Kontrollér først, at den komplette udgave er tilgængelig,
 og at facsimilerne for en scannet bog er publiceret. Enhver GitHub-bruger
-kan reservere et mærket issue. Fjern selv en forladt tildeling på GitHub.
+kan reservere et mærket issue. Følg manuelt op med bidragyderen efter
+14 dage uden synlige fremskridt, medmindre der er en åben PR. Fjern selv
+en forladt tildeling på GitHub. Reservationer udløber ikke automatisk.

@@ -107,6 +107,11 @@ def buildIdentifiersXml(poetId, wikidataId, doc)
   end
   addIdentifierNode(externalIds, 'P4359', 'gravsted-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P214', 'viaf', doc, new_identifiers)
+  doc.xpath('/person/identifiers/bnf | /person/identifiers/isni').each do |identifier|
+    new_identifiers.add_child("    ")
+    new_identifiers.add_child(identifier.dup)
+    new_identifiers.add_child("\n")
+  end
   addIdentifierNode(externalIds, 'P227', 'gnd', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P8313', 'lex-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P9466', 'teaterleksikon-lex-dk', doc, new_identifiers)

@@ -51,6 +51,19 @@ describe('subtitle slash warnings', () => {
   });
 });
 
+describe('duplicate footnote markers', () => {
+  const markers = data => findPoemLineFindingsInText({ file: 'work.xml', data: `<body>${data}</body>` })
+    .filter(issue => issue.rule === 'duplicate-footnote-marker');
+
+  it.each(['Ord*)<footnote>Note', 'Ord **) <footnote>Note', 'Ord*)\n<footnote>Note', '<footnote editorial="true">*) Note'])(
+    'flags %s', data => expect(markers(data + '</footnote>')).toHaveLength(1),
+  );
+
+  it('allows standalone markers, comments and ordinary footnotes', () => {
+    expect(markers('*) Ord<footnote>Note</footnote><!-- *)<footnote> -->')).toEqual([]);
+  });
+});
+
 describe('Check workfiles', () => {
   it.each(['title', 'toctitle', 'linktitle', 'indextitle'])(
     'rejects number-only %s even with another valid title field',

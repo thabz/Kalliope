@@ -3,25 +3,28 @@
 <workhead>
   <title>Mine Sange</title>
   <year>1896</year>
+  <pagebreaks/>
   <pictures>
-    <picture src="1896-p1.jpg">Titelbladet til <i>Mine Sange</i> (1896) lyder ,,Mine Sange // af Einar Christiansen / med Tegninger af / Carl Thomsen. // Udgivet af G. Paulis Kunstanstalt. / Det Hoffenbergske Etabl. - Kjøbenhavn 1896.''</picture>
+    <picture src="1896-p1.jpg">Titelbladet til <i>Mine Sange</i> (1896) lyder ,,Mine Sange // af Einar Christiansen / med Tegninger af / Carl Thomsen. // Udgivet af G. Paulis Kunstanstalt. / Det Hoffenbergske Etabl. — Kjøbenhavn 1896.''</picture>
   </pictures>
-  <source facsimile="130023414581_color" facsimile-pages-num="40" facsimile-pages-offset="6">Einar Christiansen: <i>Mine Sange</i>, G. Paulis Kunstanstalt, Kbh., 1896.</source>
+  <source facsimile="130023414581_color" facsimile-pages-num="38" facsimile-pages-offset="6">Einar Christiansen: <i>Mine Sange</i>, G. Paulis Kunstanstalt, Kbh., 1896.</source>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:20:47+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
 <text id="christiansen2019031001">
 <head>
-  <title>Erindrer Du vor første Stund?</title>
-  <toctitle><num>I.</num>Erindrer Du vor første Stund?</toctitle>
+  <title><num>I.</num>Erindrer Du vor første Stund?</title>
   <firstline>Erindrer Du vor første Stund?</firstline>
   <source pages="3"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Erindrer Du vor første Stund?
-- i Præstegaardens Elmelund,
+— i Præstegaardens Elmelund,
 hvor Vingefrøet dryssed;
 der spired Sange af min Mund,
 da din den havde kysset.
@@ -43,21 +46,20 @@ hvis Skjønhed aldrig ældes.
 
 <text id="christiansen2019031002">
 <head>
-  <title>Ak, vidste Du de Tanker, jeg sendte Dig hver Nat</title>
-  <toctitle><num>II.</num>Ak, vidste Du de Tanker, jeg sendte Dig hver Nat</toctitle>
+  <title><num>II.</num>Ak, vidste Du de Tanker, jeg sendte Dig hver Nat</title>
   <firstline>Ak, vidste Du de Tanker, jeg sendte Dig hver Nat</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Ak, vidste Du de Tanker, jeg sendte Dig hver Nat -!
+Ak, vidste Du de Tanker, jeg sendte Dig hver Nat —!
   jeg sov saa let og saa lidt.
 Jeg talte vore Minder som Gnieren sin Skat,
-jeg jog de tusind Ønsker i en hvirvlende Tagfat -
+jeg jog de tusind Ønsker i en hvirvlende Tagfat —
     de fløj — spørg ikke, hvor vidt!
 
-Jeg stirred fra min Kvist mod de tyste stjerners Gang —
+Jeg stirred fra min Kvist mod de tyste Stjerners Gang —
   hvor drejed Du Dig sindigt, o Jord!
 ,,I Morgen'' var som Digterens ufødte Sang:
 Forventningens Guld i dens glade Rythmer klang,
@@ -74,18 +76,17 @@ i kongelige Farver om mit trætte Hoved ned
 
 <text id="christiansen2019031003">
 <head>
-  <title>Jeg gik i den kølige Morgen</title>
-  <toctitle><num>III.</num>Jeg gik i den kølige Morgen</toctitle>
+  <title><num>III.</num>Jeg gik i den kølige Morgen</title>
   <firstline>Jeg gik i den kølige Morgen</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Jeg gik i den kølige Morgen
 og nød dens forjættende Pragt;
 jeg hørte dens stigende Lovsang
-- en tonende Regnbuepagt —
+— en tonende Regnbuepagt —
 mens Solen endnu knap var vaagen,
 og Stumper af Nattetaagen
 hang i dens straalende Dragt.
@@ -111,11 +112,10 @@ laa for mig med lys Horizont.
 
 <text id="christiansen2019031004">
 <head>
-  <title>Jeg husker dine Kjoler, hver enkelt især</title>
-  <toctitle><num>IV.</num>Jeg husker dine Kjoler, hver enkelt især</toctitle>
+  <title><num>IV.</num>Jeg husker dine Kjoler, hver enkelt især</title>
   <firstline>Jeg husker dine Kjoler, hver enkelt især</firstline>
   <source pages="9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -139,11 +139,10 @@ vor Fremtids det daglige Liv.
 
 <text id="christiansen2019031005">
 <head>
-  <title>Det var Uvejr — kan Du huske?</title>
-  <toctitle><num>V.</num>Det var Uvejr — kan Du huske?</toctitle>
+  <title><num>V.</num>Det var Uvejr — kan Du huske?</title>
   <firstline>Det var Uvejr — kan Du huske?</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -161,7 +160,7 @@ Solskin inde: Du og jeg!
 Roser foer for vrede Vinde,
 Bygen dræbte dem i Blinde,
 vore Roser vog den ej.
-Rind mod Kind vi smilte trygge,
+Kind mod Kind vi smilte trygge,
 medens Vejrets Asgaardsrej
 ødte Havens Sommerlykke.
 </poetry>
@@ -170,11 +169,10 @@ medens Vejrets Asgaardsrej
 
 <text id="christiansen2019031006">
 <head>
-  <title>Uforglemmelige Aftentimer</title>
-  <toctitle><num>VI.</num>Uforglemmelige Aftentimer</toctitle>
+  <title><num>VI.</num>Uforglemmelige Aftentimer</title>
   <firstline>Uforglemmelige Aftentimer</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -182,19 +180,19 @@ Uforglemmelige Aftentimer,
 naar vi vandred sammen Arm i Arm.
 Solen skrev i lange, blege Strimer
 sit Farvel paa Skyens uldne Sømme;
-fjernt i Vest blev Natten paa sin Aarm
+fjernt i Vest blev Natten paa sin Karm
 lydløst baaret frem af sine Drømme.
 Skridt for Skridt hun inddrog i sin Skygge
-himlens store, lyse Kirketelt
+Himlens store, lyse Kirketelt
 og besegled hvert et vundet Felt
 med sit Herskertegn, et Stjernesmykke.
 
 Op og ned vi gik, og Mørket drog os
 bort fra Verden, bort fra Tid og Rum.
 Stemning efter Stemning sødt betog os;
-Jord og himmel, Liv og Død vi drøfted,
+Jord og Himmel, Liv og Død vi drøfted,
 Elskovs rige Evangelium
-selv de største Gaaders Dække løfted,
+selv de største Gaaders Dække løfted.
 Nattens dybe Fred og Stjernechoret
 bar os ud i Evighedens Blaa:
 aldrig, aldrig kunde vi forgaa,
@@ -205,11 +203,10 @@ holdt vi blot den Tro, vi havde svoret.
 
 <text id="christiansen2019031007">
 <head>
-  <title>Tungt havde Dagen aandet, og nu var Natten saa hed</title>
-  <toctitle><num>VII.</num>Tungt havde Dagen aandet, og nu var Natten saa hed</toctitle>
+  <title><num>VII.</num>Tungt havde Dagen aandet, og nu var Natten saa hed</title>
   <firstline>Tungt havde Dagen aandet, og nu var Natten saa hed</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -238,11 +235,10 @@ men først da Solen var oppe, fik Du mit sidste Godnat.
 
 <text id="christiansen2019031008">
 <head>
-  <title>En Aftenstund endnu med Smil jeg mindes</title>
-  <toctitle><num>VIII.</num>En Aftenstund endnu med Smil jeg mindes</toctitle>
+  <title><num>VIII.</num>En Aftenstund endnu med Smil jeg mindes</title>
   <firstline>En Aftenstund endnu med Smil jeg mindes</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -251,8 +247,8 @@ Det blæste stærkt. Den vrede Vestenvind
 i Kirkemurens Vinkel jog os ind,
 om ikke der lidt Lunhed skulde findes.
 Op om din Skulder jeg min Frakke slog,
-dit stærke Legem ind mod mit jeg drog
-og nød profilens fine, zarte Tegning;
+dit slanke Legem ind mod mit jeg drog
+og nød Profilens fine, zarte Tegning;
 Du saae mod Skyernes det raske Tog,
 der fløj i Stumper under Blæstens Fejning.
 
@@ -263,7 +259,7 @@ her filosofisk — hist lidt sønderrevet.
 Jeg i dit Øre aandede den hen
 og spurgte, da Du bad mig: om igen! —
 ,,maaske Du fatter ej, hvortil jeg sigter?''
-Saa smiled Du og svared: ,,nej, min Ven;
+— Saa smiled Du og svared: ,,nej, min Ven;
 men netop derfor troer jeg, Du er Digter.''
 </poetry>
 </body>
@@ -271,27 +267,26 @@ men netop derfor troer jeg, Du er Digter.''
 
 <text id="christiansen2019031009">
 <head>
-  <title>Saa var det en Aften, at Præsten befol</title>
-  <toctitle><num>IX.</num>Saa var det en Aften, at Præsten befol</toctitle>
+  <title><num>IX.</num>Saa var det en Aften, at Præsten befol</title>
   <firstline>Saa var det en Aften, at Præsten befol</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa var det en Aften, at Præsten befol:
-,,nu ringer til Hvile den modige Sol!''
-- vi foer gjennem Haven og Naboens Vang,
+,,nu ringer til Hvile den mødige Sol!''
+— vi foer gjennem Haven og Naboens Vang,
                 vi løb og vi sprang
 til Diget, hvor Klokken i Træskuret hang.
 
-Vi lo! - hvor vi lo, da med vældige Greb
+Vi lo! — hvor vi lo, da med vældige Greb
 vi haled i Klokkens det flossede Reb.
 Først vugged den lydløst, men saa tog den paa
                 at kime og slaa,
 som skulde den selv og Alverden forgaa.
 
-Vi lo! - hvor vi lo! Du trak, og Du sled,
+Vi lo! — hvor vi lo! Du trak, og Du sled,
 saa Kinderne blussed og Haaret faldt ned.
 Og Hænderne foer om hinanden i Leg —
                 de sprang og de veg;
@@ -308,12 +303,11 @@ jeg tænker, vi stod der og kimed endnu.
 
 <text id="christiansen2019031010">
 <head>
-  <title>Orgelet suste og Sangen lød</title>
-  <toctitle><num>X.</num>Orgelet suste og Sangen lød</toctitle>
+  <title><num>X.</num>Orgelet suste og Sangen lød</title>
   <firstline>Orgelet suste og Sangen lød</firstline>
   <source pages="21"/>
   <keywords>kuplet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -345,18 +339,17 @@ og da den kyssed din bløde Kind,
 da tabte jeg Traaden i Præstens Spind.
 
 — ,,Dejlig er Jorden!''<note editorial="true">Ingemanns <xref poem="ingemann2005060701"/>.</note> — hvor Sangen dog lød!
-Højmessesol gjennem Kirken lød.
+Højmessesol gjennem Kirken flød.
 </poetry>
 </body>
 </text>
 
 <text id="christiansen2019031011">
 <head>
-  <title>Saa kom den sidste Aften -</title>
-  <toctitle><num>XII.</num>Saa kom den sidste Aften -</toctitle>
-  <firstline>Saa kom den sidste Aften -</firstline>
+  <title><num>XI.</num>Saa kom den sidste Aften — den sidste vi var sammen</title>
+  <firstline>Saa kom den sidste Aften — den sidste vi var sammen</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -374,7 +367,7 @@ Den endeløse Himmel hang lun og graa og stille
 med tusend matte Skyer i sit aftentunge Tjæld.
                     Lev vel!
 — en Stemning, træt som Aarets, naar det lakker imod Hæld,
-        som Sorgens, for den løsner Graadens Kilde.
+        som Sorgens, før den løsner Graadens Kilde.
 Højt paa en Tue sad Du, jeg hviled ved din Fod,
         kun faa var de Ord, der blev sagt;
 men aldrig vi hinanden dog saa fuldt og helt forstod
@@ -385,11 +378,10 @@ men aldrig vi hinanden dog saa fuldt og helt forstod
 
 <text id="christiansen2019031012">
 <head>
-  <title>Vi skiltes, vi skiltes!</title>
-  <toctitle><num>XIII.</num>Vi skiltes, vi skiltes!</toctitle>
+  <title><num>XII.</num>Vi skiltes, vi skiltes!</title>
   <firstline>Vi skiltes, vi skiltes!</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -409,14 +401,14 @@ en lys Silhouet.
 Du skar mig i Øjet,
 saa Taaren trængte paa;
 dog veed jeg, at jeg smiled,
-saa længe jeg Dig saae. -
+saa længe jeg Dig saae.
 
 Jeg stod i Agestolen
 med Ryggen mod Jens Kusk
 og holdt mig neppe oprejst
 for Vognens Hop og Rusk.
 Nu var Du som en Sneprik
-paa den grønklædte  Jord —
+paa den grønklædte Jord —
 saa drejed vi om Hjørnet
 ned ad Hulvejens Spor.
 
@@ -427,7 +419,7 @@ saa fattig og tom.
 Og Hulvejens Skygge
 mig mødte klam og kold —
 mens Du stod højt i Solen
-med din hvide parasol.
+med din hvide Parasol.
 </poetry>
 </body>
 </text>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="ewaldhf" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>H.F.</firstname>
+    <lastname>Ewald</lastname>
+    <fullname>Herman Frederik Ewald</fullname>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/EHFEwald.htm https://biografiskleksikon.lex.dk/H.F._Ewald -->
+  <period>
+    <born>
+      <date>1821-12-13</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1908-04-29</date>
+      <place>Fredensborg</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Dansk Forfatterleksikons registrering af bidragene i Nye Digtninger dokumenterer ingen sikker periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q5721524</wikidata>
+    <wikipedia-da>H.F. Ewald</wikipedia-da>
+    <danskforfatterleksikon-dk>EHFEwald</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

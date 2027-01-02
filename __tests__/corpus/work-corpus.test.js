@@ -251,7 +251,8 @@ describe('tracked work corpus', () => {
       const referenceDocument = parseWorkXml('<kalliopework/>');
       for (const note of getElementsByTagNames(workDocument, ['note', 'footnote'])) {
         editorialTitleIssues.push(...collectEditorialTitleIssues(filename, note));
-        if (getElementsByTagNames(note, ['a', 'xref']).some(link => link.hasAttribute('poem')) === false) continue;
+        if (!note.hasAttribute('unknown-original-by') &&
+            !getElementsByTagNames(note, ['a', 'xref']).some(link => link.hasAttribute('poem'))) continue;
         let owner = note.parentNode;
         while (owner != null && owner.hasAttribute?.('id') !== true) owner = owner.parentNode;
         const entry = referenceDocument.createElement('text');
@@ -400,7 +401,7 @@ describe('tracked work corpus', () => {
     expect(originalSearchIssues).toEqual([]);
   });
 
-  it('explains poem references and names translation source authors', () => {
+  it('requires empty unknown-original-by notes and explained poem references with translation authors', () => {
     expect(translationNoteIssues).toEqual([]);
   });
 

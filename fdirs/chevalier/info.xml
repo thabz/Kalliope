@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="chevalier" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Omer</firstname>
+    <lastname>Chevalier</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1860</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>fr-symbolisme</literary-periods>
+  <identifiers>
+    <wikidata>Q108449535</wikidata>
+    <viaf>164588125</viaf>
+    <bnf>cb12733624n</bnf>
+    <isni>0000000112847135</isni>
+    <danskforfatterleksikon-dk>u18469</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

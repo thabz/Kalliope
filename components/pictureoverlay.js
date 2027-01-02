@@ -150,9 +150,10 @@ const PictureOverlay = ({ pictures, startIndex, closeCallback }) => {
     e.stopPropagation();
   };
 
-  const onKeyUp = (e) => {
+  const onKeyDown = (e) => {
     if (
       e.defaultPrevented === true ||
+      e.repeat === true ||
       e.metaKey === true ||
       e.ctrlKey === true ||
       e.altKey === true ||
@@ -176,9 +177,9 @@ const PictureOverlay = ({ pictures, startIndex, closeCallback }) => {
   };
 
   useEffect(() => {
-    document.addEventListener('keyup', onKeyUp, true);
+    document.addEventListener('keydown', onKeyDown, true);
     return () => {
-      document.removeEventListener('keyup', onKeyUp, true);
+      document.removeEventListener('keydown', onKeyDown, true);
     };
   });
 

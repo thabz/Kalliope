@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="eriksholm" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Anders J.</firstname>
+    <lastname>Eriksholm</lastname>
+    <fullname>Anders Peter Jensen Eriksholm</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1870-05-07</date>
+      <place>Holbæk</place>
+    </born>
+    <dead>
+      <date>1944-03-07</date>
+      <place>Holbæk</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL beskriver digtene og de folkelige fortællinger uden en entydig litterær periodisering."/>
+  <identifiers>
+    <wikidata>Q76936963</wikidata>
+    <gravsted-dk>andersjeriksholm</gravsted-dk>
+    <viaf>4707171594750203380003</viaf>
+    <danskforfatterleksikon-dk>EAndersJEriksholm</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Intet opslag om Anders J. Eriksholm i bind 4.</checked-source>
+    <checked-source id="dbl2">Peder Hesselaas artikel i bind 6, s. 390–391, findes i Rosekamps OCR-gengivelse med læsefejl i bl.a. debuttitlen. Ingen fuldstændig facsimile fundet til kontrol.</checked-source>
+    <checked-source id="salmonsen2">Ingen personartikel under Eriksholm i bind 7.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Anders J. Eriksholm i bind 26.</checked-source>
+    <checked-source id="salmonsen4">Opslaget Eriksholm i E-afsnittet gælder en hovedgård.</checked-source>
+    <note>Ingen verificerbar gengivelse af artiklen fundet. Erslew og Ehrencron-Müller dækker ikke perioden.</note>
+  </biography-status>
+</person>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="abrahams" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Fritz</firstname>
+    <lastname>Abrahams</lastname>
+    <christened>Frederik Abrahams</christened>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/AFritzAbrahams.htm  -->
+  <period>
+    <born>
+      <date>1841</date>
+    </born>
+    <dead>
+      <date>1881-03-26</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Dansk Forfatterleksikons registrering af bidragene i Nye Digtninger dokumenterer ingen sikker periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>AFritzAbrahams</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-29">
+    <checked-source id="dbl1">Bind I har opslag om Charles, Johannes og Nicolai Christian Levin Abrahams, men intet om Fritz.</checked-source>
+    <checked-source id="dbl2">Bind I har en slægtsartikel og opslag om andre familiemedlemmer.</checked-source>
+    <checked-source id="salmonsen2">Bind I har opslag om Arthur, Johannes og Nicolai Christian Levin Abrahams.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Fritz Abrahams i bind XXVI.</checked-source>
+    <!-- https://runeberg.org/salmonsen/4/0017.html -->
+    <checked-source id="salmonsen4">Intet opslag mellem Abraham og Abraham’sen.</checked-source>
+    <note>Intet selvstændigt opslag om Frederik (Fritz) Abrahams, 1841–1881. Erslews supplement I går videre til Abrahamson uden en biografi om digteren.</note>
+  </biography-status>
+</person>

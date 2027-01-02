@@ -21,7 +21,11 @@ uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
 
 ## Afgræns serien før import
 
-Læs både årgangens issue, hovedissuet og kommentarer. Fasthold de bestilte
+Læs både årgangens issue, hovedissuet og kommentarerne til begge, også når
+brugeren kun nævner underissuet. Find hovedissuet via GitHubs overordnede
+issue eller en henvisning i beskrivelsen. Notér issue-numrene og de fælles
+aftaler om udvalg, id’er, faksimiler og fortsættelser i arbejdslisten.
+Fasthold de bestilte
 genrer og datoer. Skeln mellem kalenderår og trykt årgang. Fx dækker #2935
 Fædrelandet fra 1. januar til 31. december 1847 i serien
 `faedrelandet1834`. Kun lyrik og noveller er bestilt, inklusive oversættelser
@@ -152,12 +156,35 @@ samles kalenderåret i `fdirs/tidsskrifterdk/1847-faedrelandet.xml` med
   også anonyme bidrags træffere hos andre digtere mod hele tekster og kilder.
   Kontrollér ophav, oversætter, genoptryk og varianter. Følg XML-guidens
   id-regler for anonyme bidrag og AGENTS.md for førstetryk og originaler.
+  Brug `$add-translation-original` ved alle mulige oversættelser og
+  bearbejdelser. Afstem hele bindets arbejdsliste ved afleveringen,
+  også de bidrag hvor trykket kun oplyser forfatterens navn.
 - Følg fortsættelser bagud og fremad, også hen over nytår. Bevar hvert
   afsnit under udgivelsesnummeret og forbind med `series-prev` til det
   foregående tekst-id. Buildet supplerer modsat retning. Kontrollér
   afsnitstal, signaturer og tekstovergange. Hvis naboen uden for perioden
   endnu ikke er registreret, dokumentér nummer, dato og kilde til senere
   sammenkædning. Undgå opdigtede mål og spring over manglende led.
+
+## Bidrag i flere dele
+
+Læs seriens fællesindledning og sammenhold de enkelte dele på tværs af
+numre, før du fordeler overskrifter, prosa, mottoer og digte. En indledning
+kan forklare, hvem der har skrevet mottoerne, og hvad de hører til.
+
+- Registrér en selvstændig fællesindledning og de enkelte digterportrætter
+  som hver sin `<text>`. Angiv introduktionens forfatter som ophav og den
+  portrætterede digters person-id i `<keywords>`.
+- Knyt hvert `<epigraph>` til den tekst, det indleder. Hvis mottoet hører
+  til portrættet, skal dets kildehenvisning også stå dér. Kontrollér især
+  overgangen til det første digt.
+- Følg [Prosaafsnit](../../../docs/xml-work-format.md#prosaafsnit).
+  Kontrollér afsnitsgrænser, førstelinjeindryk og ekstra lodret afstand
+  hver for sig mod trykket, også efter overskrifter og ved sideskift.
+- Bevar nummeret som øverste sektion. Brug `<section level="2">` til
+  undersektioner og `<section level="3">` til næste niveau. Kontrollér i
+  den byggede indholdsfortegnelse, at underoverskrifterne er mindre, og
+  at næste nummer igen står på øverste niveau.
 
 ## Aflevering
 

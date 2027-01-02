@@ -21,6 +21,14 @@ uploader er ikke i sig selv belæg. Værknoten dannes automatisk.
 
 ## Scope
 
+For an issue-based import, read the issue and its comments before deciding
+what to include. Check both the GitHub parent relationship and links in the
+description for a parent issue. Read the parent and its comments even when
+the user supplied only the subissue. Record the issue numbers and the rules
+that affect selection, identifiers, facsimiles and continuations in the
+working checklist. If the issues conflict, flag the specific discrepancy
+before processing the affected material.
+
 Inventory the entire available PDF, including imperfect scans. For omitted
 contributions follow the exceptions below and docs/xml-work-format.md.
 
@@ -488,6 +496,33 @@ Use the exact model if available, otherwise the documented model family.
 Use `model="unknown"` if the name is unavailable or cannot be published.
 Missing model details alone must never block attestation or completion.
 Still verify the independent review, its scope, outcome and completion time.
+
+### Coordinating a volume across fresh contexts
+
+For large imports, follow the single-volume and workload rules in
+`AGENTS.md`. The coordinator keeps the scope of the whole assignment and
+tracks progress outside the conversation. Use the existing page inventory,
+findings register and review checkpoint below. Keep a short record of the
+active volume, assigned ranges, outstanding checks and next action alongside
+them. Update it at handoffs and consult it after context compaction.
+
+- Start each delegated task with a fresh context when available. Give the
+  agent the issue, worktree, source and page mapping, relevant instructions,
+  precise scope, editing permissions and expected output. Assign one owner
+  to local processing so overlapping queues cannot start.
+- Keep page images and full OCR logs with the agents inspecting them. Ask
+  for a short account of coverage, findings with page references, unresolved
+  questions and paths to evidence. Inspect disputed readings directly.
+- Give the independent reviewer the draft and facsimiles without the
+  producer's preferred readings. If splitting the review, cover every page
+  and assign responsibility for text spanning range boundaries. Keep the
+  reviewer read-only and have the same reviewer recheck corrections.
+- Before moving on, reconcile the ranges and findings against the current
+  XML, verify the checkpoint and check the requested deliverables. Record
+  any concrete blocker and continue independent work under `AGENTS.md`.
+
+If delegation is unavailable, retain the same records and arrange the
+independent pass in a different session or model as required above.
 
 ## 4. Ignore the PDF's existing OCR layer
 
@@ -1549,9 +1584,9 @@ not after every build.
 
 ## 17. Investigate translations and originals
 
-When the task includes inserting an identified original text for a translation,
-also use `$add-translation-original`; its rules govern version selection,
-source priority and the exact translation relation.
+Use `$add-translation-original` as soon as a possible translation or
+adaptation is discovered, even if the original is unknown. Follow its
+per-text inventory, second search for unresolved texts and final accounting.
 
 When a text appears to be translated, adapted or based on another work,
 actively investigate:

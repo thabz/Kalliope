@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="dethurah" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Christian Henrik</firstname>
+    <lastname>de Thurah</lastname>
+  </name>
+  <!-- https://runeberg.org/dbl/17/0369.html og https://biografiskleksikon.lex.dk/C.H._de_Thurah -->
+  <period>
+    <born>
+      <date>1830-07-09</date>
+      <place>Ribe</place>
+    </born>
+    <dead>
+      <date>1898-11-16</date>
+      <place>Hesselager</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-26" reason="Dansk biografisk Lexikon dokumenterer forfatterskabet uden entydig placering i en litterær periode."/>
+  <identifiers>
+    <wikidata>Q12305998</wikidata>
+    <wikipedia-da>Christian Henrik de Thurah (forfatter)</wikipedia-da>
+    <danskforfatterleksikon-dk>TCHdeThurah</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

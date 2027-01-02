@@ -4,9 +4,13 @@
   <title>Lyse Dage</title>
   <year>1890</year>
   <pictures>
-    <picture src="1890-p1.jpg">Titelbladet til <i>Lyse Dage</i> (1890) lyder ,,Zakarias Nielsen. / Lyse Dage. / Vers og Smaadigte / med Tegninger af / Chr. Blache, A. Dorph, Aage  Gjødesen, O. A. Hermansen, V. Irminger, Viggo Langer, A. Mackeprang, Alfr. Schmidt og Simon Simonsen. / Kjøbenhavn. / Andr. Schous Forlag. / Trykt hos J. Jørgensen &amp; Co. (M. A. Hannover).''.</picture>
+    <picture src="1890-p1.jpg">Titelbladet til <i>Lyse Dage</i> (1890) lyder ,,Zakarias Nielsen. / Lyse Dage. / Vers og Smaadigte / med Tegninger af / Chr. Blache, A. Dorph, Aage Gjødesen, O. A. Hermansen, V. Irminger, Viggo Langer, A. Mackeprang, Alfr. Schmidt og Simon Simonsen. / Kjøbenhavn. / Andr. Schous Forlag. / Trykt hos J. Jørgensen &amp; Co. (M. A. Hannover). / 1890.''.</picture>
   </pictures>
-  <source facsimile="115304005431_color" facsimile-pages-num="68" facsimile-pages-offset="8">Zakarias Nielsen: <i>Lyse Dage</i>, Andr. Schous Forlag, Kbh., 1890.</source>
+  <source facsimile="115304005431_color" facsimile-pages-num="66" facsimile-pages-offset="8">Zakarias Nielsen: <i>Lyse Dage</i>, Andr. Schous Forlag, Kbh., 1890.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:47:22+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -16,7 +20,7 @@
   <toctitle>Julen, med Tegning af Aage Gjødesen</toctitle>
   <firstline>Julen sig nærmer! Vi skimte alt</firstline>
   <source pages="1-2"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -25,7 +29,7 @@ dens Lys bag de taagede Dage.
 Aa, hvor tit bli’r ej Døgnene talt,
 som vi endnu har tilbage!
 Børnene juble: »O, dejlige Jul!«
-- Børn selv med graanede Isser -
+— Børn selv med graanede Isser —
 Mødrene sysle med Gaver i Skjul:
 Perlebaand, Dukker og Nisser.
 
@@ -33,12 +37,12 @@ Bonden slagter sin Gris til Jul,
 tinger med Brygger og Bager;
 Julebordet skal bugne af Sul,
 Godtøl og Kringler og Kager.
-Gulvet bli’r skruppet, og Dørtag og
+Gulvet bli’r skruppet, og Dørtag og Slaa
 skures i Stue og Køkken,
 Stadsvognen vaskes, og Hestene faa
 Striglerne tit over Ryggen.
 
-Købmanden pynter sin Bod med Flag,
+<pb n="2" facs="009.jpg"/>Købmanden pynter sin Bod med Flag,
 Sprællemænd, Heste og Hunde,
 Granerne segne for Øksernes Slag
 trindt om i Haver og Lunde.
@@ -51,7 +55,7 @@ Midt under Travlhedens Støj og Raab
 barnlig Hjærterne banke;
 selv den letsindige, larmende Hob
 aner dog Højtidens Tanke.
-Mangen, der raaber: »Korsfæst, korsfæst
+Mangen, der raaber: »Korsfæst, korsfæst!«
 ellers i Daarskabens Timer,
 bøjer sig lønlig for Julens Gæst,
 naar det fra Taarnene kimer.
@@ -74,14 +78,14 @@ gør næsten mig rent aflave!
   <toctitle>Snemanden, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Hver Dag, naar Flokken fra Skole gaar</firstline>
   <source pages="3"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hver Dag, naar Flokken fra Skole gaar,
 en Overhaling den hvide faar.
 
-Nu skal du ha’ ordentlig Klaps, min Ven:
+»Nu skal du ha’ ordentlig Klaps, min Ven:
 Se der har du den! . . . Og der har du den!«
 
 Men Boldene kline sig paa ham fast,
@@ -102,7 +106,7 @@ saa bliver man tykhudet pø om pø.
   <toctitle>Et Skriftemaal, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Fortæl mig nu, lille Marie, hvorfor</firstline>
   <source pages="4-6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -116,7 +120,7 @@ Vi legede nede i Haven,
 Frederikke og Ludvig og Svend og jeg;
 men Svend var vranten og gnaven.
 
-Vi legede, at vi var store Folk
+<pb n="5" facs="012.jpg"/>Vi legede, at vi var store Folk
 og kom i Besøg hos hinanden,
 Frederikke og Ludvig var gift, og hun
 var Konen, og han var Manden.
@@ -136,7 +140,7 @@ og rulled sig som en Kugle;
 saa skændte jeg paa ham og ruskede ham,
 men bare en lille Smule.
 
-Men tænk - saa sprang han op paa min Ryg
+Men tænk — saa sprang han op paa min Ryg
 og vilde igen ej mig slippe;
 han kneb mig i Øret og drillede mig
 og kaldte mig »Madam Santippe«.
@@ -146,14 +150,14 @@ Nu vil jeg ej følg’s med dig mere;
 for saadan gør ingen Ministerfolk,
 naar de gaar ud at spasere.«
 
-Saa smak han mig en paa Kinden her,
+<pb n="6" facs="013.jpg"/>Saa smak han mig en paa Kinden her,
 det saa da ogsaa Fredrikke;
 men jeg slog alligevel ikke igen,
-for det er stygt - er det ikke?
+for det er stygt — er det ikke?
 
 Jeg tog mig til Kinden og sagde blot
 i saadan lidt grædende Tone:
-»Og du er Minister og Danebrogsmand
+»Og <w>du</w> er Minister og Danebrogsmand
 og er saa styg ved din Kone . . .!«
 
 Saa rakte han Næse efter mig hen,
@@ -171,11 +175,11 @@ og saa var vi go’e Venner.
 
 <text id="nielsenz2019060604">
 <head>
-  <title>Ved Foraars tid</title>
+  <title>Ved Foraarstid</title>
   <toctitle>Ved Foraarstid, med Tegning af Viggo Langer</toctitle>
   <firstline>Skoven vinker lys og fager</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -183,14 +187,14 @@ Skoven vinker lys og fager,
 syrlig dufter Engens Drag,
 lune Vinde ilsomt jager
 over Fjord og Blomsterager.
-- Hvor du lokker, hvor du drager,
+— Hvor du lokker, hvor du drager,
     skønne, lyse Foraarsdag!
 
 Alt til Somrens Fest sig hæger,
 selv jeg hæger mig med Flid,
 skyder fra mig Sorgens Bæger
 og ved Vaarens Vin mig kvæger.
-- Hvor du frisker, hvor du læger,
+— Hvor du frisker, hvor du læger,
     varme, lyse Foraarstid!
 </poetry>
 </body>
@@ -200,15 +204,15 @@ og ved Vaarens Vin mig kvæger.
 <head>
   <title>Selvovervindelse</title>
   <toctitle>Selvovervindelse, med Tegning af Alfr. Schmidt</toctitle>
-  <firstline>Aha, det er Morgen!</firstline>
+  <firstline>Aha, det er Morgen! . . . Hvad, Klokken er syv!</firstline>
   <source pages="8-9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Aha, det er Morgen! . . . Hvad, Klokken er syv!
 Hvor Søvnen kan stjæle Tiden, den Tyv!
-- Saa maa jeg nok lette min tunge Krop
+— Saa maa jeg nok lette min tunge Krop
 og se, jeg kommer af Dynerne op.
 Aa, hvor jeg ellers dog hviler sødt!
 Her er saa fristende varmt og blødt.
@@ -225,7 +229,7 @@ Se, Solen titter igennem min Rude,
 og Spurvene kvidre saa glade der ude;
 ja Morgenens Friskhed kan nok opveje
 et døsigt Blund paa det bløde Leje.
-Jeg <w>maa</w> op, jeg <w>vil</w> op - - dog lad mig se,
+<pb n="9" facs="016.jpg"/>Jeg <w>maa</w> op, jeg <w>vil</w> op — — dog lad mig se,
 der fik jeg pludselig en Idé:
 Hvad om jeg søgte min Vilje at dæmpe,
 forsøgte en Gang mig selv at bekæmpe?
@@ -234,10 +238,10 @@ hvor svær end Kampen kan være at føre.
 
 Saa tog han omsider en kraftig Beslutning,
 der afskar alt videre Vrøvl og Prutning:
-han tvang sig - tvang sig ved anstrængt Flid
+han tvang sig — <w>tvang</w> sig ved anstrængt Flid
 til end at ligge en Times Tid;
 han steg derved udi egen Gunst:
-<w>den Selvovervindel se er dog en Kunst.</w>
+<w>den Selvovervindelse er dog en Kunst.</w>
 </poetry>
 </body>
 </text>
@@ -248,7 +252,7 @@ han steg derved udi egen Gunst:
   <toctitle>Mis som Spillemand, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Klaveret stod just aabent, og lille Mis sprang op</firstline>
   <source pages="10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -256,7 +260,7 @@ Klaveret stod just aabent, og lille Mis sprang op.
 Hej hvor det gik med Krumspring og snurrige Hop!
 Han trampede lystig paa <i>c</i> og <i>h</i> og <i>gis</i>,
 han troede sikkert, den tossede Mis,
-alt medens han hen over Tasterne gik
+alt medens han hen over Tasterne gik,
 at det var en mageløs dejlig Musik.
 
 Men Fader sidder inde bag den halvaabne Dør.
@@ -275,18 +279,18 @@ Mod Døren da han sender et ærgerligt Blik:
   <toctitle>Drengen og Faaret, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Se, Mette, her har jeg en Gulerod</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Se, Mette, her har jeg en Gulerod,
 en lækker Bid, som er værd at svælge!
-Og her er Toppen - vær nu saa god
+Og her er Toppen — vær nu saa god
 imellem Retterne selv at vælge!«
 
 Da valgte Faaret med hurtigt Skel,
 hvad der gik lettest og bedst i Kroppen,
-det vragede Roden - hvad synes I vel? -
+det vragede Roden — hvad synes I vel? —
 og gav sig til at gaa løs paa Toppen.
 
 Da tænkte Drengen, imens han sad
@@ -303,17 +307,17 @@ du er et forskrækkeligt Faarehoved!«
   <toctitle>Stærene paa Hjemrejse, med Tegning af O. A. Hermansen</toctitle>
   <firstline>Nu drage de milde Vinde i By</firstline>
   <source pages="12-13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Nu drage de milde Vinde i By
 der oppe i Nordens Lande,
 nu kommer der Uro i Vingen paa ny
-- af Sted mod de hjemlige Strande!
+— af Sted mod de hjemlige Strande!
 
 Hvor higer dog Hjærtet mod Hjemmets Land
-- det ligge i Sol eller Taage -!
+— det ligge i Sol eller Taage —!
 Aa, bare de nu har vor Kasse i Stand
 der hjemme ved Præstens Laage!
 
@@ -327,9 +331,9 @@ vi helme ej, før han er slagen.
 Men bare vi selv maa være i Ro
 for Drengenes Stenkast og Jagen!
 
-Aa, gid man vil unde os rolige Kaar,
+<pb n="13" facs="020.jpg"/>Aa, gid man vil unde os rolige Kaar,
 vi intet os ønske heller;
-vi love til Gengæld - saa vidt vi formaar
+vi love til Gengæld — saa vidt vi formaar —
 at blive fra Præstens Moreller.
 
 Og flinkt skal vi fløjte i Have og Skov
@@ -357,7 +361,7 @@ og fred om vor Kasse paa Muren!
   <firstline>Nu frem med det svære »Artolleri«</firstline>
   <source pages="14-15"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -367,7 +371,7 @@ Forhandlingens Vrøvl maa være forbi;
 thi gaa vi nu paa som Løver!«
 
 Og frem det gik under Pilenes Tag
-med Plurra og Sangens Tone.
+med Hurra og Sangens Tone.
 »Se, Gutter, hist vajer Fæstningens Flag,
 nu gælder det: Plat eller Krone!«
 
@@ -376,7 +380,7 @@ Smaafuglene Vingerne spænde,
 en Ko fik ondt i Maven af Skræk
 og løb en Gris over Ende.
 
-»Nu først,« saa lød Generalens Ord,
+<pb n="15" facs="022.jpg"/>»Nu først,« saa lød Generalens Ord,
 »skal Skytset mod Volden rase,
 bagefter, naar den er jævnet med Jord,
 skal Taarnet til Støv vi mase.
@@ -389,17 +393,17 @@ kan hænd’s, De fik strøget Flaget.«
 »Hurra!« der raabes fra højre Fløj,
 »Hurra!« saa lyder i Kor det.
 »Vær stille, Soldater, gør ingen Støj!
-Giv Agt - Kartoven har Ordet!«
+Giv Agt — Kartoven har Ordet!«
 
 Da lyder det første, dundrende Brag,
 og Røgen slaar ud sine Krøller.
 Ak, Maren revnede for og bag
 og vendte en halv Snes Møller!
 
-Men se - det blev dog et stolt Minut,
+Men se — det blev dog et stolt Minut,
 Generalen tren frem for Geleddet:
-»Vi drage tilbage - vort Skyts er kaput,
-men Æren, Æren er reddet!«
+»Vi drage tilbage — vort Skyts er kaput,
+<w>men Æren, Æren er reddet!</w>«
 </poetry>
 </body>
 </text>
@@ -410,14 +414,14 @@ men Æren, Æren er reddet!«
   <toctitle>I Stormen, med 2 Tegninger af Chr. Blache</toctitle>
   <firstline>Det rusked i Træer, det knaged i Tag</firstline>
   <source pages="16-18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Det rusked i Træer, det knaged i Tag,
 og Dørene klaprede Slag i Slag
 paa Fiskerhytten ved Stranden.
-- Det var ved Midnat, en Kvinde sad
+— Det var ved Midnat, en Kvinde sad
 ved Bibelbogen og græd og bad
 i Angest for Sønnen og Manden.
 
@@ -428,7 +432,7 @@ Snart ned i Dybet, snart atter op
 gik Farten, mens over Mastetop
 Braadsøerne sprøjtede Fraaden.
 
-»Ret aldrig jeg mindes en Nat saa stræng.
+<pb n="17" facs="024.jpg"/>»Ret aldrig jeg mindes en Nat saa stræng.
 Hvad tror du, hun tænker der hjemme, min Dreng,
 om Stillingen rigtig hun vidste?
 Naa, <w>mig</w> kan det være det samme med,
@@ -437,15 +441,15 @@ men skulde sin Dreng hun miste . . .
 
 Se saa! . . . der knækkede Mast og Ror!
 Kom, Dreng, og læs os et Fadervor!
-Vorherre din Røst vil kende.
-Dig hytter han vel; men jeg siger dig kuns,
+Vorherre <w>din</w> Røst vil kende.
+<w>Dig</w> hytter han vel; men jeg siger dig kuns,
 at hvis jeg selv skulde gaa til Bunds,
 <w>saa sørger du godt for hende</w> . . .!«
 
 Uvejret ta’r til. Det gryr ad Dag,
 se, Maagerne kredse om Baadens Vrag
 og Rædsel og Død bebude.
-Da kyder med et over Havet et Skrig:
+Da lyder med et over Havet et Skrig:
 »O, hjælpe os Gud i Himmerig,
 nu fyldes . . . nu synker vor Skude!«
 
@@ -456,10 +460,10 @@ til Stranden hun iled og stirrede ud,
 som aldrig før hun bad til Gud
 om Hjælp for de nødstedte Sjæle.
 
-Og Stormen stilner omsider sin Fart,
+<pb n="18" facs="025.jpg"/>Og Stormen stilner omsider sin Fart,
 paa Strandbredden flokkes en Klynge, og snart
 en Redningsjolle udsendes.
-Og se - der flyder den knækkede Mast,
+Og se — der flyder den knækkede Mast,
 hvortil de tvende har klynget sig fast,
 Ulykken til Frelse nu vendes.
 
@@ -479,7 +483,7 @@ Umagen var ens for Vorherre.«
   <toctitle>Ved Hundehuset, med Tegning af A. Dorph</toctitle>
   <firstline>Mens Hektor gør i Byen en Runde</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -491,7 +495,7 @@ de taale ej Gæster i deres Logi.
 Da Hektor kommer fra Turen tilbage,
 han rejser Børster og glor en Stund:
 Nej, har man dog nogen Sinde hørt Mage,
-- at saadan en Hvalp vil spille Hund!
+— at saadan en Hvalp vil spille Hund!
 </poetry>
 </body>
 </text>
@@ -502,11 +506,11 @@ Nej, har man dog nogen Sinde hørt Mage,
   <toctitle>Katten og Rotten, med 2 Tegninger af Alfr. Schmidt</toctitle>
   <firstline>Hvor jeg dog dig elsker højt!</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-»Hvor jeg dog dig elsker højt!
+»Hvor jeg dog dig elsker højt!«
 sagde Katten.
 »Jeg har siddet ved dit Hul
 hele Natten.
@@ -533,7 +537,7 @@ søde Misse!«
   <toctitle>Drengen og Ulven, med 2 Tegninger af O. A. Hermansen</toctitle>
   <firstline>Nys Far og Mor er gaaet til Skovs</firstline>
   <source pages="21-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -552,7 +556,7 @@ den lille, kvabsede Tulle;
 han vugger og synger med tænksomt Sind,
 men gyser imellem af Kulde.
 
-Thi Vinden skriger med vilde Hvin,
+<pb n="22" facs="029.jpg"/>Thi Vinden skriger med vilde Hvin,
 og Frosten knitrer der ude,
 Smaafuglene ængstelig pippe og slaa
 med Vingen mod frosne Rude.
@@ -564,12 +568,12 @@ skal Bror nok Stumpen skærme.«
 
 Da høres med et en snøftende Lyd,
 ved Døren det lirker og rager,
-- den aabnes, et Hoved, graat og vildt,
+— den aabnes, et Hoved, graat og vildt,
 med Angest og Gru han opdager.
 
 »En Ulv!« han skriger, af Rædsel bleg,
 og springer fra Stolens Sæde.
-Men Ulven sig nærmer. »Ja vel, min Gut,
+Men Ulven sig nærmer: »Ja vel, min Gut,
 jeg vil jer kun begge æde.«
 
 Den kaster paa Vuggen et graadigt Blik,
@@ -587,14 +591,14 @@ den snøfter af alle Kræfter,
 tilbage den rykker sig Skridt for Skridt,
 men Drengen følger bagefter.
 
-Og dybere, dybere Drengens Arm
+<pb n="23" facs="030.jpg"/>Og dybere, dybere Drengens Arm
 sig borer i Ulvegabet,
 halv kvalt naa’r Dyret, af Drengen fulgt,
 helt om i Krogen ved Skabet.
 
 Mens Øjnene rulle, røde som Blod,
-og Fraaden i Flalsen raller,
-den fægter med Labben; - til sidst mod Gulv
+og Fraaden i Halsen raller,
+den fægter med Labben; — til sidst mod Gulv
 saa død som en Sten den falder.
 
 Men da er og Drengens Kraft udtømt,
@@ -603,7 +607,7 @@ mens Søsterlil, vækket af Kampens Støj,
 i Vuggen urolig klynker.
 
 Da styrte Fader og Moder ind
-- fra Skoven de Ulven opdaged -
+— fra Skoven de Ulven opdaged —
 »Aa, Børn!« de raabe og stirre omkring,
 »hvad Ende har dette dog taget?«
 
@@ -621,7 +625,7 @@ og siger med tindrende Blikke:
   <toctitle>Tyrk paa Rejse, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Hvor Tyrk dog er køjter, naar han er paa Rejser!</firstline>
   <source pages="24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -629,7 +633,7 @@ Hvor Tyrk dog er køjter, naar han er paa Rejser!
 Her ser du, hvordan han sidder og knejser.
 
 Se bare, hvordan han af Vigtighed strutter,
-se Ørerne blot - disse lodne Tutter!
+se Ørerne blot — disse lodne Tutter!
 
 Han knurrer gnavent, naar Vognen støder,
 og raaber »Varsko!« til hvem han møder.
@@ -640,8 +644,8 @@ Han følger Hesten med skarpe Blikke:
 Saa kror han stolt sig paa Kuskepladsen,
 han mener, han styrer hele Stadsen.
 
-Lidt Stormod beundre vi alle hemmelig;
-men være saa vigtig - uh fy, det er væmmelig!
+<w>Lidt</w> Stormod beundre vi alle hemmelig;
+men være <w>saa</w> vigtig — uh fy, det er væmmelig!
 </poetry>
 </body>
 </text>
@@ -653,7 +657,7 @@ men være saa vigtig - uh fy, det er væmmelig!
   <toctitle>Liden Freja, med Tegning af O. A. Hermansen</toctitle>
   <firstline>Skøn Freja var saa fin en Hund</firstline>
   <source pages="25-28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -677,7 +681,7 @@ jeg Strøg og Klap lod skifte,
 da kunde Halekrøllen gaa
 ret som en Fryndsevifte.
 
-Jeg mindes, hvor hun bjæffed glad,
+<pb n="26" facs="033.jpg"/>Jeg mindes, hvor hun bjæffed glad,
 naar hjem jeg kom fra Byen,
 helt ellevild hun smed sig ned
 og hylede i Skyen.
@@ -703,16 +707,16 @@ saa løndomsfuld og ruged.
 i hendes Favn og suged!
 
 (Sligt hændtes nu for Resten tit
-- <w>for ofte</w>, maa jeg klage -;
+— <w>for ofte</w>, maa jeg klage —;
 men Flokken kom sædvanligvis
 igen lidt brat af Dage.)
 
 »Ak, Freja, vil du nu igen
 den Kval mit Hjærte volde!«
-Flun slikkede min Haand og bad
+— Hun slikkede min Haand og bad:
 »Aa, lad mig dem beholde!«
 
-Jeg kløede min Nakke lidt
+<pb n="27" facs="034.jpg"/>Jeg kløede min Nakke lidt
 og lod i Ro dem drikke.
 Saa tog jeg en og bar den bort,
 den savnedes slet ikke.
@@ -747,7 +751,7 @@ omsider Stedet funden
 og gravet op sit døde Barn,
 mens Natten stilt var runden.
 
-Saa havde hun til Laden søgt
+<pb n="28" facs="035.jpg"/>Saa havde hun til Laden søgt
 ad Snigvej med den bitte
 og gravet sig i Halmen ind:
 »Her skal han ej mig hitte.«
@@ -759,7 +763,7 @@ min egen lille Unge!«
 
 Da anden Gang jeg Spaden tog,
 jeg var saa tung i Sindet.
-- Forunderligt, hvor sligt et Træk
+— Forunderligt, hvor sligt et Træk
 sig prænter dybt i Mindet!
 </poetry>
 </body>
@@ -775,7 +779,7 @@ sig prænter dybt i Mindet!
     <place ref="paris" relation="mentioned"/>
     <place ref="randers" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -791,7 +795,7 @@ Og saa som Hr. Snap synes bedst om Danskerne,
 han vrager den franske
 og snapper Handskerne.
 
-Hvor er den Langemand blød og lind!
+<pb n="30" facs="037.jpg"/>Hvor er den Langemand blød og lind!
 Han rækker og strækker
 og rusker og trækker,
 saa Fingeren brister, det arme Skind.
@@ -815,12 +819,12 @@ som om han med et en Tanke fik:
   <toctitle>Ærtetyvene, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>I Haven havde jeg Ærter lagt</firstline>
   <source pages="31-33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 I Haven havde jeg Ærter lagt,
-- det var af de rigtig fine og ægte;
+— det var af de rigtig fine og ægte;
 men Spurvene tog dem, de Tyveknægte.
 
 Saa maatte jeg sætte en Kat paa Vagt,
@@ -835,10 +839,10 @@ og der kom tvende, og der kom flere.
 »Men hvordan er dette her dog fat?
 De ænse jo ikke det mindste min Kat!
 
-En piller ved Poterne nok saa tryg,
+<pb n="32" facs="039.jpg"/>En piller ved Poterne nok saa tryg,
 en anden sætter sig paa dens Ryg,
 en hopper lige for Næsen hen,
-- jo, det er en dejlig Missekat, den!«
+— jo, det er en dejlig Missekat, den!«
 
 Men saa blev jeg vred og tænkte: Ja, ja,
 nu skal jeg vist rigtig pudse jer a’!
@@ -854,14 +858,14 @@ Men just som Mogens allerbedst sidder,
 han hører omkring sig en lystig Kvidder;
 thi Spurvene anede ingen Ting,
 de hoppede næsvist om som før;
-men vips! - der gjorde Mogens et Spring,
+men vips! — der gjorde Mogens et Spring,
 og en sad fangen mellem hans Klør.
 
 Hvor Stakkelen sprælled! Jeg tænkte: »Nu ja,
 du kunde saamænd ha’ blevet derfra!
 Men da jeg saa hørte, hvor angest den peb,
 begyndte mit Hjærte dog lidt at bæve,
-og en, to, tre - jeg gjorde et Greb,
+og en, to, tre — jeg gjorde et Greb,
 og Fuglen sad i min hule Næve.
 Jeg holdt den fangen en lille Stund
 og lod den kvæge sig af min Mund,
@@ -869,12 +873,12 @@ jeg glattede Fjerene paa dens Krop
 og lod den saa atter til Vejrs gaa op,
 idet jeg sagde helt strængt og vredt:
 
-»Nu vil jeg kun sige dig et, min Ven:
+<pb n="33" facs="040.jpg"/>»Nu vil jeg kun sige dig et, min Ven:
 at hvis du prøver at komme igen,
 saa bliver du plukket og <w>maset</w> og <w>ædt!</w>
 Og hils de andre saa oppe i Træerne
 og sig, at Mogens er altid paa Tæerne.
-Og naar I saa huske paa Faren og Smerterne
+Og naar I saa huske paa Faren og Smerterne,
 saa tænker jeg vel, I kan blive fra Ærterne!«
 </poetry>
 </body>
@@ -886,7 +890,7 @@ saa tænker jeg vel, I kan blive fra Ærterne!«
   <toctitle>Katten og Ællingen, med Tegning af Simon Simonsen</toctitle>
   <firstline>Der hang en løjerlig laadden Krog</firstline>
   <source pages="34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -909,7 +913,7 @@ jeg skulde lad’t være at bide paa Krogen.«
   <toctitle>En Vandingstur, med Tegning af V. Irminger</toctitle>
   <firstline>Med tørstende Muler nys Øgene stod</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -937,7 +941,7 @@ Hurra for Kilden i Dalen!
   <toctitle>Den gamle Stenslager, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Der sidder han henne, det gamle Pus</firstline>
   <source pages="36-37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -952,7 +956,7 @@ Halvt hældende op mod det store Træ
 staar Langhalms-Skærmen og yder ham Læ
 for Regnens Draaber og Blæsten.
 Ved Siden til højre hans Madkurv staar
-- imellem han ta’r sig en lille Taar,
+— imellem han ta’r sig en lille Taar,
 den varmer der inde bag Vesten.
 
 Paa Vejen ruller der Læs paa Læs,
@@ -960,16 +964,16 @@ snart kommer en Bonde med Svin og Gæs
 og snart en Slagter med »Kalle«.
 Den gamle tager i Huen et Tag
 og nikker og hilser: »Goddag, Goddag!«
-- han kender dem magelig alle.
+— han kender dem magelig alle.
 
 »Ja, det er nok mig, I takke kan,
 at Vejen er lavet saa godt i Stand,
 I skylder mig mer, end I tænker.«
-- Saa smiler i Skægget han stolt og klog
+— Saa smiler i Skægget han stolt og klog
 og retter i Vejret sit gamle Skrog,
 mens Hamren en Stund han sænker.
 
-Den ene Dag som den anden gaar;
+<pb n="37" facs="044.jpg"/>Den ene Dag som den anden gaar;
 der har han nu siddet i treti Aar
 i Sol og sludfulde Dage.
 Til Hustru og smaa han skaffede Brød,
@@ -985,7 +989,7 @@ hvor finder man saadanne Skærver?«
 
 Nu vel, han er kun et gammelt Pus
 i Faareskindskofte, med laadden Kabus
-- ej højt han i Samfundet knejser;
+— ej højt han i Samfundet knejser;
 men se, han fylder en Plads dog ud,
 og det kan være, han staar for Gud
 over mangen en Konge og Kejser.
@@ -999,7 +1003,7 @@ over mangen en Konge og Kejser.
   <toctitle>Barndomshjemmet, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Jeg elsker endnu denne fattige Rønne</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1027,13 +1031,13 @@ men det kan I andre vel næppe forstaa.
   <toctitle>To Venner, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>De er de prægtigste Venner, de to</firstline>
   <source pages="39-40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 De er de prægtigste Venner, de to,
 de følges trofast i Sorg og Gammen;
-- det er de nok nødte til, kan jeg tro,
+— det er de nok nødte til, kan jeg tro,
 for deres Herre har lænket dem sammen.
 
 Men selv om de elske hinanden højt,
@@ -1043,7 +1047,7 @@ det fatter enhver uden videre Tænken.
 
 Naar den ene vil op, den anden vil ned,
 saa trækkes en Stund de af alle Kræfter,
-- forstaar sig i al Venskabelighed -;
+— forstaar sig i al Venskabelighed —;
 men naturligvis maa den svage gi’ efter.
 
 Naar den ene er lystig, den anden er træt,
@@ -1051,10 +1055,10 @@ naar den ene vil sove, vil den anden paa Farten,
 og begge vil hævde Selvstyrets Ret,
 det gælder for Dyr som for Menneskearten.
 
-Og det er ej nemt at sige »Nej stop!«
+<pb n="40" facs="047.jpg"/>Og det er ej nemt at sige »Nej stop!«
 naar Broderbaandet er saadan dannet;
 er først man bunden, man maa holde Trop,
-selv naar ens Følgesvend - gaar i Vandet.
+selv naar ens Følgesvend — gaar i Vandet.
 
 De elske hinanden fra Taa til Top,
 og gærne de dele Glæden og Sorgen;
@@ -1075,7 +1079,7 @@ men lad mig bare ej faa det om Halsen!
   <toctitle>I Mosen, med Tegning af O. A. Hermansen</toctitle>
   <firstline>En Vildand rugede paa sine Æg</firstline>
   <source pages="41-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1092,24 +1096,24 @@ Og hør nu, hvor Æggene sprække og springe!
 Der bliver saa levende under dens Vinge.
 
 Snart mylre de ud, de dejlige smaa,
-- hvor blev der et Liv bag Sivenes Vraa!
+— hvor blev der et Liv bag Sivenes Vraa!
 
 Et Par rokke ud efter Fluer paa Jagt.
 »Men gaa ej for langt!« har Andemor sagt.
 
-En staar og knejser paa Brinkens Pude:
-»Det er vist min Far, der svømmer der ude.
+<pb n="42" facs="049.jpg"/>En staar og knejser paa Brinkens Pude:
+»Det er vist min Far, der svømmer der ude.«
 
 En sidder endnu i Ægget og pipper:
-»Hvornaar mon jeg ud af Klemmen slipper?
+»Hvornaar mon jeg ud af Klemmen slipper?«
 
 En anden løber med Skallen paa Gumpen:
-»Den gnider jeg af mig der nede i Sumpen.
+»Den gnider jeg af mig der nede i Sumpen.«
 
 Men allermest morsom er dog den lille,
 som alt vil voksen Andefar spille.
 
-Han kror sig stolt og snakker og pipper -
+Han kror sig stolt og snakker og pipper —
 og vigtig de andre i Nakken nipper.
 
 »Hør, Mor, jeg finder det under min Ret,
@@ -1118,11 +1122,11 @@ at jeg mig skal holde til Hjemmets Plet.
 Jeg mener, jeg nok mig selv nu kan hytte,
 derfor jeg dig siger: i Dag vil jeg flytte.
 
-Hvor Verden der ude er dejlig! - Adjøs!
+Hvor Verden der ude er dejlig! — Adjøs!
 Lev vel, lille Mor! Nu gaar jeg til Søs.«
 
 Han knejser i Vejret, vil baske med Vingen,
-den lille Tosse! - han havde jo ingen.
+den lille Tosse! — han havde jo ingen.
 
 Men nu fik Andemor Fyren fat:
 »Vil du være artig, du lille Krabat!
@@ -1130,7 +1134,7 @@ Men nu fik Andemor Fyren fat:
 Hvis ikke du straks er en god lille Dreng,
 saa skal du her ind og paa Ho’det i Seng.«
 
-Da tænkte han i sit stille Sind:
+<pb n="43" facs="050.jpg"/>Da tænkte han i sit stille Sind:
 »Nu faar jeg nok stikke min Pibe ind.«
 
 ---
@@ -1142,7 +1146,7 @@ De mærked ej Aftenens bidende Vinde;
 der var saa lunt og saa blødt der inde.
 
 Da tænkte den lille: »Hvor Kulden kan stikke
-der ude i Mosen! - det troed jeg ikke.
+der ude i Mosen! — det troed jeg ikke.
 
 Her kan jeg saa varmt i Reden mig gemme,
 det var dog nok godt, at jeg blev her hjemme.«
@@ -1156,7 +1160,7 @@ det var dog nok godt, at jeg blev her hjemme.«
   <toctitle>Hos Fotografen, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Se saa, lille Frøken, nu sidder vi stille!</firstline>
   <source pages="44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1166,20 +1170,20 @@ Det gælder at sidde saa stiv som en Pind.
 . . . Aa, vil De ikke saa artig være
 at rejse Næsen en Smule, min kære,
 og trække Maven en Kende ind?
-- Og skønt det er Synd for de dejlige Tænder,
+— Og skønt det er Synd for de dejlige Tænder,
 saa føler jeg dog endnu mig forpligtet
 at bede Dem uden Ceremoni
 at lukke de yndige Læber i;
 for ellers saa frygtelig let det hænder,
 der kommer et Spundshul midt i Gesigtet.
-- Nu bare lidt mildt - ej sur eller gnaven -
+— Nu bare lidt mildt — ej sur eller gnaven —
 og saa . . . ja undskyld, jeg er saa fri,
 men Frøknen maa ikke ha’ Armen paa Maven,
 det klæ’r ej godt paa et Fotografi.
-Se saa, nu tager jeg Dækket fra Hullet!
+— Se saa, nu tager jeg Dækket fra Hullet!
 Nu maa jeg bede Dem gøre Dem Flid
 og stirre her hen paa Aabningen trolig
-og barestens sidde stille ou roli»
+og barestens sidde stille og rolig
 og holde Deres Vejr en halv Times Tid.
 </poetry>
 </body>
@@ -1191,7 +1195,7 @@ og holde Deres Vejr en halv Times Tid.
   <toctitle>Gartneren og hans lille Søn, med Tegning af Alfr. Schmidt</toctitle>
   <firstline>Velkommen, velkommen, mit elskte Barn</firstline>
   <source pages="45-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1200,7 +1204,7 @@ fra Sengen her ud i Haven!
 Gud Fader ske Tak, at ej det blev
 fra Sengen og ud i Graven!
 
-I Dage og Uger, alt mens du laa
+<pb n="46" facs="053.jpg"/>I Dage og Uger, alt mens du laa
 og sygnede hen der inde,
 gik jeg her ude og puslede stilt
 og var saa forpint i Sinde.
@@ -1217,12 +1221,12 @@ for hvilken jeg er saa bange!
 
 Hvis den, trods al vor Pleje, gaar ud,
 saa falmer hele min Have.
-Vil du da pleje den, kære Gud,
+Vil <w>du</w> da pleje den, kære Gud,
 og give den Sundhedens Gave!«
 
 Ja tro mig, mit Barn, jeg var saa fuldt
 af Tanken om dig optagen;
-nu var det mig, der søgte til dig
+nu var det <w>mig</w>, der søgte til <w>dig</w>
 vel tyve Gange om Dagen.
 
 Men nu er den endt, den trange Tid,
@@ -1230,7 +1234,7 @@ Gud førte den naadig til Maalet.
 Jeg synes aldrig, min Have før
 saa skønt som i Dag har straalet.
 
-Tag Blomsterne her, de bedste, jeg har,
+<pb n="47" facs="054.jpg"/>Tag Blomsterne her, de bedste, jeg har,
 og fryd dig ved Farven og Duften!
 Gid Farve og Friskhed du selv, min Dreng,
 maa vinde her ude i Luften!
@@ -1247,13 +1251,13 @@ maa indaande Evighedskræfter!
 <head>
   <title>Den lille Sømand</title>
   <toctitle>Den lille Sømand, med Tegning af Chr. Blache</toctitle>
-  <firstline>Godmorgen! - Her staar jeg paa Dækket</firstline>
+  <firstline>Godmorgen! — Her staar jeg paa Dækket</firstline>
   <source pages="48-50"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Godmorgen! - Her staar jeg paa Dækket,
+Godmorgen! — Her staar jeg paa Dækket,
 paa ny til mit Arbejd parat.
 Et Par Timers Lur i min Køje
 har atter i Orden mig sat.
@@ -1265,16 +1269,16 @@ inden Aften vi løbe i Havn.
 
 Aa, dejligt det er dog at færdes
 paa Søen fra Kyst til Kyst!
-Hvor rigt er dog Livet her ude
+<pb n="49" facs="056.jpg"/>Hvor rigt er dog Livet her ude
 paa Friskhed og skiftende Lyst!
 
 Men det er ej Løjer alt sammen,
 der er Alvor iblandt, kan jeg tro.
-- Det kender I Godtfolk nu ikke,
+— Det kender I Godtfolk nu ikke,
 som inde paa Landjorden bo.
 
 Her vanker ej Tevand paa Sengen,
-- kan hænde, der før vanker Knobs.
+— kan hænde, der før vanker Knobs.
 Tit purres jeg ud midt i Søvnen
 for i Mørket at entre til Tops.
 
@@ -1285,12 +1289,12 @@ og Næverne stivne som Is.
 
 Matroserne støje og skælde,
 og tit faar jeg varmet min Bag;
-men hvad - det er alt sammen noget,
-der følger med Sømandens Fag
+men hvad — det er alt sammen noget,
+der følger med Sømandens Fag.
 
-- En Ting jeg ved kun, som ængster
+— <w>En</w> Ting jeg ved kun, som ængster
 og trykker mig nu og da:
-Jeg længes saa inderlig efter,
+Jeg længes saa inderlig efter
 at høre der hjemme fra.
 
 Nu er det et halvt Aar siden,
@@ -1298,7 +1302,7 @@ at bort fra Hjemmet jeg fo’r.
 Hvordan mon hun nu vel har det,
 min egen velsignede Mor?
 
-- Ja tit, naar jeg tænker paa hende,
+<pb n="50" facs="057.jpg"/>— Ja tit, naar jeg tænker paa hende,
 mit Øje løber i Vand;
 jeg skammer mig næsten over,
 at ej jeg har bedre Forstand.
@@ -1310,18 +1314,18 @@ at de jo i Grunden har Ret.
 
 En Sømand maa ikke græde,
 men være ved frejdigt Mod.
-Men - naar man nu har en Moder,
+Men — naar man nu har en Moder,
 som er saa usigelig god . . .!
 
-Naa - <w>en</w> jeg ved da, som ikke,
+Naa — <w>en</w> jeg ved da, som ikke,
 gør Nar ad et taarefyldt Blik;
 til ham har jeg vendt mit Øje,
 før jeg til mit Dagværk gik.
 
 Og han vil nok skærme min Moder
 og følge mig selv paa min Vej.
-- Hvad nu! - Var der nogen, der kaldte?
-Halløj, Hr. Kaptajn, her er jeg!
+— Hvad nu! — Var der nogen, der kaldte?
+— — Halløj, Hr. Kaptajn, her er jeg!
 </poetry>
 </body>
 </text>
@@ -1335,7 +1339,7 @@ Halløj, Hr. Kaptajn, her er jeg!
     <note editorial="true">Der alluderes til Laurids Koks <xref poem="kok1999030201"/>.</note>
   </notes>
   <source pages="51-53"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1352,12 +1356,12 @@ Sogneraadet rejste Volden
 med et Led af Eg,
 som har mangen Tørning holden,
 skønt det peb og skreg.
-»Leddet« - sagde bistert Degnen
-under hele Flokkens Blegnen -
+»Leddet« — sagde bistert Degnen
+under hele Flokkens Blegnen —
 »har vi hængt; nu kan I prøve
 nok et Ridt at øve!«
 
-Men se til de Syges Knægte,
+<pb n="52" facs="059.jpg"/>Men se til de Syges Knægte,
 om de kan sig dy!
 Fast paa Leddet de sig hægte,
 rutse væk paa ny.
@@ -1370,7 +1374,7 @@ Se, da kommer Degnens Kristen,
 ret en snu Krabat.
 »Sikken dog en søvnig Listen,
 nu skal jeg ta’ fat!«
-Vips! da smælder i han Leddet,
+<pb n="53" facs="060.jpg"/>Vips! da smælder i han Leddet,
 saa i By det gjalder ved det.
 Hopsasa, hvor hele Troppen
 da fik Fart i Kroppen!
@@ -1381,7 +1385,7 @@ Flokken paa sin Gerning hviler,
 tuder højt om Kap.
 Ynkelig de hele Dagen
 humpe maa med Haand paa Bagen;
-- Degnen smiler i sin Have:
+— Degnen smiler i sin Have:
 <w>Leddet er i Lave.</w>
 </poetry>
 </body>

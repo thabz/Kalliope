@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="andersenfo" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>F.O.</firstname>
+    <lastname>Andersen</lastname>
+    <fullname>Ferdinand Frederik Valdemar Olrik Andersen</fullname>
+  </name>
+  <!-- https://www.litteraturpriser.dk/aut/AFOAndersen.htm
+       https://tekniskkulturarv.dk/book/79c74a3c-1d0e-4176-ac9e-871b653c177c?page=258 -->
+  <period>
+    <born>
+      <date>1855-02-12</date>
+      <place>Nykøbing Falster</place>
+    </born>
+    <dead>
+      <date>1937-07-28</date>
+    </dead>
+  </period>
+  <literary-periods>dk-det-moderne-gennembrud</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>AFOAndersen</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

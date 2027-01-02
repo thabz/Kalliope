@@ -4,9 +4,15 @@
   <title>Fædrenelandske Romancer</title>
   <year>1832</year>
   <pictures>
-    <picture type="titlepage" src="1832-p1.jpg"><transcription>Fædrenelandske / Romancer / af / H. P. Holst, / Studios. theol. // Kannst Du nicht Allen gefallen durch Deine That und Dein Kunstwerk, / Mach'es Weningen recht; Vielen gefallen, ist schlimm. / Schiller // Kjöbenhavn / Trykt i det Christensenske Officin ved J. D. Qvist, / Østergade Nr. 52. / 1832.</transcription></picture>
+    <picture type="titlepage" src="1832-p1.jpg"><transcription>Fædrenelandske / Romancer / af / H. P. Holst, / Studios. theol. // Kannst Du nicht Allen gefallen durch Deine That und Dein / Kunstwerk, / Mach'es Wenigen recht; Vielen gefallen, ist schlimm. / Schiller. // Kjöbenhavn. / Trykt i det Christensenske Officin ved J. D. Qvist, / Østergade Nr. 53. / 1832.</transcription></picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122178987505763" facsimile="115308065430_color" facsimile-pages-num="54" facsimile-pages-offset="6">H. P. Holst: <i>Fædrenelandske Romancer</i>, Kbh., 1832.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122178987505763" facsimile="115308065430_color" facsimile-pages-num="52" facsimile-pages-offset="6">H. P. Holst: <i>Fædrenelandske Romancer</i>, Kbh., 1832.</source>
+  <paratext type="dedication" facsimile-pages="9"><transcription>Selskabet / til / de skjønne Videnskabers / Fremme, // hvis opmuntrende Bifald / har hædret dette Arbeide, // helliget // med Høiagtelse // af // Forfatteren.</transcription></paratext>
+  <pagebreaks/>
+  <errata status="none"/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:22:15+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -22,11 +28,12 @@
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph>
+Det danske Piger var, som Danmarks Konning
+Svend Tveskjæg Frihed gav.
+<right><w>J. L. Heiberg.</w></right>
+</epigraph>
 <poetry>
-<nonum><right><small>Det danske Piger var, som Danmarks Konning Svend</small></right></nonum>
-<nonum><right><small>Tveskjæg Frihed gav.</small></right></nonum>
-<nonum><right><small><w>J. L. Heiberg.</w></small></right></nonum>
-
 Hvor Sundet bredt sig belter
 Om Sjellands Blomsterkyst,
 Og Ægir Bølgen vælter
@@ -39,8 +46,8 @@ Sig i den blanke Søe.
 Fra Borgen Luren gjalder,
 Der toner Strengespil,
 Kong Svend i Borgens Haller
-Et Gilde seire vil;
-Hans frækne Kjæmper bænke
+Et Gilde feire vil;
+<pb n="6" facs="011.jpg"/>Hans frækne Kjæmper bænke
 Sig om det brede Bord,
 Mens Mjøden de iskjænke,
 De vexle skjemtsomt Ord.
@@ -55,7 +62,7 @@ Skal der fremstaae en Lue,
 Maa Flinten give Gnist!
 
 Et Qvad istemmer Skjalden
-Og Egeharpen slaaer.
+Og Egeharpen slaaer,
 Da tier Alt i Hallen,
 Ei Lyd til Øret naaer.
 Saa stor er Sangens Vælde,
@@ -63,7 +70,7 @@ Og understærk dens Fryd:
 Hjerter som Nordens Fjelde
 Maae smeltes ved dens Lyd.
 
-Han qvad om Valhals Guder,
+<pb n="7" facs="012.jpg"/>Han qvad om Valhals Guder,
 Om Odin, Asathor,
 Liig Stormen, naar den tuder
 Blandt Klipperne i Nord;
@@ -73,7 +80,7 @@ Liig Bækken, naar den finder
 Blandt Rosenhækker Vei.
 
 Til Harpens Bjørnestrenge
-Et Drapa nu han sang.
+Et Drapa nu han sang,
 Af det vil leve længe
 I Nord en Efterklang;
 Om Viggo, Hrolf qvad Skjalden
@@ -85,7 +92,7 @@ Endt har den gamle Sanger.
 Den Viking axler saa
 Sit Skind og frem han ganger
 For Konningen at staae.
-»Hil sidde Du herinde,
+<pb n="8" facs="013.jpg"/>»Hil sidde Du herinde,
 Kong Svend, saa fredelig!
 Jarl Sigvald dennesinde
 Sin Hilsen sender Dig.
@@ -108,7 +115,7 @@ Og ei paa ærlig Færd;
 Jeg frygter for hans Rænker,
 Ei for hans dragne Sværd.« —
 
-»Ja falsk som Skum paa Bølge
+<pb n="9" facs="014.jpg"/>»Ja falsk som Skum paa Bølge
 Er Vikingjarlens Hu,
 Derfor Du ei ham følge!«
 Lød trindt i Hallen nu.
@@ -127,10 +134,10 @@ Lav er den Sjel, der drømmer
 Om Sviig ved Nat, ved Dag!«
 
 Fulgt af sin Kjæmpeskare
-Til Stranden gaaer han ned.
+Til Stranden gaaer han ned,
 Han ahner ingen Fare,
 Saa trygt er hvert hans Fjed.
-Over den blanke Bølge
+<pb n="10" facs="015.jpg"/>Over den blanke Bølge
 Paa Baaden føres han,
 Kun Hirdmænd ti ham følge,
 Ei Fleer der rummes kan.
@@ -153,7 +160,7 @@ Hans Øie lynte Død,
 Men Jarlen uforfærdet
 Med haanligt Smiil udbrød:
 
-»Hvordan, min Drot! Du agter
+<pb n="11" facs="016.jpg"/>»Hvordan, min Drot! Du agter
 Dit Liv saa saare slet,
 At Du for Alvor tragter
 Med <w>Staal</w> at kjøbe det?
@@ -168,14 +175,14 @@ At dermed Du opveier
 Dit Legeme paastand,
 Saa høit jeg Dig mon skatte,
 At ingen anden Priis
-Formaaer mig at erstatte.
+Formaaer mig at erstatte,
 Min Konge! Dit Forliis.«
 
 Kong Svend ham Ryggen vendte
 Med Vrede og Foragt,
 Hans Blikke harmfuldt brændte,
 Til Hevn stod kun hans Agt;
-Da faldt hans vrede Øie
+<pb n="12" facs="017.jpg"/>Da faldt hans vrede Øie
 Paa Herthas Blomsterkyst,
 Og bøgekrandste Høie, —
 <w>Det</w> smeltede hans Bryst!
@@ -192,14 +199,17 @@ Kun føle kan sit Savn!
 I Kongens Bryst hver Klage
 Ved dette Syn tav stil,
 Som Aslaug tav saa fage
-Ved Konning Heimers Spil<note>Der berettes i Sagaen, at da Sigurd og Brynehild vare døde, opholdt deres Datter Aslaug, kun 3 Aar gammel, sig hos Kong Heimer. Da denne frygtede, at man nu ogsaa vilde myrde hende, ligesom hendes Slægt, forfærdigede han en Harpe, der var saa kunstigen sammensat, at Aslaug deri kunde skjules for Alles Øine. Her ernærede han hende en lang Tid med en Løg, som havde den Egenskab, at man længe kunde leve deraf, uden al anden Spise; men naar Barnet græd, da slog han Harpen, og strax tav hendes Klager. Om hendes videre Skjebne see Regner Lodbroks Saga.</note>.
+Ved Konning Heimers Spil<note><poetry>
+»Som Aslaug tav saa fage
+Ved Konning Heimers Spil.«
+</poetry>Der berettes i Sagaen, at da Sigurd og Brynehild vare døde, opholdt deres Datter Aslaug, kun 3 Aar gammel, sig hos Kong Heimer. Da denne frygtede, at man nu ogsaa vilde myrde hende, ligesom hendes Slægt, forfærdigede han en Harpe, der var saa kunstigen sammensat, at Aslaug deri kunde skjules for Alles Øine. Her ernærede han hende en lang Tid med en Løg, som havde den Egenskab, at man længe kunde leve deraf, uden al anden Spise; men naar Barnet græd, da slog han Harpen, og strax tav hendes Klager. Om hendes videre Skjebne see Regner Lodbroks Saga.</note>.
 To Perler demantklare
 Der faldt fra Danmarks Drot:
 Dem Ægirs Døttre bare
 Til deres Faders Slot. —
 
-Snart Jarlens Sviig saa vide
-Af Rygtet bæres om.
+<pb n="13" facs="018.jpg"/>Snart Jarlens Sviig saa vide
+Af Rygtet bæres om,
 Da blev stor Sorg og Qvide
 Hvorhen det Budskab kom:
 I Armods trange Bolig,
@@ -217,10 +227,10 @@ Det var som om de vidste,
 Hvad Sorg der hersked her!
 
 Ei heller smilte Lunden
-Som forhen sommergrøn.
-Thi Danmarks Haab var svunden.
+Som forhen sommergrøn,
+Thi Danmarks Haab var svunden,
 Nu visned den iløn;
-Og Blomsten, som sig vugged'
+<pb n="14" facs="019.jpg"/>Og Blomsten, som sig vugged'
 I lune Sommerluft,
 Af Sorg nu Kalken lukked'
 Og tabte Glands og Duft. —
@@ -228,7 +238,7 @@ Og tabte Glands og Duft. —
 Saa langsomt sig nu snige
 De Timer, Dage hen;
 Kong Svend til Danmarks Rige
-End kommer ei igjen.
+End kommer ei igjen,
 Thi Trofasthed i Barmen
 Boer hos den danske Mand,
 Og Kjæmpekraft i Armen, —
@@ -243,7 +253,7 @@ Og Armbaand, Hovedguld,
 Ja, Fæstensring, skjøndt Mange
 Var den af Hjertet huld.
 
-Da næste Vaar nu smilte,
+<pb n="15" facs="020.jpg"/>Da næste Vaar nu smilte,
 Til Herthas Moderbryst
 Kong Svend tilbageilte; —
 Hvo deler ei hans Lyst?
@@ -266,9 +276,8 @@ De Piger i vort Nord! —
 
 <text id="holst2018030702">
 <head>
-  <title>Njörrunga-Slaget</title>
-  <!-- TODO: Jeg kan ikke gennemskue titlens fraktur. Mjö eller Njö eller ...? -->
-  <toctitle><num>II.</num>Njörrunga-Slaget</toctitle>
+  <title>Hjörrunga-Slaget</title>
+  <toctitle><num>II.</num>Hjörrunga-Slaget</toctitle>
   <firstline>Mens Soel i Østerlide alt farver Himlen rød</firstline>
   <notes>
     <note editorial="true">Mottoet stammer fra Oehlenschlägers <xref poem="oehlenschlaeger2026112202" verses="1-4"/> fra <i>Nordens Guder</i> (1819).</note>
@@ -281,17 +290,18 @@ De Piger i vort Nord! —
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph>
+Et Sagn, fuldt værd at høre
+Med gamle Runer staaer;
+Laaner mig Eders Øre,
+Mens jeg Guldharpen slaaer.
+<right><w>A. Oehlenschläger.</w></right>
+</epigraph>
 <poetry>
-<nonum><right><small>Et Sagn, fuldt værd at høre</small></right></nonum>
-<nonum><right><small>Med gamle Runer staaer;</small></right></nonum>
-<nonum><right><small>Laaner mig Eders Øre,</small></right></nonum>
-<nonum><right><small>Mens jeg Guldharpen slaaer.</small></right></nonum>
-<nonum><right><small><w>A. Oehlenschläger.</w></small></right></nonum>
-
 Mens Soel i Østerlide alt farver Himlen rød,
 Fremdukke Vikingsnekker af Issefjordens Skjød,
 Liig Svaner sølverhvide, ad Havets blanke Speil
-De stolte Snekker glide med hvide Silkesejl.
+De stolte Snekker glide med hvide Silkeseil.
 
 I lange Rækker styre de opad Issefjord,
 Fra Jomsborg hid de stevne, Jarl Sigvald er ombord;
@@ -300,10 +310,10 @@ Og til hans Gravøl Jarlen indbuden er som Gjæst.
 
 I gyldne Plader sidder Kong Svend ved Egebord,
 Fast tro'de man at skue den stærke Asathor.
-I høien Loft indtræde de Vikinger saa fuus.
+I høien Loft indtræde de Vikinger saa fuus,
 Ved Drottens Side Sigvald udstikker fyldte Kruus.
 
-Det sorte Minnibæger med blanken Sølverring
+<pb n="17" facs="022.jpg"/>Det sorte Minnibæger med blanken Sølverring
 Blandt Kjæmperne i Hallen alt gaaet er omkring;
 Fra Sædet nu sig reiser den høie Drot i Nord
 Og løfter Bragabægret og mæler disse Ord:
@@ -325,10 +335,12 @@ Saasandt mig Aukthor hjælpe, den høie Thrudvangs Drot!«
 
 Ved dette Løfte Sigvald saa stolt omkring sig seer,
 Mens Vagn og Bue Digre og Bjørn og mange Fleer
-Gjentage samme Løfte og love samme Færd, —
+<pb n="18" facs="023.jpg"/>Gjentage samme Løfte og love samme Færd, —
 Men <w>Svend</w> sig stille glæder, thi skarpt er Nordmands Sværd.
 
-De Vikingshelte pløie snart atter Vesterveg<note>Vesterveg ↄ: Vesterhavet, ligesom Østerveg, Austmarr og Fl. vare Navne paa Østersøen.</note>,
+De Vikingshelte pløie snart atter Vesterveg<note><poetry>
+»De Vikingshelte pløie snart atter Vesterveg.«
+</poetry>Vesterveg ↄ: Vesterhavet, ligesom Østerveg, Austmarr og Fl. vare Navne paa Østersøen.</note>,
 Fra Gjæstebudets Glæder de gaae til Hildursleg;
 Mens Tunsbergs Slot de brænde og plyndre Alt paastand,
 Snart spørges deres Komme i hele Norges Land.
@@ -340,22 +352,22 @@ Da monne han vel glemme hovmodigt sig at tee.
 
 I <w>Hjørringviig</w> de mødes. Saasnart det gryer ad Dag
 Alt Gjallerhornet lyder, der kalder dem til Slag;
-I dunkle Vover Maagen neddukker ængstelig.
+I dunkle Vover Maagen neddukker ængstelig,
 Mens Ravn omflyver Masten med hæse Varselsskrig.
 
 Tæt flyver Pileregnen, de lange Kastespjud
 Hensuse over Valen og sende Dødens Bud.
-»For stærkt de Pile skygge! — udbryde <w>Vagn</w> — Maaskee
+»For stærkt de Pile skygge! — udbryder <w>Vagn</w> — Maaskee
 Det ei de Nordmænd huer i Øiet os at see.«
 
-Blandt begetsorte Snekker en Drage stoltelig
+<pb n="19" facs="024.jpg"/>Blandt begetsorte Snekker en Drage stoltelig
 Med gyldenziret Forstavn paa Bølgen vugger sig;
 Dens Skjold i Masten tyder, Jarl Erik er paa den,
 Thi styrer Vagn med Roret sin Barde mod den hen.
 
 Ombord paa Drageskibet nu Vagn i vældig Fart
 Med Skjold paa Ryggen springer, de Andre følge snart;
-Med baade Hænder hugged' da Kjæmperne saa fast.
+Med baade Hænder hugged' da Kjæmperne saa fast,
 At Sværdene mon sjunge, og Skjold og Brynje brast.
 
 Rød hvisler Sværdets Tunge og Øxens blanke Blad,
@@ -373,7 +385,7 @@ Udbrød da Bue Digre: »Vist ikke nu i Hast
 De danske Møer vil lyste at kysse Bues Mund,
 Dog mener jeg, <w>Du</w> derved skal frydes stakket Stund.«
 
-Saa hug han ham med Øxen til Beltestedet ned
+<pb n="20" facs="025.jpg"/>Saa hug han ham med Øxen til Beltestedet ned
 Igjennem Hjelm og Plade; man saae, at han var vred!
 Og atter svang han Øxen, det var en blodig Leg,
 Hvorhen han endog stevned', i Skarer Nordmænd veg.
@@ -393,7 +405,7 @@ Skjøndt Pileregn og Hagel i Øinene dem foer;
 Ei længer kan de skimte, hvor deres Fjende stod,
 Og Nordrehavet drikker saamangen Kjæmpes Blod.
 
-Thi vreden Nordmand raser vildt hen ad Stridens Vang,
+<pb n="21" facs="026.jpg"/>Thi vreden Nordmand raser vildt hen ad Stridens Vang,
 Og Dølen grumt sig hævner med Øxe og med Stang;
 Den hvide Skumblomst farves af danske Kjæmpers Blod,
 Da høres Sigvalds Stemme, forsvundet er hans Mod.
@@ -401,7 +413,10 @@ Da høres Sigvalds Stemme, forsvundet er hans Mod.
 »Nu flyer, I danske Kjæmper! Hids Seilene i Raae,
 Mod Seidværk og mod Galder lidt baader det at staae!«
 Fra Valen bort han hasted, saa iilsom var hans Fart,
-At Skjold som Aare brugtes, for bort at komme snart<note>At roe med Skjoldene var almindelig gjængs i Norden. Jvf. Rahbeks og Nyrups Udgave af Danske Viser fra Middelalderen, 1ste Deel, Viserne om Fru GrimhildX, XIV, 15de Vers, og XVI, 17de Vers, samt Noten til det foregaaende.</note>.
+At Skjold som Aare brugtes, for bort at komme snart<note><poetry>
+— — — »saa iilsom var hans Fart,
+At Skjold som Aarer brugtes, for bort at komme snart.«
+</poetry>At roe med Skjoldene var almindelig gjængs i Norden. Jvf. Rahbeks og Nyrups Udgave af Danske Viser fra Middelalderen, 1ste Deel, Viserne om Fru Grimhild, <b>XIV</b>, 15de Vers, og <b>XVI</b>, 17de Vers, samt Noten til det foregaaende.</note>.
 
 Udbrød da Vagn med Harme: »Vist bedre huer Dig,
 Du feige Træl, Du Nidding, at lokke Mænd med Sviig,
@@ -413,7 +428,7 @@ Blandt norske Kjæmper baner han sig en blodig Vei;
 Nu er han træt og mødig, til Hvile stunder han,
 Paa Odins Bænk, der veed han, at den han finde kan.
 
-Paa Dækket ved hans Side staae tvende Kister Guld,
+<pb n="22" facs="027.jpg"/>Paa Dækket ved hans Side staae tvende Kister Guld,
 Saa rigt et Seiersbytte ham Nornen skjænkte huld.
 Ei vil han det forlade, det tyktes ham en Skam
 Om, naar han faldt, en Nordmand da skulde arve ham!
@@ -421,7 +436,15 @@ Om, naar han faldt, en Nordmand da skulde arve ham!
 Saa sprang han overborde, en Kiste i hver Arm,
 Og over ham tillukked' sig Bølgerne med Larm.
 En gammel Saga melder, at end man man ofte her
-En Lindorm har seet ruge i Aftensolens Skjær<note>See Bjarnes Jomsvikinga-Drapa: Ofte kunne siden / Modige Folk der see en / Skrækkelig Orm paa Sundet / Over Guldet ruge.</note>.
+En Lindorm har seet ruge i Aftensolens Skjær<note><poetry>
+»En gammel Saga melder, at end man ofte her
+En Lindorm har seet ruge i Aftensolens Skjær.«
+</poetry>See Bjarnes Jomsvikinga-Drapa:<poetry>
+Ofte kunne siden
+Modige Folk der see en
+Skrækkelig Orm paa Sundet
+Over Guldet ruge.
+</poetry></note>.
 
 Nu Vagn var kun tilbage, saa mandeligt han slog
 Med sine treti Kjæmper og mangen Helt han vog,
@@ -431,21 +454,29 @@ Med Skjoldene de klemmes og bringes saa iland.
 Tæt bundne til hverandre de vente deres Død
 Med uforfærdet Mine, ei mindste Klage lød;
 De Manddoms-Ord her taltes, alt under Øxens Slag,
-I Folkets Mund vil leve til Danmarks sidste Dag<note>Jvf. samme Drapa: Modige Helte mælte / Manddoms-Ord blandt Fjender, / Længe de kjække Ord skal / Leve i Folkemunde!</note>.
+I Folkets Mund vil leve til Danmarks sidste Dag<note><poetry>
+»De Manddoms-Ord her taltes, alt under Øxens Slag,
+I Folkets Mund vil leve til Danmarks sidste Dag.«
+</poetry>Jvf. samme Drapa:<poetry>
+Modige Helte mælte
+Manddoms-Ord blandt Fjender,
+Længe de kjække Ord skal
+Leve i Folkemunde!
+</poetry></note>.
 
 Med Øxen Thorkil Leira mod Bjørn først skynder sig.
 »Hvad tykkes Dig om Døden?« »Heelt vel den tykkes mig,
 Thi for at døe med Ære, er jeg jo herhen bragt,
 Men, Thorkil, Du skal leve med Skjændsel og Foragt.«
 
-Ham Thorkil Leira hugged'. Nu samme Spørgsmaal han
+<pb n="23" facs="028.jpg"/>Ham Thorkil Leira hugged'. Nu samme Spørgsmaal han
 Gjentager til en Anden, som svarer ham paastand:
 »Tidt lysted mig at vide, hvad nu jeg troer kan skee,
 Om og en Mand kan rolig sit eget Dødshug see;
 
 Hvis derfor blot jeg blinker, naar Du mig hugger nu,
 Jeg kaldes vil en Nidding, langt større selv end Du!«
-Bred Thorkil til ham hugged', ei blinkte Øiet da,
+Vred Thorkil til ham hugged', ei blinkte Øiet da,
 Men stirred' fælt paa Jarlen, som skyndte sig derfra.
 
 Nu kom han til en Yngling, hvem Lokken silkeblød
@@ -463,12 +494,12 @@ Mon Døden ei Dig huer?« — »Jeg svoer at dræbe Dig,
 Og sove hos Din Datter, den væne Ingeborg,
 At ei jeg det kan holde, det fylder mig med Sorg.«
 
-Hen mod ham Thorkil styrter. Nu mærkte Vagn, det gjaldt.
+<pb n="24" facs="029.jpg"/>Hen mod ham Thorkil styrter. Nu mærkte Vagn, det gjaldt.
 Foran ham han sig kaster, til Jorden Thorkil faldt,
 Og med hans egen Øxe da Vagn ham hugged ned.
 »Nu har jeg dog fuldbyrdet det Halve af min Eed!«
 
-Hidtraadte da Jarl Erik: «Alt nok af Blod der flød,
+Hidtraadte da Jarl Erik: »Alt nok af Blod der flød,
 Til at jeg skulde ville saa tapper Kjæmpes Død;
 Gak hjem med Dine Venner! Jer Daad ei glemmes vil,
 Mens blot et Glimt i Norden af Oldtids Kraft er til.«
@@ -485,11 +516,12 @@ Mens blot et Glimt i Norden af Oldtids Kraft er til.«
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph>
+Hvad Tidens er, det maa forgaae,
+Hvad Livets er maa leve.
+<right><w>Chr. Wilster.</w></right>
+</epigraph>
 <poetry>
-<nonum><right><small>Hvad Tidens er, det maa forgaae,</small></right></nonum>
-<nonum><right><small>Hvad Livets er maa leve.</small></right></nonum>
-<nonum><right><small><w>Chr. Wilster.</w></small></right></nonum>
-
 Der risler en Kilde i Haraldstedskov
     Blandt Roser, saa dunkle, saa røde,
 Vel Vinteren kommer og henter sit Rov,
@@ -503,7 +535,7 @@ Det var ved den hellige Julefest,
     Af Riim stod Træerne hvide;
 <w>Knud Lavard</w> laer sadle sin abildgraa Hest,
     Til Haraldstedskov vil han ride;
-Did har Hertug Magnus et Stevne ham sat.
+<pb n="26" facs="031.jpg"/>Did har Hertug Magnus et Stevne ham sat.
 Dog siger sin Viv han først tusind Godnat:
     I Hjertet hun ængstes saa saare,
     Og Øiet mon svømme i Taare.
@@ -526,7 +558,7 @@ Der dræbte Knud Lavard for Stimandsløn,
     Hvor kunde da Sligt sig hænde?
     Desuden er Magnus min Frende!«
 
-Saa rider han bort paa sin Abildgraa,
+<pb n="27" facs="032.jpg"/>Saa rider han bort paa sin Abildgraa,
     En Ungersvend red ved hans Side.
 »Vist neppe før Midnat tilbage vi naae,
     Alt rødmer jo Vesterlide!« —
@@ -547,14 +579,14 @@ Nu siig da, hvad Hjertesorg trykker vel Dig?« —
 »Forblommet Du taler. Jeg ei dig forstaaer,
     Ei heller din Flugt kan jeg følge,
 Men seer Du, hvor deiligt hist Solen nedgaaer
-    Og flukkes i kjølige Bølge.
-Du est jo en Sanger, har Sands jo for Sligt,
+    Og slukkes i kjølige Bølge.
+<pb n="28" facs="033.jpg"/>Du est jo en Sanger, har Sands jo for Sligt,
 Saa glæd Dig og see dog hvor yndeligt
     End Glandsen i Vesten mon gløde,
     Liig Mindet, der følger den Døde.« —
 
 »Men naar den forsvinder, paa Mark og Vang,
-    Da lægger sig Natten øde.« -
+    Da lægger sig Natten øde.« —
 »Men Natten er aldrig saa sort og lang,
     Der følger jo Morgenrøde.« —
 »Ak, Herre! jeg kjender en Nat saa sort,
@@ -571,19 +603,22 @@ En Nattefrost dræbte de Blomster smaae,
     Saaledes et Giftpust fortærte
     Hver Spire til Sang i mit Hjerte.« —
 
-Saa rider han sorgfuld ad Veien frem:
+<pb n="29" facs="034.jpg"/>Saa rider han sorgfuld ad Veien frem:
     »O turde jeg blot ham advare!
 En Vise jeg synge dog vil fra mit Hjem,
-    Maaskee da han ahner sin Fare!« -
+    Maaskee da han ahner sin Fare!« —
 Saa qvad han en Sang om Frue Grimhilds Sviig,
-Og om hendes Brødres blodige Liig<note>Den bekjendte Fortælling om Fru Grimhild, der lokkede sine Brødre Folkvar og Haagen til sig paa Hveen og lod dem ynkeligen myrde. See herom: Danske Viser fra Middelalderen og Fortalen til Samme af Andreas Velleius.</note>.
+Og om hendes Brødres blodige Liig<note><poetry>
+»Saa qvad han en Sang om Fru Grimhilds Sviig,
+Og om hendes Brødres blodige Liig.«
+</poetry>Den bekjendte Fortælling om Fru Grimhild, der lokkede sine Brødre Folkvar og Haagen til sig paa Hveen og lod dem ynkeligen myrde. See herom: Danske Viser fra Middelalderen og Fortalen til Samme af Andreas Velleius.</note>.
     »Den Vise jeg tidt hørte qvæde,
     Men aldrig den voldte mig Glæde!
 
 »Alt Fuldmaanen hist over Skoven staaer,
     Den Skov, den maa jeg vel kjende,
 Den minder mig om mine Barndomsaar, —
-    Men hist seer jeg Magnus, min Frende,« -
+    Men hist seer jeg Magnus, min Frende.« —
 — »Saa har han den skuet for sidste Gang,
 Og jeg maatte synge hans Svanesang!
     O Himmel! Hvo frelser den Arme?
@@ -593,15 +628,15 @@ Og jeg maatte synge hans Svanesang!
     Tilraaber ham Magnus med Varme.
 »Fast havde jeg længer ei Haab om her
     At slutte Dig i mine Arme.« —
-— »Men hvi est Du væbnet fra Isse til Taae?« —
+<pb n="30" facs="035.jpg"/>— »Men hvi est Du væbnet fra Isse til Taae?« —
 »En Voldsmand mig mon efter Livet staae;
     Jeg svoret har grumt mig at hevne,
     Det bliver et blodigt Stevne.« —
 
 »O Magnus! giv ikke Forbittrelsen Rum,
     Husk paa hvilken Festdag vi feire!
-Har Nogen Dig krænket, saa veer ikke grum,
-Med Mildhed Du vil ham beseire!« —
+Har Nogen Dig krænket, saa vær ikke grum,
+    Med Mildhed Du vil ham beseire!« —
 »Ha! beed ei for Andre, men beed for Dig selv,
 Dig er det jeg søger, thi beed og skjælv!
     Mig skalst Du ei Guldkronen røve,
@@ -616,7 +651,7 @@ Der udsprang en Kilde ved Bøgens Rod,
     Did Halte og Blinde hendrage,
     Og karske de vendte tilbage.
 
-Alt risler den Kilde i syvhundred Aar
+<pb n="31" facs="036.jpg"/>Alt risler den Kilde i syvhundred Aar
     Med sørgeligt Nyn gjennem Lunden,
 Og Roserne spire hver kommende Vaar,
     Men Lægedomskraften er svunden;
@@ -637,11 +672,12 @@ Af Skov og af Kilde udslettes hvert Spoer,
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
+<epigraph>
+Vort Fødeland var altid rigt
+Paa raske Orlogshelte.
+<right><w>K. L. Rahbek.</w></right>
+</epigraph>
 <poetry>
-<nonum><right><small>Vort Fødeland var altid rigt</small></right></nonum>
-<nonum><right><small>Paa raske Orlogshelte.</small></right></nonum>
-<nonum><right><small><w>K. L. Rahbek.</w></small></right></nonum>
-
 Med tvende Skibe stikker
 Herr <w>Otto Rud</w> i aaben Søe,
 Tre svenske Orlogsbrigger
@@ -657,7 +693,7 @@ Paa hver en Hilsen tifold Svar;
 For Sligt ei vred han bliver,
 Mens end han Kugler har.
 
-Forskudt' er Toug og Stænger,
+<pb n="33" facs="038.jpg"/>Forskudt' er Toug og Stænger,
 Og knækket er den ene Mast,
 I Stykker Seilet hænger,
 Dog staaer han lige fast.
@@ -682,7 +718,7 @@ Kong <w>Erik</w> strunk paa gyldne Stoel,
 Rundtom staaer Hirdmand, Ridder,
 Som Straaler om en Soel.
 
-Med raske Skridt nu træder
+<pb n="34" facs="039.jpg"/>Med raske Skridt nu træder
 Herr Otto Rud i Salen ind,
 For Kongen han sig steder
 Med roligt Smiil paa Kind.
@@ -707,7 +743,7 @@ De Hofmænd blegned' brat af Frygt,
 Men Rud stod uforfærdet
 Og smilede saa trygt.
 
-»Hvi tøver Du?« han taler —-
+<pb n="35" facs="040.jpg"/>»Hvi tøver Du?« han taler —
 »Dit Hug jeg roligt vente tør;
 Troe ikke, at jeg praler,
 Sligt ingen Sømand gjør.
@@ -732,7 +768,7 @@ Ved den de Hofmænd larmed' fælt,
 Men Erik traad beskjæmmet
 Hen til den djerve Helt.
 
-»Din Frihed har Du atter.
+<pb n="36" facs="041.jpg"/>»Din Frihed har Du atter,
 Brug kun Dit Sværd mod mig igjen!
 Jeg ærlig Fjende skatter
 Langt meer end troløs Ven.« —
