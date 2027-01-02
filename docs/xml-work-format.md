@@ -193,7 +193,11 @@ Almindelige felter i `<workhead>`:
 - `<subtitle>`: valgfri undertitel. Kan ogsaa bestaa af flere `<line>` elementer.
 - `<toctitle>`: titel i indholdsfortegnelser, hvis den skal afvige fra `<title>`.
 - `<linktitle>`: titel i links, hvis den skal afvige.
-- `<breadcrumbtitle>`: titel i breadcrumbs, hvis den skal afvige.
+- `<breadcrumbtitle>` angiver en særskilt titel i brødkrummestien. Skriv
+  normalt kun bindbetegnelsen, fx `Første Bind`. Visningen tilføjer `<year>`.
+  Et årstal eller årsspænd, der allerede står i titlen, må kun vises én gang.
+  Har tidsskrift og bind samme årsspænd, vises det kun ved bindet. Bevar
+  forskellige tidsrum, fx `Taarnet (1893–1894) → Andet Bind (1894)`.
 - `<notes>`: noter om hele vaerket. `<note>` i `<workhead>` må ikke være tom;
   whitespace, kommentarer og tom typografisk markup tæller ikke som indhold.
   Korpustesten håndhæver reglen.
@@ -985,6 +989,14 @@ kuraterede oplysninger altid tekster med eksisterende `<metre>` over. Den
 danske trykheuristik springer desuden tekster over, når tekstens eller digterens
 metadata angiver et andet sprog end `da`.
 
+### Kinesiske vers
+
+Kinesiske vers vises som udgangspunkt lodret. Brug
+`<poetry writing-mode="horizontal-tb">` på hver blok, når kilden har vandret
+skrift. Nummererede dele kan stå i samme blok med en blanklinje imellem.
+Sæt fx `<nonum><b>一</b></nonum>` på sin egen linje, så overskriften ikke
+tælles som vers.
+
 ### Automatisk strukturanalyse
 
 Den observerede strofe- og linjestruktur gemmes i tekstens `<head>`:
@@ -1505,9 +1517,12 @@ angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote
 Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
 `author` og `editorial="true"` udelukker hinanden.
 
-Undlad links i `<note>` og `<footnote>` til værkets eller tekstens egen
-PDF i `source/@href`. Det gælder også links til enkelte sider, fx `#page=8`.
-Sidetal kan stå som almindelig tekst.
+Henvis til tekster i Kalliope med `<xref poem="…"/>`, også når de står i
+et andet bind af samme årgang. Bevar trykte sidetal som almindelig tekst.
+Undlad links i `<note>` og `<footnote>` til tekstens eller værkets egne
+faksimiler. Det gælder alle bind i værkets `<workhead>`, også når noten
+ikke har et tekstlink. Det omfatter PDF'er med og uden sideanker, samme
+bind hos Google Bøger uanset domæne og side samt Kalliopes egne sidebilleder.
 
 Når en note eller fodnote linker til en anden tekst med `<a poem="…">` eller
 `<xref poem="…"/>`, skal den ikke også linke til den teksts digitale kilde.
@@ -1773,7 +1788,7 @@ typemærkede rettelser fra trykte rettelsesark. Linkmetadata som
 skal den ligesom `<a>` placeres i en note eller fodnote:
 
 ```xml
-<note>Se <xref poem="schiller2018011501"/>.</note>
+<note editorial="true">Se Schillers <xref poem="schiller2018011501"/>.</note>
 <note>Gendigtning af Heines <xref type="translation" poem="heine..."/>.</note>
 <note>Se <xref keyword="romantikken"/>.</note>
 <note>Se <xref dict="..."/>.</note>
@@ -1782,14 +1797,24 @@ skal den ligesom `<a>` placeres i en note eller fodnote:
 
 I Kalliopes egne noter og fodnoter (`editorial="true"`) står værktitler i
 kursiv og digttitler i »…« uden kursiv. Brug `<xref poem="…"/>` til digte.
-Det indsætter selv titlen og anførselstegnene. Hvis en anden
-titelform er nødvendig, skal en XML-kommentar umiddelbart før `<a poem="…">`
-begrunde undtagelsen. Typografien gælder stadig.
+Det indsætter selv titlen og anførselstegnene. I Kalliope-noter
+(`<note editorial="true">` og `<footnote editorial="true">`) skrives digterens
+navn som almindelig tekst ved henvisningen. Navnet kan undlades, når det
+digt, der henvises til, er anonymt eller har samme digter som kildeteksten.
+Kildens egne noter bevarer deres ordlyd. Ét navn kan dække flere digte af
+samme digter i en opremsning.
+
+Brug normalt for- og efternavn i nye redaktionelle henvisninger.
+Står der `<name note-form="lastname">` i digterens `info.xml`, bruges normalt
+kun efternavnet, fx »Goethes«, »Shakespeares« og »Oehlenschlägers«.
+
+Hvis en anden titelform er nødvendig, skal en XML-kommentar umiddelbart
+før `<a poem="…">` begrunde undtagelsen. Typografien gælder stadig.
 
 ```xml
-<note editorial="true">Se <xref poem="horats2026010401" verses="351"/>.</note>
+<note editorial="true">Se Horats’ <xref poem="horats2026010401" verses="351"/>.</note>
 <footnote editorial="true">Se <a work="liebenberg/1894"><i>Nogle Optegnelser om mit Levned</i></a> (1894).</footnote>
-<note editorial="true">Se <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
+<note editorial="true">Se Schillers <!-- xref: Titlen citeres med førsteudgavens stavemåde. --><a poem="id">»Titel«</a>.</note>
 ```
 
 **Vershenvisninger.** På både `xref` og `a` indeholder `poem` kun tekstens id.

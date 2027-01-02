@@ -7,9 +7,13 @@
     <note editorial="true" type="credits">Bidrag fra Henrik Nielsen.</note>
   </notes>
   <pictures>
-    <picture src="1885a-p1.jpg">Titelbladet til <i>En Nytaarsdrøm</i> (1885) lyder ,,En Nytaarsdrøm / Kalender / for / Store og Smaa, / illustreret / i / Vers og Billeder / af / Ernst v. d. Recke og Niels Wiwel. // Kjøbenhavn 1885. / Kgl. Hofmusikhandels Forlag og Ejendom. / Hoffensberg &amp; Trap Etabl. - Kjøbenhavn.''.</picture>
+    <picture src="1885a-p1.jpg">Titelbladet til <i>En Nytaarsdrøm</i> (1885) lyder ,,En Nytaarsdrøm. / Kalender / for / Store og Smaa, / illustreret / i / Vers og Billeder / af / Ernst v. d. Recke og Niels Wiwel. // Kjøbenhavn 1885. / Kgl. Hofmusikhandels Forlag og Ejendom. / Hoffensberg &amp; Trap Etabl. — Kjøbenhavn.''.</picture>
   </pictures>
-  <source facsimile="115408001356_color" facsimile-pages-num="28" facsimile-pages-offset="4">Ernst von der Recke og Niels Wiwel: <i>En Nytaarsdrøm</i>, Kgl. Hofmusikhandels Forlag og Ejendom, Kbh., 1885.</source>
+  <source facsimile="115408001356_color" facsimile-pages-num="26" facsimile-pages-offset="4">Ernst von der Recke og Niels Wiwel: <i>En Nytaarsdrøm</i>, Kgl. Hofmusikhandels Forlag og Ejendom, Kbh., 1885.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="GPT-6" datetime="2026-12-29T20:16:40+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -18,7 +22,7 @@
   <title>En Nytaarsdrøm</title>
   <firstline>Det var en Nytaarsaften</firstline>
   <source pages="3-4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -30,7 +34,7 @@ Henover Torvets Stene.
 Ud fra en Sidegade
 Der klang en Drengelatter,
 Smaa Krudtpatroner knalded,
-Glimted og stuktes atter.
+Glimted og sluktes atter.
 
 Imens mit Blik paa Sneen
 Fulgte de røde Gnister,
@@ -39,15 +43,15 @@ Graaskjægget, mørk og bister.
 
 Og under Kappefligen,
 Som flagred lidt for Blæsten,
-Bar han - - en Jydepotte?
+Bar han — — en Jydepotte?
 Saa syntes det mig næsten.
 
 Det fløi mig ud af Munden
 — Kaad er jeg tidt, desværre —:
 Slaaer De nu ogsaa Potter
-paa Døre, gamle Herre?
+Paa Døre, gamle Herre?
 
-Kun med et Blik han svared;
+<pb facs="007.jpg"/>Kun med et Blik han svared;
 I det var sære Kræfter,
 Som fik mig til at tie
 Og følge langsomt efter.
@@ -59,11 +63,11 @@ Helt tause gik vi begge.
 
 Den syntes sælsomt oplyst
 Af Maaneglands forinden,
-Og sagte psalmetoner
+Og sagte Psalmetoner
 Klang ud i Nattevinden.
 
 Hen imod Kirkedøren
-Han stred med panden bøiet;
+Han skred med Panden bøiet;
 Saa standsed han og fæsted
 End engang paa mig Øiet.
 
@@ -87,17 +91,15 @@ Mig til i Toner klare:
 
 <text id="reckee2019082802">
 <head>
-  <title><num>1.</num>Jeg hedder Januar -</title>
-  <indextitle>Jeg hedder Januar -</indextitle>
-  <linktitle>Jeg hedder Januar -</linktitle>
-  <firstline>Jeg hedder Januar, - giv Agt! jeg blæser</firstline>
+  <title><num>1.</num>Jeg hedder Januar, — giv Agt! jeg blæser</title>
+  <firstline>Jeg hedder Januar, — giv Agt! jeg blæser</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg hedder Januar, - giv Agt! jeg blæser
-   - Hvis ikke Tonen i Trompeten fryser -
+Jeg hedder Januar, — giv Agt! jeg blæser
+   — Hvis ikke Tonen i Trompeten fryser —
    Den første Dands af det Program, I læser!
 </poetry>
 </body>
@@ -105,16 +107,14 @@ Jeg hedder Januar, - giv Agt! jeg blæser
 
 <text id="reckee2019082803">
 <head>
-  <title><num>2.</num>Jeg Februar -</title>
-  <indextitle>Jeg Februar -</indextitle>
-  <linktitle>Jeg Februar -</linktitle>
-  <firstline>Jeg Februar, - hør Klang af mine Bjælder</firstline>
+  <title><num>2.</num>Jeg Februar, — hør Klang af mine Bjælder</title>
+  <firstline>Jeg Februar, — hør Klang af mine Bjælder</firstline>
   <source pages="6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg Februar, - hør Klang af mine Bjælder
+Jeg Februar, — hør Klang af mine Bjælder!
    Snart er det Carneval, hvortil jeg kalder,
    Og snart en lystig Kanefart, det gjælder!
 </poetry>
@@ -123,16 +123,14 @@ Jeg Februar, - hør Klang af mine Bjælder
 
 <text id="reckee2019082804">
 <head>
-  <title><num>3.</num>Jeg Marts -</title>
-  <indextitle>Jeg Marts -</indextitle>
-  <linktitle>Jeg Marts -</linktitle>
-  <firstline>Jeg Marts, - jeg tænder Vaarens første Kjerter</firstline>
+  <title><num>3.</num>Jeg Marts, — jeg tænder Vaarens første Kjerter</title>
+  <firstline>Jeg Marts, — jeg tænder Vaarens første Kjerter</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg Marts, — jeg tænder vaarens første Kjerter;
+Jeg Marts, — jeg tænder Vaarens første Kjerter;
    Jeg leger lidt med Ild af alle Sorter:
    Paa Bal har jeg for Skik at tænde Hjerter!
 </poetry>
@@ -141,16 +139,14 @@ Jeg Marts, — jeg tænder vaarens første Kjerter;
 
 <text id="reckee2019082805">
 <head>
-  <title><num>4.</num>Jeg er April -</title>
-  <indextitle>Jeg er April -</indextitle>
-  <linktitle>Jeg er April -</linktitle>
-  <firstline>Jeg er April; - mit Sind kan Ingen raade</firstline>
+  <title><num>4.</num>Jeg er April; — mit Sind kan Ingen raade</title>
+  <firstline>Jeg er April; — mit Sind kan Ingen raade</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg er April; - mit Sind kan Ingen raade
+Jeg er April; — mit Sind kan Ingen raade!
    Vent ei i lutter Solskin jer at bade;
    For det kan hændes, at I saa bli'er vaade!
 </poetry>
@@ -159,16 +155,14 @@ Jeg er April; - mit Sind kan Ingen raade
 
 <text id="reckee2019082806">
 <head>
-  <title><num>5.</num>Jeg Mai -</title>
-  <indextitle>Jeg Mai -</indextitle>
-  <linktitle>Jeg Mai -</linktitle>
-  <firstline>Jeg Mai, - jeg holder først, hvad Marts har lovet</firstline>
+  <title><num>5.</num>Jeg Mai, — jeg holder først, hvad Marts har lovet</title>
+  <firstline>Jeg Mai, — jeg holder først, hvad Marts har lovet</firstline>
   <source pages="9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Jeg Mai, - jeg holder først, hvad Marts har lovet,
+Jeg Mai, — jeg holder først, hvad Marts har lovet,
    Hiemfører Stork og Svaler over Havet
    Og vækker alle Blomster, som har sovet!
 </poetry>
@@ -177,12 +171,10 @@ Jeg Mai, - jeg holder først, hvad Marts har lovet,
 
 <text id="reckee2019082807">
 <head>
-  <title><num>6.</num>Jeg er Skjærsommer -</title>
-  <indextitle>Jeg er Skjærsommer -</indextitle>
-  <linktitle>Jeg er Skjærsommer -</linktitle>
+  <title><num>6.</num>Jeg er Skjærsommer! Se i Luften svømme</title>
   <firstline>Jeg er Skjærsommer! Se i Luften svømme</firstline>
   <source pages="10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -195,12 +187,10 @@ Jeg er Skjærsommer! Se i Luften svømme
 
 <text id="reckee2019082808">
 <head>
-  <title><num>7.</num>Jeg, Juli -</title>
-  <indextitle>Jeg, Juli -</indextitle>
-  <linktitle>Jeg, Juli -</linktitle>
+  <title><num>7.</num>Jeg, Juli, holder Ferie paa Landet</title>
   <firstline>Jeg, Juli, holder Ferie paa Landet</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -213,12 +203,10 @@ Jeg, Juli, holder Ferie paa Landet;
 
 <text id="reckee2019082809">
 <head>
-  <title><num>8.</num>Jeg er August -</title>
-  <indextitle>Jeg er August -</indextitle>
-  <linktitle>Jeg er August -</linktitle>
+  <title><num>8.</num>Jeg er August; jeg husker først paa Nytten</title>
   <firstline>Jeg er August; jeg husker først paa Nytten</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -231,12 +219,10 @@ Jeg er August; jeg husker først paa Nytten;
 
 <text id="reckee2019082810">
 <head>
-  <title><num>9.</num>Jeg er September -</title>
-  <indextitle>Jeg er September -</indextitle>
-  <linktitle>Jeg er September -</linktitle>
+  <title><num>9.</num>Jeg er September; det mod Enden haster</title>
   <firstline>Jeg er September; det mod Enden haster</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -249,12 +235,10 @@ Jeg er September; det mod Enden haster.
 
 <text id="reckee2019082811">
 <head>
-  <title><num>10.</num>Oktober hedder jeg -</title>
-  <indextitle>Oktober hedder jeg -</indextitle>
-  <linktitle>Oktober hedder jeg -</linktitle>
+  <title><num>10.</num>Oktober hedder jeg. Det sidste Bæger</title>
   <firstline>Oktober hedder jeg. Det sidste Bæger</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -267,12 +251,10 @@ Oktober hedder jeg. Det sidste Bæger,
 
 <text id="reckee2019082812">
 <head>
-  <title><num>11.</num>Jeg er November -</title>
-  <indextitle>Jeg er November -</indextitle>
-  <linktitle>Jeg er November -</linktitle>
+  <title><num>11.</num>Jeg er November, jeg. Jeg sætter Kaasen</title>
   <firstline>Jeg er November, jeg. Jeg sætter Kaasen</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -285,12 +267,10 @@ Jeg er November, jeg. Jeg sætter Kaasen
 
 <text id="reckee2019082813">
 <head>
-  <title><num>12.</num>Christmaaned er mit Navn -</title>
-  <indextitle>Christmaaned er mit Navn -</indextitle>
-  <linktitle>Christmaaned er mit Navn -</linktitle>
+  <title><num>12.</num>Christmaaned er mit Navn. I Sneen træder</title>
   <firstline>Christmaaned er mit Navn. I Sneen træder</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -303,10 +283,9 @@ Christmaaned er mit Navn. I Sneen træder
 
 <text id="reckee2019082814">
 <head>
-  <title>Tolvslagets sidste Toner</title>
   <firstline>Tolvslagets sidste Toner</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

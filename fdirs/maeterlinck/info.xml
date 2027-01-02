@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="maeterlinck" country="un" nationality="be" lang="fr" type="poet">
+  <name>
+    <firstname>Maurice</firstname>
+    <lastname>Maeterlinck</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1862-08-29</date>
+      <place>Gent</place>
+    </born>
+    <dead>
+      <date>1949-05-06</date>
+      <place>Nice</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Katalogets franske symbolisme omfatter ikke Belgien."/>
+  <identifiers>
+    <wikidata>Q49747</wikidata>
+    <wikipedia-da>Maurice Maeterlinck</wikipedia-da>
+    <wikipedia-en>Maurice Maeterlinck</wikipedia-en>
+    <wikipedia-fr>Maurice Maeterlinck</wikipedia-fr>
+    <wikipedia-de>Maurice Maeterlinck</wikipedia-de>
+    <viaf>2473791</viaf>
+    <gnd>118576089</gnd>
+  </identifiers>
+</person>

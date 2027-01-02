@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="wesenberg" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Marcus Achton</firstname>
+    <lastname>Wesenberg</lastname>
+    <alternative>Markus Wesenberg</alternative>
+    <pseudonym>Mercutio</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1866-11-26</date>
+      <place>Viderø</place>
+    </born>
+    <dead>
+      <date>1937-04-25</date>
+    </dead>
+  </period>
+  <literary-periods>dk-halvfemserne-og-symbolismen</literary-periods>
+  <identifiers>
+    <danskforfatterleksikon-dk>WMarcusWesenberg</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="buhl" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Karl</firstname>
+    <lastname>Buhl</lastname>
+    <fullname>Carl Edvard Moldehawer Buhl</fullname>
+    <pseudonym>Romanus</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1871-08-09</date>
+      <place>Frederikshavn</place>
+    </born>
+    <dead>
+      <date>1928-07-13</date>
+      <place>Frankrig</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Dansk Forfatterleksikon angiver rollerne oversætter og redaktør uden en litterær periodisering."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>BKarlBuhl</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind 3 har opslag om Frants Peder William, Frants Reinhold Conrad og Peter Buhl.</checked-source>
+    <checked-source id="dbl2">Rækken af artikler om Buhl i bind 4 omfatter ikke Carl Edvard Moldehawer Buhl.</checked-source>
+    <checked-source id="salmonsen2">Bind 4 har opslag om Frants Peter William, Ludwig von og Peter Buhl.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind 26 har en tilføjelse om F. P. W. Buhl.</checked-source>
+    <checked-source id="salmonsen4">B-afsnittet har opslag om Frants og Vilhelm Buhl.</checked-source>
+    <note>Ingen personartikel om oversætteren fundet. Erslew og Ehrencron-Müller dækker ikke forfatterens tid.</note>
+  </biography-status>
+</person>

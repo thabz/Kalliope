@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kindgreen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Samuel Friderik</firstname>
+    <lastname>Kindgreen</lastname>
+  </name>
+  <!-- Navn, fødeår og fødested efter Erslew, bind II, s. 27, https://runeberg.org/almiforf/2/0035.html. Dødsdato efter V. Richter, 100 Aars Dødsfald, https://rosekamp.dk/V_Richter_All/K_text.htm#Kindgreen. -->
+  <period>
+    <born>
+      <date>1788</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1815-01-15</date>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+</person>

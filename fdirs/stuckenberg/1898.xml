@@ -3,11 +3,15 @@
 <workhead>
   <title>Flyvende Sommer</title>
   <year>1898</year>
+  <pagebreaks/>
   <pictures>
-    <picture type="titlepage" src="1898-p1.jpg"><transcription>Viggo Stuckenberg / Flyvende Sommer // Det Nordiske Forlag / (Bogforlaget) Ernst / Bojesen · København / MDCCCXCVIII</transcription></picture>
+    <picture type="titlepage" src="1898-p1.jpg"><transcription>Viggo Stuckenberg / Flyvende / Sommer // Det Nordiske Forlag / (Bogforlaget) Ernst / Bojesen · København / MDCCCXCVIII</transcription></picture>
   </pictures>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
   <source facsimile-by="Det Kgl. Bibliotek" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122969621805763" facsimile="115408008429.pdf" facsimile-pages-num="68" facsimile-pages-offset="12">Viggo Stuckenberg: <i>Flyvende Sommer</i>, Det Nordiske Forlag, Kbh., 1898.</source>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:46:17+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -16,7 +20,7 @@
   <title>Midvinter</title>
   <firstline>Det er saa høj en Dag!</firstline>
   <source pages="1-2"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -40,24 +44,24 @@ en stakket Stund al Solens Glød
 og hører i hver Draabes Død
 saa sprød, saa sitrende en Klang,
 som brast en fattig lille Sang,
-en spinkel Melodi ...
+en spinkel Melodi . . .
 
-Du gik i Dag min Dør forbi.
+<pb n="2" facs="013.jpg"/>Du gik i Dag min Dør forbi.
 Jeg saa dig bag det hvide Hegn,
 jeg saa dig paa den hvide Sti,
 jeg saa dig som et Vaarens Tegn.
 
 Og derfor kruser Spot min Mund,
-thi Vaaren længes jeg ej mod, -
+thi Vaaren længes jeg ej mod, —
 og derfor blev jeg varm en Stund,
 for du var som en Draabe Blod
-midt i den hvide Sne, ...
+midt i den hvide Sne, . . .
 
 og derfor maa jeg staa og se
 paa disse Dryp, som falder
 og brister mod den kolde Karm,
 fordi de følte Solen varm,
-- og fordi dig jeg saa i Dag,
+— og fordi dig jeg saa i Dag,
 jeg ser dem dryppe fra mit Tag
 som Klokker af Konvaller.
 </poetry>
@@ -69,7 +73,7 @@ som Klokker af Konvaller.
   <title>Sne</title>
   <firstline>Det skinner hvidt, hvorhen jeg ser</firstline>
   <source pages="3-4"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -87,19 +91,19 @@ i Dødningdans, hver Alf, der blev
 et Lig, da Høstens Storme rev
 til Jord de Blomsters Vrimmel.
 
-Det er saa skønt af se derpaa;
+Det er saa skønt at se derpaa;
 saa let paa Taa
 de Blomstersjæle ile
 og fejer sig saa langt af Led
 og nejer sig mod Jorden ned
 og lægger sig til Hvile.
 
-I Blomsterbørn! I Snefnug smaa!
+<pb n="4" facs="015.jpg"/>I Blomsterbørn! I Snefnug smaa!
 ak, tænk derpaa!
-saa koldt et Skød I finder! ...
+saa koldt et Skød I finder! . . .
 Og du, som gik min Dør forbi,
 flyv som et Snefnug over Sti!
-- jeg har saa kolde Kinder.
+— jeg har saa kolde Kinder.
 </poetry>
 </body>
 </text>
@@ -109,7 +113,7 @@ flyv som et Snefnug over Sti!
   <title>Fuldmaane</title>
   <firstline>Jeg har gaaet langt</firstline>
   <source pages="5"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -124,11 +128,11 @@ Sæd at se
 som smaa sølvblaa Stjærner.
 
 Over Vejen gaar
-spinkle Greneskyger
+spinkle Greneskygger
 som et Haar
 strøt med Perlesmykker,
 
-som et Kvindhaar,
+som et Kvindehaar,
 der, mens Frosten synger,
 hvor jeg gaar,
 om min Fod sig slynger,
@@ -146,15 +150,15 @@ dulgt om, hvad jeg tænker.
   <title>Jævndøgn</title>
   <firstline>Al den Frugt, mit Hjærte plukked, blev mig vammel!</firstline>
   <source pages="6"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Al den Frugt, mit Hjærte plukked, blev mig vammel!
-- Barn! Hvad vil du mig? Jeg er gammel.
+— Barn! Hvad vil du mig? Jeg er gammel.
 
 Intet vil du mig. Jeg veed det. Vore Hjærter
-aldrig kaldte, - men du er der!
+aldrig kaldte, — men du er der!
 
 Nu er Jævndøgnstormen kommet, og med store
 Muldskud ligger blommet alle Jorde,
@@ -172,7 +176,7 @@ Og jeg plukker, bryder hver og en,
 veed, det volder dem og mig kun Men,
 
 veed, de dør som tidligt brudte Hjærter,
-plukker - blot fordi de fagert er der.
+plukker — blot fordi de fagert er der.
 </poetry>
 </body>
 </text>
@@ -182,7 +186,7 @@ plukker - blot fordi de fagert er der.
   <title>Dagmildet</title>
   <firstline>Jeg har set dig, jeg har hilst dig</firstline>
   <source pages="7-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -207,16 +211,16 @@ med din Haand i min og rødmed.
 Det var Sol, og vi var ene.
 
 Dine Øjne saa i mine,
-- dine var som bløde Skygger,
+— dine var som bløde Skygger,
 som de bløde, bange Skygger,
 Skoven imod Foraar bygger,
 
-og din Rødmen var som Solens,
+<pb n="8" facs="019.jpg"/>og din Rødmen var som Solens,
 naar en Morgenstund den stiger
 og veed ikke, om den finder
 endnu Is om Jordens Riger.
 
-... Jeg har stængt mit Kammers Døre,
+. . . Jeg har stængt mit Kammers Døre,
 stillet ved min Ovn min Stol,
 ude drypper alle Grene,
 pipper Spurvene i Sol,
@@ -234,14 +238,14 @@ stirrer i dens Ild og fryser.
   <title>Sol</title>
   <firstline>Der sang en Sisken for min Dør</firstline>
   <source pages="9-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Der sang en Sisken for min Dør,
 det lød som Fløjt i Mosens Rør,
 naar Foraarsvinden synger;
-jeg slog mit Vindve hastigt op, -
+jeg slog mit Vindve hastigt op, —
 der straaler Sol om Lindens Top,
 og alle Grene gynger.
 
@@ -249,7 +253,7 @@ Den Himmel er saa silkeblaa,
 og alle Plænens Vinterstraa
 i Morgendug staar dykket;
 jeg hører Fløjtet af en Stær,
-- den hele Jord i Morgenskær
+— den hele Jord i Morgenskær
 saa vide ligger smykket.
 
 Og jeg har talt med dig en Stund,
@@ -259,17 +263,17 @@ Endda det var kun Hverdagsord,
 vi skifted, lo din Tales Flor
 som Tusindfryd i Dale.
 
-Og det var ved den blanke Aa,
+<pb n="10" facs="021.jpg"/>Og det var ved den blanke Aa,
 du gik og sanked grønne Straa
 langs Aaens unge Strømme;
 jeg skar dig af et Slaaenhegn
 en Gren, der bar en Blomsterregn
-mer' hvid end Sne i Drømme.
+mer’ hvid end Sne i Drømme.
 
 Du tog den i din smalle Haand,
 jeg saa den som en Vintervaand,
 der mellem dine Hænder
-skød dobbelt Blomst, blev dobbelt hvid, -
+skød dobbelt Blomst, blev dobbelt hvid, —
 den Sol, der faldt, saa sommerblid
 endnu mit Øje brænder.
 
@@ -286,28 +290,28 @@ ved Skovens unge Kilde.
 <text id="stuckenberg1999080101">
 <head>
   <title>Morgendug</title>
-  <firstline>Ak! hvem har vækket mig? - en Vogn paa Vejen</firstline>
+  <firstline>Ak! hvem har vækket mig? — en Vogn paa Vejen</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Ak! hvem har vækket mig? - en Vogn paa Vejen,
+Ak! hvem har vækket mig? — en Vogn paa Vejen,
    en landlig Hane, som i Morgnen gol,
    en Drøm, der fødtes af den rundne Sol,
-   en Stær, som fløjtede, en Smaagrens Svajen, - -
+   en Stær, som fløjtede, en Smaagrens Svajen, — —
 
 Jeg vandrer langs min Haves nøgne Hæk,
    en aarle Bi i Morgensolen summer
    og drikker Dug af gyldne Krokuskummer
    og klemter med en silde Vintergæk.
 
-Der ligger Landet lyst i Foraarsfreden,
+Dèr ligger Landet lyst i Foraarsfreden,
    dugfugtigt luende som glødet Guld,
    en glasblank Luft af kølig Dugduft fuld,
    saa morgenkarsk, saa lyst et Foraarseden.
 
-Ak, hvem har vækket mig i denne Time? -
+Ak, hvem har vækket mig i denne Time? —
    højt i min Sjæl en Morgenhimmel staar
    gylden af Sol og sitrende af Vaar,
    og i mit Hjærte alle Klokker kime.
@@ -320,14 +324,14 @@ Ak, hvem har vækket mig i denne Time? -
   <title>April</title>
   <firstline>Du har været i min Have!</firstline>
   <source pages="12-13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Du har været i min Have!
 Klynger af Violer blaaned
 under Hækken, og vi plukked,
-- ingen, ingen har vi skaanet.
+— ingen, ingen har vi skaanet.
 
 Jeg har gaaet i min Have,
 jeg har set dit Fodspor staa der
@@ -344,12 +348,12 @@ stirre mod min Stues Ruder,
 som om gerne du gad vide,
 hvad jeg gemte der for Guder.
 
-Vidste du det, vilde sagtens
+<pb n="13" facs="024.jpg"/>Vidste du det, vilde sagtens
 dine hvide Hænder skælve
 og dit Øjes Laag sig sænke,
 som en lukket Blomst sig hvælve.
 
-Ak, du veed det! - da vi skiltes,
+Ak, du veed det! — da vi skiltes,
 saa Violerne jeg vugge
 i din Haand som for en Bølge
 af et Hjærtes dulgte Sukke.
@@ -362,7 +366,7 @@ af et Hjærtes dulgte Sukke.
   <title>Følfod</title>
   <firstline>Alle disse gule Blomster</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -372,7 +376,7 @@ Alle disse gule Blomster
    sprungne ud i Middagsvarmen,
 
 rundt omkring dem havde Græsset
-   vaarligt kastet Vinterkjolen,-
+   vaarligt kastet Vinterkjolen, —
    alle vugged de i Vinden,
    alle vendte de mod Solen.
 
@@ -389,7 +393,7 @@ Og jeg brød dem, træt af Skovens
 Og nu staar de der i Skaalen,
    mens det mørknes i mit Kammer,
    og jeg veed, at jeg har fanget
-   gyldent Glimt af Vaarens Flammer,
+   gyldent Glimt af Vaarens Flammer.
 </poetry>
 </body>
 </text>
@@ -399,7 +403,7 @@ Og nu staar de der i Skaalen,
   <title>Vaardis</title>
   <firstline>Det er saa mildt i Aften, Dug det regner</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -417,10 +421,10 @@ Det er saa mildt i Aften, Dug det regner,
 Barn, hvor er du? Jeg er svimmel!
    taler til dig, og du er her ikke!
    hvad jeg siger, dør som fattig Stammen,
-   som den arme Surren af en Flue - -
+   som den arme Surren af en Flue — —
 
 Se, i Dag er Svalen kommen,
-   ... og du sad her i min Stue!
+   . . . og du sad her i min Stue!
 </poetry>
 </body>
 </text>
@@ -430,7 +434,7 @@ Se, i Dag er Svalen kommen,
   <title>Kogleri</title>
   <firstline>Jeg vil ikke tænde</firstline>
   <source pages="16-17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -455,11 +459,11 @@ Dine Hænder er saa unge,
    og din Pande stolt sig runder
    som et lille fuldført Under.
 
-Jeg vil tænde!
+<pb n="17" facs="028.jpg"/>Jeg vil tænde!
    her er Spøgelser herinde!
    gennem Mørket ser jeg skinne
    Øjne, fra hvis Dybder Elver
-   evig hvirvler sig forbi mig, -
+   evig hvirvler sig forbi mig, —
    jeg vil tænde! jeg vil fri mig!
 </poetry>
 </body>
@@ -470,7 +474,7 @@ Jeg vil tænde!
   <title>Løvspring</title>
   <firstline>I Nat brast Skoven</firstline>
   <source pages="18-19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -493,14 +497,14 @@ I Nat brast Skoven.
       Traadben foer en Edderkop
          over Plænens Straa.
 
-   Gyldne Bier kasted
+<pb n="19" facs="030.jpg"/>   Gyldne Bier kasted
    summende sig ind til de smaa Blomsters Bryst,
       og en Glente hasted
-      højt til Veirs og steg saa tyst
+      højt til Vejrs og steg saa tyst
          ind i Himlens Blaa.
 
    Alle vide Vegne
-      lo den friske, sommerlune Morgenluft,
+   lo den friske, sommerlune Morgenluft,
       alle vide Vegne
       steg saa ung en Lykkeduft
          fra den lyse Jord,
@@ -515,11 +519,11 @@ for i Nat brast Skoven!
   <title>Aftensol</title>
   <firstline>Læg dit Hoved i mit Skød</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Læg dit Hoved i mit Skød, -
+Læg dit Hoved i mit Skød, —
    nu gaar Solen ned!
    se, hvor Himlen bliver rød
    som et Rosenbed!
@@ -552,13 +556,13 @@ Lille Blomst blandt tusind smaa,
   <title>Natteskov</title>
   <firstline>Hører du en Nattergal?</firstline>
   <source pages="21-22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hører du en Nattergal?
 har dig Nattergalen vækket?
-- sov kun trygt!
+— sov kun trygt!
 jeg har dækket
 dine Skuldre med dit Sjal.
 
@@ -576,13 +580,12 @@ er det Nattergalens Trille,
 der i Drømme dig forvirrer?
 Nattergalen er en lille
 barnlig Stakkel!
-
 naar den elsker, maa den synge,
 men dens Sang er et Mirakel,
 som faar alle de smaa smukke
 Blomster til at vugge.
 
-Thi dens Sang har ligget gemt
+<pb n="22" facs="033.jpg"/>Thi dens Sang har ligget gemt
 alle Vintrens mørke Dage,
 derfor svulmer den saa dybt,
 tindrende og fuld af Klage,
@@ -595,7 +598,7 @@ som et Glar, der sprang i Kulden.
 Sov kun, sov!
 jeg skal holde dine Hænder!
 de maa ikke skælve!
-... nu er Skoven mørk og stille,
+. . . nu er Skoven mørk og stille,
 brusten Nattergalens Trille.
 </poetry>
 </body>
@@ -606,14 +609,14 @@ brusten Nattergalens Trille.
   <title>Elver</title>
   <firstline>Lad mig se i dine Øjne!</firstline>
   <source pages="23-24"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Lad mig se i dine Øjne!
-   - nu gaar Midnat ind!
+   — nu gaar Midnat ind!
    ser du alle Skovens Stammer
-   svøbt i Elverspind
+   svøbt i Elverspind!
 
 Kender du til Elvers Magt?
    sig, om du forstod
@@ -628,9 +631,9 @@ Hvor din Mund er kold!
 Lad mig se i dine Øjne!
    hvorfor smiler du bedrøvet?
    rundt i alle Blomsterkalke
-   løsner Duggen Blømsterstøvet!
+   løsner Duggen Blomsterstøvet!
 
-Du skal ikke tro paa Elver!
+<pb n="24" facs="035.jpg"/>Du skal ikke tro paa Elver!
    tro som Blomst i Skovens Bund
    paa det Duggens Kys, der skælver
    paa din unge Mund!
@@ -653,29 +656,29 @@ Kalk mod Kalk vi drømmer,
   <title>Skærsommer</title>
   <firstline>Saa er den lyse Nat forbi</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa er den lyse Nat forbi,
 saa skiltes vi,
 og du gik hjem,
-- min Dør den staar endnu paa Klem,
+— min Dør den staar endnu paa Klem,
 
 og endnu lytter Hegnets Lind
 til dine Trin,
 og Morgnens Luft
-bær' dine Læbers friske Duft, -
+bær’ dine Læbers friske Duft, —
 
 og jeg staar gammelklog og veed
 saa god Besked
 om Lykkens Brøst
 og altings Gang fra Vaar til Høst,
 
-- og stirrer lykkefyldt og glad
+— og stirrer lykkefyldt og glad
 paa Blomst og Blad
 og Duggens Spil!
-... Hvor er det skønt at være til!
+. . . Hvor er det skønt at være til!
 </poetry>
 </body>
 </text>
@@ -685,18 +688,18 @@ og Duggens Spil!
   <title>Skygger</title>
   <firstline>Om det saa blot er mine Hænder</firstline>
   <source pages="26-27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Om det saa blot er mine Hænder,
 saa skælver de, hver Gang de griber dine,
-naar vi maa skilles og vort Møde ender,
+naar vi maa skilles og vort Møde ender, —
 det volder mig saa taabelig en Pine!
 helst holdt min Haand om din saa lang en Stund,
 og slipper dog og har slet ingen Grund.
 
-Og det er Sommer, Blomst bær' alle Planter,
+Og det er Sommer, Blomst bær’ alle Planter,
 og der er ingen Nat, kun lyse Dage,
 og Livet lever trygt paa alle Kanter
 og glædes ved de Døgn, der er tilbage,
@@ -707,10 +710,10 @@ Se, Svalen kvidrer, hver Gang Solen stiger,
 og Nattergalen slaar, naar Duggen falder,
 og alle de smaa Blomsters Farveriger
 de lades op, naar Sommersolen kalder!
-- mit Sind det bærer alle Blomsters Skrud
+— mit Sind det bærer alle Blomsters Skrud
 og skælver og tør ikke foldes ud.
 
-Ræk mig din Haand, du, som blev min en Time,
+<pb n="27" facs="038.jpg"/>Ræk mig din Haand, du, som blev min en Time,
 da Jord og Himmel dybt i Favntag skælved,
 og Natten smykt med Stjærners Drømmestime
 højt over Jordens Skyggesøvn sig hvælved!
@@ -725,12 +728,12 @@ det Nu min Haand om Evigheden holdt!
   <title>Højsommer</title>
   <firstline>Rugen drær, Byggen staar i Skred</firstline>
   <source pages="28-29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Rugen drær, Byggen staar i Skred,
-- alt, som sker, sker i sollys Fred.
+— alt, som sker, sker i sollys Fred.
 
 Du og jeg mødes Dag og Nat,
 Døgn paa Døgn øger du min Skat,
@@ -747,7 +750,7 @@ frelst en halvvejs druknet Bi,
 bragt en Orm, som solsløv laa,
 ind blandt Markens kolde Straa,
 
-bragt os selv saa langt af Led,
+<pb n="29" facs="040.jpg"/>bragt os selv saa langt af Led,
 at vi maatte le derved.
 
 O, dit Haar det er saa blødt,
@@ -762,14 +765,14 @@ jeg har tusind Drømme drømt!
 <text id="stuckenberg1999080112">
 <head>
   <title>Løvetands Fnug</title>
-  <firstline>Du spurgte mig i Dag - ej med din Mund</firstline>
+  <firstline>Du spurgte mig i Dag — ej med din Mund</firstline>
   <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Du spurgte mig i Dag - ej med din Mund,
-med dit Blik alene, - ak! alene!
+Du spurgte mig i Dag — ej med din Mund,
+med dit Blik alene, — ak! alene!
 tusind Spørgsmaal skælver om din Mund,
 Blikket spørger om det store ene:
 
@@ -790,7 +793,7 @@ over Dagens Duggraad paa min Rude!
 
 Men naar Solen stiger stum og klar,
 og den vaagne Dag min Stue fylder,
-- se, da tier jeg, ... saa vegt et Svar
+— se, da tier jeg, . . . saa vegt et Svar
 i sin hvide Sne mit Hjærte hylder.
 </poetry>
 </body>
@@ -801,7 +804,7 @@ i sin hvide Sne mit Hjærte hylder.
   <title>Gyldne Agre</title>
   <firstline>Se, i Dag ler du paany</firstline>
   <source pages="31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -838,7 +841,7 @@ med dens Frøgems sorte Perler.
   <title>Klinte</title>
   <firstline>Og dog er Klinten blandt Blomst, der gror</firstline>
   <source pages="32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -860,7 +863,7 @@ dens sparsomme Pral og dens kølige Ro,
 der holder den rank som et vinterkoldt Sind
 blandt Straa, der svimler for Vejr og Vind.
 
-Men <i>du</i> skal ikke til Klinten se,
+Men <w>du</w> skal ikke til Klinten se,
 og af min Kærlighed skal du le!
 </poetry>
 </body>
@@ -871,7 +874,7 @@ og af min Kærlighed skal du le!
   <title>Solsvedet</title>
   <firstline>Det var i Aftes</firstline>
   <source pages="33-35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -879,7 +882,7 @@ Det var i Aftes,
 du kom mig saa lykkelig imod,
 saa stolt og saa ung!
 Svalerne kvidred højt oppe under Himlen,
-men Skoven - Skoven stod
+men Skoven — Skoven stod
 saa sommermørk og tung.
 
 Begge mine Hænder
@@ -892,13 +895,13 @@ og dit Blik var saa blankt.
 Da slap dine Hænder
 mit Hoved saa tyst, og du blev rød
 som en Sol, der gaar ned;
-du stod og saa paa mig, - men begge dine Øjne
+<pb n="34" facs="045.jpg"/>du stod og saa paa mig, — men begge dine Øjne
 havde tabt deres Glød,
 skønt din Kind var saa hed.
 
 Alle de smaa Svaler
 kvidrede saa fjernt og saa spædt,
-blegnende det lød, -
+blegnende det lød, —
 da var det, du hulkende dig bøjed over Hækken
 og græd, som var du stedt
 i den bitreste Nød.
@@ -917,11 +920,11 @@ at alle mine arme, vintervisne Tanker
 sad i din Sjæl som Stik,
 hvorfra Edderdryp flød.
 
-Blev dig mine Øjne
+<pb n="35" facs="046.jpg"/>Blev dig mine Øjne
 i et Sekund saa talende et Sprog,
 at dit Hjærte frøs?
 ak, hvor var din Latter, den, som alting smelted,
-- kun et Suk du drog,
+— kun et Suk du drog,
 da du rev dig løs.
 </poetry>
 </body>
@@ -932,7 +935,7 @@ da du rev dig løs.
   <title>Augustnat</title>
   <firstline>Du er kommet, og du sidder</firstline>
   <source pages="36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -957,9 +960,9 @@ skælved du, og dine Hænder
 bort fra mine veg,
 
 men du greb dem atter hastigt,
-... ak! hvor er din Haand
-blevet klam og veg,
-som sad jeg ene med en Aand!
+. . . ak! hvor er din Haand
+blevet klam og veg, som sad jeg
+ene med en Aand!
 </poetry>
 </body>
 </text>
@@ -969,7 +972,7 @@ som sad jeg ene med en Aand!
   <title>Skumring</title>
   <firstline>Hvor fyldes alt mit Sind med Sorg</firstline>
   <source pages="37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -980,7 +983,7 @@ min Sjæl mod Tungsind stunder,
 
 fordi til Hobe Livsens Væld
 saa sørgeligt udrunde!
-- Jeg vilde, det var Dag paany,
+— Jeg vilde, det var Dag paany,
 og Sol stod over Lunde!
 </poetry>
 </body>
@@ -991,13 +994,13 @@ og Sol stod over Lunde!
   <title>Mørke</title>
   <firstline>Nu ligger Jorden mørk</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Nu ligger Jorden mørk,
 Skoven staar saa sort,
-vokser til en Nat i Natten.
+vokser til en Nat i Natten,
 men af Himlens Port
 rider Høstens Gud,
 spreder vide ud
@@ -1019,7 +1022,7 @@ uden Savn og Suk i Natten blunder!
   <title>Høst</title>
   <firstline>Det er de klare Dage</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1046,7 +1049,7 @@ som om det evig græder.
   <title>Septemberaften</title>
   <firstline>Jeg stirrer mod en Stjærne</firstline>
   <source pages="40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1055,7 +1058,7 @@ den blinker mig imod,
 som vilde den saa gerne
 mit Hjærte være god.
 
-Men alt for fjernt den straaler,
+Men altfor fjernt den straaler,
 og alt for højt den staar,
 som en bedrøvet Hilsen
 dens Smil mit Hjærte naar.
@@ -1073,13 +1076,13 @@ paa Nattehavets Bund.
   <title>Vildvin</title>
   <firstline>Forbi mit Vindve slingre</firstline>
   <source pages="41-42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Forbi mit Vindve slingre
 Vildvins forblæste Ranker,
-- saa sagteligt det banker
+— saa sagteligt det banker
 som spæde Barnefingre,
 
 blodrødt et Blad sig klæber
@@ -1102,7 +1105,7 @@ og jeg veed ingen Føde,
 der faar en Drøm, som døde,
 til Mod paany at høste,
 
-og jeg veed ingen Varme
+<pb n="42" facs="053.jpg"/>og jeg veed ingen Varme
 i noget Hjærtekammer,
 der veed for saadan Jammer
 med Bod sig at forbarme,
@@ -1124,8 +1127,9 @@ Dugruder høstkoldt spille.
 <head>
   <title>Efteraar</title>
   <firstline>Denne Blæst i Løv, der er som Læder</firstline>
+  <!-- Strofegrænsen ved sideskiftet s. 44–45 er usikker. -->
   <source pages="43-45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1148,7 +1152,7 @@ i de tavse, øde Skove,
 medens den, som ældes, vaager
 Nat og Dag og kan ej sove!
 
-Hvor blev Somren, hvor blev Solen,
+<pb n="44" facs="055.jpg"/>Hvor blev Somren, hvor blev Solen,
 alt det levendes bløde Form,
 Frodigheden, som til Hymne smelted
 selv den værste Storm,
@@ -1161,20 +1165,20 @@ Der gik Ild i alle Farver,
 Kulde i den milde Dug,
 Vindens Nynnen blev til Hvislen,
 Kildens Rislen tunge Kluk,
-og den Sol, det hastigt flammer,
+og den Sol, der hastigt flammer,
 flyver over Skovens Stammer
 som et Blik, der uro-naget
 brænder fast og slipper Taget,
 ler et Nu for i det næste
 koldt at blegne,
 søger alle vide Vegne,
-finder aldrig, hvad det søger, - -
+finder aldrig, hvad det søger, — —
 
 Efteraar! hvor alt, hvad Somren
 spandt i lange, lyse Timer,
 i et skræppet Raageskrig
 skarpt sin sidste Strofe rimer!
-Livets Afmagt, Dødens Vælde,
+<pb n="45" facs="056.jpg"/>Livets Afmagt, Dødens Vælde,
 som hver den, der lever, tvinger
 til at gaa til Skovs og fælde
 just det Træ, som videst skygged,
@@ -1189,7 +1193,7 @@ hvori Fugle lifligst bygged!
   <title>Oktober</title>
   <firstline>Stundom ser jeg Efteraaret</firstline>
   <source pages="46-47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1206,14 +1210,14 @@ klageløs hun angrer sildest.
 Dybere end Edder syred
 Billedstreg i livløst Læder,
 ser jeg hendes Sjæl baldyret
-med en Billeddragt, som æder,
+med en Billedpragt, som æder,
 
 ser langs hendes arme Klæder
 Blodets Farve sagte rinde,
 ser den Graad, hun ordløs græder,
 perle hende kold paa Kinde,
 
-ser de vaade, røde Laser
+<pb n="47" facs="058.jpg"/>ser de vaade, røde Laser
 krympes under hendes Fingre,
 hører, hver Gang Stormen raser,
 hendes hæse Latter skingre,
@@ -1231,7 +1235,7 @@ slukkes i dens Jættekammer.
   <title>Asters</title>
   <firstline>Bag min Haves høje Tjørne</firstline>
   <source pages="48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1242,7 +1246,7 @@ flammegult et Astersbed,
 
 stryger over Plænens lange
 Græs, der flimrer evig vaadt,
-Luer, som om Havens Gange
+luer, som om Havens Gange
 stod med gyldne Fodtrin traadt.
 
 Gulddug rinder over Barken,
@@ -1263,7 +1267,7 @@ over Jorden al sin Fred.
   <title>Vinternat</title>
   <firstline>Nu blomstrer Maaneskinsnatten derude</firstline>
   <source pages="49-50"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1287,10 +1291,10 @@ jeg ejer ej Savn, jeg veed ej Begær,
 Livet synes mig rinde
 saa mildt derude som Maanens Skær,
 
-fældet ligger hvert bittert Minde
+<pb n="50" facs="061.jpg"/>fældet ligger hvert bittert Minde
 om Haab, som fik saa ond en Bekomst,
 kun eet mig lever i Sinde,
-Maaneskinsnatten, den hvide Blomst
+Maaneskinsnatten, den hvide Blomst.
 
 Tyst om mit Liv den lukker
 sit stjærneduggede Bægers Mund,

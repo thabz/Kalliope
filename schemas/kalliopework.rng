@@ -493,6 +493,7 @@
 
   <define name="poetry">
     <element name="poetry">
+      <optional><attribute name="writing-mode"><value>horizontal-tb</value></attribute></optional>
       <optional><attribute name="facs"><text/></attribute></optional>
       <optional><attribute name="lang"><text/></attribute></optional>
       <optional><attribute name="font-size"><text/></attribute></optional>

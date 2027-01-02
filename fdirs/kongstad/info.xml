@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kongstad" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Kristian</firstname>
+    <lastname>Kongstad</lastname>
+    <fullname>Johan Kristian Kongstad</fullname>
+    <alternative>Kongstad Rasmussen</alternative>
+  </name>
+  <period>
+    <born>
+      <date>1867-04-09</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1929-06-24</date>
+      <place>Holte</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="DBL og Salmonsen omtaler især bogkunsten og placerer ikke novellen i en bestemt litterær periode."/>
+  <identifiers>
+    <wikidata>Q6437926</wikidata>
+    <wikipedia-da>Kristian Kongstad</wikipedia-da>
+    <wikipedia-en>Kristian Kongstad</wikipedia-en>
+    <gravsted-dk>kristiankongstad</gravsted-dk>
+    <viaf>9929733</viaf>
+    <gnd>119354691</gnd>
+    <lex-dk>Kristian_Kongstad</lex-dk>
+    <biografisk-leksikon-lex-dk>Kr._Kongstad</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>KKrKongstad</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

@@ -147,9 +147,13 @@ export const workCrumbs = (lang, poet, work) => {
   };
   let parentLink;
   if (work.parent != null) {
+    // Keep an identical period on the volume, where it also works on its own.
+    const parent = work.type === 'periodical' && work.parent.year === work.year
+      ? { ...work.parent, year: null }
+      : work.parent;
     parentLink = {
       title: (
-        <WorkName lang={lang} work={work.parent} useTitle="breadcrumbtitle" />
+        <WorkName lang={lang} work={parent} useTitle="breadcrumbtitle" />
       ),
       url: Links.workURL(lang, work.parent.poet_id ?? work.poet_id ?? poet.id, work.parent.id),
     };

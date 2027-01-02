@@ -225,3 +225,18 @@ it('exports the language of each block independently', () => {
   expect(blocks[0].content_lang).toBe('zh');
   expect(blocks[1].content_lang).toBeUndefined();
 });
+
+it('renders horizontal Chinese verse only in the blocks that request it', () => {
+  const text = parse(`<text><body>
+    <poetry writing-mode="horizontal-tb"><nonum><b>一</b></nonum>
+玉露凋傷楓樹林，巫山巫峽氣蕭森。</poetry>
+    <poetry>好雨知時節，當春乃發生。</poetry>
+  </body></text>`).documentElement;
+  const blocks = buildTextBlocks(text, collected);
+  const html = blocks.map(block => renderToStaticMarkup(
+    <TextContent type={block.type} contentLang="zh" contentHtml={block.lines} options={block.options} />
+  ));
+  expect(html[0]).toContain('horizontal-chinese');
+  expect(html[0]).toContain('<b>一</b>');
+  expect(html[1]).toContain('vertical-chinese');
+});

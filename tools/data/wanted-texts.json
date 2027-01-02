@@ -233,8 +233,9 @@
       "id": "grundtvig-til-bernhard-ingemann",
       "poetId": "grundtvig",
       "title": "Til Bernhard Ingemann",
-      "status": "open",
-      "source": "Ingemann-biografien henviser konkret til Poetiske Skrifter, bind V, s. 62. Grundtvigs Værker identificerer dette digt ved samme sidetal (SJ 346), førstetryk 1869 med en dedikation fra 1818: https://www.xn--grundtvigsvrker-7lb.dk/pdf/1869_346_txt.pdf . Biografiens placering ved hjemkomsten 1819 bruges derfor ikke som sikker datering. Ingen tekst identificeret i Kalliopes Grundtvig-korpus ved titel-/variantopslag og XML-kontrol.",
+      "status": "fulfilled",
+      "targetId": "grundtvig2026122903",
+      "source": "Ingemann-biografien henviser konkret til Poetiske Skrifter, bind V, s. 62. Grundtvigs Værker identificerer dette digt ved samme sidetal (SJ 346), førstetryk 1869 med en dedikation fra 1818: https://www.xn--grundtvigsvrker-7lb.dk/pdf/1869_346_txt.pdf . Biografiens placering ved hjemkomsten 1819 bruges derfor ikke som sikker datering. Førstelinjen »Her kommer Thorkild Dane«, titlen og dedikationen fra 1818 identificerer førstetrykket i For Ide og Virkelighed 1869, s. 42–43.",
       "mentions": [
         {
           "file": "fdirs/ingemann/bio.xml",
@@ -3009,6 +3010,33 @@
         {
           "file": "fdirs/sofokles/bio.xml",
           "text": "Sporhundene"
+        }
+      ]
+    },
+    {
+      "id": "lundjj-til-ende-aaret-haster",
+      "poetId": "lundjj",
+      "title": "Til Ende Aaret haster",
+      "firstline": "Til Ende Aaret haster",
+      "source": "A. Jantzen i Dansk biografisk Lexikon, 1. udgave, bind X, 1896, s. 431. https://runeberg.org/dbl/10/0433.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/lundjj/bio.xml",
+          "text": "Til Ende Aaret haster"
+        }
+      ]
+    },
+    {
+      "id": "mallet-william-and-margaret",
+      "poetId": "mallet",
+      "title": "William and Margaret",
+      "source": "Salmonsens Konversationsleksikon, 2. udgave, bind XVI, s. 482. https://runeberg.org/salmonsen/2/16/0502.html",
+      "status": "open",
+      "mentions": [
+        {
+          "file": "fdirs/mallet/bio.xml",
+          "text": "William and Margaret"
         }
       ]
     }

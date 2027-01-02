@@ -5,28 +5,5234 @@
   <breadcrumbtitle>1790</breadcrumbtitle>
   <year>1790</year>
   <notes>
-    <note editorial="true">Denne delimport omfatter november–december 1790 i bind 22, s. 137–398. Januar–oktober 1790 er ikke indlagt her. I den anvendte skanning af bind 22 mangler oktobers s. 22–23, men da Kalliope i øjeblikket kun medtager digte er dette uden betydning.</note>
+    <note editorial="true">Årgangen omfatter et udvalg af digte og fabler. Selvstændig prosa og omslagsdigte er udeladt. I bind 21 mangler s. 62–63 i <i>Smaae Erindringsposter om Danske Vers</i>. I bind 22 mangler s. 22–23 i Mallings og Zeuthens taler.</note>
   </notes>
   <pictures>
-    <picture src="1790-minerva-22-p1.jpg" type="titlepage" primary="true">
+    <picture src="1790-minerva-19-p1.jpg" type="titlepage" primary="true">
+      <transcription>Minerva, / et / Maanedsskrivt. // Januari, Februari og Martii. / 1790. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof og Universitets Bogtrykker.</transcription>
+    </picture>
+    <picture src="1790-minerva-20-p1.jpg" type="titlepage">
+      <transcription>Minerva, / et / Maanedsskrivt. // April, Maii og Junii. / 1790. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof og Universitets Bogtrykker.</transcription>
+    </picture>
+    <picture src="1790-minerva-21-p1.jpg" type="titlepage">
+      <transcription>Minerva, / et / Maanedsskrivt // Julii, August og September / 1790 // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof og Universitets Bogtrykker.</transcription>
+    </picture>
+    <picture src="1790-minerva-22-p1.jpg" type="titlepage">
       <transcription>Minerva, / et / Maanedsskrivt // October, November og December / 1790. // Kiøbenhavn. / Trykt hos Johan Frederik Schultz, / Hof- og Universitets-Bogtrykker.</transcription>
     </picture>
   </pictures>
+  <source facsimile-by="Google" id="bd19" facsimile="1790-minerva-19" facsimile-pages-num="450" href="https://books.google.com/books?id=l1w3AAAAMAAJ">
+    <title>Minerva, et Maanedsskrivt</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>19</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Johan Frederik Schultz, Hof og Universitets Bogtrykker</printer>
+    <year>1790</year>
+  </source>
+  <source facsimile-by="Google" id="bd20" facsimile="1790-minerva-20" facsimile-pages-num="470" href="https://books.google.com/books?id=SF03AAAAMAAJ">
+    <title>Minerva, et Maanedsskrivt</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>20</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Johan Frederik Schultz, Hof og Universitets Bogtrykker</printer>
+    <year>1790</year>
+  </source>
+  <source facsimile-by="Google" id="bd21" facsimile="1790-minerva-21" facsimile-pages-num="374" href="https://books.google.com/books?id=mV03AAAAMAAJ">
+    <title>Minerva, et Maanedsskrivt</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
+    <volume>21</volume>
+    <place>Kiøbenhavn</place>
+    <printer>Johan Frederik Schultz, Hof og Universitets Bogtrykker</printer>
+    <year>1790</year>
+  </source>
   <!-- Michigan-eksemplaret mdp.39015065143078. Google Books' fulde billedrækkefølge er bevaret, inklusive fejlplacerede s. 263–264 før titelrækken. I det importerede udvalg er facsimileside = trykt side + 6. -->
-  <source id="bd22" href="https://books.google.com/books?id=m143AAAAMAAJ" facsimile="1790-minerva-22" facsimile-pages-num="410" facsimile-pages-offset="6">
+  <source facsimile-by="Google" id="bd22" href="https://books.google.com/books?id=m143AAAAMAAJ" facsimile="1790-minerva-22" facsimile-pages-num="410" facsimile-pages-offset="6">
     <title>Minerva, et Maanedsskrivt. October, November og December</title>
+    <editor id="pram" type="editor">Christen Henriksen Pram</editor>
+    <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>22</volume>
     <place>Kiøbenhavn</place>
     <printer>Johan Frederik Schultz</printer>
     <year>1790</year>
   </source>
   <proofreadings>
+    <!-- November og december, bind 22. -->
     <proofreading model="gpt-6.1-sol" datetime="2026-12-01T22:59:49Z"/>
+    <!-- Januar–oktober, bind 19–22. -->
+    <proofreading model="GPT-6" datetime="2027-01-01T16:37:00Z"/>
   </proofreadings>
   <pagebreaks/>
+  <errata in="bd19" status="reviewed" pages="192" facsimile-pages="202"/>
+  <errata in="bd19" status="reviewed" pages="436" facsimile-pages="446"/>
+  <errata in="bd20" status="applied" pages="168" facsimile-pages="176"/>
   <errata in="bd22" status="reviewed" pages="398" facsimile-pages="404"/>
 </workhead>
 <workbody>
+
+<section level="1">
+<head>
+  <title>Januar 1790</title>
+</head>
+<content>
+
+<text id="smidth2027010122" author="smidth">
+<head>
+  <title>Balders Klage</title>
+  <subtitle>En Elegie.</subtitle>
+  <firstline>Bruus høit oprørte Hav! en Storm forfølge</firstline>
+  <source in="bd19" pages="166-169" facsimile-pages="176-179"/>
+  <keywords>ewald</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Bruus høit oprørte Hav! en Storm forfølge
+    Dit vrede Skum somkring Vandvogerne;
+Din Lyd kan Balders kielne Sukke dølge,
+    At du ei høres meer af Aserne.
+Hist bag en Udkant seer jeg Gevars Boelig,
+    Hvor Nanna Norges Freia skiuler sig,
+Og haard som Klippen, naar den trodser roelig
+    De stærke Stormes Fart, foragter mig.
+Rank gaaer hun der som Klippens Gran, der kneiser
+    Mod Himlen; munter som Valkyrien,
+Der skienker Odin Miød; naar Bølgen reiser
+    Sin hvide Ryg, mod Nanna falmer den,
+Som Bækken, der ved Breddens Rose stræber
+    At standse sig, men tør ei kysse den,
+Saa nærme Guder sig, naar Nannas Læber
+    Sig aabne at besynge hendes Ven:
+<pb n="167" facs="176.jpg"/>Skioldungen, ham, som styrer Gefions Sletter,
+    Og Hother, da han slog ved Rolfes Hiem,
+Og store Ting, som Gevars Raad udretter
+    Naar Heltens Mod og Flid udføre dem.
+Let flagrer hendes Dragt, naar Vinden spiller
+    Med Dalens Græs. Et fyrigt kielent Bryst
+Er Hothers Fryd; naar kielne Elskovs Triller
+    Neddysser dem i Lyst — i Valhalls Lyst.
+Ha! Hother! fordi Du behersker Leire,
+    Og Danmarks gyldne Sletter lyde Dig,
+Fordi Din Arm nu stærk og vant at seire,
+    Er Du da meer end Odins Søn end jeg?
+
+Ha! Nanna! hør mit Suk blandt døve Klipper,
+    Hvis Gienlyd spotte kun med Balders Raab,
+Hvor fiendske Troldflok rundt om Fieldet stripper,
+    Og leer ad mit udslukte bange Haab.
+Og ahner glad mit Fald; — mit piinte Hierte
+    Kun viser mig forsvundne Dages Fryd,
+Som Nanna slukte ud; og evig Smerte
+    Tung blander sig med mine Sanges Lyd.
+Men Jetters stolte Mod til Kampen kalder,
+    I kielne Klager sukker Balder her.
+Mit Navn uddøer; en Olding nævner Balder;
+    Og Heltens Afkom spørger: hvem han er?
+I dunkle Krat, som Klippens Side skiuler,
+    Ved eensom Fieldørns Skrig tredobbelt styg,
+<pb n="168" facs="177.jpg"/>Hvor Rovdyr luure trygt i mørke Huuler,
+    Mens Stormen hyler hen ad Fieldets Ryg,
+Her skal min Grav i evigt Mørke være.
+    Naar Odin spørger, hvor hans Balder er?
+Skal Troldens Raab og Stormens Fart frembære
+    Det Tordenslag: Din Balder døde her.
+Omkring min Grav i Graners dunkle Skygge,
+    Skal Skovens Dyr i sikker Stilhed boe;
+Og Nattens Fugl, den leede Ugle, bygge
+    Sit Reede der i evig rædsom Roe.
+Naar Tiden da mit tørre Støv forandrer,
+    Og Stormen hvisler giennem mine Been,
+Hvor Slanger snoe sig om, da skal en Vandrer
+    Gaae taus forbi og frygtsom see derhen.
+
+Laan mig et Slag, o! Surtur, af din Torden,
+    Laan mig din stærke Hammer, store Thor!
+Og ind i Klippen jeg, dybt under Jorden,
+    Vil søge mig et Skiul. Ha, Nornen svoer
+Og Eeden gienlød sælt blandt høie Grane:
+    Det Aar, da Balder spilder kielen Graad
+Blandt Nordens Klipper, da skal Balders Bane
+    Opstaae med Nastronds Spyd, hvis spidse Braad
+Er hærdet til at dræbe Aser — Guder!
+    Forhadte Guddom, Nanna spotter Dig<footnote>Saxo, 3die Bog.</footnote>
+Biergtroldes Raab og Skiebnens Vink bebuder
+<pb n="169" facs="178.jpg"/>    Alle Balders Fald, og Jetter samle sig
+At dandse ved min Grav.
+                                Lad Tordner knittre<footnote>Paraphrase af Hothers Arie i Balders Død, 3die Handling, 1ste Optrin.</footnote>,
+    Og true Surturs Kamp og Guders Skræk,
+Bæv, Jord og Hav! de stolte Klipper zittre!
+    Og vinke Jordens Fald; min Siel er kiæk.
+Den Qval der martrer mig, er meer end Torden;
+    Ha! Nannas Spot og Skuldas høie Eed
+Er meer end Skræk; end vældig Storm fra Norden,
+    Og Surturs Kamp, som Aser skielve ved.
+
+Hvad seer jeg? hist der gaae de med hverandre!
+    Og kierligt slynge de sig Arm i Arm;
+Som kielne Duer der de glade vandre;
+    Nu trykker han sin Nanna til sin Barm.
+Og Balder! jeg! til Kamp! til Strid! o! Balder,
+    Og Hothers Blod skal glæde — kiølne Dig!
+Dog, Nornens Eed! men hvad? ha! om jeg falder,
+    Maaskee skal Nanna da først ynke mig.
+
+<nonum><right>J. Smidth.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="rein2027010123" author="rein">
+<head>
+  <title>Bacchi Lov</title>
+  <subtitle>Min Ven Dichman tilegnet.</subtitle>
+  <firstline>Tilgiv mig! Glædens milde Gud</firstline>
+  <source in="bd19" pages="170-177" facsimile-pages="180-187"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Tilgiv mig! Glædens milde Gud!
+At taus jeg laae i dine Arme
+Og følte Druens Kraft og Varme
+Men aldrig brød i Lovsang ud.
+
+Dog, Du tilgiver, Du som veed,
+At jeg Din Godhed varm erkiendte,
+Hver Gang Du Glæden i mig tændte;
+Hver Gang Du dyssed’ Sorgen ned.
+
+Det var min Afmagt, som mig tvang
+Til Taushed, naar min Aand Dig priste,
+Naar Sielen mig Din Godhed viste
+Den viste og min svage Sang.
+
+En Dyrker da jeg aldrig kan,
+O Evan! til Dit Alter trække,
+Min Sang til Fryd kan aldrig vække
+En haabløs og fortvivlet Mand.
+
+Saa tænkte jeg engang og saae
+Hiin Teyos Sanger mildt forynget,
+Med Blomsterkrandse tæt omslynget
+I Guddoms Glands for mig at staae.
+
+<pb n="171" facs="180.jpg"/>„Til Evans Priis opløft Din Røst,
+„Han er jo Glædens milde Fader;
+„Naar alle Guder Dig forlader,
+„Hos ham Du finder Haab og Trøst.
+
+„Ei denne Harpe skienkes Dig,
+„Du maa dens Toner ene høre;
+„At kunne disse Strænge røre
+„Har Guderne blot givet mig.
+
+„Jeg den engang til Wibe gav;
+„Men ak! for korte blev hans Dage,
+„Jeg tog den grædende tilbage,
+„Tilbage fra min Yndlings Grav.
+
+„Syng dog, naar Druen giør Dig varm,
+„Og fra sit Binges høie Throne
+„Skal Evan smile til hver Tone,
+„Som Glæden tvinger fra din Barm.
+
+Saa sang han, og min hele Siel
+Blev fyldt af Guddoms Ild og Styrke:
+At kunne Evan værdig dyrke
+Ansaae jeg for mit største Held.
+
+Hør Evan da dens glade Sang,
+Som aldrig før sang Viin og Glæde,
+Hvis Trøst var eene den, at græde,
+Og Hylen var hans Harpe-Klang.
+
+<pb n="172" facs="181.jpg"/>Først sildig følte jeg Din Kraft;
+Før jeg end Livets Kummer kiendte,
+Mens Barndoms-Varme hos mig brændte,
+Jeg kiendte ikke Druens Saft.
+
+Maaskee at da Du med mig sprang,
+Ukiendt af mig, med milde Lader,
+Og saae min Barndoms Fryd, o Fader,
+Og hørte paa min spæde Sang.
+
+Min Fremtid da Du saae maaskee
+Og mine tunge Kaar beklaged’
+Og af Uskyldighed indtaget
+Tilsvoer mig Din Beskyttelse.
+
+Paa Verdens Bane jeg fremstod,
+Enhver Fortroelighed jeg skienkte,
+Reent som mit Hierte alt jeg tænkte,
+Og saae ei Snaren for min Fod.
+
+Enhver, som ved mit Uheld græd’,
+Jeg favned’ med oprigtig Varme,
+Min Havn i Kummer var hans Arme,
+Der troede jeg at finde Fred.
+
+Kun sorte Laster, tænkte jeg,
+Forladt af hele Verden vanker,
+Forfulgt af Qval og mørke Tanker;
+Men Dyden plages, haanes ei.
+
+<pb n="173" facs="182.jpg"/>O hvor er Verden ynderig!
+Nu er mit Lives Soel oprunden,
+Den fordums Taage er forsvunden;
+Nu seer jeg Jorden lykkelig.
+
+Saa tænkte jeg, og ynksom saae
+Til mine Barndoms Aar tilbage,
+Hvor alle Tanker ere svage
+Og Skranker for hver Udsigt staae.
+
+Hvi blev dog denne Drøm saa kort?
+Jeg vaagnede, og saae kun Kummer,
+Og ønskte i en evig Slummer
+At drømme mine Dage bort.
+
+Da saae jeg den, som nys mig bød,
+For ham mit Hierte at udgyde,
+Al min Enfoldighed at nyde
+Og lægge Planer til min Nød.
+
+Og ham, som nyelig græd med mig,
+Ham saae jeg Masken at afdrage,
+At spotte med min Graad og Klage;
+Og bag min Uven skiule sig.
+
+Jeg saae den redelige Mand,
+Sin Hæder og sit Haab berøvet
+Af Nedrighed nedtrykt i Støvet,
+Fordi han gavnede sit Land.
+
+<pb n="174" facs="183.jpg"/>Den kloge tryglede om Brød,
+Mens Dumhed i sin stolte Boelig
+Sad med en trodsig Mine, roelig
+Og sorgesløs sit Gode nød.
+
+Mørk var min Siel og tomt mit Bryst
+For varige og sande Glæder,
+Jeg mødte idel Daarligheder,
+Og søgte, men forgieves, Trøst.
+
+Jeg knælede for Amor ned:
+„O er Du den blandt alle Guder,
+„Som lige Fryd og Trøst bebuder
+„Til Høihed og til Usselhed,
+
+„Lad da en nedtrykt Dødelig
+„Engang Din Glædes Nektar smage,
+„Engang velsigne sine Dage,
+„Sin Skiebne, Verden selv og Dig!
+
+Jeg blev bønhørt; men grumme Trøst:
+Kun øiebliklig var min Glæde,
+For siden meer at kunde græde,
+Bortrevet fra min Piges Bryst.
+
+Da Evan! da Du saae til mig,
+Og til Din Helligdom mig ledte,
+Din glædes Rigdom Du udbredte
+Og sagde — Nyd, vær lykkelig.
+
+<pb n="175" facs="184.jpg"/>Ei Evan skal — han er Din Ven —
+Med falsk Indbildning Dig fornøie;
+Du Riigdom ei skal troe at eie,
+Men lære at foragte den.
+
+Og aldrig jeg Dig føre skal
+I Drømme hen til Høiheds Boelig,
+Langtfra Du den skal skue roelig
+Og kalde al dens Glæde Qval.
+
+Jeg Dig vil give Kraft og Mod,
+Af Veien ei et Skridt at vige,
+Men Skielmen reent ud Sandhed sige,
+Om Bødlen for Dit Aasyn stod.
+
+Naar Avind sin forgifted’ Piil
+Hen til Din lille Krog udskyder,
+Da viis den, at Dig Vinen fryder,
+Og dræb den med Tilfredsheds Smil.
+
+Naar, han som Aager har giort riig,
+Som Armods sidste Pialt ei skaaner,
+Al Trøst Dig nægter, og Dig haaner,
+Fordi Du finder den hos mig;
+
+Og naar Tartuffen lumsk gaaer frem,
+Og mine Gaver sort afmaler,
+Og Dig, som nyder dem, bagtaler —
+Da lee med taus Foragt ad dem.
+
+<pb n="176" facs="185.jpg"/>Lad Store haant bortvise Dig
+Fra deres prægtige Palladser,
+Og bukke for den dumme Svadser,
+Nok, du indlades skal hos mig —
+
+Ei var det blot en Fantasie —
+Jeg stod forbaust og mine Lænker
+De brast, og Ondskab, Svig og Rænker
+Forsvandt ved dette Tryllerie.
+
+Om Himlen stundom mørk jeg seer,
+Dog atter mine Sorger hvile,
+Som Havets Bølger venlig smile,
+Saasnart som Stormen er ei meer.
+
+Held Dig, o Fader! — Ei forlad
+Min sidste Rest af Ungdoms Dage,
+Om endnu faa jeg har tilbage,
+Faa Dage til at være glad.
+
+Naar Alderdommens kolde Haand
+Sit Septer over mig udstrækker,
+Maaskee omsonst Du Bægret rækker
+At give Liv og Kraft og Aand —
+
+Dog hvad — maaskee og uden Dig
+Den vil mit Livs Ledsager være,
+Og ved den sande Viisdoms Lære
+Mig giøre glad og lykkelig.
+
+<pb n="177" facs="186.jpg"/>Ja — naar paa Graven siddende
+Jeg venter paa mit Lives Ende,
+Et Blik jeg skal tilbage sende,
+Og roelig Verdens Tummel see.
+
+<nonum><right>Rein.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="schoenheyder2027010124" author="schoenheyder">
+<head>
+  <suptitle>Børnlige Opløftelser.</suptitle>
+  <title>Om Morgenen</title>
+  <firstline>Hav Lov og Tak af Hiertets Grund</firstline>
+  <source in="bd19" pages="177" facsimile-pages="187"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+    Hav Lov og Tak af Hiertets Grund,
+Min Gud! jeg vaagner frisk og sund,
+En rolig Søvn mig styrket har,
+I din Beskiermelse jeg var.
+Gid jeg anvender denne Dag,
+Saa det dig bliver til Behag:
+I Gudsfrygt, Dyd og gavnlig Flid
+Giv at jeg voxer Tid fra Tid.
+</poetry>
+</body>
+</text>
+
+<text id="schoenheyder2027010125" author="schoenheyder">
+<head>
+  <suptitle>Børnlige Opløftelser.</suptitle>
+  <title>Om Aftenen</title>
+  <firstline>Naar Nattens Mulm omgiver mig</firstline>
+  <source in="bd19" pages="177" facsimile-pages="187"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+    Naar Nattens Mulm omgiver mig,
+O Gud! min Tanke staaer til dig,
+Fra dig alt Gode kommer ned,
+Du var til Bistand mig bereed.
+O var min Vandring dog i Dag
+Indrettet efter dit Behag!
+Tilgiv, o Gud! hvad ondt er skeet,
+Og leed mig frem med Miskundhed
+Til timeligt og evigt Held,
+Til dig, du alle Væsners Væld.
+</poetry>
+</body>
+</text>
+
+<text id="schoenheyder2027010126" author="schoenheyder">
+<head>
+  <suptitle>Børnlige Opløftelser.</suptitle>
+  <title>For Maaltid</title>
+  <firstline>Den første Trang i dette Liv</firstline>
+  <source in="bd19" pages="178" facsimile-pages="188"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+    Den første Trang i dette Liv
+Er daglig Mad og Drikke;
+Hvad var’ vi, om din Mildhed den
+Ei vilde os tilskikke?
+Vi maatte døe en grusom Død,
+Vansmægte, og forgaae af Nød.
+    O du, som til dit rige Bord
+Os dagligen indbyder,
+Giv at med Skiønsomhed og Tak
+Vi dine Gaver nyder,
+Og, naar vi stille Hungeren,
+See til den milde Giver hen.
+</poetry>
+</body>
+</text>
+
+<text id="schoenheyder2027010127" author="schoenheyder">
+<head>
+  <suptitle>Børnlige Opløftelser.</suptitle>
+  <title>Efter Maaltid</title>
+  <firstline>O Gud! du som din milde Haand</firstline>
+  <source in="bd19" pages="178" facsimile-pages="188"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+    O Gud! du som din milde Haand
+Oplod, og vi blev’ mættet,
+Hvis Miskundhed evindelig
+Er over os utrættet;
+Annam, o Gud! den svage Tak,
+Som Mennesket kan give,
+Giv at vort Legems Underhold
+Vor Siel og maae oplive,
+Til børnlig Lydighed mod dig
+Og Godhed mod vor Næste,
+Saa skal vist alle Livets Kaar
+Os tiene til det bedste.
+</poetry>
+</body>
+</text>
+
+<text id="rahbek2027010128" author="rahbek">
+<head>
+  <title>Vise</title>
+  <subtitle>i Anledning af Kongens Fødselsfest 1790.</subtitle>
+  <firstline>Nyd dit Held med skiønsom Glæde</firstline>
+  <source in="bd19" pages="179" facsimile-pages="189"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Nyd dit Held med skiønsom Glæde,
+        Lykkelige Fædreland!
+Føel med Fryd, dit Kongesæde
+        Skienktes til en Christian.
+See den Jammer rundt om dig,
+Kiend at du er lykkelig.
+Glædesskriig og Jubelflammer
+        Stige høit fra Nederland;
+Mordbrands Blus og Oprørs Jammer
+        De dog aldrig qvæle kan;
+Vee det Land, hvor van der Noot
+Kan faae Navn af Patriot!
+See hvor Frankrigs Trone raver,
+        Og dets Held og Magt med den,
+Hvor udpiinte nøgne Slaver
+        Tusind Herrer fik for een.
+Hænges paa en Lygtepæl,
+Er det Frihed eller Held?
+Sande Frihed findes eene
+        Hvor Monarken Borger er!
+Denne Lykke vi fortiene
+        Ved at skiønne paa dens Værd.
+Skienker nu til bredfuldt Maal!
+Friheds, Nordens, Christians Skaal!
+
+<nonum><right>Rahbek.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010129" author="anonym1700dk">
+<head>
+  <title>Ode til Natten</title>
+  <firstline>I qvægende Slummer</firstline>
+  <source in="bd19" pages="180-181" facsimile-pages="190-191"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+I qvægende Slummer,
+    I Roligheds tryllende Arme,
+Bortjages min Kummer
+    Og Modgangens brusende Harme.
+Naar mørknende Dække
+Begynder at vække
+    Den yndige Sangers harmoniske Lyd,
+    Da stemmes mit Hierte til Glæde, til Fryd.
+
+Naar blideste Maane
+    Og lysende Kloder er’ oppe,
+Og synes at laane
+    Sin Ynde til grønnende Toppe,
+Og yndigt tilsmile
+Hvert Levende Hvile,
+    Da griber Kanenen paa Strængene fat,
+    Og helliger Sangen til stilleste Nat.
+
+Velgiørende, rolig
+    Modtager du Stædernes Sønner;
+I usleste Bolig
+    Din Sødhed den Trællende lønner;
+Nye Styrke du giver,
+Hver Skabning opliver;
+    Naar Søvnen, din Broder, dig rækker sin Haand,
+    Paa hele Naturen er mildeste Baand.
+
+<pb n="181" facs="190.jpg"/>Naar duunbløde Leie
+    Indhyller de trættede Lemmer,
+Da har jeg i Eie
+    De Glæder, som Daaren forglemmer;
+Da drømmer jeg Riger,
+Og forskende stiger
+    Min Siel for at skue mit fiernere Vel,
+    Og skuer, og haaber, og ønsker kun Held.
+
+Da seer jeg Amine,
+    Den gode, den hulde, den blide,
+Med Fryd i hver Mine
+    At sidde ved trofaste Side,
+Der henrykt at lære:
+Kun Troskab det være,
+    Som kroner vor Lykke! kun Elskov og Dyd.
+    O rolige Nat! O hvor tryller din Fryd!
+
+<nonum><right>B**</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Februar 1790</title>
+</head>
+<content>
+
+<text id="horrebow2027010130" variant="horrebow2026102202" author="horrebow">
+<head>
+  <title>Valget</title>
+  <subtitle>En Fortælling.</subtitle>
+  <firstline>Skiøndt Ungdoms Vaar paa Kinden smilte</firstline>
+  <source in="bd19" pages="268-272" facsimile-pages="278-282"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Skiøndt Ungdoms Vaar paa Kinden smilte
+        Dog Hercules bekymret var.
+Paa Panden Alvor stedse hvilte,
+        Og Sorgens Træk hans Ansigt bar:
+Thi, som den høie Ceder bæver,
+        Og raver hid og did, naar vred
+En grum midnatlig Storm sig hæver,
+        Og bøier den mod Jorden ned;
+
+Saa ravede hans Tanker blinde
+        I Tvivlens mørke Irrgang om,
+Uvisse, hvor de skulde finde
+        Lyksalighedens Helligdom.
+Engang i Nat af tætte Bøge
+        Han laae; hans tankefulde Siel
+Urolig grandsked for at søge
+        En sikker Vei til varigt Held.
+
+Mørk Eftertid sig for hans Øie
+        Udbredte, som en Ocean;
+Da steeg hans Stemme til det Høie,
+        Om Jovis Bistand raabte han.
+Zeus sine Straaleblikke vendte
+        Mod denne ædle Støvets Søn,
+De Liv og Varme om sig sendte,
+        Naturen smilte dobbelt skiøn.
+
+<pb n="269" facs="278.jpg"/>Han vinkte, til ham tre Gudinder
+        Paa lette Zephyrvinger kom,
+Hun, som med Myrtekrandse vinder
+        Lyksalig Elskers Dage om,
+Og hun, som Bægeret omgiver
+        Ved Guders muntre Vennelag,
+Og hun, hvis Viisdom blidt opliver
+        Sneehvide Alders Vinterdag.
+
+Tre Gange lynte det, en Torden
+        Tre Gange huult blandt Storme lød.
+Nu talte Zeus; han dem til Jorden
+        Til Hercules at iile bød.
+De alle ham et Ja tilsmilte.
+        Hver paa en rød guldkrandset Skye
+Til kummerfuld Alcides iilte,
+        At byde Sorgens Mørke flye.
+
+Af Glands, liig Maanens Sølv, omskimret
+        Minerva ham imøde gik.
+En Stiernekrands om Issen glimred’;
+        Som Solen straalte hendes Blik,
+Som Morgenrøden hendes Kinder.
+        I høire Haand en Krands hun bar,
+Som ved de milde Huldgudinder
+        Af Iris Farver flettet var.
+
+<pb n="270" facs="279.jpg"/>Saa talte hun: adlyd min Stemme,
+        Og du skal vorde stor og viis,
+Og glad dit Øre skal fornemme
+        Beundringsfulde Skarers Priis.
+Gaae kiek den tunge Vei til Ære,
+        Skiøndt Torne saare skal din Fod,
+Og denne Krands du da skal bære
+        Til Løn for klippefaste Mod.
+
+Nu frem den hulde Venus træder,
+        Som blomsterkrandste Foraar skiøn,
+Og riig, som det, paa Saligheder,
+        Og god, som det, mod Støvets Søn.
+Om hende Liliedufter svæved’,
+        Hun aabned’ rosenfarved’ Mund;
+Sølvklare Stemmes Toner bæved’,
+        Som Harpers Klang; saa talte hun:
+
+Kom, jeg skal dig til Glæder lede,
+        Der veie meer end flygtig Roes.
+Hvo malte vel den Ynglings Glæde,
+        Som af sin Elsktes Arm omsnoes!
+See, navnløs Vellyst Barmen hæver,
+        Og Hiertet slaaer mod udspændt Bryst,
+Da Fryd hver Nerve giennembæver,
+        Og Øiet døer i salig Lyst.
+
+<pb n="271" facs="280.jpg"/>Nu frem den milde Hebe triner,
+        Let, som bevinget Vestenvind,
+Med Venskabs Smiil i lyse Miner,
+        Med Munterhed paa Purpurkind.
+Hun holdt et Bæger, Blomster kronte,
+        Og Guders Nectar perled’ i,
+Og sagde med en Røst, der tonte,
+        Som Jubelchores Harmonie:
+
+Min Nectar, Yngling, du modtage,
+        Og du skal vorde lykkelig.
+Nyd den, og du hver Fryd skal smage,
+        Som Dødelige ønske sig.
+Belee da med høimodigt Hierte
+        Enhver, hvis falske Glimredyd
+Er Æretørst; glem Elskovs Smerte,
+        Og inddrik meer end Elskovs Fryd.
+
+Urolige sig nu hans Tanker
+        Omvælted’, vilde Bølger liig’,
+Naar giennem sønderbrudte Skranker
+        Med voldsom Fart de styrte sig.
+Nu slog for Elskovs Fryd hans Hierte,
+        Nu steeg det ved Minervas Bud,
+Og nu det Hebes Drik begierte;
+        Tilsidst han brød saaledes ud:
+
+<pb n="272" facs="281.jpg"/>Hvis Støvet ei Athene lyder,
+        Men følger blindt sin vilde Lyst,
+Forgift i Hebes Bæger flyder,
+        Og Døden ved Cytheres Bryst
+Med uforsonlig Grumhed lurer;
+        Men muntre disse ei vort Sind,
+Nedbøiet Sorrig dybe Furer
+        I blege Kinder grave ind.
+
+Athenes Fakkel derfor lede
+        Paa Livets mørke Vei mit Trin!
+Men Hebes søde Nectar Glæde
+        Udi mit Hierte gyde ind,
+Og fine Rosenkieder binde
+        Mig vellystrig Cythere med;
+Da Livet roligt skal bortrinde
+        Som Bækken mellem Blomsterbeed’.
+
+<nonum><right>O. Horrebow.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010131" author="anonym1700dk">
+<head>
+  <title>Hymne til Kaffe</title>
+  <firstline>Til festlig Fryd min Harpe stemmes</firstline>
+  <source in="bd19" pages="272-275" facsimile-pages="282-285"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til festlig Fryd min Harpe stemmes;
+Melodisk skal dens Lyd fornemmes
+        Fra Zaras Ørk til Zemblas Iis:
+Høi er min Sang — og Millioner
+Istemme skal dens glade Toner,
+        O! ædle Kaffe! til din Priis.
+
+<pb n="273" facs="282.jpg"/>Ei, Evan, dine yndte Gaver
+Fortrylle mig; kun feige Slaver
+        Som Glædens Fader hylde dig;
+Og mens i Glæders Hav de svømme,
+Og idel Saligheder drømme,
+        Fornuft og Sands berøve sig.
+
+Nei, her min Sang harmonisk lyder,
+Hvor du, o Kaffe, mildt indgyder
+        Balsamisk Vellyst i mit Bryst;
+Her kan min Siel blandt Glæder hvile,
+Her nyder jeg, trods Modgangs Pile,
+        En ædel, blid, seraphisk Lyst.
+
+I Mulm og Taage hele Jorden
+Indhyllet laae; fra Syd til Norden
+        Vankundighed udbredte sig,
+Trods Konster, Love, Sæder, Skikke;
+Dit Værd, o Kaffe, kiendtes ikke:
+        Og hvad er Livet uden dig?
+
+Men hist fra Østens Regioner
+En Glands frembrød; og Millioner
+        Henrykte saae og følte den;
+Blandt Vaabens Brag og Plagers Hære
+De sang, o Kaffe, til din Ære
+        Og drak af dig — og sang igien.
+
+<pb n="274" facs="283.jpg"/>Saa sees Aurora blid oprinde
+Og Nattens dunkle Skygger svinde
+        For Solens milde Straalers Magt;
+Fra Sorgens Søn hver Qval bortviger;
+Hans Siel til Sphærers Kreds opstiger,
+        Naar han din Nektar kun har smagt.
+
+Hist trøstløs Enke maae begræde
+At hendes Haab og Liv og Glæde
+        Sank hen i Gravens dunkle Favn:
+Men see! — du bæres frem! — hun smiler
+Og hen til Kaffebordet iiler,
+        Og glemmer der sit tunge Savn.
+
+Her sees en Misantrop begræde,
+At Jorden er kun Plagers Sæde,
+        Hvor ingen varig Vellyst groer.
+Han drikker dig — og snart forglemmer
+Sin tunge Qval, og glad istemmer:
+        At denne er den bedste Jord.
+
+Til Trøst for arme Dødelige
+Nedsendtes du; og Sorger vige
+        Og Glæder boe i deres Bryst:
+Din søde Vælde Alt erkiender,
+Og for din høie Guddom brænder
+        En hellig Flamme i hvert Bryst.
+
+<pb n="275" facs="284.jpg"/>Bliv altid Jordens bedste Glæde!
+Skal Støvets Søn end stundom græde,
+        Hans Vei med Roser du bestrøe!
+Naar Dødens Rædsler da indbyde,
+Hos dig han qvægsom Lise nyde!
+        Og synge — drikke dig — og døe.
+
+<nonum><right>.....</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010132" author="anonym1700dk">
+<head>
+  <title>Paa min Fødselsdag</title>
+  <firstline>Til dig o Evige! min Siel</firstline>
+  <source in="bd19" pages="275-278" facsimile-pages="285-288"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Til dig o Evige! min Siel
+    Med fyrig Lovsang glad sig hæver:
+Du kroner Støvets Søn med Held,
+    Skiøndt Cherub for dit Aasyn bæver;
+Du hører den Forladtes Raab,
+    Naar mat af Sorg han haabløs græder;
+Hans Bryst opfylder du med Haab,
+    Og glad han føler, Jorden end har Glæder.
+
+Naar Sorger grumt foreene sig
+    At knuse hans beklemte Hierte,
+Et venligt Glimt af Trøst fra dig
+    Forlindrer sødt hans tunge Smerte;
+Og om end ingen jordisk Fryd,
+    Bestraaler Banen, han betræder
+Du mild belønner prøvet Dyd,
+    Og hisset kroner du dens Ven med Hæder.
+
+<pb n="276" facs="285.jpg"/>Ja! du, min Gud! er evig god!
+    Det føler mit henrykte Hierte,
+Du styrkede mit svage Mod
+    Og glad Frimodighed mig lærte!
+Jeg følte mig ulykkelig;
+    Du kom da med din Hielp, Algode!
+Og vennehuld du viste mig
+    At Roser selv blandt Livets Torne groede.
+
+Du styred’ mine svage Fied
+    Paa Livets tornefulde Bane,
+Og om min Fod end stundom gleed
+    Blev Last mig aldrig dog til Vane;
+Fra spæde Aar du førte mig;
+    End føler jeg, du mig veileder;
+Og ved din Forsorg lykkelig
+    Foragter jeg den vilde Sværmers Glæder.
+
+Tidt raabte jeg, naar Mismods Qval
+    Grumt nægted’ mig hver qvægsom Slummer:
+Ak! Jorden er en Jammerdal,
+    Og Støvets Søn kun skabt til Kummer;
+Da hørte du min bange Røst,
+    Og kierlig endte du min Klage;
+Og i mit kummerfulde Bryst
+    Kom Fordums Roelighed og Fryd tilbage.
+
+<pb n="277" facs="286.jpg"/>Mig ramte Modgangs hvasse Piil;
+    Du selv, o Skaber, den udsendte;
+Men qvæget ved dit blide Smiil
+    Jeg end i Straf din Godhed kiendte.
+Algode! du er stor og viis,
+    Og medynksfuld mod de Forladte;
+Din Viisdom fordrer Støvets Priis,
+    Skiøndt vi dens skiulte Raad ei altid fatte.
+
+Jeg knæler for dit Aasyn ned
+    Du Støvets evig gode Fader!
+O styr bestandig mine Fied
+    At aldrig, Gud! jeg dig forlader!
+Og du, o himmelsendte Dyd,
+    Min troe Ledsager evig blive!
+Da nyder jeg ublandet Fryd,
+    Langt skiønnere end Kroners Glands kan give.
+
+Og om paa Livets trange Vei
+    Mig venter nye, fordobblet Plage;
+Da, Fader! da forlad mig ei!
+    Din Godheds Smiil hver Sorg bortjage!
+Da skuer jeg den Evighed,
+    Som ende skal min Graad og Smerte;
+Og let og fyrigt er hvert Fied;
+    Thi saligt Haab opfylder da mit Hierte.
+
+<pb n="278" facs="287.jpg"/>En salig Fremtid venter mig;
+    Hvi skulde jeg da haabløs græde?
+Hist Livets Qval erstattes mig
+    I Evighedens reene Glæde.
+Der skal jeg glemme Jordens Vee
+    Og ingen Fryd jeg der skal savne;
+Der skal jeg dig, Zemire, see
+    Og evig dig i himmelsk Vellyst favne.
+
+<nonum><right>P.....</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="lindahl2027010133" author="lindahl">
+<head>
+  <title>Historisk Sang</title>
+  <subtitle>Synges som: hvi rose I saa vore Fædre.</subtitle>
+  <firstline>Det hendte sig een Gang i Polen</firstline>
+  <notes>
+    <note editorial="true">Dateringen stod ikke i Lindahls manuskript, men blev tilføjet af <i>Minervas</i> redaktion på grundlag af et ledsagende brev fra Island, jf. bind 22, s. 398.</note>
+  </notes>
+  <source in="bd19" pages="278-280" facsimile-pages="288-290"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>1.</center></nonum>
+Det hendte sig een Gang i Polen,
+At to kom udi en Proces,
+Og begge forstode de Moden,
+At, efter vor giengse Reces,
+Er blandt de juridiske Grunde
+Lidt Smørelse bedst af det alt;
+Og at den, som havde de Runde
+Heel sieldent for Contrapart faldt.
+
+<pb n="279" facs="288.jpg"/><nonum><center>2.</center></nonum>
+Til Dommeren skiænkte den ene
+En ypperlig engelsk Kareet:
+Et Middel, som skulde ham tiene,
+At giøre hans Contrapart beet;
+Men denne han havde to Heste,
+Saa kiønne som nogen har seet,
+Hvorfor han holdt det for det bedste,
+De kom for den andens Kareet.
+
+<nonum><center>3.</center></nonum>
+Da Sagen paa saadan en Maade
+Fra Parternes Side var klar,
+Som Dommeren ansaae i Naade,
+Han Sagen til Doms da optaer,
+Og saasom han bedst mediteerte,
+Naar han sig en Kiøretour fik,
+Saa han nu og straxen probeerte,
+Hvordan disse Heste vel gik.
+
+<nonum><center>4.</center></nonum>
+Imedens han saaledes kiørte
+Begyndte han alt paa sin Dom;
+Jo bedre de Heste sig rørte,
+Jo meer Argumenterne kom;
+Kort sagt: da han Dommen afsagde,
+Han Sagen saa deri befandt:
+At Manden, som gav ham de Heste,
+Med alle honores han vandt.
+
+<pb n="280" facs="289.jpg"/><nonum><center>5.</center></nonum>
+Den tabende Part blev forvirret,
+Gik haardt med den Dommer i Færd,
+Og sagde, Hr. Dommer har irret;
+Thi Vognen langt mere er værd
+End Hestene; siig da, hvi skulde
+Jeg tabe saa skiændig, Hr. Ven?
+Men Svaret blev: den maatte rulle,
+Hvor Hestene trakte den hen.
+
+<nonum><center>6.</center></nonum>
+Her boe vi saa langt udi Norden,
+Hvor Vogne vel ei er i Brug;
+Men gives der Stæder paa Jorden,
+Hvor Hænderne krummes i Smug,
+Hvor Gunst og hvor Slægtskab dicterer
+Og fører os Udfaldet frem,
+Saa Spørgsmaal, om et af de Stæder
+Ei hedder omtrent som vort Hiem.
+
+<nonum>Reikevig i Island, den 12te Septbr. 1789.</nonum>
+
+<nonum><right>Hans J. Lindahl.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="lindahl2027010134" author="lindahl" original-not-found-on="2027-01-01">
+<head>
+  <title>Dronning Eleonores sidste Bekiendelse; i Engeland</title>
+  <firstline>Dronning Eleonor blev syg</firstline>
+  <notes>
+    <note editorial="true">Dateringen stod ikke i Lindahls manuskript, men blev tilføjet af <i>Minervas</i> redaktion på grundlag af et ledsagende brev fra Island, jf. bind 22, s. 398.</note>
+  </notes>
+  <source in="bd19" pages="281-284" facsimile-pages="291-294"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Dronning Eleonor blev syg,
+        Og meget hastelig
+To Munke hun fra Frankerig
+        Begierede til sig.
+Knap Kongen det erfarede,
+        Før han det Indfald fik,
+Selv anden Munk at være her,
+        Og til Grev Marschall gik:
+
+Kom — du og jeg skal være Munk,
+        Og skrifte Dronningen;
+Ak! svarte han, men eet jeg da
+        Udbeder mig igien,
+At hvad i dette Skriftemaal
+        End bliver dig bekiendt,
+Jeg for al Straf maae være fri,
+        Og ikke blive hængt.
+
+<pb n="282" facs="291.jpg"/>Her er min Krone og min Haand,
+        Ham Kongen svarede,
+Til Pandt paa at, i hvor det gaaer,
+        Dig intet Ondt skal skee;
+Tag nu, som jeg, en Munkedragt,
+        Og klæd dig udi den,
+Som Klosterbroder du da mig
+        Til Slottet følger hen.
+
+De foer afsted’, og som de kom,
+        Saa hørte man en Lyd
+Af Klokkeklang, af Kirkesang,
+        Og al Slags hellig Fryd.
+For Sængen, hvor den Dronning laae,
+        Der de nu begge stod,
+Faldt de paa Knæe, og takkede,
+        For hun dem hente lod.
+
+Er I fra Frankrig, sagde hun,
+        Saa tager jeg Jer an,
+Men er I ikke derfra, saa —
+        Det Galgen giøre kan.
+Vi er fra Frankrig, sagde de,
+        Ret som du vil, og har
+Ei Tid til Sang og Messe havt
+        Siden vi hiemme var.
+
+<pb n="283" facs="292.jpg"/>”Min første Synd det denne var:
+        (Begyndte Dronningen)
+”Min Ære og min Møedom gav
+        ”Jeg til Grev Marschall hen.”
+Tilsvarte Kongen: det var slemt,
+        Heel slemt, men Gud tilgiv!
+Ja Amen — raabte Greven — og —
+        Det iisned’ i hans Liv.
+
+”Min anden Synd var denne, at —
+        ”Jeg elsked’ Enke-Stand,
+”Og vilde ved lidt Rottekrud
+        ”Mig skille ved min Mand.”
+Tilsvarte Kongen: det var slemt,
+        Heel slemt, men Gud forbarm!
+Ja Amen — raabte Greven til —
+        Af Sveed og Angest varm.
+
+”Min tredie Synd paa Woodstock mod
+        ”Skiøn-Rosamund var stor,
+”Der jeg en Giftdrik hende gav,
+        ”Saa hun til Døden foer.”
+Tilsvarte Kongen: det var Synd;
+        Men Synd’ren Naade faaer.
+Ja Amen, raabte Greven til,
+        Og læste Fader vor.
+
+<pb n="284" facs="293.jpg"/>”See den Springfire, som gaaer der,
+        ”En Kronprinds, som er kiøn,
+”Det Grevens Værk og Billed er,
+        ”Min Afgud meer end Søn.
+”Men Kalvehov’det derimod —
+        ”Den yngste Prinds, der staaer,
+”Han seer ret ud som Kongen selv,
+        ”Saa tosset som et Faar.”
+
+”Saa giennemstiv i Krop og Been,
+        ”Ret som det var en Stoel” —
+Nok — sagde Kongen — Nei, det er
+        En Dreng som en Fiol.
+Nu kastet Kongen Kappen af,
+        Og aabenbarte sig,
+Da skreeg den Dronning himmelhøit,
+        Og døde i sit Skrig.
+
+Her udbrød Kongen: Jeg er Fyrst’
+        Og en elendig Mand;
+Har ingen Kone, ingen Ven,
+        Paa hvem jeg bygge kan.
+
+<nonum>Reikevig i Island, den 12te Septbr. 1789.</nonum>
+
+<nonum><right>Fordansket af</right></nonum>
+
+<nonum><right>Hans Jacob Lindahl.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="abrahamson2027010203" variant="abrahamsonandrea0" author="abrahamson">
+<head>
+  <title>Norma Morum</title>
+  <subtitle>efter Tidernes Leilighed.</subtitle>
+  <firstline>Min Søn, om Du vil i Verden frem</firstline>
+  <source in="bd19" pages="285-288" facsimile-pages="295-298"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Min Søn, om Du vil i Verden frem,
+        Saa buk;
+Og tie til Tingen, Du finder slem,
+        Og buk.
+Viid Du est fattig, thi maa Du bukke,
+Og skiønt Du vel kan i Løndom sukke,
+        Saa tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+Naar Stormand møder Dig paa Din Vei,
+        Saa buk,
+Og siger han til Dit Ønske Nei,
+        Saa buk;
+Og holdt Du ham for en ussel Taabe,
+Saa husk, Du vandrer i Ringheds Kaabe,
+        Og tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+<pb n="286" facs="295.jpg"/>Naar Viismand prædiker for Dig tidt,
+        Saa buk;
+Skiønt Du det har med Din Barnskoe slidt,
+        Saa buk.
+En Viisling lider saa lidt Din Tale,
+Som Vinter lides af kuldskier Svale;
+        Saa tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+Om nogen brovter med sit: bey mir!
+        Da buk,
+Og harmes Du ved hans dumme: hier!
+        Saa buk.
+Thi viid, han lønnes med Guld og Ære,
+At Du skal Konster og Viisdom lære,
+        Saa tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+Naar Tungen traver paa Fruen fast,
+        Saa buk;
+Med Svaret har det slet ingen Hast,
+        Kun buk.
+End tar den reent paa at gallopere,
+Saa lad som ventede du end meere,
+        Og tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie.
+
+<pb n="287" facs="296.jpg"/>Og seer Du Daarlighed fiern og nær,
+        Saa buk.
+Om alting galt og forstyrret er,
+        Saa buk.
+Hvad bryder Du Dig om Folk og Riger?
+Drik Punsch, vær doven, og fias med Piger,
+        Men tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+Og spottes haanlig med Skrivt og Gud,
+        Saa buk.
+Og skielder nogen Din Konge ud,
+        Saa buk.
+Og lyster Hovmand Dit Gods at tage,
+Hvad heller Kys af Din Ægtemage,
+        Saa tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+End slæbte, miskiendt, Du Dig ihiel,
+        Saa buk,
+Og frister Grovhed alligevel,
+        Saa buk;
+Og faaer Du Uslingen, som kun skryder,
+Til Formand sat, som med Stolthed byder,
+        Saa tie, buk atter,
+        Hold Munden, buk atter,
+        Og tie!
+
+<pb n="288" facs="297.jpg"/>Kun Graven ændser, min kiere Ven,
+        Ei Buk;
+Og hisset kiender og Dommeren
+        Ei Buk.
+Men til Du ligger i Graven rolig,
+Og Frihed finder i Aanders Boelig,
+        Til da, buk stedse!
+        Hold Munden, buk stedse!
+        Og tie!
+</poetry>
+</body>
+</text>
+
+<!-- Trykt »aldrig aldrig«. -->
+<text id="pram2027010136" ignore-tests="repeated-adjacent-word" author="pram">
+<head>
+  <suptitle>Ved</suptitle>
+  <title>Henriette Rosenstands Død</title>
+  <subtitle>Den 14de Februarii 1790.<footnote>Paa det at følgende ei skal henblades, som LeilighedsDigt ved Hverdags-Dødsfald, men maa forstaaes og føles ogsaa af dem, der ei kiendte den her omhandlede Salige, maa det nævnes, at Henriette Rosenstand, fød Eriksen, ikke ved Rang, Rigdom eller andet udvortes Glimmer, men formedelst de sandeste Ypperligheder, var en af de faa, som fortiente at fremstilles hendes Kiøn til Mønster; og at hun af de forstandigste og ædelste af begge Kiøn, saavidt hun kiendtes, var erkiendt for en af dem, der allermeest giorde sin Alders Fruentimmer Ære. Hendes store Siels Gaver, hendes Dyder, som Menneske, som Christen, som Søster, som Veninde, som Ægtefælle, <pb n="289" facs="298.jpg"/>som Huusforstanderinde, forhvervede hende dette Vidnesbyrd. Men hun fortiente offentligt Hædersminde, fordi hun, da det blev hendes Bestemmelse at opdrage unge Fruentimre, opfyldte dette høist vigtige Kald med Forstand, Klogskab, Indsigt, Omhyggelighed og Retskaffenhed uden Lige, og fordi hun, selv nægtet den Lykke at være Moder, giorde kraftigen og herligen sit til at forplante og forevige sine Dyder.</footnote></subtitle>
+  <firstline>Da Dødens Engel gav sit Sendebud</firstline>
+  <dates><event>1790-02-14</event></dates>
+  <source in="bd19" pages="288-294" facsimile-pages="298-304"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Da Dødens Engel gav sit Sendebud
+Sit endelige Vink, til at afhugge
+<pb n="289" facs="298.jpg"/>Vor Salige Venindes Levetraad,
+Og Sendebudet hurtig løfted’ alt
+Den sikkre Segel, flokked’ sig om Englen
+Og om hans Sendebud en talrig Skare
+Af hine blide Aanders lyse Hær,
+Som vaage over Menneskenes Held.
+De grebe Seglen, for at standse den,
+Og prøved’, Dødens Engel at formaae
+Til at tilbagekalde givne Vink.
+
+        Og ængstlig raabte Venskabs Aand til Døden:
+”O stands dit Sendebud! o stands hans Segel!
+”O see den trygge, see den valgte Flok,
+”Hvis Hierter hun med sælles Dyders Baand
+”Til hendes eget ved min Bistand bandt;
+”Og dem jeg til den Ædle ledte frem
+”Til lærerig Beundring, men som hun
+”Beskeeden fandt sit ædle Venskab værd.
+”O skue de dybe smertefulde Saar,
+”Som blot din Truen disses Hierter gav!
+<pb n="290" facs="299.jpg"/>”Alt nyder hun paa Jorden Engles Fryd
+”Saa reen, som den der venter hende her,
+”O men, hvi knuse dem, hvis Fryd, hvis Trøst,
+”Hvis Mønster, hvis Veileder hun er der?”
+
+        End mere ængstlig og veemodig lød
+Et Klageraab af hine Genier,
+Som vaage over spæd Uskyldighed
+Og Gudsfrygts, Godheds, Dyds og Viisdoms Væxt
+I unge Pigers Barm: ”O red, o red
+”Den Sæd, vi plantede ved hendes Haand!
+”O skaan den troe, den meer end Moderhaand,
+”For at opelske til Fuldkommenhed,
+”Hvad den har plantet; for at dyrke saa
+”Til Dydens modne Frugter fleres Barm.”
+
+        Saa ængstlig men i mere langsom Tone
+Lød endnu mere bævende og dybt
+Et Suk af Frændskabsaandens ædle Bryst.
+”Ak, stønned’ han, hvor faa blandt Jordens Børn
+”Erkiende Broder- Søster-Kierligheds
+”Velgiørenhed, til at udbrede Held,
+”Formilde Kummer, fremme Dyd og Godt,
+”Og sprede Blidhed over Livets Ørk!
+”O skal det hulde Mønster slettes ud?”
+
+        Men endnu mere ængstlig, men forvirret
+Og vild i Aasyn og i Sprog, udbrød
+<pb n="291" facs="300.jpg"/>Hiin Ægtekierlighedens reene Aand;
+Men afbrudt var dens Klageraab ved Suk
+Fra Hiertets Inderste, og mat dens Røst:
+”Skaan, Morderaand! o skaan! Er Jorden da
+”Saa riig paa Hierter, som meddeele kan
+”Og nyde Støvets allerbeste Fryd!
+”De Himmelglæder, som kun naaes ved mig.
+”O skaan, o røv dog Jorden ei den Fryd,
+”Som denne Engel nyder og meddeler!
+”O sluk ei det Exemplets Lys paa Ømhed,
+”Paa kierlig Lempen, paa oprigtig Troskab,
+”Paa Viisdom til at gribe, at bereede
+”At fremme, give, nyde al den Vrimmel
+”Af Glæder, som en Daare anseer smaae,
+”Men krydre med utalligt Velbehag
+”Det uden disse kummerfulde Liv,
+”Og skabe sand Lyksalighed paa Jorden!
+”O skaan, o skaan! Lad i det mindste først
+”En Frugt af denne Ømhed spire frem,
+”Og giøre hiin Lyksalighed fuldkommen,
+”Erstatte noget af den Ædles Tab,
+”Hvis Tab vil aldrig aldrig heelt erstattes.”
+
+        Men løftet holdte Dødens Sendebud
+Og truende den rædselfulde Segel,
+Mens alle Dyders Genier stod’ tause
+I deelt Forventning, enten deres Yndling
+<pb n="292" facs="301.jpg"/>Den Siel, hvis Hytte truedes med Fald
+Nu skulde samles til beslægtet Kreds
+Af høie alt forklarede Aanders Chor,
+Hvad eller Overherrens Stemme lod
+Den endnu længer at forherlige
+Sin Kreds paa Jorden. Døden tvivlsom sad;
+Og vented’ end engang det store Vink
+Fra ham, som raader over Liv og Død.
+
+        Og ned fra Tronen lød, saa vennehuld;
+Saa kierlig, saa alfaderlig, som altid
+Hans Stemme lyder, naar han deeler ud
+Til sine elskte Børn — (og saa er alt
+Hvad Liv og Aande har) — de Viisdoms Bud,
+Der afgiør deres hver bestemte Skiebner —
+Saa huld, saa kierlig, men alvorlig lød
+Den Evighøies Røst til hine Aander:
+
+        ”Kun Jeg, som fra min Trone overseer
+”Mit store Alt, som ingen uden Jeg
+”Kan oversee — kun Jeg, som lemper Alt
+”Til Alts Lyksalighed, Mit Raad kan grandske,
+”Og finde hver Beslutning lempet til
+”Sit Maal, til Alts, og til hver Enkelts Beste. —
+”Min Elskede, hvis endelige Støv,
+”Skabt til Opløsning, maa engang opløses,
+”Sit Væsens bedre Deel, trods Støvets Baand
+<pb n="293" facs="302.jpg"/>”Alt moednet har til høie Væsners Lod,
+”Til uforkrænkelig Lyksalighed.
+”Jeg saae den Modenhed, og gav mit Vink —
+”Modtager Engle, Salighedens Aander,
+”Modtager min og eders Elskede;
+”Men gyder himmelsk Balsom i de Saar,
+”Som hendes Tab paa Jorden volde skal.”
+
+        Og han gientog sit Vink, — og Seglen afhug
+Vor elskede Henfarnes Levetraad.
+
+        Men kierlig var’ Religionens Engel,
+Og alle Dyders Aander, stegne ned
+Hvor Seglen traf; og samtlig’ bare de
+Vor elskede Henfarnes bedre Deel
+Den ædle, reene, nu forklarede Siel
+Frem for den Evighøies Stoel; da lød
+I Himlene et herligt Halleluia.
+Og skiøndt, og klart, og herligt lød blandt Choret
+Vor nu forklarede Venindes Røst.
+
+        Men Himlens Aander, og blandt dem den Engel,
+Som nys besielte vor Forklaretes Støv,
+Saae ned fra Tronens Tempel, saae vor Sorg
+Og mellem Hymnerne de lytted’ ned
+Til vore Klageraab. — Religionen
+Bød sine Døttre, den Taalmodighed,
+<pb n="294" facs="303.jpg"/>Hvormed hun værner sine Dyrkere,
+Hengivenhed til den Algodes Raad,
+Og frem for alle Haabet med det Speil,
+Hvori hun viser Dydens Dyrkere
+Dens sikkre Løn, at stige ned blandt os.
+Og blide hvisked’ de blandt vore Sukke
+Religions og Dyders Himmeltrøst,
+Og viiste os i hine Engles Favn
+Selv Engel vor forklarede Henfarne;
+Og det Exempel hun os efterlod
+Oplyste de med Himmelklarheds Glands
+Til skiønt veiledende for os at skinne.
+
+        Dog rinde vore Taarer — men de blide
+Med kierlig Ømhed ved at lindre dem;
+Og Tiden have de betroet det Balsom,
+De have selv beredet, for de Saar,
+Som Dødens Segel ved sit grumme Hug
+Gav hendes Elsktes hendes Venners Hierter,
+Ei til at læge, men formilde dem
+Den Smertens Braad, til ogsaa Dødens Segel
+Afskierer vores Levetraad, og vi
+Igien i bedre Egne favne skal
+Vor salige forklarede Veninde.
+
+<nonum><right>C. Pram.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010137" author="anonym1700dk">
+<head>
+  <firstline>Denne Kiste giemmer</firstline>
+  <source in="bd19" pages="296-297" facsimile-pages="306-307"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<center>Denne Kiste giemmer
+det Jordiske
+af
+Professor og Historiemaler <w>ERIC PAUELSEN,</w>
+Fød den xiv. October 1749 i Bygom
+i Jylland;
+Gift den xi. April 1776 med
+<w>ANNA ELISABETH LOBEK,</w>
+Som
+Med tvende Umyndige begræder hans tidlige Død,
+der indtraf den xx. Febr. 1790.</center>
+
+<asterism variant="lowered"/>
+
+<center>Ved
+Utrættelig Nidkierhed for sin Kunst,
+Idelig Anspændelse af sieldne store Evner
+Vandt han
+Sine Medborgeres Agtelse og Kierlighed,
+Skal han vinde
+Efterkommernes Høiagtelse og Beundring.
+Men —
+Han kiøbte det dyrt,
+Med sit Liv kiøbte han det.</center>
+
+<pb n="297" facs="306.jpg"/><asterism variant="lowered"/>
+
+<center>Lad ei hans Skiebne afskrække Dig,
+Du, som føler Kald til at virke herlig Daad!
+Maaskee skal Nordens Skytsengel engang forbarmes
+og
+Skjenke den Mand et længere Liv,
+Der, som han, kunde vorde sin Tidsalders Ziir.</center>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Marts 1790</title>
+</head>
+<content>
+
+<text id="liebenbergmf2027010138" author="liebenbergmf">
+<head>
+  <title>Sigrids og Halvors Møde</title>
+  <firstline>Ved Farum-Søens jævne Bred</firstline>
+  <source in="bd19" pages="410-415" facsimile-pages="420-425"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ved Farum-Søens jævne Bred,
+Som Vaaren med sin Ynde krandser,
+Og til sit Billed smiler ned,
+Der let paa spæde Bølger dandser;
+Man ofte der skiøn Sigrid saae,
+Saa munter mellem Blomster gaae
+        I Aftenluftens Svale.
+Da syntes ved en ukiendt Tvang,
+At Bølgen standsed’ i sin Gang,
+        For hende at afmale.
+
+Men snart uheldig Kiærlighed
+Den spæde Barm at sukke lærer,
+Nu hendes Kind i Rosens Sted
+<!-- Rettelsesark: Kun Taarens] Knap Taarers --><!-- Rettelsesark: Fure] Furer -->Kun Taarens blege Fure bærer.
+Saa skue vi i Dalens Skiød
+En Lilie nys af Duft saa sød,
+        Udfolde sine Blade;
+Men Ormen gnavede dens Rod,
+Nu ligge visne for vor Fod
+        De nys saa friske Blade.
+
+Tre Gange kom en kulsort Hund
+Og tudede for hendes Dørre;
+Tre Gange, ret i Midnats Stund,
+Man kunde Kirke-Klokken høre;
+<pb n="411" facs="420.jpg"/>Med tunge Slag, med hæse Skrig,
+Fløi Natteravnen frygtelig
+        Og slog mod hendes Ruder;
+For vel det elskovsyge Bryst
+Forstaaer med smerteblandet Trøst
+        Hvad dette Kald bebuder!
+
+De Søstre rundt om Sengen staae;
+Hun seer, saa mangen Taare rinder,
+Et Smiil hun stræber frem at faae,
+Men Smilet døer paa hendes Kinder:
+”En Stemme — troer mig — hører jeg,
+”Veninder! I den høre ei —
+        ”Den kalder mig fra Eder.
+”Jeg seer en Haand — den vinker mig;
+”For eder den ei viser sig —
+        ”Til Graven den mig leder.
+
+”O tidlig gaaer mit Blomster ud!
+”Nei, ingen Liid til Eder fæste!
+”Er Brøden min fordi hans Brud
+”Har tifold meer end jeg til Bedste?
+”O Halvor, nei! sværg ingen Eed,
+”Lov ingen Troe — du veed, du veed,
+        ”De ene mig tilhøre —
+”Bedragne Pige! flye hans Kys;
+”Saa heede gav han mig dem nys;
+        ”En ny de snart forføre.
+
+<pb n="412" facs="421.jpg"/>”Med Længsel du bereder dig
+”Ved Altret ham din Haand at give;
+”Men, kielne Pige! troe du mig,
+”At Sigrid ei vil borte blive.
+”I Brødre! bærer Liget ud,
+”Naar Halvor haster med sin Brud
+        ”Til Bryllupsdagens Glæder.
+”Da han og jeg skal følges ad,
+”Han i sin Brudgoms Pragt saa glad,
+        ”Jeg mellem fire Bræder” —
+
+Hun døer — de Systre blege staae,
+Selv Taaren ikke mere rinder,
+Det kolde Liig de stirre paa,
+Men Veemod deres Læbe binder.
+De Brødre bære Liiget ud,
+Da Halvor haster med sin Brud
+        Til Bryllupsdagens Glæder,
+Og han og Sigrid følges ad,
+Han i sin Brudgoms Pragt saa glad,
+        Hun mellem fire Bræder.
+
+Og Bruden hen til Halvor seer —
+Forvildet rundt hans Øie løber,
+Den kolde Sveed frembrusten er,
+Hvert Træk hans hele Brøde røber.
+Frem gaaer med Sorgens tunge Trin
+Nu Sigrids Broder, hyllet ind
+        I lange sorte Klæder:
+”Kom, Halvors kielne Brud! med mig —
+<pb n="413" facs="422.jpg"/>”Følg mig, endskiønt jeg sinker dig
+        ”Fra Bryllupsdagens Glæder!
+
+”I spæde Barndoms Aar, jeg veed,
+”At du og Sigrid sammen spøgte,
+”I skyldfri Lykke Tiden gleed,
+”Og Vennen Fryd til Ven opsøgte.
+”Du voxte til — man sagde dig,
+”At du var fornem, stor og riig,
+        ”Og Sigrids Bryst du skyede.
+”Hun voxte med — <!-- Rettelsesark: ei nær] ei var -->ei nær saa riig,
+”Men from og god — jeg tidt for dig
+        ”Saae hendes Taarer flyde.
+
+”See dette Liig, vi sænke ned,
+”Det Sigrid var — Et troeløst Hierte,
+”Af Guld forblindet, brød sin Eed;
+”Og hendes Barm blev knust af Smerte.
+”Men ei har hun sit Venskab glemt,
+”Hun Plads endnu for dig har giemt
+        ”Imellem sine Bræder;
+”Iil arme Pige skiul dig der,
+”Thi viid, at Halvor — Halvor er
+        ”Den skiændige Meneeder.”
+
+Det Dødens Ord som Lynet slog
+Den arme Bruds beklemte Hierte,
+Hun skialv, hun sank, et Suk hun drog;
+Og knuset laae hun der af Smerte!
+<pb n="414" facs="423.jpg"/>Forstenet Halvor staaer — hans Barm
+Opfyldt af Nag — Han seer med Harm
+        Sit Haab, sit Guld forsvinde.
+Men heele Skaren flokker sig
+Om Brudens og om Sigrids Liig,
+        Og alles Taarer rinde.
+
+I samme Grav de sænktes ned;
+Eet Støv tilsammen hvile begge;
+Snart endte Halvor tæt derved
+Et Liv, hvis Minde selv maae skrække.
+Naar Egnens Piger Tvivl nu bær,
+Om deres Elsker trofast er,
+        De ham til Graven stævne;
+Og mangen Pige der, jeg veed,
+Er reddet fra Elendighed
+        Ved Sigrids Grav at nævne.
+
+Nær Søen staaer en gammel Lind,
+En lille Jordhøi i dens Skygger,
+En Krands af dunkel Rosmarin
+Dens blomsterfulde Kanter smykker,
+Der er det, de bedragne to
+Nu slumre i den stille Roe,
+        Som venter paa de Døde;
+Men der et Sagn i Egnen gaaer,
+<!-- Rettelsesark: Saa] Som -->Saa hver en Troeløs frygter for
+        Han Halvor der skal møde.
+
+<pb n="415" facs="424.jpg"/>Men tidt et trofast kierligt Par
+I Lindens Skygge sig indfinder
+En Krands, som begge flettet har,
+Den glade Møe paa Høien binder;
+Da bøier Lindens Top sig frem,
+Og drysser Blomster ned paa dem,
+        Da viske sagte Vinde;
+De mindes da skiøn Sigrids Ord,
+Men undrer, hvor man paa vor Jord
+        En troeløs Barm kan finde?
+
+<nonum><right>Liebenberg.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010139" author="anonym1700dk">
+<head>
+  <title>Edvin til Selma</title>
+  <subtitle>En Elegie.</subtitle>
+  <firstline>For første Gang din Edvin Dig bedrøver</firstline>
+  <source in="bd19" pages="415-417" facsimile-pages="425-427"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+For første Gang din Edvin Dig bedrøver,
+    For sidste Gang Du læser her hans Haand;
+Snart Gravens Strube Dig din Ven berøver,
+    Ak! — Døden skiller snart vort Hiertes Baand. —
+Du græder, Selma! — dine ømme Taarer
+    Nedstrømme paa det sidste Blad, jeg skrev;
+Jeg døer; — og døende kun det mig saarer,
+    At Skiebnen Dig fra dette Hierte rev.
+Stort er mit Tab; den faste søde Kiæde
+    Snart briste maae, som knytter mig til Dig; —
+O! hvert dit Blik opfyldte mig med Glæde,
+    Og hvert dit Smiil mig giorde lykkelig.
+Tilbedte! — dette Smiil jeg nu maae savne,
+    Hiin Glæde aldrig fryder Edvins Bryst;
+Ei Selmas hulde Arm ham meer kan favne,
+<pb n="416" facs="425.jpg"/>    Ei hendes Blik ham skabe Engle-Lyst. —
+O Haab! — o Trøst! — mit næsten brustne Øie
+    Skal lyse ved dens Vink, det mørkner ved;
+Alt skimter jeg din Glands, Du Evighøie!
+    Alt føler jeg din Guddoms Herlighed; —
+Ha! tryg er Graven, qvægsom er dens Slummer;
+    Naar Aanden hæver sig fra Støvets Boe,
+Da standser Graad, da svinder Sorg og Kummer
+    Og intet Nag afbryder Hiertets Roe. —
+Kom, Selma! kom, modtag fra Edvins Læber
+    Det sidste Suk; — alt min løsrevne Aand
+Didhen til Lysets høie Egne stræber,
+    Hvor den forsluttes af sin Skabers Haand; —
+Ja, det er Himlens Vink; — Algodhed byder
+    Min Siel til sig, til Glædens Kilde hen; —
+Der ingen Sorg min Salighed afbryder,
+    Hvor Du forklaret skienkes mig igien;
+Du giorde Livet sødt; — forjog hver Plage,
+    Og ved dit Smiil vandt Glæden i sin Værd;
+Graad svandt i Fryd; til Jubler blev min Klage; —
+    Er Himlen der hvor Selma ikke er? —
+Algodhed bød i kielne Barm opstige
+    Den ømme Drift, som giør mig lykkelig. —
+Algodhed viste mig den beste Pige,
+    ”Din er hun;” — og min Selma elskte mig; —
+Algodhed leder hende mig i møde,
+    Forklaret, reen som Tronens Sendebud;
+O! aldrig, aldrig skal vort Hierte bløde
+    Naar hun tilføres mig af Naadens Gud;
+Naar han igien vort Hiertes Kiæde knytter,
+<pb n="417" facs="426.jpg"/>    For evig aldrig meer at skilles ad; —
+Naar Almagt selv vor Kierlighed beskytter,
+    Og Sielen seer den Gud, vi her tilbad.
+O Taare! stands! — det Tab, som vi begræder,
+    Oprettes hist blandt Grav, og Liv, og Død; —
+Den Roes er meer end livløs Marmors Hæder,
+    At Selmas Taare paa min Aske flød. —
+Tag det til Trøst ved hver veemodig Smerte,
+    Naar heede Taare rinde ved mit Liig;
+At mit nu snart, ak! snart opløste Hierte
+    Slaaer evig, Elskte! kun for Dyd og Dig. —
+
+<nonum><right>W— —r.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="birchhj2027010140" author="birchhj">
+<head>
+  <title>Elegie</title>
+  <subtitle>ved Herr Professor Pauelsens Død af H. J. Birch.</subtitle>
+  <firstline>Sørger Muser! ved den ædle Kunstners Grav</firstline>
+  <source in="bd19" pages="417-419" facsimile-pages="427-429"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Sørger Muser! ved den ædle Kunstners Grav,
+Han, som Offer for sin Kunst, henblegner.
+Binder Laurbær-Krandse om hans Urne! Strøer
+Blomster paa den Høi, hvor han hensegner;
+
+Thi han var det Værd, den Ædle! Stolt han gik,
+Dannet ved sig selv til Kunstens Ære,
+Med de stolte stærke Skridt til Templet hen,
+Hvor hans Minde skal urokket være.
+
+<pb n="418" facs="427.jpg"/>Dannemark! din Skiebne blev saa tit, at du
+Seer dit gyldne Haab saa snart afmeiet,
+Seer dit Tab af viise brave Hædersmænd,
+Sildig skiønnende hvad du har eiet.
+
+Alt for tidlig kiekke Norge! falder han,
+Som dit Under-Rige skulde male,
+Og henrykke Verden ved at skildre den
+Dine Bierge, Vandfald, Skove, Dale.
+
+Han, som elsker dig, vor gode Konges Søn
+Dobbelt derfor dette Tab beklager,
+Thi naar disse speiltroe Billeder han seer,
+Nydte Glæder han i dem opdager.
+
+Ja, du Kongesæde Christiansborg! du skal
+Disse Kunstens Mesterværker giemme,
+Og den Fremmede og Eftertiden vil
+Sildig dette sieldne Tab forglemme
+
+Thi hvor mangelunde kunde ikke han
+Med sin Pensel dig, o Fremtid! glædet,
+Men nu staaer forbaust hver Kunstens Ven, og seer
+Taare-Strømme, som hans Liig har vædet.
+
+Stands du Ærens Søn! du unge Kunstner! stands
+Der hos ham, hos Clemens, Juul og Kleve,
+Skue, og tænk, og føel, slet ud og mal igien,
+Lær, hvorved de Mænd saa kunstig’ bleve.
+
+<pb n="419" facs="428.jpg"/>Hast med Ærefrygt hen til hans Grav og læs
+Det som Sandhed tegne skal med Smerte.
+Kiæk var hans Penselstræk og rask hans Aand.
+Arv dem! og meer end dem — hans ædle Hierte.
+
+Løn, Dannemark! Løn dine Hædersmænd,
+Løn, Norge! dine raske kiekke Sønner.
+Thi hver af dem igien med Roes og Fryd
+Dig evig, elskte Fædreland, belønner.
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010141" author="anonym1700dk">
+<head>
+  <title>Ved Professor Pauelsens Grav</title>
+  <firstline>Hvad er vort Liv? hvad er vor Fryd i Livet</firstline>
+  <source in="bd19" pages="419-422" facsimile-pages="429-432"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvad er vort Liv? hvad er vor Fryd i Livet?
+En kort og tornefuld og møisom Vandring,
+Der slynger sig igiennem øde Egne
+Og over bratte Fielde, rundt omhegnet
+Af gyselige dybe Svælg, hvor Slanger
+Omhvisle hvert vort Fied, og true fælt
+At snoe sig om vor Fod ved mindste Feiltrin.
+Kun sieldne svage Glimt af Glæder straale,
+Og disse Glimt oplyse Haabet, som,
+Imellem Gratiernes lette Dandse,
+Omflagre smilende og vinke os,
+At vi skal vandre frem mod ønskte Maal;
+Men, naar vi nærme os og trygt udstrække
+Begierlig Arm for nu at gribe Maalet,
+Da svinder det, ligt Nattens falske Irrlys,
+<pb n="420" facs="429.jpg"/>Der skuffer grumt en vildsom Vandrers Øie
+Med hykkelsk Gøglerie i skumle Mørke.
+Sit sorte Tæppe Natten rundt omspreder;
+Men Tæppet drages bort, og see — o Skræk!
+O gyselige Syn! bag det vi skue
+I mordisk Skikkelse hiin Dødens Engel
+At svinge fælt det dødelige Sværd,
+Og med sit tunge skarpe Hug at fælde
+Vor falske Glæde, vort troeløse Haab.
+        Saa vandred’ her vor ædle Paulsen nys,
+Saa var hans Bane tornefuld og rædsom.
+        Mens kaade Vellyst overalt bestrøer
+Med Roser drømmende Vellystlings Vei,
+Og tankeløs beruset leder ham
+Blandt idel Glæder mellem Livets Rædsler;
+Ham Banen tornefuld og rædsom var,
+Rundt om besat med idel hvasse Klinter.
+Den blege Avind kasted’ sig for ham
+I Veien, og udspyede sin Gift;
+Med visne Haand hun stræbte at adsprede
+De Laurbær, som Gudinden var i Færd
+At sætte til hans Isse. Dog han gik —
+Med ædel Kiekhed rask og mandig frem
+Paa Ærens stolte Bane, og hun veeg.
+Det lumske, tusindtunged’ Dyr, Cabalen,
+Som danske Ord ei nævner, traadde han
+Stolt paa den glatte Hals, og reiste sig
+Paa den i Veiret, trygt udstrækkende
+Sin Haand imod Udødeligheds Krands.
+Med Ynk han skued’ paa den feige Usling,
+<pb n="421" facs="430.jpg"/>Som smidig snoer sig frem i Slangebugter
+Og tusind Krumninger til Daarers Agt,
+Dog kun med Glands som Maddikens, der glimrer
+I Natten klart, men hastig svinder hen
+For Dagens Lys. — Ved stolt og herlig Daad
+Aftvang han os den sande Agt, den Hæder,
+Som sparsom, karrig vi ham længe nægted’;
+Ved Værk, saa skiønt som stort, han vilde vise
+Vort Fædreland, at ogsaa vi fortiene
+Den Hæder, som vi ødsle bort paa andre.
+Derfor med stadige, men visse, Skridt
+Han vandred’ frem paa før ubante Veie,
+Og der hans raske Aand, hans skarpe Blik
+Igiennemtrængte Kunstens skiulte Stier.
+Hans Flugt var høi, som Ørnens, naar den speider
+Fra Stormens øvre Egn vor Jord; men ak!
+Han faldt som den, naar Lynildsstraalen rammer
+Dens kiekke Bryst — han faldt i Dødens Dal,
+Den stille, dybe Dal, hvor Mørkhed selv
+Udbreder sine sorte Ravnevinger,
+Og ruger grumt paa ufuldendte Planer.
+Han sank, liig Phœbus paa en skyefuld Dag,
+Naar først i Dalingen, i det den iler
+Til andre Zoner hen, den giennembryder
+Hiin mørke Taage, som omgav dens Glands,
+Og viser sig i al sin Pragt for Jorden.
+        Medborgere! bortvender Eders Øie
+Fra ham; men søger blandt den feire Ungdom!
+Og naar i finde Aand, som hans, da dyrker
+Omhyggelig den spæde Plante, lader
+<pb n="422" facs="431.jpg"/>Den ei ukierlig’ visne hen i Mørket,
+Men sætter den paa Sted, hvor den kan trives;
+Thi viider saa de Ædelstene ere,
+Der i den Danske Krone skinne saa
+Til Lys for os og for Europas Riger.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>April 1790</title>
+</head>
+<content>
+
+<text id="schmidtf2027010142" author="schmidtf">
+<head>
+  <suptitle>Efter</suptitle>
+  <title>Horazes 4de Bogs 3die Ode</title>
+  <subtitle>Til Melpomene.</subtitle>
+  <firstline>Den, som du, o Melpomene! leder</firstline>
+  <notes>
+    <note editorial="true">Fri gendigtning af Horats’ <xref type="translation" poem="horats2027010122"/>.</note>
+  </notes>
+  <source in="bd20" pages="144-145" facsimile-pages="152-153"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som du, o Melpomene! leder
+Ved din hulde Haand fra spæde Aar,
+Ei bestemt til Kampens Møisomheder,
+Glimrende Triumphers Hæder naaer;
+Ei skal seierrige Laurbær-Kroner
+Slynge sig omkring hans Tindinger,
+For hans kiekke Arm omstyrted’ Throner
+Spottende Tyrannens Truseler:
+Men hvor Lundens tætte Blade bæve,
+I en hellig Roe ved Kildens Bred,
+Skal hans Digterstemme stolt sig hæve,
+Hædret giennem Seclers Evighed.
+
+    Ham skal Smagens Fædre Rang bestemme
+Blandt de yndte Digtres ædle Tal,
+Og den blege Avinds hæse Stemme
+Ved de høie Hymner døves skal.
+Pieride! du hvis gyldne Strænge
+Sødt ledsages af melodisk Sang;
+Du, hvis Harmonier giennemtrænge
+Tryllende med meer end magisk Klang!
+<pb n="145" facs="152.jpg"/>O! det er dit Værk, om Norge hylder,
+Engang som dets Digter hylder mig:
+At jeg yndes, (om jeg yndes) skylder
+Jeg allene, o Gudinde! dig.
+
+<nonum><right>F. Schmidt.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010143" author="anonym1700dk">
+<head>
+  <title>Den visnende Rose</title>
+  <firstline>See, Søstre, her jeg falmet ligger</firstline>
+  <source in="bd20" pages="145-146" facsimile-pages="153-154"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+See, Søstre, her jeg falmet ligger,
+    Og kastet hen paa ukiendt Stie;
+Langt meer foragtet end den Tigger,
+    Som nylig vandred’ mig forbi.
+
+Før sad jeg skiøn og blid og rolig
+    Blandt mine Søstre paa min Green,
+Og dufted’ sødt omkring den Bolig,
+    Som Skyggen danned’ Sangersken.
+
+Men — Dafnis kom og saae min Ynde,
+    Og grum han rev mig af med Lyst;
+Hans stille Suk mig lod forkynde:
+    ”Du snart skal pryde Kloes Bryst.”
+
+Hun greeb mig, kyste mig og satte
+    Mig ved sin favre hvide Barm;
+Der var jeg. Ak — for mig forladte,
+    Den svundne Fryd kun nærer Harm.
+
+<pb n="146" facs="153.jpg"/>Der var jeg — O! hvor sødt et Minde!
+    Mens Dafnis smilte i din Arm;
+Der saae jeg Dagens Lys forsvinde,
+    Og — ak! jeg visned’ i din Barm.
+
+O! gid endnu jeg saae dig smile!
+    Og saae, kun eengang, Øiets Ild!
+Bort maatte Solen gierne ile,
+    Thi mat mod dit er Solens Smiil.
+
+O! kunde mine blege Blade
+    Endnu oplives paa dit Bryst,
+Jeg vilde Livets Lyst ei smage;
+    Thi der at døe er tifold Lyst.
+
+Snart komme hule Nordenvinde,
+    Og tage visnet Blad med sig;
+Gid Kloe, Rosernes Gudinde
+    Maae længe blive lykkelig!
+
+<nonum><right>B**.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010144" author="anonym1700dk">
+<head>
+  <title>Anakreon</title>
+  <subtitle>af Hagedorn.</subtitle>
+  <firstline>Paa Tejos og paa Samos</firstline>
+  <notes>
+    <note editorial="true">Efter Friedrich von Hagedorns <xref type="translation" poem="hagedorn2027010122"/>.</note>
+  </notes>
+  <source in="bd20" pages="146-147" facsimile-pages="154-155"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Paa Tejos og paa Samos,
+I blomstrende Athenen,
+Sang jeg om Viin og Elskov,
+Om Roser og om Vaaren,
+Om Venskab, og om Dansen;
+<pb n="147" facs="154.jpg"/>Dog haaned’ ingen Guder,
+Og ingen Guders Tiener,
+Og ingen Guders Tempel;
+Mon ellers viis jeg kaldtes?
+
+I Digtere, som fulde
+Af Ungdoms Ild vil freidig
+Anakreontisk synge;
+O! synger blide Ranker,
+Og rosenrige Hække,
+Om Vaaren og om Dansen,
+Om Venskab og om Elskov;
+Dog haaner ingen Guddom,
+Og ingen Guddoms Tiener,
+Og ingen Guddoms Tempel;
+Fortiener, selv i Skiertsen,
+Det Navn af sande Vise!
+
+<nonum><right>B**.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Maj 1790</title>
+</head>
+<content>
+
+<text id="lundca2027010145" author="lundca">
+<head>
+  <title>Ved Conferenceraad Schleths Død</title>
+  <firstline>Fred omgiærde Graven, hvor den giemmer</firstline>
+  <dates><event>1790-05-01</event></dates>
+  <source in="bd20" pages="275-276" facsimile-pages="285-286"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Fred omgiærde Graven, hvor den giemmer
+    Himlens høie Borgers faldne Leer!
+Stilhed herske her, hvor Barden stemmer
+    Harpen — hvor han Dydens Taare seer! —
+Hør det, Danien! Din ædle Borger
+    O! din gode viise Schleth er død;
+Han, som bar saa villig dine Sorger,
+    Som saa glad hver ædel Pligt adlød. —
+Æt af Skiold! din hulde Tiener hviler;
+    I dit Ærinde ham Døden fandt;
+Dine Børn han meer ei Held tilsmiler;
+    Dem til Gavn hans skiønne Liv henrandt. —
+I, som elske Patriotens Dyder!
+    Redeligheds Venner! hører mig;
+Thi den Mand, for hvem min Klage lyder,
+    Evighed! hans Navn indvies dig. —
+Fuld af Dydens Storhed i sit Øie,
+    Fuld af Sielekraft til herlig Daad,
+Gik han frem sin Bane mod det Høie,
+    Ubekiendt med alle Lasters Braad;
+Ubekiendt med hver en nedrig Rænke,
+<pb n="276" facs="285.jpg"/>    Tryg ved nordisk Ærlighed han gik;
+Udyd krøb beskiæmmet i sin Lænke,
+    Dorskhed vaagned’, ved hans lyse Blik.
+Alt hans Arbeid var kun at udbrede
+    Paa sin hele Bane Fred og Held —
+Og at see sit Værk i andres Glæde,
+    Det var Hvile for hans store Siel.
+Derfor nød han Lønnen for sin Møie:
+    Ærefulde randt hans Dage hen —
+Engle lukkede hans matte Øie
+    Og Cheruber hils’de deres Ven —
+Derfor Takkens heede Taarer fløde
+    Paa den døende Velgiører ned —
+Derfor al hans Kredses Glæde døde,
+    Da den Ædle gik til evig Fred —
+Derfor lyder Bardens Klagestemme,
+    Ah! — og derfor bløder Hiertet her. —
+Derfor Danien hans Navn skal glemme
+    Naar det glemmer alle Dyders Værd. —
+
+<nonum>Høelebye den 1ste Mai 1790.</nonum>
+
+<nonum><right>Christen A. Lund.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="rein2027010146" author="rein">
+<head>
+  <title>Et lykkeligt Øieblik</title>
+  <firstline>See Solen den smiler og Marken er grøn</firstline>
+  <source in="bd20" pages="276-278" facsimile-pages="286-288"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+See Solen den smiler og Marken er grøn,
+Mildt vifte de vestlige Vinde,
+Med opløftet Hoved staaer Flora saa skiøn,
+Og Krandse de Elskende binde;
+Saa moderlig Jorden med Haabet os fryder
+Og freydig den kommende Grøde frembryder.
+
+<pb n="277" facs="286.jpg"/>Med Hiorde omringed’ Hyrdinderne gaae
+Paa Kinderne Sundhed er præget,
+I Busken fortryllende Sangere slaae
+Og brølende springer hist Qvæget;
+For pustende Vinde, mens Bølgerne trille,
+De legende Fiske paa Vandfladen spille.
+
+Saa glad er hver Skabning, Naturen saa skiøn —
+End nedbøiet Krøbling fra Leiet sig slæber,
+Og hilser Naturen — den varmeste Bøn
+Udstønnes fra blege og zittrende Læber;
+Med foldede Hænder han Marken skuer,
+Og Hiertet er tændt af de helligste Luer.
+
+Og denne Elendige! er det ei den,
+Som trykket af Armods og Alderdoms Byrde
+Foragtet af Verden sit Liv bringer hen —
+Nu hører han henrykt den spillende Hyrde,
+Det smilende Foraar hans Smerte formilder,
+Og Glæden paa rynkede Pande sig bilder.
+
+Saa er jeg da ene af Himlen forglemt!
+Nei — Han som saa mild kalder Vaaren tilbage
+For bitterste Sorger dog Glæde har giemt:
+En Skye tit formørker de favreste Dage;
+Lyksalighed skimtes igiennem en Taage,
+Som svinder omsider til Held for den Kloge.
+
+<pb n="278" facs="287.jpg"/>O blide Natur! vær Lærer min Ven
+Med dig vil jeg frydes hos dig vil jeg qvæde
+Hos dig jeg min Rolighed søger igien,
+Og den skal jeg finde, min Barndoms Glæde,
+Byd Himmel! o byd mig, igien den at møde;
+Du veed at den aldrig var blandet med Brøde.
+
+Ja, naar jeg omvanker i ensomme Lund
+Da skal det ei vække min ængstlige Klage
+Og ei mig berøve den qvægende Blund,
+At andre meer glimrende Glæder kan smage.
+Nærværende Gode jeg nøisom vil nyde;
+Og da i min egen Tilfredshed mig fryde.
+
+Velsignede Tanke! forlad du mig ei,
+Mit rolige Hierte din Virkning alt finder,
+Med Roser bestrøet jeg skuer min Vei;
+Rang, Rigdom og Magt for mit Øie forsvinder —
+Flyd surrende Bæk! omfavner mig Skygger!
+Slaaer, Sangere slaaer! her min Bolig jeg bygger.
+
+<nonum><right>Rein.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010147" author="anonym1700dk">
+<head>
+  <title>Epilog</title>
+  <subtitle>fremsagt paa et Privattheater den 28de April 1790.</subtitle>
+  <firstline>Det ønskte Maal, vort Selskab har for Øie</firstline>
+  <dates><event>1790-04-28</event></dates>
+  <source in="bd20" pages="278-280" facsimile-pages="288-290"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum>        Høistærede!</nonum>
+Det ønskte Maal, vort Selskab har for Øie,
+    Hvis Plan ei uden Valg er lagt,
+Var det blot den, uskyldig at fornøie,
+    Fortiente den dog al vor Agt;
+
+<pb n="279" facs="288.jpg"/>Men nu, da gavnlig Daad blandt skyldfri Glæde
+    Er Maalet, som vi søge til:
+Lad nu kun Narren lee, og Daaren græde,
+    Og Taaben sige hvad han vil.
+
+Os, Venner! kan ei disses Domme skade,
+    Medlidende vi ynke dem;
+Hver Misanthrop til Trods vi modig, glade
+    Dog blive ved at ile frem.
+
+Det var jo grusomt Barbarie, at nægte
+    Uskyldig Tidsfordriv et Lye;
+Den Lærdom kun en Daare kan forfægte:
+    At man bør gavnlig Glæde skye.
+
+Naar høi’re Pligter ei tilsidesættes:
+    Naar Venskab er vort Samfunds Siel;
+Naar Livets — ofte tunge — Pligter lettes:
+    Saa fremmes jo det Heles Vel.
+
+Ja, Venner! vi, som indsee, føle dette,
+    I al dets Styrke føle det;
+Som glad Erfaring lærte Priis at sætte
+    Paa Glæder, værdig’ Mennesket —
+
+Og vi, som ofte her i Samqvem søgte —
+    Og fandt — en nyttig Tidsfordriv;
+Naar derimod saa mange tomt bortspøgte
+    Et ørkesløst, et kiedsomt Liv.
+
+<pb n="280" facs="289.jpg"/>En Bane vi os valgte at betræde,
+    Ei for at myrde kostbar Tid;
+Men skabe os fornuftig, værdig Glæde;
+    Kun det er Maalet for vor Flid.
+
+O, Venner! lader os med fælles Styrke
+    Gaae frem! — og Enighed og Dyd,
+Og Venskab, og den Kunst, som frie vi dyrke,
+    Skal lønne os med tifold Fryd.
+
+Vel kalder Vaaren os til andre Glæder;
+    (Hvo vil ei gierne følge med,
+Naar overalt Naturen Liv udbreder?)
+    Og vi forlade dette Sted.
+
+Vi lyde villige Naturens Stemme,
+    Og ile hen i Floras Favn;
+Men stedse vi i kier Erindring giemme
+    Vor Venskabs Pagt, vort Selskabs Gavn.
+
+Fryd fylde Sommerens, Fryd Høstens Dage!
+    Frydsvanger komme Vinteren!
+Naar hid til Fryd den vinker os tilbage,
+    Vort Selskab savne ingen Ven!
+
+<nonum><right>A. T—d.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010148" author="anonym1700dk">
+<head>
+  <title>I Anledning af en Vens Fødselsdag</title>
+  <subtitle>den 22de April 1790.</subtitle>
+  <firstline>Vor Verden er dog lidt underlig</firstline>
+  <dates><event>1790-04-22</event></dates>
+  <source in="bd20" pages="281-283" facsimile-pages="291-293"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vor Verden er dog lidt underlig;
+        Ei sandt?
+Kun sielden ret man paa Glæder rig
+        Den fandt.
+Viin fryder vel, men den koster Penge,
+Og Pigers Troeskab ei varer længe,
+    Og naar man ikke
+    Kan kysse, drikke,
+        Hvad da?
+
+Man gaaer i Skuespil, og leer;
+        Vel sandt!
+Man een og anden der dandse seer
+        Galant;
+Men naar den Herlighed saa er omme,
+Med to Mark mindre udi sin Lomme
+    Man hiem maae traske,
+    Og drikke sin Flaske
+        Med — Vand.
+
+En god Concert os fornøie kan;
+        Vel sandt!
+Ved Møllers Stemme fortrylles man;
+        Alt sandt!
+<pb n="282" facs="291.jpg"/>Men naar — som oftest der, destoværre —
+En parfumeret, pluddrende Herre
+    Musiken døver,
+    Og Glæden os røver,
+        Hvad da?
+
+Man ta’er til Bal at forlyste sig
+        Galant;
+Man svinger sin Donna ret nydelig;
+        Vel sandt!
+Men seer man da hver en Usling trænge
+Sig dristig frem, for han eier Penge,
+    Saa, paa min Ære,
+    Man ønskte at være
+        Sin Vei.
+
+Man ta’er til Galla med Strømper og Skoe
+        Galant,
+Men sielden ret af Hiertet loe;
+        Ei sandt?
+Som oftest sidder man der og gaber,
+Og sine Penge i L’Hombre taber;
+    Man smiler, bukker,
+    Men hemmelig sukker:
+        Ak ja!
+
+Om jeg min Mening ret sige skal
+        For sandt,
+Saa er man bedst iblandt Venners Tal;
+        Ei sandt?
+<pb n="283" facs="292.jpg"/>Hvor man kan synge, hvor man kan drikke,
+Hvor Skiemt og Sandhed fornærmer ikke,
+    Hvor man ei praler,
+    Ei Næsten bagtaler.
+        Fy! fy!
+
+Her er jo just saadant Vennelag;
+        Ei sandt?
+Og det paa vor Værtes Fødselsdag,
+        Galant!
+Ved den af Hiertet at celebrere,
+Vi glemme Modgang og andet mere;
+    Her Glæden vinker,
+    Og Vinen blinker
+        Galant.
+
+Vi bleve samlede her til Fryd;
+        Ei sandt?
+Vor Fryd er her ei den tomme Lyd,
+        Ei Tant.
+Af Hiertets Fylde vi her tilbede,
+Dig, ædle K....be! al Held og Glæde!
+    Naae sølvgraae Alder,
+    Før Almagt Dig kalder
+        Fra os!
+
+<nonum><right>N. M........n.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010149" author="anonym1700dk">
+<head>
+  <title>Paa de nye militairiske Sabelgehænger</title>
+  <subtitle>hvortil det bekiendte Corabelte formodentlig har givet Anledning.</subtitle>
+  <firstline>Hine Tiders Gud for kiekke Helte</firstline>
+  <source in="bd20" pages="284" facsimile-pages="294"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>I.</center></nonum>
+<nonum><center>I Almindelighed.</center></nonum>
+Hine Tiders Gud for kiekke Helte
+Leger nu med Aphrodites Belte.
+
+<nonum><center>II.</center></nonum>
+<nonum><center>I Besynderlighed.</center></nonum>
+Jean Jaques! vaagn af Gravens Søvn, og see
+Olympens jordiske Besmittelse:
+Den Gud, hvis Daad er idel Kamp og Krig,
+Med Aphrodites Belte pynter sig.
+
+<nonum><right>St.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Juni 1790</title>
+</head>
+<content>
+
+<!-- Bind 20 s. 411 har »KymeneFlod« uden synlig bindestreg. -->
+<text id="wandal2027010150" ignore-tests="internal-uppercase" author="wandal">
+<head>
+  <title>Tre Viser om General Numsen</title>
+  <subtitle>(Et Forsøg at efterligne de gamle Kiempeviser.)</subtitle>
+  <firstline>Herr Numsen forlader sit Fædreneland</firstline>
+  <notes>
+    <note editorial="true">Frederik Numsen (1737–1802) gik i russisk tjeneste i 1788 og førte et armékorps mod svenskerne i Finland. Se <i>Dansk Biografisk Leksikon</i> (<a href="https://biografiskleksikon.lex.dk/Frederik_Numsen">↬</a>).</note>
+  </notes>
+  <pictures>
+    <picture artwork="kunst/koefoed-frederik-numsen" type="illustration" />
+  </pictures>
+  <source in="bd20" pages="408-422" facsimile-pages="418-432"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>1.</center></nonum>
+Herr Numsen forlader sit Fædreneland,
+Til Petersborg lader han stande;
+At han var en tapper og krigskyndig Mand,
+Det tør jeg sige for sande.
+Nu stride de Helte i Finland!
+
+<nonum><center>2.</center></nonum>
+Før havde den Herre Theresia tient,
+Hørt Preussernes Kugler at hvine,
+Og giort sig med Farer og Krigskonst bekiendt;
+Nu ville han tiene Cathrine.
+Nu stride de Helte i Finland.
+
+<nonum><center>3.</center></nonum>
+Cathrine hun stander i Keiserlig Sael,
+Herr Numsen ad Døren indtræder,
+Sig bøier og beder: o Frue befael,
+At jeg og tør kæmpe for Eder.
+Nu stride &amp;c.
+
+<nonum><center>4.</center></nonum>
+I have to Fiender, mod hvilken af dem
+I byde mig, gaaer jeg at stride;
+Mit Liv vil jeg lade, eller Seir bringe hiem,
+Med Guds Hielp, derpaa kan I lide.
+Nu stride &amp;c.
+
+<pb n="409" facs="418.jpg"/><nonum><center>5.</center></nonum>
+O Ridder, saa tager Cathrine oppaa,
+Dit Navn mig nok lyster at vide,
+Før jeg dig kan lade til Kampen hengaae
+Imod mine Fiender at stride.
+Nu stride &amp;c.
+
+<nonum><center>6.</center></nonum>
+Jeg kalder mig Numsen, saa lyder hans Svar,
+Fra Ungdommen Krigen jeg kiender,
+Jeg ikke vil prale, men Mod jeg har
+Og Brystet af Ærelyst brænder.
+Nu stride &amp;c.
+
+<nonum><center>7.</center></nonum>
+Og er du en Numsen og Broder til ham,
+Jeg kiender og holder i Ære,
+Saa veed jeg, dig følger ei Løgn eller Bram;
+Men du mig velkommen skal være.
+Nu stride &amp;c.
+
+<nonum><center>8.</center></nonum>
+Og gaae du til Finland, saa Fruen blev veed,
+Der fik jeg uventet en Fiende,
+Hielp der at forskaffe en ærefuld Fred,
+Ved Seir over hannem at vinde.
+Nu stride &amp;c.
+
+<nonum><center>9.</center></nonum>
+Med Glæde han takker den Frue saa væn,
+Fordi hun hans Bøn vilde vide,
+Foruden at dvæle saa farer han hen
+Til Finland, for modig at stride.
+Nu stride &amp;c.
+
+<pb n="410" facs="419.jpg"/><nonum><center>10.</center></nonum>
+Men der dog forsvinder et Aar eller meer
+Da man ei til Numsen fornemmer;
+Maaskee ogsaa han, som med mange det skeer,
+Sit modige Løvte forglemmer.
+Nu stride &amp;c.
+
+<nonum><center>11.</center></nonum>
+Men du, som saa tænker, du tænker ei ret,
+Forhast dig derfor ei med Dommen;
+Thi jeg dig kan sige, og jeg siger Ret,
+Hans Time var endnu ei kommen.
+Nu stride &amp;c.
+
+<nonum><center>12.</center></nonum>
+Men nu er den kommen, den kom først i Aar,
+I Mai man saae Dagen oprinde,
+Da Dannemarks Numsen en Leilighed faaer
+En Seierskrands for sig at vinde.
+Nu stride &amp;c.
+
+<nonum><center>13.</center></nonum>
+Du Christians Undersaat, hæderlig Mand,
+Kan du ligegyldig vel være,
+Naar spørges, at Brødre i fremmede Land
+Forhverve sig Hæder og Ære?
+Nu stride &amp;c.
+
+<nonum><center>14.</center></nonum>
+Du kan ei. Velan da! hør nøie paa mig:
+Thi Sagen jeg vil dig nu sige,
+Som Anledning gav, at jeg synger for dig;
+Fra Sandhed jeg ikke vil vige.
+Nu stride &amp;c.
+
+<pb n="411" facs="420.jpg"/><nonum><center>15.</center></nonum>
+Men synger man længe saa kiedes man ved
+Bestandig at høre een Tone,
+Saa, Landsmand, for ikke at giøre dig kied,
+Skal Visen forandre sin Tone.
+Nu stride de Helte i Finland.
+
+<nonum><center>Anden Vise.</center></nonum>
+
+<nonum><center>1.</center></nonum>
+Cathrines Stridsmænd de stode nu ved KymeneFlod
+Ved Flodens anden Side Kong Gustavs Krigshær stod.
+Men Numsen vandt Seir fra Cathrine!
+
+<nonum><center>2.</center></nonum>
+Cathrine og Gustav, skiøndt Frender, den ene den anden var vreed,
+Aarsagen jeg ei kan fortælle; thi jeg den ikke veed.
+Men Numsen vandt &amp;c.
+
+<nonum><center>3.</center></nonum>
+Men begge Parternes Kæmper besieltes af nordisk Mod,
+For Fædreneland og Behersker at opofre Liv og Blod.
+Men Numsen &amp;c.
+
+<nonum><center>4.</center></nonum>
+De Svenske havde der Skandser opført ved Flodens Bred,
+Og disse kunde giøre de Russer stor Fortræd.
+Men Numsen &amp;c.
+
+<pb n="412" facs="421.jpg"/><nonum><center>5.</center></nonum>
+Det vigtigt var for Russen at trænge over den Flod,
+Dog saadant Forsøg var farligt, skiøndt det sig giøre lod.
+Men Numsen &amp;c.
+
+<nonum><center>6.</center></nonum>
+Hr. Numsen alt betænker; tilbyder Hr. Soltikow
+Sig over Floden at vove, om han kan faae Forlov.
+Men Numsen &amp;c.
+
+<nonum><center>7.</center></nonum>
+Hr. Soltikow var øverst ved Frue Cathrines Hær,
+En Herre kiek, forsigtig, derfor al Ære værd.
+Men Numsen &amp;c.
+
+<nonum><center>8.</center></nonum>
+Og kan I vel Hr. Numsen, saa tog Hr. Soltikow paa,
+Med tvende Tusind et dobbelt Tal af Fiender bestaae.
+Men Numsen &amp;c.
+
+<nonum><center>9.</center></nonum>
+Jeg kan, jeg tør, sagde Numsen, jeg troer det skal gaae an,
+Og Soltikow ham føier, da han havde hørt hans Plan.
+Men Numsen &amp;c.
+
+<nonum><center>10.</center></nonum>
+Glad iler Numsen til Faren, som andre til en Dands,
+Cathrine Seier at vinde og sig en Ærekrands.
+Men Numsen &amp;c.
+
+<pb n="413" facs="422.jpg"/><nonum><center>11.</center></nonum>
+Tilforn haver Hr. Numsen paa alle Ting givet Agt,
+Som kan fremme eller skade mod Fiendens store Magt.
+Men Numsen &amp;c.
+
+<nonum><center>12.</center></nonum>
+En fiendtlig Skandse maae tages, som stærkt beskyder det Vand,
+Hvor Numsen Broe maae lægge, om Anslaget skal gaae an.
+Men Numsen &amp;c.
+
+<nonum><center>13.</center></nonum>
+Og det var han, Major Blücher, han frem for Numsen stod:
+Hr. Numsen, om I byder, jeg sætter over den Flod.
+Men Numsen &amp;c.
+
+<nonum><center>14.</center></nonum>
+Jeg over Floden sætter, og tager den Skandse ind;
+Thi at jeg lykkelig bliver, tilsiger mig mit Sind.
+Men Numsen &amp;c.
+
+<nonum><center>15.</center></nonum>
+Hr. Numsen svarde: dig ahner, at du faaer Skandsen væk,
+Velan! i Guds Navn faer over, og tee dig brav og kiek.
+Men Numsen &amp;c.
+
+<nonum><center>16.</center></nonum>
+Han, denne Major Blücher, var og en Danmarks Mand,
+Ved Dannerkongens Livvagt til Hest saa tiente han.
+Men Numsen &amp;c.
+
+<pb n="414" facs="423.jpg"/><nonum><center>17.</center></nonum>
+For Krigens Konst at lære, forlod han Fædreneland,
+At han med sin Kundskab siden kunde gavne Fædreland.
+Men Numsen &amp;c.
+
+<nonum><center>18.</center></nonum>
+For gaaer han fra Numsen; de Staldbrødre tiltaler saa,
+Nu frisk Krigskammerater! hvo lyster med mig at gaae?
+Men Numsen &amp;c.
+
+<nonum><center>19.</center></nonum>
+Hiin Skandse maae vi tage, hvo gaaer frivillig med mig,
+Af ved trehundrede Munde hørtes: jeg gaaer med dig.
+Men Numsen &amp;c.
+
+<nonum><center>20.</center></nonum>
+Nu samlede man de Baade, og det den ganske Nat,
+Den femte Mai før Morgen de bleve i Floden satt’.
+Men Numsen &amp;c.
+
+<nonum><center>21.</center></nonum>
+Nu Blücher med Staldbrødre i Baadene ile ned,
+Saa modig lade de stande ad Flodens anden Bred.
+Men Numsen &amp;c.
+
+<nonum><center>22.</center></nonum>
+Da Fienden seer de Giæste ubudne at haste frem,
+Han hilser dem med Kanoner, og dræber faae af dem.
+Men Numsen &amp;c.
+
+<nonum><center>23.</center></nonum>
+Dog dette ei Russerne skrække, den anden Bred de naae,
+<pb n="415" facs="424.jpg"/>Og strax bestige de Høien, hvorpaa den Skandse laae.
+Men Numsen &amp;c.
+
+<nonum><center>24.</center></nonum>
+Nu Blücher de Pallisader og spanske Ryttere,
+Og hvad ham mere giorde Hinder, af Veien ryddede.
+Men Numsen &amp;c.
+
+<nonum><center>25.</center></nonum>
+Og selv var han den første, sig bød hos Fienden til Giæst,
+Han kom igiennem et Skythul, hans Følge kom dernæst.
+Men Numsen &amp;c.
+
+<nonum><center>26.</center></nonum>
+Nu bleve Fienderne bange, for Øiet saae de Nød,
+De Russer dræbte dem alle til Hævn for Brødres Død.
+Men Numsen &amp;c.
+
+<nonum><center>27.</center></nonum>
+Nu var da Skandsen taget, nu skulde man Broen slaae,
+Den Broe, hvorpaa Hr. Numsen maatte over Floden gaae.
+Men Numsen &amp;c.
+
+<nonum><center>28.</center></nonum>
+Hr. Numsen ivrig driver paa at faae Broen i Stand,
+Men Vind og andet mere giør at det kun seent gaaer an.
+Men Numsen &amp;c.
+
+<nonum><center>29.</center></nonum>
+Nu begge Parters Skandser hinanden heftig beskiød,
+Især forsøgde Fienden at bringe Blücher i Nød.
+Men Numsen &amp;c.
+
+<pb n="416" facs="425.jpg"/><nonum><center>30.</center></nonum>
+Fra Skandserne han beskydes, og fra et Landsbye Sted,
+Fremrykker hobeviis Fienden at giøre ham Fortræd.
+Men Numsen &amp;c.
+
+<nonum><center>31.</center></nonum>
+De ellers kiekke Russer nu syntes lidet forsagt’,
+Ved Broens seene Fremme og Fiendens nærmende Magt.
+Men Numsen &amp;c.
+
+<nonum><center>32.</center></nonum>
+De gave Major Blücher det Raad tilbage at gaae,
+Imens han endnu kunde; men han dem svarede saa.
+Men Numsen &amp;c.
+
+<nonum><center>33.</center></nonum>
+Han svarede dem med Harme, at de om Flugt turde knye,
+En Kugle faaer den for Panden, som Mine giør at flye.
+Men Numsen &amp;c.
+
+<nonum><center>34.</center></nonum>
+Ved saadan Kiækhed de Russer paa ny igien faae Mod,
+Og love Fienden at sælge dyrt deres Liv og Blod.
+Men Numsen &amp;c.
+
+<nonum><center>35.</center></nonum>
+Nu Blücher med de Kanoner, som han med Skandsen tog,
+Skiød paa den nærmende Fiende og ham tilbage jog.
+Men Numsen &amp;c.
+
+<pb n="417" facs="426.jpg"/><nonum><center>36.</center></nonum>
+I det Hr. Numsen var færdig med Broen, han lod slaae,
+Nu seer man ham derover i Spidsen for Sine gaae.
+Men Numsen &amp;c.
+
+<nonum><center>37.</center></nonum>
+Man seer ham gaae derover under vedvarende Ild
+Fra begge fiendtlige Skandser, som han forhindre vil.
+Men Numsen &amp;c.
+
+<nonum><center>38.</center></nonum>
+Hr. Numsen foran Sine nu griber de Skandser an;
+Han kommer, seer og tager; thi Fienden holder ei Stand.
+Men Numsen &amp;c.
+
+<nonum><center>39.</center></nonum>
+Hvad Danskes Ære kan fremme, bør ei forglemmes her,
+Han, Dannerkongens Blücher, var og hos Hr. Numsen der.
+Men Numsen &amp;c.
+
+<nonum><center>40.</center></nonum>
+Nu haver da Hr. Numsen i Fiendens Land sat sig fast,
+Hvorfra jeg ei formoder han lar sig jage med Hast.
+Men Numsen &amp;c.
+
+<nonum><center>41.</center></nonum>
+De kyndige Mænd tildømme ved denne hele Færd
+Hr. Numsens viise Indretning al Priis og Ære værd.
+Men Numsen &amp;c.
+
+<pb n="418" facs="427.jpg"/><nonum><center>Tredie Viise.</center></nonum>
+
+<nonum><center>1.</center></nonum>
+Og det var Major Blücher, han lader sin Ganger opsadle,
+Saa reed han til Frue Cathrine, han havde med hende at tale.
+
+<nonum><center>2.</center></nonum>
+Og det var han, Hr. Numsen, som Major Blücher didsendte,
+Han skulde melde den Frue bold, hvad sig i Finland hændte.
+
+<nonum><center>3.</center></nonum>
+Cathrine stander i høie Loft, og seer sig om saa vide,
+Og hvo er han den unger Svend, som hurtig hid monne ride.
+
+<nonum><center>4.</center></nonum>
+Og hvo er han den unger Svend, som rider sin Ganger saa rap,
+Og det vil jeg for Sandingen sige, den løber med Fuglen i Kap.
+
+<nonum><center>5.</center></nonum>
+Den Ungersvend var Major Blücher, han havde redet saa dierff,
+For snarlig hos Frue Cathrine at kunne udrette sit Huerff.
+
+<nonum><center>6.</center></nonum>
+Da han kom mod Cathrines Borg, hans Ganger lystig mon springe,
+Og da han kom mod Borgerled, han snart sig af den mon svinge.
+
+<pb n="419" facs="428.jpg"/><nonum><center>7.</center></nonum>
+Og der han kom i Borgergaard, saa samles om ham en Skare
+Af Hofmænd og af favre Mø’r, for Nyt af ham at erfare.
+
+<nonum><center>8.</center></nonum>
+Men Blücher sit Nyt fortier qvær, skiønt han dem høflig mon svare,
+At Frue Cathrine bør allerførst hans Tidender erfare.
+
+<nonum><center>9.</center></nonum>
+Nu Frue Cathrine hun lader Major Blücher kalde til sig,
+Hun ham saaledes tiltaler: hvad Tidender bringer du mig?
+
+<nonum><center>10.</center></nonum>
+Og ere de Tidender gode, som du mig haver at mælde?
+Ved dem, o Frue, var Blüchers Svar, I Taarer ei vil fælde.
+
+<nonum><center>11.</center></nonum>
+Og Blücher udi sin Tale var snild, og nu til Ord han tog,
+Fortalte Frue Cathrine alt hvad sig i Finland tildrog,
+
+<nonum><center>12.</center></nonum>
+Hvor viis Hr. Numsens Indretning var, hvor kiekt han alt udførte,
+Hvordan de vunde herlig Seir, som I her foran jo hørte.
+
+<pb n="420" facs="429.jpg"/><nonum><center>13.</center></nonum>
+Og Frue Cathrine hun svarede nu (hun blev saa glad i Mod):
+Den Tidende, Blücher, Du bringer mig, o! den er saare god.
+
+<nonum><center>14.</center></nonum>
+At han Hr. Numsen er snild og kiæk, det kan jeg rigtig skiønne,
+Saa og at Du har teet Dig brav; jeg vil eder begge lønne.
+
+<nonum><center>15.</center></nonum>
+Nu tog den Frue en Orden, den gav hun Blücher at bære;
+End meer, hun selv den paa ham bandt, og det giorde ham størst Ære.
+
+<nonum><center>16.</center></nonum>
+Han med den Orden fik et Brev, af Fruen underskrevet,
+Hvori der stod, hvordan og hvorfor han saa var hædret blevet.
+
+<nonum><center>17.</center></nonum>
+Han fik en Daase af røde Guld, besat med ædle Stene,
+Og den var af Dukater fuld, to hundrede tør jeg mene.
+
+<nonum><center>18.</center></nonum>
+Han sættes med den Frue til Bord, dertil nød han stor Ære
+Af alle Folk af begge Kiøn, som monne paa Borgen være.
+
+<pb n="421" facs="430.jpg"/><nonum><center>19.</center></nonum>
+Saaledes Blücher fik Manddoms Løn, ja Manddoms Løn og Ære,
+Dertil og Løn for Tidenden, han maatte fra Finland bære.
+
+<nonum><center>20.</center></nonum>
+Og nu, saa tænker Cathrine, hvordan skal jeg ære den Mand,
+Som giorde at vi vunde Seir ved hans saa vel udtænkte Plan.
+
+<nonum><center>21.</center></nonum>
+Hvordan skal jeg lønne Hr. Numsen, som vandt mig den Seir med Gud,
+Ved Planen klogt at udtænke, og modig at føre den ud.
+
+<nonum><center>22.</center></nonum>
+Hun gav ham St. Jørgens Orden af tredie Rang at bære,
+Dertil fem tusinde Rubler, og saa hun lønte den Herre.
+
+<nonum><center>23.</center></nonum>
+Med Ære Numsen bær Ordenen; thi han den jo fortiente:
+Sligt Ærestegn faaer Folkets Agt, naar det kun gives Fortiente.
+
+<nonum><center>24.</center></nonum>
+Nu har jeg siunget om disse to, om Numsen og om Blücher,
+De Feil, som findes udi min Sang, jeg vist ei her besmykker.
+
+<pb n="422" facs="431.jpg"/><nonum><center>25.</center></nonum>
+Jeg sang om dem, fordi de vare født udi Danmarks Rige,
+Fordi de vunde Priis og Ære udi et fremmed Rige.
+
+<nonum><center>26.</center></nonum>
+Og viis mig flere Dannerkongens Folk, de tiene hvem det være.
+Jeg og for dem skal lægge en Sang, naar saa de tiene med Ære.
+
+<nonum><center>27.</center></nonum>
+Og om de end tiene Tyrken selv, jeg det slet ikke dølger,
+Jeg stræber at faae en Sang for dem, naar Lov og Priis dem følger.
+
+<nonum><center>28.</center></nonum>
+Om jeg vil synge om Numsen meer, see det skal usagt være!
+Vist er det, han staaer paa Banen der, hvor han vil vinde Ære.
+</poetry>
+</body>
+</text>
+
+<text id="bruunmc2027010151" author="bruunmc">
+<head>
+  <title>Til Melpomene</title>
+  <firstline>Den, som, du o! Melpomene</firstline>
+  <source in="bd20" pages="422-424" facsimile-pages="432-434"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Den, som, du o! Melpomene!
+        Værdiger dit skiønne Smiil,
+Han, den lykkelige, eene
+        Føler Bardens høie Ild.
+Lastens Datter, sorte Harm,
+Smitter ei hans frie Barm.
+
+<pb n="423" facs="432.jpg"/>Selv Du skienker ham et Hierte,
+        Tidlig brændende for Dyd,
+Blødende ved Brødres Smerte,
+        Smilende ved Brødres Fryd;
+Men dog stemtes det især
+For de blide Følelser.
+
+Ingen blodbestænkte Helte,
+        Men kun Elskovs Sværmerie
+Synger han, — og blidt hensmelte
+        Vi i kiælen Sympathie.
+Pigers Kys og Glasses Klang
+Harmonere med hans Sang.
+
+Og naar skiønt og varmt han synger
+        Himlen ved en Piges Barm,
+Henrykt da hans Skiønne slynger
+        Om hans Hals den bløde Arm;
+Paa hans Læber trykker hun
+Glødende koralne Mund.
+
+Evans og Cytheres Vælde
+        Tonte Tejos’s Harpes Klang,
+Digteren fra Sulmo’s Fielde
+        Elskovs kielne Sprog besang:
+Viin og Dands og Kys og Fjas
+Sang ved Lydes Bryst Horaz.
+
+<pb n="424" facs="433.jpg"/>Muse! o din skiønne Stemme,
+        Den henrykte ogsaa mig,
+Yndlingen den bød at glemme
+        Alt for kun at følge dig.
+Held mig! thi den Lod er skiøn,
+Parcen gav hver Phæbi Søn.
+
+Harpens smilende Gudinde!
+        Skienk mig Styrke, skienk mig Vid!
+Hvis jeg da kan Bifald vinde,
+        Engang i den fierne Tid,
+Hvis den Danske ynder mig,
+Skylder jeg det eene dig.
+</poetry>
+</body>
+</text>
+
+<text id="rahbek2027010152" variant="rahbek2019091961" author="rahbek">
+<head>
+  <title>Viise</title>
+  <subtitle>(Componeret af Capelmester Schulz, og siungen af Mad. Biørn, som Cherubin i Figaros Giftermaal).</subtitle>
+  <firstline>Klare Kilde! elskte Lund</firstline>
+  <source in="bd20" pages="426-427" facsimile-pages="436-437"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Klare Kilde! elskte Lund!
+Eder, eder elsker hun;
+Her den skiønnes Minde boer,
+Eder jeg mit Suk betroer;
+Tit jeg sukked’ her i Løn
+Naar hun vandred’ her saa skiøn;
+Eder, eder jeg tilstaaer
+Hun er den, jeg sukker for.
+
+Nys hun sad ved Kildens Bred,
+Dronningen for Kierlighed!
+Zephyr vifted’ Blomster ned
+Til at krone hende med.
+O hvor var hun skiøn og huld!
+Og hvor var min Siel saa fuld!
+O! enhver, enhver tilstaaer,
+Hun er den, han sukker for!
+
+Naar det lyse Øie tit
+Hviler paa mig ømt, og blidt,
+Naar hun smiler halvt til mig,
+Vil mit Hierte røbe sig;
+Men hvis hun min Elskov seer,
+Smiler hun ei til mig meer;
+Nei! jeg ingen Tid tilstaaer,
+Hun er den, jeg sukker for.
+
+<pb n="427" facs="436.jpg"/>Skiønt min Elskov haabløs er,
+Daglig, daglig jeg dig seer.
+Tit jeg henrykt nyde vil
+Dine Blik, og dine Smiil,
+Ofte synke hen i Lyst
+Ved din hulde Tryllerøst;
+Aldrig, aldrig jeg tilstaaer,
+Du er den, jeg sukker for.
+
+<nonum><right>Rahbek.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="rahbek2027010153" author="rahbek">
+<head>
+  <title>Drikke-Viise</title>
+  <subtitle>(Siungen af Herr Knudsen, som Pasqvin i Coqvetten, 5 Acts 8 Scene).</subtitle>
+  <firstline>Viinen er i Fryd og Smerte</firstline>
+  <source in="bd20" pages="427-428" facsimile-pages="437-438"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Viinen er i Fryd og Smerte
+Altid en oprigtig Ven;
+Det jeg af Erfaring lærte;
+Ofte har jeg prøvet den;
+Herlig trøster den i Nød,
+Og giør Glæden dobbelt sød.
+
+Elskte Flaske, hvis du kunde
+Altid blive lige fuld,
+O! hvor var jeg at misunde,
+Jeg dig solgte ei for Guld!
+Men min bedste Trøst er den,
+At du fyldes kan igien.
+
+<pb n="428" facs="437.jpg"/>Gid jeg aldrig her i Live,
+Dig maae savne, elskte Viin!
+Du min Ven bestandig blive,
+Som jeg evig bliver din;
+Flaske! her er bredfuldt Maal,
+Det er evigt Venskabs Skaal.
+
+<nonum><right>Rahbek.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Juli 1790</title>
+</head>
+<content>
+
+<text id="anonym1700dk2027010162" author="anonym1700dk">
+<head>
+  <title>Lykken</title>
+  <subtitle>(Til Serena.)</subtitle>
+  <firstline>Vor Barndom hastig løber hen</firstline>
+  <source in="bd21" pages="96-97" facsimile-pages="102-103"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Vor Barndom hastig løber hen,
+Men ei unydte bort dens Dage glide,
+Da Lykken stadig er vor Ven,
+Og vandrer stedse troefast ved vor Side.
+
+Nu bruser Ungdoms raske Strøm,
+Den med ustandset Fart os med sig drager,
+Men snart, som af en vildsom Drøm,
+Vi vækkes op, og savne vor Ledsager.
+
+Forbauset, raadvild staae vi der,
+Og raabe til hver Broder i vor Skiebne:
+„Hvor viser mig min Leder her?
+„Hvo vil mit Bryst mod Kummer nu bevæbne?
+
+<pb n="97" facs="102.jpg"/>Vort bange Raab forgieves er;
+Hvorhen vi gaae, os møder samme Klage;
+Om Haab og Trøst vi spørge hver,
+Men samme Spørgsmaal giver hver tilbage.
+
+Nu Harme flammer i vor Barm,
+Og Lykken for en svigfuld Ven vi skielde;
+Men at vi selv forlod dens Arm,
+Og for vor egen Brøde maae undgielde;
+
+Vi Daarer! dette glemme vi —
+Dog ak! kun alt for snart vi Svage lære,
+At trods vort blinde Raserie
+Vi dens Veiledning ikke kan undvære.
+
+Paa tusind underlige Spor
+Man iler, kiemper frem for den at finde,
+Som oftest man den funden troer,
+Men har en Dunst, og seer den strax forsvinde.
+
+Dog har den sande Lykke ei
+Forladt vor Jord. See, Barnet endnu spøger
+Fortrolig paa dens Arm; og jeg
+I min Serenas Arme den opsøger.
+
+<nonum><right>M. J.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010163" author="anonym1700dk">
+<head>
+  <title>Pindsvinet</title>
+  <firstline>Et Pindsvin af en rund Gestalt</firstline>
+  <source in="bd21" pages="97-100" facsimile-pages="103-106"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Et Pindsvin af en rund Gestalt,
+Med lange Pigge vel omgierdet,
+Med Trynen rodede i alt,
+<pb n="98" facs="103.jpg"/>Og var af Skovens Dyr meest hærdet
+I Ondskab, og de stærke Kneb;
+Endog Herr Mikkel fik han tugtet
+Forgangen Dag, saa han ret peeb,
+Fordi lidt frit han til ham lugted’;
+Han agtede ei Biørnens Mod,
+Ei Ulvens Kloe, og Løvens Vælde;
+Sin lille Kieft han løbe lod,
+Til frisk de Store at udskielde.
+Hvad, sagde disse Mægtige,
+Det ikke os anstaaer at røre
+Ved sligt et uanseeligt Kræe;
+Hans Grynten skader ei vort Øre:
+Lumsk laae Pindsvinet i en Vold,
+Og hørte, han slap let fra Sagen,
+Foragt nu være skal mit Skiold!
+Saa sagde han, og kom for Dagen;
+Frit skieldte ud, og stak enhver
+Af Skovens Dyr, han kunde ramme;
+Opholdt sig over hver især;
+Hun, han, stor, liden, ham det samme.
+Tilsidst fik Skovens Skytsgud Held,
+Ham reent af Egnen at bortføre,
+Og puste Liv fra usel Belg,
+Som strax I skulle faae at høre.
+    En gamme og adstadig Biørn,
+Der Skovens Hæder havde været
+I mange Aar, og havde Børn,
+Med Løvens Naade høit beæret,
+Gik tankefuld en Vinter-Dag,
+<pb n="99" facs="104.jpg"/>Ned i sit varme Herresæde;
+Da just Hans Excellences Bag,
+Et hæsligt Stik fik i det Fede;
+Han bister og høit opbragt saae
+Med stor Forundring denne Lille,
+Hvor den udi en Runddeel laae,
+For gammelt Nag til ham at stille;
+Hans Excellence gik igien,
+Og brumte Hevn og lutter Vrede;
+Han til Herr Mikkel ilte hen;
+Hvad skal jeg giøre ved den Lede?
+Saa sagde han: Nu i mit Huus
+Mig Fanden selv Pindsvinet skikker.
+Han kyser mig, som Katten Muus,
+Thi hvor man rører ham, han stikker:
+Herr Mikkel, som blev meget glad,
+I Haab sin Fiende qvit at blive,
+Strax underdanigst sig udbad,
+Heri et ringe Raad at give. —
+Han sagde, jeg veed meget vel,
+Det ikke Dig anstaaer at røre,
+Med naadig Lalle, slig en Helg;
+Ei heller raadeligt at giøre. —
+Mit Raad skal være — see kun her —
+Du denne flade Spaan vil tage;
+Læg den paa Ryggen ongefær,
+Og knuus ham flad som Pandekage.
+Saa fulgde Biørnen Rævens Plan;
+Han lagde Spaan paa Fiendens Pigge,
+Og slog saa paa Herr Urian,
+<pb n="100" facs="105.jpg"/>At muntre Hierne man saae ligge.
+Saaledes gik det da tilsidst,
+Med denne Skovens Qvintemager;
+Og Læser! jeg Dig raader vist,
+Du heraf et Exempel tager;
+Om ogsaa Du engang faaer Lyst
+En skarp Satyricus at være,
+Og Du just ei forstaaer en Dyst
+Af tørre Hug at afparere;
+Helst om i Ryggen Vee og Værk
+Du maae, som dette Pindsvin, finde;
+Thi Skumleren maae være stærk,
+Til andens Mund og Haand at binde.
+
+<nonum><right>O.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010164" author="anonym1700dk">
+<head>
+  <title>Feiltagelsen</title>
+  <firstline>Et Skilderie af Sylvia</firstline>
+  <source in="bd21" pages="100-101" facsimile-pages="106-107"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Et Skilderie af Sylvia,
+Man Venus engang forelagde,
+Hun for sit eget tog det da,
+Halv vred, og heel forundret sagde:
+Hvad tænker Maleren vel paa!
+Naar saae han mig i Bad at træde?
+Naar brugte jeg en Hat af Straae?
+Naar lod jeg mig saaledes klæde?
+O hvilken Uforskammethed.
+Cupido hørte det fornøiet;
+Og tænkte; her er Leilighed,
+Til Moders Stolthed at faae bøiet;
+<pb n="101" facs="106.jpg"/>Mama! hvem er nu blind? skreg han;
+De Træk jo Sylvia tilhøre;
+Skaan Maleren, den stakkels Mand,
+Han veed sin Pensel godt at føre.
+
+<nonum><right>O.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010165" author="anonym1700dk">
+<head>
+  <title>Trenmor<footnote>Trenmor var Konge af Morven, eller Nordskotland, og Tip-Oldefader til den berømte Fingal. — Han giorde adskillige Tog til Skandinavien, som den Gang blev kaldet Lochlin; dog bar Jydland dette Navn fornemmeligen; endskiøndt man har Grund til at troe, at det af Ossian og de gamle celtiske Skalde anføres under et andet Navn endnu. — Trenmor var her i Besøg hos en Konge i Jydland, blev ved Bortreisen forelsket i Inibaca, Kongens Syster, og ægtede hende.</footnote></title>
+  <firstline>Umueligt Din Roes at ophøie</firstline>
+  <source in="bd21" pages="101-102" facsimile-pages="107-108"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Umueligt Din Roes at ophøie,
+Du Skioldbryder Trenmor var stor!
+Nu svæver Du blandt Dine Høie,
+Du mægtige Konge i Nord!
+Hvo var vel Din Lige paa Jorden,
+Du Fienders Forstyrrer i Slag!
+Din Vrede var heftig, som Torden,
+Dit Venskab, som mildeste Dag.
+Du Danmark og Norge besøgte,
+Du deelte Retfærdighed ud;
+For Svage Du Magten forøgte,
+Du Yndling af Heltenes Gud!
+Er Trenmor da aldrig at bukke?
+<pb n="102" facs="107.jpg"/>Kan Vaaben ei kløve hans Skiold?
+Jo, Jydland har seet ham at sukke,
+Ved Strandbredens brusende Vold.
+Skiøn Ini hans Siel kunde røre;
+Spydstagen af Haanden ham faldt.
+Held Skiønhed! Held Dig, som kan giøre,
+I Verdens Forsamlinger Alt!
+
+<nonum><right>O.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010166" author="anonym1700dk">
+<head>
+  <title>Selskabssang</title>
+  <firstline>Ven! hvorfor de dybe Rynker</firstline>
+  <source in="bd21" pages="102-103" facsimile-pages="108-109"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Ven! hvorfor de dybe Rynker,
+    Som jeg paa Din Pande seer?
+Siig, hvorfor Du sukker, klynker,
+    Altid misfornøiet er?
+
+Bliv dog klog! nyd Livets Glæder
+    Mens du dertil Kræfter har!
+Skaberen det jo tilsteder,
+    Han ei ellers naadig var.
+
+Elskov, Viin han os har givet,
+    Disses Fryd os nægtes ei;
+O! de trøste os i Livet,
+    De strøe Roser paa dets Vei.
+
+Lær af mig! tilgavns jeg nyder
+    Livet, mens Du græmmer Dig;
+Sundhed mine Kinder pryder,
+    Jeg er glad, og lykkelig.
+
+<pb n="103" facs="108.jpg"/>Jeg misunder ei den Rige:
+    Guld giør sielden lykkelig;
+Daarer efter Høihed hiige:
+    Sligt jeg aldrig ønske mig.
+
+Møder Modgang, raser Harme,
+    Alt er glemt ved Linas Bryst;
+Jeg i hendes kielne Arme
+    Nyder Elskovs rene Lyst.
+
+Fader Evan jeg tilbeder,
+    Priser ham for Druens Saft:
+Mørke Tanker den adspreder,
+    Den mig giver Mod og Kraft.
+
+Tit i Kreds af ædle Venner,
+    Evan blid indfinder sig;
+Der jeg Verdens Gode skiønner,
+    Drikker, synger, glæder mig.
+
+Og naar Lina Vinen skienker,
+    Kysser, kalder mig sin Ven,
+Jeg mig her en Himmel tænker;
+    Lina, Evan skabe den.
+
+Lev som jeg, og Du vil finde,
+    At ved Viin og Kierlighed
+Dine Dage let hensvinde;
+    Tiden flyer, før Du det veed.
+</poetry>
+</body>
+</text>
+
+<text id="schmidtf2027010167" author="schmidtf">
+<head>
+  <title>Paa min Fødselsdag</title>
+  <subtitle>Den 27de Maii 1790.</subtitle>
+  <firstline>Her, i dit lyse Tempels Helligdomme</firstline>
+  <dates><event>1790-05-27</event></dates>
+  <source in="bd21" pages="104-107" facsimile-pages="110-113"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="en">
+Such orient colours smiles thro’ Heav’n
+When May’s sweet morning break.
+</epigraph>
+<poetry>
+Her, i dit lyse Tempels Helligdomme,
+    Hvor tusend’ glade Stemmer hæve sig,
+Og stige høit mod Morgensolens Komme
+    Igiennem Purpur-Skye, en Guddom liig;
+Fortryllende Natur! her glad jeg vil modtage
+Den Dag, som helligst er for mig blandt Maiens Dage.
+
+Min Barm er reen, thi Vaarens Aande fylder
+    Min hele Siel med Guddoms Salighed,
+Med varmest Tak min Siel det Væsen hylder,
+    Som sender Vaar og Fryd fra Himlen ned,
+Og byder venlig, fra sin blomsterklædte Trone,
+Høi, reen, elysisk Fryd min Fødselsdag at krone.
+
+O tør min svage Røst sig dristig hæve
+    Blandt tusend’ glade Hymners høie Klang,
+Og tør den svage Harpes Strænge bæve,
+    Mens Vaarens Chor istemmer festlig Sang.
+O hør, Algodhed! da blandt dine Myriader
+En Skabning nævne dig, tilbedende, som Fader.
+
+<pb n="105" facs="110.jpg"/>Ja dig det er, som fylder dette Hierte
+    Med Liv og Følelse, med denne Aand,
+Der i Naturens Moderskiød sig nærte
+    Med salig Fryd, som strømmed’ fra din Haand.
+Du bød, at Venskabs-Ild mig skulde mildt opvarme
+Med sympathetisk Fryd i vennehulde Arme.
+
+O Held mig! at jeg kan med rolig Glæde,
+    Min Fødsels blide Dag, modtage dig,
+At ingen Furier skal vildt fremtræde,
+    Og intet bittert Nag forfølge mig,
+At intet Klageraab bebreidende skal lyde,
+Ei krænket Uskylds Suk mit Hiertes Fred afbryde.
+
+At ei af dette Aars hensvundne Dage
+    En eeneste skal tordnende fremstaae,
+Og raabe høit, og mod mit Hierte klage,
+    At den med nedrig Last mig smittet saae;
+Og dog — fremstaaer ei hiint forsømte Pligters Minde!
+O feilet har jeg — tidt — og svag mig ladet blinde. —
+
+Jeg seer det grant, mit Øie klart opdager,
+    Hvert Feiltrin, hvor jeg svag forvilded’ mig;
+Min Selvbevidsthed Hovmod ei bedrager,
+    Nu Taagens dunkle Sløer adspreder sig.
+Jeg seer, jeg feiled’ tidt, og Pligtens Vink miskiendte;
+Men o, af Lyst til godt, selv vildet Hierte brændte.
+
+<pb n="106" facs="111.jpg"/>Hist staaer bebreidende den hele Række
+    Af Dyder, som forgieves mig indbød;
+O mørke Syn, men Nei, du skal ei svække
+    Den blide, stille Fred, mit Hierte nød;
+Skiøndt mørk den Tanke er: maaskee de kunde gavnet,
+Men har forsømt det — den, som tungt din Hielp har savnet.
+
+Du kunde hist med mandig Kraft og Varme
+    Talt Dydens Sag, hvor Ondskab sværted’ den,
+Og, trodsende hver lumsk Bagtalers Harme,
+    Kiekt vandret ad den rette Bane hen;
+Med Overbærelse du burde skaant den Svage,
+Og hist ei ladet dig af Dydens Skin bedrage.
+
+Dog blev det ei vor Lod igiennem Livet,
+    At kiæmpe mellem Mistroe, Tvivl og Feil!
+At — Himlen saa den høie Kraft har givet,
+    At knuse hærdet Fordoms falske Speil,
+At byde Sandheds Lys hver Taage at adsprede,
+Og skye de Lygtemænd, som til Moradset lede.
+
+O du tilgiver mig, mit Væsens Skaber!
+    Hver Svagheds Feil, som har mishaget dig;
+O styrk mig selv, at ei mit Øie taber
+    Det store Maal, hvis Straaler vinke mig
+Med evig Glorie — at følge Dydens Fane
+Og vandre virksom frem paa Livets dunkle Bane.
+
+<pb n="107" facs="112.jpg"/>I, som maaskee jeg saared’ — hver som giemmer
+    Maaskee fortørnet nogen Gnist af Harm,
+O værer ædelmodige, og glemmer
+    Den Svages Feil, og letter denne Barm —
+O det er ædelt, stort, Algodheds Gud at ligne,
+Og dydbegierlig Børn tilgivende velsigne.
+
+O lettet er mit Hierte, blid indgyder
+    Den hulde Maii sin Nectar i mit Bryst,
+Saa raskt det muntre Blod i Aaren flyder,
+    Saa aaben er min Barm for Venskabs Lyst;
+Saa himmelsk Fryd mit hele Hierte fylder;
+Saa glad jeg Maiens Gud og Glædens Giver hylder.
+
+<nonum><right>F. S.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>August 1790</title>
+</head>
+<content>
+
+<text id="anonym1700dk2027010168" author="anonym1700dk">
+<head>
+  <title>Myrerne</title>
+  <subtitle>Scener af et heroisk Sørgespil; et Sidestykke til Svifts Lovtale over Kosteskaftet.</subtitle>
+  <source in="bd21" pages="202-205" facsimile-pages="208-211"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+<center>Foreerindring.</center>
+
+    <small>(Til at forstaae dette Sørgespil, maae man vide, at man, for at samle Myreæg til Fasaner eller Nattergale kaster en Myretue fuld af Æg paa en dertil udbredt Dug, og giør ved Siden et Dække af Straae eller Bræder, for at lokke Myrerne til der at skiule Ægene for den bare Soelhede. Myrerne følge denne Tillokkelse, og bringe selv deres Æg derhen i store Bunker.)</small>
+---
+<center><small>(Myrerne ere i Solen henkastede paa en Dug.)</small></center>
+
+<center>En Myre.</center>
+Hvilken Rædsel! græsselige Syn! hvo forstyrrede vor rolige Nat? hvilken Ild! hvilken brændende Heede styrter sig fra oven ned over os! O hvor var det kiøligt og yndigt i hine fugtige Boligers Skumring, hvor vi harmonisk mellem hinanden dannede en Verden fuld af Fryd!
+
+<center>En anden Myre.</center>
+        En forfærdelig Myremorder har forstyrret vor Colonie.
+
+<center>Klogere Myre.</center>
+        Et skrækkeligt Jordskielv har hævet Jorden af sine Hængsler.
+
+<center>Endnu klogere Myre.</center>
+        Verdens Ende nærmer sig.
+
+<pb n="203" facs="208.jpg"/><center>Dum Myre.</center>
+        Menneskene have jo vel giort det.
+
+<center>Noget dummere Myre.</center>
+        Vi maae søge at oprette Staden igien.
+
+<center>Første Myre.</center>
+        Hvorledes er det mueligt, at finde Redning mellem disse Ruiner? hvor er Beskyttelse? hvor er Næring? hvor ere vore dyrebare Spæde? Ak! de ere borte, de, i hvilke vi saae en Efterverden for os, som skulde bringe vor Roes fra Aartusinde til Aartusinde hen over til Evigheden! hvo vil nu kalde os Papa, hvo Mama?<footnote>Tilgiv, Fader Homer, at jeg laaner dine Skiønheder.</footnote>
+
+<center>Anden Myre.</center>
+        Mig synes, jeg seer Æg og Bekiendte i Mængde omkring mig.
+
+<center>Klogere Myre.</center>
+        Vi maae vælge de Klogeste blandt os til Beraadslagning.
+
+<center>Endnu klogere Myre.</center>
+        Jeg vil have Forsædet i Beraadslagningen!!!
+
+<center>Dum Myre.</center>
+        Vi maae arbeide frisk.
+
+<center>Noget dummere Myre.</center>
+        Vi ere jo igien paa fast Grund. Lader os søge Jord, hvor vi kunne nedgrave os og vore Æg.
+
+<center>Klog Myre.</center>
+        Hvor tænker du dig hen? Vi! I Jorden, hvor vor Fiende boer!
+
+<pb n="204" facs="209.jpg"/><center>Klogere Myre.</center>
+        I Jorden, som ved indvortes Forstyrrelse udkastede os fra sin Middelpunkt!
+
+<center>Endnu klogere Myre.</center>
+        Som seer sin Ende i Møde!
+
+<center>Mange unge Myrer i Æggene.</center>
+        Mødre! Mødre! redder os! vi forgaae i Soelheeden!
+    <small>(Alle Myrerne komme i Bevægelse og begive sig til at slæbe Æggene bort. De dumme begynde at grave i Jorden nærved, de klogere standse med eet, da de have grebet Æggene fat, og spørge: Hvorhen?)</small>
+
+<center>Den klogeste Myre <small>(efter lang Pause.)</small></center>
+        Takker mig, eders Redderinde. Her have vi fundet Beskyttelse. Her er et Sted, sikkrere end ellers noget, som var beboet af Myrer. En nye Himmel! en nye Jord! Kommer, følger i Skarer; synger Frydesang, og redder eders Elskede!
+    <small>(Alle Myrerne følge dette Raad. De bringe Æggene hen under det henlagte Dække. Arbeidet gaaer hurtigt, Æggene ere samlede.)</small>
+
+<center>En Myre.</center>
+        Nu er Stormen forbi. O hvor slaaer mit Hierte. Milehøit kastede han mig i Luften, og uden for mig selv, uden Sands, faldt jeg paa den adsplittede Dynge. Hvo kan male den Rædsel! en saadan Dag! — — Men sødere er den gienfundne Roligheds Glæde. Hvor yndig er den tilbagekommende Nat! hvor sikkert vort Skiul! Nu ahner mig ingen Fare meer. Tak være dig vor Redderinde! Tak være dig, du klogeste blandt Myrer! Nu kunne vi igien forlade vore Æg, og igien samle Næring.
+<pb n="205" facs="210.jpg"/>    <small>(Medens Myrerne igien vandre ud at samle Næring, kommer Fasanpasseren og tager Æggene bort. Myrerne komme igien, og finde ikke Æggene. Den kloge falder i Afmagt, den klogeste drukner sig.)</small>
+
+<center>En Myre.</center>
+        Usalige! hvor ere de, hvor ere de? Mine Børn, mine Børn! giv mig dem igien! Uhyre! som opslugte dem! Intet Spor! Hvor alting er øde! alting sørgeligt! ødelagt er Naturen! tom den viide Egn! Ak hvad er for mig tilbage? Intet uden Digterens Sange.
+
+<center>De dummere Myrer.</center>
+        Vi ville see os om en nye Bolig.
+
+<center>De dummere Myrer.</center>
+        Vi tænkte det vel; vi skulde gravet i Jorden; dertil ere vi.
+
+<center>De dummeste Myrer.</center>
+        Af den megen Kløgt og Forbedring kommer der i mine Livsdage aldrig noget ud.
+
+<center>Den klogeste Myre <small>(kommer igien frem af Vandet.)</small></center>
+        Det maae dog nok være det sikkreste, at blive ved sin Bestemmelse, naar man nu eengang er Myre.
+
+<center>Fasanpasseren.</center>
+        Det tænker jeg med.
+
+<center>En forbigaaende Projectmager.</center>
+        Den Døsmer!
+</prose>
+</body>
+</text>
+
+<text id="anonym1700dk2027010169" author="anonym1700dk">
+<head>
+  <title>Ædderkoppen og Bien</title>
+  <source in="bd21" pages="211-213" facsimile-pages="217-219"/>
+  <keywords>fabel</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Stakkels Fortieneste, hvor ofte bliver du uerkiendt! hvor ofte bliver du bøiet og trykket, fordi du gaaer frem i din upyntede Dragt, og praler ikke med den falske Glands, Lykken kaster paa sine Yndlinge.
+        Den huuslige Ædderkop havde udspændt sit kunstige Væv ved Siden af en Biehave, for at opfange Aphis<footnote>Bladluus.</footnote>, der nu havde faaet Vinger, og andre smaae Myg i Mængde. Surrende fløi en Bie hen ved dens Side.
+        Urene Skabning raabte den. Vover du at udbrede din Gift her saa nær Viisdoms, Flids og Ordens Tempel? Ørkesløse, du som lever blot af Lurerie, og truer Bien selv, der suger sin Nectar af Blomsterne.
+        Riv ikke min Væv itu, svarede Ædderkoppen med Sagtmodighed, den skader dig ikke. Haan mig heller ikke; jeg er ikke giftig, som Fordommen har udspredt. Jeg lever vel af Bytte, men det giør endnu mere Mennesket, som ødelægger os alle, mig ogsaa, der tiener ham saa troe. Jeg sætter <pb n="212" facs="217.jpg"/>Næt for Insecter, som fordærve ham Blomster og Frugt, og skaaner ei hans egen Person. See Træerne bedækkede med Aphis af mangehaande Slags! See de Scarabæsværme, som fremkomme af dem! Betænk de Hunner, som med utrolig Frugtbarhed formere sig tusindfold indtil i niende Led! Den huuslige Svale, og jeg, stille Huusqvinde, redde Blomstre og Planter for denne talløse Mængde.
+        Og hvoraf er du saa stolt? Dig gav Naturen en forgiftet Braad, der kan dræbe Mennesker og Dyr. Giedehamsenes, Bremsernes og Humlernes vilde Slægter ere dine Paarørende. Dig er det ligegyldigt, om du suger Giedebladets og Kløverens søde Saft ud af deres Honninggiemmer, eller om du af den pontiske Azalea<footnote>Azalea har Hiemme i Pontus og Trapezunt.</footnote> eller af Ægolethron samler trapezuntisk Gift, og bliver skadelig for Hære af Titusinde<footnote>Plin. hist. nat. XXI. 12. Diod, Sid. Liv. XXV. Par. Afh. Th. 2. S. 446 f. Xenophons Hære i Trapezunt.</footnote>. Mig anviser Naturen en bedøvende Søvn til Vinterophold, da ofte Frosten dræber eller tilintetgiør mig. Dig giorde den til Sammensparerske for din Umættelighed, og du indvier Vintren til Fraadsen i dit velforvarede Huus. Og du Bedragne, som praler saa høit, hvad Løn venter dig? Mennesket forstyrrer din Viisdoms Tempel, og nærer sig med den Honning, du samler til at leve vel af.
+<pb n="213" facs="218.jpg"/>        O, raabte den trufne Bie, Alting i denne Verden er Uretfærdighed.
+</prose>
+</body>
+</text>
+
+<text id="anonym1700dk2027010170" author="anonym1700dk">
+<head>
+  <title>Musen og Sommerfuglen</title>
+  <subtitle>Voltaire og la Baumelle.</subtitle>
+  <source in="bd21" pages="213" facsimile-pages="219"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Nær ved den aganipiske Kildes Krystalvande havde Musen dannet en Rose, den unge Floras yndigste Prydelse.
+        En broget Sommerfugl, som havde speilet sine Vinger i den klare Sølvstrøm, og holdt sig for Naturens Mesterværk, saae Rosens endnu ei udfoldede Ynde.
+        Jeg vil, tænkte den med Glæde, forskiønne den fremblomstrende Rose, og indvie mig den til Tempel.
+        Arme Rose! Den Grusomme lagde sine Æg i din rødmende Barm; og du udklækkede nagende Orme, som knækkede din Skiønhed, omdanned’ dig til Ækel, du skiønneste blandt Blomsterne.
+        Saa skrev Voltaire Ludvig den Fiortendes Aarhundred, og la Baumelle giorde Noter dertil.
+</prose>
+</body>
+</text>
+
+<text id="stockfleth2027010171" author="stockfleth">
+<head>
+  <title>Forsøg til Hus Karla huot for Gulbransdølerne, opbudne til Leding 1788</title>
+  <subtitle>For Norske.</subtitle>
+  <firstline>Op raske Gulbransdøl! op, op, og lad dig see</firstline>
+  <source in="bd21" pages="220-224" facsimile-pages="226-230"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="la">
+Discutiant somnum proceres! stupor improbus absit,
+Incaleant animi vigiles: Sua dextera quemque
+Aut famæ dabit, aut probro perfundet inerti.
+<right><i>Saxo Gramm.</i></right>
+---
+</epigraph>
+<epigraph>
+„Den Nat derefter vogede Kongen længe, oc mod Dagen falt en
+„liden Søfn paa hannem. Der han ovognede igien, da sagis
+„des det: hannem siuntis være for tilige at væcke Folket, thi
+„spurde han: hvor Tormod Skaald var? Tormod saade: jeg er
+„her, hvad ville I Herre? Kongen sagde: quæd os en Vise. Tor-
+„mod satte sig op, oc quad Biarkamaal den gamle, saa høyt at
+„ald Hæren hørde det — oc ald Hæren vognede der ved: og der
+„Visen var ude, tackede de hannem derfore, oc det behagede den-
+„nem vel, og sagde den vare dennem ret bequem og tæckelig paa
+„den Tid, oc kallede den Huskarla hout (det er: Hofmænds
+„Huadshed. Thi den tilskyndede dem til Huadhed, det er,
+„Snarhed oc Frimodighed) Kongen gaff hannem en Guldring
+„for Visen, oc hand bad Kongen derom, at de icke skulde skilles
+„fra hin anden, huerten leffuendis eller døde.
+<right><w>Heimskringla.</w> pag. 299. 300. om Slaget paa Stiklestad.</right>
+</epigraph>
+<poetry>
+<pb n="221" facs="226.jpg"/><nonum><center>Mel. Du ædle Venskab &amp;c.</center></nonum>
+
+<nonum><center>1.</center></nonum>
+Op raske Gulbransdøl! op, op, og lad dig see!
+Alt gry’r din Æresdag. Hør Hanen klapprende,
+Med klingre Sang hver kjæk letsovend’ Landsmand alt
+Til haarde Helte-Leeg indbydende, har kaldt.
+
+<nonum><center>2.</center></nonum>
+Og runger Dalen ei af Krigs-Trompetens Klang?
+Og vrinsker Folen ei paa Hærens Samlings-Vang?
+Mens Fjeldets høie Top er rød af Vardens Blus,
+Budstikken byder Mand og Svend, til Striid, fra Huus.
+
+<nonum><center>3.</center></nonum>
+Af Sengen modig Mand, fra elskte Hustrus Barm!
+Af Hjellen raske Gut, fra Lefse-Jentens Arm!
+Taknemmelige Blik paa huuslig Leie kast,
+Hver oplevd Nydelse præg dig i Minde fast.
+
+<nonum><center>4.</center></nonum>
+Ei svækker det din Arm, nei det opægger den,
+Selv dobbelt vigtig, da du skylder dig din Ven.
+Fra gamle Heden-old var Elskov Kjækheds Løn,
+Og deelt med Elskov blev først Æren dobbelt skjøn.
+
+<nonum><center>5.</center></nonum>
+Saa munter Blodet flød i hin saa glade Stund,
+Da Venskabs-Segl blev trykt paa Fæstemøens Mund;
+Saa fro det flyde nu, det gjaldt at vise sig
+Værd ærlig Nordmands Navn, som Mand i Kamp og Krig.
+
+<pb n="222" facs="227.jpg"/><nonum><center>6.</center></nonum>
+Reen er, o elskte Dal, din Luft, og nærende
+Det sunde lette Blod, og Bringen hærdende:
+Reen er den Troskabs-Ild, som brænder i vor Barm,
+For stolte Fødeland, og styrker hjemkynt Arm:
+
+<nonum><center>7.</center></nonum>
+Reen vor Hengivenhed i vovsom Ledings-Færd,
+For Fader-Kongens Huus, vor fulde Tillid værd:
+Reent vorde Løftet nu: at ofre Liv og Blod
+For Frihed, Konge, Land, med uforfærdet Mod.
+
+<nonum><center>8.</center></nonum>
+Ei Frihed, tøileløs at torde flakke om,
+Og kun ved Næve-Ret afsige frække Dom:
+Men den, at tænke frit, og trygt, i eget Navn,
+Mod Land og Konge tro, at tale Folkets Gavn.
+
+<nonum><center>9.</center></nonum>
+Op Brødre, avlede, som jeg, ved Dofres Fjæld,
+Op! bliver værdige det stolte Lessjars Gjæld,
+Hvis Sønner kjøbte dyrt et Navn for tappert Mod,
+Da Kringlen farvet blev af <b>Sinclars</b> kjække Blod.
+
+<nonum><center>10.</center></nonum>
+Ei solgte han sit Liv for Haandklap, ei hans Trop,
+De raske <b>Skotter</b>: nei, det gjaldt først Skind og Krop,
+Og mangt et saaret Bryst, og mangen kløven Skolt —
+Men vore Fædres Mod dog Seieren beholdt.
+
+<nonum><center>11.</center></nonum>
+Freed over deres Støv! men kommer dem ihu,
+Og troer at lige Dyst paaventer Eder nu:
+<pb n="223" facs="228.jpg"/>Udøver lige Daad, at Eders Sønner maae
+Engang i Fædres Navn et lige Mynster faae.
+
+<nonum><center>12.</center></nonum>
+Bort med alt Grande-Nag. Tiltrænger Nordmands Arm,
+Naar Æren kræver Blod, at hærde sig ved Harm?
+Og Bundsforvantskabs Troe, og saaret Forbunds-Ret,
+Og Pligt, Ordholdighed og — Kongen kræver det.
+
+<nonum><center>13.</center></nonum>
+Troer ei I møde skal en modløs Flygtnings-Hær,
+Nei Sverrigs kjække Mænd, som I, har Æren kjær.
+Engang foreenede med os ved Broder-Pagt,
+De lydede, som vi, det samme Zepters Magt.
+
+<nonum><center>14.</center></nonum>
+I Mænd skal møde Mænd, og Mod skal møde Mod,
+Og Æren kjøbes dyrt ved stoute Fienders Blod,
+Og I skal vinde den og evigt Hæders-Navn,
+Til kjække Sønners Arv og Fødelandets Gavn.
+
+<nonum><center>15.</center></nonum>
+Jeg og en Nordøl er. Min hele Sjel er norsk.
+O skuffer ei mit Haab: at Nordmand ei blev dorsk
+I lange, gyldne Fred. Vi nu fortjene maae
+Et Skudsmaal, <b>Christian</b> nys lod Norges Sønner faae.
+
+<nonum><center>16.</center></nonum>
+Er nogen Niding til, som føler ei sit Værd,
+Velan, han skiule sig for denne Hæders-Færd.
+I Gruven krybe han! foragtet i sin Krog
+Ham følge haanlig Spot til Graven som et Drog.
+
+<pb n="224" facs="229.jpg"/><nonum><center>17.</center></nonum>
+Men I, som føle jer af Dale-Gulbrands Rod,
+(Selv hine Kongers Slægt) opægger Eders Mod
+Med kjække Fædres Spor, med Fiendens Tapperhed,
+Og overvinder ham i tro Samdrægtighed.
+
+<nonum><center>18.</center></nonum>
+Og følger Norges <b>Carl.</b> Der hvor I finde ham,
+I finde Ærens Vei. Oplever ei den Skam,
+At bære saaret Ryg til Kjempers Fødeland:
+Hver vise sig nu Norsk: Staae, eller fald som Mand.
+
+<nonum><center>19.</center></nonum>
+O undtes mig hans Held, hvis Stemme, Landsmænd kjær,
+Qvad gamle Biarkamaal for Olufs væbned’ Hær,
+Og kun een Nordmands Tak belønner dette Qvad;
+Saa skal forsømt Stræng end gjøre Skalden glad.
+</poetry>
+</body>
+</text>
+
+<text id="andresencs2027010172" author="andresencs" lang="la">
+<head>
+  <firstline>Josephus II</firstline>
+  <source in="bd21" pages="239" facsimile-pages="245"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<center>JOSEPHUS II.
+MARIA THERESIÆ filius,
+Imperator Germaniæ.
+Popularis.
+Justus.
+Immutabilis.
+Indefessus.
+Magnus in bello.
+Major in pace.
+Sapientiæ.
+Tolerantiæ.
+Literarum.
+Sociorumque.
+Constantissimus vindex.
+Superstitionis.
+Fallaciæ.
+Cænobiorum.
+Inimicorumque.
+Certissimus hostis.
+Ad cujus præmaturam mortem.
+Religio, Sapientia et Literæ flent.
+Maligna Impietas redit.
+Otiosa Clerus subridet.
+Lasciva Superstitio cachinnatur.
+Exsangvis Turcia respirat.
+Atrox Belgium stupet.
+Socia Russia luget.
+Orbata Germania plorat.
+Sic
+In <sc>Augustissimi</sc> CÆSARIS memoriam,
+Posuit
+Mag. Christophorus Schröder Andresen.
+Rector Scholæ Rothnoviensis Bornholmiæ</center>
+</poetry>
+</body>
+</text>
+
+<text id="andresencs2027010173" author="andresencs" lang="la">
+<head>
+  <firstline>Fessus vita et Labore</firstline>
+  <source in="bd21" pages="240" facsimile-pages="246"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<center>Fessus vita et Labore.
+Commulatus gloria et victoria.
+Qvamvis Senex.
+Præmatura morte occubuit.
+<w>LAUDON.</w>
+Placidi copiarum Leopoldi.
+Summus.
+Peritissimus.
+Fortissimus præfectus.
+Nulla prole.
+Multa sapientia.
+Maxima virtute.
+Innumerisqve in patria meritis.
+Insignis.
+Qvippe qvi.
+Turcas fugavit.
+Albam græcam expugnavit.
+Borussos vexavit.
+Turcarum terror.
+Austriæ columen.
+Militum Delicium.
+Civium desiderium.
+Sic
+in
+Illustrissimi Herois.
+Æternam memoriam.
+Posuit
+Mag. Christophorus Schröder Andresen,
+Rector Scholæ Rothnoviensis in Bornholmia</center>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>September 1790</title>
+</head>
+<content>
+
+<text id="horrebow2027010174" author="horrebow">
+<head>
+  <title>Religionens Skiæbne</title>
+  <subtitle>Et Digt.</subtitle>
+  <firstline>Høit over Verdners Bane flimrer</firstline>
+  <notes>
+    <note editorial="true">S. 328 har sidetallet 326 i trykket.</note>
+  </notes>
+  <source in="bd21" first-n="326" pages="328-340" facsimile-pages="332-344"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Høit over Verdners Bane flimrer
+    Et Tempel, ind med Stierner lagt
+Paa haablaae Grund, saa vidt det glimrer
+    Med skyefrie Midnathimmels Pragt.
+Dets netudhugne Porte straale
+    I Morgenrødens Purpurskiær,
+Med Glands, ei skabte Øine taale;
+    Dets Indre malt af Iris er.
+
+Omkring det ynderige Egne,
+    Et festlig Syn, udbrede sig,
+Og sølvgraae Bierge dem indhegne,
+    Hver Skin er venlig Maanes liig.
+<pb n="329" facs="332.jpg"/>Hist Skove sees. Som Solen flammer
+    Hver Green, de ranke Træer bær.
+Regnbuen tegner deres Stammer;
+    Som Aftenrøden Løvet er.
+
+Hver Raslen i de tætte Blade,
+    Hver Susen i den høie Top
+Er skiøn, som Lærkers Sang, naar glade
+    De see Aurora stige op.
+Hver Luftning, som dem giennembæver,
+    Nedvifter Vellugt mere reen
+End Vestenvindens, naar den svæver
+    Letvinget over Roser hen.
+
+Her skues vide haablaae Dale;
+    Hvor riig er deres Blomsters Pragt!
+Hvor nette Farverne, dem male!
+    Selv Phøbus ei i saadan Dragt
+De spragled’ Aftenskyer klæder,
+    End ikke Fløiters Vellyd er
+Saa sød paa echorige Steder
+    Som Græssets mindste Hvislen der.
+
+Et gyldent Væld af Lys sig gyder
+    Igiennem Skov og Bierg og Dal.
+Dets Skin, som Dagens, Øiet fryder,
+    Som Klang af Harper er dets Fald.
+Der throne Himlens Millioner.
+    Der hæve de harmonisk Røst,
+Og prise Gud med høie Toner
+    Og daane hen i salig Lyst.
+
+<pb n="330" facs="333.jpg"/>Der boer den Moder til vor Glæde,
+    Religion, hvis Smile, liig’
+Den rosenkrandste Mays, udbrede
+    Usmittet navnløs Fryd om sig,
+Hvis Blik liig Solens alt opliver,
+    Hvis Røst liig Almagts byder kun,
+Og Smertens Slave frydfuld bliver,
+    Og Jubler tone fra hans Mund.
+
+Der var det, hvor hun fordum skued’
+    Veemodig til vor Klode ned,
+Og saae, at Mørke paa den rued’,
+    Et Mørke af Vankundighed,
+Som skiulte alt, saavidt hun vendte
+    Sit Straaleblik fra Syd til Nord.
+Da hendes Barm af Medynk brændte;
+    Da brød hun ud i disse Ord:
+
+“Du Plet, saa elsket af den Høie,
+    “Skiøndt i det grændseløse Alt
+“Et Intet! stor i Herrens Øie
+    “Du var, men dybt, ak! dybt du faldt.
+“Før var du Lys, men nu udbreder
+    “Et tifoldt Mulm sig over dig,
+“Og see en Furie fremtræder
+    “I det med høie Glædesskrig.
+
+“Grim er hun. Tindingen omvinder
+    “En Krands af Slanger fæl og styg.
+“De flagre rundt om Hals og Kinder,
+    “Og bølge ned paa hendes Ryg.
+<pb n="331" facs="334.jpg"/>“Skrækfulde Syn, som de frembyde!
+    “Ildstriber tegne blaaelig Hud,
+“Lynstraaler røde Øine skyde,
+    “Gift aabne Struber sprudle ud.
+
+“Vildt kiger frem af dybe Huler
+    “Et Øiepar, i Sorgens Skye
+“Indhyldt, som Søvnen aldrig skiuler
+    “Bag valmuestænkte Vingers Lye;
+“Thi langt bortjages stille Slummer,
+    “Naar den vil kiærlig dale ned,
+“Af blege Frygt og gustne Kummer,
+    “Og marterfuld Urolighed.
+
+“Indfaldne ere hendes Kinder,
+    “Og viisned’ hen for Sorrigs Braad,
+“Graad uophørlig paa dem rinder,
+    “Ha! Øglegift er hendes Graad.
+“En Svøbe, snoet af Skorpioner,
+    “Hun løfter i den høire Arm.
+“Med den hun tvinger Klagetoner
+    “Af piinte Dødeliges Barm.
+
+“Qval er det Værk, som hende glæder,
+    “Og hendes Navn er Overtroe.
+“Hun hædret og tilbedt fremtræder
+    “Saavidt, som Støvets Sønner boe.
+“Men jeg vil ned til Jorden stige,
+    “At vise den min Salighed,
+“Og bort skal hun, den Grumme! vige,
+    “Og Angst og Sorg skal flygte med.„
+
+<pb n="332" facs="335.jpg"/>Saa lød Religionens Tale.
+    Dens Gienlyd giennem Himlen trang,
+Og taust blev alt i Bierg’ og Dale,
+    Naturens Røst og Engles Sang.
+Saa dybt høitideligt et Stille
+    Der hersked’, førend Almagts Bliv
+Bød tusend’ Soles Glands at spille,
+    Og skabte Millioner Liv.
+
+Dens Gienlyd til det Forraadskammer
+    For Qval, til Mørkets Boelig, foer.
+Da steeg de faldne Aanders Jammer.
+    Som Luer martred’ hendes Ord.
+Fælt lød, som Hvirvelvindes Susen
+    Blandt nøgne Klipper, deres Skrig,
+Og rædsomt Svovelhavets Brusen
+    Med deres Hylen blanded’ sig.
+
+Dens Gienlyd sødt igiennembæved’
+    Vor Klode. Meer harmonisk klang
+Nu Bækkens Fald. Meer skiønt sig hæved’
+    Fra sølvklar Strube Fuglens Sang.
+En uvant Mildhed Ulven tæmte,
+    Saa Lammet gik den tryg forbi.
+Selv Løver deres Grumhed glemte,
+    Og Tigre deres Raserie.
+
+Til Jorden hun paa Lysets Vinger
+    Nu fløi, med Tankens Iil, naar den
+Op over Solekredse svinger
+    Sig til Algodheds Throne hen.
+<pb n="333" facs="336.jpg"/>Ved hendes høire Side svæved’
+    En Yngling fuld af Majestæt.
+Ei til hans Grad af Vælde hæved’
+    Sig nogen blandt Seraphers Æt.
+
+Skiøn Natten er. Vidt om ham glimrer
+    En Dragt af Æther vævet, blaa,
+Besat med Stierner. Issen flimrer
+    En segelformig Maane paa.
+Hans Øine ere Orioner,
+    Som Lunas er hans Aasyns Glands.
+Hvert Skridt, han gaaer, harmonisk toner,
+    Som gyldne Sphærers Jubeldands.
+
+Meer skiøn var han. Hans Aasyn viiste
+    Guds Gienskin. Høit, liig Sangens Lyd,
+Da nyskabt Himmel Herren priiste,
+    Hans Stemme klang. Hans Navn var Dyd
+Ved hendes venstre Side iilte
+    En Yngling fuld af Venlighed.
+Paa hvælvet Pande Godhed hviilte,
+    Af Øiet straalte Kierlighed.
+
+Skiøn Vaaren er og riig paa Glæder,
+    Naar frem han over Jorden gaaer
+I tusendfarved’ Blomsterklæder
+    Med Roser i de gyldne Haar.
+Hans Røst, som Philomelers klinger,
+    Hans Aande Ambradufter er.
+Han smiiler blot, og ham omringer
+    En Egn, der Edens Liighed bær.
+
+<pb n="334" facs="337.jpg"/>Men mere fuld af Yndigheder,
+    Meer bliid han var, og mere riig
+Paa angerløse Saligheder;
+    Lyksalighed han kaldte sig.
+Hans Verk var Fryd, om sig at brede.
+    Foran ham hopped’ muntert Haab,
+Ved Siden dandste Skierts og Glæde,
+    Og rundtom klingred’ Jubelraab.
+
+Saa hun ledsaget blev af disse.
+    Som mellem Eege Cedren sig
+Opløfter, hæved’ hun sin Isse
+    Blandt dem. Med Flugt høitidelig,
+Som Tordners Gang i røde Skyer,
+    Og mild, som Bækkens Trin, naar den
+Af Vaaren løst sit Løb fornyer,
+    Hun iilte til vor Klode hen.
+
+Hun kom; men Jorden hyldt i Mørke
+    For hendes Middagsglands blev ræd.
+Eet Rige kun vil hende dyrke,
+    En Krog ved Middelhavets Bred.
+Dog snart dets Sønner hende nøde,
+    At flygte til sit lyse Hiem.
+Afguder seierrige brøde
+    Af Nattens dybe Afgrund frem.
+
+Foran dem Moloch grum fremtrinte.
+    Hans aabne Gab var Løvens liig,
+Hans Blikke Tigrens. Rædsomt hviinte,
+    Som graadig Ulvs hans vilde Skrig.
+<pb n="335" facs="338.jpg"/>Som Stormen hvirvler røde Flammer,
+    Saa flagrede hans Lokker om.
+Skræk var hans Forbud. Mord og Jammer
+    Ledsaged’ ham, hvorhen han kom.
+
+Ham Jacobs blinde Sønner hyldte.
+    For ham de deres Børn frembar,
+Og naar nu disses Gispen fyldte
+    Den Plads, som ham indvied var,
+Naar af den Ild, som om dem lued’,
+    De bedende en halvbrændt Arm
+Fremstrakte, deres Fædre skued’
+    Den Qval, de leed, med iiskold Barm.
+
+Da nedsteeg Hevnen fra det Høie,
+    En sort midnatlig Skye ham bar.
+Lynstraaler funkled’ i hans Øie.
+    Et Tordenveir hans Stemme var.
+Hans Aande huulte og skrækfuldt klinged’,
+    Som Stormen mellem nøgne Træ’r.
+Ham Krigen fulgte, ham omringed’
+    En grum og talrig Plagers Hær.
+
+Som Væld, der sig med Iilen styrte
+    Fra Klippers Top, ustandselig,
+Som giftig Pest bereed at myrde,
+    Som Gravens Svælg umættelig
+Fremstormed’ han, den frygtelige,
+    Fra Øst til Vest, fra Syd til Nord,
+Igiennem Judas faldne Rige,
+    Og liigbestrøede var’ hans Spor.
+
+<pb n="336" facs="339.jpg"/>Af Saar bedækket Helten blegned’
+    Ved Siden af ustridbart Kiøn,
+Sølvlokked’, kraftløs’ Olding segned’
+    Hos raske, seenefulde Søn.
+Men hvo hans stærke Arm ei dræbte,
+    Dem bøied’ tunge Lænker ned,
+Dem man til Fienders Land henslæbte,
+    Til Skiændsel og Elendighed.
+
+Nu Nag, som Sværde skarpe, saare
+    Det forhen marmorhaarde Bryst.
+Med Øine svulmed’ op af Taare,
+    Med Hændevrid, med afbrudt Røst,
+Liig Skygger, der paa Havets Flade
+    Ustadigt zittre hid og did;
+Nu Jacobs Børn Jehova bade,
+    At ende deres Trængslers Tid.
+
+Guldlokket Soel med heede Luer
+    Forbrænder hist den nøgne Jord,
+Saa Støvets Søn med Gysen skuer
+    En sandig Ørk, hvor Rædsel boer;
+Men her med hulde Blik den hviler
+    Paa frugtbar Dal, saa Øiet seer
+En Egn hvor Flora det tilsmiler,
+    Og Haabet det i Møde leer.
+
+Saaledes Verdners høie Styrer
+    Er svøbt i Mulm og skrækkelig
+For hine Lastens troe Uhyrer
+    Som selv ved Straf ei bedre sig;
+<pb n="337" facs="340.jpg"/>Men han en god og kiærlig Fader
+    Mod angergivne er, og mild
+Han dem den Syndeskyld forlader,
+    Der nylig tændte Vredens Ild.
+
+Judæas Børn ham derfor rørte
+    Ved deres Suk, saa han fra dem
+Bortvendte Hevnens Sværd, og førte
+    Dem atter hen til deres Hiem,
+Nu den Religion, de Blinde
+    Bortjoge før, blev deres Haab.
+Bliv, hulde! bliv vor Herskerinde!
+    Tron mellem os! saa lød der’ Raab.
+
+Men hun ei vilde meer nedstige
+    Fra reene Aanders blide Hiem
+Til de forvorne Dødelige,
+    Umiddelbar at boe blandt dem.
+Dog ved sin Flugt til bedre Steder
+    Fra Støvets Børn, en sikker Vei
+Hun efterlod. Hun raabte: træder
+    Paa den. Men de betraadd’ den ei.
+
+Thi ak! de lode sig forvilde.
+    I Labyrinther irred’ de,
+Hvor alt var Mulm, hvor ingen Kilde
+    Tilbød den Trætte Lædskelse.
+Da nedsteeg Christus fra det Høie.
+    Algodheds Aand var i hans Barm,
+Alviisdoms Blikke i hans Øie,
+    Og Almagts Styrke i hans Arm.
+
+<pb n="338" facs="341.jpg"/>Den Herrens Tolk, Religionen
+    Hans hele Liv indvied var.
+Skiøndt Folket hist tilbød ham Kronen,
+    Som David før med Hæder bar;
+Skiøndt Ondskab her imod ham fnyste,
+    Og Trædskhed lumsk ham hvidsled’ om,
+Han stærk og kiæk dog Banen viiste
+    Til hendes lyse Helligdom.
+
+Men mørke Skyer tidt bedække
+    Den Soel, der nylig straalte bliid,
+Og ikkun svage Dagglimt brække
+    Det tætte Mulm, som hersker vidt.
+Saaledes Veien, som os bringer
+    Derhen, blev atter skiult igien,
+Og Secler fløi paa Tidens Vinger
+    Forbi, til man opdaged’ den.
+
+Den fandtes vel; men ved dens Sider
+    Sig to Irgange slynge frem.
+Let Støvets Søn af Veien glider;
+    Let han forvilder sig i dem.
+Fæl er den eene. Tornen saarer
+    Ved hvert et Skridt den matte Fod,
+Og at udgyde hede Taarer
+    Blev her misledet Vandrers Lod.
+
+Her Overtroe har reist sin Throne
+    Den blege Frygt bevogter den.
+Omkring den hule Sukke tone,
+    Som stige angst mod Himmelen.
+<pb n="339" facs="342.jpg"/>Og Skræk, hvo seer jeg der at ligge
+    I Baand. Ak! dig Fornuft det er.
+Udslukte ere dine Blikke.
+    Du Phantasiens Lænker bær.
+
+Den anden Irvei Øiet glæder;
+    Thi den imellem Dale gaaer,
+Som Flora med sit Teppe klæder,
+    Som Ceres med sit Guld besaaer.
+Der alting lokker, alt forblinder.
+    Hist vinker Bachus til sin Lyst,
+Her dandse milde Huldgudinder
+    Til Lyden af Sireners Røst.
+
+Fræk Vantroe der man blindt tilbeder,
+    Fornuftens Søn han kaldes, men
+Ved Vittighedens Veirlys leder
+    Han Støvet paa sin Afvei hen,
+Og giver det til en Ledsager,
+    Den uheldsvangre Lidenskab,
+Som mellem Blomsterbeede drager
+    Det hen til Dødens aabne Gab.
+
+Religionens Bane slynger
+    Sig herimellem. Let vi kan
+Forvildes, vi, som Jord nedtynger,
+    Vi, som saa voldsomt faldes an
+Af Lidenskabers Storme, lyde
+    Saa ofte Fordoms Tyrannie,
+Saa vanskeligt, saa møisomt bryde
+    De Lænker, den os fængsler i.
+
+<pb n="340" facs="343.jpg"/>Du, som bød Lysets Væld at rinde,
+    Det tusend’ Kloder svømme i,
+Oplys du mig, at jeg maae finde
+    Religionens snævre Stie;
+Om Labyrinther mig bedrage,
+    Og om i dem jeg vikles ind,
+Før mig, o Fader! huld tilbage,
+    Og vakler jeg, befæst mit Trin.
+
+<nonum><right>O. Horrebow.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="anonym1700dk2027010175" author="anonym1700dk">
+<head>
+  <title>Elegie</title>
+  <subtitle>I en deilig Sommernat.</subtitle>
+  <firstline>Flyd min Taare; let mit Hierte</firstline>
+  <source in="bd21" pages="340-342" facsimile-pages="344-346"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Flyd min Taare; let mit Hierte;
+Døs min Kummer; dræb min Smerte,
+    Som jeg grusomt ængstes ved.
+Her blant disse stille Skygger
+Stille Taushed venlig bygger
+    Fristed for min Roelighed.
+
+Jorden tier; Alting hviler,
+Roligt Stille mildt tilsmiler
+    Al Naturen Roe og Trøst;
+Eene jeg, jeg ængstlig græder
+Mens det Mid, min Fod betræder,
+    Fryder sig ved Livets Lyst.
+
+Haabet svandt, o Taarer flyder!
+Denne Lindring mildt udgyder
+    Roelighed omkring min Siel.
+<pb n="341" facs="344.jpg"/>O! at disse stille Sukke
+Kunde venlige udslukke
+    Mindet om mit svundne Held.
+
+Rolig leved’ jeg, Seline!
+Jordens Glæder vare mine,
+    Før mit Øie skued’ dig.
+Dysset i en venlig Slummer,
+Vaktes jeg til Qval og Kummer,
+    Da dit Ynde trylled mig.
+
+Langt fra Verdens vilde Vrimmel,
+Kun for dig og for min Himmel,
+    Her i stille Eensomhed,
+Rolig nyde Livets Dage;
+Og den sande Lykke smage,
+    Var det Haab, jeg glædtes ved.
+
+Snart det svandt; men Mindet saarer,
+Stille Sukke, tunge Taarer,
+    Eensom Graad er nu mit Ven;
+Her i Taushed vil jeg græde;
+Jeg ei hindre skal din Glæde,
+    Uafbrudt du nyde den!
+
+Rolig i din Elsktes Arme
+Hviler Du, mens Nag og Harme
+    Grusomt rase i mit Bryst
+Ingen Kummer naaer dit Hierte;
+Haabløs Længsel, bitter Smerte
+    Dølger mig hvert Glimt af Trøst.
+
+<pb n="342" facs="345.jpg"/>Tusindfold er’ Livets Goder!
+Støvets Mid og fierne Kloder
+    Nyde hver et tildeelt Vel.
+Men mit sønderknuste Hierte
+Finder Qval og Nag og Smerte
+    I Naturens Fryd og Held.
+
+Sødt og sagte Bækken bruser,
+Venlig Vestenvinden suser,
+    Mellem Skovens lette Løv;
+Mine tunge Sukke stige:
+Eene jeg ulykkelige
+    Er mod alle Glæder døv.
+
+Venligt smiler du, Diane!
+Ned fra fierne Verdners Bane,
+    Og bortjager Jordens Nat.
+Glimt af Haab for mig ei lyser
+I den fierne Tid; jeg gyser!
+    Ha! min Qval er evig Nat!
+
+Forsyn! dersom du belønner
+Ædel Dyd, kan mine Bønner
+    I min Jammer røre dig?
+Da lad hende aldrig smage
+Denne Smerte, denne Plage;
+    Gud giør hende lykkelig.
+</poetry>
+</body>
+</text>
+
+<text id="smidth2027010176" author="smidth">
+<head>
+  <title>Vilhelm til Seline</title>
+  <firstline>Tordner, brøler! vilde Storme suser</firstline>
+  <source in="bd21" pages="343-344" facsimile-pages="347-348"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Tordner, brøler! vilde Storme suser!
+Jorden zittre ved de haarde Slag!
+Oceanets vrede Bølger! bruser!
+Mulm og Mørke skiule Lys og Dag!
+O! saa flyer jeg til Selines Arme,
+Der er stille Lye og evig Dag.
+
+Var Naturen død og tom og øde;
+Intet venligt Foraar glæded’ den;
+Ingen skiøn og herlig Morgenrøde
+Farved’ Jorden eller Himmelen;
+Kun et Smiil paa min Selines Kinder
+Glæder mig saa mildt og sødt, som den.
+
+Hører jeg ei Sangens Harmonier,
+Og ei Bækkens Surren i sin Gang;
+Nattens kielne Sanger, naar du tier;
+Vækker mig ei Lærkens Morgen-Sang;
+Kun Selines bløde kielne Stemme,
+Tryller mig saa sødt som hiines Sang.
+
+Seer jeg ingen af Naturens Glæder,
+Intet Blomst, ei Morgenrødens Glands;
+Ei den skiønne Eng min Fod betræder;
+Ingen Zephyrs lette Blomsterkrands;
+Kun Selines hulde, blide Øie,
+Er mig meer end ald Naturens Glands.
+
+<pb n="344" facs="347.jpg"/>Sæt mig hen blandt Zemblas kolde Klipper,
+Som ei Solens blide Varme naaer;
+Der hvor Vinterkulden aldrig slipper,
+Der vor evig Storm Iisfieldet slaaer,
+Naar jeg hviler i Selines Arme
+Stormens Gysen ei mit Øre naaer.
+
+Sæt os ene hen i Zaras Øder,
+Der hvor ingen Regn forfrisker mig;
+Ei et Træe, den trætte Vandrer møder,
+I hvis Skygge han kan kiølne sig.
+Tryk mig da, Seline! til dit Hierte,
+Der jeg roelig kan husvale mig.
+
+Tryg og stolt jeg frygter ingen Farer;
+Thi du deeler dem jo troe med mig;
+Skal jeg vandre hen blandt Dødens Skarer,
+Græd ei ved din elskte Vilhelms Liig;
+Større Glæder os jo hisset venter,
+Kun et Smiil, og jeg døer lykkelig.
+
+<nonum><right>J. Smidth.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="smidth2027010177" author="smidth">
+<head>
+  <title>Natten</title>
+  <firstline>Hvad Rædsel? Gud! hvad er det jeg fornemmer</firstline>
+  <source in="bd21" pages="344-347" facsimile-pages="348-351"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hvad Rædsel? Gud! hvad er det jeg fornemmer?
+    Hvad Skræk, som gruesom ængster mig?
+Hvis var det Raab? hvorfra kom disse Stemmer?
+    Gud! da man hisset nævnte dig.
+
+<pb n="345" facs="348.jpg"/>Det var en Drøm, et Syn; — det er forsvunden;
+    Min Siel den zittrer kun endnu;
+Jeg drømte Verdens Tid, den var udrunden;
+    Jeg saae Dig store Gud — o Du! —
+
+Der saae jeg Skiebnens store Bog, og Dommen
+    Indskrevet med vor Frelsers Blod.
+En Flok fra Mørkets Afgrund, der var kommen,
+    Og zittrende og bange stod.
+
+Der saae jeg Fyrsten sig med Slaven eene,
+    Og mindes, de var’ begge Jord;
+Dog tie min Sang! den rædselfulde Scenê
+    Var Støvets svage Søn for stor.
+
+Her Alting tier; Nattens sorte Dække
+    Er hængt omkring mit svage Syn,
+Kun hører jeg, en eensom Frøe at qvække
+    Hist i sit sivbegroede Dynd.
+
+Nu Jordens trætte Dyrker, Bonden, hviler
+    I uforstyrret Roelighed;
+Og Billedet af opfyldt Pligt tilsmiler
+    Hver Dydens Ven sin Lyst og Fred.
+
+Mens Daaren leer blandt Lasters Sværm og Glæder,
+    Og graver selv sin Lykkes Grav;
+Mens Herakliten utaknemlig græder
+    Ved alt det Gode, Himlen gav,
+
+<pb n="346" facs="349.jpg"/>Forsont med Gud, sig selv, han rolig sover,
+    Han, som ved Dyden fandt sit Held;
+Han slumrer sødt; den Gud, som aldrig sover,
+    Algodhed — vaager for hans Vel.
+
+Mens Angst og Skræk hiin Lasters Træl omsætte,
+    Og tumler ham blandt Qval og Nag;
+Mens Gierrighed opdynger skidne Skatte,
+    Og kiedsom længes efter Dag,
+
+Mens List og Ondskab uafbrudte vaage
+    Udtænke Plager for vor Jord!
+Og Søvnen flyer den Daares Øientaage,
+    Som grubler for, at blive stor;
+
+Du slumrer sødt, uskyldige Selinde!
+    Og drømmer Haab og Lyst og Fryd;
+Mens lumsk Forførerne paa Snarer spinde
+    For Din Uskyldighed og Dyd.
+
+Og jeg? — min Gud! jeg er i dine Hænder!
+    Giør af mig, hvad din Viisdom vil;
+Naar Storm og Nat min bange Siel omspænder,
+    Er Du det Skiul jeg flyer til.
+
+Blandt Verdner, som udfylde Almagts Sphære —
+    Forgaae og blive ved hans Bud;
+Er det min Trøst, jeg er, og jeg skal være
+    I Varetægt af samme Gud.
+
+<pb n="347" facs="350.jpg"/>Naar mat og træt og uden Sands jeg sover,
+    Mit Alt jeg anbefaler dig;
+Jeg jo din Skabning er, jeg intet vover,
+    Min Gud! Du vaager jo for mig.
+
+<nonum><right>J. Smidth.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="rein2027010178" author="rein">
+<head>
+  <title>Ved Patriotens Christen Hichmans Grav, ved Jarlsberg Verk i Norge</title>
+  <firstline>Her hviler han — Fred, Himlens blide Fred</firstline>
+  <source in="bd21" pages="347-350" facsimile-pages="351-354"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Her hviler han — Fred, Himlens blide Fred!
+Dig, Dyrebare Monument, omgive!
+Velgiørenheds Gudinde smile ned,
+Og Venskabs Aand din hulde Vogter blive!
+
+Alt længe har Du kaldet mig til Sang;
+Men Smertens Voldsomhed mig holdt tilbage;
+Min Arm mod dig jeg strakte mangen Gang,
+Men stod igien fordybet i min Klage.
+
+Flyd da, flyd, stille Veemods Taare, ned,
+Langt kierere for mig end vilde Glæder.
+At græde ved den ædles Hvilested
+Er alt et vigtigt Skridt til Dyd og Hæder.
+
+Blandt Fattige og Usle skiuler sig
+Det kiere Støv — der hviler det med Ære.
+Din Ven, din Broder var hver dødelig;
+Støv, sagde du, kun Støv vi alle ere.
+
+<pb n="348" facs="351.jpg"/>Da Rolighed dig bød sit tause Skiød,
+En Sørgelyd fra Hytterne dig rørte:
+Jeg hvile trygt! mens disse lide Nød!
+Saa tænkte du, og deres Klager hørte.
+
+Skiøndt Himlen mig ei Magt og Rigdom gav,
+Den gav mig meer, en Siel som virker, tænker,
+Sødt hviler jeg først i den trygge Grav,
+Naar den er skiult med Armods tunge Lænker —
+
+Nedbøiet hist jeg Norges Skytsaand seer,
+Paa denne Grav den hæftet har sit Øie,
+Og klager; „Ach! den ædle er ei meer,
+„Velsignelser ham følge i de Høie!
+
+„For hver en Gang han tænkte paa mit Vel,
+„Hver Gang hans Bryst for Norges Ære brændte;
+„Hvor glædedes hans gode, reene Siel
+„Til Fremtids Tarv, naar sine Blik han sendte.
+
+End fra dit Øie straalede det Held,
+Som var din Lyst, som evig er din Hæder,
+Saa klare Soel, hiint Rigdoms store Væld,
+Og ved sit Smiil kan skabe blide Glæder —
+
+Og Avind dog tør vove, paa dit Navn,
+Dit elskte Navn, sit Skiendsels Tegn at sætte,
+Om al din Daad til dine Brødres Gavn
+Den stræbe vil hvert Minde at udslette.
+
+<pb n="349" facs="352.jpg"/>Vee Uslingen, naar med en dievelsk Fryd
+Han med Monarkens Torden slaaer i Blinde,
+Og knuser frekt Retskaffenhed og Dyd!
+Forbandelse skal hvile paa hans Minde.
+
+Og seer jeg ham at væbne sig mod mig,
+Dog frit min Graad skal paa din Grav nedflyde,
+Et Hierte som ei kiendte nedrig Svig,
+Ei Magt, og Trang, og Trudsler kan adlyde.
+
+Da værdigen jeg kan besynge den,
+Som aldrig Frygt, og aldrig Smiger kiendte,
+Som jevnt og frit gik Livets Bane hen,
+Og ei et Blik til Høiheds Trone sendte.
+
+Den store Mand forhaanes selv og leer;
+Men Veemods Taarer strømme fra hans Øie,
+Naar uden Haab og uden Brød han seer
+Den Slægt, som kun var Maalet for hans Møie.
+
+Derfor og du med Sielestyrke saae
+Det haardeste af Skiebnens Stød imøde;
+Men tungt de Sukke paa dit Hierte laae,
+De Klagemaal, som om din Dødseng løde.
+
+Da Skarer hid ledsaged’ dig med Graad,
+Hvi skiultes det for Landets Faders Øie?
+Ak! da ei miskiendt var din ædle Daad,
+Sel vilde han dit sande Værd ophøie.
+
+<pb n="350" facs="353.jpg"/>O Trængende! hans kiere Vennekreds,
+Saa tidt i dette Tempel I tilbeder
+For ham, hvis Ønske skuer allesteds,
+Som skienke kan fuldkomne Saligheder;
+
+Naar I gaae bort opfyldt’ med himmelsk Fred
+Og skue hid og Synet eder rører,
+Velsignende I og skal knæle ned
+For denne, eders anden troe Velgiører.
+
+Ei meer, o Grav! din tause Fred jeg flyer,
+Retfærdighed jeg seer dig at omsvæve;
+Fortrængte Dyd udmattet til dig tyer,
+Og Nedrige for dine Skygger bæve.
+
+O gid engang, som jeg nu sidder her,
+Og ved min Grav en Vandringsmand maae sidde,
+Og sige: gode Mand, velsignet vær,
+Dit Minde helligt er for dem, som lide.
+
+Saa hvil da sødt, og Himlens blide Fred
+Dig dyrebare Monument omgive!
+Velgiørenheds Gudinde smile ned,
+Og Venskabs Aand din hulde Vogter blive.
+
+<nonum><right>Rein.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="gutfeld2027010179" author="gutfeld">
+<head>
+  <title>Helliget den unge Baronesse v. Mestmacher ved hendes Bortreise</title>
+  <firstline>Blomstrende i Læ af milde Skygger</firstline>
+  <source in="bd21" pages="351-352" facsimile-pages="355-356"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Blomstrende i Læ af milde Skygger,
+    Stod en Rose i en stille Dal.
+Lyst — som der, hvor rolig Glæde bygger —
+    Var det Hegn, som værned’ mod dens Fald.
+Blidelig den unge Rose hæved’
+    Sig i Foraars-Solens glade Smiil
+Sødt dens Aande Vandreren omsvæved;
+    Tryllet glemte han ved den sin Iil.
+Og blandt Dalens ædle Slægt var Glæde,
+    Naar de kun den spæde Yndling saae;
+Fro man skued’ dem til Rosen træde.
+    Smilende og munter fra den gaae.
+Ak! da kom den Mand, som Rosen satte.
+    Ædel var han — viis og god og stor.
+Men han tog den bort — „De og bør skatte“
+    Sagde han — „min Blomst paa fremmed Jord.“
+Og det blev saa tomt — det blev saa øde
+    I den skiønne Dal, da Rosen svandt.
+Tunge Klager overalt gienløde
+    Veemodsfulde stille Taarer randt.
+Ædle Minna! svagt jeg dig kun maler;
+    Svagt jeg tolker kun, hvad du var her.
+Ak! — men hist det vaade Øie taler
+    Mægtig om din Dyd — dit Savn, dit Værd.
+<pb n="352" facs="355.jpg"/>Hist hvor Veemods heede Taarer flyde
+    For den gode Pige — ak for Dig;
+Og hvor bange Afskeeds Sukke lyde:
+    „Minna — Minna! — o, vær lykkelig!“
+Ja — saa stammer ogsaa jeg — saa beder
+    Rørt, min Siel til Gud i dette Nu?
+Minna! — Jordens bedste Saligheder
+    O, dem eie, nyde stedse Du!
+Ak! jeg hører aldrig meer din Læbe,
+    Med elskværdig Ynde aabne sig
+Om hvad der er godt — hvor man bør stræbe
+    Kun ved Dyd at blive lykkelig.
+Skiæbnen bød — hvo kan dens Lov forandre?
+    O, men tung var denne Lov vor Aand!
+Langt — ak! langt den bød dig fra os vandre,
+    Ved din ædle, vise Faders Haand.
+Fred omhegne Banen, hvor Du svæver —
+    Fromme! til de fierne Egne hen!
+Medens Tause stille Suk sig hæver
+    Fra vor Barm for Dig — til Himmelen.
+Ja — bliv stedse god, du ædle Pige!
+    Smag den stedse, — Dydens Salighed!
+Uskylds Vægtere fra Lysets Rige;
+    Engle! — svæver mildt om Minnas Fied.
+
+<nonum><right>Gutfeld.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<section level="1">
+<head>
+  <title>Oktober 1790</title>
+</head>
+<content>
+
+<text id="thaarup2027010182" variant="thaarup2026082052" author="thaarup">
+<head>
+  <title>Chor</title>
+  <subtitle>afsiunget i Decorationen udenfor Skuespilhuset, ved Hs. Kongl. Høihed Kronprindsens Indtog med sin Brud, af Hr. Thaarup.</subtitle>
+  <firstline>Fredrik Folkets Lyst og Haab</firstline>
+  <source in="bd22" pages="92" facsimile-pages="98"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Fredrik Folkets Lyst og Haab,
+Og Maria Fredriks Mage!
+Eder Folkets Jubelraab,
+Eder skal vor Sang modtage;
+Ynder Pieriders Chor!
+Deres Sange vældigt lærte,
+Fyrstens Siel at vorde stor,
+Og at vinde Folkets Hierte,
+Hører Danmarks Røst sig hæve,
+Fredrik og Maria leve!
+De skal ynde Phoebi Chor!
+</poetry>
+</body>
+</text>
+
+<!-- Bind 22 s. 95 har »og Og Rttfærdighedens«. -->
+<text id="schoenheyder2027010183" ignore-tests="repeated-adjacent-word" author="schoenheyder">
+<head>
+  <title>Cantate af Hr. Professor Schønheider i Anledning af Hs. Kongl. Høihed Kronprindsens Formæling</title>
+  <subtitle><w>opført</w> med Musik af Hr. Capelmester <w>Schulz</w> i det Harmoniske Selskab den 13de October 1790.</subtitle>
+  <firstline>Taus, eenlig sad ved Lampens blege Skin</firstline>
+  <dates><event>1790-10-13</event></dates>
+  <source in="bd22" pages="93-98" facsimile-pages="99-104"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph>
+Jesaias 32, 2. Og der skal være en Mand som et Skiul imod Veir, ja som et Skiul imod Vandskyl, som Vandbække i et tørt Sted, ja som en svar Klippes Skygge i et vansmægtigt Land.
+</epigraph>
+<poetry>
+Taus, eenlig sad ved Lampens blege Skin
+I natlig Stilhed, Fædrelandets Ven
+Og tænkte paa de store Ting,
+Som hændedes i vore Dage:
+Hvorledes Nationerne
+Opvaktes af den ædle Sands,
+Af Menneskets medfødte Ret,
+Den Følelse af Værdighed og Adel,
+Som han af Skaberen modtog,
+Da over alt ham gaves Herredom,
+Guds Billede paa Jorden:
+Hvorledes misbrugt Vælde havde sat
+Sin Fod paa Menneskelighedens Hals
+Og støttet sig igiennem Seculer
+Paa Frygt, Vankundighed og Overtroe,
+Og søvnig Ligegyldighed,
+Og Lyst til daarligr Adspredelser:
+<pb n="94" facs="099.jpg"/>Hvor da et Lys opstod i Nattens Mulm
+Og spreded’ sig som Dagens Stiernes Glands,
+Hvor da en Røst blev hørt
+Og trængte sig til Millioners Øren:
+At Enevælde kun tilkommer Gud,
+At alle Mennesker er Brødre.
+Nu glødede hans Barm,
+Og Glæden vældig aabnede sig Vei,
+Og strømmeviis udbrød i høie Sang:
+
+    „Stiig Friehed Himlens Datter ned,
+    Udbred dig over Jorden;
+    Og Broderkierlighed og Fred
+    Skal følge dine ædle Fied,
+    Fra Sønden og til Norden;
+    Og Vold og Slaverie skal flye,
+    Og Eden skabes her paa nye.“
+
+Men snart formørkedes det glade Syn,
+Og sorte Skyer voldsomt trængte sig,
+Og fierne Torden hørtes buldrende,
+Og truede med vildest Raserie,
+At splitte Jordens Indvold.
+Thi Furien, som havde sat sin Fod
+Paa sine Liges, sine Brødres Hals,
+Og hidtil havde skiult sin lumske Braad,
+Opreiste nu sit Slangehoved,
+Og rystede sin frygtelige Manke,
+Og fnysende af Harm og Hævnelyst,
+Ophidsede den tankeløse Hob
+Til Mord og Brand og Rov og Nederlag
+<pb n="95" facs="100.jpg"/>Og Lovenes Foragt og Anarchie. —
+Da blegned Fædrelandets Ven,
+Og hver en Nerve isnede af Skræk,
+Og taareblandet Suk til Himlen steg;
+„Afvend, o naadige, o milde Gud!
+„Afvend saa gyselige Scener
+„For evig fra mit elskte Fædreland! —
+
+<nonum><wrap><small>Jesaias 32, 17. Og Retfærdighedens Gierning skal være Fred, og Og Rttfærdighedens Arbeids Frugt skal være Hvile og Tryghed indtil evig Tid.</small></wrap></nonum>
+
+Og see fra hvide Skye nedsteg et Syn
+I himliske Mildhed. — <b>Danmarks Genius.</b> —
+Han saae, den Ædle kom at trøste ham,
+Og vende Sorgens Mulm til Glædens Lys.
+Og med sin himliske udstrakte Haand
+Berørte han hans Øine,
+Og mørke Fremtids Skiul faldt fra hans Syn.
+„Opløft til glade Følelser din Siel
+Saa var hans Ord“ og skue dit Danmark’s Held,
+See <b>Frederik</b>, den ædle Kongesøn! —
+Han aldrig svige skal det glade Haab,
+Som Patriotens Bryst opliver.
+Han uafladelig skal skiønne paa
+Den store Lod, han fik blandt sine Lige,
+Den Ære skal han skiønne paa,
+At være Første for et frit og ædelt Folk,
+Som endnu aldrig bøiede sin Hals
+For Overvinderen, ei for hans stolte Aag;
+Som gav godvilligen og tillidsfuld
+Sin Majestæt, sin Kraft, sit Folkenavn
+<pb n="96" facs="101.jpg"/>Hen under faderlig Bestyrelse;
+Som tør med Grund foragte hver og een,
+Som vover at foragte haane det. —
+Alt har han viist sin ædle varme Drift
+For Borgerfrihed:
+Og han skal skye som Pest og Slangegift
+Hvert Indbrud paa hans Faders vise Lov,
+Som bød Udlændingen at staae tilbage
+For Landets Sønner. Ivrigt ønsker han
+At fremme sine Brødres Held og Gavn,
+Og Nationens Stemme agter han. —
+O stedse skal den ære, elske ham
+Og inderligen glæde sig med ham,
+Ved hans høitelskede, hans ædle Brud
+Den skiønne yndige <b>Maria</b> —
+See hist hun kommer — den elskværdige!
+Hans Hiertes Valg. Hun kommer ved hans Side,
+I Øiet Himlen staaer,
+I hver en Lade Værdighed og Elskov.
+Hun skal fortiene Navn af Landets Moder,
+Hun skal forfine hver hans ædle Drivt,
+Forsøde hver besværlig Kongepligt,
+Med Skiønheds milde Straaler flamme op
+Hans Iver til at blive stor og god. —
+Den skal erhverve ham
+Det høie ærefulde Navn,
+(Naar Sandhed giver det, ei hykkelsk Mund)
+Af Fædrelandets Ven og Fader.
+
+<pb n="97" facs="102.jpg"/>    Gud som gav vor Kongesøn
+    Livets bedste Held til Eie,
+    Led ham frem paa Dydens Veie;
+    Herlig vorde da Hans Løn:
+    Giv ham med sin elskte Mage
+    Mange Freds og Glædesdage;
+    Folkets Agt og Kierlighed
+    Følge Ham paa hvert et Fied.
+
+<nonum><center><w>Sang.</w></center></nonum>
+Hør, Frederik! hør de høie Toner,
+Som lyde jublende mod Dig,
+See Nordens glade Millioner
+At strække Armene mod Dig!
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+
+Hør Folkets varme Bønner stige
+Mod Himlen for at kalde ned
+Paa Fredriks Brud og paa Hans Rige
+Vedvarende Lyksalighed.
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+
+Hver Morgen finder Fredrik færdig
+Til Flid, han tæller hver en Dag.
+Den ædle tappre kun er værdig
+At nyde Skiønheds Favnetag.
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+
+<pb n="98" facs="103.jpg"/>Omhyggelig skal Han oplede
+Blandt Landets Børn de værdige,
+Og Patrioters Iid skal frede
+Om Rigets Vel. Det skee! det skee!
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+
+Med Lyst og Iver skal Han fremme
+Oplysning, Friehed og Genie;
+Han mandig stræbe skal at hemme
+Vankundighed og Barbarie.
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god
+
+Han ædelmodig skal foragte
+Den lumske Smigers søde Gift,
+Og stedse skal han eftertragte
+At elske op hver ædel Drift.
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+
+Eenstemmig ønske vi til Lykke
+Det høie haabefulde Par,
+Og Glædestoner skal udtrykke
+De glade Følelser, vi har.
+Lyd høit vor Sang med Haab og Mod:
+Vor Fredrik blive stor og god.
+</poetry>
+</body>
+</text>
+
+<text id="heibergpa2027010184" author="heibergpa">
+<head>
+  <title>Cantate i Anledning af Kronprindsens Indtog med sin Brud</title>
+  <subtitle>Af Hr. Translateur <w>Heiberg</w>. Opført da Selskabet Kronprindsens Klub holdt sin første Sammenkomst den 26 September 1790. Med Musik af Hr. Concertmester Schall.</subtitle>
+  <firstline>Forsamles her til Høitids Fryd</firstline>
+  <dates><event>1790-09-26</event></dates>
+  <source in="bd22" pages="99-107" facsimile-pages="105-113"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="la">
+Iam tibi molitur stellentia serta Bootes
+Inque decus <i>Mariæ</i> jam sidera parturit æther.
+<right>CLAUDIAN.</right>
+</epigraph>
+<poetry>
+<nonum><center>Chor.</center></nonum>
+    Forsamles her til Høitids Fryd
+    Ved Paukers og Trompeters Lyd!
+    Og fletter under Sang og Dands
+    For Danmarks Frederik en Krands!
+
+<nonum><center>To Stemmer.</center></nonum>
+    I Ledingstog han mandig gaaer,
+    Og kiek den stærke Fiende slaaer.
+
+<nonum><center>To andre.</center></nonum>
+    Bort Krigens Lærbærtræe! hvis Rod
+    Maae vandes af uskyldigt Blod.
+
+<nonum><center>Alle fire.</center></nonum>
+    Saa fletter da med Sang og Dands
+    For Fredens Ven en Olie-Krands!
+
+<nonum><center>Chor.</center></nonum>
+    Vi bringe Dig med Sang og Dands,
+    O Frederik! en Olie-Krands.
+
+<pb n="100" facs="105.jpg"/><nonum><center>To Stemmer.</center></nonum>
+    Han hader alt Slags Slaverie,
+    Han Bonden bød at være frie.
+
+<nonum><center>To andre.</center></nonum>
+    Desværre! der er Konger nok,
+    Som herske over Slavers Flok.
+
+<nonum><center>Alle fire.</center></nonum>
+    Thi bringe vi med Sang og Dands
+    Vor Friheds Ven en Ærekrands.
+
+<nonum><center>Chor.</center></nonum>
+    Vi bringe dig, med Sang og Dands,
+    Vor Friheds Ven! en Ærekrands
+
+<nonum><center>To Stemmer.</center></nonum>
+    Vær Borgerven, o Frederik!
+    Det er den sande Politik.
+
+<nonum><center>To andre.</center></nonum>
+    De staae, som Klipper, om din Bye,
+    Naar leiede Soldater flye.
+
+<nonum><center>Alle fire.</center></nonum>
+    Og glade vi med Sang og Dands
+    Skal flette Dig en Eege-Krands.
+
+<nonum><center>Chor.</center></nonum>
+    Ja, glade vi med Sang og Dands
+    Skal flette Dig en Eege-Krands,
+
+<nonum><center>To Stemmer.</center></nonum>
+    Men Myrtens Krands, tredobbelt skiøn,
+    Hist vinker Dig, o Konge-Søn!
+
+<nonum><center>To andre.</center></nonum>
+    Bliv Helt, bliv Ven, bliv Borger kaldt,
+    Har du ei den, du mangler alt.
+
+<pb n="101" facs="106.jpg"/><nonum><center>Alle fire.</center></nonum>
+    Saa fletter nu med Sang og Dands
+    For Frederik en Myrte-Krands.
+
+<nonum><center>Chor.</center></nonum>
+    Forsamles her til Høitids Fryd
+    Ved Paukers og Trompeters Lyd!
+    Og fletter, under Sang og Dands,
+    For Frederik en Myrte-Krands!
+Prinds! Dine glade Krigere
+Sig trænge frem, for at lykønske Dig.
+Du veed — Du nyelig selv det saae —
+Hvor freidige vi fulgde Dig i Krigens Farer.
+Den Ild er altid varm i vores Bryst;
+Og froe vi møde skal vor Død,
+Naar Pligt mod Fødeland os byder.
+Men, ak! vi ere Mennesker.
+    Flye, du som forstyrrer Jorden,
+    Krigens Vaabenbrag og Torden,
+    Langt fra Danmarks glade Strand!
+    Gyldne Fred! som Held udbreder,
+    Du som Helten selv tilbeder!
+    Varig boe i Fredriks Faders Land!
+
+<nonum><center>Chor.</center></nonum>
+    Tag Fredens Krands, o Kongesøn!
+    Den er saa skiøn;
+    Og bær den evig, evig grøn!
+Vort Aag er brudt. See Dine Lærdoms Mænd
+See hvor vi ile til Din Høitids Færd!
+Du gav os vores tabte Rettighed:
+At torde tænke, frit at torde tale
+<pb n="102" facs="107.jpg"/>Taknemmelig vi denne Frihed bruge,
+Ei til at dadle Fyrsters Skridt,
+Men at advare dem mod Lumskheds Rænker.
+Ak! Konger er’ ei Guder — Sielden see de meer
+End andre Mennesker; langt mindre meget tidt.
+Med Haand i Haand os Bonden følger
+Fra Lænker fri; han bringer Markens Frugter,
+See paa de Ax, han ofrer dig!
+Glæd Dig! det er Din Faders Gave.
+At de saa frodigt voxe.
+
+<nonum><center>Een Stemme.</center></nonum>
+    Frit vi sige hvad vi tænke,
+    Uden Hyklerie.
+
+<nonum><center>En anden.</center></nonum>
+    Løst af Baand og Slavers Lænke
+    Glæden yttre vi.
+
+<nonum><center>Den første.</center></nonum>
+    Frygt os ei fra Sandhed trækker,
+    Og vor Pen ei leies ud.
+
+<nonum><center>Den anden.</center></nonum>
+    Aldrig meere os forskrækker
+    Smaae Tyranners strænge Bud.
+
+<nonum><center>Den første.</center></nonum>
+    Friheds Tab giør Riger øde.
+
+<nonum><center>Den anden</center></nonum>
+    Tidsler blot paa Trælles Ager groe.
+
+<nonum><center>Den første.</center></nonum>
+    Lærdoms Frugter.
+
+<nonum><center>Den anden.</center></nonum>
+    Markens Grøde,
+
+<pb n="103" facs="108.jpg"/><nonum><center>Begge.</center></nonum>
+    Trives ei, hvor Slaver boe.
+
+<nonum><center>Chor.</center></nonum>
+    Tag Friheds Krands, o Kongesøn!
+    Den er saa skiøn;
+    Og bær den evig, evig grøn.
+
+Triumf, Triumf! Udlændigen
+Skal ikke meer fortrykke Landets Børn.
+Ak! længe nok har dette tunge Aag
+Paa vores trætte Skuldre hvilet!
+Men det er brudt. See Fredrik vælger sig
+Sin Brud imellem Landets Døttre.
+Han selv ved sit Exempel vise vil
+Hvordan hans Faders Lov bør hædres.
+Vi fryde os ved denne glade Udsigt;
+Og gid den aldrig, aldrig maae forsvinde!
+
+    I hvo du er, fra fierne Land,
+    Kom hid, du sande store Mand!
+    Vi dig som Broder favne.
+    Staae høit iblandt Indfødtes Tal!
+    Du Brød og Ære vinde skal,
+    Naar du os kuns vil gavne.
+    Men I! som, Pligt og Dyd til Trods,
+    Kun mædske jer, og haane os;
+    Har Dumhed blot at prale med,
+    Og veed ei selv, hvor lidt I veed!
+    See Frederik sætter Skranker
+    For Eders frække Tanker!
+
+<pb n="104" facs="109.jpg"/><nonum><center>Chor.</center></nonum>
+    Tag Borgerkrandsen, Kongesøn!
+    Den er saa skiøn;
+    Og bær den evig, evig grøn.
+Endnu et Chor af Danmarks unge Døttre
+Beskedent nærmer sig, og foran dem
+Maria gaaer, den favreste blandt Danske Piger.
+Som Himlen smiler til de fromme Dødelige,
+Saa smiler Hun til Dig, og Hendes Smil er Livet.
+Af Gratier omringet, selv den ypperste
+Blandt Søstre, iler Hun, beprydet
+Med Blomster, halv saa skiønne kuns
+Som Hendes egen Ungdoms skiønne Vaar,
+At række dig en Krands af Myrter.
+O tag dem, Prinds! i dem er Salighed paa Jorden,
+De voxe og for Fyrster; skiøndt kuns sielden,
+Ak sielden! naae de dem. Held Dig!
+Du fandt, hvad mange Fyrster søge
+Forgieves: sand og huuslig Fryd.
+Sæt Priis paa den, saa er du lykkelig;
+Og efter Sneese Aar, skal endnu dine Brødre
+Glad’ signe Dagen, som Dig skienkte Din Maria.
+    For Dig, som ned fra Tronen stammer,
+    Som Fredrik valgte til sin Brud,
+    Her i vort Bryst en Lue flammer,
+    Som Tiden aldrig slukker ud.
+    Lad Rygtet male Dine Dyder:
+    At Du er from, at Du er god.
+    Vi veed i Dine Aarer flyder
+    En evig kier Lovises Blod.
+<pb n="105" facs="110.jpg"/>    Som Hun, Du Riget Held skal give,
+    Som Hun, Du alles Hierter har.
+    Du skal for siette Fredrik blive
+    Hvad Hun for femte Fredrik var,
+
+<nonum><center>Chor.</center></nonum>
+    Tag Elskovs Krands o Kongesøn!
+    Den er saa skiøn;
+    Og bær den evig, evig grøn.
+Ja, Hun skal kaldes vor Lovise.
+Et Navn, for Dronninger, og deres Døttre
+Saa skiøndt, som Titi Navn for Konger.
+Hun skal, som hiin, den uforglemmelige,
+Endogsaa efter Døden evig være kier.
+Hun skal, som Hendes Fredriks dyre Syster,
+Det Danske Kongehuuses Ziir,
+Erobre alle Folkes Hierter.
+Hun veed, at Kronens Glands gir Ret til tvungen Hæder,
+Men ei til Folkets Kierlighed.
+At Fyrster, naar de elskes vil,
+Maae være gode, fromme, blide.
+Seer, Landsmænd! dette er vort glade Haab,
+Thi Fredrik selv, og ikke Staten, valgte.
+Hvo er den Avindsmand, som dadler os,
+Om vi med Frederik os fryde?
+
+<nonum><center>Chor.</center></nonum>
+    Jorden og Havet skal høre vor Stemme;
+    Jorden og Havet skal dele vor Fryd.
+    Skove og Fielde vor Jubel fornemme;
+    Skove og Fielde gientage dens Lyd.
+<pb n="106" facs="111.jpg"/>    Velkommen Maria! er Folkenes Raab;
+    Og Held over Frederik, Rigernes Haab.
+
+<nonum><center><b>Vise.</b></center></nonum>
+<nonum><center>1.</center></nonum>
+    Vi komme Dig med Sang imod,
+    Og ved Din Høitidsfærd os fryde,
+    Ja til Din Faders Thrones Fod,
+    O Prinds! skal vor Triumfsang lyde.
+    Den avindsyge Politik
+    Os ei har lært Dit Valg at laste,
+    Vi slige Griller fra os kaste,
+    Og glæde os med Frederik.
+
+<nonum><center>Chor.</center></nonum>
+<center>Leve Fredrik! leve Maria!</center>
+
+<nonum><center>2.</center></nonum>
+    Drag ind, Maria! i vor Stad,
+    Og vær velkommen til det Sæde,
+    Hvor før Din Moders Moder sad,
+    Som Du med Tiden skal beklæde!
+    Vær Tvillingrigets Fryd og Trøst,
+    Vort glade Nordens Ziir og Ære;
+    Da skal Din Fredrik eengang bære
+    Sin Krones tunge Vægt med Lyst.
+
+<nonum><center>Chor.</center></nonum>
+<center>Leve Fredrik! leve Maria!</center>
+
+<nonum><center>3.</center></nonum>
+    Vort Land i Dag er Eden ligt;
+    Vor Fryd beblandes ei med Smerte,
+    Og avles ei af bange Pligt,
+    Men af utvungne frie Hierter.
+<pb n="107" facs="112.jpg"/>    Kuns hvor Despoten for sit Folk,
+    Og Folket for Despoten, bæver,
+    Man tvungne Jubeltoner kræver;
+    Men her er Munden Hiertets Tolk.
+
+<nonum><center>Chor.</center></nonum>
+<center>Leve Fredrik! leve Maria!</center>
+
+<nonum><center>4.</center></nonum>
+    I Dag vort Selskab samles her
+    For første Gang, til Fredriks Ære,
+    Thi Han, som Ven af Glæden er,
+    Det gav sit egen Navn at bære.
+    Her ingen Thracisk Vildhed boer;
+    Dog uden Grændse blier vor Glæde,
+    Hvert Trin vi see Ham fremad træde
+    Paa Veien til at vorde stoer.
+
+<nonum><center>Chor.</center></nonum>
+<center>Leve Fredrik! leve Maria!</center>
+
+<nonum><center>5.</center></nonum>
+    Nu steeg vor Sang til Norges Field,
+    Med Jubel fra de lave Sletter.
+    Og Fieldeboen raabte Held
+    Hid ned til Brødres lave Sletter.
+    Held over Nordens <w>Christian</w>,
+    Dig Tvillingrigets fromme Fader!
+    Naar Du, gid sildig! os forlader,
+    Din Søn velsigne skal Dit Land.
+
+<nonum><center>Chor.</center></nonum>
+<center>Leve Fredrik! leve Maria!</center>
+</poetry>
+</body>
+</text>
+
+<!-- Afsluttende punktum hører til initialet V. -->
+<text id="smidth2027010185" ignore-tests="title-trailing-punctuation" author="smidth">
+<head>
+  <title>Til V. M. V.</title>
+  <subtitle>til Erindring om en Ven den 5 October 1790.</subtitle>
+  <firstline>Kun dunkle Glimt af Haab har viist mit Hierte</firstline>
+  <dates><event>1790-10-05</event></dates>
+  <source in="bd22" pages="108-109" facsimile-pages="114-115"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Kun dunkle Glimt af Haab har viist mit Hierte
+    Det Held, den Fryd, som venter dig, min Ven!
+Men hastig svandt det hen i stadig Smerte;
+    Og trøstløs flød min Graad igien.
+
+O! tit jeg saae, men kun i falske Drømme,
+    Det Held, din Pige nu skal skienke dig;
+Den Fryd, den reene Lyst, I skal udtømme,
+    Som ene giør os lykkelig.
+
+Naar glad ved opfyldt Pligt og ædle Dyder,
+    Og ved den Piges Smiil, som lønner dig,
+Du nyder froe det Held, dig Himlen byder,
+    Og du giør hende lykkelig:
+
+Saa tænk du og engang paa dem, som snige
+    Saa eensomt sig igiennem Sorgens Dal;
+Skiøndt du ei hører deres Sukke stige,
+    Ei deres Bryst er frit for Qval.
+
+En lønlig Sorg fortærer mangt et Hierte,
+    Ak! uden Ven jeg tit græd lønlig Graad;
+Lumsk vilde Sværm kun spotter Brødres Smerte,
+    Og Daarers Spot blev Sorgens Lod.
+
+<pb n="109" facs="114.jpg"/>Din Lykke blive stor, som du fortiener,
+    Og varig ved din ømme Piges Bryst;
+Det faste Baand, som Eder snart foreener,
+    Forvisser dig om himmelsk Lyst.
+
+Blidt synes mig end Haabet mod mig ile,
+    Naar lykkelig jeg mine Venner seer;
+Skiøndt ingen Pige ømt til mig vil smile,
+    Thi ak! min Lina er ei meer.
+
+<nonum><right>J. Smidth.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="schmidtf2027010186" author="schmidtf">
+<head>
+  <title>I en Vens Stambog</title>
+  <firstline>Blandt alle Cicero’s Sententzer</firstline>
+  <source in="bd22" pages="109" facsimile-pages="115"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Blandt alle Cicero’s Sententzer,
+For denne Gang jeg ingen anden ændser
+End følgende, som nok har Fynd og Klem,
+For Fem:
+<nonum>        <span lang="la">Cum multis vivere, non sentire.</span></nonum>
+Man med en Hoben leve maae,
+Men ikke just med alle meene;
+Thi mange meene nu som saa.
+Hvortil Du lægge Notabene.
+
+<nonum><right>F. Smidt.</right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="horrebow2027010187" variant="horrebow2026102204" author="horrebow">
+<head>
+  <title>Ode</title>
+  <subtitle>i et Tordenveir.</subtitle>
+  <firstline>Hist kommer han. Jehova kommer</firstline>
+  <source in="bd22" pages="109-112" facsimile-pages="115-118"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Hist kommer han. Jehova kommer,
+    Men hylt i Mulm og skrækkelig,
+<pb n="110" facs="115.jpg"/>Som om han, en retfærdig Dommer,
+    Mod frekke Syndre rusted sig.
+Hans Vaaben Lynildsstraaler ere,
+    Hans Pandser Ild, og Midnatsskyer
+Af Storme hvirvled frem, ham bære.
+    Han nærmer sig og Jorden flyer.
+
+Han kommer og dens Grundvold bæver,
+    Og Fielde bøie deres Top,
+Og, for at hilse Herren, hæver
+    Sig stolte Hav af Dybet op
+De vilde Dyr til skumle Huler
+    Flye bange hen med lette Fied,
+Hver dødelig sit Aasyn skiuler
+    For svag at see Guds Herlighed.
+
+Hans Lyn den vaade Bølge møder,
+    Den er som Ætnas Lue rød,
+Hans Lyn mod Jordens Skorpe støder,
+    Fælt aabner sig Afgrundens Skiød.
+Hans Lyn de haarde Bierge ramme,
+    De smelte let som Voxet hen.
+Alt tordner, alt er Svovelflammer,
+    Alt dundrer Slag i Slag igien.
+
+Saaledes Skræk foran ham svæver
+    Og ved ham Død, men i min Barm
+Dog Tryghed boer; thi han ei hæver
+    Mod Støvets Børn lynvæbned Arm.
+Mod Sygers grumme Hær han strider
+    Med Ilen flye de bort. Foran
+<pb n="111" facs="116.jpg"/>Paa Stormens Ryg en Kiempe rider,
+    Hans Navn er Pest, og grum er han.
+
+Hans Blik er Ild, hans Lokker sorte
+    Som Nat. Hans Aande Gravdamp er;
+Til Underrigets stærke Porte
+    I høire Haand han Nøglen bær.
+Hans Fryd er det at skiule Jorden,
+    Saavidt dens Grændser naae, med Liig;
+Men! see han flyer for Herrens Torden,
+    Og Støvets Sønner glæde sig.
+
+Saa dækker Mørke tit den Fader,
+    Der veier vore Skiebner af,
+Ei at han ubarmhiertig hader
+    Den Skabning, som han Livet gav;
+Men for en Fiende at bekæmpe
+    Langt meer end Pesten, skrækkelig,
+Men for den frekke Last at dæmpe
+    Med Rædsel han omgierder sig.
+
+I Velstands Dage den paalister
+    Os sine Lænker alt for let;
+Han derfor mod den lumske Frister
+    Ved Modgang hærder Mennesket.
+Seer han, vi kan hans Godhed taale
+    Da synes han ei længer vreed,
+Nei da hans Øine atter straale
+    Af hellig Fader-Kierlighed.
+
+Naar derfor Nat os trindt omgiver,
+    Lynstraaler kun oplyse den,
+<pb n="112" facs="117.jpg"/>Den meer og mere rædsom bliver
+    Og vi forlades uden Ven,
+Vi tillidsfulde da vil haabe
+    Med munter Aand og stadigt Mod,
+Og med Hengivenhed udraabe;
+    God er du Fader, evig god.
+
+<nonum><right>O. Horrebow.</right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
 
 <section level="1">
 <head>
