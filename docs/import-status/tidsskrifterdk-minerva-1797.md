@@ -16,8 +16,9 @@ Artiklerne om de satiriske digtere s. 31–53 og om »Verdens umaadelige Bugsfyl
 
 - [Claudius, Hamburg 1797](https://gdz.sub.uni-goettingen.de/id/PPN653920210), s. 3–10, har alle 62 vers i samme rækkefølge og samme stednavn i »Plöner Aal«. Den senere udgave med tilføjet slutkor er fravalgt.
 - [Sofokles ved F. Storr, 1919](https://archive.org/details/sophocleswitheng02soph/page/126/mode/2up), bind 2, s. 126–164, græsk tekst på de lige sider. Vers 1–515 har samme 76 replikker i samme rækkefølge. [Heitz 1779](https://archive.org/details/sophocliselectr00eurigoog/page/n23/mode/2up) lægger v. 160–163 i Elektras mund, hvor Nissen og Storr lader koret tale. Storrs note til v. 187 registrerer også den variant, der svarer til »faderløs«. Nissens konkrete udgave er ukendt.
-- [Chéniers epistel](https://catalogue.bnf.fr/ark:/12148/cb302328799) er identificeret ud fra Rahbeks titel og note. Den reviderede tekst fra 1827 har en anden begyndelse og afvigende navne. Parodien »Vi Danske til Asmus« er registreret efter Rahbeks oplysning om Photophilus Danus i martsnummeret af Der Genius der Zeit.
-- [Baour-Lormian hos Damade, 1892](https://archive.org/details/bnf-bpt6k65326569/page/n112/mode/2up), s. 97–98, har de samme fem strofer, men omkvædet afviger. Et muligt mellemled er ikke påvist.
+- [Chéniers epistel](https://catalogue.bnf.fr/ark:/12148/cb302328799) er identificeret ud fra Rahbeks titel og note. Rahbeks tekst er forbundet med [»Discours sur la Calomnie«, s. 622–626](https://archive.org/details/oeuvresdejfducis00duci/page/622/mode/2up). Titelbladet er dateret 1839, selv om kataloget angiver 1827. Indledningen og slutningen er ændret, og tiltalen til Philander mangler. Passagerne om skribenterne, Talleyrand, Midas og Python bekræfter identifikationen.
+- Parodien »Vi Danske til Asmus« er registreret efter Rahbeks oplysning om Photophilus Danus i martsnummeret af [Der Genius der Zeit, bind 10](https://doi.org/10.25673/90513). Siderne kunne ikke åbnes i Halle eller [HathiTrust](https://hdl.handle.net/2027/mdp.39015055418746).
+- [Baour-Lormian hos Damade, 1892](https://archive.org/details/bnf-bpt6k65326569/page/n112/mode/2up), s. 97–98, har de samme fem strofer, men omkvædet afviger. Teksterne er forbundet som fri gendigtning. Et muligt mellemled er ikke påvist.
 
 ## Bind 48 · april–juni
 
@@ -25,7 +26,7 @@ Artiklerne om de satiriske digtere s. 31–53 og om »Verdens umaadelige Bugsfyl
 
 16 bidrag fordelt på 4 i april, 10 i maj og 2 i juni. Forskydningen mellem trykt side og PDF-side stiger fra 8 til 16 mellem april og maj. Begge grupper af A. Hennings’ fabler er medtaget som seks selvstændige prosatekster. Monologen »Eneboeren« imellem dem er udeladt. Det samme gælder Ewalds brev s. 68–72, den forklarende prosadialog »Samvittighed og Giengield« s. 185–188 og subskriptionshenvendelsen »Til Publicum« s. 355–356.
 
-»Sanssoucis Møller« er knyttet til [Andrieux’ Œuvres III, 1818, s. 205–208](https://fr.wikisource.org/wiki/Page:Andrieux_-_%C5%92uvres_de_Fran%C3%A7ois-Guillaume-Jean-Stanislas_Andrieux,_Tome_3,_1818.djvu/209), »Hymne til Liighed« til [Chéniers tekst hos Damade, 1892, s. 118–120](https://archive.org/details/bnf-bpt6k65326569/page/n133/mode/2up). Trykket af Liebenbergs »Lovsang« anfører Schmidt Phiseldek, men originalens titel er ikke identificeret.
+»Sanssoucis Møller« er knyttet til [Andrieux’ Œuvres III, 1818, s. 205–208](https://fr.wikisource.org/wiki/Page:Andrieux_-_%C5%92uvres_de_Fran%C3%A7ois-Guillaume-Jean-Stanislas_Andrieux,_Tome_3,_1818.djvu/209), »Hymne til Liighed« til [Chéniers tekst hos Damade, 1892, s. 118–120](https://archive.org/details/bnf-bpt6k65326569/page/n133/mode/2up). Tre rettelser fra [Damades rettelsesark, s. 543–545](https://archive.org/details/bnf-bpt6k65326569/page/n558/mode/2up), er indført i den franske lighedshymne. Trykket af Liebenbergs »Lovsang« anfører Schmidt Phiseldek, men originalens titel er ikke identificeret.
 
 ## Bind 49 · juli–september
 
