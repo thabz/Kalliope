@@ -166,3 +166,168 @@ Navne, børneantal og den udformede slutning er forskellige. Linket beskriver
 derfor forholdet til visetypen; det identificerer ikke optegnelsen i vores
 1882-kilde som Rahbeks konkrete trykte forlæg. Den gamle TODO i 1794-teksten
 er fjernet.
+
+## Bind 14: november–december 1788 (delimport)
+
+Kilden er University of Michigans farveskanning i Google Books,
+[`Plo3AAAAMAAJ`](https://books.google.com/books?id=Plo3AAAAMAAJ), HathiTrust-id
+`mdp.39015065142674`. Skanningen har 406 billeder. De trykte sider 153–396 er
+fuldstændigt til stede; de eneste manglende trykte sider i bindet er 102–103 i
+oktoberhæftet, som hører til #2449 og ikke til denne delimport. Der er ikke
+fundet noget trykt rettelsesark i den gennemgåede del.
+
+Titelbladet er skanningens side 5 (`004.jpg`) og er behandlet efter
+`prepare-kalliope-titlepage`: analyse `candidate`, renderet med vinklen 0,12°
+og et konservativt beskæring, og QA `pass`. Resultatet ligger som
+`public/images/tidsskrifterdk/1788-minerva-14-p1.jpg`. Skanningens ornaments-
+bindomslag er et funktionelt bind og ikke en grafisk forside; der er ingen `p2`.
+
+Tekstudvalget følger #2091: kun digte, sange, epigrammer og andre hele
+versbidrag. Prosa, herunder Litteratur-, Skuepladsen- og Historien-artiklerne,
+er ikke transskriberet, men alle sider 153–396 er gennemgået for oversete
+versbidrag. Den gennemgang fandt yderligere hele versbidrag indlejret i
+Historien-artiklen på s. 249 og 279–280; korte verscitater i prosaen er udeladt.
+Omslagsdigte er fortsat fravalgt efter brugerens beslutning.
+
+Der er indlagt 23 tekstposter: to store oversættelsesblokke af *Krigskunsten*
+(3.–4. og 5.–6. sang), fem mindre novembertekster, seks indlejrede versbidrag
+fra Historien-artiklen og ti decembertekster, herunder *Dim Queller.*, som ikke
+står i trykkets indholdsfortegnelse. *Krigskunsten* er registreret under
+oversætteren Pram med en kildebaseret note om Frederik den Store som original-
+forfatter. Carmen og *Viin og Skrivefrihed* er tilskrevet Edvard Storm efter
+Nyerup 1801, s. 6 og 245; de øvrige usikre signaturer (X., H., F. og Litz.) er
+bevaret i brødteksten uden gættet opløsning.
+
+Alle 132 `<pb>`-markører i de nye tekster, inklusive dem i fodnoterne,
+følger billedrækkefølgen i Google Books. I de importerede hæfter svarer
+trykt side P til facsimileside P + 6 og filnummer P + 5. Værket har
+`<pagebreaks/>`. De to lange
+*Krigskunsten*-poster bruger `ignore-tests="pagebreak-count"`, fordi de trykte
+anmærkninger er samlet bagerst i hæftet og derfor har egne sideskift ved siden
+af versets. Friheds- og sangtekster med trykt `aaa` i *Fryderaaab* har
+`ignore-tests="smaa"`.
+
+`make test` består med exitkode 0 (153 gennemførte suits, 2.806 tests; 9
+springes over af den normale opsætning). `npm run check-text-quality --
+--min-date=2021-01-01` findes uden fejl. De trykte gentagelser »nøie nøie«
+(s. 174) og »som som« (s. 350, andet ord med langt s) er bevaret med en
+afgrænset `repeated-adjacent-word`-undtagelse på de tre berørte tekstposter.
+XML'en validerer med `xmllint`, og `git diff --check` består. Titelbladets analyse, render og QA er gennemført
+efter `prepare-kalliope-titlepage` med status `pass`. Alle 406 farvebilleder
+fra Google Books og deres miniaturebilleder er publiceret som
+[`1788-minerva-14`](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/000.jpg)
+og tilknyttet værkets kilde `bd14`.
+
+## April–oktober 1788, bind 12–14
+
+#2422 og #2449. Årsfilen har nu alle tolv månedssektioner.
+Der tilkommer 27 tekster i syv hæfter. De eksisterende tekst-id'er og
+krediteringer i januar–marts og november–december er uændrede.
+
+### Kilder og sidekontrol
+
+*Minerva, et Maanedskrivt*, redigeret af Christen Henriksen Pram og Knud
+Lyne Rahbek. Kiøbenhavn, trykt hos Johan Frederik Schultz, Universitets
+Bogtrykker, 1788. Farveskanninger fra University of Michigan hos Google
+Bøger. Billedfilerne tælles fra 000, kildeintervallerne fra 1.
+
+| Bind | Gennemgået | Trykte sider | Billedfiler til pagineret del | Nye tekster | Billeder med ny tekst |
+| --- | --- | --- | --- | ---: | ---: |
+| [12](https://books.google.com/books?id=mlk3AAAAMAAJ) | [412 PDF-sider](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-12.pdf) | 1–396 | 012–407 | 19 | 78 |
+| [13](https://books.google.com/books?id=HVo3AAAAMAAJ) | [440 PDF-sider](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-13.pdf) | 1–428 | 008–435 | 5 | 44 |
+| [14](https://books.google.com/books?id=Plo3AAAAMAAJ) | [000](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/000.jpg)–[157](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/157.jpg) af 406 billeder | 1–101 og 104–152 | 008–108 og 109–157 | 3 | 15 |
+
+Indholdsfortegnelser, sider og tekstgrænser er sammenholdt med
+[årgang 3](https://uforbederlig.dk/tidsskrifter/Minerva-3aarg.htm),
+[årgang 4](https://uforbederlig.dk/tidsskrifter/Minerva-4aarg.htm)
+og [Rasmus Nyerups register fra 1801](https://www.kb.dk/e-mat/dod/130020877678.pdf).
+Ingen spring eller dobbelte sider i bind 12–13. Sidetallene i XML følger
+rækkefølgen. Bind 12 har 149 for 147, 285 for 258 og 630 for 390. Bind 13
+har 362 for 364 og 349–350 for 385–386. Intet relevant rettelsesark
+fundet i de syv hæfter. Titelbladene i bind 12 og 13 er begge på 004.jpg.
+De nye billeder er rettet op med henholdsvis 0,88° og 0° og beskåret.
+Begge bestod geometrikontrollen. Bind 14 beholder det eksisterende titelblad.
+
+### Udvalg og tvivlstilfælde
+
+- April, s. 122–151. Fem bidrag fra *Sangene af Athalia* til *Til Vaaren*.
+- Maj, s. 234–259 og 262–263. Fire navngivne bidrag samt et latinsk
+  gravvers i to distika og to danske mindedigte over A. C. Hviid i
+  *Litteratur*. Signaturerne `*` og `H. U. St***` er bevaret uden sikker
+  identifikation. De øvrige gravskrifter i prosa er udeladt.
+- Juni, s. 359–378. Syv bidrag. Den latinske omarbejdning og den franske
+  oversættelse s. 362 har hver sin post med trykt indledning og henvisning
+  til Luxdorph. Begge Thaarup-tekster og den tilhørende indledning er med.
+- Juli, s. 109–118. *Til Nordens Skialde*.
+- August, s. 255–257. *Til Frøken Knoph*. Den centrerede adresse til
+  kronprinsen, P. C. T., s. 243–254, er sat i korte linjer. Begge læsere
+  vurderede efter sammenligning af flere sider, at prosaens sætninger
+  bestemmer opdelingen. Adressen og gravskriften i prosa s. 264 er udeladt.
+- September, s. 366–396. *Landmanden*, *Ludvigs Gienfærd* og det
+  versificerede *Program til Subscription* under *Skuepladsen*.
+- Oktober, s. 120–134. *Krigssang*, Abrahamsons *Ragna-Rád* og *Til Suhm*.
+  De sidste to gælder brylluppet 18. oktober 1788, som dateret i trykket.
+  Se Nyerup s. 3, 52 og 248. Den anonyme oversætter af Claudius og
+  forfatteren til det sidste bryllupsdigt er uafklarede.
+
+Selvstændig prosa, korte citater i prosa og omslagsdigte er fravalgt
+efter #2091. Trykte fortekster, fodnoter og afsluttende
+subskriptionsoplysninger til de medtagne digte er bevaret.
+
+### Ophav og relationer
+
+Nyerup s. 148, 186–187, 245, 269 og 275 er kontrolleret. Pram er
+registreret for *Til Nordens Skialde* og Voß-gendigtningen om fødselsdagen.
+[Herodius](https://runeberg.org/hemforf/8/0064.html) er Edvard Storm,
+og [N. Weyer](https://runeberg.org/hemforf/9/0067.html) har både
+*Foraarsmorgenen* og *Petrark*. Registerformen Meyer er forkastet.
+
+Jacob Johan Lund, provst på Møn, er oprettet som `lundjj`. Særligt belæg
+for *Landmanden* findes i [Ehrencron-Müller, bind 5, s. 212](https://runeberg.org/hemforf/5/0222.html).
+Biografien er fra [Dansk biografisk Lexikon X, s. 431](https://runeberg.org/dbl/10/0433.html).
+Tre værker er registreret bibliografisk, og salmen *Til Ende Aaret haster*
+er tilføjet tekstønskerne. Der blev ikke fundet et sikkert portræt.
+
+Buchholms to digte, Baggesens to ballader og Thaarups fødselsdagssang
+har variantforbindelser. Sørgesangen er knyttet til `thaarup2026082034`
+med teksthenvisning, da kun de første to dele svarer til dette tryk.
+
+Bürger og Luxdorph fandtes allerede i Kalliope. Der er tilføjet fem
+forlæg med direkte henvisninger fra de danske tekster.
+
+- [Matthias Claudius’ *Kriegslied*](https://commons.wikimedia.org/wiki/File:De_ASSOP_IV_113.jpg) i fjerde bind af *Asmus*, s. 89. [Titelbladet](https://commons.wikimedia.org/wiki/File:De_ASSOP_IV_007.jpg) angiver 1774. Det faktiske udgivelsesår og oversætterens udgave er usikre. Trykkets »mir Grämen« og »tausend tausend« er bevaret.
+- [Korene fra Racines *Athalie*](https://www.theatre-classique.fr/pages/documents/RACINE_ATHALIE.xml)
+- [Mallets *Edwin and Emma*](https://en.wikisource.org/wiki/Edwin_and_Emma_%28Mallet%2C_1760%29/Edwin_and_Emma)
+- [Voß’ *Der Frühlingsmorgen*](https://www.digitale-sammlungen.de/de/view/bsb10122430?page=13)
+- [*Sweet William’s Ghost*](https://www.gutenberg.org/cache/epub/45941/pg45941-images.html#Page_131)
+  som forlæg for Baggesens *Ludvigs Gienfærd*. Se
+  [Olav Solberg, s. 153](https://ojs.novus.no/index.php/MOT/nb_NO/article/download/2060/2034/2922#page=11).
+  Strofe 5–17 følger frit den skotske ballades strofe 4–16.
+
+David Mallet er identificeret med David Malloch, ca. 1705–21. april 1765. Se [Dictionary of National Biography](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mallet,_David) og [Salmonsen, bind XVI, s. 482](https://runeberg.org/salmonsen/2/16/0502.html). Signaturen er I. Ø. i facsimilet. *William and Margaret* er tilføjet ønskeregisteret. Der er ikke indsat portræt. [National Portrait Gallery, D51218](https://www.npg.org.uk/collections/search/portrait/mw310762/) betegner identifikationen som mulig.
+
+[The Works of David Mallet](https://iucat.iu.edu/iusb/1753111), 1759, er registreret med tre bind. Mallets egen fortale til Alfred er dokumenteret i DNB. [Poems on Several Occasions](https://en.wikisource.org/wiki/Poems_on_Several_Occasions_(Mallet,_1762)) er en senere digtsamling. Jeg fandt ingen sikkert identificeret nyere videnskabelig standardudgave af hele forfatterskabet.
+
+### Korrektur
+
+To læsere har kontrolleret teksterne mod sidebillederne. Efter begge
+gennemlæsninger blev alle 412 og 440 sider i bind 12 og 13 OCR-behandlet
+med den model, der blev valgt for hver PDF. Sammenligningen førte til
+henholdsvis 28 og 43 rettelser, som en anden læser kontrollerede mod
+trykket. Oktober i bind 14 er gennemgået i de eksisterende JPEG-filer.
+
+### Udestående
+
+[Reparation #3206](https://github.com/thabz/Kalliope/issues/3206)
+gælder oktober, s. 102–103. [S. 101](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/108.jpg)
+slutter efter ottende vers af anden sang, og [s. 104](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-14/109.jpg)
+begynder med vers 59. Oktoberbidraget af *Krigskunsten* (s. 71–119)
+er én post med fortale, to sange og anmærkninger, ligesom de følgende
+hæfters samlede bidrag. Hele oktoberposten er derfor markeret som
+`missing-text`. Årsfilen har fortsat `status="incomplete"`.
+
+I *Landmanden* skjuler skader dele af tre steder på
+[s. 368](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-13/375.jpg)
+efter »hos« og [s. 376](https://kalliope.org/facsimiles/tidsskrifterdk/1788-minerva-13/383.jpg)
+i »D…nmarks« og »…rone«. De er markeret som ulæselige. Der blev ikke
+fundet et andet eksemplar, der kunne afklare dem.

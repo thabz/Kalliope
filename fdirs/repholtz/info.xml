@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="repholtz" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Otto</firstname>
+    <lastname>Repholtz</lastname>
+    <fullname>Otto Georg Christian Repholtz</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1862-11-04</date>
+      <place>København</place>
+    </born>
+    <!-- Dødssted efter https://slaegtsbibliotek.dk/932106.pdf#page=66 -->
+    <dead>
+      <date>1908-12-14</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-16" reason="Dansk Forfatterleksikon dokumenterer bidragene i Ude og Hjemme, men giver ikke en entydig litterær periodetilknytning."/>
+  <identifiers>
+    <danskforfatterleksikon-dk>ROttoRepholtz</danskforfatterleksikon-dk>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-16">
+    <checked-source id="dbl1">Bind 13 har Mathias Georg Peter Repholtz.</checked-source>
+    <checked-source id="dbl2">Bind 19 har maleren Albert Henrik Repholtz.</checked-source>
+    <checked-source id="salmonsen2">Bind 20 har Albert Henrik Repholtz.</checked-source>
+    <checked-source id="salmonsen-supplement">Supplementet har A. H. Repholtz.</checked-source>
+    <checked-source id="salmonsen4">Ingen artikel om Otto Repholtz mellem rensdyrlav og Reseda.</checked-source>
+    <note>Ingen af opslagene gælder lægen Otto Georg Christian Repholtz. De ældre forfatterleksika dækker ikke hans forfatterperiode.</note>
+  </biography-status>
+</person>

@@ -134,6 +134,8 @@ const installedTesseractLanguages = () => {
   return new Set(`${result.stdout}\n${result.stderr}`.split(/\r?\n/u).map(line => line.trim()));
 };
 
+const frakturLanguage = languages => ['script/Fraktur', 'Fraktur'].find(name => languages.has(name));
+
 const checkDependencies = ({ pdf = false, recognition = true } = {}) => {
   const required = ['tesseract'];
   if (pdf === true) required.push('pdftoppm');
@@ -142,11 +144,14 @@ const checkDependencies = ({ pdf = false, recognition = true } = {}) => {
 
   if (recognition === true) {
     const installed = installedTesseractLanguages();
-    const requiredLanguages = ['dan', 'frk', 'osd', 'script/Fraktur'];
+    const requiredLanguages = ['dan', 'frk', 'osd'];
     const missingLanguages = requiredLanguages.filter(language => installed.has(language) === false);
+    const language = frakturLanguage(installed);
+    if (language == null) missingLanguages.push('script/Fraktur eller Fraktur');
     if (missingLanguages.length > 0) {
       throw new Error(`Manglende Tesseract-model(ler): ${missingLanguages.join(', ')}`);
     }
+    return language;
   }
 };
 
@@ -452,7 +457,7 @@ const prepareBundle = async (source, root, options = {}) => {
   }
   const isPdf = fs.statSync(resolvedSource).isFile() === true
     && path.extname(resolvedSource).toLowerCase() === '.pdf';
-  checkDependencies({ pdf: isPdf, recognition: true });
+  checkDependencies({ pdf: isPdf, recognition: options.recognition ?? true });
   ensureDirectory(resolvedRoot);
   const dpi = options.dpi ?? defaultDpi;
   const inputs = sourceImages(resolvedSource, resolvedRoot, dpi);
@@ -503,8 +508,8 @@ const parseTsvMetrics = tsv => {
   };
 };
 
-const scoutPage = (input, output) => {
-  const result = runCommand('tesseract', [input, 'stdout', '-l', 'frk', '--oem', '1', '--psm', '3', 'tsv'], {
+const scoutPage = (input, output, language = 'frk') => {
+  const result = runCommand('tesseract', [input, 'stdout', '-l', language, '--oem', '1', '--psm', '3', 'tsv'], {
     allowFailure: true,
   });
   ensureDirectory(path.dirname(output));
@@ -513,8 +518,8 @@ const scoutPage = (input, output) => {
   return parseTsvMetrics(result.stdout ?? '');
 };
 
-const selectDensePages = (pages, sampleSize = defaultSampleSize) => {
-  const eligible = pages.filter(page => page.pdf_page > 5);
+const selectDensePages = (pages, sampleSize = defaultSampleSize, skip = 5) => {
+  const eligible = pages.filter(page => page.pdf_page > skip);
   const count = Math.min(sampleSize, eligible.length);
   if (count === 0) return { selected: [], status: 'insufficient_sample' };
   const selected = [];
@@ -566,12 +571,12 @@ const sampleBundle = (root, options = {}) => {
   return sample;
 };
 
-const balancedConfigurations = ({ includeBinarized = false } = {}) => {
+const balancedConfigurations = ({ includeBinarized = false, fraktur = 'script/Fraktur' } = {}) => {
   const configurations = [];
   for (const variant of ['original', 'cleaned']) {
     for (const psm of [3, 4, 6]) configurations.push({ language: 'frk', psm, variant });
   }
-  configurations.push({ language: 'script/Fraktur', psm: 3, variant: 'cleaned' });
+  configurations.push({ language: fraktur, psm: 3, variant: 'cleaned' });
   configurations.push({ language: 'dan', psm: 3, variant: 'cleaned' });
   if (includeBinarized === true) configurations.push({ language: 'frk', psm: 3, variant: 'binarized' });
   return configurations.map(configuration => ({
@@ -618,12 +623,15 @@ const recognizeBundle = (root, options = {}) => {
   const bundleFile = path.join(resolvedRoot, 'bundle.json');
   const bundle = readJson(bundleFile);
   const pages = readJsonLines(path.join(resolvedRoot, 'pages.jsonl'));
-  checkDependencies({ recognition: true });
+  const fraktur = checkDependencies({ recognition: true });
   const scope = options.scope ?? 'sample';
   if (scope !== 'sample' && scope !== 'all') throw new Error('--scope skal være sample eller all.');
+  if (scope === 'all' && bundle.source.kind === 'file') {
+    throw new Error('Brug tools/select-ocr-model recognize til en hel PDF.');
+  }
   const selectedPages = scope === 'all' ? pages : pages.filter(page => page.sample?.selected === true);
   if (selectedPages.length === 0) throw new Error('Ingen sider er valgt til OCR. Kør sample først.');
-  const configurations = balancedConfigurations({ includeBinarized: options.includeBinarized === true });
+  const configurations = balancedConfigurations({ fraktur, includeBinarized: options.includeBinarized === true });
   const runs = [];
   for (const configuration of configurations) {
     for (const page of selectedPages) runs.push(runRecognition(resolvedRoot, page, configuration));
@@ -842,6 +850,15 @@ const main = async () => {
 };
 
 export {
+  frakturLanguage,
+  commandVersion,
+  levenshtein,
+  readJson,
+  readJsonLines,
+  runCommand,
+  scoutPage,
+  sha256File,
+  writeJson,
   balancedConfigurations,
   compareBundle,
   comparisonNormalize,

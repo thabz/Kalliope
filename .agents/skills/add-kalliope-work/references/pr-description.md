@@ -1,7 +1,7 @@
 # PR-beskrivelse for et nyt værk
 
-Læs denne reference umiddelbart før reviewcheckpointet og oprettelsen af pull
-requesten. PR-beskrivelsen skal begynde med checklisten nedenfor. Tilpas den til
+Læs denne reference, når du opretter eller opdaterer en pull request.
+PR-beskrivelsen skal begynde med checklisten nedenfor. Tilpas den til
 det konkrete værk ved at fjerne irrelevante opgaver og tilføje konkrete
 værkspecifikke opgaver, men bevar kategorierne `Agent` og `Bruger` præcis.
 

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="levetzow" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Cornelia von</firstname>
+    <lastname>Levetzow</lastname>
+    <fullname>Cornelia Frederikke Juliane Victorine von Levetzow</fullname>
+    <pseudonym>J.</pseudonym>
+  </name>
+  <!-- https://danskforfatterleksikon.dk/1850/LCorneliavLevetzow.htm https://biografiskleksikon.lex.dk/Cornelia_von_Levetzow -->
+  <period>
+    <born>
+      <date>1836-01-14</date>
+      <place>Ringkøbing</place>
+    </born>
+    <dead>
+      <date>1921-04-26</date>
+      <place>Lyngby</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="Dansk Forfatterleksikons registrering af bidragene i Nye Digtninger dokumenterer ingen sikker periodetilknytning."/>
+  <identifiers>
+    <wikidata>Q4961872</wikidata>
+    <wikipedia-da>Cornelia von Levetzow</wikipedia-da>
+    <danskforfatterleksikon-dk>LCorneliavLevetzow</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

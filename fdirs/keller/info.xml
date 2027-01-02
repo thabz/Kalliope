@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="keller" country="un" nationality="ch" lang="de" type="poet">
+  <name>
+    <firstname>Gottfried</firstname>
+    <lastname>Keller</lastname>
+  </name>
+  <!-- https://hls-dhs-dss.ch/de/articles/012024/2012-05-31/ angiver 15. juli 1890. Salmonsens afvigende dødsdato er bevaret i biografien. -->
+  <period>
+    <born>
+      <date>1819-07-19</date>
+      <place>Zürich</place>
+    </born>
+    <dead>
+      <date>1890-07-15</date>
+      <place>Zürich</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q122370</wikidata>
+    <wikipedia-da>Gottfried Keller</wikipedia-da>
+    <wikipedia-en>Gottfried Keller</wikipedia-en>
+    <wikipedia-fr>Gottfried Keller</wikipedia-fr>
+    <wikipedia-de>Gottfried Keller</wikipedia-de>
+    <gravsted-dk>gottfriedkeller</gravsted-dk>
+    <viaf>102319551</viaf>
+    <gnd>11856109X</gnd>
+    <lex-dk>Gottfried_Keller</lex-dk>
+    <danskforfatterleksikon-dk>u1638</danskforfatterleksikon-dk>
+    <runeberg-org>kellegot</runeberg-org>
+    <gutenberg-org>2159</gutenberg-org>
+  </identifiers>
+</person>

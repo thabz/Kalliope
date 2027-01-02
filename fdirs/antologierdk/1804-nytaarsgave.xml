@@ -11,7 +11,7 @@
   <pictures>
     <picture type="titlepage" src="1804-nytaarsgave-p1.jpg"><transcription>Nytaarsgave / 1804 / Samlet og udgivet / af / Hofboghandler Simon Poulsen // trykt hos J. Breinholm. // Paa Udgiverens Forlag.</transcription></picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122352753405763" facsimile="115208003145-color.pdf" facsimile-pages-num="261" facsimile-pages-offset="5">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122352753405763" facsimile="115208003145-color.pdf" facsimile-pages-num="261" facsimile-pages-offset="5">
     <title>Nytaarsgave 1804</title>
     <editor type="editor">Simon Poulsen</editor>
     <publisher>Simon Poulsen</publisher>
@@ -590,7 +590,7 @@ Jeg skal dig give Aarsag nok dertil.
 </body>
 </text>
 
-<text id="tode2026101104" author="tode">
+<text id="tode2026101104" author="tode" original-not-found-on="2026-10-11">
 <head>
   <title><num>2.</num>To Gange 30 giør 60</title>
   <subtitle>(Oversættelse.)</subtitle>
@@ -1491,9 +1491,7 @@ Tæt ved det yndige <w>Bohlendorff</w><footnote>En Gaard med tilliggende Gods, s
 
 Rigdom og Vælde og Storhed ere flygtige, forgiængelige Skygger. Neppe tæller Tiden hundrede Aar forend deres trodsende Mindesmærker synke sammen i Gruus, Glemsels kolde Aande suser hen over Ruinerne, mellem disses smuldrende Levninger vilde selve Erindringen vorde begravet, dersom Rygtet ikke ved dunkle Sagn forplantede den til Efterslægten. Ogsaa deres Navne, som beboede hiin Borg, vilde maaskee <pb n="81" facs="085.jpg"/>være glemte, dersom ikke Sagnet om hiin lille Høi havde holdt deres Minde levende. Jeg vil søge at fortælle dette Sagn saaledes, som en graahærdet Olding engang fortalte mig det, da jeg hvilede paa Høien i Elmetræernes Skygge, og saae Aftensolens Straaler farve de mørke Fyrretoppe paa Po.nmerns fjerne Høie ildrøde.
 
-
-<nonum><center>* * *</center></nonum>
-
+<asterism variant="lowered"/>
 
 Paa <w>Wittovs</w><footnote>En af Øen <w>Rügens</w> skiønne, romantiske Halvøer. </footnote> frugtbare Halvøe, ikke langt fra det Sted, hvor det høie Arkuns<footnote><w>Arkona.</w></footnote> truende Tinder forhen skuede ud over Østerhavets skumhvide Bølger, levede <w>Rudolf af Schonau</w> paa sin fædrene- <pb n="82" facs="086.jpg"/>Borg. Ædel var <w>Rudolf</w> og god; venlig smilende, som den unge Dag, var hans store roelige Øie, men dierv var han tillige og kiæk, som den vakte Løve, naar Sværdenes Klirren og Skioldenes Samklang kaldte ham frem til Kamp for Retfærdighed og lidende Uskyld. Allerede tidlig var <w>Rudolfs</w> Fader, <w>Walter af Schonau</w>, mæt af Hæder og Dage vandret til sine Fædre. Sin <w>Rudolf</w> — den fyrrige, kraftfulde Yngling, overantvordede han fuld af Tillid til <w>Sigfrid af Hochfelt</w>, den ædle Olding, som hans Tidsalder nævnte den Vise, under dennes Veiledning fremvoxte <w>Rudolf</w> til Mand, og ved hans Side kiæmpede han sine første Kampe. Herlig Bevidsthed om ulastelig Vandel tronede i <w>Sigfrids</w> Barm; sikkert var hans Blik, som den Retskafnes Blik, i hvis Siel Lidenskabernes brusende Storm har lagt sig, deeltagende slog hans Hierte ved Lidendes Jammer. <pb n="83" facs="087.jpg"/>Sølvhvide Haar flød ned over Oldingens Nakke, tynde Lokker bedækkede sparsomt den høie Pande, som hæderfulde Ar prydede; thi graae var <w>Sigfrid</w> blevet under Kamp og under Møie. Dog — langt fra sin <w>Rudolf</w> vuggedes <w>Sigfrid</w> nu paa de fierne Bølger — ene vandrede denne i den høie, hvælvede Sal, længselfuld søgte hans speidende Øie, skiønt forgiæves, paa det roelige Hav at opdage den Snække, som førte Oldingen tilbage til <w>Wittovs</w> Kyster.
 
@@ -3329,7 +3327,7 @@ Dit forklarte Jordphantom tiltrække!
   <subtitle>der havde foræret Oversætteren, Mad. Møllers Portrait</subtitle>
   <firstline>Saa kiær en Gave Walthers Billed er</firstline>
   <notes>
-    <note editorial="true">Rahbek hentyder sandsynligvis til Johannes Ewalds <a poem="ewald1999081402"/>: »See her hvad Aand, hvad Ild, i hver en Mine, / Naar vor Aglae taus kun viser sig«. Både denne ordlyd og Ewalds betegnelse »Thalias Caroline« genfindes i digtet. Det er ikke dokumenteret, hvilket portræt Rahbek fik foræret.</note>
+    <note editorial="true">Rahbek hentyder sandsynligvis til Johannes Ewalds <xref poem="ewald1999081402"/>: »See her hvad Aand, hvad Ild, i hver en Mine, / Naar vor Aglae taus kun viser sig«. Både denne ordlyd og Ewalds betegnelse »Thalias Caroline« genfindes i digtet. Det er ikke dokumenteret, hvilket portræt Rahbek fik foræret.</note>
   </notes>
   <source pages="247-248"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

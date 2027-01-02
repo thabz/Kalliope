@@ -21,7 +21,7 @@
     </picture>
   </pictures>
   <!-- University of Michigan, mdp.39015065143011. Trykkets s. 339–340 svarer til s. 439–440. -->
-  <source id="bd39" href="https://books.google.dk/books?id=GWc3AAAAMAAJ" facsimile="1795-minerva-39" facsimile-pages-num="455">
+  <source facsimile-by="Google" id="bd39" href="https://books.google.dk/books?id=GWc3AAAAMAAJ" facsimile="1795-minerva-39" facsimile-pages-num="455">
     <title>Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>39</volume>
@@ -30,7 +30,7 @@
     <year>1795</year>
   </source>
   <!-- University of Michigan, mdp.39015065142815. -->
-  <source id="bd40" href="https://books.google.dk/books?id=W2c3AAAAMAAJ" facsimile="1795-minerva-40" facsimile-pages-num="450">
+  <source facsimile-by="Google" id="bd40" href="https://books.google.dk/books?id=W2c3AAAAMAAJ" facsimile="1795-minerva-40" facsimile-pages-num="450">
     <title>Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>40</volume>
@@ -39,7 +39,7 @@
     <year>1795</year>
   </source>
   <!-- University of Michigan, mdp.39015065143003. Skanningen af s. 275–430 er fra Nasjonalbiblioteket, URN:NBN:no-nb_digitidsskrift_2022072880007_004, billeder 0003–0158; de erstatter beskårne Michigan-sider. -->
-  <source id="bd41" href="https://books.google.dk/books?id=v2c3AAAAMAAJ" facsimile="1795-minerva-41" facsimile-pages-num="441">
+  <source facsimile-by="Google" id="bd41" href="https://books.google.dk/books?id=v2c3AAAAMAAJ" facsimile="1795-minerva-41" facsimile-pages-num="441">
     <title>Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>41</volume>
@@ -48,7 +48,7 @@
     <year>1795</year>
   </source>
   <!-- University of Michigan, mdp.39015065140991. -->
-  <source id="bd42" href="https://books.google.dk/books?id=cGg3AAAAMAAJ" facsimile="1795-minerva-42" facsimile-pages-num="376">
+  <source facsimile-by="Google" id="bd42" href="https://books.google.dk/books?id=cGg3AAAAMAAJ" facsimile="1795-minerva-42" facsimile-pages-num="376">
     <title>Minerva</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>42</volume>
@@ -2621,7 +2621,7 @@ Een troefast Elskerinde?
   <subtitle>Fabel efter Phædrus og Gyllenborg</subtitle>
   <firstline>At dømme Handlinger, Fortienester, og Folk</firstline>
   <notes>
-    <note editorial="true">Gendigtning af Gyllenborgs <xref type="translation" poem="gyllenborg2026112504"/>.</note>
+    <note editorial="true">Gendigtning af Gyllenborgs <xref type="translation" poem="gyllenborg2026112504"/> efter Phædrus’ <xref poem="phaedrus2026122796"/>.</note>
   </notes>
   <source in="bd41" pages="226-230" facsimile-pages="234-238"/>
 </head>

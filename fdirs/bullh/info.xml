@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bullh" country="no" lang="da" type="poet">
+  <name>
+    <firstname>Hans</firstname>
+    <lastname>Bull</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1739-11-13</date>
+      <place>Meldalen</place>
+    </born>
+    <dead>
+      <date>1783-03-18</date>
+      <place>Klæbo</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Den kontrollerede DBL-biografi dokumenterer ikke en sikker litteraturperiodetilknytning."/>
+  <!-- Livsdata: D. Thrap, DBL 1, bd. III, 1889, s. 249–250: https://runeberg.org/dbl/3/0251.html -->
+  <!-- Portrætsøgning 2026-12-13: ingen sikkert identificeret brugbar gengivelse fundet ved navne- og portrætsøgning. Nutidige Hans Bull-navnefæller er fravalgt. -->
+  <identifiers>
+    <kb-creator>Bull Hans</kb-creator>
+  </identifiers>
+</person>

@@ -2,7 +2,7 @@ import { TextInline } from './textcontent.js';
 import SourceIcon from './source-icon.js';
 import { removeBibliographyLinks } from '../common/source-reference.js';
 
-const Source = ({ contentHtml, href, lang }) => {
+const Source = ({ contentHtml, href, lang, children }) => {
   const sourceContent = contentHtml?.map(([content, ...options]) => [
     removeBibliographyLinks(content), ...options,
   ]);
@@ -15,6 +15,7 @@ const Source = ({ contentHtml, href, lang }) => {
           <SourceIcon href={href} lang={lang} />
         </>
       )}
+      {children}
       <style jsx>{`
         .source {
           display: block;

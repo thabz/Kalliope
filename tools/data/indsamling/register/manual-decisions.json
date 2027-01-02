@@ -9662,14 +9662,10 @@
       "reason": "contained-collected-selected-or-later-edition"
     },
     {
-      "decision": "register-first-edition",
+      "decision": "exclude",
       "entity": "work",
       "id": "i-skumringens-time-1940",
-      "kalliope": {
-        "poet_id": "nielsena",
-        "work_id": "1940"
-      },
-      "reason": "standalone-danish-poetry-candidate"
+      "reason": "copyright-until-2032"
     },
     {
       "decision": "exclude",
@@ -12455,15 +12451,19 @@
       "id": "lyriske-og-dramatiske-digte-1841",
       "kalliope": {
         "poet_id": "hertzh",
-        "work_id": "1841a"
+        "work_id": "1841"
       },
       "reason": "standalone-danish-poetry-candidate"
     },
     {
-      "decision": "exclude",
+      "decision": "register-first-edition",
       "entity": "work",
       "id": "lyriske-og-dramatiske-digte-1844",
-      "reason": "later-edition-of:lyriske-og-dramatiske-digte-1841"
+      "kalliope": {
+        "poet_id": "hertzh",
+        "work_id": "1844"
+      },
+      "reason": "standalone-danish-poetry-candidate"
     },
     {
       "decision": "exclude",
@@ -18688,14 +18688,10 @@
       "reason": "contained-collected-selected-or-later-edition"
     },
     {
-      "decision": "register-first-edition",
+      "decision": "exclude",
       "entity": "work",
       "id": "to-haver-1941",
-      "kalliope": {
-        "poet_id": "nielsena",
-        "work_id": "1941"
-      },
-      "reason": "standalone-danish-poetry-candidate"
+      "reason": "copyright-until-2032"
     },
     {
       "decision": "exclude",

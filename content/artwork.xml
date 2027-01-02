@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pictures>
+  <picture id="sonne-slaget-ved-fredericia-1849" year="1849" museum="fnm" invnr="A 2406" href="https://www.marinehist.dk/orlogsbib/p/Paulsen-TREAAR.pdf#page=263">
+    Jørgen V. Sonne: <i>Slaget ved Fredericia</i>, 1849. Oliemaleri, 104 × 174 cm.
+    <!-- https://frederiksborg.dk/kunstvaerk/slaget-ved-fredericia/ angiver Jørgen Valentin Sonne, 1849 og A 2406. Adressen viderestiller nu til en periodeoversigt. Kunstneren er ikke fundet i Kalliopes personregister. Intet sikkert Wikidata-id for maleriet. -->
+    <!-- Jørgen Paulsen, Billeder fra Treaarskrigen (1952), nr. 216, s. 116, signatur, mål og inventarnummer: https://www.marinehist.dk/orlogsbib/p/Paulsen-TREAAR.pdf#page=114. Fotoet er sammenholdt med gengivelsen øverst s. 265. -->
+    <!-- Udstillingskataloget 1850, nr. 27, s. 4–5, erobringen af de to første skanser ved vejen til Igum den 6. juli 1849. https://kunstbiblioteket.kb.dk/objekter/udstillingskataloger/Udst_0686.pdf#page=4 -->
+    <!-- Foto Saddhiyama, frigivet til public domain. Uændret farvefoto fra https://commons.wikimedia.org/wiki/File:Udfaldet_fra_Fredericia_6._juli_1849.jpg. Commons angiver teknikken som olie og kunstneren som ukendt. -->
+    <!-- metadata checked: 2026-12-28 -->
+  </picture>
+  <picture id="gamborg-havetrappen" href="https://slaegtsbibliotek.dk/2025/944291.pdf#page=33">
+    <description>
+      Knud Gamborg: <i>Havetrappen til Heibergs bolig i Søkvæsthuset</i>. Tegning. Teatermuseet.
+    </description>
+    <!-- Steffen Linvald, Christianshavn. Strejftog i Christian IV’s By (1949), s. 78.
+    Gengivelsen er udtrukket fra PDF-side 33 uden den trykte billedtekst.
+    Samme tegning med samlingsangivelse i Et Liv gjenoplevet i Erindringen (1944), bd. II, efter s. 64.
+    https://slaegtsbibliotek.dk/924434.pdf#page=68
+    Tilknytning til matrosens vers, bd. IV, s. 391. https://slaegtsbibliotek.dk/924436.pdf#page=393
+    Tegningen er public domain. Knud Gamborg (1828–1900) har ingen personpost i Kalliope.
+    Datering, fysiske mål, inventarnummer og nærmere tegneteknik er ikke dokumenteret. -->
+    <!-- metadata checked: 2026-12-21 -->
+  </picture>
+  <picture id="monies-michael-wiehe-portraet" href="https://www.lauritz.com/da/auction/david-monies-1812-1894-portraet-af-skuespilleren-michael-wiehe/1220333">
+    <description>
+      David Monies: <i>Portræt af skuespilleren Michael Wiehe</i>. Olie på lærred, signeret DM. Lysmål 40 × 33 cm.
+    </description>
+    <!-- Lauritz.com, varenr. 1220333. Kataloget angiver også 51 × 42 cm i parentes uden nærmere præcisering.
+    Datering, nuværende samling, inventarnummer og et særskilt Wikidata-id for maleriet er ikke dokumenteret.
+    David Monies og Michael Wiehe har ingen personposter i Kalliope ved registreringen.
+    Rammen er beskåret bort. Originalt auktionsfoto fra https://images.lauritz.com/images/C6E10F3FC515C555916BA2B723494AE2
+    Maleriet er public domain (Monies døde i 1894). Wikimedia Commons angiver PD-Art for den beskårne gengivelse fra samme auktion.
+    https://commons.wikimedia.org/wiki/File:Michael_Wiehe_by_David_Monies.jpg -->
+    <!-- metadata checked: 2026-12-21 -->
+  </picture>
   <picture id="sankt-annae-plads-oehlenschlaegers-statue-ca-1870" subject="oehlenschlaeger" year="ca. 1870" href="https://commons.wikimedia.org/wiki/File:Sankt_Ann%C3%A6_Plads%2C_Oehlenschl%C3%A4gers_statue.jpg">
     <description>
       Ukendt fotograf: <i>Sankt Annæ Plads</i>, ca. 1870. I forgrunden ses H.W. Bissens siddende bronzestatue af Adam Oehlenschläger.
@@ -247,6 +280,15 @@
   </picture>
   <picture id="daniel-dupre-civita-castellana-1792-1809" year="1792–1809" museum="rijksmuseum" objid="SK-A-5014" invnr="SK-A-5014">
     Daniël Dupré: View of Civita Castellana, 1792–1809, olie på lærred.
+  </picture>
+  <picture id="venus-de-medici" museum="uffizi" objid="venere-dei-medici" invnr="1914 n. 224">
+    <i>Venus de’ Medici</i>, slutningen af 2. eller begyndelsen af 1. årh. f.Kr. Parisk marmor på en sokkel af pentelisk marmor, højde 153 cm.
+    <identifiers>
+      <wikidata>Q774967</wikidata>
+    </identifiers>
+    <!-- https://www.uffizi.it/opere/venere-dei-medici. Kleomenes’ signatur på soklen tilhører ifølge museet et andet værk. Kunstneren er ukendt. Kun højden er oplyst. -->
+    <!-- Kalliopes eksisterende foto fra Hertz, En Drøm, og Ingemann, Florenz. De to filer var identiske. Fotograf og licens er ikke dokumenteret i de oprindelige registreringer. -->
+    <!-- metadata checked: 2026-12-28 -->
   </picture>
   <picture id="venus-fra-milo" museum="louvre" objid="cl010277627" invnr="LL 299; N 527; Ma 399">
     Ukendt kunstner: <i>Venus fra Milo</i>, ca. 150–125 f.Kr., parisk marmor, 204 cm.
@@ -499,5 +541,108 @@
     <!-- Digital gengivelse: Bruun Rasmussens katalogfoto af selve maleriet, br_4600441_948x800.jpg, 948 × 800 pixels. Billedet viser lærredet uden ramme efter brugerens ønske (katalogets øvrige fotos viser rammen og bagsiden). JPEG-filen er bevaret uændret og visuelt kontrolleret; fotografen er ikke navngivet. -->
     <!-- Rettigheder: selve maleriet formodes at være public domain som et 19. århundrede-værk af en ukendt, formodentlig afdød kunstner. Bruun Rasmussens vilkår angiver, at fotografier bør bruges alene til identifikation, og der er ikke fundet en særskilt genbrugslicens for auktionsfotografiet. Genbrugsretten til denne affotografering er derfor ikke afklaret; kilde og kreditering er bevaret i picture/@href. -->
     <!-- metadata checked: 2026-12-11 -->
+  </picture>
+  <picture id="jerichau-baumann-havfruen-1861" year="1861" href="https://commons.wikimedia.org/wiki/File:Elisabeth_Jerichau-Baumann_-_1861_mermaid.png">
+    <description>
+      Elisabeth Jerichau-Baumann: <i>Havfruen</i>, 1861. Olie på lærred, 98 × 129 cm. Privateje.
+    </description>
+    <!-- Bruun Rasmussen, auktion 899, kat.nr. 74, s. 114–115: https://bruun-rasmussen.dk/doc/dam/catalogues/899/899_011220_kl16_NY.pdf#page=115. Med ramme 115 × 150 cm. Udstillet på Charlottenborg 1862, tillæg nr. 306, og på Dansk guldalder 2019, nr. 34. -->
+    <!-- Wanda Zahrtmann købte maleriet direkte af kunstneren i december 1861. Det forblev i familiens eje til 1986. Privateje dokumenteret i 2020. Nuværende ejer og selvstændigt Wikidata-id for maleriet ikke verificeret. -->
+    <!-- Gengivelse fra Bruun Rasmussen via Wikimedia Commons, Public Domain Mark 1.0. Fotograf ikke oplyst. Kunstneren (Q463423) blev ikke fundet i Kalliopes personregister. -->
+    <!-- metadata checked: 2026-12-19 -->
+  </picture>
+  <picture id="kaulbach-das-ende-vom-lied-1892" year="1892" href="https://archive.org/details/diekunstunsererz5189unse/page/n18/mode/1up">
+    <description>
+      Hermann Kaulbach: <i>Das Ende vom Lied</i> (Enden på visen). Maleri, udstillet i München i 1892. Gengivet i <i>Die Kunst unserer Zeit</i>, 1893, planche efter s. 4.
+    </description>
+    <!-- Hermann Kaulbach (1846–1909) er ikke registreret som person i Kalliope. Boetticher, nr. 54 og tillægget s. 977, dokumenterer motivet, udstillingen og storhertugen af Oldenburgs køb i 1892: https://de.wikisource.org/wiki/Boetticher:Kaulbach,_Hermann -->
+    <!-- Året angiver udstillingen. Maleriets præcise tilblivelsesår, teknik, fysiske mål, nuværende samling, inventarnummer og Wikidata-id er ikke verificeret. -->
+    <!-- Planchen er signeret “Hermann Kaulbach pinx.” og “Phot. F. Hanfstaengl, München”. Internet Archive, diekunstunsererz5189unse_0019.jp2, drejet 90° med uret, rettet op og beskåret til billedfladen. Public domain ifølge https://commons.wikimedia.org/wiki/File:Die_Kunst_unserer_Zeit_(IA_diekunstunsererz5189unse).pdf -->
+    <!-- metadata checked: 2026-12-23 -->
+  </picture>
+  <picture id="hofmann-the-childhood-of-jesus-1893" type="illustration" year="1893" href="https://commons.wikimedia.org/wiki/File:THE_CHILDHOOD_OF_JESUS.jpg">
+    <description>
+      Heinrich Hofmann: <i>The Childhood of Jesus</i> (Jesu barndom). Illustration til <i>Of the Imitation of Christ</i>, 1893, s. 58.
+    </description>
+    <!-- Udgavens illustrationsfortegnelse angiver Hofmann, titel og s. 58: https://archive.org/details/ofimitationofch00np. Commons nævner også Georg Hahn uden at angive hans rolle. Ingen af de to er fundet i Kalliopes personregister. -->
+    <!-- Året gælder boggengivelsen. Forlæggets datering, teknik, fysiske mål, nuværende samling, inventarnummer og Wikidata-id er ikke verificeret. -->
+    <!-- Wikimedia Commons, Public Domain Mark 1.0. Original JPEG bevaret uændret, 730 × 1000 pixels. -->
+    <!-- metadata checked: 2026-12-23 -->
+  </picture>
+  <picture id="gleyre-le-soir-1843" year="1843" museum="louvre" objid="cl010065885" invnr="INV 10039">
+    <description>
+      Charles Gleyre: <i>Le Soir</i>, også kaldet <i>Les Illusions perdues</i>, ca. 1843, olie på lærred, 157 × 238 cm.
+    </description>
+    <!-- Louvre: https://collections.louvre.fr/ark:/53355/cl010065885. Mål uden ramme. Udstillet på Salonen i 1843. -->
+    <!-- Eksisterende gengivelse fra Drachmanns Dæmpede Melodier på Kalliope, tidligere drachmann2018012928-p1.jpg. Fotograf og særskilt billedlicens er ikke oplyst. -->
+    <!-- metadata checked: 2026-12-17 -->
+    <identifiers>
+      <wikidata>Q24413307</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="manet-olympia-1863" year="1863" museum="orsay" objid="olympia-712" invnr="RF 644">
+    <description>
+      Édouard Manet: <i>Olympia</i>, 1863, olie på lærred, 130,5 × 191 cm.
+    </description>
+    <!-- Katalog og mål fra Musée d’Orsay, https://www.musee-orsay.fr/en/artworks/olympia-712. Wikimedia Commons angiver bredden som 190 cm. -->
+    <!-- Google Art Project, Wikimedia Commons, public domain. https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_2.jpg -->
+    <!-- metadata checked: 2027-01-01 -->
+    <identifiers>
+      <wikidata>Q737062</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="skovgaard-kristus-i-de-doedes-rige" year="1894" museum="smk" invnr="KMS3141" href="https://open.smk.dk/artwork/image/KMS3141">
+    Joakim Skovgaard: <i>Kristus i de dødes rige</i>, 1891–1894, olie på lærred, 351,5 × 489 cm.
+    <!-- Den Frie Udstilling 1894, nr. 65. https://tidsskrift.dk/grs/article/download/16399/14202#page=20 -->
+    <!-- SMK Open, Public Domain Mark. https://api.smk.dk/api/v1/art/?object_number=KMS3141. Fotograf ikke angivet. Joakim Skovgaard er ikke i personregistret. -->
+    <!-- metadata checked: 2027-01-01 -->
+    <identifiers>
+      <wikidata>Q20355333</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="hammershoei-artemis" year="1894" museum="smk" invnr="KMS3358" href="https://open.smk.dk/artwork/image/KMS3358">
+    Vilhelm Hammershøi: <i>Artemis</i>, 1893–1894, olie på lærred, 193 × 251,5 cm.
+    <!-- Udstillet på Den Frie 1894. https://hammershoi.smk.dk/artwork/artemis/ -->
+    <!-- Billede og nettomål fra SMK Open, https://api.smk.dk/api/v1/art/?object_number=KMS3358. Public Domain Mark. Fotograf ikke angivet. -->
+    <!-- metadata checked: 2027-01-01 -->
+    <identifiers>
+      <wikidata>Q20354236</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="schlueter-grosser-kurfuerst" year="1700" href="https://bildhauerei-in-berlin.de/bildwerk/reiterstandbild-des-grossen-kurfuersten-5212/">
+    Andreas Schlüter: <i>Reiterstandbild des Großen Kurfürsten</i>, støbt i bronze af Johann Jacobi, 1700. Ryttergruppe 3,8 m høj. Schloss Charlottenburg, Berlin.
+    <!-- Højde fra Bildhauerei in Berlin. Støbeår og tidligere placering på Lange Brücke: https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/kultur-und-wissenschaft/skulpturen-und-denkmale/artikel.156676.php. Soklen er en kopi. Bredde og inventarnummer ikke angivet. -->
+    <!-- Foto: James Gose (jimmyweee), CC BY 2.0, https://creativecommons.org/licenses/by/2.0/ https://commons.wikimedia.org/wiki/File:Berlin_(5595857760).jpg -->
+    <!-- metadata checked: 2027-01-01 -->
+    <identifiers>
+      <wikidata>Q21130084</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="boecklin-das-schweigen-des-waldes" year="1885" invnr="Mo 903" href="https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_Silence_of_the_forest.jpg">
+    Arnold Böcklin: <i>Das Schweigen des Waldes</i>, 1885, olie på træ, 73 × 58,5 cm. Muzeum Narodowe w Poznaniu.
+    <!-- Gengivelse fra The Gallery of Painting and Sculpture of the National Museum in Poznan, 2008, via Wikimedia Commons. Public domain. Fotograf ikke angivet. -->
+    <!-- metadata checked: 2027-01-01 -->
+    <identifiers>
+      <wikidata>Q111948436</wikidata>
+    </identifiers>
+  </picture>
+  <picture id="find-aage-bertelsen-1893" year="1893" museum="skovgaard-museet" objid="b71b0923-60ba-414e-ac0a-9e5b933a6465" invnr="14.458">
+    <description>
+      Ludvig Find: <i>Portræt af en ung kunstner. Maleren Aage Bertelsen.</i> 1893, olie på lærred, 160 × 129 cm.
+    </description>
+    <identifiers>
+      <wikidata>Q107265143</wikidata>
+    </identifiers>
+    <!-- https://samlinger.slks.dk/api/es_artworks/b71b0923-60ba-414e-ac0a-9e5b933a6465 angiver nettomål 160 × 129 cm og bruttomål 173,6 × 143,7 × 3,4 cm. Wikidata matcher titel, samling og inventarnummer. -->
+    <!-- Anne-Mette Villumsen, Skovgaard Museet: https://vejenkunstmuseum.dk/Dansk/udstillinger/ludvig%20find/aagebertelsen.html og Teresa Nielsen: https://vejenkunstmuseum.dk/Dansk/udstillinger/ludvig%20find/ludvig%20find.html. Hverken Ludvig Find (1869–1945) eller Aage Bertelsen (1873–1945) fundet i personregistret. -->
+    <!-- Gengivelse fra Vejen Kunstmuseum: https://vejenkunstmuseum.dk/Dansk/udstillinger/ludvig%20find/14458LFbertelsen-portraetSkovgaardMuseet2.jpg. Fotograf og særskilt licens ikke angivet. Samlinger angiver copyright=false. Commons angiver public domain for gengivelsen på https://commons.wikimedia.org/wiki/File:Ludvig_Find_Portr%C3%A6t_af_en_ung_kunstner_Aage_Bertelsen_1893.png. Ubeskåret, 3091 × 3842 px, konverteret fra indlejret CMYK-profil til sRGB. -->
+    <!-- metadata checked: 2027-01-01 -->
+  </picture>
+  <picture id="koefoed-frederik-numsen" href="https://commons.wikimedia.org/wiki/File:Frederik_Numsen_(by_H._Koefoed).jpg">
+    Herman Koefoed: <i>Frederik Numsen</i>, 1800-tallet. Olie på lærred, 66 × 49 cm. Efter et maleri, formentlig af Jens Juel.
+    <!-- Dansk Biografisk Leksikon angiver forlægget som formentlig af Jens Juel og nævner en kopi på Frijsenborg. https://biografiskleksikon.lex.dk/Frederik_Numsen -->
+    <!-- Commons angiver 1800-tallet og henviser til Lauritz.com, auktionsnr. 3278006. Usigneret. Præcist år, nuværende samling, inventarnummer og fotograf er ikke oplyst. Herman Koefoed er ikke fundet i personregistret. -->
+    <!-- Wikimedia Commons angiver public domain for maleriet og gengivelsen. Den ovale billedflade er beskåret fri af rammen. -->
+    <!-- metadata checked: 2027-01-02 -->
   </picture>
 </pictures>

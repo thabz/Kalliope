@@ -7,19 +7,23 @@
     <note type="credits" editorial="true">Bidrag fra Pernille og Morten Barfoed.</note>
   </notes>
   <pictures>
-    <picture src="1899-p1.jpg">Titelbladet til <i>Tusmørkets Stemmer</i> (1899) lyder ,,Michael Agerskov / Tusmørkets Stemmer / Digte // Kjøbenhavn / Bucsh &amp; Wisbech / S. L. Møllers Bogtrykkeri / 1899''.</picture>
+    <picture src="1899-p1.jpg">Titelbladet til <i>Tusmørkets Stemmer</i> (1899) lyder ,,Michael Agerskov / Tusmørkets Stemmer / Digte // Kjøbenhavn / Busch &amp; Wisbech / S. L. Møllers Bogtrykkeri / 1899''.</picture>
   </pictures>
-  <source facsimile="115308038434-color.pdf" facsimile-pages-num="59" facsimile-pages-offset="5">Michael Agerskov: <i>Tusmørkets Stemmer</i>, Bucsh &amp; Wisbech, Kbh., 1899.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115308038434-color.pdf" facsimile-pages-num="59" facsimile-pages-offset="5">Michael Agerskov: <i>Tusmørkets Stemmer</i>, Busch &amp; Wisbech, Kbh., 1899.</source>
+  <pagebreaks/>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:19:40+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
 <text id="agerskov2025040701">
 <head>
-  <title>Døden og Drømmen -</title>
+  <title>Døden og Drømmen —</title>
   <firstline>Døden og Drømmen mødtes en kveld</firstline>
   <source pages="5-6"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -38,10 +42,10 @@ Og Drømmen tyst gennem skoven drog,
 og Døden tyst gennem skoven drog,
     men rosen den brød han ikke.
 
-Sådan må den stå og græde hver kveld,
+<pb n="6" facs="010.jpg"/>Sådan må den stå og græde hver kveld,
     når dagen vil gå at sove,
 tør ej forlade det mumlende væld
-    her i de susende skove. - - -
+    her i de susende skove. — — —
 
 Det sagn, det sagn drog vidt over sø
     om rosens brændende længsel:
@@ -53,16 +57,16 @@ den turde ej drømme, den kunde ej dø,
 
 <text id="agerskov2025040702">
 <head>
-  <title>Solen er nede -</title>
+  <title>Solen er nede —</title>
   <firstline>Solen er nede, de skumrende skove</firstline>
   <source pages="7"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Solen er nede, de skumrende skove
 tegner mod himlen en takket rand;
-livet og dagen og søen vil sove
+livet og dagen og søen vil sove,
 sove sig ind i drømmenes land.
 
 Hvor stille, hvor stille! den disige varme
@@ -80,10 +84,10 @@ og glide på lydløse vinger bort.
 
 <text id="agerskov2025040703">
 <head>
-  <title>Nu gløder den tavse aften -</title>
+  <title>Nu gløder den tavse aften —</title>
   <firstline>Nu gløder den tavse aften</firstline>
   <source pages="8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -106,10 +110,10 @@ intet håber og tror.
 
 <text id="agerskov2025040704">
 <head>
-  <title>Jeg så de segnende blade -</title>
+  <title>Jeg så de segnende blade —</title>
   <firstline>Jeg så de segnende blade</firstline>
   <source pages="9-10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -127,7 +131,7 @@ jeg tror, jeg kaldte det eengang mit hjem;
 og dèr stod blomster, jeg kendte,
 visnede blomster på enge.
 
-Jeg plukked med famlende hænder
+<pb n="10" facs="014.jpg"/>Jeg plukked med famlende hænder
 hvad end at samle var værdt;
 da klaged de små: vi dør, mens du drømte så længe.
 »Klag ej! at leve er mere svært:
@@ -142,12 +146,12 @@ brustne mit hjertes strenge.«
   <title>Junidugg</title>
   <firstline>Det var de vilde roser</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Det var de vilde roser,
-    Som nikked i alle hegn;
+    som nikked i alle hegn;
 det var den døende dagglans,
     som lysned den tavse egn.
 
@@ -162,7 +166,7 @@ hulked mig her imøde
     en lydstille junikveld.
 
 Og alle de knugende sorger
-    og dagens tunge læs
+    og dagenes tunge læs
 løste sig op i roser
     og junidugg over græs.
 </poetry>
@@ -174,7 +178,7 @@ løste sig op i roser
   <title>Aften</title>
   <firstline>Nu har jeg vandret den lange dag</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -183,7 +187,7 @@ af møde tidt var jeg ved at segne;
 nu står jeg ene ved aftenstide
 i fjerne, sælsomme skumringsegne.
 
-Og så - - ja hvor fører vejen hen
+Og så — — ja hvor fører vejen hen
 bag tågen hisset! jeg ved det ikke.
 Om det er livet, om det er døden,
 som stirrer på mig med dunkle blikke.
@@ -197,7 +201,7 @@ som stirrer på mig med dunkle blikke.
   <firstline>Jeg sidder tavs på havets lange dæmning</firstline>
   <source pages="13"/>
   <keywords>ritornel</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -206,7 +210,7 @@ rød aftenhimlen står, og havet nynner,
 og føder i min sjæl en sælsom stemning.
 
 Og ud jeg stirrer mod den fjerne mængde
-af røde uvejrssky’r – fortættet bloddamp -
+af røde uvejrssky’r — fortættet bloddamp —
 og bølgerne er blanke, blodbestænkte.
 
 Havfladen er et purpurstrålebundt,
@@ -214,7 +218,7 @@ isprængt med guld; og dèr, hvor det er klarest,
 driver en druknet hund, sorthåret, rundt.
 
 Dèr midt i strømmen står en kulsort skygge
-- en båd, hvor en matros vemodig synger
+— en båd, hvor en matros vemodig synger
 om nyfødt håb og svunden elskovslykke.
 
 Og denne poesi, som mod mig vælder,
@@ -229,7 +233,7 @@ og flagrer over sø som ritorneller.
   <title>Folkevise</title>
   <firstline>Døden kommer, når dag ta’r slut</firstline>
   <source pages="14-15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -237,47 +241,47 @@ og flagrer over sø som ritorneller.
         og lyset lakker af land;
     Døden byder både store og små,
         hver en kvinde og mand.
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 
     Døden trommer på værtshusdør;
         øllet dovner i krus.
     Tavst han gør i fattigmands bo
         og i den riges hus,
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 
     Døden mejer den unge ned,
         viger den gamle forbi.
     Døden rider en lydløs hest,
         kender både vej og sti.
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 
-    Liden små-jomfru med ungersvend
+<pb n="15" facs="019.jpg"/>    Liden små-jomfru med ungersvend
         vandrer i rosers lund,
     skælver og kender den tavse Død,
         som mindede hendes mund.
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 
     Døden leger med kroners guld,
         spiller med sceptre boldt.
     Døden har sig et lidet kammers,
         dèr er der sort og koldt.
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 
     Døden kommer, når dag ta’r slut
         og lyset lakker af land.
     Herre Gud nåde os store og små,
         hver en kvinde og mand.
-- Duggen driver og dagen dør og skumring det vorder så vide.
+— Duggen driver og dagen dør og skumring det vorder så vide.
 </poetry>
 </body>
 </text>
 
 <text id="agerskov2025040709">
 <head>
-  <title>En have af liljer -</title>
+  <title>En have af liljer —</title>
   <firstline>En have af liljer, en liljebleg have jeg ved</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -304,7 +308,7 @@ dog følger min hjemløse sjæl den med gråd herinde.
   <title>Egen og fuglen</title>
   <firstline>Egen stander så ensom</firstline>
   <source pages="17-18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -314,7 +318,7 @@ Dybt ned dens rødder række,
 hvor de evige kilder gå.
 
 Og i dens krone synger
-en fugl – hvo ved dens navn!
+en fugl — hvo ved dens navn!
 så smertelig ensomt den synger
 om ensomme længsler og savn.
 
@@ -323,7 +327,7 @@ når folk forbi egen gå,
 da stå de stille og lytte,
 men kan ej den sang forstå.
 
-- - Jeg selv har eengang kendt mig
+<pb n="18" facs="022.jpg"/>— — Jeg selv har eengang kendt mig
 med disse sange i slægt;
 jeg selv var eengang knuget
 af sælsomme tankers vægt.
@@ -346,7 +350,7 @@ og skrev med mit hjerteblod.
   <title>Alfen</title>
   <firstline>Har jeg da glemt dig, min lille alf</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -370,10 +374,10 @@ så nynner jeg sjæleangsten til ro
 
 <text id="agerskov2025040712">
 <head>
-  <title>Den hvide, vilde svane -</title>
+  <title>Den hvide, vilde svane —</title>
   <firstline>Den hvide, vilde svane, den store, farende fugl</firstline>
   <source pages="20-21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -390,9 +394,9 @@ med brogede blomsters skare.
 Da kom den til det grå land,
 den stakkels vilde svane.
 Da sang den over det grå land
-alle sine dejlige sange.
+alle sine dejligste sange.
 
-Men ingen hørte på svanens sang;
+<pb n="21" facs="025.jpg"/>Men ingen hørte på svanens sang;
 den blev så træt og forglemte tilsidst at synge;
 stum og tavs den sænked sig ned
 i sorgens knugende slummer.
@@ -414,16 +418,16 @@ din død fast ingen begræder.
 
 <text id="agerskov2025040713">
 <head>
-  <title>Over de store floder -</title>
+  <title>Over de store floder —</title>
   <firstline>Over de store floder</firstline>
   <source pages="22-23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Over de store floder
 driver en hær af rosenfarvede skyr;
-ingen sol, ingen vind - -
+ingen sol, ingen vind — —
 men store dråber, een for een,
 den røde skyfloks de blege tårer
 lader vandfladen skælve,
@@ -436,10 +440,10 @@ i hendes mørke, brændende blik er dulgt
 alverdens sugende længsler,
 længsel mod lykke og liv.
 
-Hun strækker sine arme mod skyerne ud
-- fortvivlet, fortvivlet.
+<pb n="23" facs="027.jpg"/>Hun strækker sine arme mod skyerne ud
+— fortvivlet, fortvivlet.
 Og de røde skyer de gråner,
-og tågen bliver tæt - -
+og tågen bliver tæt — —
 en tåge, aldrig sol aldrig vind tør flænge.
 Og ingen er der at trøste den hulkende,
 her ved de store floder.
@@ -452,7 +456,7 @@ her ved de store floder.
   <title>Tre liljer</title>
   <firstline>Der står tre liljer</firstline>
   <source pages="24-25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -470,25 +474,25 @@ Og driver duggen mig i mit hår,
 så går jeg hen, hvor liljerne står;
 ingen kan spejde,
 nu skumringen fødes:
-Den røde er for et kys til fals,
+<pb n="25" facs="029.jpg"/>Den røde er for et kys til fals,
 den blå vil hænge sig om min hals;
 men kun den hvide, den hvide
-ak den tør jeg ikke bryde - - -
+ak den tør jeg ikke bryde — — —
 
-- - Der står tre liljer.
+— — Der står tre liljer.
 </poetry>
 </body>
 </text>
 
 <text id="agerskov2025040715">
 <head>
-  <title>Tre golgatha-kors -</title>
+  <title>Tre golgatha-kors —</title>
   <firstline>Tre golgatha-kors i mit syge sind</firstline>
   <source pages="26"/>
   <places>
     <place ref="golgotha" relation="subject" primary="true"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -520,7 +524,7 @@ Korsfæstede billed, du lever endnu,
   <title>Gartner og blomst</title>
   <firstline>Der gik en stille gartner</firstline>
   <source pages="27-29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -539,7 +543,7 @@ uanet, usået,
 syg fra fødslen,
 en sælsom urt.
 
-Men den stille, kærlige gartner
+<pb n="28" facs="032.jpg"/>Men den stille, kærlige gartner
 glemte for den
 alle de andre.
 De visned og døde
@@ -551,16 +555,16 @@ Tidsler og hæsligt ukrudt kvalte dem.
 Selv sad han bøjet,
 tabt i evig beskuen,
 og vented, at den blodrøde blomst
-skulle åbne sit bæger.
+skulde åbne sit bæger.
 
 Den nat det skete
-- en skælvende, månelys nat -
+— en skælvende, månelys nat —
 da var det forbi.
 Den åbned sit bæger
 kun for at dø,
 den syge, blodrøde blomst.
 
-»Du stakkels gartner,
+<pb n="29" facs="033.jpg"/>»Du stakkels gartner,
 våren vil komme forgæves,
 solen vil skinne forgæves
 over din store
@@ -576,14 +580,14 @@ for en eneste dødsdømt blomst?«
   <title>Fred</title>
   <firstline>Se nu lysner atter</firstline>
   <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Se nu lysner atter
 alt med vårgrøn silke!
 se nu foldes blade
-ud på spæde stilke!
+ud paa spæde stilke!
 
 Gennem livet strømmer
 vårens unge toner;
@@ -603,14 +607,14 @@ nu i skumringsstunden.
   <title>Den fremmede have</title>
   <firstline>I den fremmede haves sælsomt snoede gange</firstline>
   <source pages="31-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 I den fremmede haves sælsomt snoede gange,
-Mellem blødende valmu og blege liljers hvidt,
+mellem blødende valmu og blege liljers hvidt,
 gik jeg og lytted til sjælens tavse sange
-- min stakkels sjæl, der havde grædt så tidt.
+— min stakkels sjæl, der havde grædt så tidt.
 
 I den fremmede have mødte jeg en kvinde.
 »Hvad vil du i min verden? hvi kommer du her?«
@@ -620,17 +624,17 @@ Tyst som i drømme vi vandrede derinde.
 Dog i det fjerne brusen af en flod der lyder,
 suser med sorg, rinder med gråd.
 Hvorhen den flod strømmer? hvorhen den flod flyder?
-hvo ved det - - ingen ved det - - ingen ved råd.
+hvo ved det — — ingen ved det — — ingen ved råd.
 
-Og det lider mod fald. Nu visne alle blommer
+<pb n="32" facs="036.jpg"/>Og det lider mod fald. Nu visne alle blommer
 i den store fremmede have. Året skrider frem.
 »Elskede, se dig ud, høsten kommer;
-her tør vi ikke blive – vi vil vandre hjem«.
+her tør vi ikke blive — vi vil vandre hjem«.
 
 »Og hør du blege færgemand ved disse strande,
 før os over os to, vær ikke sen!«
 Da mumled det og trued fra de sorte vande:
-»hende vil vi bære – hisset ventes kun een«.
+»Hende vil vi bære — hisset ventes kun een«.
 
 Men i den fremmede have må jeg ensom græde;
 natten stunder, og så lidet jeg ved,
@@ -645,7 +649,7 @@ min livsens sol, min sommer, min kærlighed.
   <title>På havet</title>
   <firstline>Min lette robåd drev</firstline>
   <source pages="33-35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -654,7 +658,7 @@ henover store, sælsomt øde vande.
 Svagtbuet, grænseløs lå havets flade,
 man kendte ej, hvor hav og himmel mødtes.
 Og nu ved kveld, da skyerne blev røde,
-det synes fast, som båden varsomt skar
+det syntes fast, som båden varsomt skar
 en sæbebobles fugtig-kælne hud,
 med glans af alle skære farvers møde,
 et tavsere, et mere magisk billed
@@ -662,12 +666,13 @@ af himlens drømmefødte dejlighed.
 
 Men ned i havets dyb
 når lyset ikke; dèr er evigt mørke.
+
 O vide hav, o høje, tavse himmel!
 så giv mig da den herlighed, I lover;
-hvor er den dulgt, den rigdom, I forjætter?
-den er jo til, den må jo være til - -
-på andre steder – bag den røde skymur,
-bag sæbeboblens hud - - ja bagved, bagved.
+<pb n="34" facs="038.jpg"/>hvor er den dulgt, den rigdom, I forjætter?
+den er jo til, den må jo være til — —
+på andre steder — bag den røde skymur,
+bag sæbeboblens hud — — ja bagved, bagved.
 
 Men senere den kveld
 da fødtes hvide skikkelser af havet;
@@ -686,12 +691,12 @@ når lyset ikke; dèr er evigt mørke.
 
 I hvide måger, vil I vare mig?
 Jeg hører eders skrig,
-der klinger som en hæs, afskylig latter.
+<pb n="35" facs="039.jpg"/>der klinger som en hæs, afskylig latter.
 Og alle vande stønner.
 Og alle farver dø.
 De hvide tåger flosser og forsvinder.
-Og dèr er stormen - - - -
-- - - - - i min lette båd
+Og dèr er stormen — — — —
+— — — — — i min lette båd
 jeg driver over havet, ind i natten.
 </poetry>
 </body>
@@ -699,10 +704,10 @@ jeg driver over havet, ind i natten.
 
 <text id="agerskov2025040720">
 <head>
-  <title>Som alle floder -</title>
+  <title>Som alle floder —</title>
   <firstline>Som alle floder ud i havet strømme</firstline>
   <source pages="36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -721,7 +726,7 @@ og hver en drøm, som ej kan klarhed få,
 og alle rige sjæles rige tanker
 skal snart sit ophav skue og forstå.
 
-Så strøm kun frejdig frem du sjælens bølge
+Så strøm kun freidig frem du sjælens bølge
 af stærke drømme, længsler, håb og savn;
 strøm frem, til eengang kærlig dig skal dølge
 gud evigheds uendelige favn.
@@ -734,7 +739,7 @@ gud evigheds uendelige favn.
   <title>Ved kirken</title>
   <firstline>O denne nynnen fra fjerne have</firstline>
   <source pages="37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -756,7 +761,7 @@ en livets sang for os levende to.
   <title>December</title>
   <firstline>Over denne sorte, tomme egn</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -773,7 +778,7 @@ også var mit eget livs farvel.
 Nej jeg er jo ung, skal leve, handle,
 vende, hvad jeg fejled, om til ret;
 jeg skal virke i en livets gerning,
-virke – jeg, som er så dødsenstræt.
+virke — jeg, som er så dødsenstræt.
 
 Ak min gud, hvor er det tungt at bie
 her på denne kolde, mørke kyst;
@@ -788,7 +793,7 @@ når en længsel skriger i èns bryst.
   <title>Natterædsel i skoven</title>
   <firstline>Der strømmer nat, der bruser nat imod mig ind</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -800,9 +805,9 @@ En iskold vind
 rusker i de høje trætoppe.
 En vådklam vinge eller hånd
 rører min kind;
-en lugt af trøske - - - eller af lig
+en lugt af trøske — — — eller af lig
 slår mig imøde
-- - - - - - -
+<nonum>— — — — — — —</nonum>
 Min gud, min gud, hvis i nat jeg døde.
 </poetry>
 </body>
@@ -813,7 +818,7 @@ Min gud, min gud, hvis i nat jeg døde.
   <title>Bulmeurt</title>
   <firstline>Liggrå blomst!</firstline>
   <source pages="40-41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -831,7 +836,7 @@ som de hælder i dit bæger,
 at alt levende skal dø,
 som drikker af din kalk.
 
-Men jeg har kendt
+<pb n="41" facs="045.jpg"/>Men jeg har kendt
 en såre ulykkelig mand;
 hans sjæl vilde læske sig
 ved dine liglæber,
@@ -847,11 +852,11 @@ og dæmonerne hans hjerte.
 
 <text id="agerskov2025040725">
 <head>
-  <title>Dengang jeg så -</title>
+  <title>Dengang jeg så —</title>
   <firstline>Dengang jeg så mig ør og svimmel</firstline>
   <source pages="42"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -880,17 +885,17 @@ og vinternøgne pilehegn.
 
 <text id="agerskov2025040726">
 <head>
-  <title>Jeg smykker mig -</title>
+  <title>Jeg smykker mig —</title>
   <firstline>Jeg smykker mig et helgenskrin</firstline>
   <source pages="43-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Jeg smykker mig et helgenskrin
     for mine kærlighedssange,
-relikvier af sorg og fryd - - -
-    - - ak mine kærlighedssange.
+relikvier af sorg og fryd — — —
+    — — ak mine kærlighedssange.
 
 Det helgenskrin vil jeg stille hen
     i fred for pøbelens hænder
@@ -899,10 +904,10 @@ dybt i mit hjertes tempelhal,
 
 Da vil der komme en jomfru did,
     på valfart, i hvide klæder.
-To brændende tårer fælder hun -
+To brændende tårer fælder hun —
     den jomfru, den jomfru græder.
 
-Så går hun. Atter skrinet står
+<pb n="44" facs="048.jpg"/>Så går hun. Atter skrinet står
     længe ensomt derinde,
 til der kommer en vårdag, vild og klar,
     med stærke, susende vinde.
@@ -914,8 +919,8 @@ de knuser mit hjertes helgenskrin
 
 spreder dem vide, spreder dem langt
     som støv over alle vange;
-dog nogle tør stige i himlen ind - -
-    - - - - - - - - -
+dog nogle tør stige i himlen ind — —
+    <nonum>— — — — — — — — —</nonum>
     ak mine kærlighedssange!
 </poetry>
 </body>
@@ -923,10 +928,10 @@ dog nogle tør stige i himlen ind - -
 
 <text id="agerskov2025040727">
 <head>
-  <title>Af mestren for</title>
+  <title>Af mestren for —</title>
   <firstline>Af mestren for den store harmoni</firstline>
   <source pages="45-46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -943,9 +948,9 @@ igennem tiderne de hastigt skridende.
 Dog som jeg ud mod sandhedsbjerget vandred
 fra drømmerigets vege tågeglans,
 da falmede min dragt, da sønderreves
-min skønne klædning – sært den blev forandret.
+min skønne klædning — sært den blev forandret.
 
-Nu spotter man mig, stirrer på mig prøvende;
+<pb n="46" facs="050.jpg"/>Nu spotter man mig, stirrer på mig prøvende;
 jeg står jo næsten nøgen; hvor jeg fryser!
 jeg blues for mig selv, men mest for hende,
 som kommer dèr så angst, så sky og tøvende.
@@ -959,13 +964,13 @@ som kommer dèr så angst, så sky og tøvende.
   <firstline>Hvor tungt at være lænket her til fjeldet</firstline>
   <source pages="47"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvor tungt at være lænket her til fjeldet;
 forgæves kæmper jeg, forgæves vrider
-jeg kroppen og i mine lænker slider - -
+jeg kroppen og i mine lænker slider — —
 jeg synker sammen, træt og overvældet.
 
 Og på mit hjerte sidder der et minde
@@ -986,15 +991,15 @@ og stirrer mig i øjet, til jeg græder.
 
 <text id="agerskov2025040729">
 <head>
-  <title>Så mangt et kostbart -</title>
+  <title>Så mangt et kostbart —</title>
   <firstline>Så mangt et kostbart, beskrevet blad</firstline>
   <source pages="48"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Så mangt et kostbart, beskrevet blad
-    I mit hjertes brogede bog
+    i mit hjertes brogede bog
 blev jeg nødt til at søndre og kaste hen
     som skarn i den mørkeste krog.
 
@@ -1003,7 +1008,7 @@ Da kom du, og med guld-stift du skrev
 om livets jubel og livets fred
     for to lykkeberuste sind.
 
-O, elskede, skriv – bliv ikke træt
+O, elskede, skriv — bliv ikke træt
     før bogens det sidste blad!
 og er alt så endt, da give Gud,
     at end vi må følges ad.
@@ -1016,7 +1021,7 @@ og er alt så endt, da give Gud,
   <title>Mørkning</title>
   <firstline>Og sidder i mørkningsstunden</firstline>
   <source pages="49"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1045,10 +1050,10 @@ og bliver en jævn lille sætning:
 
 <text id="agerskov2025040731">
 <head>
-  <title>Det lider mod lys -</title>
+  <title>Det lider mod lys —</title>
   <firstline>Det lider mod lys, det stunder mod vår</firstline>
   <source pages="50"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1064,8 +1069,8 @@ i de stride, isfyldte strømme.
 
 Det stunder mod vår, det lider mod lys,
 i flammer står morgenrøden;
-jeg aner – jeg kender fornyelsens gys,
-til livet med sejr - - eller døden!
+jeg aner — jeg kender fornyelsens gys,
+til livet med sejr — — eller døden!
 </poetry>
 </body>
 </text>

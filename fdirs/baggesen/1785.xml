@@ -13,7 +13,7 @@
   <pictures>
     <picture type="titlepage" src="1785-p1.jpg"><transcription>Comiske / Fortællinger / af / Jens Baggesen. / --- Ubi qvid datur otî / Illudo chartis; hoc est mediocribus illis / Ex vitiis unum. - / Horat. / Kiøbenhavn, 1785. / Trykt hos August Friderich Stein.</transcription></picture>
   </pictures>
-  <source facsimile="115308040544_color" facsimile-pages-num="228" facsimile-pages-offset="28">Jens Baggesen: <i>Comiske Fortællinger</i>, Kbh., 1785.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" facsimile="115308040544_color" facsimile-pages-num="228" facsimile-pages-offset="28">Jens Baggesen: <i>Comiske Fortællinger</i>, Kbh., 1785.</source>
 </workhead>
 <workbody>
 
@@ -49,7 +49,7 @@ Ikke blot at imodtage, men ogsaa efter Evne at meddeele Glæde, er en Pligt, som
   <title>Poesiens Oprindelse</title>
   <firstline>Engang i denne Verdens unge Dage</firstline>
   <notes>
-    <note editorial="true">Titelbladets motto er fra Ovids <xref poem="ovid2026083015,316-317"/>.</note>
+    <note editorial="true">Titelbladets motto er fra Ovids <xref poem="ovid2026083015" verses="316-317"/>.</note>
   </notes>
   <pictures>
     <picture src="baggesen2001060801a.jpg">Titelblad til <i>Poesiens Oprindelse</i> fra <i>Comiske Fortællinger</i> (1785).<br/>Poesiens Oprindelse. / - - Sunt, qui non corpora tantum, / Verum animos etiam valeant mutare liquores. / Ovid.</picture>
@@ -987,10 +987,10 @@ Hvor vilde jeg da vis paa Digter-Krandsen være!
   <title>Katten, eller Elskovs Magt</title>
   <firstline>De kiere Katte er' slet ikke mine Folk</firstline>
   <notes>
-    <note editorial="true">Citatet ,,Militat omnis amans et habet sua Castra Cupido'' er fra Ovids <xref poem="ovid2026083016,1"/>.</note>
-    <note editorial="true">Citatet ,,Nec sterilis locus ullus ita est'' er fra Ovids <xref poem="ovid2026083023,3-4"/>.</note>
-    <note editorial="true">Citaterne ,,Mars videt hanc'' og ,,Et sua divina furta fefellit ope'' er fra Ovids <xref poem="ovid2026083017,21-22"/>.</note>
-    <note editorial="true">Titelbladets motto er fra Lygdamus’ <xref poem="lygdamus2026103102,13-17"/>, overleveret i Tibuls tredje bog.</note>
+    <note editorial="true">Citatet ,,Militat omnis amans et habet sua Castra Cupido'' er fra Ovids <xref poem="ovid2026083016" verses="1"/>.</note>
+    <note editorial="true">Citatet ,,Nec sterilis locus ullus ita est'' er fra Ovids <xref poem="ovid2026083023" verses="3-4"/>.</note>
+    <note editorial="true">Citaterne ,,Mars videt hanc'' og ,,Et sua divina furta fefellit ope'' er fra Ovids <xref poem="ovid2026083017" verses="21-22"/>.</note>
+    <note editorial="true">Titelbladets motto er fra Lygdamus’ <xref poem="lygdamus2026103102" verses="13-17"/>, overleveret i Tibuls tredje bog.</note>
   </notes>
   <pictures>
     <picture src="baggesen2002110103.jpg">Titelblad til <i>Katten, eller Elskovs Magt</i> fra <i>Comiske Fortællinger</i> (1785).<br/>Katten, / eller / Elskovs Magt. / - - - -  Ille ferocem / Contudit, et dominae misit in arbitrium. / Armeniae tigres et fulvos ille leones / Vicit et indomitis mollia corda dedit. / Haec Amor, et majora valet. - - / Tibull.</picture>
@@ -1229,7 +1229,7 @@ Min fromme Læser nu ret strax at vide faaer.
 Saa sættes: (Forord volder ingen Trætte)
 At Heltemod bestaaer deri
 At leve, naar man kan - og døe som <b>Vessels</b> Mette,
-Som Grethe, Jesper eller Skrædderen:<note editorial="true">Se Wessels <a work="wessel/1772">Kierlighed uden Strømper</a>.</note>
+Som Grethe, Jesper eller Skrædderen:<note editorial="true">Se Wessels <a work="wessel/1772"><i>Kierlighed uden Strømper</i></a>.</note>
 Det er at sige, at staae op igien;
 Thi døe er ingen Sag - det kan jo paa min Ære
 Hvem det skal være;
@@ -1717,7 +1717,7 @@ Derfor fra Tordneren paa Kiæven af <i>Neptun</i>,<note><poetry lang="la">
 - - - - voce, manuque
 Compressit murmura.
 </poetry>
-<a poem="ovid2026083001,205-206">Ovid. Metam. I. 205.</a></note>
+<a poem="ovid2026083001" target-verses="205-206">Ovid. Metam. I. 205.</a></note>
 Som sad ham nærmest, ,,Hold, jeg siger jer, hold Mund!''
 Electrisk denne drøie Næsestyver
 Forplantede sig om den heele Disk,
@@ -1749,7 +1749,7 @@ For Blomster saae jeg Snee, og for Hyrdinder Krager,<note><poetry lang="la">
 Maenala transieram latebris horrenda ferarum
 Et cum Cylleno gelidi pineta Lycei.
 </poetry>
-<a poem="ovid2026083001,216-217">Metam. I. 216.</a></note>
+<a poem="ovid2026083001" target-verses="216-217">Metam. I. 216.</a></note>
 I Sump til Knæerne jeg stundom maatte gaae
 Og takke Gud jeg havde Støvler paa;
 Mod Aften kom jeg endelig til Byen:
@@ -1779,7 +1779,7 @@ De brændte med. Han selv forskrækket fløi<note><poetry lang="la">
 - - - - ego vindice flamma
 In dominum dignosque everti tecta Penates.
 </poetry>
-<a poem="ovid2026083001,230-231">Met. I. 230.</a></note>
+<a poem="ovid2026083001" target-verses="230-231">Met. I. 230.</a></note>
 Fra Bordet i den græsselige Støi
 Langt ud i Skoven, hvor han nu betuder
 Sit Atheisterie, sig selv dog immer lig,
@@ -1809,7 +1809,7 @@ Saa spørge de ham ad, som en passant,
 Hvem der skal offre nu? skal Rovdyr den beboe?''<note><poetry lang="la">
 - ferïsne paret populandas tradere terras?
 </poetry>
-<a poem="ovid2026083001,249">Met. I. 249.</a></note>
+<a poem="ovid2026083001" target-verses="249">Met. I. 249.</a></note>
 
     De kiere Guder i den guddommelige Pande,
 (Ifald man Krøniken skal troe,)
@@ -2001,7 +2001,7 @@ De giorde i syv otte Dage
 Ei andet end det alt i Øiesyn at tage;<note editorial="true"><poetry lang="la">
 Mirantur sub aqua lucos etc.
 </poetry>
-<a poem="ovid2026083001,301">Met. I. 301.</a></note>
+Ovids <i>Metamorphoses</i>, <xref poem="ovid2026083001" verses="301"/>.</note>
 <i>Tritonerne</i> ved denne Leilighed
 Fik meget Arbeid, Møie, Slæb og Sveed
 Med alle Lig, saa hurtig som de kunde
@@ -2030,7 +2030,7 @@ Hvem Bølgen ikke naaer opsluger Hungeren.<note><poetry lang="la">
 - - - quibus unda pepercit,
 Illos longa domant inopi jejunia victu.
 </poetry>
-<a poem="ovid2026083001,311-312">Met. I. 311.</a></note>
+<a poem="ovid2026083001" target-verses="311-312">Met. I. 311.</a></note>
 
     Fortællende Gudinde! sig du mig
 En Lignelse, som her kan passe sig;
@@ -2128,7 +2128,7 @@ Den anden Deel ærbødigst at frembære.
   <linktitle>Jeppe</linktitle>
   <notes>
     <note editorial="true">Titelbladet til <i>Jeppe. Et Eventyr</i> lyder ,,Jeppe. / Et Eventyr. / - - - - d'une voix légere / Passer du grave au doux, du plaisant au sévere. / Boileau. l'art poet. Ch. I. v. 76.''</note>
-    <note editorial="true">Cf. Boileau: <xref poem="boileau2002122601,75-76"/>.</note>
+    <note editorial="true">Cf. Boileau: <xref poem="boileau2002122601" verses="75-76"/>.</note>
   </notes>
   <source pages="101-196" />
 </head>

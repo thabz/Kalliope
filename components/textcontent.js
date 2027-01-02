@@ -130,8 +130,9 @@ const renderXmlString = (inputString) => {
       );
     } else if (node.hasAttribute('poem')) {
       const textId = node.getAttribute('poem');
+      const target = node.getAttribute('target-verses') ?? node.getAttribute('verses');
       return handle_link(
-        Links.textURL(lang, textId),
+        Links.textURL(lang, textId, target),
         handle_nodes(node.childNodes)
       );
     } else if (node.hasAttribute('text')) {
@@ -246,11 +247,12 @@ const renderXmlString = (inputString) => {
       case 'resetnum':
         return handle_nodes(node.childNodes);
       case 'asterism': {
-        const glyph = '\u2042';
+        const variant = node.getAttribute('variant');
+        if (variant == null || variant === '') return <span key={keySeq++}>⁂</span>;
         return (
-          <center key={keySeq++} style={{ display: 'block', width: '100%' }}>
-            {glyph}
-          </center>
+          <span key={keySeq++} className={`asterism ${variant}`} aria-label="⁂">
+            *<span>*</span>*
+          </span>
         );
       }
       case 'block-center':
@@ -454,14 +456,18 @@ const renderXmlString = (inputString) => {
         const note = node.cloneNode(true);
         const first = note.firstChild;
         const editorial = node.getAttribute('editorial') === 'true';
-        const authorMarker = editorial === false && first?.nodeType === 3
+        const author = node.hasAttribute('author_name') ? {
+          name: node.getAttribute('author_name'),
+          label: node.getAttribute('author_label'),
+        } : null;
+        const authorMarker = author == null && editorial === false && first?.nodeType === 3
           ? first.textContent.match(/^\s*(\*+(?:\))?)\s*/)?.[1] ?? null
           : null;
         if (authorMarker != null) {
           first.textContent = first.textContent.replace(/^\s*\*+(?:\))?\s*/, '');
         }
         const noteContent = handle_nodes(note.childNodes);
-        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} editorial={editorial} />;
+        return <Footnote key={keySeq++} text={noteContent} authorMarker={authorMarker} author={author} editorial={editorial} />;
       }
       case 'sc':
         return (
@@ -603,7 +609,9 @@ const TextContent = (props) => {
     } else {
       rendered = replaceHyphens(l[0]);
       if (rendered.trim().length === 0) {
-        if (type === 'prose') {
+        const besideRule = contentHtml[i - 1]?.[1]?.hr === true ||
+          contentHtml[i + 1]?.[1]?.hr === true;
+        if (type === 'prose' && besideRule === false) {
           className += ' half-height-blank';
         }
         rendered = <br />;
@@ -657,6 +665,9 @@ const TextContent = (props) => {
       );
     } else if (lineOptions.hr) {
       className += ' poem-line poem-hr';
+      if (contentHtml[i - 1]?.[0] === '' && contentHtml[i + 1]?.[0] === '') {
+        className += ' spaced-rule';
+      }
       return (
         <div className={className} key={keyPrefix + i}>
           {rendered}
@@ -693,6 +704,7 @@ const TextContent = (props) => {
     epigraphClassName = 'blockquote';
   }
 
+  const chineseLayout = options.writingMode === 'horizontal-tb' ? 'horizontal-chinese' : 'vertical-chinese';
   let smallClassName = '';
   if (type === 'epigraph' || options.fontSize === 'small') {
     smallClassName = ' small';
@@ -702,7 +714,7 @@ const TextContent = (props) => {
     <div
       style={style}
       className={[className, smallClassName, epigraphClassName, centeredProseClassName,
-        type === 'poetry' && contentLang === 'zh' ? 'vertical-chinese' : null]
+        type === 'poetry' && contentLang === 'zh' ? chineseLayout : null]
         .filter((a) => a != null)
         .join(' ')}
       lang={contentLang}
@@ -836,6 +848,15 @@ const TextContent = (props) => {
           padding-bottom: 3px;
           margin-left: 0 !important;
         }
+        :global(.poem-hr.spaced-rule) {
+          padding-bottom: 0;
+        }
+        :global(.poem-hr.spaced-rule::before) {
+          display: none;
+        }
+        :global(.poem-hr.spaced-rule hr) {
+          margin-block: 0;
+        }
         :global(.last-highlighted-line) {
           border-bottom: 1px solid rgb(238, 232, 213);
         }
@@ -844,6 +865,13 @@ const TextContent = (props) => {
           width: calc(100%-7em);
           margin-left: 7em;
           text-indent: -7em;
+        }
+        :global(.horizontal-chinese .inner-poem-line) {
+          margin-left: 0;
+          text-indent: 0;
+          max-width: 100%;
+          word-break: keep-all;
+          overflow-wrap: anywhere;
         }
         :global(.block.vertical-chinese) {
           writing-mode: vertical-rl;
@@ -878,6 +906,18 @@ const TextContent = (props) => {
           width: 100%;
           text-indent: 0;
           margin-left: 0;
+        }
+        :global(.asterism) {
+          display: inline-flex;
+          justify-content: space-between;
+          width: 5em;
+          vertical-align: middle;
+        }
+        :global(.asterism.raised > span) {
+          transform: translateY(-0.3em);
+        }
+        :global(.asterism.lowered > span) {
+          transform: translateY(0.3em);
         }
         :global(.centered-text) {
           text-align: center;

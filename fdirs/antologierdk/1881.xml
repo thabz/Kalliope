@@ -9,7 +9,7 @@
   <pictures>
     <picture type="titlepage" src="1881-p1.jpg"><transcription>100 Sange til Brug ved Foredragsmøder og andre Sammenkomster samt i Skoler. Samlede af Lauritz N. V. Balslev og M. E. Matthiessen. Første Bind. Odense. Den Miloske Boghandel. 1881.</transcription></picture>
   </pictures>
-  <source href="https://www.kb.dk/e-mat/dod/115308020230.pdf" facsimile="115308020230" facsimile-pages-num="135" facsimile-pages-offset="5">
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://www.kb.dk/e-mat/dod/115308020230.pdf" facsimile="115308020230" facsimile-pages-num="135" facsimile-pages-offset="5">
     <title>100 Sange til Brug ved Foredragsmøder og andre Sammenkomster samt i Skoler</title>
     <editor id="balslevlnv" type="editor">Lauritz N. V. Balslev</editor>
     <editor type="editor">M. E. Matthiessen</editor>
@@ -2358,11 +2358,14 @@ med dem vil vi kæmpe og sejre!
 </body>
 </text>
 
-<text id="plough2026090607" author="plough" variant="plough2001120101">
+<text id="plough2026090607" author="plough" aliases="plough2001120101">
 <head>
   <title><num>44.</num>Nordens Enhed</title>
   <subtitle>Mel. af B. Crusell.</subtitle>
   <firstline>Længe var Nordens</firstline>
+  <notes>
+    <note editorial="true">1842. Sunget i København ved et besøg af studenter fra Lund.</note>
+  </notes>
   <source pages="63"/>
   <places>
     <place ref="nordic-countries" relation="subject" primary="true"/>

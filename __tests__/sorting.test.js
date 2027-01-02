@@ -362,3 +362,23 @@ describe('poetYearSectionsByTitle', () => {
     expect(sorted).toEqual(['-50 - -26', '-25 - -1', '1 - 24']);
   });
 });
+
+describe('poet and text section headings', () => {
+  it.each([
+    ['dk', 'da', 'Aakjær', 'Å'],
+    ['dk', 'da', 'la Cour', 'L'],
+    ['gb', 'en', 'Aaron', 'A'],
+    ['is', 'is', 'Ásgrímsson', 'Á'],
+    ['se', 'sv', 'Öberg', 'Ö'],
+    ['de', 'de', 'Öberg', 'O'],
+  ])('uses the same initial for %s and %s', (country, lang, name, expected) => {
+    expect(Sorting.sectionLetter(name, Sorting.localeForCountry(country))).toBe(expected);
+    expect(Sorting.lineSectionTitleForLang(name, lang)).toBe(expected);
+  });
+
+  it('orders Swedish headings with unnamed poets last', () => {
+    const sections = ['Unknown poet', 'Ö', 'Z', 'Ä', 'Å'].map(title => ({ title }));
+    sections.sort(Sorting.sectionsByTitleForLocale(Sorting.localeForCountry('se')));
+    expect(sections.map(section => section.title)).toEqual(['Z', 'Å', 'Ä', 'Ö', 'Unknown poet']);
+  });
+});

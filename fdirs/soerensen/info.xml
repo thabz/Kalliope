@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="soerensen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Axel</firstname>
+    <lastname>Sørensen</lastname>
+    <pseudonym>—l—n</pseudonym>
+  </name>
+  <literary-periods status="unclassified" checked-on="2026-12-29" reason="De undersøgte kilder dokumenterer ingen sikker tilknytning til katalogets litterære perioder."/>
+  <!-- https://www.danskforfatterleksikon.dk/1850/SAxelSoerensenf1851.htm -->
+  <period>
+    <born>
+      <date>1851-01-17</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1920-07-26</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>Axel_Sørensen_-_forfatter</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>SAxelSoerensenf1851</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

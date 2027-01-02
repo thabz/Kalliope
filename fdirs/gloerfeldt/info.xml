@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="gloerfeldt" country="dk" nationality="dk" lang="da" type="poet">
+  <!-- Erslew, I, s. 498 og H.C. Andersen-Centret (https://andersen.sdu.dk/brevbase/brev.html?bid=20420) bruger Anton Isaac Gløerfeldt. Signatur i brevet: A: I: Gløerfelt. -->
+  <name>
+    <firstname>Anton Isaac</firstname>
+    <lastname>Gløerfeldt</lastname>
+  </name>
+  <!-- E. Juel Hansen, Slægten Gløerfeldt i Danmark, 1923, s. 9 (Anton Isach G., stud. jur.). Fodnoten henviser til Erslew I, s. 498 f. https://slaegtsbibliotek.dk/900108.pdf#page=10 -->
+  <period>
+    <born>
+      <date>1812-12-24</date>
+      <place>Burg på Femern</place>
+    </born>
+    <dead>
+      <date>1834-06-04</date>
+      <place>København</place>
+    </dead>
+  </period>
+  <literary-periods>dk-guldalder-og-romantik</literary-periods>
+</person>

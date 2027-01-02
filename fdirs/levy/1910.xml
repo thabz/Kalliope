@@ -3,10 +3,17 @@
 <workhead>
   <title>Børnevers</title>
   <year>1910</year>
+  <pagebreaks/>
+  <notes>
+    <note><i>En Del af disse Digte har tidligere været trykte i en lille Børnebog «Børnerim» med Illustrationer af VALDEMAR ANDERSEN.</i></note>
+  </notes>
   <pictures>
-    <picture src="1910-p1.jpg">Titelbladet til <i>Børnevers</i> (1910) lyder ,,Louis Levy / Børnevers // København og Kristania / Gyldendalske Boghandel / Nordisk Forlag / 1910''.</picture>
+    <picture src="1910-p1.jpg">Titelbladet til <i>Børnevers</i> (1910) lyder ,,Louis Levy / Børnevers // København og Kristiania / Gyldendalske Boghandel / Nordisk Forlag / 1910''.</picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122793687405763" facsimile="115308075886_color" facsimile-pages-num="62" facsimile-pages-offset="8">Louis Levy: <i>Børnevers</i>, Gyldendalske Boghandel, Nordisk Forlag, Kbh., 1910.</source>
+  <source facsimile-by="Det Kgl. Bibliotek" href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122793687405763" facsimile="115308075886_color" facsimile-pages-num="62" facsimile-pages-offset="8">Louis Levy: <i>Børnevers</i>, Gyldendalske Boghandel, Nordisk Forlag, Kbh., 1910.</source>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:29:46+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -15,12 +22,12 @@
   <title>Indledning til «Børnerim»</title>
   <firstline>Her bygger jeg en lille By</firstline>
   <source pages="7-8"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-<nonum><right><small>Til Bent og Gerd, Ester</small></right></nonum>
-<nonum><right><small>Susanne og Johannes.</small></right></nonum>
+<nonum><right><small><i>Til Bent og Gerd, Ester-</i></small></right></nonum>
+<nonum><right><small><i>Susanne og Johannes.</i></small></right></nonum>
 
 <i>Her bygger jeg en lille By</i>
 <i>i Sommerens grønne Gade.</i>
@@ -44,22 +51,22 @@
 
 <nonum><center>*</center></nonum>
 
-<i>Selv gaar jeg om i min lille By,</i>
+<pb n="8" facs="015.jpg"/><i>Selv gaar jeg om i min lille By,</i>
 <i>jeg gaar fra Stade til Stade</i>
 <i>under det skærmende Poppeltag</i>
 <i>i Sommerens grønne Gade.</i>
 
-<i>Jeg mærker en Duft - af Honning og Sol</i>
+<i>Jeg mærker en Duft — af Honning og Sol</i>
 <i>i Luften saa frodig stille.</i>
 <i>Den lille Verden bliver saa stor,</i>
 <i>den store Verden saa lille.</i>
 
 <i>Jeg husker Kysset, min Fader gav,</i>
 <i>jeg husker min Moders Stemme.</i>
-<i>Da ser jeg Livet - et fattigt Barn,</i>
+<i>Da ser jeg Livet — et fattigt Barn,</i>
 <i>der spørger: hvor har jeg hjemme?</i>
 
-<i>Lad Barnet spørge - hvem kender Svar?</i>
+<i>Lad Barnet spørge — hvem kender Svar?</i>
 <i>Der spørges fra hver en Celle.</i>
 <i>Det er det daglige Eventyr,</i>
 <i>som Evigheder fortælle.</i>
@@ -77,7 +84,7 @@
   <title>Aften</title>
   <firstline>I din Sæbeboble ser jeg</firstline>
   <source pages="9"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -101,7 +108,7 @@ staar vi med lidt Pibeler.
   <title>Maanen</title>
   <firstline>En Maane sank i Sundet</firstline>
   <source pages="10"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -128,7 +135,7 @@ var snappet af en Flynder.
   <title>De to Krokus</title>
   <firstline>To gule Krokus</firstline>
   <source pages="11"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -157,10 +164,10 @@ og Rod og Løg.
 
 <text id="levy2019033005">
 <head>
-  <title>Spildpadden</title>
+  <title>Skildpadden</title>
   <firstline>En Skildpadde er kun et langsomt Dyr</firstline>
   <source pages="12"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -182,7 +189,7 @@ i Skjoldet en Aften han ridser sit Navn.
   <title>Stjerneskud</title>
   <firstline>Der faldt en Stjerne</firstline>
   <source pages="13"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -209,13 +216,13 @@ fra Himlens Bue!
   <title>Prinsesse Klare</title>
   <firstline>Højt paa Kransekagens Top</firstline>
   <source pages="14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Højt paa Kransekagens Top
 staar Prinsesse Klare.
-Røde Støvler har hun paa -
+Røde Støvler har hun paa —
 Himlen hende bevare!
 
 Røde Støvler, en Hat med Fjer,
@@ -230,7 +237,7 @@ for hun har Staaltraad i Ryggen.
 
 Himlen bevare Prinsessens Liv
 og skærme hendes Vandel.
-Den kan sagtens, der har i sit Bryst
+<w>Den</w> kan sagtens, der har i sit Bryst
 en ganske almindelig Mandel.
 </poetry>
 </body>
@@ -242,7 +249,7 @@ en ganske almindelig Mandel.
   <firstline>Skarnbasse blev saa glad, saa glad</firstline>
   <source pages="15"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -266,26 +273,26 @@ og røg og spiste og drak.
 
 <text id="levy2019033009" variant="levy2019030916">
 <head>
-  <title>Den flotte Hus</title>
+  <title>Det flotte Hus</title>
   <firstline>Her bygger jeg et Hus</firstline>
   <source pages="16"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Her bygger jeg et Hus,
 min Mo'r skal bo deri.
-- Saa gaar jeg ned ad Gaden
+— Saa gaar jeg ned ad Gaden
 og kommer der forbi.
 
 Jeg banker dristig paa:
 Goddag! Goddag! Goddag!
-Nej, det er jo Jens Peter,
+— — Nej, det er jo Jens Peter,
 hvor kommer du dog fra?
 
 Jeg letter paa min Hat
 og klapper Mo'r paa Kind:
-- Kom just forbi det flotte Hus,
+— Kom just forbi det flotte Hus,
 fik Lyst at kigge ind!
 </poetry>
 </body>
@@ -296,7 +303,7 @@ fik Lyst at kigge ind!
   <title>Eventyr</title>
   <firstline>I Ægget ligger en Hvide</firstline>
   <source pages="17"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -306,7 +313,7 @@ I Blommen gror vort Eventyr,
 det pipper, naar det skal komme.
 
 Det pipper bag Æggets Skal
-- ja, kunde vi vente paa Lyden!
+— ja, kunde vi vente paa Lyden!
 Men Mo'r vil koge vort Eventyr,
 nu putter hun det i Gryden.
 </poetry>
@@ -316,13 +323,13 @@ nu putter hun det i Gryden.
 <text id="levy2019033011" variant="levy2019030915">
 <head>
   <title>Klovn</title>
-  <firstline>Klovn skal le -</firstline>
+  <firstline>Klovn skal le —</firstline>
   <source pages="18"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Klovn skal le -
+Klovn skal le —
 i Drømme græder han!
 Ud af Sengen
 i Søvne træder han.
@@ -333,11 +340,11 @@ Taarer falder
 paa Servanten.
 
 Hunden, som i
-alt forstod ham -
+alt forstod ham —
 han har drømt,
 at den forlod ham.
 
-Klovn skal le -
+Klovn skal le —
 i Drømme græder han!
 Da med eet
 en Hale træder han.
@@ -355,7 +362,7 @@ gaar paa fire.
   <title>Danske Drenge</title>
   <firstline>Jeg ruster mit Skib</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -392,7 +399,7 @@ gaar vi Ceylon forbi!
   <title>Sommerfugleleg</title>
   <firstline>Vi Sommerfugle, vi Sommerfugle</firstline>
   <source pages="20"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -419,7 +426,7 @@ naar Vingen rører lidt Hjertegræs.
   <title>Nattergalen og Telegrafpælen</title>
   <firstline>En Nattergal slog ud et Væld</firstline>
   <source pages="21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -441,7 +448,7 @@ og gav sig til at brumme.
   <title>Klavs</title>
   <firstline>En gammel Droskehest løb løbsk</firstline>
   <source pages="22"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -478,7 +485,7 @@ de klappede og lo.
   <title>Den ladte Bøsse</title>
   <firstline>Se nu er Natten borte</firstline>
   <source pages="23"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -502,7 +509,7 @@ er brun af dine Skud!
   <places>
     <place ref="atlantic-ocean" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -514,7 +521,7 @@ ned til vort Gadekær.
 Her er Atlanterhavet,
 den skreg og gjorde Brus.
 Nu skal jeg lave Bølger,
-saa høje som et Hus -!
+saa høje som et Hus —!
 
 Den gjorde, hvad den kunde,
 det skal man gøre helst.
@@ -529,7 +536,7 @@ Besætningen blev frelst!
   <title>Samfundet</title>
   <firstline>Jeg drømte, jeg var en Myre</firstline>
   <source pages="25"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -541,7 +548,7 @@ krøb op i en Paddehat.
 En Tæge gik Skildvagt derinde.
 Den sagde: du gaar vist fejl!
 Her er vi et sluttet Selskab
-- en Myg, en Tæge, en Snegl!
+— en Myg, en Tæge, en Snegl!
 
 Hvert Samfund har sine Love
 og saaledes ogsaa vort:
@@ -553,29 +560,29 @@ vi beder dig høflig gaa bort!
 
 <text id="levy2019033019" variant="levy2019030902">
 <head>
-  <title>Sørens Fa'r har Penge</title>
+  <title>Sørens Fa'r —</title>
   <firstline>Sørens Fa'r har Penge</firstline>
   <source pages="26"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Sørens Fa'r har Penge
 og Ko og Kalv i Vænge
 og Hø og Halm i Lo.
-- Lille Fa'r har ingen Ko
+— Lille Fa'r har ingen Ko
 og han har ingen Penge.
 
 Sørens Fa'r har Heste
 og guldbroderte Veste
 og Strømper lysegraa.
-- Lille Fa'r har Sokker paa
+— Lille Fa'r har Sokker paa
 og han har ingen Heste.
 
 Sørens Fa'r har Søren
 og mange andre Bø-rn
 og bitte smaa som jeg.
-- Lille Fa'r har bare mig
+— Lille Fa'r har bare mig
 og jeg er ingen Søren!
 </poetry>
 </body>
@@ -586,7 +593,7 @@ og jeg er ingen Søren!
   <title>Hanevers</title>
   <firstline>Gal du røde Hane</firstline>
   <source pages="27"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -596,7 +603,7 @@ spankuler i Grøften,
 hvor Nællerne gro.
 
 Kølig Duggen kildrer
-dine lange Laar -
+dine lange Laar —
 mindes du din Kone,
 som blev spist igaar?
 
@@ -618,7 +625,7 @@ og vær himmelglad.
   <title>Spørgsmaal og Svar</title>
   <firstline>Først faldt der paa min Næse</firstline>
   <source pages="28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -627,10 +634,10 @@ en lille Draabe Regn.
 Jeg spurgte højst forundret:
 Er du fra denne Egn?
 
-Saa faldt der mange Draaber -
+Saa faldt der mange Draaber —
 det blev et Styrtebad!
-- - Svar dog en Smule venlig,
-jeg spurgte høflig ad -!
+— — Svar dog en Smule venlig,
+jeg spurgte høflig ad —!
 </poetry>
 </body>
 </text>
@@ -640,7 +647,7 @@ jeg spurgte høflig ad -!
   <title>Juli</title>
   <firstline>De Klokkeblomster blaaned</firstline>
   <source pages="29"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -673,16 +680,16 @@ med brune Fregner!
   <title>Mikkels Farvel</title>
   <firstline>Valdhornsklang under Himlens Blaa!</firstline>
   <source pages="30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Valdhornsklang under Himlens Blaa!
 Mikkel sprang op med Burrer paa
-- dem kan man nemt nok paa Pelsen faa.
+— dem kan man nemt nok paa Pelsen faa.
 
 Stakkels Mikkel fløj vildt omkring:
-Mynderne halsed - det gik som i Ring,
+Mynderne halsed — det gik som i Ring,
 Mikkel blev taget i sidste Sving.
 
 Burrer saa let sig i Jorden saar.
@@ -697,13 +704,13 @@ Mikkels Farvel nu paa Marken staar!
   <title>Agurkesnak</title>
   <firstline>Et Græskar fik Mave</firstline>
   <source pages="31"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Et Græskar fik Mave
 som Græskar skal have
-- er Livet en Gave
+— er Livet en Gave
 man bære det maa!
 
 Og derfor skal ikke
@@ -712,11 +719,11 @@ og fnise og nikke
 og spotte og spaa:
 
 Lad briste, lad bære
-- du revner, min Kære,
+— du revner, min Kære,
 snart intet skal være
 hvor Græskarret laa
 
-- dig Døden har Pant i,
+— dig Døden har Pant i,
 erkend derfor mandig:
 <i>de lange</i> bestandig
 skal længere naa!
@@ -729,7 +736,7 @@ skal længere naa!
   <title>Foraar</title>
   <firstline>Aa, før du rigtig faar set dig om</firstline>
   <source pages="32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -756,7 +763,7 @@ og tog en Spurv, der stjal Dun til Rede.
   <title>Hjertet</title>
   <firstline>Et Hjerte banker Dag og Nat</firstline>
   <source pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -778,7 +785,7 @@ jeg maa, jeg maa, jeg maa!
   <title>Lille Regn</title>
   <firstline>Lille Regn, lille Regn</firstline>
   <source pages="34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -810,13 +817,13 @@ og alle smaa Enge.
   <title>Præsten og Degnen</title>
   <firstline>Øverst paa Bakken gaar Præsten</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Øverst paa Bakken gaar Præsten
 og midt paa Bakken gaar Degnen.
-Præsten kæmper med Blæsten.<note editorial="true">Blæsten] Blæsten.</note>
+Præsten kæmper med Blæsten.
 og Degnen kæmper med Regnen.
 
 Præsten tygger paa Talen
@@ -827,7 +834,7 @@ og Degnen segner i Sølet.
 Øverst paa Bakken gaar Præsten
 og midt paa Bakken gaar Degnen.
 Himlen vil straffe Blæsten
-- men Bonden beder for Regnen!
+— men Bonden beder for Regnen!
 </poetry>
 </body>
 </text>
@@ -837,7 +844,7 @@ Himlen vil straffe Blæsten
   <title>Snegl</title>
   <firstline>Snegl, Snegl du sorte</firstline>
   <source pages="36"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -849,7 +856,7 @@ i den bare Skjorte?
 Snegl, Snegl du sorte,
 jeg ved ej, hvor du turde,
 jeg løber aldrig hjemmefra
-- Jeg bliver her hos Dorthe!
+— jeg bliver her hos Dorthe!
 </poetry>
 </body>
 </text>
@@ -859,7 +866,7 @@ jeg løber aldrig hjemmefra
   <title>Ved Ruden</title>
   <firstline>Det sner. Det sner. Det sner</firstline>
   <source pages="37"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -870,7 +877,7 @@ kun Lygterne staar og ler.
 
 Jeg synes, Lygterne ler.
 Men aander jeg paa Ruden og ser,
-saa synes jeg Lygterne græder -
+saa synes jeg Lygterne græder —
 hvad er det mon der sker?
 </poetry>
 </body>
@@ -881,13 +888,13 @@ hvad er det mon der sker?
   <title>Den syge Ferdinand</title>
   <firstline>Til Barnets Leje førtes</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Til Barnets Leje førtes
 Livet og Døden ned
-- Stakkels syge Ferdinand,
+— Stakkels syge Ferdinand,
 hvem vil du følges med,
 vi drager langt afsted,
 o langt afsted!
@@ -896,19 +903,19 @@ Og Livet aabned Døren
 for Solens Straalespil.
 Stakkels syge Ferdinand
 kneb Øjnene til.
-- Sig mig, om du vil,
+— Sig mig, om du vil,
 o om du vil!
 
 Men Døden lukked sagte
 den aabnede Dør.
 Stakkels syge Ferdinand
 blev rolig som før.
-- Sig blot, at du tør,
+— Sig blot, at du tør,
 o at du tør!
 
 Sig bøjed over Lejet
 Livet og Døden ned:
-- Stakkels syge Ferdinand,
+— Stakkels syge Ferdinand,
 hvem vil du følges med,
 vi drager langt afsted,
 o langt afsted . . .
@@ -921,7 +928,7 @@ o langt afsted . . .
   <title>Ved Vandfadet</title>
   <firstline>Saa tit har vi jo vasket os</firstline>
   <source pages="39"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -937,7 +944,7 @@ blev grumset i en Fart . . .
 
 Naar Hænderne er snavsede,
 saa gør de Vandet sort.
-Vi plumrer - ak! - det klare Vand
+Vi plumrer — ak! — det klare Vand
 og gaar saa rene bort.
 </poetry>
 </body>
@@ -948,7 +955,7 @@ og gaar saa rene bort.
   <title>Stæren</title>
   <firstline>Min Bedstefa'r var Fisker</firstline>
   <source pages="40"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -985,7 +992,7 @@ der fløjter som faa.
   <title>Den bedrøvede Peter</title>
   <firstline>Peter hed en Hane</firstline>
   <source pages="41"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1017,7 +1024,7 @@ galed Peter trist!
   <title>Vejen</title>
   <firstline>Skade ved vort Driveri</firstline>
   <source pages="42"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1047,7 +1054,7 @@ o hvor lystig, o hvor fri!
   <title>Fortælling</title>
   <firstline>Tre Soldater gik en Tur</firstline>
   <source pages="43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1070,7 +1077,7 @@ Glade vendte de tilbage
 efter Marsch paa flere Dage.
 
 Til Kasernen fandt de hjem.
-Tænk - man havde savnet dem!
+Tænk — man havde savnet dem!
 
 Dér de fik en varm Salut,
 alle tre blev nemlig skudt.
@@ -1083,7 +1090,7 @@ alle tre blev nemlig skudt.
   <title>Livets Gang</title>
   <firstline>Der var en Klokke</firstline>
   <source pages="44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1122,7 +1129,7 @@ selv udødelig.
   <title>Forvandling</title>
   <firstline>Missekat du hvide</firstline>
   <source pages="45"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1134,7 +1141,7 @@ du vokser, bli'r en Panther,
 der jager Elefanter,
 du vokser, bli'r en Tiger,
 en Skræk for Land og Riger
-- imens bli'r jeg den lille,
+— imens bli'r jeg den lille,
 jeg svinder musestille,
 jeg bli'r en lille Mus.
 Jeg kryber i et Musehul
@@ -1149,7 +1156,7 @@ en gammel Fatter Lus!
   <title>Fader og Søn</title>
   <firstline>Jeg bygger en By af Grus og Sten</firstline>
   <source pages="46"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1161,7 +1168,7 @@ Velkommen under mit Tag!
 Men er du allerhelst fri for mig,
 saa er det en anden Sag.
 Saa bygger vi hver vor egen By
-og hejser hver vort Flag.
+og hejser hver <w>vort</w> Flag.
 </poetry>
 </body>
 </text>
@@ -1171,7 +1178,7 @@ og hejser hver vort Flag.
   <title>Løvetand</title>
   <firstline>Ingen Blomst jeg elsker</firstline>
   <source pages="47"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1185,9 +1192,9 @@ og hejser hver vort Flag.
 <i>saa danner Blostret en Rede</i>
 <i>med flyvefærdige Unger.</i>
 
-<i>Pust Ungerne a f Reden,</i>
+<i>Pust Ungerne af Reden,</i>
 <i>saa flyver de kækt!</i>
-<i>Løvetandsunger - flyv langt af Led,</i>
+<i>Løvetandsunger — flyv langt af Led,</i>
 <i>flyv langt du nye Slægt.</i>
 </poetry>
 </body>

@@ -243,7 +243,7 @@ Hier bin ich Mensch, hier darf ich's sein."
     <written>1810-04-30</written>
   </dates>
   <notes>
-    <note editorial="true">Mottoet citerer Tibuls <xref poem="tibullus2026110304,39-40"/></note>
+    <note editorial="true">Mottoet citerer Tibuls <xref poem="tibullus2026110304" verses="39-40"/></note>
   </notes>
   <!-- Mottoet citerer første bog, elegi 5, vers 39–40. Goethe udelader det indledende »Saepe« og skriver »quum«, hvor Tibul-udgaven her har »cum«. -->
   <!-- Wikisource: https://de.wikisource.org/w/index.php?title=Das_Tagebuch_(Gedicht_von_Goethe)&amp;oldid=2572922 -->
@@ -4003,6 +4003,36 @@ Soll es einmal denn sein, so kommt ihr, Sorgen der Liebe,
 </body>
 </text>
 
+<text id="goethe2024052601">
+<head>
+  <title>Herbstgefühl</title>
+  <firstline>Fetter grüne, du Laub’</firstline>
+</head>
+<body>
+<poetry>
+Fetter grüne, du Laub’,
+Am Rebengeländer
+Hier mein Fenster herauf!
+Gedrängter quellet,
+
+Zwillingsbeeren, und reifet
+Schneller und glänzend voller!
+Euch brütet der Mutter Sonne
+Scheideblick, euch umsäuselt
+Des holden Himmels
+
+Fruchtende Fülle;
+Euch kühlet des Mondes
+Freundlicher Zauberhauch,
+Und euch bethauen, ach!
+Aus diesen Augen
+
+Der ewig belebenden Liebe
+Vollschwellende Thränen.
+</poetry>
+</body>
+</text>
+
 <text id="goethe2026110701" lang="de">
 <head>
   <title>Wandrers Sturmlied</title>
@@ -4016,6 +4046,10 @@ Soll es einmal denn sein, so kommt ihr, Sorgen der Liebe,
     <year>1960</year>
   </source>
   <!-- Digital tekst fra TextGrids Digitale Bibliothek; kildeudgaven angives som Berlin 1960 ff. -->
+  <places>
+    <place ref="castalian-spring" relation="mentioned"/>
+    <place ref="sybaris" relation="mentioned"/>
+  </places>
   <quality>korrektur1,kilde</quality>
 </head>
 <body>
@@ -4147,6 +4181,47 @@ Himmlische Macht!
 Nur so viel Glut,
 Dort meine Hütte,
 Dorthin zu waten!
+</poetry>
+</body>
+</text>
+
+<text id="goethe2026122101" lang="de">
+<head>
+  <title><num>34b</num>Epigramme</title>
+  <subtitle>Venedig 1790</subtitle>
+  <linktitle>Epigramme, nr. 34b</linktitle>
+  <firstline>Klein ist unter den Fürsten Germaniens freilich der meine</firstline>
+  <source href="https://www.textgridrep.org/browse/11dzw.0#tg151.3.248" pages="227-228">
+    <author id="goethe">Johann Wolfgang von Goethe</author>
+    <title>Berliner Ausgabe. Poetische Werke</title>
+    <editor>Siegfried Seidel</editor>
+    <place>Berlin</place>
+    <publisher>Aufbau</publisher>
+    <year>1960</year>
+  </source>
+  <!-- TextGrid, Digitale Bibliothek, textgrid:11dzw.0, nr. 34b. Kildeudgaven er angivet som Berlin 1960 ff. -->
+  <quality>korrektur1,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Klein ist unter den Fürsten Germaniens freilich der meine;
+Kurz und schmal ist sein Land, mäßig nur, was er vermag.
+Aber so wende nach innen, so wende nach außen die Kräfte
+Jeder; da wär's ein Fest, Deutscher mit Deutschen zu sein.
+Doch was priesest du <i>ihn</i>, den Taten und Werke verkünden?
+Und bestochen erschien' deine Verehrung vielleicht;
+Denn mir hat er gegeben, was Große selten gewähren,
+Neigung, Muße, Vertraun, Felder und Garten und Haus.
+<pb n="228"/>Niemand braucht ich zu danken als ihm, und manches bedurft ich,
+Der ich mich auf den Erwerb schlecht, als ein Dichter, verstand.
+Hat mich Europa gelobt, was hat mir Europa gegeben?
+Nichts! Ich habe, wie schwer! meine Gedichte bezahlt.
+Deutschland ahmte mich nach, und Frankreich mochte mich lesen.
+England, freundlich empfingst du den zerrütteten Gast.
+Doch was fördert es mich, daß auch sogar der Chinese
+Malet mit ängstlicher Hand Werthern und Lotten auf Glas?
+Niemals frug ein Kaiser nach mir, es hat sich kein König
+Um mich bekümmert, und er war mir August und Mäcen.
 </poetry>
 </body>
 </text>

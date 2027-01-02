@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="bille" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>C. St. A.</firstname>
+    <lastname>Bille</lastname>
+    <fullname>Carl Steen Andersen Bille</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1828-07-01</date>
+      <place>Nykøbing Sjælland</place>
+    </born>
+    <dead>
+      <date>1898-11-11</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som publicist og rejseskildrer, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>C.St.A._Bille</biografisk-leksikon-lex-dk>
+    <kb-creator>Bille C St A</kb-creator>
+    <kb-creator>Bille Carl Steen Andersen (C St A)</kb-creator>
+    <kb-creator>Bille Carl Steen Andersen (CStA)</kb-creator>
+  </identifiers>
+</person>

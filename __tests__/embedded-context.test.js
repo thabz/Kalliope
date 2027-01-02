@@ -7,6 +7,7 @@ const named = (doc, id) => Array.from(doc.getElementsByTagName('text')).find(tex
 
 describe('automatic embedded poem context', () => {
   it.each([
+    ['heibergjohanne/1913-1', 'heibergjl202612215125', 'Et Liv gjenoplevet i Erindringen', [{ title: 'Johan Ludvig Heiberg' }]],
     ['molbech/1877', 'molbech2005042801', 'Ambrosius', [{ number: 3, unit: 'akt' }, { number: 3, unit: 'scene' }]],
     ['molbech/1877', 'molbech2005042802', 'Ambrosius', [{ number: 4, unit: 'akt' }, { number: 2, unit: 'scene' }]],
     ['oehlenschlaeger/1805', 'oehlenschlaeger2026110901', 'Freyas Altar', [{ number: 1, unit: 'akt' }, { title: 'En Lund' }]],
@@ -35,4 +36,14 @@ describe('automatic embedded poem context', () => {
     named(doc, 'act').getElementsByTagName('b')[0].firstChild.data = '3. SCENE.';
     expect(embeddedContext(named(doc, 'poem')).parts.at(-1)).toEqual({ number: 3, unit: 'scene' });
   });
+});
+
+it('links embedded poems back to the numbered prose chapter', () => {
+  const doc = parse(`<kalliopework type="prose"><workhead><title>Bogen</title></workhead>
+    <workbody><text><head><suptitle>IX</suptitle><title>Dagbog</title></head>
+    <body><text id="poem"/></body></text></workbody></kalliopework>`);
+  const poem = named(doc, 'poem');
+  expect(embeddedContext(poem).parts).toEqual([{ title: 'IX Dagbog' }]);
+  expect(embeddedContext(poem, { numberedProse: true, linkTitle: 'Del IX' }))
+    .toEqual({ title: 'Bogen', parts: [{ title: 'Del IX' }] });
 });

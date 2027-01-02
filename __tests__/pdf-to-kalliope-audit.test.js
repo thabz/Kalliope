@@ -3,6 +3,8 @@ import {
   auditPageInventory,
   buildPageInventory,
   normalizeLine,
+  parseXml,
+  serializeVerseLines,
   visibleLines,
 } from '../.agents/skills/pdf-to-kalliope/scripts/audit-utils.js';
 import { analyzeWholeWork } from '../.agents/skills/pdf-to-kalliope/scripts/analyze-whole-work.js';
@@ -26,6 +28,30 @@ const roerdamOcr = JSON.parse(fs.readFileSync(
   new URL('./fixtures/roerdam-1906-ocr.json', import.meta.url),
   'utf8',
 ));
+
+describe('indlejrede noter', () => {
+  const wrap = (body, independent = false) =>
+    `<kalliopework><workhead><pagebreaks${independent ? ' order="text"' : ''}/></workhead><workbody><text id="probe"><head><source pages="1-2" facsimile-pages="1-2"/></head><body><poetry>${body}</poetry></body></text></workbody></kalliopework>`;
+  const nested = 'Første<footnote>Ydre<footnote>Indre</footnote>Ydre hale<pb n="2" facs="001.jpg"/></footnote> linje\nSidste linje';
+  const main = xml => parseXml(xml).getElementsByTagName('poetry')[0];
+
+  it('excludes the entire outer note and preserves a separate note poem', () => {
+    expect(normalizeLine('A<note>Y<footnote>I</footnote>Z</note> B'))
+      .toBe('A B');
+    const xml = wrap('Første<footnote>Ydre<footnote><poetry>Et notevers\nEt andet notevers</poetry></footnote>Ydre hale</footnote> linje\nSidste linje');
+    expect(analyzeWholeWork(xml).poems.map(poem => poem.stanza.observed_stanza_lengths))
+      .toEqual([[2], [2]]);
+  });
+
+  it('preserves legacy page markers without leaking or duplicating note text', () => {
+    const inherited = serializeVerseLines(main(wrap(nested)));
+    expect(inherited).not.toMatch(/Ydre|Indre/);
+    expect(inherited.match(/<pb\b/g)).toHaveLength(1);
+    const duplicate = serializeVerseLines(main(wrap(`${nested}\n<pb n="2" facs="001.jpg"/>Tredje linje`)));
+    expect(duplicate.match(/<pb\b/g)).toHaveLength(1);
+    expect(serializeVerseLines(main(wrap(nested, true)))).not.toContain('<pb');
+  });
+});
 
 describe('rettelsesark i sideinventaret', () => {
   const xml = '<kalliopework><workhead><errata status="applied" pages="[392]" facsimile-pages="415"/></workhead></kalliopework>';

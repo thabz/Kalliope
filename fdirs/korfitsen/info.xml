@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="korfitsen" country="dk" lang="da" type="poet">
+  <name>
+    <firstname>Valdemar</firstname>
+    <lastname>Korfitsen</lastname>
+    <fullname>Svend Johan Valdemar Korfitsen</fullname>
+    <pseudonym>Svend Søvant</pseudonym>
+  </name>
+  <period>
+    <born>
+      <date>1840-02-03</date>
+      <place>København</place>
+    </born>
+    <dead>
+      <date>1900-03-18</date>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2026-12-13" reason="Kilderne dokumenterer virket som humorist og dramatiker, men ingen sikker tilknytning til katalogets litterære perioder."/>
+  <identifiers>
+    <biografisk-leksikon-lex-dk>V._Korfitzen</biografisk-leksikon-lex-dk>
+    <danskforfatterleksikon-dk>KValdemarKorfitsen</danskforfatterleksikon-dk>
+    <kb-creator>Korfitsen Valdemar</kb-creator>
+  </identifiers>
+</person>

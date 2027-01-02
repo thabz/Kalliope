@@ -14,9 +14,10 @@ import WorkName from './workname.js';
 export const Paging = (props) => {
   const { prev, next } = props;
 
-  const onKeyUp = (e) => {
+  const onKeyDown = (e) => {
     if (
       e.defaultPrevented === true ||
+      e.repeat === true ||
       e.metaKey === true ||
       e.ctrlKey === true ||
       e.altKey === true ||
@@ -46,9 +47,9 @@ export const Paging = (props) => {
       document.body != null &&
       document.body.classList != null
     ) {
-      document.addEventListener('keyup', onKeyUp);
+      document.addEventListener('keydown', onKeyDown);
       return () => {
-        document.removeEventListener('keyup', onKeyUp);
+        document.removeEventListener('keydown', onKeyDown);
       };
     }
   });
@@ -146,9 +147,13 @@ export const workCrumbs = (lang, poet, work) => {
   };
   let parentLink;
   if (work.parent != null) {
+    // Keep an identical period on the volume, where it also works on its own.
+    const parent = work.type === 'periodical' && work.parent.year === work.year
+      ? { ...work.parent, year: null }
+      : work.parent;
     parentLink = {
       title: (
-        <WorkName lang={lang} work={work.parent} useTitle="breadcrumbtitle" />
+        <WorkName lang={lang} work={parent} useTitle="breadcrumbtitle" />
       ),
       url: Links.workURL(lang, work.parent.poet_id ?? work.poet_id ?? poet.id, work.parent.id),
     };

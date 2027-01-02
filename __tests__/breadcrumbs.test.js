@@ -57,10 +57,28 @@ describe('breadcrumb helpers', () => {
     ['Aargang 1828', 'Aargang 1828'],
     ['1828', '1828'],
     ['Digte', 'Digte (1828)'],
+    ['Bind (1828)', 'Bind (1828)'],
+    ['1828, Første Bind', '1828, Første Bind'],
+    ['1828–1830', '1828–1830 (1828)'],
   ])('shows the year once in the work breadcrumb %s', (breadcrumbtitle, expected) => {
     const crumbs = workCrumbs('da', poet, { ...work, breadcrumbtitle, year: '1828' });
     const markup = renderToStaticMarkup(crumbs.at(-1).title);
     expect(markup.replace(/<[^>]+>/g, '').trim()).toBe(expected);
+  });
+
+  it.each([
+    ['Første Bind (1893–1894)', '1893-1894', 'Taarnet', 'Første Bind (1893–1894)'],
+    ['Andet Bind (1894)', '1894', 'Taarnet (1893–1894)', 'Andet Bind (1894)'],
+    ['Bind (1893-1894)', '1893-1894', 'Taarnet', 'Bind (1893-1894)'],
+    ['Bind (1893–94)', '1893-1894', 'Taarnet', 'Bind (1893–94)'],
+  ])('keeps distinct periodical years for %s', (breadcrumbtitle, year, parent, volume) => {
+    const crumbs = workCrumbs('da', poet, {
+      ...work, type: 'periodical', breadcrumbtitle, year,
+      parent: { id: 'taarnet', breadcrumbtitle: 'Taarnet', year: '1893-1894' },
+    });
+    expect(crumbs.slice(-2).map(crumb =>
+      renderToStaticMarkup(crumb.title).replace(/<[^>]+>/g, '').trim()
+    )).toEqual([parent, volume]);
   });
 
   it('does not link the poet crumb to the current works page', () => {

@@ -11,7 +11,7 @@ const isAnthologyText = (textAuthorId, workAuthorId) =>
 
 const resolveAuthorId = (node, fallbackAuthorId) => {
   let current = node;
-  while (current != null) {
+  while (current?.nodeType === 1) {
     const authorId = safeGetAttr(current, 'author');
     if (authorId != null && authorId.length > 0) {
       return authorId;

@@ -3,7 +3,7 @@ import { getChildByTagName, getChildrenByTagName, loadXMLDoc, safeGetAttr } from
 
 describe('work paging', () => {
   const poetId = 'tidsskrifterdk';
-  const parent = { id: '1877-1878-ude-og-hjemme' };
+  const parent = { id: '1879-1882-ude-og-hjemme' };
   const doc = loadXMLDoc(`fdirs/${poetId}/${parent.id}.xml`);
   const body = getChildByTagName(getChildByTagName(doc, 'kalliopework'), 'workbody');
   const siblings = getChildrenByTagName(body, 'subwork').map(node => ({
@@ -11,11 +11,11 @@ describe('work paging', () => {
   }));
   const collected = { works: new Map(siblings.map(work => [`${poetId}/${work.id}`, work])) };
 
-  it('uses the parent TOC for issue 2 instead of top-level works', () => {
-    const work = siblings.find(item => item.id === '1877-ude-og-hjemme-02');
+  it('uses the parent TOC for the second annual volume instead of top-level works', () => {
+    const work = siblings.find(item => item.id === '1878-1879-ude-og-hjemme');
     const paging = resolveWorkPaging(collected, poetId, work, [parent]);
-    expect(paging.prev.id).toBe('1877-ude-og-hjemme-01');
-    expect(paging.next.id).toBe('1877-ude-og-hjemme-03');
+    expect(paging.prev.id).toBe('1877-1878-ude-og-hjemme');
+    expect(paging.next.id).toBe('1879-1880-ude-og-hjemme');
   });
 
   it('stops at the first and last sibling', () => {

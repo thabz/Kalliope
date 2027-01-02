@@ -17,7 +17,7 @@
     </picture>
   </pictures>
   <!-- University of Michigan, mdp.39015065142864. -->
-  <source id="bd35" href="https://books.google.dk/books?id=vGQ3AAAAMAAJ" facsimile="1794-minerva-35" facsimile-pages-num="406">
+  <source facsimile-by="Google" id="bd35" href="https://books.google.dk/books?id=vGQ3AAAAMAAJ" facsimile="1794-minerva-35" facsimile-pages-num="406">
     <title>Minerva, et Maanedsskrivt. Januar, Februar og Marts</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>35</volume>
@@ -26,7 +26,7 @@
     <year>1794</year>
   </source>
   <!-- University of Michigan, mdp.39015065142849. To fysiske bladpar har trykte sidetal 357–358. -->
-  <source id="bd36" href="https://books.google.dk/books?id=SWU3AAAAMAAJ" facsimile="1794-minerva-36" facsimile-pages-num="426">
+  <source facsimile-by="Google" id="bd36" href="https://books.google.dk/books?id=SWU3AAAAMAAJ" facsimile="1794-minerva-36" facsimile-pages-num="426">
     <title>Minerva, et Maanedsskrivt. April, May og Junii</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>36</volume>
@@ -35,7 +35,7 @@
     <year>1794</year>
   </source>
   <!-- University of Michigan, mdp.39015065142831. -->
-  <source id="bd37" href="https://books.google.dk/books?id=vmU3AAAAMAAJ" facsimile="1794-minerva-37" facsimile-pages-num="428">
+  <source facsimile-by="Google" id="bd37" href="https://books.google.dk/books?id=vmU3AAAAMAAJ" facsimile="1794-minerva-37" facsimile-pages-num="428">
     <title>Minerva, et Maanedsskrivt. Julii, August og September</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>37</volume>
@@ -44,7 +44,7 @@
     <year>1794</year>
   </source>
   <!-- University of Michigan, mdp.39015065142823. To tekstforløb har trykte sidetal 128–147. På facsimileside 249 erstatter farvesiden 221 fra Nasjonalbiblioteket (URN:NBN:no-nb_digitidsskrift_2022072883170_001, canvas 0081) det beskadigede Michigan-billede. Fællestitelbladet udelades efter redaktionel aftale. -->
-  <source id="bd38" href="https://books.google.dk/books?id=KmY3AAAAMAAJ" facsimile="1794-minerva-38" facsimile-pages-num="434">
+  <source facsimile-by="Google" id="bd38" href="https://books.google.dk/books?id=KmY3AAAAMAAJ" facsimile="1794-minerva-38" facsimile-pages-num="434">
     <title>Minerva, et Maanedsskrivt. October, November og December</title>
     <editor id="rahbek" type="editor">Knud Lyne Rahbek</editor>
     <volume>38</volume>
@@ -782,7 +782,7 @@ Dit Minde dog med Fryd hos os skal boe!
   <firstline>Hvo er hiin Yngling, som paa Codans Slætter</firstline>
   <notes>
     <note editorial="true">Signeret »γε.«. Tilskrevet Henrik Vilhelm Lundbye i Rasmus Nyerups <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 148 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=163">↬</a>.</note>
-    <note editorial="true">Mottoet er fra Alexander Popes <xref poem="pope2026112602,6-12"/>, vers 6–12.</note>
+    <note editorial="true">Mottoet er fra Alexander Popes <xref poem="pope2026112602" verses="6-12"/>.</note>
   </notes>
   <source in="bd37" pages="103-105" facsimile-pages="111-113"/>
   <keywords>pope</keywords>
@@ -1032,7 +1032,7 @@ Den Ven os skiænker, vi begræd. —
   <firstline>Som fordum i den folkerige Stad</firstline>
   <notes>
     <note editorial="true">Gendigtning af Friedrich Leopold Graf zu Stolbergs <xref type="translation" poem="stolbergf2020012801"/>.</note>
-    <note editorial="true">Mottoet er fra Horats’ <xref poem="horats2026102702,2-5"/>, vers 2–5.</note>
+    <note editorial="true">Mottoet er fra Horats’ <xref poem="horats2026102702" verses="2-5"/>.</note>
   </notes>
   <source in="bd37" pages="342-345" facsimile-pages="350-353"/>
   <keywords>horats,stolbergf</keywords>
@@ -1811,7 +1811,7 @@ Hisset om din herliggiorte Siel!
   <title>Digteren E. Storms Minde</title>
   <firstline>Klag Norge! klag, o! Danmarks Sønner græde</firstline>
   <notes>
-    <note editorial="true">Mottoet er fra Alexander Popes <xref poem="pope2026112601,75-78"/>, vers 75–78.</note>
+    <note editorial="true">Mottoet er fra Alexander Popes <xref poem="pope2026112601" verses="75-78"/>.</note>
   </notes>
   <source in="bd38" pages="228-230" facsimile-pages="256-258"/>
   <keywords>storm,pope</keywords>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="hello" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>Ernest</firstname>
+    <lastname>Hello</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1828-11-04</date>
+      <place>Lorient</place>
+    </born>
+    <dead>
+      <date>1885-07-14</date>
+      <place>Lorient</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Ingen sikker periodetilknytning fundet for de katolske essays i L’Homme."/>
+  <identifiers>
+    <wikidata>Q557496</wikidata>
+    <wikipedia-en>Ernest Hello</wikipedia-en>
+    <wikipedia-fr>Ernest Hello</wikipedia-fr>
+    <viaf>36931544</viaf>
+    <gnd>119205823</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="salmonsen2">I bind XI følger Hellot umiddelbart efter Hellmesberger.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag om Ernest Hello i registret til bind XXVI.</checked-source>
+    <checked-source id="salmonsen4">I Den nye Salmonsen følger Hellquist efter Hellman.</checked-source>
+    <note>Fransk forfatter uden for de danske og nordiske biografiske leksikas dækningsområde.</note>
+  </biography-status>
+</person>

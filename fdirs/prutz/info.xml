@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="prutz" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Robert</firstname>
+    <lastname>Prutz</lastname>
+    <fullname>Robert Eduard Prutz</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1816-05-30</date>
+      <place>Stettin</place>
+    </born>
+    <dead>
+      <date>1872-06-21</date>
+      <place>Stettin</place>
+    </dead>
+  </period>
+  <literary-periods>de-sturm-und-drang-og-romantik,de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q86152</wikidata>
+    <wikipedia-en>Robert Prutz</wikipedia-en>
+    <wikipedia-fr>Robert Eduard Prutz</wikipedia-fr>
+    <wikipedia-de>Robert Eduard Prutz</wikipedia-de>
+    <viaf>29621428</viaf>
+    <gnd>11859687X</gnd>
+  </identifiers>
+</person>

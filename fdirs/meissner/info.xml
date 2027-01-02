@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="meissner" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Alfred</firstname>
+    <lastname>Meißner</lastname>
+  </name>
+  <!-- https://www.wikidata.org/wiki/Q77998 -->
+  <period>
+    <born>
+      <date>1822-10-15</date>
+      <place>Teplitz</place>
+    </born>
+    <dead>
+      <date>1885-05-29</date>
+      <place>Bregenz</place>
+    </dead>
+  </period>
+  <literary-periods>de-poetisk-realisme-og-naturalisme</literary-periods>
+  <identifiers>
+    <wikidata>Q77998</wikidata>
+    <wikipedia-en>Alfred Meissner</wikipedia-en>
+    <wikipedia-fr>Alfred Meissner</wikipedia-fr>
+    <wikipedia-de>Alfred Meißner</wikipedia-de>
+    <viaf>23495</viaf>
+    <gnd>1155552229</gnd>
+    <danskforfatterleksikon-dk>u2043</danskforfatterleksikon-dk>
+  </identifiers>
+</person>

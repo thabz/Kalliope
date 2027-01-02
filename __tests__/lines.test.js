@@ -22,7 +22,7 @@ describe('poet line indexes', () => {
     ]),
   };
   const texts = [
-    { id: 'primary', workId: '1800', indexTitle: 'A', firstline: 'A line' },
+    { id: 'primary', workId: '1800', indexTitle: 'A', firstline: 'A line', lang: 'en' },
     {
       id: 'forced-title',
       workId: '1810',
@@ -44,11 +44,13 @@ describe('poet line indexes', () => {
     expect(selectPoetLines(texts, { lang: 'da' }, collected)).toEqual([
       expect.objectContaining({
         id: 'primary',
+        lang: 'en',
         index_title: true,
         index_firstline: true,
       }),
       expect.objectContaining({
         id: 'forced-title',
+        lang: 'da',
         index_title: true,
         index_firstline: false,
       }),

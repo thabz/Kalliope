@@ -3,31 +3,36 @@
 <workhead>
   <title>Stjærnerne</title>
   <year>1896</year>
+  <pagebreaks/>
   <notes>
     <note editorial="true">Samlingen bærer dedikationen ,,Hendes Naade Fru Baronesse Siegfriede Reedtz-Thott, f. Komtesse Rantzau venligst og ærbødigst tilegnet.''</note>
     <!-- TODO: Henvisning til Michelangelos motto på titelbladet. -->
   </notes>
   <pictures>
-    <picture src="1896-p1.jpg">Titelbladet til <i>Stjærnerne</i> (1896) lyder ,,Stærnerne / og / andre Digte / af / Aage Matthison-Hansen // »Volo con le vostr’ ali senza piume, / Col vostro ingegno al ciel sempre son mosso, / Dal vostro arbitrio son pallido e rosso, / Freddo al sol, caldo alle piu fredde brume.« / Michelagnolo. / »Sonetto« XII. // København / Axel Andersen / Laur. Madsens Bogrtrykkeri. / 1896.''.</picture>
+    <picture src="1896-p1.jpg">Titelbladet til <i>Stjærnerne</i> (1896) lyder ,,Stjærnerne / og / andre Digte / af / Aage Matthison-Hansen. // »Volo con le vostr’ ali senza piume, / Col vostro ingegno al ciel sempre son mosso, / Dal vostro arbitrio son pallido e rosso, / Freddo al sol, caldo alle piu fredde brume.« / Michelagnolo. / »Sonetto« XII. // København. / Axel Andersen. / Laur. Madsens Bogtrykkeri. / 1896.''.</picture>
   </pictures>
-  <!-- TODO: Tilføj portrættet side 11. -->
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122706710305763" facsimile="115308078002_color" facsimile-pages-num="58" facsimile-pages-offset="4">Aage Matthison-Hansen: <i>Stjærnerne</i>, Axel Andersen, 1896.</source>
+  <paratext type="colophon" facsimile-pages="8"><transcription>Portrætet tegnet af H. Chr. Hansen.</transcription></paratext>
+  <!-- TODO: Tilføj portrættet på 008.jpg. -->
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122706710305763" facsimile="115308078002_color" facsimile-pages-num="56" facsimile-pages-offset="4">Aage Matthison-Hansen: <i>Stjærnerne</i>, Axel Andersen, 1896.</source>
+  <proofreadings>
+    <proofreading model="gpt-6.3-astra" datetime="2026-12-29T20:26:40+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
 <text id="matthison201905160101">
 <head>
   <title>Præludium</title>
-  <firstline>Tilhørerinde - du, som selv har lidt</firstline>
+  <firstline>Tilhørerinde — du, som selv har lidt</firstline>
   <source pages="7-9"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
 
-Tilhørerinde - du, som selv har lidt,
+Tilhørerinde — du, som selv har lidt,
 hvis Øre lytter villigt til min Klage,
 du dømmer Verden klart og fordomsfrit,
 til dig kan trøstigt jeg min Tilflugt tage.
@@ -39,7 +44,7 @@ mest Livets Kampe og dets Alvorsdage.
 
 Den altfor dybe Vemod i min Sang
 vil skræmme Mange, hvem kun Lykken tvinger,
-og hvem skal give Strængen større Klang? -
+og hvem skal give Strængen større Klang? —
 
 Det kan kun den, som kender Hjærtets Trang,
 hvis eget Hjærte som en Sangbund klinger
@@ -47,7 +52,7 @@ og hvem jeg her min Digterhyldest bringer!
 
 ---
 
-<nonum><center>II.</center></nonum>
+<pb n="8" facs="011.jpg"/><nonum><center>II.</center></nonum>
 
 Tungt er mit Sind som Fyrreskovens Kroner
 og fremmed for den muntre Fuglesang,
@@ -69,14 +74,14 @@ hvor Livets Sang har tusindtunget Røst.
 
 ---
 
-<nonum><center>III.</center></nonum>
+<pb n="9" facs="012.jpg"/><nonum><center>III.</center></nonum>
 
 Naar over Himlen flyver Stjærneskud,
 er det en Barnesjæl, vor Skaber føder:
 en gylden Draabe, der fra Hjærtet bløder,
 i jordisk Form forpuppes paa hans Bud.
 
-End ser vi det fra Øjet straale ud -
+End ser vi det fra Øjet straale ud —
 i stærke Timer Hjærterne sig møder,
 og dybt i Øjet funkler da og gløder
 den Sjæl, som vi til Gave fik fra Gud.
@@ -98,14 +103,14 @@ du Glans af Gud i jordisk Klædebon!
   <firstline>End bruser Kilden, som en Foraarsdag</firstline>
   <source pages="10-12"/>
   <keywords>staffeldt</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>1.</center></nonum>
 
 End bruser Kilden, som en Foraarsdag
-den bruste for Schack-Stafteldts Digterøre,
+den bruste for Schack-Staffeldts Digterøre,
 endnu har danske Skove Drosselslag,
 og hver en Kender kan Musiken høre.
 
@@ -113,7 +118,7 @@ og hver en Kender kan Musiken høre.
 
 <nonum><center>2.</center></nonum>
 
-Mit Hjærte græder - bange Taarer
+Mit Hjærte græder — bange Taarer
 for al den Sjælesorg, som aldrig talt,
 som aldrig sunget, digtet eller malt
 for evig rinder bort i mine Aarer.
@@ -122,20 +127,20 @@ for evig rinder bort i mine Aarer.
 
 <nonum><center>3.</center></nonum>
 
-I mit Hjærte klinger lydt et Kildevæld -
+I mit Hjærte klinger lydt et Kildevæld —
 Blink af Sol i Naaleskove flammer,
-fjærne Lysning - søndagsstille Kvæld,
-Fuglesang bag mørke Granestammer -
+fjærne Lysning — søndagsstille Kvæld,
+Fuglesang bag mørke Granestammer —
 
 ---
 
-<nonum><center>4.</center></nonum>
+<pb n="11" facs="014.jpg"/><nonum><center>4.</center></nonum>
 
 Den Mand er stærk, som stoler paa sin Sag,
 som gærne vilde Livet for den vove
 og ikke frygter Stormens Vingeslag.
 Han følger kun de evigthøje Love,
-der gennem Mørket varsler ham om Dae,
+der gennem Mørket varsler ham om Dag,
 som Stjærnen varsler over mørke Skove.
 
 ---
@@ -153,7 +158,7 @@ for hvad der kan med Livet os forsone.
 
 ---
 
-<nonum><center>6.</center></nonum>
+<pb n="12" facs="015.jpg"/><nonum><center>6.</center></nonum>
 <nonum><center>Juleaften.</center></nonum>
 
 De Hænder lege paa Orglet med Flid,
@@ -161,7 +166,7 @@ mens Julelysene tindre,
 det er »gamle Hartmann« med Lokken hvid
 og med evig Vaar i sit Indre.
 Han spiller sin festlige Lithurgi,
-der Toner mod Hvælvingen slynge -
+der Toner mod Hvælvingen slynge —
 vil Nogen vandre »Vor Frue« forbi
 skal han høre Stenene synge.
 </poetry>
@@ -173,14 +178,14 @@ skal han høre Stenene synge.
   <title>Stjærnerne</title>
   <firstline>Spredt over Himmelens Mørkeblaa</firstline>
   <source pages="13-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Spredt over Himmelens Mørkeblaa,
 der danser alle de Stjærner smaa,
 danser de frem fra den flagrende Sky,
-flyve som Gnister - tindre og fly,
+flyve som Gnister — tindre og fly,
         blinke paany.
 
 Skælve som Lys over tindrende Sne,
@@ -195,7 +200,7 @@ flyvende Gnister fra hvide Flor,
 Stjærnernes evige Jubelkor
         fjærnt over Jord.
 
-Hjærte, som banker i Menneskebryst,
+<pb n="14" facs="017.jpg"/>Hjærte, som banker i Menneskebryst,
 nu kimer Sol over Nattens Kyst,
 der rinder Guld over flagrende Sky
 Stjærner i Lyset kæmpe og fly,
@@ -209,7 +214,7 @@ Stjærner i Lyset kæmpe og fly,
   <title>Foraar</title>
   <firstline>Nu bryder Solen sin lynende Klinge</firstline>
   <source pages="15"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -219,8 +224,8 @@ jeg læser i Skyer og Blomstertegn
 det bedste Budskab, som Vaaren kan bringe!
 
 Et Under, som maa mig til Knæfald tvinge,
-- et Aasyn saa blondt som den lyse Dag,
-en Dag med Sol over bølgende Flag -
+— et Aasyn saa blondt som den lyse Dag,
+en Dag med Sol over bølgende Flag —
 det bedste Budskab, som Vaaren kan bringe!
 
 Nu bryder Solen sin lynende Klinge
@@ -237,7 +242,7 @@ og jeg hører Blomsterklokkerne ringe!
   <firstline>Nat over Engene hviler</firstline>
   <source pages="16-18"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -255,17 +260,17 @@ Maanens blinkende Segl.
 
 Ild over Vejene farer,
 brændende, lysende Damp,
-- frigjorte Menneskeskarer,
-lutret i Sjælekamp. -
+— frigjorte Menneskeskarer,
+lutret i Sjælekamp. —
 
-Nattoget blinker og bruser
-- et Nu, saa er det forbi -
+<pb n="17" facs="020.jpg"/>Nattoget blinker og bruser
+— et Nu, saa er det forbi —
 bort gennem Mørket, der suser,
 snor sig en lønlig Sti.
 
 En Mand og en Kvinde følger
 Gangstiens bugtede Bro
-- o! brusende Foraarsbølger,
+— o! brusende Foraarsbølger,
 Kærtegn og Kys mellem to!
 
 ---
@@ -282,13 +287,13 @@ i dig usynlig og fin,
 Ild er min Tale, som strømmer
 over din Læbes Rubin.
 
-Hed er den Taare, som hindrer,
+<pb n="18" facs="021.jpg"/>Hed er den Taare, som hindrer,
 at Læberne giver Svar,
 Ild er den Stjærne, som tindrer
-bag Øjets duggede Giar.
+bag Øjets duggede Glar.
 
 Kysset, du gav mig, beruser
-- Læben var fugtig og varm,
+— Læben var fugtig og varm,
 sejerrigt Blodet bruser
 gennem min bøjede Arm.
 </poetry>
@@ -300,7 +305,7 @@ gennem min bøjede Arm.
   <title>Endymion</title>
   <firstline>Maanen lyser paa Himlen</firstline>
   <source pages="19"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -327,7 +332,7 @@ for dine bedende Øjne.
   <title>Sfinks</title>
   <firstline>Hun sad foran mig. Hendes Hænder</firstline>
   <source pages="20-21"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -341,11 +346,11 @@ saa ret jeg følte, vi var Hjærtevenner:
     thi dem, vi ligner, tør vi ikke eje,
     det byder os den evige Fornuft.«
 
-    Jeg svarede: »Din Sjæl er Blomsterduft,,
+    Jeg svarede: »Din Sjæl er Blomsterduft,
     du er for ren og god til mig at eje,
     <i>det</i> byder os den evige Fornuft!«
 
-    »Nej,« svared hun, »men <i>du</i> er Lys og Luft,
+<pb n="21" facs="024.jpg"/>    »Nej,« svared hun, »men <i>du</i> er Lys og Luft,
     kun hos et Legeme tør Sjælen bygge,
     saaledes mødes evigt Lys og Skygge.«
 
@@ -363,7 +368,7 @@ saa ret jeg følte, vi var Hjærtevenner:
   <firstline>Kom, Sol og Vaar, med Blomsterduft</firstline>
   <source pages="22-24"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -387,7 +392,7 @@ hvorom mit Hjærte synger.
         med Drosselsang og Bladesus
         og Slag paa Harpestrænge!
 
-En Sang til hende, jeg har kær,
+<pb n="23" facs="026.jpg"/>En Sang til hende, jeg har kær,
 et Spil for hendes Øre,
 at Lys og Luft og Bølgeskær
 kan hendes Hjærte røre.
@@ -409,7 +414,7 @@ saa kærligt dig omslynger.
 
 Snart blegner for den varme Sol
 de hvide Svanevinger,
-der blinker Dugg i blaa Viol,
+<pb n="24" facs="027.jpg"/>der blinker Dugg i blaa Viol,
 og Lærkesangen klinger.
 
         Og syng saa højt med Kildebrus,
@@ -425,19 +430,19 @@ og Lærkesangen klinger.
   <title>Stemninger</title>
   <firstline>Du tifold lykkelige By, hvis Mure hegne</firstline>
   <notes>
-    <note editorial="true">Mottoet stammer fra Staffeldts <xref poem="staffeldt1999080701,23-24"/>.</note>
+    <note editorial="true">Mottoet stammer fra Staffeldts <xref poem="staffeldt1999080701" verses="23-24"/>.</note>
   </notes>
   <source pages="25-27"/>
   <places>
     <place ref="eden" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><center>I.</center></nonum>
 
-<nonum><right><small>»halvt svinder det Nær–</small></right></nonum>
+<nonum><right><small>»halvt svinder det Nær-</small></right></nonum>
 <nonum><right><small>værende og æterisk synes</small></right></nonum>
 <nonum><right><small>mig alt.«</small></right></nonum>
 <nonum><right><small><sc>Schack-Staffeldt.</sc></small></right></nonum>
@@ -447,7 +452,7 @@ en Skat, jeg aldrig mer tør kalde min,
     en Perle, uopnaaelig og fin.
 
         Tidt bærer Havet fra de fjærne Tropeegne
-        et lille Frø, en Palmefrugt med Vin -
+        et lille Frø, en Palmefrugt med Vin —
 
 Saaledes dale mine Digte allevegne.
 
@@ -459,7 +464,7 @@ der slumrer i sin Skal bag Stillehavets Vande.
 
 ---
 
-<nonum><center>II.</center></nonum>
+<pb n="26" facs="029.jpg"/><nonum><center>II.</center></nonum>
 
         Du, som er Dagenes
         vuggende Velklang
@@ -473,15 +478,15 @@ der slumrer i sin Skal bag Stillehavets Vande.
 
         Og jeg vil synge
         om dine Øjne
-        - blaa som Lavendler
+        — blaa som Lavendler —
         eller den blaa
         Blomst i Drømmenes
-        Blomsterlande -
+        Blomsterlande —
         sænke de skælvende
         Gudebilleder
         gennem min Sjæl.
 
-        Og jeg vil synge
+<pb n="27" facs="030.jpg"/>        Og jeg vil synge
         Livet en Lovsang,
         synge om Sjælens
         evige Liv.
@@ -508,7 +513,7 @@ der slumrer i sin Skal bag Stillehavets Vande.
   <title>Refugium</title>
   <firstline>Ved Livet led og dog ej rede til at dø</firstline>
   <source pages="28"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -518,7 +523,7 @@ der stansed Stormen paa den vrede Sø!
 Vildt tumler Bølgen med min tomme Baad,
 jeg bøjer mig til Dybet ned med Graad!
 
-De sorte Skyer Horizonten spærre -
+De sorte Skyer Horizonten spærre —
 jeg bærer frem min Synd, min Sorg, min Smærte
 for dig, o Gud! som vandred Korsets Vej.
 Jeg har ej andre Gaver end mit Hjærte,
@@ -538,7 +543,7 @@ lad som en Blomst Passionen springe ud!
   <title>J. P. E. Hartmann</title>
   <firstline>Vær hilset, Mester, som fødtes i Maj</firstline>
   <source pages="29-30"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -562,7 +567,7 @@ paa Flygelet Tonerne blande,
 mens Øjnene stirre drømmende frem
 bag den fine, tænksomme Pande.
 
-Der fødes de Digte, som vi har kær,
+<pb n="30" facs="033.jpg"/>Der fødes de Digte, som vi har kær,
 der vrimle de fra dine Hænder,
 de fødes som Sol og som Bølgeskær
 i Kreds af de lyttende Venner.
@@ -570,7 +575,7 @@ i Kreds af de lyttende Venner.
 Vær hilset, Mester, den fjortende Maj,
 naar Blomster Dig strømme imøde
 med Tak fra det Foraar, du svigtede ej,
-fra Roser og Valmuer røde -
+fra Roser og Valmuer røde —
 
 Den blaa Viol og den hvide Konval
 og Blade, som Duggdraaber væde,
@@ -582,10 +587,10 @@ som fyldte vort Hjærte med Glæde.
 
 <text id="matthison201905160112">
 <head>
-  <title>Skyer</title>
+  <title>Skyer —</title>
   <firstline>Er Luften kold og Skyen sort</firstline>
   <source pages="31-32"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -607,7 +612,7 @@ naar Faren rigtig truer
 og af sit eget Hjærteblod
 han presser Livets Druer.
 
-Den Sorg, som nys mig ramte, har
+<pb n="32" facs="035.jpg"/>Den Sorg, som nys mig ramte, har
 Gud sendt mig som en Gave,
 hans Tankegang er altid klar,
 men ofte svær at stave,
@@ -624,30 +629,30 @@ som Sol paa Bjærgetoppe.
   <title>Violer</title>
   <firstline>Naar alle Længsler vaagner</firstline>
   <source pages="33"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Naar alle Længsler vaagner
 og alle søde Drømme,
 naar Morgenduggen blinker
-paa Øjet blank og vaad -
+paa Øjet blank og vaad —
 ak, vogt da vel dit Hjærte,
 lad Duggens Perler strømme
 og dybt i Sjælen sænke
 sin sommermilde Graad,
-    - naar Morgenduggen blinker
+    — naar Morgenduggen blinker
     paa Øjet blank og vaad!
 
 Dit Hjærte er en Skovbund
 af duftende Violer,
 der sig beskedent gemme
-bag Skovens Bøgesal -
+bag Skovens Bøgesal —
 og al din Sjæl er mild,
 som en Foraarsdag er sval,
 naar over frie Enge
 sig Sommerfugle soler.
-    - Dit Hjærte er en Skovbund
+    — Dit Hjærte er en Skovbund
     af duftende Violer!
 </poetry>
 </body>
@@ -658,7 +663,7 @@ sig Sommerfugle soler.
   <title>Længsel efter Vaaren</title>
   <firstline>Bier, Bier!</firstline>
   <source pages="34"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -691,7 +696,7 @@ Bier, Bier!
   <title>Aftensalme</title>
   <firstline>O, vær mig god, Gud Fader i det Høje</firstline>
   <source pages="35"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -714,18 +719,18 @@ sig efter Lyset, der fra Korset flød.
 
 <text id="matthison201905160116">
 <head>
-  <title>Saa er den endt, den Sang -</title>
+  <title>Saa er den endt, den Sang —</title>
   <firstline>Saa er den endt den Sang, som dybt dig saarer</firstline>
   <source pages="36"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa er den endt den Sang, som dybt dig saarer,
 forgæves har jeg paa dit Hjærte kaldt,
 af Kys og Kærtegn om dit Hoved faldt
-en sagte Regn - et Perledrys af Taarer.
+en sagte Regn — et Perledrys af Taarer.
 
 De hvide Hænder bøjet om min Skulder
 og paa mit Bryst dit lange, gyldne Haar,
@@ -733,8 +738,8 @@ højt hulker Graaden, der om Hjærtet slaar,
 som tunge Bølger, der mod Kysten ruller.
 
 Alt lyser Solen over Land og Stad
-og Vinden vifter - fra hvert dugget Blad
-et Lysblink spiller som af Øjne klare -
+og Vinden vifter — fra hvert dugget Blad
+et Lysblink spiller som af Øjne klare —
 
 men hvad er Sol og Løvets Stjærneskare
 mod dine Blik, der mig om Naade bad
@@ -749,7 +754,7 @@ og kun med Taarer kan min Sang besvare.
   <firstline>O, vé mig dog! vé, for mit arme Hjærte</firstline>
   <source pages="37"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -760,7 +765,7 @@ de hæse Skrig har skreget ud din Smærte.
 
 Den sildigfødte Sorg maa mangle Kræfter,
 hvad nytter Klagesuk i kolde Nætter
-- som Maageskrig paa hvidgraa Vintersletter -
+— som Maageskrig paa hvidgraa Vintersletter —
 kun Vold og dobbelt Uret følger efter.
 
 Højt skulde Hornet gjalde, Luren støde
@@ -779,7 +784,7 @@ til stærke Greb i tusind Hjærtestrænge.
   <title>Kastales Kilde</title>
   <firstline>Et Kildevæld er dybt i Sjælen gemt</firstline>
   <source pages="38"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -806,11 +811,11 @@ en rig Erstatning og en bitter Trøst.
 
 <text id="matthison201905160119">
 <head>
-  <title>Strejf dog ej Himlen -</title>
+  <title>Strejf dog ej Himlen —</title>
   <firstline>Strejf dog ej Himlen som et Stjærneskud</firstline>
   <source pages="39"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -841,7 +846,7 @@ og alle mine Sanser raabe: Bliv!
   <firstline>Jeg véd, at dit Hjærte kan banke saa hedt</firstline>
   <source pages="40"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -853,7 +858,7 @@ som om alle Blomster stivner og fryser.
 I Mørke jeg længe forgæves har <i>lédt</i>,
 hvor er vel den Ild, som varmer og lyser?
 jeg véd, at dit Hjærte banker saa <i>hedt</i>,
-herude, er koldt og Sjælene fryser.
+herude er koldt og Sjælene fryser.
 
 Nu stiger Solen af Taagerne op,
 en Ildsjæl bag Rosenskyerne gløder,
@@ -872,7 +877,7 @@ naar Solen aabner sit luende Bæger!
   <firstline>Min Sjæl har savnet dig i tunge Dage</firstline>
   <source pages="41"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -899,11 +904,11 @@ du viste mig, hvor tungt dit Hjærte blødte.
 
 <text id="matthison201905160122">
 <head>
-  <title>Jeg saa mit Billed -</title>
+  <title>Jeg saa mit Billed —</title>
   <firstline>Jeg saa mit Billed i en Irisbue</firstline>
   <source pages="42"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -934,7 +939,7 @@ og Livets Bølger gennem Hjærtet gaa.
   <firstline>Paa dig har aldrig Elskov ødslet sit Geni</firstline>
   <source pages="43"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -963,23 +968,23 @@ mod Evighedens Blomster og høje Kildespring!
 <head>
   <title>Til Sophus Michaëlis</title>
   <subtitle>29. Oktbr. 1895.</subtitle>
-  <firstline>Nu løftes Havet - Floden sætter ind</firstline>
+  <firstline>Nu løftes Havet — Floden sætter ind</firstline>
   <dates>
     <event>1895-10-29</event>
   </dates>
   <source pages="44"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Nu løftes Havet - Floden sætter ind,
-og Solen bryder bag de fjærne Skyer -
+Nu løftes Havet — Floden sætter ind,
+og Solen bryder bag de fjærne Skyer —
 du hejser Anker, Sejlet fanger Vind,
 den skarpe Stævn igennem Bølgen flyer.
 
-Du har din Skat ombord - dit gyldne Skind,
-din Digterhustru spiller, synger - syer,
+Du har din Skat ombord — dit gyldne Skind, —
+din Digterhustru spiller, synger — syer,
 har viltre Lokker om en fager Kind,
 en Kvindesjæl, der som en Vaardag gryer.
 
@@ -989,7 +994,7 @@ sit Næt af Svanedun langs Kysten flætter,
 
 det Alt er dit, det er din Foraarstid,
 udover Havet blinker Guldpaljetter,
-Solkongen stiger - Taagesløret letter.
+Solkongen stiger — Taagesløret letter.
 </poetry>
 </body>
 </text>
@@ -1000,11 +1005,11 @@ Solkongen stiger - Taagesløret letter.
   <firstline>Som Strehlenau i Tungsind hyllet ind</firstline>
   <source pages="45"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Som Strehlenau<note>Niembsch Edler von Strehlenau (kaldet <a poet="lenau">Nicolaus Lenau</a>), østerrigsk Digter, f. 1802 i Csatad,  d. 1850.</note> i Tungsind hyllet ind,
+Som Strehlenau<footnote>Niembsch Edler von Strehlenau (kaldet <a poet="lenau">Nicolaus Lenau</a>), østerrigsk Digter, f. 1802 i Csatad, d. 1850.</footnote> i Tungsind hyllet ind,
 jeg blunder sødt ved Arnens kvalte Luer,
 hvor jeg dit dronningfine Ansigt skuer
 med Smilet paa din foraarsunge Kind.
@@ -1016,9 +1021,9 @@ et Paradis med Fredens milde Duer.
 
 Et Paradis og Sjælens rene Spejl;
 thi dine Øjne narrede mig ikke,
-selv om et Øjeblik jeg læste fejl -
+selv om et Øjeblik jeg læste fejl —
 
-Du elsker mig - det siger dine Blikke;
+Du elsker mig — det siger dine Blikke;
 men kun i Afstand tør de til mig tale
 fra fjærne Dybder og fra Himlens Sale.
 </poetry>
@@ -1031,7 +1036,7 @@ fra fjærne Dybder og fra Himlens Sale.
   <firstline>Den, som har elsket Verden kysk og stille</firstline>
   <source pages="46"/>
   <keywords>sonnet</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>

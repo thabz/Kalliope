@@ -107,6 +107,11 @@ def buildIdentifiersXml(poetId, wikidataId, doc)
   end
   addIdentifierNode(externalIds, 'P4359', 'gravsted-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P214', 'viaf', doc, new_identifiers)
+  doc.xpath('/person/identifiers/bnf | /person/identifiers/isni').each do |identifier|
+    new_identifiers.add_child("    ")
+    new_identifiers.add_child(identifier.dup)
+    new_identifiers.add_child("\n")
+  end
   addIdentifierNode(externalIds, 'P227', 'gnd', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P8313', 'lex-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P9466', 'teaterleksikon-lex-dk', doc, new_identifiers)
@@ -115,6 +120,12 @@ def buildIdentifiersXml(poetId, wikidataId, doc)
   addIdentifierNode(externalIds, 'P12386', 'danskforfatterleksikon-dk', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P3154', 'runeberg-org', doc, new_identifiers)
   addIdentifierNode(externalIds, 'P1938', 'gutenberg-org', doc, new_identifiers)
+  # KB search forms are maintained independently of Wikidata.
+  doc.xpath('/person/identifiers/kb-creator').each do |creator|
+    new_identifiers.add_child("    ")
+    new_identifiers.add_child(creator.dup)
+    new_identifiers.add_child("\n")
+  end
   new_identifiers.add_child("  ")
   return new_identifiers
 end

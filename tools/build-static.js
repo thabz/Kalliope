@@ -1,12 +1,15 @@
-import { textDateEntries, addTextDates } from './build-static/text-dates.js';
+import { fullTextDatePattern, textDateEntries, addTextDates } from './build-static/text-dates.js';
 import { extractTitleBlock } from './build-static/parsing.js';
 import { embeddedContext } from './build-static/embedded-context.js';
 import { embeddedTextIssues } from './build-static/embedded-text.js';
 import { buildTextBlocks } from './build-static/text-blocks.js';
 import fs from 'fs';
+import { sectionIssue } from './build-static/periodical.js';
+import { buildSeries, seriesMetadata } from './build-static/series.js';
 import { changedDateTextIds } from './build-static/related-dates.js';
 import { execSync } from 'child_process';
 import path from 'path';
+import { publishMetadataXml } from './build-static/metadata-xml.js';
 import mkdirp from 'mkdirp';
 import * as Paths from '../common/paths.js';
 import * as CommonData from '../common/commondata.js';
@@ -73,6 +76,7 @@ import {
   extractDates,
   extractPublicationFlags,
   publicationFlagsForApi,
+  proseChapter,
   extractTitle,
   extractSubtitles,
   get_notes,
@@ -293,10 +297,11 @@ const handle_text = async (
   ];
   if (
     !collected.poetMetadataDirty?.has(textMeta.poetId) &&
+    collected.changedSeriesIds.has(sourceTextId) === false &&
     collected.changedDateTextIds.has(sourceTextId) === false &&
     !isFileModified('tools/build-static.js', 'tools/build-static/anthologies.js',
       'tools/build-static/artwork.js', 'tools/build-static/parsing.js',
-      'tools/build-static/text-dates.js',
+      'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
       'tools/build-static/edition-reference.js', 'tools/build-static/source.js',
       'tools/build-static/textrefs.js', 'tools/build-static/text-blocks.js', 'tools/build-static/embedded-text.js',
       'tools/build-static/embedded-context.js',
@@ -316,9 +321,10 @@ const handle_text = async (
   const head = getChildByTagName(text, 'head');
   const textDates = extractDates(head);
   validateTextDates(textDates, sourcePoetId, sourceWorkId, sourceTextId);
+  const chapter = proseChapter(head);
   const firstline = extractTitle(head, 'firstline');
   const title =
-    extractTitle(head, 'title') ??
+    extractTitle(head, 'title') ?? chapter?.title ??
     firstline ??
     extractTitle(head, 'linktitle');
   const effectiveTitles = effectiveTextTitles({
@@ -479,6 +485,7 @@ const handle_text = async (
     }
     const {
       facsimile,
+      facsimilePoetId = sourcePoetId,
       facsimilePageCount,
       facsimilePagesOffset,
     } = resolveSourceFacsimileForText({
@@ -531,7 +538,7 @@ const handle_text = async (
       facsimilePageCount,
       facsimile,
       facsimilePages,
-      facsimilePoetId: sourcePoetId,
+      facsimilePoetId,
     };
   } else if (workSource != null) {
     // Dette er ikke nødvendigvis en fejl.
@@ -583,10 +590,11 @@ const handle_text = async (
       title_block: extractTitleBlock(head, collected, fragmentContext),
       subtitles,
       suptitles,
+      ...(chapter == null ? {} : { chapter: { label: chapter.label, number: chapter.number } }),
       text_type: textType,
       ...(textMeta.parentTextId != null ? {
         parent_text_id: textMeta.parentTextId,
-        parent_context: embeddedContext(text),
+        parent_context: embeddedContext(text, collected.texts.get(textMeta.parentTextId)),
       } : {}),
       has_footnotes,
       footnotes_count,
@@ -596,6 +604,7 @@ const handle_text = async (
       refs: refsArray,
       translations: translationsArray,
       variants: variantsArray,
+      series: collected.series.get(sourceTextId),
       related_date_texts: relatedDateTexts,
       pictures: await get_pictures(
         head,
@@ -643,14 +652,15 @@ const handle_work = async (work) => {
           const textAuthorId = resolveAuthorId(part, poetId);
           const anthologyText = isAnthologyText(textAuthorId, poetId);
           const head = getChildByTagName(part, 'head');
+          const chapter = proseChapter(head);
           const firstline = extractTitle(head, 'firstline');
           const title =
-            extractTitle(head, 'title') ??
+            extractTitle(head, 'title') ?? chapter?.title ??
             firstline ??
             extractTitle(head, 'linktitle');
           const explicitIndexTitle = extractTitle(head, 'indextitle');
           const indextitle = explicitIndexTitle ?? title;
-          const toctitle = extractTitle(head, 'toctitle') || title;
+          const toctitle = extractTitle(head, 'toctitle') ?? chapter?.toc ?? title;
           if (indextitle == null) {
             throw `${textId} mangler førstelinje, indextitle, title og linktitle i ${poetId}/${workId}.xml`;
           }
@@ -841,6 +851,11 @@ const validateTextDate = (date, tagName, sourcePoetId, sourceWorkId, textId) => 
   if (value == null || value.length === 0) {
     return;
   }
+  if (tagName === 'written' && fullTextDatePattern.test(value) === false) {
+    throw new Error(
+      `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has imprecise <written> in <dates>: ${value}. Expected a full date YYYY-MM-DD.`
+    );
+  }
   if (textDatePattern.test(value) === false) {
     throw new Error(
       `fdirs/${sourcePoetId}/${sourceWorkId}.xml (${textId}) has invalid <${tagName}> in <dates>: ${value}. Expected YYYY, YYYY-MM or YYYY-MM-DD.`
@@ -959,7 +974,7 @@ const works_first_pass = (collected) => {
   let found_changes = false;
   const anthologyCodeModified = isFileModified(
     'tools/build-static/parsing.js',
-    'tools/build-static/text-dates.js',
+    'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
     'tools/build-static.js',
     'tools/build-static/anthologies.js',
     'tools/build-static/edition-reference.js',
@@ -1108,8 +1123,9 @@ const works_first_pass = (collected) => {
           if (issues.length > 0) throw new Error(issues.join('\n'));
         }
         const head = getChildByTagName(part, 'head');
+        const chapter = proseChapter(head);
         const firstline = extractTitle(head, 'firstline');
-        const title = extractTitle(head, 'title');
+        const title = extractTitle(head, 'title') ?? chapter?.title;
         const linktitle = extractTitle(head, 'linktitle');
         const indextitle = extractTitle(head, 'indextitle');
         const titleElement = getChildByTagName(head, 'title');
@@ -1142,9 +1158,14 @@ const works_first_pass = (collected) => {
         }
         const baseText = {
           id: textId,
+          lang: safeGetAttr(part, 'lang'),
           ...(part.parentNode?.nodeName === 'body' && part.parentNode.parentNode?.nodeName === 'text'
             ? { parentTextId: safeGetAttr(part.parentNode.parentNode, 'id') } : {}),
-          ...(tagName(part) === 'text' ? extractPublicationFlags(part) : {}),
+          ...(tagName(part) === 'text' ? {
+            ...extractPublicationFlags(part),
+            ...seriesMetadata(part),
+            ...(type === 'periodical' || type === 'newspaper' ? sectionIssue(part) : {}),
+          } : {}),
           identifiers: getIdentifiers(head, identifierAllowlist.text),
           editionSource: resolveEditionSource({
             sourceNode: getChildByTagName(head, 'source'),
@@ -1156,13 +1177,14 @@ const works_first_pass = (collected) => {
           indexTitle: replaceDashes(titleText(indexTitle)),
           linkTitle: replaceDashes(titleText(linkTitle)),
           tocTitle: replaceDashes(
-            stripTitleNotes(extractTitle(head, 'toctitle') || linkTitle).title
+            stripTitleNotes(extractTitle(head, 'toctitle') ?? chapter?.toc ?? linkTitle).title
           ),
           tocPrefix: replaceDashes(
-            (extractTitle(head, 'toctitle') || linkTitle).prefix
+            (extractTitle(head, 'toctitle') ?? chapter?.toc ?? linkTitle).prefix
           ),
           aliases,
           type: tagName(part),
+          ...(chapter == null ? {} : { numberedProse: true }),
           hasPoetry: getElementsByTagNames(part, ['poetry']).length > 0,
           hasProse: getElementsByTagNames(part, ['prose']).length > 0,
           skipIndex: safeGetAttr(part, 'skip-index') != null,
@@ -1248,6 +1270,15 @@ const works_first_pass = (collected) => {
     works.set(fullWorkId, data);
   });
 
+  // A change in one issue can renumber a whole chain across work files.
+  collected.series = buildSeries(texts);
+  const previousSeries = new Map(loadCachedJSON('collected.series') ?? []);
+  collected.changedSeriesIds = new Set();
+  for (const id of new Set([...previousSeries.keys(), ...collected.series.keys()])) {
+    if (JSON.stringify(previousSeries.get(id)) !== JSON.stringify(collected.series.get(id))) {
+      collected.changedSeriesIds.add(id);
+    }
+  }
   sortCollectedDates(dates);
   collected.changedDateTextIds = changedDateTextIds(previousDates, dates);
   if (found_changes || anthologyCodeModified) {
@@ -1291,7 +1322,7 @@ const works_second_pass = async (collected) => {
         'tools/build-static/anthologies.js',
         'tools/build-static/artwork.js',
         'tools/build-static/parsing.js',
-        'tools/build-static/text-dates.js',
+        'tools/build-static/text-dates.js', 'tools/build-static/series.js', 'tools/build-static/periodical.js',
         'tools/build-static/source.js',
         'tools/build-static/edition-reference.js',
         'tools/build-static/textrefs.js',
@@ -1320,11 +1351,12 @@ const works_second_pass = async (collected) => {
         collected.poetMetadataDirty?.has(text.poetId)
       );
       const sourceChanged = collected.changedSourceWorkKeys.has(`${poetId}/${workId}`);
-      const relatedDatesChanged = sourceTexts.some(text =>
+      const relationsChanged = sourceTexts.some(text =>
+        collected.changedSeriesIds.has(text.sourceTextId ?? text.id) ||
         collected.changedDateTextIds.has(text.sourceTextId ?? text.id)
       );
       const sourceFilesModified = isFileModified(...sourceFiles);
-      if (sourceChanged === false && !poetMetadataModified && sourceFilesModified === false && relatedDatesChanged === false) {
+      if (sourceChanged === false && !poetMetadataModified && sourceFilesModified === false && relationsChanged === false) {
         return;
       }
       let doc = loadXMLDoc(filename);
@@ -1421,6 +1453,14 @@ const build_news = (collected) => {
 const build_redirects_json = (collected) => {
   let redirects = {};
   buildTextAliasRedirects(redirects, collected.texts);
+  supportedLanguages.forEach(lang => {
+    redirects[`/${lang}/work/baudelaire/1869`] = `/${lang}/work/baudelaire/1868-1870-oeuvres-completes-4`;
+    redirects[`/${lang}/work/aasen/1863`] = `/${lang}/work/aasen/1875`;
+    for (const year of [1777, 1781, 1783, 1784]) {
+      const workId = `${year}-musen-almanach`;
+      redirects[`/${lang}/work/voss/${workId}`] = `/${lang}/work/antologierde/${workId}`;
+    }
+  });
   collected.keywords.forEach((keyword, keywordId) => {
     if (keyword.canonicalId != null) {
       supportedLanguages.forEach(lang => {
@@ -1502,9 +1542,10 @@ const main = async () => {
   collected.textrefs = await b('build_textrefs', build_textrefs, collected);
   build_dict_first_pass(collected);
   collected.keywords = await b('build_keywords', build_keywords, collected);
+  await b('publishMetadataXml', publishMetadataXml, collected.poets);
   await b('build_poet_lines_json', build_poet_lines_json, collected);
-  await b('works_second_pass', works_second_pass, collected);
   await b('build_works_toc', build_works_toc, collected);
+  await b('works_second_pass', works_second_pass, collected);
   collected.timeline = await b(
     'buildGlobalTimeline',
     buildGlobalTimeline,
@@ -1520,6 +1561,7 @@ const main = async () => {
   await b('build_sitemap_xml', build_sitemap_xml, collected);
   await b('build_anniversaries_ical', build_anniversaries_ical, collected);
   // Publish the discovery registry only after all text outputs are complete.
+  writeCachedJSON('collected.series', Array.from(collected.series));
   // Commit file hashes last: interruption before that leaves inputs dirty.
   flushImageSizeCache();
   writeCachedJSON('poet-files', collected.poetFilesCache);

@@ -78,7 +78,7 @@ De antikke grupper bruger `nationality` til den moderne kode for flagopslag.
 `un` bruges som en praktisk "uden fast landegruppe"-gruppe og sorteres efter danske regler.
 
 Nationaliteter skal findes i flagopslaget i `common/flags.js`. Det understøtter
-`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `is`,
+`dk`, `se`, `no`, `gb`, `de`, `fr`, `us`, `it`, `es`, `nl`, `be`, `gr`, `ir`, `fi`, `hu`, `is`,
 `ch`, `at`, `pt`, `cz`, `tr` og `fo`. Fx bevarer Runeberg sin gruppering under »andre«:
 
 ```xml
@@ -103,6 +103,8 @@ Sprogkoder, som buildet accepterer i dag:
 - `is`
 - `fo`
 - `cs`
+- `hu`
+- `zh`
 - `un`
 - `it`
 
@@ -133,6 +135,10 @@ Understøttede felter:
 
 - `<firstname>`: fornavn(e) eller forled.
 - `<lastname>`: efternavn eller hovednavn.
+- `<name note-form="lastname">`: brug normalt efternavnet alene i redaktionelle
+  digthenvisninger, fx »Goethes«. Det er en redaktionel præference, som også
+  styrer korpustestens navneforslag. Den ændrer ikke personens visningsnavn,
+  sorteringsnavn eller den trykte ordlyd.
 - `<fullname>`: fuldt navn, hvis det ikke bare skal konstrueres af fornavn + efternavn.
   Udelad feltet, når det er identisk med det viste navn; korpustesten kontrollerer
   dette efter normalisering af Unicode og mellemrum.
@@ -180,6 +186,12 @@ Alle poster undtagen `type="collection"` kræver en fødsels- eller dåbsdato og
 en dødsdato. Kravet gælder også kunstnerposter (`type="artist"`). Brug
 `<date>?</date>`, når datoen ikke er registreret; udelad ikke perioden eller
 datofeltet. Korpustesten håndhæver dette krav.
+
+Korpustesten afviser også beregnede levealdre under 0 eller over 120 år.
+Den bruger forskellen mellem dødsår og fødselsår uden at medregne et år nul.
+Måned og dag indgår ikke. Omtrentlige årstal tæller med. Hvis fødselsåret
+mangler, bruges dåbsåret. Kontrollen springes over for samlinger og for
+personer uden et kendt startår eller dødsår.
 
 Når fødselsåret er ukendt, men dødsåret kendes, vises navnets leveår som
 `(† 1695)` eller fx `(† c. 1700)` ved et omtrentligt dødsår. Når begge år er
@@ -273,7 +285,7 @@ bevares. Schemaet og `make test` håndhæver oprydningen.
 
 ## Identifiers
 
-`<identifiers>` samler eksterne id'er:
+`<identifiers>` samler eksterne id'er og søgeformer.
 
 ```xml
 <identifiers>
@@ -303,6 +315,8 @@ Almindelige felter:
 - `<wikidata>`
 - `<wikipedia-da>`, `<wikipedia-en>`, `<wikipedia-fr>` og `<wikipedia-de>`
 - `<viaf>`
+- `<bnf>` (autoritetspost med cb-præfiks, fx `cb12733624n`)
+- `<isni>` (16 tegn uden mellemrum, fx `0000000112847135`)
 - `<gnd>`
 - `<gravsted-dk>`
 - `<lex-dk>`
@@ -312,6 +326,12 @@ Almindelige felter:
 - `<danskforfatterleksikon-dk>`: Dansk Forfatterleksikon-id fra Wikidata-egenskaben P12386.
 - `<runeberg-org>`
 - `<gutenberg-org>`
+- `<kb-creator>` gemmer en søgeform fra Det Kgl. Biblioteks katalog. Brug
+  værdien efter `$$Q` i `pnx.display.creator` frem til næste feltmarkør,
+  fx `<kb-creator>Bruun Camillo</kb-creator>`. Brug værdien i en
+  `creator,exact`-søgning. Registrér hver verificeret form én gang under
+  `<identifiers>`. Kontrollér personen mod fx leveår eller en kendt udgave.
+  Flere personer kan dele søgeform. Feltet er ikke et entydigt person-id.
 
 Wikipedia-felterne indeholder artikeltitler fra Wikidatas sitelinks. Grænsefladen
 vælger feltet for det aktuelle Kalliope-sprog og falder tilbage til

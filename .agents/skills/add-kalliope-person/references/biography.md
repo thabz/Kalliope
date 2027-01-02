@@ -25,3 +25,8 @@ tidligere søgning genbruges; registrér kun faktisk undersøgte kilder. Et
 negativt Salmonsen-fund er kun evidens for Salmonsen, ikke DBL.
 Ved indsættelse af en synlig biografi fjernes den negative status i `info.xml`.
 Korpustesten i `make test` håndhæver kravet for alle personer uden undtagelser.
+
+### Vershenvisninger i biografier
+
+Bevar kildens linktekst. Brug fx `<a poem="id" target-verses="15-16">V. 15–16</a>`.
+Hold `id` og `poem` fri for side- og versangivelser. Brug kun `verses` i Kalliope-noter.

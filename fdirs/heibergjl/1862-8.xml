@@ -11,7 +11,7 @@
   <pictures>
     <picture src="1862-8-p1.jpg" type="titlepage" primary="true"><transcription>Johan Ludvig Heibergs / Poetiske Skrifter. / Ottende Bind. // Blandede Digte. Første Afdeling. // Kjøbenhavn. / C. A. Reitzels Forlag. / 1862.</transcription></picture>
   </pictures>
-  <source facsimile="1862-8" facsimile-pages-num="404" facsimile-pages-offset="6" href="https://archive.org/details/poetiskeskrifter07heib">
+  <source facsimile-by="Internet Archive" facsimile="1862-8" facsimile-pages-num="404" facsimile-pages-offset="6" href="https://archive.org/details/poetiskeskrifter07heib">
     <!-- I hovedfaksimilet følger side 388 umiddelbart efter side 385.
     Side 386–387 er suppleret fra Oxford-eksemplaret af Johan Ludvig Heiberg:
     Poetiske Skrifter, bind 8, Kjøbenhavn, C. A. Reitzel, 1862.
@@ -4585,6 +4585,7 @@ Naar <w>Amalia</w> hos jer fornemmer
   <source pages="223-227" />
   <places>
     <place ref="kronborg-castle" relation="subject" primary="true"/>
+    <place ref="dardanelles" relation="mentioned"/>
   </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -7363,7 +7364,7 @@ Jo funkler Digterens Stjerneskin.
   <firstline>Slumret ind ved Skylleregnens Strømme</firstline>
   <notes>
     <note editorial="true">Oversættelse af Friederike Bruns <xref type="translation" poem="brunf2026110302"/>.</note>
-    <note editorial="true">Se digtene <xref poem="baggesen2026110101"/>, <xref poem="baggesen2026110102"/> og <xref poem="baggesen2026110103"/>.</note>
+    <note editorial="true">Se Jens Baggesens digte <xref poem="baggesen2026110101"/>, <xref poem="baggesen2026110102"/> og <xref poem="baggesen2026110103"/>.</note>
   </notes>
   <source pages="337-339" />
   <quality>korrektur1,korrektur2,kilde,side</quality>

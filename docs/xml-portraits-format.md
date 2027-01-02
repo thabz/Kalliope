@@ -143,12 +143,13 @@ De skjules for frontend og kan læses i Git, fx:
 
 Kommentarer er ikke en del af de renderede billedfelter, så de når ikke ud til brugerne.
 
-Fotografens navn vises som kunstner, når selve værket er et fotografi af
-personen. Et fotografisk forlæg, som kunstneren har brugt til at skabe
-værket, beskrives også i billedteksten, inklusive forlægsfotografens navn.
-Ved senere affotograferinger af det færdige kunstværk gemmes
-fotografoplysningerne i en XML-kommentar direkte ved
-billedet. Alle rettigheds- og licensoplysninger gemmes ligeledes i
+Vis kun fotografens navn som kunstner, når selve værket er et fotografi.
+Skriv fx `Frederik Riise: <i>Peter Hansen</i>, 1888–1905, fotografi.`
+Ved affotografering af et maleri eller et andet værk gemmes fotografens
+navn i en XML-kommentar ved billedet. Det samme gælder fotografen bag et
+forlæg. Selve forlægget og dets datering kan beskrives i billedteksten.
+Gem altid inventarnumre i `invnr`, også når museet mangler et id.
+Alle rettigheds- og licensoplysninger gemmes ligeledes i
 XML-kommentarer. De må ikke stå i billedteksten, `description`, `picture-note`
 eller andre offentlige felter. Reglen gælder alle billeder i Kalliope,
 også uden for `portraits.xml`, jf. `docs/style-guide.md`.

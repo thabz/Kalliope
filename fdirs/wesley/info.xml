@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="wesley" country="gb" lang="en" type="poet">
+  <name>
+    <firstname>Samuel</firstname>
+    <lastname>Wesley</lastname>
+    <fullname>Samuel Wesley den yngre</fullname>
+  </name>
+  <period>
+    <born>
+      <date>1691</date>
+    </born>
+    <dead>
+      <date>1739-11-06</date>
+    </dead>
+  </period>
+  <literary-periods>gb-augustansk-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q7412911</wikidata>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2026-12-20">
+    <checked-source id="salmonsen2">Bind XXV, billedside 13: opslaget gælder Charles og John Wesley.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI har Wesley-Rock, intet opslag om Samuel Wesley.</checked-source>
+    <checked-source id="salmonsen4">Billedside 1811 har John og Charles Wesley.</checked-source>
+    <note>Ingen selvstændig artikel om forfatteren i de undersøgte udgaver. De danske og dansk-norske forfatterleksika er fravalgt, da forfatteren ikke har kendt dansk-norsk biografisk tilknytning.</note>
+  </biography-status>
+</person>
