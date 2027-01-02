@@ -989,6 +989,13 @@ kuraterede oplysninger altid tekster med eksisterende `<metre>` over. Den
 danske trykheuristik springer desuden tekster over, når tekstens eller digterens
 metadata angiver et andet sprog end `da`.
 
+### Kinesiske vers
+
+Kinesiske vers vises som udgangspunkt lodret. Brug
+`<poetry writing-mode="horizontal-tb">` på hver blok, når kilden har vandret
+skrift. Sæt nummererede dele i hver sin blok med fx `<nonum><b>一</b></nonum>`
+på første linje, så overskriften ikke tælles som vers.
+
 ### Automatisk strukturanalyse
 
 Den observerede strofe- og linjestruktur gemmes i tekstens `<head>`:
