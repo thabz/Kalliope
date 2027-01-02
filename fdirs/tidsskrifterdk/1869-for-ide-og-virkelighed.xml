@@ -42,6 +42,11 @@
   <subtitle>(Med „Maskeradeballet“ 1808.)</subtitle>
   <firstline>Med bange Anelser jeg stirred</firstline>
   <source pages="40-41" facsimile-pages="50-51"/>
+  <keywords>molbechsr,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -80,6 +85,7 @@ Skal Frygten af min Barm udjage.
   <subtitle>(Med „Heimdal“ 1816.)</subtitle>
   <firstline>Gierne, sjeldne Dannekvinde</firstline>
   <source pages="41-42" facsimile-pages="51-52"/>
+  <keywords>rahbekk,lejlighedsdigtning,allegori</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -121,6 +127,10 @@ Vandre fromt til Livets Kilde.
   <subtitle>(Med „Saxos Danmarks Krønike“ 1818.)</subtitle>
   <firstline>Her kommer Thorkild Dane</firstline>
   <source pages="42-43" facsimile-pages="52-53"/>
+  <keywords>ingemann,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -202,6 +212,10 @@ Ad By i Dane-Vang.
   <subtitle>En rimet Fortælling.</subtitle>
   <firstline>Tolv Slag der lød fra Skoleklokken</firstline>
   <source pages="120-136" facsimile-pages="130-146"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -765,6 +779,10 @@ Der gaaer min Husbond, Major <w>Grant</w>!«
   <title>Suk<footnote>Skrevet, mens jeg arbeidede paa „Sigurd Slembe“.</footnote></title>
   <firstline>Aftensolens Hygge</firstline>
   <source pages="229-230" facsimile-pages="239-240"/>
+  <keywords>lyrik,apostrofe</keywords>
+  <places>
+    <place ref="rome" relation="writtenAt"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -808,6 +826,12 @@ Thi du er den Kristnes Tro:
   <subtitle>(Indtryk fra Monte Pincio<footnote>En Høide over Rom, Stadens Spadseregang, hvor Musiken spiller og den fornemme Verden mødes hver Aften.</footnote>).</subtitle>
   <firstline>Aftenen kommer, Solen staar rød</firstline>
   <source pages="230-232" facsimile-pages="240-242"/>
+  <keywords>lyrik,rom</keywords>
+  <places>
+    <place ref="pincian-hill" relation="setting" primary="true"/>
+    <place ref="rome" relation="subject"/>
+    <place ref="italy" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -885,6 +909,12 @@ Mindre tør vaagne og smile.
   <title>Kong Kristjern paa Lille Belt<footnote>I Slutningen af Januar 1523 lod Christian II. sig i een Nat tyve Gange sætte over Beltet mellem Middelfart og Høneborg.</footnote></title>
   <firstline>Kong Kristjern seiler paa Beltets Vand</firstline>
   <source pages="233-234" facsimile-pages="243-244"/>
+  <keywords>christian2,ballade,omkvaed</keywords>
+  <places>
+    <place ref="little-belt" relation="setting" primary="true"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1065,6 +1095,7 @@ Paa det smalleste Sted, hvor dette Vand flyder hen mellem Jylland og Fyen, synes
   <title>Tung Luft!</title>
   <firstline>Du stakkels Tid, som altid træller</firstline>
   <source pages="655-656" facsimile-pages="665-666"/>
+  <keywords>lyrik,apostrofe</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1124,6 +1155,7 @@ Og se, at Aand er Livsens Guld!
   <title>Hjerteblod</title>
   <firstline>Hjerteblod maa der altid til</firstline>
   <source pages="657-658" facsimile-pages="667-668"/>
+  <keywords>lyrik,omkvaed</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1189,6 +1221,7 @@ Giv, som selv den gav Dig at stride,
   <subtitle>(Sunget ved Graven til en gammel Psalmetone.)</subtitle>
   <firstline>Selv han søgte frem</firstline>
   <source pages="852-853" facsimile-pages="864-865"/>
+  <keywords>lejlighedsdigtning,elegi</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1245,6 +1278,7 @@ Med en Sans, saa fin og nøje
   <title>Rejste forbi</title>
   <firstline>Rejste forbi en Sommerdag</firstline>
   <source pages="854" facsimile-pages="866"/>
+  <keywords>lyrik</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -1286,6 +1320,7 @@ Sjæl i Minder af Smil og Graad!
   <title>Stjerneskuddene</title>
   <firstline>Det er en egen trøstelig Tro</firstline>
   <source pages="855" facsimile-pages="867"/>
+  <keywords>lyrik,metafor</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
