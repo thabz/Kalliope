@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1912" author="sofokles" status="incomplete" type="poetry">
+<kalliopework id="1912" author="sofokles" status="incomplete" type="poetry" parent="1912-1919">
 <workhead>
   <title>Sophocles</title>
   <subtitle>Oedipus the King. Oedipus at Colonus. Antigone</subtitle>
+  <linktitle>Sophocles, bd. 1</linktitle>
+  <toctitle><num>Bind 1.</num>Oedipus the King. Oedipus at Colonus. Antigone</toctitle>
+  <breadcrumbtitle>Bd. 1</breadcrumbtitle>
   <year>1912</year>
   <pagebreaks order="text"/>
   <proofreadings>
@@ -29,6 +32,11 @@
   <title>Ἀντιγόνη, 100–154</title>
   <firstline>ἀκτὶς ἀελίου, τὸ κάλλιστον ἑπταπύλῳ φανὲν</firstline>
   <source pages="322-326" facsimile-pages="351-357" facsimile-sequence="351 355 357"/>
+  <keywords>tragedie,parodos</keywords>
+  <places>
+    <place ref="thebes-greece" relation="setting" primary="true"/>
+    <place ref="argos" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -92,6 +100,10 @@
   <title>Ἀντιγόνη, 332–375</title>
   <firstline>πολλὰ τὰ δεινὰ κοὐδὲν ἀνθρώπου δεινότερον πέλει</firstline>
   <source pages="340-342" facsimile-pages="371-373" facsimile-sequence="371 373"/>
+  <keywords>tragedie</keywords>
+  <places>
+    <place ref="thebes-greece" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -137,6 +149,10 @@
   <title>Ἀντιγόνη, 781–800</title>
   <firstline>Ἔρως ἀνίκατε μάχαν, Ἔρως, ὃς ἐν κτήμασι πίπτεις</firstline>
   <source pages="376" facsimile-pages="407" facsimile-sequence="407"/>
+  <keywords>tragedie</keywords>
+  <places>
+    <place ref="thebes-greece" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -162,6 +178,14 @@
   <title>Ἀντιγόνη, 1115–1154</title>
   <firstline>πολυώνυμε, Καδμείας νύμφας ἄγαλμα</firstline>
   <source pages="400-402" facsimile-pages="431-433" facsimile-sequence="431 433"/>
+  <keywords>tragedie,ode</keywords>
+  <places>
+    <place ref="thebes-greece" relation="setting" primary="true"/>
+    <place ref="italy" relation="mentioned"/>
+    <place ref="eleusis" relation="mentioned"/>
+    <place ref="castalian-spring" relation="mentioned"/>
+    <place ref="parnassus" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1919" author="sofokles" status="incomplete" type="poetry">
+<kalliopework id="1919" author="sofokles" status="incomplete" type="poetry" parent="1912-1919">
 <workhead>
   <title>Sophocles</title>
   <subtitle>Ajax. Electra. Trachiniae. Philoctetes</subtitle>
+  <linktitle>Sophocles, bd. 2</linktitle>
+  <toctitle><num>Bind 2.</num>Ajax. Electra. Trachiniae. Philoctetes</toctitle>
+  <breadcrumbtitle>Bd. 2</breadcrumbtitle>
   <year>1919</year>
   <pagebreaks order="text"/>
   <proofreadings>
@@ -29,6 +32,11 @@
   <title>Ἠλέκτρα, 1–515</title>
   <firstline>Ὦ τοῦ στρατηγήσαντος ἐν Τροίᾳ ποτὲ</firstline>
   <source pages="126-164" facsimile-pages="139-177" facsimile-sequence="139 141 143 145 147 149 151 153 155 157 159 161 163 165 167 169 171 173 175 177"/>
+  <keywords>tragedie</keywords>
+  <places>
+    <place ref="mycenae" relation="setting" primary="true"/>
+    <place ref="argos" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

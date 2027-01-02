@@ -30,6 +30,17 @@
   <subtitle>Anecdote.</subtitle>
   <firstline>L’homme est, dans ses écarts, un étrange problème</firstline>
   <source in="bd3" pages="205-208"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="sanssouci" relation="setting" primary="true"/>
+    <place ref="prussia" relation="mentioned"/>
+    <place ref="berlin" relation="mentioned"/>
+    <place ref="europe" relation="mentioned"/>
+    <place ref="versailles" relation="mentioned"/>
+    <place ref="austria" relation="mentioned"/>
+    <place ref="potsdam" relation="mentioned"/>
+    <place ref="silesia" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
@@ -131,6 +142,9 @@ On respecte un moulin ; on vole une province.
   <subtitle>(<i>Memorabilium Socratis</i>, livre III, chapitre 8.)</subtitle>
   <firstline>Toi qui fus autrefois le plus sage des hommes</firstline>
   <source in="bd3" pages="214-216"/>
+  <places>
+    <place ref="athens" relation="setting" primary="true"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>

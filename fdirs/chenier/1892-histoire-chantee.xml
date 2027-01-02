@@ -3,7 +3,7 @@
 <workhead>
   <title>Histoire chantée de la première République</title>
   <year>1892</year>
-  <source facsimile-by="Internet Archive" href="https://archive.org/details/bnf-bpt6k65326569/page/n133/mode/2up">
+  <source facsimile-by="Bibliothèque nationale de France" facsimile="1892-histoire-chantee" facsimile-pages-num="566" href="https://archive.org/details/bnf-bpt6k65326569/page/n133/mode/2up">
     <editor>Louis Damade</editor>
     <title>Histoire chantée de la première République, 1789 à 1799. Chants patriotiques, révolutionnaires et populaires</title>
     <place>Paris</place>
@@ -11,6 +11,7 @@
     <year>1892</year>
   </source>
   <pagebreaks/>
+  <errata status="applied" pages="543-545" facsimile-pages="559-561"/>
   <proofreadings>
     <proofreading model="gpt-6.3-astra" datetime="2027-01-01T11:17:01Z"/>
   </proofreadings>
@@ -27,14 +28,23 @@
   <dates>
     <performed>1791-06-19</performed>
   </dates>
-  <source pages="118-120"/>
+  <source pages="118-120" facsimile-pages="134-136"/>
+  <keywords>hymne</keywords>
+  <places>
+    <place ref="tiber" relation="mentioned"/>
+    <place ref="switzerland" relation="mentioned"/>
+    <place ref="rhone" relation="mentioned"/>
+    <place ref="loire" relation="mentioned"/>
+    <place ref="seine" relation="mentioned"/>
+    <place ref="pennsylvania" relation="mentioned"/>
+  </places>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Égalité douce et touchante
 Sur qui reposent nos destins,
-C’est aujourd’hui que l’on chante
+C’est aujourd’hui que l’on te chante<!-- Rettelsesark: l’on te chante] l’on chante -->
 Parmi les jeux et les festins ;
 
 <pb n="119" facs="134.jpg"/>Ce jour est saint pour la patrie ;
@@ -43,14 +53,14 @@ C’est le jour où ta voix chérie
 Vint rapprocher tous les François.
 
 Tu fis tomber l’amas servile
-Des titres fastieux et vains,
+Des titres fastueux<!-- Rettelsesark: fastueux] fastieux --> et vains,
 Hochets d’un orgueil imbécile,
 Qui fouloit aux pieds les humains.
 
 Tu brisas des fers sacrilèges,
 Des peuples tu conquis les droits,
 Tu détrônas les privilèges,
-Tu fis noître et régner les loix.
+Tu fis naître<!-- Rettelsesark: Tu fis naître] Tu fis noître --> et régner les loix.
 
 Seule idole d’un peuple libre,
 Trésor moins connu qu’adoré,
