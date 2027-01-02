@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kalliopework id="1869-for-ide-og-virkelighed" author="tidsskrifterdk" status="incomplete" type="periodical" parent="1869-1873-for-ide-og-virkelighed">
+<kalliopework id="1869-for-ide-og-virkelighed" author="tidsskrifterdk" status="complete" type="periodical" parent="1869-1873-for-ide-og-virkelighed">
 <workhead>
   <title>For Ide og Virkelighed, 1869</title>
   <breadcrumbtitle>1869</breadcrumbtitle>
@@ -8,7 +8,14 @@
   <pictures>
     <picture src="1869-for-ide-og-virkelighed-p1.jpg" type="titlepage" primary="true"><transcription>For Ide og Virkelighed. // Et Tidsskrift, / udgivet / af / R. Nielsen, / Bj. Bjørnson og Rud. Schmidt. // Aargang 1869. // Kjøbenhavn. / Chr. Steen &amp; Søns Forlag. / Louis Kleins Bogtrykkeri.</transcription></picture>
   </pictures>
-  <source href="https://www.nb.no/items/147cdd6bbb04410597e74ec81db4fdfc">
+  <proofreadings>
+    <proofreading model="GPT-6" datetime="2026-12-29T20:19:25+01:00"/>
+  </proofreadings>
+  <pagebreaks count-by="facsimile"/>
+  <errata status="applied" pages="[868]" facsimile-pages="880"/>
+  <paratext type="contents" facsimile-pages="9-10"/>
+  <!-- Titelblad fra https://www.nb.no/items/147cdd6bbb04410597e74ec81db4fdfc. Skanning: https://archive.org/metadata/forideogvirkelig00kjobuoft/metadata -->
+  <source facsimile-by="Internet Archive, University of Toronto" facsimile="1869-for-ide-og-virkelighed" facsimile-pages-num="886" href="https://archive.org/details/forideogvirkelig00kjobuoft">
     <title>For Ide og Virkelighed. Et Tidsskrift</title>
     <editor>R. Nielsen</editor>
     <editor id="bjoernson">Bj. Bjørnson</editor>
@@ -20,6 +27,1338 @@
   </source>
 </workhead>
 <workbody>
+
+<section author="grundtvig" level="2">
+<head>
+  <title>Tre gamle, hidtil utrykte Digte af N. F. S. Grundtvig</title>
+  <!-- Fodnoten til fællestitlen står ved den første digttitel af hensyn til visningen. -->
+</head>
+<content>
+
+<!-- Førstetryk: »hidtil utrykte« på s. 40, https://archive.org/download/forideogvirkelig00kjobuoft/forideogvirkelig00kjobuoft.pdf#page=50 -->
+<text id="grundtvig2026122901" author="grundtvig" lang="da" first-print="true">
+<head>
+  <title><num>1.</num>Til Chr. Molbech<footnote author="grundtvigsh">Disse tre Smaadigte meddeles her som literærhistoriske Bidrag. <i>Det Første</i> udtaler kort og rent personlig det Syn og den Stemning, hvormed Forf. aabnede sin Digterbane med „Maskeradeballet i Danmark“ 1808. <i>Det Andet</i> viser Forf.s Blik paa sin Stilling til Samtiden otte Aar senere. <i>Det Tredie</i> faaer særegen Interesse ved det deri rettede Opraab til <i>Ingemann</i>, „som de sorte Ridderes Skjald“, til fra det eventyrlige Epos at gaae over til det fædrelandshistoriske. Opfordringen traf Ingemann i hans dramatiske Periode, der varede til 1822; men efter dens Udløb fulgte han Vinket og begyndte med sin „Valdemar den Store“ 1824 den digteriske Virksomhed, som, fortsat ved hans historiske Romaner og afsluttet med „Dronning Margrete“ 1836, gav ham den bedste Adkomst til sin Samtids og Eftertids Taknemmelighed.<br/><right>Sv. G.</right></footnote></title>
+  <subtitle>(Med „Maskeradeballet“ 1808.)</subtitle>
+  <firstline>Med bange Anelser jeg stirred</firstline>
+  <source pages="40-41" facsimile-pages="50-51"/>
+  <keywords>molbechsr,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+    <place ref="nordic-countries" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Med bange Anelser jeg stirred
+Paa Fremtids dunkle Runestav;
+Da Dværge Runerne forvirred,
+Og Øiet sank i Danmarks Grav,
+Og Øret hørte sælsomt lyde
+Det høie Sørgekvad i Nord.
+<i>Det</i> var det, som jeg vilde tyde,
+Og vække — om jeg kunde — Nord.
+
+<pb n="41" facs="050.jpg"/>For Synet skjalv jeg selv og bad
+Alfader, at det Sørgekvad
+Ei sjunges maa i lange Tider.
+Men — Kraften sover, yppig groe
+De Edder-Urter, — tør jeg troe,
+At ei det hen mod Enden lider?
+
+O, troer <i>du</i>, Kraften vaagne kan
+Og stolt fornye de svundne Dage,
+At Solen har for Danmarks Land
+En varig Straale end tilbage, —
+<i>Da</i> deel med mig din søde Tro!
+Og Trøst og Haab og salig Ro
+Skal Frygten af min Barm udjage.
+</poetry>
+</body>
+</text>
+
+<!-- Førstetryk: »hidtil utrykte« på s. 40, https://archive.org/download/forideogvirkelig00kjobuoft/forideogvirkelig00kjobuoft.pdf#page=50 -->
+<text id="grundtvig2026122902" author="grundtvig" lang="da" first-print="true">
+<head>
+  <title><num>2.</num>Til Kamma Rahbek</title>
+  <subtitle>(Med „Heimdal“ 1816.)</subtitle>
+  <firstline>Gierne, sjeldne Dannekvinde</firstline>
+  <source pages="41-42" facsimile-pages="51-52"/>
+  <keywords>rahbekk,lejlighedsdigtning,allegori</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Gierne, sjeldne Dannekvinde!
+Nævnede jeg dig Veninde;
+Gierne paa sin spinkle Vinge
+Vilde liden Fugl sig svinge
+Og et Nyaarsvers dig sjunge
+Med sin jævne danske Tunge;
+Men den er blandt Skovens Fugle
+Agtet, haanet som en Ugle;
+Og hvad Under, om og dig
+Døvede det høie Skrig,
+Saa <i>du</i> og tilsidst dig vendte
+Fra den Fugl, som Ingen kiendte!
+<pb n="42" facs="051.jpg"/>Derfor staaer med bunden Tunge
+Liden Fugl dit Øre nær,
+Veed ei ret, om han tør sjunge,
+Kan dog end ei tie kvær,
+Kviddrer: siig mig Dannekvinde!
+Tør jeg nævne dig Veninde?
+Tør jeg ei, jeg dog ei dømmer,
+Kviddrer, mens jeg Kalken tømmer:
+Bladet skal engang sig vende,
+Da skal du og Fleer mig kiende,
+Om ei før, saa naar vi glade
+Skue hist paa Bogens Blade
+Navnene paa dem, som vilde
+Vandre fromt til Livets Kilde.
+</poetry>
+</body>
+</text>
+
+<!-- Førstetryk: »hidtil utrykte« på s. 40, https://archive.org/download/forideogvirkelig00kjobuoft/forideogvirkelig00kjobuoft.pdf#page=50 -->
+<text id="grundtvig2026122903" author="grundtvig" lang="da" first-print="true">
+<head>
+  <title><num>3.</num>Til Bernhard Ingemann som „de sorte Ridderes“ Skjald</title>
+  <subtitle>(Med „Saxos Danmarks Krønike“ 1818.)</subtitle>
+  <firstline>Her kommer Thorkild Dane</firstline>
+  <source pages="42-43" facsimile-pages="52-53"/>
+  <keywords>ingemann,lejlighedsdigtning</keywords>
+  <places>
+    <place ref="denmark" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Her kommer Thorkild Dane
+Med Skaren, du har meldt,
+For paa hans Helte-Bane
+At følge Viduvelt.
+Jeg smedded, som jeg kunde,
+Dem Sværd af Saga-Malm,
+Jeg skiæfted nogenlunde
+De gamle Spyd med Alm,
+Jeg stræbte paa det Bedste
+At blanke Hjelm og Skjold,
+<pb n="43" facs="052.jpg"/>Jeg udtog Rytter-Heste
+Af Syvs og Laales Fold.
+En Hvirvel jeg paa Trommen
+Med mine Stikker slaaer
+For Kæmpe-Alderdommen
+Med Retfærds Sølver-Haar.
+Ei har til Ridder-Kapper
+Jeg Tøi, som kan forslaae,
+Og sammenstukne Lapper
+Maae hele Mænd forsmaae;
+Ei Guld og grønne Skove
+Jeg har til Mai og Meer;
+Til Hjelmens Busk for vove
+Er mine Penne-Fjer.
+Til Anskrig fik jeg Bringe,
+Men intet Bryst til Sang;
+En Klokke kan jeg ringe,
+Men Luth ei give Klang.
+
+Oplad da Giemmer dine
+For Danmarks bedste Kuld!
+Giv <i>du</i> dem Kapper fine
+Med Kors af røden Guld!
+Giv <i>du</i> dem Fugle-Fjere,
+Som vaie kan i Sky!
+Giv <i>du</i> dem Mai og Mere,
+Som groer i Bøge-Ly!
+O, mød dem under Lide
+Med liflig Sang og Klang!
+Da vil de Sommer ride
+Ad By i Dane-Vang.
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<!-- Førstetryk: https://danskforfatterleksikon.dk/1850/sk1850aar1872.htm [1s317] -->
+<text id="bjoernson2026122904" author="bjoernson" lang="no" first-print="true">
+<head>
+  <title>En Livsgaade</title>
+  <source pages="44-55" facsimile-pages="54-65"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+»Hvorfor skal vi sætte os her? — »Fordi her er højt og lyst.« — »Men her er dybt ned; jeg blir ør, og Solen staar for stærkt paa Vandet; lad os gaa længer!« — »Nej, ikke længer.« — »Saa tilbage til det grønne Indelukke; der var saa vakkert.« — »Aanej, heller ikke did;« han slap sig ned, som kunde eller vilde han ikke mere. Hun blev staaende med Øinene ufravendt heftede paa ham. Da sagde han: »Aasta, nu faar du forklare mig, hvorfor du blev saa ræd den fremmede Skipper, som traadte ind i Skumringen.« — »Var det ikke det jeg tænkte,« hviskede hun og syntes at ville løbe derfra. »Du faar sige mig det, før du gaar; for jeg kommer ellers ikke efter.« — »Botolf!« raabte hun og vendte sig, men blev staaende. Han sagde: »Jeg har lovet dig ikke at spørge, det er sandt. Jeg skal ogsaa holde det, hvis du heller vil det; men saa slutter det her.« — Nu brast hun i Graad og kom opover mod ham. Hendes lille fine Figur, hendes smaa Hænder, hendes bløde, lyse Haar, som Tørklædet var gledet ned af, og saa hendes Øjne og Mund, det blinkede særskilt og samlet, Solen stod lige paa, han sprang op: »Ja, du ved det: naar du ser slig paa mig, saa <pb n="45" facs="054.jpg"/>giver jeg efter. Men nu ved ogsaa jeg, at saa bliver det bagefter bare værre. Kan du ikke forstaa det: om jeg hundrede Gange lover dig ikke at ville kjende din Fortid, jeg faar ikke Fred, jeg kan ikke holde det!« Hans Aasyn viste ogsaa en Lidelse, som ikke var fra igaar. »Botolf, det var jo det du lovede mig, da du aldrig lod <w>mig</w> have Fred, du lovede mig at lade det ligge, det, som jeg aldrig, aldrig kunde sige dig. Du lovede mig det højtideligt, du sagde, det var dig ganske det Samme, det var bare mig du vilde have! — Botolf!« og hun sad paa Knæ foran ham i Lynget, hun græd, som var hun i Vaande for sit Liv, hun saa paa ham, mens Taare paa Taare talte videre, og hun var det Vakkreste og det Ulykkeligste, han i sit Liv havde set. »Gud bevare mig,« sagde han, rejste sig, men satte sig strax igjen: »hvis du holdt saavidt af mig, at du kunde have Tiltro til mig, — hvor vi To kunde være lykkelige!« — »End hvis du kunde have lidt Tiltro til mig!« bad hun og kom paa Knæerne nærmere, og saa tilføjede hun: »Holde af dig? Hin Nat, da jeg kom op paa Dækket, vort Skib havde stødt mod dit, du stod i Vanterne og kommanderte, — jeg havde aldrig set noget saa stærkt, jeg holdt strax af dig! Og da du bar mig over i Baaden, mens Skibene sank, — jeg følte Lyst til Livet igjen, og det troede jeg, at jeg aldrig mere skulde.« Hun taug og græd, men saa lagde hun Hænderne sammen paa hans Knæ: »Botolf!« bad hun, »vær stor! vær stor som dengang, du tog mig uden nogen Ting med, — bare mig! — Botolf!« Næsten haardt svarte han: »hvorfor frister du mig? Du ved jo, jeg kan ikke! Det er Sjelen, vi vil ha’, det er ikke dette; — i de <pb n="46" facs="055.jpg"/>første Dage gaar sligt; men ikke siden.« Hun drog sig tilbage og sagde haabløst: »Aanej, et Liv blir aldrig helt igjen; o, Gud!« og skar i at græde. »Giv du mig alt dit Liv og ikke blot et Stykke deraf, saa skal det blive helt igjen hos mig!« Han talte stærkt som for at opmande hende, hun svarte ikke, men han saa hende kjæmpe. Vind paa dig selv, vov dig til! Værre end det nu er, kan det dog ikke blive.« — »Du kan drive mig til det Yderste!« bad hun, han misforstod hende og blev ved: »Om det er den største Forbrydelse, den skal jeg prøve at bære, men dette kan jeg ikke bære!« — »Nej, heller ikke jeg!« raabte hun nu og rejste sig. »Jeg skal hjælpe dig!« han rejste sig ogsaa, »hver eneste Dag skal jeg hjælpe dig, naar jeg bare ved, hvad det er. Men jeg er for stolt til at være Vogter for Noget, jeg ikke kjender, — og som kanske er en Andens!« — Her blev hun funkende rød: »Skam dig! Af os to er jeg den stolteste, jeg byder ikke af en Andens. — Nu maa du holde op!« — »Nej, er du stolt, saa tag først bort min Mistanke!« — »Jesus Kristus, dette holder jeg ikke længer ud!« — »Nej, jeg har svoret, at det skal have en Ende <w>idag</w>!« — »Er dette ikke ubarmhjertigt,« skreg hun, »at ville pine og plage en Kvinde, som har fortroet sig til dig, og som har bedt for sig saa inderligt som jeg!« og hun var atter ved Graaden, men med pludseligt Omsving udbrød hun: »Jeg skjønner dig: du vil rigtig det skal storskrige i mig, thi saa faar du vide Noget.« Hun saa harmfuldt paa ham og vendte sig. Da hørte hun langsomt Ord for Ord: »Vil du eller vil du ikke?« Hun strakte Haanden ud: »Ikke <pb n="47" facs="056.jpg"/>om du bød mig alt det, vi kan overse herfra!« Hun gik fra ham, Barmen bølgede, Øjnene foer af og til, men mest mod ham, snart haardt, saa smerteligt, saa atter haardt. Hun lænede sig op til et Træ og græd, saa græd hun ikke mere, men gik som før. »Jeg vidste jo, du ikke holdt af mig,« hørte hun — og var i et Nu det Ydmygste og Angerfuldeste; et Par Gange vilde hun svare, men i dettes Sted kastede hun sig ned i Lynget og skjulte sit Ansigt i sine Hænder. Han gik hen og stod over hende. Hun følte ham staa der, hun ventede hans Tale, hun dækkede for sig; men da den ikke kom, blev hun endnu mere ræd og maatte se op. Hun sprang ivejret med det Samme, hans vejrbidte, langagtige Ansigt var blevet hult, det dybe Øje uden Bryn, den lange, men pressede Mund, den hele uhyre Figur lagde sig med saadan samlet, overordenlig Vegt over hende, at hun pludselig saa ham oppi Vanterne som hin Forlisets Nat; han var blevet stor som da og af en Styrke uden Grændse, men nu stod den mod hende selv! »Du har løjet for mig, Aasta!« Hun veg, men han kom efter, »du har ogsaa faat <w>mig</w> til at lyve; <w>der har ikke været fuld Sandhed i en eneste Dag vi har levet sammen!</w>« Han stod hende saa nær, at hun kunde føle hans varme Aande, han saa hende lige ind i Øjnene, saa det sortnede for hende, hun vidste ikke, hvad han i næste Øjeblik kunde sige eller gjøre, derfor lukkede hun Øjnene. Hun stod som hun vilde falde eller lægge paa Sprang, Afgjørelsens Stund var kommet. I den dybe Stilhed, som gik foran, blev han selv ræd, endnu een Gang slog det om i ham: »Bevis dig! Læg af dig alle Kunsterne dine, — gjør det nu, her!« »Ja,« <pb n="48" facs="057.jpg"/>svarte hun, men uden at vide det. — »Gjør det nu her, siger jeg!« Han gav et Skrig; thi hun foer forbi ham og udover, han saa hendes lyse Haar, hendes oprakte Hænder, et Tørklæde, som slog ud og slap og foer efter alene, svævende længer ud. Han hørte intet Skrig, ej heller noget Plask; thi der var dybt ned. Han hørte heller ikke; thi han var faldt om.
+    Af Havet var hun kommet til ham hin Nat, i Havet var hun atter forsvundet, og med hende Historien om hendes Liv. I det natsorte Dyb var Alt det dukket, som ejede hans Sjel, — skulde han ikke efter? Han var kommet hid med den urokkelige Vilje at faa en Ende paa sin Kval; — dette var ingen Ende, nu kunde den aldrig komme, nu vilde det først for Alvor begynde. Hendes sidste Gjerning raabte jo op til ham, at han havde taget fejl og dræbt hende! Trods at Kvalen blev tidobbelt, han maatte leve forat grunde over, hvorledes dette var gaat til. Hun, som næsten var den Eneste, der var reddet hin frygtelige Nat, hun skulde blive reddet blot forat dræbes af ham, som havde reddet hende. Han, som havde sejlet og handlet, som om Verden kun var Hav og Handel, var pludselig blevet Offer for en Elskov, der dræbte baade ham og hende. Var han ond? Han havde aldrig hørt det sige og aldrig følt det. Men hvad var det saa? Han rejste sig — ikke forat kaste sig ud, men forat gaa nedover igjen: Ingen dræber sig i samme Stund han har faat en Gaade at løse.
+    Men den kunde jo aldrig løses. Hun havde boet i Amerika, siden hun var voxen, hun kom derfra, da Skibene stødte. Hvor i Amerika skulde han begynde? <pb n="49" facs="058.jpg"/>Hvor var hun fra i Norge, han vidste det ikke bestemt, han var ikke engang vis paa, at hendes Familienavn var det, Familien i Norge havde baaret. Den fremmede Skipper? Ja, hvor var han? Og kjendte han hende, eller var det blot hende, som kjendte ham? Dette var som at spørge Havet, at rejse og begynde en Efterforskning, var som at styrte sig deri.
+    Han havde taget fejl! En angrende Skyldig vilde have lettet sig ved at tilstaa for sin Mand, en ikke angrende vilde have søgt Udflugter. Men hun aabenbarede Intet, hun søgte heller ingen Udflugter, hun kastede sig i Døden, da han trængte paa. Det Mod har ingen Skyldig. Ja, hvorfor ikke? Heller end at tilstaa? thi dertil skal et endnu større. Men Tilstaaelsens Mod savnede hun ikke; thi hun havde jo begyndt med at tilstaa, at der var Noget, hun ikke kunde sige. Det maatte være Brøden selv, som forbød det. Men hun kunde ikke have baaret paa nogen stor Brøde; thi hun var ofte glad, ja, overgiven, hun var heftig, men hun havde fin Følelse og var hjertegod. Brøden maatte være en Andens. Hvorfor saa aldrig sige, at den var en Andens; thi dermed havde Alt været forbi. Men var det hverken hendes eller en Andens, hvad var det saa? Hun havde jo selv sagt, der <w>var</w> Noget, — og den fremmede Skipper, som hun var blevet saa ræd? Hvad var det, hvad i Evighed var det? — havde hun levet endnu, han havde plaget hende endnu, — han greb sig deri og følte sit store Elende.
+    Men det begyndte igjen: Maaske var hun ikke saa skyldig, som hun selv troede, eller maaske ikke saa skyldig, som hun maatte synes Andre; hvorofte er <pb n="50" facs="059.jpg"/>der ikke Uskyld bag vor Skyld, Enfold i Synden, skjönt saa Faa kan forstaa det, — og <w>ham</w> havde hun ikke troet istand til at forstaa det, ham, som var idel Mistanke. Han vilde af eet klart Svar have faat tusinde mistænksomme Spörsmaal, derfor havde hun heller troet sig til Döden end til ham! Hvorfor havde han aldrig, aldrig kunnet lade hende i Ro? Til <w>ham</w> var hun flygtet fra sin Fortid, hos <w>ham</w> havde hun sögt Værn imod den, og saa var det ham, som lokkede den efter, og som idelig slap den lös paa hende! Hun var jo ham hengiven, hun var varm og dejlig hos ham, — hvad kom saa hendes Fortid ham ved? Og hvis den kom ham ved, hvorfor da ikke strax? Nej, efter hvert som hendes Ømhed steg, steg hans Uro; da hun ikke blot af Beundring og Taknemmelighed, men af Hjertet blev hans, da vilde han vide, om hun havde været nogen Andens, og hvad hun för havde oplevet. Og jo mere ondt det gjorde hende, jo mere hun bad for sig, desto mere maatte han trænge paa, thi saa var der jo Noget!
+    For förste Gang faldt det ham ind: havde <w>han</w> sagt <w>hende</w> Alt? Gik det virkelig an at sige hverandre Alt? Vilde det forstaas som det var? Visselig ikke. —
+    Han hørte to Børn lege og saa sig om. Han sad i det grønne Indelukke, som hun nylig havde talt om, men han vidste ikke deraf før nu. Fem Timer var gaat, han troede, det var nogle Minutter. Børnene havde maaske længe legt der, nu først hørte han dem. Ak, var det ikke <w>Agnes</w>, Præstens sex eller otteaarige Datter, som Aasta havde elsket til Afguderi, og som var hende saa lig, — Gud i Himlen, hvor var hun hende <pb n="51" facs="060.jpg"/>lig! Hun havde netop hjulpet sin lille Bror op paa en Sten, han skulde sidde i Skole, og hun være Skolemester. »Sig nu som jeg siger,« sagde hun: »Fader vor,« — »Fa’ vaa;« — »Du, som er i Himlen,« — »Himmen;« — »Helliget vorde Dit Navn,« — »Hæge vaa Namm;« — »Tilkomme Dit Rige,« — »Nej.« — »Ske Din Vilje,« — »Nej, vil ikke!« — — — Botolf havde baglænds sneget sig ud, det var ikke Bønnen, som tog ham, han lagde ikke engang strax Mærke til, at det var en Bøn; men mens han saa og hørte paa Børnene, blev han i sine egne Øjne til et urent Rovdyr, udstødt af Guds og Menneskers Samfund. Bag Buskene drog han sig bort, forat Børnene ikke skulde opdage ham, han var mere ræd dem, end han i sit Liv havde været Nogen. Han listede ind i Skogen langt fra Alfareveje. Hvor skulde han hen? Til det tomme Hus, han havde kjøbt og indredet for hende? — Eller længer ud? — Det var ligegyldigt, thi hvorhen han tænkte sig, saa stod hun foran ham. Man siger om Døende, at de tager det sidste Billede med i sine Øjne; den, der vaagner af en ond Gjerning, tager det første, han ser, og bliver det aldrig mere kvit. Det var ikke Aasta han saa, som hun nylig stod paa Skrænten, det var en liden uskyldig Pige, det var Agnes. Selv Billedet af den Synkende blev til Barnet med de smaa oprakte Hænder. Mindet om Aastas usigelige Kjerlighed til Barnet forbyttede hemmelighedsfuldt Billederne i hans Sjel, den store Lighed spillede ind i den maanedslange Tvivl om skyldig eller uskyldig. Havde Aasta gjemt et saadant Barn i sit Hjerte? Ja! Han havde set det, eller rettere, han saa først nu, at han havde set det. Før <pb n="52" facs="061.jpg"/>havde han jo blot grundet paa, om dette ogsaa var Uskyld, om hun havde kunnet smile saaledes til flere, eller hvad det var, som havde dækket over dette Barn i hende, siden det kun formaaede at bryde frem i straalende Øjeblikke. Et bestandigt Skifte i hendes Natur, en Uro med evig Overdrivelse, som ogsaa forledte Andre til Overdrivelse, havde i hendes levende Live lokket eller bortstødt ham; nu, efter hendes sørgelige Død, enede alle Erindringer sig i et uskyldigt Barn, som bad.
+    Hvor Tanken vendte sig jamrende efter Lys, mødte han Barnet; det holdt alle Veje til Forskning stængte. Hvert Optrin i det korte Samliv, fra hin Forlisets Nat til Søndagsmorgenen paa Skrænten, — naar han vilde give det et Spørsmaal, saa viste det Barnets Aasyn, og denne sælsomme Forvexling udmattede ham saaledes paa Sjel og Legeme, at han efter nogle Dages Forløb neppe kunde tage Næring til sig og om en Stund ikke mere forlade sin Seng.
+    Det saa Enhver, at dette gik til Døden. Den, der selv bærer en Gaade, faar et eget Væsen, som gjør ham til Gaade for Andre. Ligefra den Dag han flyttede ind, havde <w>hans</w> mørke Taushed, <w>hendes</w> Skjønhed og begges forgjemte Liv optaget Bygdesnakket; da Konen med Eet forsvandt, steg Spændingen, indtil det Utroligste bedst blev troet. Ingen kunde give nogen Oplysning, saasom Ingen af alle dem, der boede eller færdedes langs Stranden og Aaserne, havde set bortover mod Skrænten hin Søndagsmorgen, netop i det hun i Solskinnet kastede sig ud. Ej heller drev hendes Lig iland for selv at vidne. Der dannede sig derfor underlige Sagn om ham endnu i hans levende Live. Styg saa han ud; han laa <pb n="53" facs="062.jpg"/>der med det langagtige udhulede Ansigt, som rødt Skjæg og stridt rødt Haar voxte sammen om. De store Øjne saa op af det som af et indgjærdet Kjern. Da han syntes hverken at ville leve eller dø, sagde de, at der var Kamp om ham mellem Gud og Djævelen. Nogle havde set den Onde selv, omgivet af Ildsluer, række sig opefter Vinduerne til hans Kammers, forat raabe paa ham. De havde ogsaa set ham snuse rundt Husene som en sort Hund eller trille foran dem som et hoppende Nöste. Folk, der rodde forbi, havde set hele Gaarden staa i Brand, Andre havde hørt et Tog, hujende, gjøende, skoggrende komme op af Sjøen, fare langsomt mod Huset, drage derind ad lukkede Døre, rase gjennem alle Rum, og saa med samme Skrigen, Hundeglam og Hestehvrinsk ned over igjen i Sjøen, hvor det var blevet borte. Den Syges Tyende, Mænd som Kvinder, rømte uden Videre, og de fortalte alt dette. Ingen turde mere nærme sig Gaarden. Havde ikke et Par gamle Husmandsfolk, som han havde været god imod, nu taget sig af ham, saa var han blevet liggende uden Hjælp. Den gamle Kone, som gik om ham, var selv i stor Frygt, hun brændte Halm under hans Seng, forat fordrive den Onde; men skjønt den Syge nær var blevet brændt op, forløstes han ikke. Han laa i utrolige Lidelser. Den gamle Kone tænkte endelig, der maatte være et Menneske, han ventede paa. Hun spurte ham, om der skulde gaa Bud efter Præsten. Han rystede paa Hovedet. Var der ingen Anden, han gjerne vilde se? Derpaa svarte han ikke. Den følgende Dagen, bedst som han laa, nævnte han tydelig Navnet »Agnes«. Ganske vist kom det ikke som Svar paa <pb n="54" facs="063.jpg"/>Konens Spørsmaal fra igaar, men den Gamle tog det derfor; glad rejste hun sig og gik ud til sin Mand og bad ham skynde sig at spænde for og rejse over til Præstens og hente Agnes. Paa Præstegaarden troede de jo, der var hørt fejl, og at det var Præsten, som skulde i Sognebud; men den gamle Mand paastod Sit, at det var Agnes. Hun sad selv inde og hørte det og blev meget ræd; for hun havde jo ogsaa hørt om Djævelen og om Toget op af Sjøen; men hun havde ogsaa hørt, at den Syge ventede paa Nogen forat faa dø, og fandt det ikke underligt, at det var paa hende, som hans Kone saa ofte havde hentet over. Hvad en Døende vilde, maatte gjøres, sagde de hende, og naar hun bad vakkert til Gud, saa gjorde Ingen hende noget Ondt. Og det troede hun, og lod sig klæde paa. Det var en kold, klar Kveld med lange, følgende Skygger, Dumbjælderne fik Ekko i Skogen, det var lidt fælent, men saa sad hun og bad med foldede Hænder inde i sin Muffe. Hun saa ingen Djævel, ej heller hørte hun Tog fra Sjøen, ved hvis Side hun kjørte; men hun saa Stjernerne over og Lyset ret foran paa Bakken. Oppe ved Gaarden var det uhyggelig stilt, men den gamle Kone kom strax ud og bar hende ind og tog af hende Rejsetøjet og lod hende varme sig ved Ovnen. Og imens sagde den Gamle, at hun skulde være ved godt Mod og bare gaa trøstig frem til ham og bede sit Fadervor over ham. Da hun var blevet varm, tog den Gamle hende ved Haanden og ledte hende ind i Kammerset. Der laa han med langt Skjæg og hule Øjne og saa stort paa hende, hun syntes ikke, han var styg og hun var ikke ræd. »Tilgiver du mig?» hviskede han. Hun skjønte, <pb n="55" facs="064.jpg"/>hun skulde sige »Ja«, og derfor sagde hun Ja. Da smilte han og prøvede at lette sig, men blev kraftesløs liggende. Hun begyndte strax paa sit Fadervor, men han gjorde en afværgende Bevægelse og pegte paa sit Bryst, og nu lagde hun begge sine Hænder derpaa, for hun forstod det saa, og han lagde strax sin klamme iskolde Knokkelhaand ovenpaa hendes smaa varme, og saa lukkede han Øjnene. Da han Intet sagde, dengang hun var færdig, vovede hun ikke at drage Hænderne bort, men begyndte paa igjen. Da hun gjorde dette for tredje Gang, kom den gamle Kone ind, saa derhen og sagde: »Du kan slutte nu, Barnet mit, for nu er han forløst.«
+<right><w>Bjørnstjerne Bjørnson.</w></right>
+</prose>
+</body>
+</text>
+
+<text id="winther2027010201" author="winther" lang="da" variant="winther2018082653">
+<head>
+  <title>En skummel Begivenhed</title>
+  <subtitle>En rimet Fortælling.</subtitle>
+  <firstline>Tolv Slag der lød fra Skoleklokken</firstline>
+  <source pages="120-136" facsimile-pages="130-146"/>
+  <keywords>fortaelling</keywords>
+  <places>
+    <place ref="paris" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<nonum><center>1.</center></nonum>
+Tolv Slag der lød fra Skoleklokken,
+Og hujende som Volmers Jagt
+Fra alle Klasser brused Flokken
+Ned gjennem Portens snevre Tragt.
+
+Jeg selv var ikke blandt de Sidste,
+Og flyvende det gik i Fart;
+Ei nogen Tid jeg vilde miste,
+Mig hvert Minut var dyrebart.
+
+Paa Veien, som jeg vilde træde,
+Der vented mig saa meget Godt, —
+Saameget Kjært, saamegen Glæde, —
+Ei Juletidens Gammen blot.
+
+Mit unge Hjerte gjemte Noget,
+Som tændte Blusset paa min Kind;
+Det uden Udtryk er i Sproget, —
+Mer fint end Silkeormens Spind.
+
+<pb n="121" facs="130.jpg"/>Thi hvad er finere for Tanken,
+Af Tanken mer urørligt vel
+End denne første Hjertebanken?
+Den første Blomstring i en Sjæl?
+
+<nonum><center>2.</center></nonum>
+Jeg skrifte maa, — skjøndt jeg er bange,
+At naar jeg slaaer min egen Streng,
+Jeg høre faaer — som mange Gange —
+Hvor jeg dog var en tosset Dreng.
+
+— Det var i »Krigens Tid«. Soldaten
+Sig bryste overalt man saae;
+Og han, den Vigtigste i Staten,
+Som Herre i Kvarteret laa.
+
+For ham til ret Forstand at bringe
+Man lod dog i Kvadrille lang
+En »<span lang="fr">cavalier seul</span>« ham stundom springe
+Til Trommeslag og Pibers Klang.
+
+Men for de Folk med Epauletter
+Og Sabelkvast blev nok saa flot
+Gjort Bal, Koncerter og Banketter, —
+De burde have det saa godt!
+
+Man hverved musikalske Kræfter
+I hver en Krog, hvor man dem fandt,
+Og skjøndt de ofte var derefter,
+Til Enhed man dem dog forbandt.
+
+<pb n="122" facs="131.jpg"/>I Symfonien Bratsch jeg spilled,
+I Koret sang jeg anden Bas,
+Og derfor var det frit mig stillet
+At være med til Bal og Stads.
+
+I Skolens sidste Klasse sad jeg;
+Alt sytten Aar, med al min Kraft
+Apollo og de Ni tilbad jeg, —
+Just ei, som Rektor vilde havt.
+
+Med Fliden gik det ikke rigtig,
+Der var saa mangen anden Ting,
+Der mer end Plato var mig vigtig,
+Og fik min Tanke sat i Sving.
+
+Mer end paa Græsken og Latinen
+Jeg paa »min Goethe« satte Pris,
+Jeg Bratschen strøg og Violinen,
+Og jeg skrev Vers — naturligvis!
+
+Og dandse gjorde jeg saa gjerne,
+Frit Bal jeg fik som Ripienist;
+Først paa et Bal oprandt min Stjerne, —
+Og den mig vinked — det er vist.
+
+Det var nu Pastor <w>Hermanns</w> Datter;
+Hid kom hun fra den anden Ø,
+Og fuld af Liv og Lyst og Latter
+Hun dandsed som en Ellemø.
+
+Saa livlig, sød som Lærken var hun,
+Der kviddrer i et Morgenblaa;
+En Krands af blonde Lokker bar hun,
+Og hendes Smil og Øine — naa!
+
+<pb n="123" facs="132.jpg"/>Men tænker jeg nu ret tilbage,
+Undselig bliver jeg og trist;
+Hun vidste i de unge Dage
+Nok mere, end hun burde vidst.
+
+Naar i Balsalen hun paa Stolen
+Hos Søstren sad og om sig saae,
+Var det mig jo saa klart som Solen,
+At det var mig, hun vented paa.
+
+Men var min <w>Sara</w> en Sylfide,
+Saa svai og sirlig som et Ax,
+Var Søsteren ved hendes Side
+En Skjønhed af et andet Slags.
+
+Det var en stolt, bredbarmet Kvinde,
+Med sorte Øine, fyldigt Haar;
+Og »Militæret« kaldte hende
+En Juno fra en Præstegaard.
+
+Hun <w>Clara</w> hed. Det kan nok hænde,
+Slet Witz til Jorden sjelden faldt:
+Derfor blev ogsaa disse Tvende
+De <w>rimelige</w> Søstre kaldt.
+
+Om hende sværmed de som Bremse
+Og bøied deres stive Hals
+Hel dybt ved den bekjendte Remse:
+»Min Frøken næste Extravals?«
+
+Hun sjelden havde nogen anden
+At unde den, der sent kom hid;
+Dog var der En — jeg kjendte Manden —
+Som stedse kom i rette Tid.
+
+<pb n="124" facs="133.jpg"/>Og det var Lieutenant <w>Will</w>, den smukke,
+Den ædle Ungersvend, hvis Blik
+Vist mangen Tanke, fulgt af Sukke
+Fra mangen Barm imøde gik.
+
+Hun elsked ham, — det Alle troede,
+Han hende — det var aabenbart;
+At derfor En og Anden gloede
+Paa ham med Had, var ogsaa klart.
+
+<nonum><center>3.</center></nonum>
+Den sidste Gang før Julefesten
+En glimrende Koncert vi fik;
+Den var saa rig, jeg siger, næsten
+Os selv vi dengang overgik.
+
+Saavidt jeg mindes, blev serveret
+En Symfoni af <w>Gyrowetz</w>,
+Og <w>Bendas</w> Drama deklameret
+Af Madame <w>Rolf</w> og Adjunkt <w>Petz</w>.
+
+En Valdhornsolo blev der tuttet, —
+Af en Major med vældigt Mod
+En Arie brølt, og derpaa sluttet
+Med Kor af »Erik Eiegod.«
+
+Saa kaldte os til Dands Trompeten,
+Og Par og Par man hvirvled rask
+I Ecossaisen, i Tempeten,
+I Wienervals og Molinask.
+
+<pb n="125" facs="134.jpg"/>Det var mig kjært at see om Clara
+De røde Uniformers Flok
+Sig trænges tæt, saa jeg og Sara
+Hinanden maatte være nok.
+
+Mens de i Glædens Rosenlue
+Sig gyngede som Fugl paa Kvist,
+Fik sig Papa i Værtens Stue
+En Punch, en l’Hombre eller Whist.
+
+Med Sara sprang jeg ufortrøden
+Hver Dands, saamange som der var,
+Skjøndt det paa Livet gik og Døden
+I Ecossaisens tred’ve Par.
+
+Nihundred Gange sexten Takter
+Kan sagtens gjøre Øret mæt;
+At Foden efter Hvile tragter,
+Begriber <w>nu</w> man ogsaa let.
+
+Jeg listed derfor gjennem Sværmen
+Mig til et Sidekabinet;
+Ved Kakkelovnen, lidt bag Skærmen
+Jeg paa en Sofa segned træt.
+
+Her var det netop, som jeg vilde,
+Saa hyggeligt, saa tyst, saa godt;
+Mat som et Maaneskin en lille,
+En døsig Lampe tindred blot.
+
+Ei længe fik jeg dog den Glæde
+At nyde Hvile her i Fred;
+I Kabinettet snart indtræde
+Jeg hørte To med lette Fjed.
+
+<pb n="126" facs="135.jpg"/>At det var <w>Will</w> og <w>Clara</w> saae jeg;
+Jeg burde reist mig, det er sandt!
+Men paa mit Leie stille laa jeg,
+Som om en Trolddom fast mig bandt.
+
+Hun Armen om hans Epauletter, —
+Hans om den ranke Midie lagt —
+Hvor Tanken var, man sagtens gjetter,
+Men knap, hvad Læberne fik sagt;
+
+Det var ei Ord, ei Graad, ei Latter, —
+Det var en Lidenskab saa vild,
+Saa glødende, som Den kun fatter,
+Der selv har svælget i dens Ild.
+
+Og hvilke Suk! — og hvilke Navne! —
+Hun lagde Haanden om hans Kind,
+Og blev saa ved at favne — favne —
+Og stirre ham i Øiet ind.
+
+Hun hvisked: »Lov mig, lov mig, Søde!
+At vi til Juleaften sees!«
+I hendes Kys hans »Ja!« hendøde, —
+Han stod som i en Tryllekreds.
+
+Der hørtes Trin! — Let som en Due
+Hun fløi ud af en anden Dør,
+Og han forlod min stille Stue
+Halv svimmel, syntes mig, og ør.
+
+Nu var jeg ene; men hvorlænge
+I Paradis fik Adam Ro?
+Jeg saae sig ind med Støi at trænge
+I Stuen Officerer to.
+
+<pb n="127" facs="136.jpg"/>Ei kjendte jeg den Ene rigtig;
+Men Lieutenant <w>Grant</w> jeg kjendte strax.
+Det var en raa Person, en vigtig
+Vindbeutel af det værste Slags.
+
+En Tjener Glas og Flaskebakken
+Paa Bordet satte i en Krog.
+De toge Plads. Paa deres Snakken
+Ei let man kunde blive klog.
+
+Snart hvisked de og snart de grinte;
+Jeg lyttede med al min Magt,
+Men fatted ei — hvor det mig pinte! —
+Alt, hvad til Vennen <w>Grant</w> fik sagt.
+
+»At der var Een, han haded fyndigt, —
+At der var Een, han elsked høit, —«
+Det deklamered han saa yndigt,
+Og svor og bandte dyrt og drøit.
+
+»Nei, Kammerat! tro mig paa Ordet:
+<w>Min</w> skal hun blive, — aldrig hans!«
+Her lagde Næven han i Bordet,
+Saa Glas og Flasker fik en Dands.
+
+De reiste sig, de hvisked atter,
+De tømte Glasset, Haand i Haand,
+Og tramped ud med haanlig Latter, —
+Saa løst jeg blev af Angstens Baand.
+
+At jeg var bange, nægtes ikke,
+Jeg blev først rigtig let i Sind,
+Da, mødt af Saras søde Blikke,
+Igjen jeg kom i Salen ind.
+
+<pb n="128" facs="137.jpg"/>Mens i Kehrausens Irregange
+Med Fryd jeg svang min unge Skat,
+Jeg glemte, hvor jeg nys var bange,
+Og hvad jeg saae i denne Nat.
+
+Saa holdt vi ud, til Vintersolen
+Søvndrukken, mat paa Himlen kom;
+Hvordan det da mig gik i Skolen,
+Jeg har ei Lyst at melde om.
+
+<nonum><center>4.</center></nonum>
+Nu var da Juleaften kommen,
+Som jeg nok een Gang før har sagt;
+Med nogle Skillinger i Lommen
+Jeg fik mig over Sundet bragt.
+
+Jeg vidste meget godt, jeg turde
+Besøge Saras kjære Hjem,
+Og troede derfor, at jeg <w>burde</w>
+Den Omvei tage — ligefrem.
+
+Thi <w>ligefrem</w> jeg maatte trave,
+Ei følge Landeveiens Sving,
+Men over Grøfter, Vandløb, Grave
+Tit gjøre mangt et dristigt Spring.
+
+Naar saa jeg havde talt med hende
+Og talt med hendes Øine blaae,
+Jeg haabed nok, jeg kunde vinde
+Til Hjemmet end, før Nat faldt paa.
+
+<pb n="129" facs="138.jpg"/>Men, som sædvanligt, min Beregning
+Letsindig var og holdt ei Stik;
+Thi Mørket kom; kun svag en Tegning
+Af Maanen gjennem Taagen gik.
+
+Jeg maatte snoe mig gjennem Skoven,
+Der strakte sig til Saras By;
+Det tætte Grenetag foroven
+End mer fordunkled Maanens Ny.
+
+Klap fik jeg nok af Hvidtjørnkvisten,
+Hvis Haand just ei var blød og from;
+Saa vaded jeg i Ler til Vristen,
+Naar jeg paa Kongeveien kom.
+
+Af Buskes Favn jeg maatte slide
+Mig løs og snuble tit i Kvas;
+Men for mit søde Maal at lide,
+Mig syntes, var just ret tilpas.
+
+Ved Veien, som til Byen førte,
+Et lille Pusterum jeg tog;
+Min Tinding sittred, og jeg hørte,
+Hvor Puls og Hjerte voldsomt slog.
+
+Da hørtes Fjed i Løvet traske!
+Jeg blev lidt ræd, og hurtigt steg
+Jeg — En af Gymnastikens Raske —
+Op i en gammel, knudred Eg.
+
+Det var to Bønderpiger lange,
+Som sagte ud mod Veien kom;
+De teede sig, som var de bange, —
+Ved hvert et Skridt de saae sig om.
+
+<pb n="130" facs="139.jpg"/>I Haanden bar de Knipler tykke,
+Og tæt ved Roden af det Træ,
+Hvor jeg sad godt i Skjul — til Lykke,
+Tog de for Maanelyset Læ.
+
+Paa Grenen sad jeg som et Egern
+Saa sammenkrympet, taus og tyst,
+Naar det fra Høiden øiner Jægren, —
+Men det var snevert i mit Bryst!
+
+Hvad vilde de? — Som Pæle stive
+De stod og rørte ei et Lem,
+Og røbed kun, de var i Live
+Ved sagte Hvisken mellem dem.
+
+En Gangers Hov lød fjernt paa Veien.
+Nu Støtterne fik Liv! Jeg saae
+Af deres Venden, deres Dreien,
+Det var nok den, de vented paa.
+
+Den Rytter hørtes, mens han traved,
+At synge klart en Melodi;
+Den klang, som Hjertet selv den laved,
+Thi Fryd og Længsel var der i.
+
+Men da han just var kommet lige
+For Træet, paa hvis Gren jeg hang,
+Jeg saae de tvende Kvinder snige
+Sig frem, — de over Grøften sprang.
+
+Den Ene tog et Tag i Bidslet,
+Saa Hesten segned fast paa Bag;
+Mens Dyndet sprøited op og hvisled,
+Hun løfted Stokken som til Slag.
+
+<pb n="131" facs="140.jpg"/>Den anden Kvind sin Knippel svinger,
+Paa Ryttrens Hoved faldt tre Hug!
+End i mit Øre fælt det klinger, —
+Han sank — der hørtes ei et Suk.
+
+Dog — da hun atter vilde hæve
+Til fjerde Slag sin nøgne Arm,
+Mit Hjerte følte jeg at bæve
+Forbittret, i ustyrlig Harm.
+
+Glemt var min Angst! Jeg hvined, brølte,
+Og kjækt jeg ned fra Grenen steg;
+Mit Mod var vakt, — Mandskraft jeg følte —
+Som rasende »Til Hjælp«! jeg skreg.
+
+Men som en Stormvind havde veiret
+Dem bort, de begge To forsvandt!
+Mit Skrig alene havde seiret, —
+Men ak! hvad var det, Seiren vandt?
+
+Paa Veien sprang jeg ud fra Gjerdet,
+Og da jeg nu saae nøie til,
+Hvem Offret var, jeg saae forfærdet,
+Det var den unge Lieutenant <w>Will</w>.
+
+Han laa med høire Fod i Bøilen,
+Paa Ryggen, nær den vaade Grøft!
+Krampagtigt Haanden holdt i Tøilen, —
+Uhyggeligt var Hestens Snøft.
+
+Tvivlraadig stod jeg ikke længe.
+Af Bøilen friede jeg hans Fod,
+Men lod ved Tømmen Haanden hænge,
+Saa Dyret taaligt stille stod.
+
+<pb n="132" facs="141.jpg"/>Jeg skraaede rask hen over Vænge
+For Byens første Gaard at naae,
+Hvor Alt, hvortil jeg kunde trænge,
+Jeg turde haabe strax at faae.
+
+<nonum><center>5.</center></nonum>
+I Præstegaarden var der Gilde
+Med Gaas paa Spid og Grød paa Fad;
+Det var paa Tiden just, de vilde
+Sig sætte ned til Vin og Mad;
+
+En Vogn kom rullende for Døren,
+Saa Lægen, som var indbudt med,
+Udbrød: »Nu gjælder denne Kjøren
+Vist mig, og saa maa jeg afsted!«
+
+Men ak! jeg glemmer aldrig Skrækken,
+Der greb dem Alle, da de saae
+Tre Karle i et Hestedækken
+Indbære den, som laa derpaa.
+
+Han kjendt og yndet var af Alle, —
+Og Clara — hun — ved dette Syn
+Ligbleg paa Gulvet saaes at falde,
+Som var hun truffet af et Lyn.
+
+Jeg gav — unægteligt lidt vigtig —
+Beretning om, hvad der var skeet,
+Men holdt mig strengt, som jeg var pligtig,
+Kun til, hvad der var hørt og seet.
+
+<pb n="133" facs="142.jpg"/><w>Will</w> paa en Sofa laa, behandlet
+Af Lægens konsterfarne Haand;
+Hans dunkle Haarvæxt var forvandlet
+Til en Kalot af hvide Baand.
+
+At Sara om min Hals sig snoede
+Og kyssed mig mit Ansigt vaadt,
+Var — som <w>hun</w> sagde — og <w>jeg</w> troede —
+Af lutter Angst og Rædsel blot.
+
+Men under al den Sorg og Jammer,
+Og i min egen Skræk og Ve,
+Var inde i mit Hjertekammer
+Knap Saras Billed mer at see.
+
+Man saae, at <w>Will</w> var end i Live,
+Bevidst, men stum. Med Haand og Blink
+Han lod forstaae, han vilde skrive, —
+Man hurtigt efterkom hans Vink.
+
+En Tavle blev ham bragt; han stræbte
+At skrive, kunde man vel see,
+Men Haanden mat kun Griflen slæbte, —
+Det Hele blev kun til et G.
+
+Saa sank paa Leiet han tilbage,
+Han sine Øine lukked i;
+Det sidste Suk han hørtes drage
+Og Lægens Dom: «Det er forbi!«
+
+Saa det var godt, at man med Lempe
+Til Sengs alt havde Clara bragt;
+Som Hjælp til Sorgens Kamp at kæmpe
+Sad hendes Moder der paa Vagt.
+
+<pb n="134" facs="143.jpg"/>En Birkedommer kom tilstede,
+En Skriver og en Protokol;
+Jeg frem for Skranken maatte træde,
+Og Spørgsmaal fik jeg mangefold.
+
+Da med Forhøret han var færdig,
+Han snøvled: »Nok, min lille Ven!«
+Og gik, tykmavet, stolt og værdig
+Til Dødens Høst, at syne den.
+
+Nu var det, følte jeg, paa Tide,
+At jeg fra Scenen bort mig drog.
+Levvel! jeg sendte til den Side,
+Hvor Sara slumred i en Krog.
+
+Taus listed jeg mig ud af Stuen,
+Jeg tog min Frakke paa og Hat,
+Og traadte uden Gys og Gruen
+Ud i den skumle Vinternat.
+
+Mig tyktes, jeg var blevet ældre,
+At Livets Alvor var begyndt.
+Til mine ventende Forældre
+Jeg iled gjennem Tykt og Tyndt! —
+
+— Udaadens Haand blev aldrig fundet,
+Og Sagen blev — som Sligt jo skal,
+Naar man omsonst har veiet, grundet, —
+Lagt til uløste Gaaders Tal.
+
+<pb n="135" facs="144.jpg"/><nonum><center>6.</center></nonum>
+Lang Tid svandt hen. Med Flid studeret
+Jeg havde baade Dag og Nat.
+Forlængst jeg alt var gradueret
+Og bar den røde Doktorhat.
+
+Thi Digteriet laa i Graven,
+Som knap Apoll jeg havde kjendt,
+Og til hans Søn med Slangestaven
+Min hele Hu sig havde vendt.
+
+I pæne Huse — som man siger —
+Lidt efter lidt min Praxis gik;
+Som en Ballon, der langsomt stiger,
+Min Lykke Fyld og Runding fik.
+
+Blandt mine bedste Patienter
+En prægtig General der var,
+Med Alders Vægt og svære Renter,
+Som begge han gemytligt bar.
+
+Men skjøndt han havde Bjørnens Kræfter
+Og Ulvens gode Appetit,
+Og sov i Forhold godt derefter,
+Hver Dag han ønsked min Visit.
+
+Een Gang for alle var jeg buden
+Til disse »Router«, som han gav
+Hveranden Uge; og desuden
+Var han til Nytaar meget brav.
+
+<pb n="136" facs="145.jpg"/>Saa var jeg da hos Generalen
+En Aftenstund, jeg havde fri.
+Jeg kasted Blikket rundt i Salen, —
+Jeg vented just paa mit Parti.
+
+Da saae jeg over Gulvet skride
+En Dame, grandios og svær,
+Udmaiet<!-- Rettelsesark: Udmaiet] Udmeiet -->, som jeg kan ei lide,
+Med Blomster, Flor og høit Stavær.
+
+Mens kneisende hun mod mig seiled,
+Med Velbehag sit Blik hun lod
+Ved hver en Pille strøife Speilet, —
+Til smilende hun for mig stod:
+
+»Det lader til, De mig ei kjender?«
+»Ah! <w>Clara Hermann</w>? — Ikke sandt?«
+»Javist! De er blandt gamle Venner, —
+Der gaaer min Husbond, Major <w>Grant</w>!«
+
+<nonum>Paris, i Januar 1869.</nonum>
+<nonum><right><w>Christian Winther.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<section author="bjoernson" level="2">
+<head>
+  <title>To Digte fra Rom</title>
+  <subtitle>(Skrevne 1861.)</subtitle>
+</head>
+<content>
+
+<text id="bjoernson2026122906" author="bjoernson" lang="no">
+<head>
+  <title>Suk<footnote>Skrevet, mens jeg arbeidede paa „Sigurd Slembe“.</footnote></title>
+  <firstline>Aftensolens Hygge</firstline>
+  <source pages="229-230" facsimile-pages="239-240"/>
+  <keywords>lyrik,apostrofe</keywords>
+  <places>
+    <place ref="rome" relation="writtenAt"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Aftensolens Hygge
+Ikke kan mit Vindu’ naa,
+Morgensolen ligesaa; —
+  Her er altid Skygge.
+
+  Sol paa begge Sider,
+Vil du ei i Kamret ind?
+Her faldt Straaler paa et Sind,
+  Som i Mørke strider.
+
+  Morgensolens Glæde,
+O, du er min Barndomstid;
+Mens du leger ren og hvid,
+  Kan jeg næsten græde.
+
+  Aftensolens Hvile,
+Ak, du er den Vises Ro; —
+Længer frem, saa vil du jo
+  Mod mit Vindu’ smile?
+
+<pb n="230" facs="239.jpg"/>  Morgensolens Sange,
+O, du er den Fantasi
+Verden solglad løftes i, —
+  Den, jeg ej kan fange.
+
+  Aftensolens Mildhed,
+Du er mer end Visdoms Ro,
+Thi du er den Kristnes Tro:
+  Naa mig med din Stilhed!
+</poetry>
+</body>
+</text>
+
+<text id="bjoernson2026122907" author="bjoernson" lang="no">
+<head>
+  <title>Før og efter Solnedgang</title>
+  <subtitle>(Indtryk fra Monte Pincio<footnote>En Høide over Rom, Stadens Spadseregang, hvor Musiken spiller og den fornemme Verden mødes hver Aften.</footnote>).</subtitle>
+  <firstline>Aftenen kommer, Solen staar rød</firstline>
+  <source pages="230-232" facsimile-pages="240-242"/>
+  <keywords>lyrik,rom</keywords>
+  <places>
+    <place ref="pincian-hill" relation="setting" primary="true"/>
+    <place ref="rome" relation="subject"/>
+    <place ref="italy" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Aftenen kommer, Solen staar rød,
+Farvende Straaler i Rummet henskylle
+Lyslængsel’ns Glands i uendelig Fylde; —
+Fjeldet forklares som Aasyn i Død.
+Kuplerne gløder, men længere borte
+Taagen langs Markernes blaalige Sorte
+Vugger opover som Glemselen før:
+Over hin Dal dækker tusind Aars Slør.
+  Aft’nen, hvor rød og varm,
+  Blusser af Folkelarm,
+  Glødende Hornmusik,
+  Blomster og brune Blik. —
+Fortidens Store staa rundtom, knap kjendte,
+Bundne i Marmor og vente.<footnote>Marmorbuster af Italiens navnkundige Mænd staar rundt Pladsen paa Monte Pincio.</footnote>
+
+<pb n="231" facs="240.jpg"/>Vesper det ringer, i rødmende Luft
+Tonernes Offerdamp taager og spredes,
+Kirkernes hellige Halvmørke bredes,
+Aftenbøn bæver i Ord og i Duft.
+Ildbæltet over <w>Sabinerne</w> spændes,
+Blus paa <w>Kampagnen</w> af Hyrderne tændes,
+Roma med Lamperne frembryder mat,
+Ligesom Sagn af Historiens Nat.
+  Gjennem den unge Kveld
+  Hopper en Saltarell’;
+  Sværmere knalder til
+  Latter og Morraspil; —
+Tankerne stræber i Farver og Toner
+Trofast mod det, som forsoner.
+
+Lyset har tabt i sin lydløse Kamp,
+Himmelen hvælver de dunkelblaa Buer,
+Dybt fra dens Evighed Stjernerne luer,
+Jordmassen synker i Taage og Damp.
+Øjnene flygter fra Mørket mod Staden,
+Møder et Ligtog med Fakler i Gaden;
+Natten det søger, men Lysenes Flag
+Vifter dog Haab fra den evige Dag.
+  Muntert en Mandolin
+  Lyder til Dands og Vin,
+  Munkesang, Gadeleg
+  Døves af Tappenstreg; —
+Gjennem det Drømmende Livsaarens Banken
+Glimter med Daglys i Tanken.
+
+<pb n="232" facs="241.jpg"/>Stille det bliver, end dunklere blaa
+Himmelen vaager og venter; — opunder
+Fortid, som drømmer, og Fremtid, som stunder,
+Usikkre Blus i det rugende Graa.
+Men de vil samle sig! Roma fremstige
+Lystændt en Nat for Italiens Rige:
+Klokkerne kime, Kanonerne slaa,
+Minderne flamme paa Fremtidens Blaa! —
+  Yndigt om Haab og Tro
+  Op mod nygifte To,
+  Jubler en Sanger til
+  Cither og Fløjtespil.
+Stærkere Længsler faar barnesød Hvile; —
+Mindre tør vaagne og smile.
+
+<nonum><right><w>Bjørnstjerne Bjørnson.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+</content>
+</section>
+
+<text id="schmidt2026122908" author="schmidt" lang="da">
+<head>
+  <title>Kong Kristjern paa Lille Belt<footnote>I Slutningen af Januar 1523 lod Christian II. sig i een Nat tyve Gange sætte over Beltet mellem Middelfart og Høneborg.</footnote></title>
+  <firstline>Kong Kristjern seiler paa Beltets Vand</firstline>
+  <source pages="233-234" facsimile-pages="243-244"/>
+  <keywords>christian2,ballade,omkvaed</keywords>
+  <places>
+    <place ref="little-belt" relation="setting" primary="true"/>
+    <place ref="jutland" relation="mentioned"/>
+    <place ref="funen" relation="mentioned"/>
+  </places>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Kong Kristjern seiler paa Beltets Vand —
+  I Natten gaaer Bølger stride.
+  Der glittrer Skum over Baadens Rand; —
+  Blot frem mod den anden Side!
+Mod Jyllands Kyst og til Fyens igjen
+Det gaaer med Fart gjennem Natten hen;
+  Tungt drager Søen sin Aande:
+Roer, roer, Kong Kristjerns Mænd, —
+  Kongens Sjæl er i Vaande!
+
+  Kong Kristjern seiler i Nattens Stund:
+  Hvorhelst han Hvile vil tage,
+  Der stimle Skygger fra sorten Grund —
+  Hans Tanker i Ring de jage!
+Hvor er der Sted, og hvor skal han hen?
+Og Hjælp den sikkre, hvor findes den?
+  Hvad gjør ham Tankerne klare?
+Roer, roer, Kong Kristjerns Mænd, —
+  Kongen maa raadløs fare!
+
+<pb n="234" facs="243.jpg"/>  Kong Kristjern seiler med tynget Bryst:
+  Det er, som en Skæbne vil fange!
+  Imellem Fyen og den jydske Kyst
+  Gaaer Farten vel tyve Gange.
+Alt Mørket graaner i Dagning hen;
+Dog mørk og angstfuld er Farten end; —
+  Blot frem mod den anden Side!
+Roer, roer, Kong Kristjerns Mænd, —
+  Kongens Sjæl er i Kvide!
+
+<nonum><right><w>Rudolf Schmidt.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<!-- Trykket har »Smaaarbejde« på s. 559. -->
+<!-- Førstetryk: https://danskforfatterleksikon.dk/1850bib/tmagdalenethoresen.htm Livsbilleder (1877), [s001] -->
+<text id="thoresen2026122909" ignore-tests="smaa" author="thoresen" lang="da" first-print="true">
+<head>
+  <title>Ved Lillebelt</title>
+  <source pages="555-584" facsimile-pages="565-594"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<prose>
+Paa det smalleste Sted, hvor dette Vand flyder hen mellem Jylland og Fyen, synes det for Øjet, som om det blot gjennemskar Landet, medens det i Virkeligheden er Landene selv, der gjennem Havet bøje sig mod hinanden og her have sit nærmeste Møde. Men uagtet Lyden i en klar og stille Luft naar fra Land til Land, og uagtet man før i Tiden, naar en Ulempe var forhaanden med den fyenske Færgebaad, kun behøvede at brede et hvidt Seil ud paa Stribs grønne Banker for at give Signalet til den jydske Færges Overfart, saa deler denne korte Afstand dog mellem to Folk, der ere hinanden saa ulige i Væsen og Natur, at de mere synes at være to Nationaliteter end Sødskende, opdragne i det samme Fædrehus.
+    Der er sagt af en dansk Historieskriver: at Fyen er Nordens Italien — de naturlige Børns, som de gudelige Forsamlingers Vugge. Denne Dom, udtalt over en Tid, som nu hver Dag og Stund følges til Graven af det stærke Folkeliv, der rører sig i hele Danmarks Land, kunde maaske synes at burde gravfæstes tilligemed alt det Andet; men visselig har den rørt altfor dybt ved Folkets Grundstemning, til at den ikke nu og altid vil have sin Rod i Sandheden. Og da, hvilken Afstand <pb n="556" facs="565.jpg"/>mellem Folkekarakteren lægger ikke dette lille Vand! Fyenboen med sin heftige Opblussen, med sin varme Fantasi og sybaritiske Hang paa den ene Bred og paa den anden Jyden, med sin tørre sejgslidende Natur, sit højtidelige Alvor, sin strenge Nøjeseenhed, og med Resten af det normanniske Blod i Vredens Overkog — hvilken Afstand!
+    Men dette lille Vand, som skiller saa vidt i aandelig Forstand, denne halve Times Overfart i stille Vejr, hvor kan det ikke, ogsaa efter Tingenes ydre Maal, brede sig til Afstande af Timer og Dage! Ingen Flod i Verden kan skille mere voldsomt mellem Lande og Stæder, end denne Fjerdedelsmil før i Tiden gjorde, naar Storm og Uvejr drev Havet ind fra Kattegat, saa det svulmede og skummede mellem de trange Grændser og bar sig som et vildt Dyr i sit Bur, der river og slider i Stængselet til det, mattet af sin egen Vildhed, synker ned en Stund, for i den næste at springe op igjen og atter forny Kampen. Og da var Lillebelt, som nok ellers kunde ligge stille hen og vugge sig paa Strømmen med sit hviskende Nyn langs Stranden, paa en Gang løftet op til en Stormagt, som hin Tids Overfartsbaade ikke saa let vovede sig i Kamp med, og som først den senere Tid har funden Raad til for en Del at besejre.
+    Dog Stormen er en Magt, som, hvor vildt den hersker, dog aldrig bedaarer eller skuffer, det gjør derimod Strømmen, og denne øver heller ikke saa sjeldent sit Hærværk i Lillebelt. Naar saaledes Floden svulmer i de nordlige Have og bryder sig mod de forskjellige Landdele, som ligge den ivejen, da deler den sig i to Arme ved Fyen, og slynger paa jydsk og slesvigsk Side et <pb n="557" facs="566.jpg"/>Favntag omkring Øen; men hvor disse Arme mødes og krydse hinanden, hvilket sker i den Del af Beltet, som kaldes Møllebugten, der danne de en Hvirvel i Havet, som svinger i Kreds Alt, hvad der kommer den nær. Men denne farlige Ringdands er undertiden bleven en Dødningdands for den forvovne eller uvidende Ungdom, da endnu Sagens naturlige Aarsag var ubekjendt, og da det var et af Havets Eventyr, som fristede med en Gaade. Rigtignok var denne Hvirvel ikke meget stor og drog heller ikke umiddelbart en Baad i Dybet; men den hindrede Styret, rev Aarerne med sig og fyldte Baaden med Vand, og da gjaldt det om at bjerge sig!
+    Der er imidlertid ogsaa andre Magter, som, hvor stille de gaa frem, dog nok kunne sætte Laas og Bom for Lillebelt, baade i Dage og Uger. Det er Drivisen og det, som man i Almuesproget kalder »Slamp«. Drivisen sætter ind fra Havet og føres ofte med en rask Vind eller Strøm, som gjennem en Passage, ud paa den slesvigske Side; men det hænder og, at de store Flagger blive liggende og svalke omkring i Vandet og skrue sig sammen hist og her til tykke Lag, som en stærk Frost hurtig binder til hinanden, og da ligger der snart en farbar Vej mellem Landene; men ikke altid forstærker Kulden sine Baand, og da lurer den lumske Død ved hvert Fodskifte paa denne ujevne Vej; thi det ene kan trædes som paa et Fjeld, medens det andet er som paa en bristende Glasrude.
+    Slampen, som undertiden er en Forløber for Isen, men som dog oftest forekommer i aabne Vintere, er en Snemasse, som Vandets Kulde bærer oppe, og som kommer ind fra Havet paa samme Maade som Drivisen. <pb n="558" facs="567.jpg"/>Med lind Strøm og stille Vejr hænder ogsaa, at disse Masser skrue sig sammen, og at de lidt for lidt størkne saameget, at det Hele danner en gyngende Slette, som lukker over Vandet, og som hverken kan briste eller bære. Det er et mærkeligt Skue, naar hele Beltet saaledes ligger stivnet og dog gynger i Strømmen, som om Havet sukkede og vred sig under den uhyre Vægt. Men det forklarer paa en Maade det Syn, som, ifølge en af Oldtidens Historieskrivere, skal have mødt Fønicierne paa deres første Fart til det yderste Thule. Der fortælles nemlig, paa Sagavis: at hint yderste Land rækkede langt ud i Havet, var sært bevægeligt, og at uagtet det helt igjennem var frossen som Sne, gik dog Alt tilbunds deri, hvorfor og her ingen Landgang skete.
+    Det være nu, som det vil — i Lillebelt er dette Sneland ingen Saga, men en simpel Kjendsgjerning, der vistnok ikke forekommer ofte, men som dog jevnt har havt sin Tilsyneladelse igjennem Tiderne. Og da — hvor mange Hundrede Mile er der ikke over Lillebelt! Et almindeligt Hverdagsbehov giver sig heller ikke i Kast med Slampen, og Trafiken kan være saa presserende den vil, den forsøger aldrig paa at bryde dette Stængsel. Det synes nu, som om intet Offer kunde falde for en Magt, der er saa vel kjendt, at Ingen vover sig i Kamp med den; det hænder imidlertid — den gode Forstaaelse af Tingen er ikke opnaaet ved et Øjemaal, eller et Skjøn, den er hentet af Erfaringen — og en saadan Hændelse er det, jeg her vil berette, saavidt Erindringen rækker til at optegne hvad Barneøjet saa, og hvad Barnesjælen fornam gjennem Oplevelsens Skræk.
+    Det var omkring Aarene 1839 og 40, at der efter <pb n="559" facs="568.jpg"/>flere stærke Frostvintere indtraf en med aabent Vand, og et umaadeligt Snefald, som stundom højnede sig i en eneste Nat, lig smaa Volde, der paa flere Steder rækkede op til Tagrenden af de lave Husrækker, saaledes, at en simpel Mand i Reglen havde sit første Tag med Dagen ved at arbejde sig ud af sin egen Husdør.
+    Julen var kommen. Paa en liden Tømmerplads nede ved Stranden gik en midaldrende Mand og syslede med et Smaaarbejde ved en gammel Baad, som laa med Kjølen ivejret og fremviste med en vis Armodsprunk de mange nye Indfældinger i sit tjærede Skrog. Manden havde et stærk Sømandspræg, uagtet han stelte nøjeseende med sit Landarbejde og heller ikke i sin Klædning bar noget Mærke paa Sømandslivet; men hans brune Kinder, hans store kulsorte Skjæg, der hang ned over Brystet og det tykke krøllede Haar, der under den gamle Hat faldt ham lidt ned over Panden, Øjnene, der flammede saa dristigt op og sendte Blikket saa underlig langt, næsten ud over den Ting, det søgte, Haandens Greb, et slængende Kast med Armen — Alt var lært i Skolen under den store Kommando af Storm og Stille — hans Væsen havde faaet Havets salte Daab.
+    Omkring ham krøb en liden Gut, som samlede Smaaspaan og stoppede dem ned i en halvfyldt Sæk ved Siden; og han var saa nøjeseende med hver liden Flis, at det skjønnedes: han samlede ikke ind, fordi Dagens Gjerning var slut, men fordi Arbejdet skulde hvile i længere Tid; thi det var Dagen før Juleaften.
+    Da kom en ældre Mand, af den saakaldte bedre Klasse rask gaaende hen over Jordvejen, som førte langs med Voldbankerne. En halvvoxen Gut var hans Vej<pb n="560" facs="569.jpg"/>viser, og da de vare naaede hen til Tømmerpladsen, viste Gutten paa Arbejdsmanden, hvem vi her ville give det Navn, som den jydske Udtale havde forvandlet hans Døbenavn til: nemlig Thames istedenfor Thomas. Da Gutten tillige havde nævnt hans Navn, trak han sig tilbage og overlod den Fremmede Resten.
+    Denne hilsede med et livligt Nik og gik nærmere til Tømmermanden, som var bleven rolig staaende paa hin Side af Baaden.
+    »Jeg ser med Fornøjelse«, udbrød han, »at Tiden dog stundom skaaner Noget. Du er jo som Du var for tyve Aar siden«.
+    Den Tiltalte skød Hatten lidt op fra Panden og saa lidt sky, men alligevel meget nøje paa den Fremmede.
+    »Du kjender mig ikke«? spurgte hin, «Undskyld jeg siger Du, men vi er jo gamle Kammerater! Du ser, med mig har Tiden handlet mindre honnet; da vi var sammen sidst, tog Engelskmanden Hatten af mig, Tiden har nappet Haarene . . .«
+    »Aa«, afbrød Thames idet han tog sig om Skæget, »nu kjender jeg jo . . . ja, er det ikke Kommandøren?«
+    »Jo vist er det noget Saadant,« svarede Herren. »Du husker vel nok endnu, da Nr. 32 kom dejsende ned fra Merset lige der, hvor Du og jeg stod, og han slog Dig Extrabrændevinen ud af Haanden? Du holdt ogsaa en Ligtale over ham paa staaende Fod, og det var jo ikke en af dem, man gi’r ti Daler for, hvad? Ja nu har jeg forresten en Tjeneste at bede Dig om. Jeg har skrevet til min Familje, at jeg vilde være hjemme til Julen.«
+    »Det lider ind paa Tiden«, afbrød Thames smaaleende.
+<pb n="561" facs="570.jpg"/>    »Javist gjør det,« gjensvarede Hin, »men hvad skal jeg gjøre? Jeg har naturligvis været hos Færgemænd og Baadsmænd, og Gud veed hvor mange Slags Mænd; men en Mand, det har jeg ikke fundet! Ingen vil sætte mig over . . . For Fanden! er der Ingen her i denne By, der vil tjene Penge«?
+    »Jo mer, jo bedre«, sagde Thames.
+    »Jeg har imidlertid tilbudt — gode Pénge og givet gode Ord; det har ikke nyttet. — Saa hørte jeg Dit Navn, jeg huskede mig om; ganske rigtig! Vi To havde været sammen paa »Den hvide Ørn« mod Engelskmanden. Godt! tænkte jeg, er han ogsaa blevet en Kjælling, saa Godnat, glade Jul!«
+    »Kommandøren vil til Strib«?
+    »Jeg vilde — og jeg vil; men hvad vil Du? Kan Du skaffe Folk og sætte mig over, saa lover jeg, at I skulle, saamange I ere, have Jeres Bolle Punch paa Bordet imorgen Aften«.
+    »Aa Fatter!« udbrød paa en Gang Gutten, som samlede Spaan, idet han rejste sig op foran Baaden og fæstede de opspilede Øine paa den Fremmede, »Aa . . . det er grovt med Slamp.«
+    »Slamp«, gjentog Thames langsomt og tog sig om Skæget. »Ja det var en anden Sag«.
+    »Aa det har ikke Noget at sige« afbrød Herren lidt utaalmodigt. »Jeg har krydset saa tit gjennem Drivis, det har Du ogsaa, og dette er vel ikke værre?«
+    »Jo, det er værre,« svarede Thames nølende.
+    »Ja det er møj’ værre,« føjede Gutten rask til.
+    »Ja ja,« sagde den Fremmede, »saa faar jeg jo <pb n="562" facs="571.jpg"/>blive hvor jeg er . . . Et trægt Folk de Jyder«, udbrød han fortrædelig.
+    »Aa . . . er det saa bedre i Kjøbenhavn»?« brummede Thames, idet han trak Brynene sammen.
+    »I Kjøbenhavn veed jeg hvad jeg har at gjøre«, svarede Hin. »Men daarligt er det, at jeg i en jydsk Søhavn ikke finder <w>en</w> modig Mand, som vover det med mig.«
+    »»Stop lidt, Hr. Kommandør!« afbrød Manden, og Ilden flammede op i hans mørke Øjne, »Det er ellers ikke værd at sige saa rent ud.« Og i det Samme vendte han sig bydende om til Gutten. »Gaa over til Stor-Anders og ind til Steffen! sig til dem, at her er god Fragt til Strib; men en, to, tre maa de være her. De kan ta’ Mads med sig og Du kan si’, jeg følger over med.«
+    Gutten keg sin Husbond et Øjeblik op i Ansigtet, og man saa, at det Ord »Slampen«! var nær ved at sprænge sig ud af alle Miner; men han skjønnede, at nu fik han lystre uden Kny, og derfor var han ogsaa i næste Aandedrag i fuld Sprang henover Vejen.
+    »Tror Du, disse Folk kommer saadan uden videre, naar Du fløjter?« spurgte Herren.
+    »De kommer nok,« svarede Thames undvigende.
+    »Det lader til, Du er bedre Kommandør end jeg«.
+    »Aa,« knurrede Manden mens han samlede sit Værktøj sammen. »Der er Folk nok, som vil vær’ med, naar det kommer an paa det«.
+    »Det var mærkeligt«, sagde den Fremmede formildende.
+    Men vor Mand var ikke af dem, som lod sig saa <pb n="563" facs="572.jpg"/>let formilde. Der var kastet en Sten paa det ømme Sted — der var sket en Sammenstilling mellem Kjøbenhavner og Jyde — efter dette var der Noget, som skulde bevises, saa fik det gaa, som det kunde!
+    Imidlertid tog den Fremmede foreløbig, Afsked, og Bestemmelsen var, at de skulde mødes nede ved Havnen om et Kvarter. Men idet han rask gik samme Vej bort, som han var kommen, steg Thames op ad den skraa Voldbanke og stillede sig paa det yderste Punkt af Volden for at tage et Skjøn over Forholdene. Han stod en Stund og vendte det kloge Ansigt i alle Retninger; han spejdede baade Hav og Luft, og da Gutten strax efter kom flyvende op over Banken til ham med det Svar: at inden Kvarteret var omme, skulde de Budsendte være der, da stod den Gamle hos den Unge fast som Jægeren med sin Hund, vejrende omkring sig efter den mindste Bevægelse baade oven og neden.
+    Thames saa nu ganske rigtig, at Slampen var der; den laa og drev omkring i Beltet, næsten som Springhvaler i en Fjord, der tumle sig mellem hverandre uden at vide hvorfor eller hvorhen. Han saa Masserne dukke op og ned, støde paa hinanden og atter løsnes; der var Uro i Havet, skjøndt Luften stod stille, rimeligt var det da, at de vilde drive ud paa den slesvigske Side, eftersom Strømmen bar did, og da kunde det være slemt nok at baxe Baaden frem imellem dem; men paa det var der jo en Ende! At alle disse dukkende og gyngende Masser just netop i denne Tilstand i Hav og Luft kunde klemme sig sammen om Baaden, ja det var den dyrtkjøbte Erfaring, som stod <span lang="la">in mente</span>, og som man ikke kunde undlade at føje til enhver Beregning; men uagtet <pb n="564" facs="573.jpg"/>den paa ingen Maade blev glemt ved det hurtige Skjøn over Faren, saa fik den dog ingen afgjørende Ret — thi her var, som før sagt, Noget, der skulde bevises.
+    Et godt Kvarter efter mødte Thames frem med sine tre Medhjælpere, brune, haardføre Gaster, med en tydelig Paaskrift af de tre Passager, deres Liv krydsede imellem: Mangel, Drik og Dødsforagt.
+    Paa Havnehovedet stod Færgefolkene og en Del Løsgængere forsamlede. At Thames vilde sætte over, skjøndt Færgemanden havde negtet det, og med ham et Par Andre, var naturligvis hurtig blevet bekjendt ved Stranden, og man vilde nu se paa, om det ogsaa blev til Noget! Imidlertid sad den Fremmede allerede i Baaden med sin Tjener, og Thames stod oprejst og saa til, hvorledes Medhjælperne, flinkt og haandsikkert ordnede Alt til Afrejsen. Dette hidsede de Omkringstaaende til at give lidt Ondt af sig, som det hed, og til at slænge en og anden ulykkelig Spaadom efter de forvovne Gaster, som tiltrodsede sig baade Æren og Fortjenesten af et Foretagende, disse havde undslaaet sig for.
+    Men der vankede Svar paa Tiltale; og da Baaden under de lange Aaretag skød rask ud af Havnemundingen, lo Stor-Anders og begge hans Kammerater, som en sidste Hilsen til de Omstaaende; men det var slet ikke det Leende, som den Forvovne sender tilbage med sit »godt Mod« til de ængstlige Tilbageblevne, det var Trodsen, der slængte Misundelsen sin egen Sten i Ansigtet. Thi at spaa Jyden Uheld af et Foretagende, han nu engang er opsat paa at udføre, det er at hidse ham til det Yderste.
+    Baaden havde imidlertid Fart, dette var et Tilfælde <pb n="565" facs="574.jpg"/>hvor Øjeblikket skulde gribes, og det blev ikke forsømt Det varede heller ikke et Kvarter, før den var saa langt ude, at de Tilbageværende saa smaat begyndte at ærgre sig over, at de ikke selv havde vovet det; og der var endog En og Anden, som talte højt om det »Slumpeheld«, der havde fulgt dem.
+    Yderst paa Havnehovedet, lænet til en Pæl, stod imidlertid en ung Mand, som ikke havde blandet sin Mening med de Andres, og dog havde han en trods Nogen af dem. Denne Person var vendt tilbage for et halvt Aarstid siden fra de saakaldte lange Rejser. Han læste til Styrmands-Examen, var meget flink til sit Studium, og gaves derfor allerede af Strandfolkene Tilnavnet: Styrmand: Jens Styrmand hed han, med et Tillæg af baade Godt og Ondt; thi Jyden er skinsyg, og hvad han kan udholde at sammenligne sig med, hvilket vil sige det, hvorved han ikke selv taber, giver han fuld Ret; men i modsat Fald haaner han. Jens Styrmand blev saaledes behandlet fra tvende Hold, og paa hans Vej faldt enten Ros eller Dadel, han var, som han selv udtrykte sig: »Ingen Middelhavsfarer!« Han var tilvisse ogsaa af en ualmindelig Art. Hvis nogensinde Dristigheden stod helt mejslet i et Menneske — og som Sømand — da var han idetmindste en Afstøbning af Idealet. Det er ofte set, at Mennesket, som fulgte sit Kald, ligesom smeltede sammen med sin Gjerning og personliggjorde et Begreb — Jens Styrmand kunde ligge paa Volden og ryge sin Pibe, han kunde gaa gjennem Smaagaderne, eller han kunde staa paa Havnehovedet og spejde ud over Beltet — man saa ham desuagtet kun som Et: Styrmanden med Roret i Haanden, med <pb n="566" facs="575.jpg"/>de lynende Øjne ud over Havet, og Stormen hvinende omkring hans urokkelige Skikkelse. Men idet han tog, saa at sige, hele Havet med sig, hvor han gik og stod, kom hans dristige Væsen ofte i Strid med Smaating, og han fik for den jevne Hverdagsmand et irriterende og hovmodigt Udseende. — Hovmodig var han imidlertid ikke, dertil var han formeget optaget af sit Livsmaal; men han var i Væsen og Tale simpelthen uforskammet. Han havde faret en Tid fra Kjøbenhavn, derfor talte han udpræget Kjøbenhavnsk — dette var allerede en Udfordring! Saa brugte han at udtrække og gjentage visse Ord, ikke paa Grund af nogen Naturfejl, men fordi det efter hans Mening passede sammen med hele det Væsen, han vilde have sig iklædt; og mærkeligt nok passede det ogsaa. Men det er ufatteligt, efter den blotte Omtale, hvormegen Irritation denne Maner opvakte. Hans to, tre Gange gjentagne Ord, at sige, naar de ikke behagede, og det gjorde de sjeldent, hidsede bestandig Folks Vrede ud over det almindelige Maal — næsten, som naar En bliver traadt paa Foden, først af Vanvare, men siden paa Trods. Ved det Første kommer Vreden i Kog, ved det Andet lyder et Skrig, men det Tredie tager Hævn.
+    »Hvad si’er Han, Jens Styrmand?« spurgte en gammel Skipper, som ogsaa havde holdt sig taus mellem de Andre. »Troer Han, at de slipper over?«
+    »Det skal jeg sige Ham imorgen, imorgen, Skipper Brandt,« var hans Svar, og idetsamme vendte han baade Skipperen og de Andre Ryggen, stak Tommelfingeren ind i et Knaphul paa venstre Side af Pijekkerten, gav et Kast med Hovedet, saa den høje Hat sank lidt bag af, satte den højre Arm i regelmæssig <pb n="567" facs="576.jpg"/>Bevægelse, ligesom Stemplet i et Maskineri, og skød saaledes Fart hen over Havnevejen, uden at se til Højre eller Venstre og uden at ændse et Menneske.
+    Der fulgte ham vistnok mange Ord, de fleste vare dog af dem, som liste bagefter Folk og sætte sine Kridtstreger paa Ryggen!
+    Ude i Baaden var Stemningen sunken lidt, eftersom Landet gled hen i den Graahed, Frastanden i uklart Vejr saa hurtig lægger over de flade Kyster. Der var kæmpet dygtigt med Slampen, som laa og dukkede omkring Baaden og stak frem sine sortgraa Toppe hist og her ud over hele Beltet. Allerede for en god Stund siden var Roningen ophørt, og staaende oprejst i Baaden og staggende sig frem med Aarerne var det rigtignok lykkedes de utrættelige Arbejdere at drive Baaden igjennem de svømmende Masser, men ikke i Retning af det bestemte Maal. De vare bestandig drevne ned ad Møllebugten til, og uagtet de nu vare et langt Stykke fra den jydske Strand, vare de dog derfor ikke en Haandsbred nærmere ved Strib.
+    Det begyndte snart at graane til Mørkningen, og de indsaa, at Natten vilde komme og gaa, før der indtraadte Forandring. Med Mørkningen kom desuden en tæt Taage langsomt listende ind fra Havet, og uagtet den nok kunde være frugtbar paa Midler til Hjælp, saa maatte de dog give sig paa den første Fordring af Skæbnen: at holde det gaaende med Roning og Stagning Natten ud; thi skulde Taagen fortætte sig til Regn, eller lette til Storm, da maatte Morgenen afventes. Der var imidlertid ikke andet for dem at gjøre. Af Nødvendigheden kan læres Alt, hvad Mennesket behøver for at bære Livet.
+<pb n="568" facs="577.jpg"/>    Det blev en lang Nat. De skiftedes Allesammen til at arbejde, for at holde Varmen, og de tog sig da efter hvert en Hvilestund; men den kolde Taage svøbte dem hverken varmt eller blødt til Søvnen, og dog vaagede de endnu med Mod og sov ind med Haab. Men da endelig Dagen gryede frem gjennem det tykke Skylag, og da de søvntunge Øjne vare gnedne og anstrængte til et rigtigt Syn paa Sagen, da laa Beltet sluttet, Slampen dækkede fra Kyst til Kyst — Stængselet var sat!
+    »Hvad i Himlens Navn er dette«? udraabte den Fremmede, idet han stod oprejst og keg sig omkring til alle Sider.
+    »Det er Slampen«, svarede Thames, kort og tørt.
+    Der blev en Stund ikke talt et Ord; thi Søfolkene, kjendte med den Ting fra før, taug med unødig Tale, og den Rejsende, som ved et eneste Skue havde faaet opladt Syn for Faren, satte sig stille ned igjen — og lærte maaske i denne korte Stund af Nødvendigheden, hvad der i et langt Liv, af Mangel paa streng Tydelighed, ikke var blevet ham uden halvt forstaaeligt: at der er en Grændse, som ingen jordisk Kommando kan rygge.
+    Imidlertid klarede det lidt hen ad Dagen, og dette syntes jo at være en Lysning over Skæbnen. Blæsten pustede ogsaa op af og til, ret ligesom Fuglen, der flakser med Vingerne paa Redens Rand, men folder dem strax sammen igjen og stikker Hovedet ind paa Brystet.
+    »Hvad spaar Du os af denne Klarhed«? spurgte den Fremmede.
+    »Frost«, svarede Thames.
+    »Frost«? spurgte hin. »Men saa kommer vi jo ingen Vej«.
+<pb n="569" facs="578.jpg"/>    »Nej«.
+    »Men naar det fryser skarpt paa, hvor lang Tid gaar der da hen, før dette Slapperads kan bære«?
+    »Godt fir’ Døgn . . . saa kan man jo prøv’. Sikkrest er det at vent’ til den femt’ eller sjet’«, lød det rolige Svar.
+    »Er Du gal, Menneske«, udbrød den Fremmede. »Om fire Døgn er vi nu for det Første frosne ihjel, og desuden er vi jo omkomne af Sult og Tørst«.
+    »Ja, er vi først godt og vel frosne ihjel, saa skal det aldrig krepere mig, hvad Appetiten angaar«, sagde Thames.
+    Et Latterudbrud af Søfolkene fulgte disse Ord, og det var ikke frit, at der blandedes lidt af Jydens Haan ind i; thi i Hjertegrunden laa der dog hos dem Allesammen en Beskyldning mod den fornemme Herre for den Knibe, de nu sad i, og derfor lod de staa til! Thames havde imidlertid kastet et hurtigt og snu Blik hen over dem; han saa, at denne Latter havde rystet baade Slapheden og Mismodet af dem, og han fik en Tanke deraf.
+    »For Guds Skyld«! afbrød den Fremmede. »Le ikke Børn, Døden er en alvorlig Sag«.
+    »Ja den kan nu vær’ saa sur, som den vil«, sagde Thames med et uimodstaaeligt Humor over sig, »saa vil vi nu ta’ os en Svingom med den; for skal en Ting faa det sur’ Ansigt væk, saa er det en Dands. Hvad si’er I Folkens?« vendte han sig til de Andre.
+    »Ja«, svarede de med en Mund, uden at forstaa det anderledes end som en Finte til den Rejsende. Men Thames havde sin Tanke, og den kom Ingen ved! — <pb n="570" facs="579.jpg"/>Han satte i det Samme den ene Arm til som en Violin og strøg med den anden hen over den som en Bue, peb saa en Riel ud mellem Tænderne og stampede Takten til med de stivnede Fødder, saa godt det lod sig gjøre i Baadrummet.
+    Et Øjeblik saa Folkene til og lurede lidt paa det; men saa toge de dette i samme Mening som det Foregaaende, og det varede ikke længe, før hver peb eller fløjtede sin Lyd med i Musiken og trampede og drejede sig saa lystig, som om de havde været paa Landjorden midt i Juleløjerne.
+    Den Rejsende havde øjeblikkelig fattet den rette Mening med Dandsen, og efter en Stund at have fulgt deres forskjellige Bevægelser med et vemodigt Blik, slog han selv over i den bedrøvelige Lystighed og trampede og peb i Takt med de Andre. Men derved sonede han ogsaa for sig! Den lille Bebrejdelse, som af og til rejste sig imod ham i de nedstemte Gemytter, gled væk som en Taageplet fra det Øjeblik, han tog sin Svingom med Døden ligesom de: nu var han jo saa godt som Kammerat. Men var end Rummet lidet og Musiken saa som saa, til større Nytte og Glæde blev dog vist aldrig nogen Dands traadt. Nu var der Liv i Ansigtet, Lys i Øjet og Rørighed i Lemmerne — og nu værsaagod, kunde Natten komme! Kneb det henad Morgenstunden, Musiken var der jo, Dandsesalen stod færdig, og Støvet skulde ikke trykke Aandedraget!
+---
+    Dette Sagens Udfald var imidlertid ikke blevet ret forstaaet og bekjendt inde i Byen før hen ved Middags<pb n="571" facs="580.jpg"/>tid; og det havde sin Grund i, at de sortgraa Slamplag højnede sig hist og her, og at Baaden, da den kom frem af Tykningen, som fra Morgenstunden havde ligget omkring Kysterne, ikke var at se til uden som et sort Punkt, der snart syntes at tegne sig paa Skyerne og snart mellem Slampen. Der blev nu rettet Kikkerter imod den fra alle de højeste Punkter paa Kysten, og Formodningen blev snart til Vished. Men hvad var der saa at gjøre?
+    Det var, som før sagt, Juleaften. Arbejdet var paa det Nærmeste henlagt, men da dette Budskab spurgtes, forlod Folk sine Huse; man saa dem løbe i Gaderne, komme frem i Gadedørene og raabe til hinanden — standse, spørge, pege og banke paa Ruderne til Folk, som man ønskede at varsko om Tingene — selv Kvinder og Børn flokkede sig omkring paa Volden; og da Julegrøden den Aften kom frem paa Bordet, var dens Skæbne saa forskjellig i de fleste Huse ved Stranden, at den uvilkaarlig fik sit lille Kapitel med i den bedrøvelige Historie.
+    Første Juledag rant klar og stille op over Land og Strand og havde festlig Glæde nok at give — til dem, som kunde modtage; men der var Mange, som ikke kunde det, og for dem var dens stille Klarhed netop en Hilsen til Uro. Meget tidlig var Folk i Bevægelse, man spurgte og man svarte; hvorlænge kunde denne Tilstand vare, hvorlænge kunde de Forulykkede holde det ud? Vistnok var der kun et Par Kuldegrader; men det forhalede netop Tiden, og den fuldkomne Uvirksomhed, som disse arbejdsvante Mennesker nu var tvungen til, samt Umuligheden af at kunne røre de stivnede Lemmer, <pb n="572" facs="581.jpg"/>drog fra Haabet Alt, hvad Visheden om deres Mod og Udholdenhed havde lagt til. I Kirken blev der ved Højtidstjenesten holdt en gribende Bøn for de Ulykkelige, det var Fattigmands Trøst; men det var tillige en sidste Instans — nu var der gjort, hvad der kunde gjøres!
+    Dermed gik Dagen hen. Da Aftenen kom, sank efterhaanden en Taage ned over Egnen, og man begyndte allerede at spaa ud af den; men dette varede kun et Par Timer, da klarede Luften igjen. Himlen højnede sig blank og skyfri med tindrende Stjerner, og Slamplaget sortnede som en Afgrund under det skinnende Hvælv.
+    Det var en Aftale mellem Søfolkene, at de skiftevis skulde holde Vagt Natten ud, det var dem en Trøst at lide Ondt med de Ulykkelige; det var ligesom den sidste ugangbare Mønt, kastet i en Fattigbøsse — der er givet, men Gaven hjælper Ingen. Imidlertid vaagede de trofast, og Mange, som laa i deres Senge, vaagede med. I flere Huse nærmest Stranden blev der holdt Lys og Varme hele Natten, og Folk, som ellers vilde have gjort mange Ophævelser, før de traadte ind der, hvor de ikke før havde været, kom og gik nu, som efter gammel Vane. Forskjel i Stilling og Kaar var udslettet, og gode Ord skiftedes mellem dem, som før knap havde lettet paa Hatten ad hinanden. Der var kun en Eneste, som fik onde Ord af Alle, og det var, som før sagt, ikke lige i Ansigtet, men paa Ryggen — denne Person var Jens Styrmand.
+    Da Vagten var bleven aftalt, havde han været nærværende; og da han var bleven opfordret til at være med, havde han sagt Nej. »Jeg synes inte om at drive, drive«, svarede han paa sin uforskammede Maade. »Naar <pb n="573" facs="582.jpg"/>jeg sover, saa gjør jeg Noget, Noget, Noget«. Dette Svar hidsede Folket.
+    »Ja man kan jo da snakke om det, lille Jens«, indvendte den gamle Skipper Brandt, som øjensynligt var den Eneste, der holdt paa ham.
+    »Hør Han, Han, Skipper Brandt«, sagde Styrmanden, »Gamle Folk og Børn plejer man at smøre om Munden med Sirup . . . Vil Han inte ha’e en Skraa, Fatter«?
+    Skipperen keg op til ham med et listigt Blik fra det ene Øje og tog Skraaen. Men Jens Styrmand saa hverken til Højre eller til Venstre, da han lidt efter satte sig i Bevægelse og skød Fart hen over Havnevejen gjennem den forsamlede Hob. Og uagtet der faldt mindre høflige Ord paa hans Vej, var han dog saa uberørt af dem, som et Dampskib, der lader staa til med fuld Kraft hen forbi de hoppende og skvulpende Landingsbaade med de skældende Passagerer.
+    »Han bilder sig nod’ ind, den Knægt! Han kommer ligesaa langt som vi«, slængte En efter ham.
+    »Lur Fanden, saa drikker han Vand«! sagde Skipperen. »Jens er hverken kommen til Verden idag eller igaar«.
+    Til dette Orakelsvar blev der Intet bemærket; thi Ingen blev klogere af det, og den gamle Mand vidste selv knap nok hvad han mente. Siden blev han til en Spaamand ved det; da gjentog Alle hvad Skipper Brandt havde sagt.
+    Af de sex Forulykkede var, som man veed, de To Marineofficeren og hans Tjener, de Fire hørte Byen til, og af dem vare kun To gifte. Thames havde foruden <pb n="574" facs="583.jpg"/>Hustru og fem Børn en ældgammel Moder; Stor-Anders var først bleven gift for et Par Aar siden og havde en ganske ung Kone og et aarsgammelt Barn. Om disse Væsener havde naturligvis Medlidenheden fra første Stund slaaet en tæt Kreds; men saalænge der er Haab — eller naar den urokkelige Vished staar der — kan Medlidenhedens Haandtag være godt at fornemme; naar derimod den haabløse Uvished piner Væsenet til inderste Grund, er Medlidenhedens Yttring kun et Tryk paa Saaret til forøget Lidelse. I slige yderste Tilstande faar selv det ringeste Menneske Kraft til at frigjøre sig fra Hensynet og tage Kampen alene.
+    Førstnævntes Hustru var bleven saa lammet af Ulykken, at hun laa tilsengs; hans gamle Moder var derimod af en stærk ubøjelig Art, og da nu denne Aften kom, tog hun sin Vagt ved Stranden med de Andre. To af Børnebørnene smøg sig rædde omkring hende, de lod sig ikke vise tilbage, hverken af Bønner eller Befalinger, og ud over Natten saa man da den Gamle sidde i Læ af et gammelt Skur med Børnene hos sig, en halvvoxen Gut og en Pige. De krøb ind til hende, hver paa sin Side, der taltes ikke et Ord imellem dem, ingen Kjærtegn, og ingen Trøst; sluttet sad de og drak i Samlag gjennem Nattens lange, haabløse Timer Sorgens ublandede Drik — den Gamle til Dødens Velkomst, de Unge til en Gysen for Livet, som siden kom igjen ved hvert Vindpust af Skæbnen.
+    Den unge Kone derimod drev halv vanvittig omkring paa Stranden med det aarsgamle Barn paa Armen. Hun skreg ud til Manden, hun kaldte paa hans Navn, saa det gav Gjenlyd rundtom; hun skreg til Gud <pb n="575" facs="584.jpg"/>i en saadan jammerfuld Vildelse, at hendes Ord næsten lød som en Trusel, fordi han var saa langt, angt borte! Saa kastede hun sig paa Knæ og bad ham om Forladelse for sit Barns Skyld, og da græd hun sig til Forstand igjen; men det varede ikke længe, før Fortvivlelsen atter tog hende og tumlede hende omkring i de vilde Tilstande. Mærkeligt var det, at Barnet under alt dette sad rolig paa hendes Arm og skreg ikke; det vaagede med hende og syntes at være følesløs for Kulden.
+    Dette var Nattens Tilstand paa Landjorden, ude i Baaden var Stemningen sunken ned til stum Hengivelse i Ulykken. Den sidste Riel var bleven dandset efter en Musik, der mere kunde kaldes Stønnen end Tone, og den endte med en fortvivlet Graad, som de Svageste hengav sig til, og hvori den sidste Rest af Mod sank under. Den korte Aftentaage havde ogsaa fristet dem med et Haab, men det svandt, eftersom Lysstrimerne i Nordvest udvidede sig og som skinnende Bannere viftede Taagen væk fra den stjernefulde Himmel. De sad da stille i den lange Vinternat og stirrede op paa Stjernerne, og der hvor Tusinder i samme Stund læste Livets glade Forhaabning, læste disse sex Mænd: Hertil og ikke videre.
+    Endelig fik ogaa denne Nat en Ende; Tiden lader sig jo ikke forsinke, og med Dagen forsamlede Folket sig igjen ved Stranden. Det blev det samme ørkesløse Skue, hverken nærmere eller fjernere; men den Festlighed, som selv Forskrækkelsen har i sin Begyndelse, saalænge Haabet endnu snakker med, den var der ikke længer. Der var ingen Langsnak og ingen Indblanden af Dit og Dat, der var en hel, menneskelig, deltagende <pb n="576" facs="585.jpg"/>Smerte; og da den endelig, af Mangel paa Næring overgav sig, var der, saa at sige, ikke Andet tilbage end det Suk: Gid de havde udstridt! Og det var da baade Jordpaakastelse og Amen.
+    Da kom Styrmanden sættende, for fuld Kraft, henover til Havnehovedet. »God Morgen, god Morgen!« bød han rundt til Folket. »Godmorgen« blev der svaret, temmelig tvært. »Naa, Di har nok sovet godt inat,« kastede En foragteligt til ham.
+    »Sovet, sovet godt?« sagde han efter, og lo veltilfreds. »Jeg sover altid godt.« — »Naa, det er saamæn godt for ham«, udbrød en Tredie haanligt.
+    »Hid med Brætterne!« raabte Styrmanden med en vældig Stemme, idet han vinkede til to Sømænd, som kom slæbende med hver sit Plankestykke og den ene desforuden med et let Ankertoug over Nakken. »Derned i Baaden med det,» kommanderede han, uden saameget som med en Mine at forraade andre Menneskers Nærværelse. »Nu, En, To, Tre, Stadsen i Stand, vi har ingen Tid at spilde«. Og dermed gjorde han sig Plads uden videre, for at komme ned til Baaden.
+    »Vorherre fri og frels os Jens! hvad er det Du vil?« udbrød en gammel Fisker. Det var Styrmandens Fader.
+    »Giv Trodsen los, Fatter . . . ingen, ingen Dikkedarer!« sagde han venligt nikkende til den Gamle.
+    »Med Forlov at spørge,« sagde en Bymand, idet han tog til Hatten. »Er det Deres Mening at gjøre Noget for dem derude?«
+    »Jo med Fornøjelse, jo, jo,« svarede Styrmanden.
+    »Og paa hvad Maade?«
+    »Jo — jo, det skal jeg si’e Dem. Jeg vil krybe, <pb n="577" facs="586.jpg"/>krybe ud paa disse Brætter . . . Ser Di — ser Di, jeg har Toug med, det spænder jeg om Livet, for at gjøre det fast i Baaden derude. Naar jeg strammer paa Touget, saa er vel di Herrer saa god at hale, hale . . . men piano, De forstaar nok? Piano . . . Slampen rejser sig for Boven.«
+    »Herre Gud, hvornaar fik Du det i Dit Hod’, Jens?« sukkede den gamle Fader.
+    »Jeg drømte det i Nat, i Nat, Fatter,« svarede han med et ejendommeligt Smil.
+    »Det gaar aldrig godt, lille Søn, Gud vær’ med Dig,« stammede Gamlingen grædende.
+    »Ja det er han nok,« trøstede Styrmanden saa sikkert, som om han havde ham synlig ombord med sig.
+    Imidlertid var den unge Kone ilet hid, for at se Stadfæstelse paa hvad hun havde hørt. Hun trængte sig hurtigt gjennem Hoben, til hun naaede Landgangsbroen, nedenfor hvilken Baaden laa, og nu fulgte en kort Scene, men af en saa gribende Art, at den, optaget i et Minde, aldrig forsvinder deraf. Hun stod først stille et Øjeblik og saa Styrmanden ind i Ansigtet, saa gik hun med en vis ærbødig Senhed ned over Trinene, som var hun gaaet op over Kirkegulvet, og da hun stod ligeved Baaden, tog hun det stakkels blege forkomne Barn og rækkede det hen til Styrmanden. »Lille Hans,« sagde hun mildt og blødt paa sit Jydske: »Kys æ Styrmand for han skal ud og hent’ vor Fatter.«
+    Styrmanden gjorde en ynkelig Grimace til dette, dog kyssede han Barnet alligevel, men det gav et underligt forræderisk Kluk nede i hans Strube, som han imidlertid hurtig fik Bugt med ved at rømme sig med <pb n="578" facs="587.jpg"/>en Alarm, som om han skulde kalde Folk til sig en halv Mil borte. Han slap dog ikke saa let fra denne Scene, den var af hin Naturfylde og Sandhed, som gjerne kan føde tyve andre ud af sig. Folket havde næsten ikke talt, men overvældede af det Storartede og Forvovne i Styrmandens Beslutning, taug de stille, ene fordi der nok kunde tænkes en Del om dette Foretagende, men derimod ikke tales. Det var en Mands Plan, det var paa hans eget An- og Tilsvar, Tale var overflødig. Der blev kun spurgt et Par Gange, og da Oplysning var givet tilligemed de Forsigtighedsregler, som fra Landjorden var at iagttage, blev der kun tilovers at ønske ham Lykke paa Rejsen. Og under mange gode Ord og Hilsener af de Omstaaende styrede endelig Baaden ud forbi Havnehovedet; medens Styrmanden stod oprejst paa en af Mid-Tofterne som Chefen paa et Kommandobræt, med Hatten i den udrakte højre Haand og stolt som en Admiral, der modtager Lykønskninger af det forsamlede Folk, idet han lægger ud til Togt mod Landets Fjender.
+    Men nu kom der Liv i Strandfolket. Nu var der Stof nok til Spænding, og den lod heller ikke vente paa sig. Baaden var snart ude ved det faste Slamplag, og hvad da skulde ske, var vel paa en Maade forudtænkt af de Fleste; men desuagtet trængte de sig sammen paa de højeste Steder for at se, og der blev spurgt og raabt og svaret med et Liv, som vel forkyndte Fare, men ogsaa Haab. Baaden laa imidlertid stille, det var en Bestemmelse, at først naar Signalet var givet, skulde den ro i Land med Tougenden, og derfra skulde da den langsomme Halen gaa for sig.
+    Fra Baaden blev nu begge Bræderne skudt ud paa <pb n="579" facs="588.jpg"/>Slampen, det ene halvt forbi det andet, og Styrmanden krøb, med Tougenden om Livet, forsigtig ud paa det nærmeste af dem. Fra det Midterste af Brættet, der var af fire til fem Alens Længde, skiftede han over paa det andet, og med denne Skiften begyndte det egenlige Arbejde, idet han nu bestandig maatte slæbe det ene Bræt med sig og fra Midtpunktet af det, han krøb paa, skyde det løse frem foran sig. Men det gik. Der var saamegen Samhold i Slampen, at Brættet under Krybningen kun sænkede sig en Haandsbred, og han syntes da uden Fare for Synkning at kunne fortsætte. Det viste sig ogsaa efterhaanden tydeligere; thi han skred bestandig fremad, om end det gik sent.
+    Spørgsmaalet var nu, om han kunde udholde det; thi en overordenlig Kraftanstrængelse maatte endnu til for at fuldføre Vovestykket.
+    Ude i Baaden havde de Forulykkede set Noget, men hvad det var, forstod de ikke. En Ting rørte sig paa Slampen — et Noget, som kom nærmere! . . . Da forklarede Thames paa en Gang, hvad det var. Faren skærper Sandserne; hans Syn havde trængt igjennem det ubestemte Fjerne og omsider forstaaet, hvad der gik for sig. Haabet skal have mange Puf ud af Døren, før det forlader et Menneske; men det behøver blot et Øjenblink for at vende tilbage. Og derfor var Haabet hos dem i samme Stund, som Forstaaelsen blev udtalt; men dog ikke uden Frygt, dertil var Faren endnu for nær og Frelsen for usikker.
+    De forstod nemlig, hvad Ingen paa Land drømte om, at netop over den Strækning, hvor Strømdraget mødes fra Fyens Odde og Kattegattet, sættes Slampla<pb n="580" facs="589.jpg"/>get i en langsom svingende Bevægelse; der havde heller ikke Frosten magtet at fastne Laget, og dette var da det farligste — Stykke i Virkeligheden saa farligt, at den djærve Sømand selv erklærede: at havde dette været Begyndelsen, hvor der endnu var en Tilbagegang mulig, da var det hele Foretagende blevet opgivet. Og her ville vi kortelig lade hans egne Ord tale, medens vi lade hans Ejendommeligheder ude.
+    »Da jeg naaede til Strømmen, var jeg dødtræt. Jeg havde begyndt Sagen med Dødsforagt; men jo nærmere jeg kom Døden, jo nødigere vilde jeg slippe Livet. Efterhaanden blev jeg ligesom gal. Jeg saa Brætter til alle Sider, og Baade hvorhen jeg vendte mig. Snart var Himlen over mig og snart under mig, det blev sommetider mørkt og sommetider blændende lyst — og under dette blev dog mine Hænder og Ben ved at arbejde! Jeg havde aldrig følt Søsyge i den stærkeste Orkan, nu blev jeg saa søsyg som et Fruentimmer. Men det hjalp mig ud af Galskaben. Gud maa bedst vide, paa hvad Maade jeg havde arbejdet; men det var gaaet godt fremad, og da jeg fik Noget af det rigtige Syn igjen, var jeg kun nogle Favne fra Baaden. Jeg tror nok, at var jeg ikke bleven tosset i Hovedet, saa var det ikke gaaet; thi Forstanden ligesom beregnede, Galskaben lod staa til. Jeg var, som sagt, kun nogle Favne fra Baaden; men da kunde jeg ikke mere. Thames raabte til mig — med Skam at sige, saa kunde jeg ikke svare, for jeg græd som en gammel Kjælling, og jeg vidste ikke rigtig, hvordan det var fat med mig, før jeg følte en Haand i Nakken paa mig. Det var Thames. Han havde revet et Par Tofter op af Baaden og <pb n="581" facs="590.jpg"/>stjaalet Konsten fra mig; men saa kan det jo nok være det ellers var gaaet galt. Det var heller ikke nemt at komme op i Baaden; men vi fik dog Bugt med Resten, og det varede nok ikke længe, før vi sendte Signalet i Land. Da Baaden gav det første Stød til Slampen, saa var der Gudske Lov endnu saameget Liv i os Allesammen, at vi kunde gi’ den et Hurra«.
+    Dette var paa det Nærmeste Styrmandens Beretning om Sagen.
+    Inde paa Land var der et fortsat Ukig. Der havde en lang Stund hersket en dyb Taushed over Alle; thi man anede en Afgjørelse til en af Siderne. Da hørtes den svage Gjenlyd af de Frelstes Hurra; men det forstodes ikke, før et andet brøltes af Baadfolkene, som fornam Stramningen af Touget; da man nu saa Baaden vende, forstod man, at Alt var lykkedes, og et rungende Hurra strøg hen over hele Kysten.
+    Det gik langsomt med Indhalingen, og først da Dagen sænkede sig, gled Baaden ind gjennem Havnemundingen, med en hel Del andre Baade som en lang Suite efter sig; thi Saamange, som havde kunnet skaffe Mand og Baad, var draget ud mod de Frelste for at se og lykønske.
+    Ingen af dem havde lidt Skade. De tren i Land med glade Ansigter, om end med vaklende Trin, thi Lemmerne vare hendøde af Kulde og Ubevægelighed; men de vare urørte af Sygdom.
+    De ledsagedes nu op ad Havnevejen af alle de forsamlede Mennesker. Det blev et fuldstændigt Triumftog. Siden delte Hoben sig og fulgte hjemover med de Forskjellige, eftersom de vare kjendte til; kun Jens <pb n="582" facs="591.jpg"/>Styrmand vedblev at beholde den egenlige Folkemasse med sig. Imod Sædvane gik han stille og langsomt fremad; den gamle Fader havde trængt sig hen til ham og med den ydmygste Glæde grebet hans Haand, og fulgte nu ved Siden af Sønnen, som et stakkels gammelt Barn, der gik og saa sig omkring efter Beundringen, ligesom for at indsamle den.
+    Da Toget omsider var naaet op til Styrmandens Bolig, og man gav ham et rungende Hurra til Afsked, stod han stille foran Husdøren og tog Hatten af med al den Fornemhed, han formaaede at opdrive. »Jeg siger Tak, Tak mine Herrer! . . . Det er ellers inte nod’ at gjøre Væsen, gjøre Væsen af.« Dermed bukkede han og drog ind i Forstuen, medens et gjentaget Hurra fulgte denne Yttring. — Men som om han pludselig betænkte sig paa Noget, vendte han fra den aabne Stuedør tilbage igjen til Folket. »Med Forlov, jeg havde nær glemt nod’ . . . Ser Di, ser Di, det havde sig saaledes, at jeg inte, inte rækkede helt ud til Baaden, det var lidt galt med Ho’det — og nod’ saadant. — Men saa var Thames saa resolut, at han kom mig til Hjælp — Det var bare, bare det jeg nok ønskede, Di skulde, skulde vide.« Og atter bukkede han til Højre og Venstre og forsvandt under de sidste Hurraraab.
+    Dette var blevet en lang Jul; men større Lykke og Ære, Godhed og Kjærlighed havde Ingen af dem før modtaget, og derfor blev det dog, som de selv sagde, den gladeste Jul, de havde oplevet.
+    Ud paa Foraaret holdt Styrmanden Bryllup med en af Strandens smukkeste unge Piger. Hun havde efter hin Juledyst set saa mildt til ham og givet ham saa <pb n="583" facs="592.jpg"/>mange venlige og beundrende Smaanik, at han lidt efter lidt følte en Usikkerhed og Beskedenhed komme over sig, som idetmindste for en Tid gjorde ham endnu mere overdreven i sine Gjentagelser, end han ifølge Planen for sin Selvopdragelse havde fundet det passende at være. Imidlertid fik han dog i en god og glad Stund saa mange Ord frem, som behøvedes for at klare Sagen — og endelig skulde Brylluppet staa. Da kom nogle Dage før Bryllupet en af Byens fornemste Embedsmænd til Jens Styrmands lille Hus og bankede paa; men da han med venlige Ord og Hilsener atter forlod det, sad Styrmanden med et underlig taaget Blik og rystende Hænder, og vendte og drejede paa en stor skinnende Ting, som man skulde have taget for en Mønt, hvis ikke der havde hæftet en Ring ved den, og i Ringen atter et rødt og hvidstribet Baand — det var den store Redningsmedalje i Sølv, som der af sær Gunst og Paaskjønnelse var givet ham Tilladelse til at bære.
+    Der kom atter en Festdag, hvori mange Flere tog Del, end der var Indbydelse til; thi Alle vilde og skulde jo se Brudgommen med den prægtige Medalje. Og derfor kjørte Styrmanden paa denne Dag i Byens lysegule Karet ved Siden af den smukke Brud gjennem jublende Skarer, og stolt som en liden Konge sad han og tog imod sin Hyldest — han bar vistnok sin Lykke med knejsende Pande; men han havde ogsaa krøbet paa sine Knæ i fem Timer over en Afgrunds svingende Dække for at hente den — Den var ham undt!
+    Ved Bryllupsbordet sad som Forlover Thames ved Brudgommens højre Side. I hans mørke funklende Øjne var der en Stolthed og Glæde, hvergang han saa hen <pb n="584" facs="593.jpg"/>paa Medaljen, og man saa et Udtryk i hans Ansigt, som om han mente, at han dog nok paa en Maade havde været med at fortjene den — thi havde han ikke vovet Livet først, da havde Jens Styrmand jo heller ikke havt Noget at vove Livet for. Det var fra hans Side et naturligt Opgjør med den Sag, og det var jydsk — thi det blev ikke sagt, men tænkt.
+    »Det er en kjøn En, kjøn En, dennehersens, Du Thames!« sagde Brudgommen idet han atter og atter smilede ned til Medaljen og ringlede lidt med den. »Egenlig skulde Du, Du ha’e det Halve af den . . . hvad Du?«
+    »Aa lille Jens,« svarede Thames vemodigt. »Hvad skulde saa Vorherre ha’?«
+<right><w>Magdalene Thoresen.</w></right>
+</prose>
+</body>
+</text>
+
+<text id="lie2026122910" author="lie" lang="no">
+<head>
+  <title>Tung Luft!</title>
+  <firstline>Du stakkels Tid, som altid træller</firstline>
+  <source pages="655-656" facsimile-pages="665-666"/>
+  <keywords>lyrik,apostrofe</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Du stakkels Tid, som altid træller
+Og roder bøjet om i Muld,
+Hvor Stykker smaa af Sølv og Guld
+Du finder frem og gjærrigt tæller —
+Ak! om Du retted’ Ryg og saa,
+Hvor Himlen over Dig er blaa.
+Der staar Guds Sol saa fuld og blank
+Og øser Guld af Himlens Bank.
+
+Du tror Dig stor af al Din Viden,
+Din Dygtighed og Haandværkskonst
+Og holder Aanden kun for Dunst,
+Fordi Du ej ser Magten i den,
+Forstaar saa lidt alt Aandens Kald,
+Skjøndt Du blir ræd ved hvert dens Knald,
+Du fatter kun dens Explosion,
+Ej Ericsson, men hans Kanon.
+
+Du Tid, som staar med Visdoms Briller
+Og ser saa grant de mindste Ting! —
+Sig, hvi forstaar Du Ingenting,
+Naar det om store Tanker spiller?
+Naar Englen staar foran Din Dør
+Du bange ham ei huse tør,
+Medmindre han vil komme ind
+Med »modereret Helgenskin.«
+
+<pb n="656" facs="665.jpg"/>Jeg ser, hvor paa Din Gade vanker
+En Arbejdsstok i trange Kaar,
+Som søgte Arbejd’ gjennem Aar,
+Og det er — Dine bedste Tanker.
+Din Synd er, at Du ikke tror
+Paa det, som i Dit Hjerte bor;
+Thi taber sig dets varme Blod
+I Mulden som den døde Flod.
+
+Som Luer vælder fra det Høie
+Der Aand og Sol ned i Din Dag, —
+Ak, om vi løftede vort Øje
+Og vilde se vor sande Sag,
+Som er at gaa vor Arbeidsgang
+Paa Jord med Tro og freidig Sang,
+Som er at reise os fra Muld
+Og se, at Aand er Livsens Guld!
+
+<nonum><right><w>Jonas Lie.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="schmidt2026122911" author="schmidt" lang="da">
+<head>
+  <title>Hjerteblod</title>
+  <firstline>Hjerteblod maa der altid til</firstline>
+  <source pages="657-658" facsimile-pages="667-668"/>
+  <keywords>lyrik,omkvaed</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+<w>Hjerteblod</w> maa der altid til,
+Naar det Evige staaer paa Spil:
+<w>En</w> er den Pris, hvorfor den kjøbes,
+Fanernes Flyven med Seirens Mod;
+<w>En</w> er den Daab, hvormed der døbes:
+          Hjerteblod!
+
+Det er det Vilkaar, engang sat:
+Livets Herre tog her sin Skat!
+Saa blev det ordnet, budt og føiet:
+Liv kun vinder hin Livsens Flod —
+O men Alt har Dit Løb jo bøiet,
+          Hjerteblod!
+
+Tyktes engang det ogsaa spildt,
+Tro mig, da dømtes der vrangt og vildt:
+Ned i det Skjulte sank det stille,
+Og Du værned om Livets Rod
+Som en usynlig fredende Kilde,
+          Hjerteblod!
+
+<pb n="658" facs="667.jpg"/>Men naar det frem har i Strøm sig trængt,
+Da blev Tidernes Dæmning sprængt!
+Da blev det viist, hvad hver Draabe veied:
+Ingen truende Hindring stod;
+Bom da brød Du, saa Bjergene neied,
+          Hjerteblod!
+
+— Den, som blev elsket af Naadens Gud,
+Fik et stort og enfoldigt Bud:
+Mens et Maal sig i Straaler tegned,
+Og hans Længsel sig helt oplod,
+Risled Du hen, naar med Smil han blegned,
+          Hjerteblod.
+
+Den, som Naaden ei kaaret har,
+Faaer paa sin Længsel ei saadant Svar:
+Maalet han seer i Skygger fjæles,
+Og naar han staaer med sygnet Mod,
+Bort Du langsomt i Draaber stjæles,
+          Hjerteblod.
+
+Men om de lysnende Bobler brast,
+Dog det gjælder at holde fast!
+Løn er for egen Brøst Din Kvide;
+Tro dog: Aanden Dig ei forlod!
+Giv, som selv den gav Dig at stride,
+          Hjerteblod!
+
+<nonum><right><w>Rudolf Schmidt.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="bjoernson2026122912" author="bjoernson" lang="no">
+<head>
+  <suptitle>†</suptitle>
+  <title>Michael Sars</title>
+  <subtitle>(Sunget ved Graven til en gammel Psalmetone.)</subtitle>
+  <firstline>Selv han søgte frem</firstline>
+  <source pages="852-853" facsimile-pages="864-865"/>
+  <keywords>lejlighedsdigtning,elegi</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+  Selv han søgte frem
+  Mod et evigt Hjem
+Fra det mindste Kryb paa Bunden
+Til hvert Glimt i Stjernerunden,
+  Støvets Forskeraand.
+  — Nu gav Herren Haand.
+
+  Stille som i Drøm
+  Gled han over; øm
+Var Naturen mod sin Dyrker.
+Nu Alherren Sjælen styrker
+  Paa dens Stjernegang
+  Gjennem Sfærers Sang.
+
+  Alt paa denne Jord
+  Harmoniers Kor
+I Opdagelsernes Stunder,
+I det Lilles store Under
+  Gjennem Sjælen sang
+  Med en evig Klang.
+
+<pb n="853" facs="864.jpg"/>  Hvor paa Vagt han laa,
+  Hundred Øine saa.
+Hvor Aartusind Sandet sanked,
+Hvor den mindste Livspuls banked,
+  Der han gav sig Ro
+  Stille, klog og tro.
+
+  I en Draabe Vand
+  Speided, fulgte han
+Verdenshavets Liv; han sænkte
+Tanken, hvor den før ei tænkte;
+  Dybets Gaade laa,
+  Hvor han banked paa.
+
+  Skjønne Fædreland,
+  Mange Troe som han! —
+Med saa sandt og kjærligt Øje,
+Med en Sans, saa fin og nøje
+  For det Stille, Smaa; —
+  Da vi Stort vil naa!
+
+<nonum><right><w>Bjørnstjerne Bjørnson.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="bjoernson2026122913" author="bjoernson" lang="no">
+<head>
+  <title>Rejste forbi</title>
+  <firstline>Rejste forbi en Sommerdag</firstline>
+  <source pages="854" facsimile-pages="866"/>
+  <keywords>lyrik</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+— — Rejste forbi en Sommerdag,
+Morgensolen paa Gaarden stod,
+Og som Ruderne brandt i Blod,
+Lued min Sjæl imod, imod.
+  I Foraarstunden
+  Jeg der var bunden
+  Af fine Hænder og røbe Læber,
+  Af Smil, til hvilke nu Taarer klæber.
+
+Indtil Gaarden ej stiger mer,
+Did tilbage jeg ser og ser;
+Alt det Gamle blir nyt og skjært,
+Alt det Glemte blir varmt og kjært.
+  Andre Minder
+  Til dette rinder;
+  Og alle Foraarets Elskovsdrømme
+  Frem og tilbage i Sjælen strømme.
+
+Frydfuldt dengang og frydfuldt nu,
+Smerte dengang og Smerte nu!
+Sol paa Marken i Duggen vaad,
+Sjæl i Minder af Smil og Graad!
+  Naar i Fylde
+  De overskylle,
+  Og naar i Strøm de tilbagetræde,
+  Staar Sjælen frugtbar i Knop og Kvæde.
+
+<nonum><right><w>Bjørnstjerne Bjørnson.</w></right></nonum>
+</poetry>
+</body>
+</text>
+
+<text id="schmidt2026122914" author="schmidt" lang="da">
+<head>
+  <title>Stjerneskuddene</title>
+  <firstline>Det er en egen trøstelig Tro</firstline>
+  <source pages="855" facsimile-pages="867"/>
+  <keywords>lyrik,metafor</keywords>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<poetry>
+Det er en egen trøstelig Tro,
+At de lyse Glimt paa Himmelens Bo,
+Naar hen i Kvæld de med Tindren fare,
+Kan Ønskets higende Krav besvare.
+
+Det trøsteligt er at troe sig tændt
+Indvielsens Lys i et kort Moment,
+At troe sig: helt ofte det var tilstede,
+Naar blot Du havde Dit Ønske rede!
+
+Thi naar Dit Ønske har Sandheds Magt,
+Da maa bestandig det staae paa Vagt
+Med Syn saa skarpt som en Rovfugls Øie
+Og agte paa lysende Tegn helt nøie.
+
+Dog selv om det lysnede paa Din Gang,
+Naar Ønsket aabnede helt sit Fang,
+Saa maa Du aldrig Dig føle skuffet,
+Om ei det ventede Maal blev truffet!
+
+Thi hvert af de blinkende Stjerneskud,
+Det bringer kun til <w>en Enkelt</w> Bud:
+For En, som vented, for En, som troede,
+Opfyldelsens Porte sig her oplode!
+
+Lad Ønsket dukkes mod Sjælens Bund:
+Hvis op det groer i den næste Stund,
+I Væxt gjennem Længsel sin Kraft kun mælder,
+Da lysner engang det — naar Dagen hælder!
+
+<nonum><right><w>Rudolf Schmidt.</w></right></nonum>
+</poetry>
+</body>
+</text>
 
 </workbody>
 </kalliopework>
