@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="aarflot" country="no" lang="no" type="poet">
+  <!-- Minerva, september 1798, s. 273 og 280, har Sivert Knudsen Aarflodt og S. K. Aarflodt. Navneformen følger Dansk biografisk Lexikon, 1. udgave, bind 1, s. 24. -->
+  <name>
+    <firstname>Sivert Knudsen</firstname>
+    <lastname>Aarflot</lastname>
+  </name>
+  <!-- Livsdata og moderne stednavne: https://snl.no/Sivert_Aarflot -->
+  <period>
+    <born>
+      <date>1759-10-23</date>
+      <place inon="on">Årflot i Ørsta</place>
+    </born>
+    <dead>
+      <date>1817-07-14</date>
+      <place inon="on">Ekset i Volda</place>
+    </dead>
+  </period>
+  <!-- https://www.vitimusea.no/kunnskap/trykk-fraa-trykkeriet-p%C3%A5-ekset-i-volda -->
+  <literary-periods>no-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q4584368</wikidata>
+    <wikipedia-en>Sivert Aarflot</wikipedia-en>
+    <wikipedia-de>Sivert Knudsen Aarflot</wikipedia-de>
+    <viaf>1981172</viaf>
+  </identifiers>
+</person>

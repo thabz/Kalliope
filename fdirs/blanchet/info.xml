@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Abbé François Blanchet, forfatter til Apologues et contes orientaux (1784), https://entities.oclc.org/worldcat/entity/E39PBJfrMQHfdCmx9p4dbQTvHC.html. -->
+<!-- Livsdata og identifikatorer efter https://www.wikidata.org/wiki/Q3084011 og https://fr.wikipedia.org/wiki/François_Blanchet_(prédicateur). Dødsstedet er udeladt, da Wikidata både angiver Paris og Saint-Germain-en-Laye. -->
+<person id="blanchet" country="fr" lang="fr" type="poet">
+  <name>
+    <firstname>François</firstname>
+    <lastname>Blanchet</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1707-01-26</date>
+      <place>Angerville</place>
+    </born>
+    <dead>
+      <date>1784-01-29</date>
+    </dead>
+  </period>
+  <literary-periods>fr-oplysningstid</literary-periods>
+  <identifiers>
+    <wikidata>Q3084011</wikidata>
+    <wikipedia-en>Abbé François Blanchet</wikipedia-en>
+    <wikipedia-fr>François Blanchet (prédicateur)</wikipedia-fr>
+    <viaf>4920671</viaf>
+    <bnf>cb10599158n</bnf>
+    <isni>0000000059573525</isni>
+    <gnd>101972594X</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <!-- https://runeberg.org/salmonsen/2/3/0433.html -->
+    <checked-source id="salmonsen2">Bind III, Runebergs billedside 0433, har et opslag om en filtpose under Blanchet.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/26/0152.html -->
+    <checked-source id="salmonsen-supplement">Bind XXVI, Runebergs billedside 0152, går fra Blanc de fard til Blanco-Fombona.</checked-source>
+    <!-- https://runeberg.org/salmonsen/4/0188.html -->
+    <checked-source id="salmonsen4">Runebergs billedside 0188 har blanchering og blanchetter, men ingen Blanchet.</checked-source>
+    <note>Ingen af opslagene gælder den franske prædikant og forfatter. DBL og de dansk-norske forfatterleksika er fravalgt på grund af deres geografiske afgrænsning.</note>
+  </biography-status>
+</person>

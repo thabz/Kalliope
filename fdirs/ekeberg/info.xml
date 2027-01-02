@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Livsdata efter https://mineralogicalrecord.com/new_biobibliography/ekeberg-anders-gustaf/ og https://www.wikidata.org/wiki/Q468303. Deutsche Biographie (GND 101173245) har 15. januar, Svenskt biografiskt handlexikon I, s. 283, Karlskrona. -->
+<!-- Polyphemus tilskrives kemikeren Anders Gustaf Ekeberg af Nils Afzelius, Konventvisor och andra politiska dikter från revolutionsåren 1792–1793, s. 236, https://uu.diva-portal.org/smash/get/diva2%3A1843602/FULLTEXT01.pdf#page=4. -->
+<person id="ekeberg" country="se" lang="sv" type="poet">
+  <name>
+    <firstname>Anders Gustaf</firstname>
+    <lastname>Ekeberg</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1767-01-16</date>
+      <place>Stockholm</place>
+    </born>
+    <dead>
+      <date>1813-02-11</date>
+      <place>Uppsala</place>
+    </dead>
+  </period>
+  <literary-periods>se-frihedstid-og-gustaviansk-tid</literary-periods>
+  <identifiers>
+    <wikidata>Q468303</wikidata>
+    <wikipedia-da>Anders Gustaf Ekeberg</wikipedia-da>
+    <wikipedia-en>Anders Gustaf Ekeberg</wikipedia-en>
+    <wikipedia-fr>Anders Gustaf Ekeberg</wikipedia-fr>
+    <wikipedia-de>Anders Gustaf Ekeberg</wikipedia-de>
+    <viaf>27426773</viaf>
+    <isni>0000000119331342</isni>
+    <gnd>101173245</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="dbl1">Bind IV, registeret frem til Ekkard, s. 486, har intet opslag om Ekeberg.</checked-source>
+    <!-- https://runeberg.org/salmonsen/2/6/0853.html -->
+    <checked-source id="salmonsen2">Bind VI, Runebergs billedside 0853, har stednavnet Ekeberg og mineralet Ekebergit.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, s. 295, går fra Ejendomsskyld til Ekelund.</checked-source>
+    <note>Den svenske kemiker og digter virkede i Uppsala. Der er ikke fundet et digitalt opslag i Den nye Salmonsen. DBL 2 og de dansk-norske forfatterleksika er fravalgt på grund af den geografiske afgrænsning.</note>
+  </biography-status>
+</person>
