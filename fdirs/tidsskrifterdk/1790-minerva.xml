@@ -940,7 +940,7 @@ Der skal jeg dig, Zemire, see
   <subtitle>Synges som: hvi rose I saa vore Fædre.</subtitle>
   <firstline>Det hendte sig een Gang i Polen</firstline>
   <notes>
-    <note editorial="true">Datoen er tilføjet af redaktionen efter et følgebrev fra Island, jf. bind 22, s. 398 (<a href="https://kalliope.org/facsimiles/tidsskrifterdk/1790-minerva-22/403.jpg">↬</a>).</note>
+    <note editorial="true">Dateringen stod ikke i Lindahls manuskript, men blev tilføjet af <i>Minervas</i> redaktion på grundlag af et ledsagende brev fra Island, jf. bind 22, s. 398 (<a href="https://kalliope.org/facsimiles/tidsskrifterdk/1790-minerva-22/403.jpg">↬</a>).</note>
   </notes>
   <source in="bd19" pages="278-280" facsimile-pages="288-290"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1019,7 +1019,7 @@ Ei hedder omtrent som vort Hiem.
   <title>Dronning Eleonores sidste Bekiendelse; i Engeland</title>
   <firstline>Dronning Eleonor blev syg</firstline>
   <notes>
-    <note editorial="true">Datoen er tilføjet af redaktionen efter et følgebrev fra Island, jf. bind 22, s. 398 (<a href="https://kalliope.org/facsimiles/tidsskrifterdk/1790-minerva-22/403.jpg">↬</a>).</note>
+    <note editorial="true">Dateringen stod ikke i Lindahls manuskript, men blev tilføjet af <i>Minervas</i> redaktion på grundlag af et ledsagende brev fra Island, jf. bind 22, s. 398 (<a href="https://kalliope.org/facsimiles/tidsskrifterdk/1790-minerva-22/403.jpg">↬</a>).</note>
   </notes>
   <source in="bd19" pages="281-284" facsimile-pages="291-294"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1130,7 +1130,7 @@ Har ingen Kone, ingen Ven,
 </body>
 </text>
 
-<text id="anonym1700dk2027010135" author="anonym1700dk">
+<text id="abrahamson2027010201" variant="abrahamsonandrea0" author="abrahamson">
 <head>
   <title>Norma Morum</title>
   <subtitle>efter Tidernes Leilighed.</subtitle>
@@ -2358,6 +2358,12 @@ Med Aphrodites Belte pynter sig.
   <title>Tre Viser om General Numsen</title>
   <subtitle>(Et Forsøg at efterligne de gamle Kiempeviser.)</subtitle>
   <firstline>Herr Numsen forlader sit Fædreneland</firstline>
+  <notes>
+    <note editorial="true">Frederik Numsen (1737–1802) gik i russisk tjeneste i 1788 og førte et armékorps mod svenskerne i Finland. Se <i>Dansk Biografisk Leksikon</i> (<a href="https://biografiskleksikon.lex.dk/Frederik_Numsen">↬</a>).</note>
+  </notes>
+  <pictures>
+    <picture artwork="kunst/koefoed-frederik-numsen" type="illustration" />
+  </pictures>
   <source in="bd20" pages="408-422" facsimile-pages="418-432"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
@@ -3443,6 +3449,7 @@ Hvilken Rædsel! græsselige Syn! hvo forstyrrede vor rolige Nat? hvilken Ild! h
 <head>
   <title>Ædderkoppen og Bien</title>
   <source in="bd21" pages="211-213" facsimile-pages="217-219"/>
+  <keywords>fabel</keywords>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
