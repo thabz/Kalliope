@@ -704,6 +704,7 @@ const TextContent = (props) => {
     epigraphClassName = 'blockquote';
   }
 
+  const chineseLayout = options.writingMode === 'horizontal-tb' ? 'horizontal-chinese' : 'vertical-chinese';
   let smallClassName = '';
   if (type === 'epigraph' || options.fontSize === 'small') {
     smallClassName = ' small';
@@ -713,7 +714,7 @@ const TextContent = (props) => {
     <div
       style={style}
       className={[className, smallClassName, epigraphClassName, centeredProseClassName,
-        type === 'poetry' && contentLang === 'zh' ? 'vertical-chinese' : null]
+        type === 'poetry' && contentLang === 'zh' ? chineseLayout : null]
         .filter((a) => a != null)
         .join(' ')}
       lang={contentLang}
@@ -864,6 +865,13 @@ const TextContent = (props) => {
           width: calc(100%-7em);
           margin-left: 7em;
           text-indent: -7em;
+        }
+        :global(.horizontal-chinese .inner-poem-line) {
+          margin-left: 0;
+          text-indent: 0;
+          max-width: 100%;
+          word-break: keep-all;
+          overflow-wrap: anywhere;
         }
         :global(.block.vertical-chinese) {
           writing-mode: vertical-rl;
