@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lucillius" country="ancgr" nationality="gr" lang="grc" type="poet">
+  <name>
+    <lastname>Lucillius</lastname>
+    <alternative>Λουκίλλιος</alternative>
+  </name>
+  <!-- Virksom under Nero. https://www.attalus.org/poetry/lucillius.html og https://anthologiagraeca.org/authors/23/ -->
+  <period>
+    <born>
+      <date>?</date>
+    </born>
+    <dead>
+      <date>?</date>
+    </dead>
+  </period>
+  <literary-periods>grc-hellenistisk-og-senantik-litteratur</literary-periods>
+  <identifiers>
+    <wikidata>Q654760</wikidata>
+    <wikipedia-en>Lucillius</wikipedia-en>
+    <viaf>291745779</viaf>
+    <gnd>118574787</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-01">
+    <checked-source id="salmonsen2">Bd. 15, s. 1091–1092, har Gajus Lucilius og Lucilius Junior. Bd. 16, s. 59, går fra Lukianos til Lukkeceller.</checked-source>
+    <checked-source id="salmonsen-supplement">Intet opslag på Lucillius eller Lukillios i registret til bd. 26.</checked-source>
+    <checked-source id="salmonsen4">Intet opslag om epigramdigteren under Luc- eller Luk- i skanning 1049–1050 og 1055.</checked-source>
+    <note>Ingen af de fundne navnebrødre er den græsksprogede epigramdigter fra Neros tid. De danske biografiske leksika er ikke relevante for ham.</note>
+  </biography-status>
+</person>

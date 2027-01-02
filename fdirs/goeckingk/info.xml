@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="goeckingk" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Leopold Friedrich Günther von</firstname>
+    <lastname>Goeckingk</lastname>
+  </name>
+  <!-- Også Göckingk. Livsdata: https://de.wikisource.org/wiki/Leopold_Friedrich_Günther_von_Goeckingk og https://www.wikidata.org/wiki/Q98454 -->
+  <period>
+    <born>
+      <date>1748-07-13</date>
+      <place>Gröningen</place>
+    </born>
+    <dead>
+      <date>1828-02-18</date>
+      <place>Groß Wartenberg</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q98454</wikidata>
+    <wikipedia-da>Leopold Friedrich Günther von Goeckingk</wikipedia-da>
+    <wikipedia-en>Leopold Friedrich Günther von Goeckingk</wikipedia-en>
+    <wikipedia-de>Leopold Friedrich Günther von Goeckingk</wikipedia-de>
+    <viaf>107038930</viaf>
+    <gnd>118540084</gnd>
+  </identifiers>
+</person>
