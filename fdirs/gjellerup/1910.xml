@@ -9,11 +9,16 @@
   <pictures>
     <picture type="titlepage" src="1910-p1.jpg"><transcription>Karl Gjellerup / Fra Vaar til Høst // København og Kristiania / Gyldendalske Boghandel / Nordisk Forlag / MDCCCCX</transcription></picture>
   </pictures>
-  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122143076005763" facsimile="115308056597_color" facsimile-pages-num="138" facsimile-pages-offset="4">Karl Gjellerup: <i>Fra Vaar til Høst</i>, Gyldendalske Boghandel, Kbh., 1910.</source>
+  <source href="https://soeg.kb.dk/permalink/45KBDK_KGL/1o797oc/alma99122143076005763" facsimile="115308056597_color" facsimile-pages-num="136" facsimile-pages-offset="4">Karl Gjellerup: <i>Fra Vaar til Høst</i>, Gyldendalske Boghandel, Kbh., 1910.</source>
   <year>1910</year>
+  <pagebreaks/>
+  <errata status="none"/>
   <identifiers>
     <openlibrary-work>OL6048876W</openlibrary-work>
   </identifiers>
+  <proofreadings>
+    <proofreading model="Hy4.1 flash Free" datetime="2026-12-31T11:22:57+01:00"/>
+  </proofreadings>
 </workhead>
 <workbody>
 
@@ -22,7 +27,7 @@
   <title>Det sidste Apollotempel</title>
   <firstline>Hvor høit paa Bjergets Tinde</firstline>
   <source pages="7-14"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -41,7 +46,7 @@ kun med et flygtigt Smil
 sit sidste Alter hilste
 og fjerned sig med Il.
 
-Thi længst fra Hellas Strande
+<pb n="8" facs="011.jpg"/>Thi længst fra Hellas Strande
 hint Suk i Natten lød,
 som Jordens Kreds forkyndte:
 den store Pan er død.
@@ -71,13 +76,13 @@ og Frygten fulgte den,
 thi Korset blev en Galge
 for gamle Guders Ven.
 
-Men her, hvor Troskab voxed
+<pb n="9" facs="012.jpg"/>Men her, hvor Troskab voxed
 af Kraft og Armod frem,
 et nyt Arkadien blomstred
 om Sangergudens Hjem. —
 
 
-II
+<nonum><center>II</center></nonum>
 
 I Skoven ved Subiaco
 ved Anienes Fald,
@@ -91,8 +96,8 @@ didned til Tartaros. —
 
 En Eneboer leved
 sit stille Levned dér.
-Han fasted, tappert kjæmped
-han mod Fristelsernes Hær.
+Han fasted, tappert kjæmped han
+mod Fristelsernes Hær.
 
 Hans Haar til Jorden rakte,
 fra den indsunkne Kind
@@ -104,12 +109,12 @@ sit usle Legems Magt,
 til Hulens Mørke straaled
 med Paradisets Pragt.
 
-Da sneg sig Venus til ham
+<pb n="10" facs="013.jpg"/>Da sneg sig Venus til ham
 i utilsløret Glands,
 hun lokkede, hun æggede
 hans udhungrede Sands.
 
-Saa rulied han sig nøgen
+Saa rulled han sig nøgen
 paa Klippens Sten i Harm,
 han trykked Torn og Tidsel
 til sin blodstænkte Barm.
@@ -135,7 +140,7 @@ mens vidt om Land berømtes
 Benedikt af Nursia.
 
 
-III
+<pb n="11" facs="014.jpg"/><nonum><center>III</center></nonum>
 
 En Kilde risled i Lunden,
 hvor Gudens Tempel stod,
@@ -167,7 +172,7 @@ opfanged Ekkos Røst,
 og tænksomt Gudens Hoved
 var sunket paa hans Bryst;
 
-Da Raab og voldsom Støien
+<pb n="12" facs="015.jpg"/>Da Raab og voldsom Støien
 igjennem Dalen lød.
 Hvo var de vel, de Frække,
 som Lundens Stilhed brød? —
@@ -197,7 +202,7 @@ mig adlød Mand og Gud,
 selv Dyr og Stene rørtes
 paa mine Præsters Bud!
 
-Hvor Unaturen hyldes,
+<pb n="13" facs="016.jpg"/>Hvor Unaturen hyldes,
 er Sangens Scepter brudt,
 den er ei min, den Verden,
 hvor Skjønhed er forskudt.
@@ -217,7 +222,7 @@ som er os ikke værd;
 dog dvæled jeg saa gjerne
 blandt Jordens Sønner her.
 
-I Nu tie alle Toner
+Nu tie alle Toner
 og Ordets Rythmegang! —
 Ei Memnons-Støtten hilse
 sin Moder mer med Sang! —
@@ -227,10 +232,10 @@ af liflig Tonekrands:
 klangløs skal Sphæren træde
 sin høie Himmeldands! —
 
-Sjælløs Naturen hvile
+<pb n="14" facs="017.jpg"/>Sjælløs Naturen hvile
 i Lovens Dødningelin,
 til andre Slægter reise
-den svundne Olds Ruin! -''
+den svundne Olds Ruin! —''
 
 De slanke Søiler vakled,
 det brast, det brede Tag,
@@ -261,14 +266,16 @@ den ene, sande Gud!'' —
   <subtitle>Fuga qvasi antiqva</subtitle>
   <firstline>Fra Dagmaals-Taager til Solrøst-Dampe</firstline>
   <source pages="29-43"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
+<nonum><center><small>KOR AF ARTEMIS' JAGTNYMFER</small></center></nonum>
+
 <nonum><center>Strofe I.</center></nonum>
 
 Fra Dagmaals-Taager til Solrøst-Dampe,
-    fra Stjernen biir tændt, til den mister sit Skin,
+    fra Stjernen blir tændt, til den mister sit Skin,
 fra Nattergals-Beilen til Hjortenes Kampe,
     fra Løvfaldsstorme til Løvspringsvind, —
     	saa længe vi jagende
@@ -281,10 +288,10 @@ paa skummende Foler vi hujende ned
 
 <nonum><center>Modstrofe I.</center></nonum>
 
-Hvor en Kjedel<note><i>Kjedel</i> ↄ: Vildsvinets Leie</note> kan spores, hvor Fyrren er haaret
-    af Vildbassens harpixpandsrede Skjold<note><i>Skjoldet</i> ↄ: dets Bov, navnlig naar den ved Gnidning mod Fyrretræer er bleven haard af Harpix.</note>,
-hvor Rudlernes Klove i Græsset har skaaret,
-    hvor Bamsen har plantet sin ensomme Saal, -
+Hvor en Kjedel kan spores, hvor Fyrren er haaret
+    af Vildbassens harpixpandsrede Skjold,<note><i>Kjedel</i> ↄ: Vildsvinets Leie; <i>Skjoldet</i> ↄ: dets Bov, navnlig naar den ved Gnidning mod Fyrretræer er bleven haard af Harpix.</note>
+<pb n="30" facs="033.jpg"/>hvor Rudlernes Klove i Græsset har skaaret,
+    hvor Bamsen har plantet sin ensomme Saal, —
         saa vide de Grænser, vi
             har om vort Hjem,
                 saa vide! —
@@ -303,8 +310,8 @@ Brogede Hjem for den nymfe-forfølgende,
         Bukkebens-Pan!
 krummede Fjeldnakker, kroned’ af bølgende
         løvgrøn Man,
-som Skyerne krandse og Boreas kæmmer, -
-Dale, hvor Græsgange Flodsølvet bræmmer, -
+som Skyerne krandse og Boreas kæmmer, —
+Dale, hvor Græsgange Flodsølvet bræmmer, —
         skraanende Lider,
         blaanende Vidder,
             sortnende Fald, —
@@ -317,7 +324,7 @@ som Havsnekkens perlemors-tjællede Kuppel
         gjemmer paa Bølgernes Kog!
 
 
-<nonum><center>Modstrofe II.</center></nonum>
+<pb n="31" facs="034.jpg"/><nonum><center>Modstrofe II.</center></nonum>
 
 Og ret som Arkadien staaler blandt Landene,
     saadan i Tidernes Vekslen vor Lyst
@@ -336,7 +343,7 @@ Hvor er der Skjul for Vildtet, der veirer
             Jagttogets Støi?
         Alt, hvad der flygter, det ses;
 Jægeren seirer!
-Natten igjennem hans Billede straaler: -
+Natten igjennem hans Billede straaler: –
 <i>Orion</i>, den vældige Jæger maaler
         utrættet Hvælvingens Kreds.
 
@@ -349,7 +356,7 @@ sig frem, vil du bedres ad Aare?
 mod Lyster, som ikke er vore?
     For engang var du stolt
         som vi,
-    og dit Hjerte var koldt,
+<pb n="32" facs="035.jpg"/>    og dit Hjerte var koldt,
         du var fri,
 og din Lyst var: paa Bjergets knudrede Sti
 at bede de glubende Vilddyr.
@@ -366,7 +373,7 @@ for hvem Artemis var som en Moder,
 af de gudeskjænkede Goder!
     Er <i>det</i> hendes Løn?
 er dette din hele Udødelighed:
-en Kvinde jæger der elskovshed
+en Kvindejæger der elskovshed
     jager de skjælvende Piger?
         Blues du ei?
 Se, den himmelske Bjørn, hvis Spor
@@ -375,10 +382,10 @@ sluttes i Ring, som om den var tøiret
 den dreier sin ludende Pande og gloer
 med rædselstryllede, lueblikkede
         Øine paa dig,
-        undrende' paa,
+        undrende paa,
         at den rolig kan gaa,
 og trues ei mer af din stjernepiggede,
-    vældige Kølle, — grunder, fordi
+<pb n="33" facs="036.jpg"/>    vældige Kølle, — grunder, fordi
     dens himmelske Hi
 lokker ei <i>Hunden</i>, som støver derude
     saa tæt forbi,
@@ -410,7 +417,7 @@ skal han føle den Hilsen, vi unde ham vel:
 af en jernhaget Pil gjennem Struben!
     Ha, hvilken Lyst, naar vi ser
 ham sprælle, en underlig Fugl med trillende
-        Purpursved paa de regnbuespillende,
+<pb n="34" facs="037.jpg"/>        Purpursved paa de regnbuespillende,
             gyldenribbede Vingefjer.
 
 
@@ -435,11 +442,11 @@ alt haster min Broders guldsvedte Spand mod Okeanos’ svalende Strømme,
 og de flygtige Roser, der blomstrer i Kveld uden Rødder og Blade og Grene,
 har han plantet ret nu i den evige Sne paa det Hermeskjære Kyllene!
 Paa min kastede Fod drysser svalende Dug fra Bregnernes krøllede Blade.
-og i Tykningen springer min Skygge saa mørk som en Tartaros-Skovs Dryade
+<pb n="35" facs="038.jpg"/>og i Tykningen springer min Skygge saa mørk som en Tartaros-Skovs Dryade
 fra Stamme til Stamme, snart nær, snart fjern, paa de gyldenbarkede Laurer.
 Slip Hundene løs! anhids mine syv Pan-fostrede, tro Kynosaurer!
 Han <i>skal</i> ikke undfly, den gispende Hjort, skjøndt han piler, som havde han diet
-hin hellige Hind, som en Gang til Tak Piejaden Taygete mig vied,
+hin hellige Hind, som en Gang til Tak Plejaden Taygete mig vied,
 med de Gafler af Guld og med Løb af Jern, der trætted Herakles saa længe
 fra Ønoes Lund, over Argolis’ de hesteopfostrende Enge,
 gjennem Hellas’ Dale og Kløfter og op indtil Istros’ blinkende Bræer,
@@ -448,11 +455,11 @@ og tilbage igjen til Arkadiens Land mellem Ladons Siv, ikke længer:
 dèr greb han tilsidst med sin skjælvende Haand om Gaflens de luende Stænger.
 Saa endte han dèr sine Arbeiders Tylvt, og han blev til en Gud, til min Lige;
 men jeg, der var aldrig blandt Menneskers Tal, skulde jeg vel trættes og vige?
-Nei, dø for mit Spyd skal den stærke Hjort, — ved Halv- maanens Horn har jeg svoret!
-Hør! Koblet gi’r Hals! Svedhunden slaar an! — Hallo! <i>der</i> er Himmelsporet.<note>Himmelsporet ↄ: Mærker af Takkerne i Grene og Løv.</note>
+Nei, dø for mit Spyd skal den stærke Hjort, — ved Halv-maanens Horn har jeg svoret!
+Hør! Koblet gi’r Hals! Svedhunden slaar an! — Hallo! <i>der</i> er Himmelsporet.<note><i>Himmelsporet</i> ↄ: Mærker af Takkerne i Grene og Løv.</note>
 
 
-<nonum><center><small>JAGTNYMFERNE</small></center></nonum>
+<pb n="36" facs="039.jpg"/><nonum><center><small>JAGTNYMFERNE</small></center></nonum>
 
 <nonum><center>Strofe IV.</center></nonum>
 
@@ -484,7 +491,7 @@ Det er Alfeios ... Se dèr, vor Hjort,
 stolt med sin kronede Pande.
 
 
-<nonum><center><small>ARTEMIS</small></center></nonum>
+<pb n="37" facs="040.jpg"/><nonum><center><small>ARTEMIS</small></center></nonum>
 
 Ja, men nu er han røbet, dømt og forendt, thi jeg spænder min Asketræs Bue,
 og forgjæves skal ikke min fjerede Pil med sin Jernod Svømmeren true!
@@ -497,7 +504,7 @@ skal i Bladet min Pil indtil Fjeren staa fast, — vi har udjaget —
 <nonum><center>Strofe V.</center></nonum>
 
             Stands Gudinde!
-        Gjern bag Kogrets Laag igjen
+        Gjem bag Kogrets Laag igjen
         Pilen hen!
             Vilde Kvinde,
             byd dit Følge holde inde
@@ -512,7 +519,7 @@ Naade, Naade, se vi bede! skaan, og du skal skaanes selv!
         Naar engang Kroniden styrtes
             fra Olympens Herskertinde,
             som han vandt ved Fadermord, —
-        naar I flygte, du og dine
+<pb n="38" facs="041.jpg"/>        naar I flygte, du og dine
             Nymfer rundt paa denne Jord,
         I har fyldt med Angst og Pine,
             jagne selv som bange Hinde,
@@ -544,12 +551,12 @@ af mit Sind som Vand af en Svanes Fjer? ... Blødhjertede Stakler, til Side!
 I det klingre Kogger, som kjøler mig her over Hjertet, der ikke vil lytte
 til eders Røst, er der Straf for enhver, som tør staa mellem mig og mit Bytte.
 Af Sigtet! — du tøvende Pil, flyv bort fra den Streng, som din Fjerfod strammer,
-og lab med din Jerntunge Sved af en Hjort! — Giv Agt, mine Nymfer! - -
+og lab med din Jerntunge Sved af en Hjort! — Giv Agt, mine Nymfer! — —
 
 
-<nonum><center><small>JAGTNYMFERNE</small></center></nonum>
+<pb n="39" facs="042.jpg"/><nonum><center><small>JAGTNYMFERNE</small></center></nonum>
 
-<nonum><center>Epode II.</center></nonum>
+<nonum><center>Epode III.</center></nonum>
 
             O Jammer!
     Mellem Hjorten og Bredden, — forinden
@@ -566,7 +573,7 @@ en deilig Najade har kastet sig frem,
         hvilken uhørt Trods mod Gudinden!
             Hun er slagen og haanet,
             for Pilen har skaanet
-        det kildefostrede Liv,
+<pb n="40" facs="043.jpg"/>        det kildefostrede Liv,
 og den faldt paa det løftede, skumbløde Bryst
         saa let som et Siv,
     der tabes paa Bølgen af Vinden.
@@ -598,7 +605,7 @@ nogen Gud blev født, og lever unge, naar I alle døer.
             klædt i Lysham af en Kvinde, —
             Giftsaft skjult i Druens Hinde, —
 hør af vore sanddru Læber Skjæbnens Retfærds Dom og skjælv!
-        Ikke brat som Dyr, du fælder,
+<pb n="41" facs="044.jpg"/>        Ikke brat som Dyr, du fælder,
     døer du i en Gude-Dæmringsstund,
         naar det Ny med Lys fremvælder;
         men som Floden
@@ -621,13 +628,13 @@ hør af vore sanddru Læber Skjæbnens Retfærds Dom og skjælv!
 <nonum><center><small>ARTEMIS (fjernt)</small></center></nonum>
 
 Hvor det mørknes, — o Held! thi jeg blegner af Skræk for den safranfingrede Eos,
-der vil pege min Skjændsel lys; hvor tidt gav han Tegn til vor Jagtglæde - -
+der vil pege min Skjændsel lys; hvor tidt gav han Tegn til vor Jagtglæde — —
 
 <nonum><center><small>JAGTNYMFERNE (fjernt)</small></center></nonum>
-     - - Ve os!
+                        — — Ve os!
 
 
-<nonum><center><small>FLODNYMFERNE</small></center></nonum>
+<pb n="42" facs="045.jpg"/><nonum><center><small>FLODNYMFERNE</small></center></nonum>
 
 <nonum><center>Strofe VI.</center></nonum>
 
@@ -652,14 +659,14 @@ glimmerfyldt af Stjernedrættet
     fra det evige Ursvælgs Bund.
 Endnu en silde
 Rørsangers Trille
-    skjælver paa Luftens Bølge kun. -
+    skjælver paa Luftens Bølge kun. —
 
 Nu sank kreds-om
 Tystning ned som
     før det Levendes Fødselsstund.
 
 
-<nonum><center>Epode IV.</center></nonum>
+<pb n="43" facs="046.jpg"/><nonum><center>Epode IV.</center></nonum>
 
 Du, der var, før Guder spredte
     Lyst og Kval paa Livets Vei,
@@ -680,7 +687,7 @@ vi, hvis Leie Bølgen redte,
   <title>Venetiansk Serenade</title>
   <firstline>Svende! mand Gondolen, — Pragtgondolen!</firstline>
   <source pages="43-44"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -697,13 +704,14 @@ tænd saa langs ad Rælingen de mange
         Alt om Borde klar?
 Maanen stiger over Havens Laur!
         Skyd saa frem din Stavn, —
-i Cupidos Navn — Elskovsflaadens gyldne Bucentaur!
+    i Cupidos Navn —
+Elskovsflaadens gyldne Bucentaur!
 
-Glut, der trækker med din hvide Finger
+<pb n="44" facs="047.jpg"/>Glut, der trækker med din hvide Finger
     lidt til Side Ruffets blaa Gardin,
 for at se hvad dig i Flamme bringer,
     for at lade se din Kinds Karmin
-og et Smil, som du kun halvt betvinger!
+og et Smil, som du kun halvt betvinger! —
 Skynd paa Gondolieren kun, der bøiet
         over Hyttens Tag
         roer afsted i Mag, —
@@ -712,17 +720,19 @@ fly og haab, du er ei fra os fløiet!
         Se, nu entre vi!
 Fangen skjælver men fortvivler ei.
         Vug da stolt din Stavn
-i Cupidos Navn, Elskovsflaadens gyldne Pragtgalei!
+    i Cupidos Navn,
+Elskovsflaadens gyldne Pragtgalei! —
 </poetry>
 </body>
 </text>
 
 <text id="gjellerup2017120604">
 <head>
-  <title>Ungdom, glade Ungdom</title>
+  <title>Ungdom, glade Ungdom!</title>
+  <toctitle>Ungdom, glade Ungdom</toctitle>
   <firstline>Jeg sad alene i Albanos Kro</firstline>
   <source pages="53-57"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -744,12 +754,12 @@ og ud imod Campagnen, hvor der laa
 et Tæppevæv af falmet Regnbuetaage,
 til Havet trak sin smalle, dybe Søm
 ind under Himmelhvælvets lyse Blaa: —
-I Skumringstid, da Blade-Glandslys vaage
+<pb n="54" facs="057.jpg"/>I Skumringstid, da Blade-Glandslys vaage
 og Skygger slumre ind i sælsom Drøm
 mellem Olivens dragevredne Stammer,
 med Aftensolens Glød paa Nemis Tegl
 og Duggetaage over Dianas Speil,
-som Klipperingens Løvskov inderammer: -
+som Klipperingens Løvskov inderammer: —
 I Maaneskin, der overstraaled Slugten,
 den bladesusende, hvor Viadukten,
 lig en forstenet Urtids Kjæmpekryb,
@@ -773,7 +783,7 @@ Bestandig lød det om igjen, saa klagende:
 Ja, — Ungdom, sukked jeg, og har jeg kjendt
 dig, Ungdom, som du er, og som du prises
 af hver, der mindes ømt hvad der er hændt
-af Ondt og Godt, den Gang hans Seil stod spændt
+<pb n="55" facs="058.jpg"/>af Ondt og Godt, den Gang hans Seil stod spændt
 halvmaanebuet af din Foraarsbrises
 fuldbrystige Pust, — da det var nok at gynges
 og se, hvor Kjølen Bølgeskummet skar,
@@ -786,8 +796,8 @@ til Kveld, om Natten tusend Kys for Læben, —
 med Tider stungne dybt af Armods Braad,
 med Overflods beruste Øieblikke,
 med Tab og Vinding paa det ene Kort:
-Letsindighed ... Og var da dette ikke —
-ja er endnu — min Alders Arvelod?
+Letsindighed ... Og var da dette ikke
+— ja er endnu — min Alders Arvelod?
 Hvi flygted du, — hvor gjemte du dig bort?
 Var Feilen min? er Skjæbnen Skyld deri,
 at altid sneg du dig min Dør forbi?
@@ -802,7 +812,7 @@ Klenodie-Fund, som Mange aldrig vandt;
 Meget har martret og husvalt mit Sind
 — Meget, — men aldrig <i>du</i>, du viltre Aand,
 der træder pludselig, selvbuden ind
-i Livets brogede Symposion,
+<pb n="56" facs="059.jpg"/>i Livets brogede Symposion,
 midt i de Vises endeløse Strid,
 med Alkibiades-Smil i Læberanden
 og Øiekrogen, Violers Krands om Panden,
@@ -831,7 +841,7 @@ slog over tidt, sprang dristig op paa ny
 og traf den høie Tone med et Skrig,
 et Seiershyl i denne ,,Sangerkrig''
 mod Natteroen i Albanos By.
-Bestandig samme Sætning om igjen,
+<pb n="57" facs="060.jpg"/>Bestandig samme Sætning om igjen,
 saa snart den sidste Tone døde hen,
 som om hans Læbe lig en Sangfugls Næb
 var bunden i den ene Tonering.
@@ -867,21 +877,21 @@ som raabte Vaarens Nat paa dig, du flygtende
 <text id="gjellerup2017120605" ignore-tests="suspicious-wordform">
 <head>
   <title>Vølsungerne i Rom</title>
-  <subtitle>Strofer skrevne efter Opførelsen af Wagners ,,Niebelungens Ring'' i Rom, 1883.</subtitle>
+  <subtitle>Strofer skrevne efter Opførelsen af Wagners ,,Nibelungens Ring'' i Rom, 1883</subtitle>
   <firstline>Den lavagule Tiber forbi mit Vindue flød</firstline>
   <source pages="58-62"/>
   <places>
     <place ref="tiber" relation="setting"/>
     <place ref="valhalla" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 <nonum><right><small>Wunder und wilde Märe</small></right></nonum>
 <nonum><right><small>kündest du, kühner Gast! ...</small></right></nonum>
-<nonum><right><small>Mich dünkt, von dem wehrlichen Paar </small></right></nonum>
-<nonum><right><small>vernahm ich dunkle Sage - -</small></right></nonum>
+<nonum><right><small>Mich dünkt, von dem wehrlichen Paar</small></right></nonum>
+<nonum><right><small>vernahm ich dunkle Sage — —</small></right></nonum>
 <nonum><right><small><i>Die Walküre.</i></small></right></nonum>
 
 Den lavagule Tiber forbi mit Vindue flød,
@@ -894,7 +904,7 @@ den tog kun Skyggemørket men Speil og Farver ei,
 surt snærped mig paa Tungen den røde Chiantivin,
 Scirokko var i Luften, i mit Sind var der Spleen ...
 
-Lyt! et Signal, — en Kamplur!... Hvo slaar til Lyd saa kjæk?
+Lyt! et Signal, — en Kamplur! ... Hvo slaar til Lyd saa kjæk?
 I Stilhedsdøsen skar det hvast som et Slagsværds Eg.
 Det Bayreuter Festspil, klædt i Purpur og Staal,
 planted i Tiberdyndet Kothurnens Kjæmpesaal.
@@ -906,7 +916,7 @@ som Hyttens Tagdryp døves af Bjergets Grane-Kog.
 
 Fjeldtoner, Urskovs-Gjenrøst af Druidernes Kor,
 mosgroede Eddakvæder med stærke Stavrims-Ord,
-Frasagn og Heltesange fra den staalblanke Rhin,
+<pb n="59" facs="062.jpg"/>Frasagn og Heltesange fra den staalblanke Rhin,
 dens Bjergliders ældste, duftstærkeste Vin! —
 
 Længst kjendte, halvt forglemte, men vakte let paa ny,
@@ -936,7 +946,7 @@ om Gudruns Hustru-Kvide over Völsungens Lig! —
 
 Og lad saa Harpen klinge til Kjæmpekvædets Maal,
 Musikkens Purpurfolder om rhytmehamret Staal!
-Lad Ord og Toner favnes, en Elskovspagt saa ren
+<pb n="60" facs="063.jpg"/>Lad Ord og Toner favnes, en Elskovspagt saa ren
 som Hellas’ Tempelmøde mellem Farvepragt og Sten.
 
 De samme dybe Strenge, den gamle Mesterhaand!
@@ -961,12 +971,12 @@ Troubadour-Serenaden og Normas Præstekor.
 
 Saa blunder de, — det kan de: ,,Bestandig et og et,
 og det ene saa kjedsomt!'' ... Nu vaagner de dog lidt:
-Et rent barbarisk Virvar! Gud bevare os vel!
+,,Et rent barbarisk Virvar! Gud bevare os vel!
 Rossini, hvor du stormed saa skjønt i Vilhelm Tell!''
 
 Valkyrieridtet tordner over Bjergkammens Skov,
 Lyngnister gjennem Skystøv under Lufthingstens Hov,
-fra Sadelbommen slingrer det blodige Heltelig,
+<pb n="61" facs="064.jpg"/>fra Sadelbommen slingrer det blodige Heltelig,
 de vilde Luftstod hvrinske mellem Valmøers Skrig.
 
 Jeg hører det alene blandt Romerne, som før
@@ -996,10 +1006,10 @@ til dine evige Tinder, du store frie Kunst!
 
 Rhinguld, — røde Rhinguld, — urustnelige Fund
 ved den graagule Tiber, hvor <i>jeg</i> dig sanker kun!
-hvor kaldende som Aftenklokkers lønlig-fjerne Klang
+<pb n="62" facs="065.jpg"/>hvor kaldende som Aftenklokkers lønlig-fjerne Klang
 toner i mine Hænder din runeristede Spang!
 
-Ærværdige Mestersanger, Germaniens Dobbelt-Skjald,
+<i>Ærværdige</i> Mestersanger, Germaniens Dobbelt-Skjald,
 hil dig, der mellem Hytter har hvalt en Høiloftshal!
 Velsignet midt i Larmen af Døgnets Værksteds-Flid
 din Syngens og din Sigens høibaarne Helte-Id!
@@ -1020,14 +1030,14 @@ kan kaste den i Støvet for Kunstens hellige Grâl.
 <text id="gjellerup2017120606">
 <head>
   <title>Cor cordium</title>
-  <subtitle>Stanser, skrevne efter et Besøg ved Shelleys Grav</subtitle>
+  <subtitle>Stanzer, skrevne efter et Besøg ved Shelleys Grav</subtitle>
   <firstline>Jeg vandred mellem Grave, speided om</firstline>
   <source pages="62-67"/>
   <keywords>shelley</keywords>
   <places>
     <place ref="pantheon-rome" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1040,7 +1050,7 @@ kan kaste den i Støvet for Kunstens hellige Grâl.
 
     Jeg vandred mellem Grave, speided om
         blandt Monumenter, hvor de groede tæt
-    som Liljer i Cypresseskyggen, kom
+<pb n="63" facs="066.jpg"/>    som Liljer i Cypresseskyggen, kom
         igjen til Muren, stirred adspredt træt
         paa Basreliefet af Miss Harriet
     N. N., — lod Blikket synke mod en lav,
@@ -1068,7 +1078,7 @@ dem blandes dunkelt nok, — og strøg saa hvad der stod.
     og frodig, præget af din lyse Sjæl,
 stenstærk og plantelet, med Løvværks-Kapitæl.
 
-    Men rundt om var Sirokkoluften sur
+<pb n="64" facs="067.jpg"/>    Men rundt om var Sirokkoluften sur
         af Plantedunst og miasma-mæt, — og skraas
     henover Aurelians forfaldne Mur,
         der skilte end Campagnens Sump fra os,
@@ -1098,7 +1108,7 @@ hvis neppe myndige Haand skrev her sit Navn i Vand.
     er Solens Flammekys; — dér fandt det Havn,
 da Jordens Bølger bar dit Lig i deres Favn.
 
-    Dag, da vor lunkne Jord en Ildsjæl misted! —
+<pb n="65" facs="068.jpg"/>    Dag, da vor lunkne Jord en Ildsjæl misted! —
         Dag, da Britanien ved en Seilbaads Vrag
     et større Skibbrud led, end Spanien fristed,
         da dens Armadas hundred Orlogsflag
@@ -1128,7 +1138,7 @@ af gyldent Farvevæv sin brede Regnbuegjord! —
     med Klagesange eller Seiersfest?
 Engel — Dæmon? hvad er dit Navn, storladne Gjæst?
 
-    For hvo af os kan se, i hvilken Haand
+<pb n="66" facs="069.jpg"/>    For hvo af os kan se, i hvilken Haand
         Skjæbnen har gjemt, hvad der fik dyrest Værd?
     hvad bedst er for den dødelige Aand —
         Slum eller Drøm, Fred eller Ledingsfærd,
@@ -1153,13 +1163,13 @@ i denne Grav, til sidst hans trætte Længslers Maal.
     saae denne Stad — saa evig ei som du —
         et Pilgrimslig, der over Havet foer,
         valfarte i sin gamle Korsgangs Spor
-    og søge sig sin Hvile Vennen næst
+    og <i>søge</i> sig sin Hvile Vennen næst
         og blande, fjernt fra Englands Moderjord,
     fostbroderlig endnu som Gravens Gjæst
 med lunkent Oldingestøv din Ungdoms Askerest.
 
     ,,Hjerternes Hjerte'', som utrættet slog
-        for Frihed i Titanens Kjæmpebryst,
+<pb n="67" facs="070.jpg"/>        for Frihed i Titanens Kjæmpebryst,
     igjennem hvilket Smertestormen jog
         og Forudnydelsen af Fredens Trøst,
         naar Ørnen faldt, hvis Næb sin blodige Lyst
@@ -1197,7 +1207,7 @@ som min, der sent forlod den dobbelt hellige Grav.
   <subtitle>Linjer, skrevne ved Efterretningen om Monumentets Afsløring</subtitle>
   <firstline>Som Kjætter brændt af kronet Munkehad</firstline>
   <source pages="68"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1236,7 +1246,7 @@ Ondskab om Trinet af dit Monument.
   <places>
     <place ref="dannevirke" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1264,7 +1274,7 @@ til Strengespil fra Aandens gyldne Zoner —
     hun lytted undrende; — for første Gang
 en nordisk Svend hun som sin Yndling kroner
     og bærer ham med mægtigt Vingefang;
-den unge Mesterhaand dog myndig peged
+<pb n="70" facs="073.jpg"/>den unge Mesterhaand dog myndig peged
 mod Fartens Maal: et lidet Land — hans eget.
 
 Hun fulgte ham til Sjølunds fagre Sletter,
@@ -1291,10 +1301,10 @@ men mangen veed, hvor Prøve efter Prøve
     han tolked Værkets mindste Led og gjød
 sin Aand i Alt og ildned selv den Sløve;
     saa trofast <i>tjente</i> han, der myndig bød:
-Selv Stormand — i sin Kunst hos os den første -
+Selv Stormand — i sin Kunst hos os den første —
 han bøied ydmyg-stolt sig for de Største.
 
-Saa aldred han, mens Værk til Værk han føied
+<pb n="71" facs="074.jpg"/>Saa aldred han, mens Værk til Værk han føied
     og lærte os det Bedste at forstaa;
 hans ranke Ryg dog Støvets Aar ei bøied,
     kjækt rysted han sin Lokkemanke graa;
@@ -1323,7 +1333,7 @@ han saae ei længer frem, han saae tilbage.
 
 Og han, hvis første Toner Ossian maler —
     nu selv han som den skotske Barde sad,
-naar Skumrings-Vemod til hans Hjerte taler
+<pb n="72" facs="075.jpg"/>naar Skumrings-Vemod til hans Hjerte taler
     og mumlende han vier sit Heltekvad
 til Aftenstjernen, der saa sagte daler
     og tvætter Gylden-Lok i Bølgens Bad
@@ -1349,10 +1359,10 @@ der har et jordisk Sandseslør fornøden,
 det sortner med det Mulm, vi kalde Døden.
 
 De Regnbuefarver, som i Taagen spille,
-    brast - -: Glands i Glands for Aandens Seerblik
+    brast — —: Glands i Glands for Aandens Seerblik — —
 Hans Sjæl, de klare Tonebølgers Kilde,
     fra Larmens Land bort til sin Hjemstavn gik,
-hint Verdens-Ocean, det store, stille,
+<pb n="73" facs="076.jpg"/>hint Verdens-Ocean, det store, stille,
     der bruser dybt i Sfærernes Musik: —
 Livsmelodien toned salig bort
 i Evighedens hvilende Akkord.
@@ -1378,7 +1388,7 @@ da hædres <i>den forevigede Mester</i>.
   <places>
     <place ref="russia" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1393,7 +1403,7 @@ et Suk, et brustent, fra dens Sangbund steg,
 og Haanden skjalv, og Lunets Alfer veg.
 Jeg gik mig ud i Gry at fylde Brystet
     med Foraarsluft og Øret med Musik
-    af Stær og Lærke, men ihvor jeg gik,
+<pb n="74" facs="077.jpg"/>    af Stær og Lærke, men ihvor jeg gik,
 det var, som Torden af Kartover rysted
     den blege Luft, under hvis Taageflig
 en Poppelrad, som Solen mat forgyldte,
@@ -1422,7 +1432,7 @@ stærk som en Eg og rank som en Standart.
 Man troer at se den Gamle fra Kyffhåusser
 forynget træde frem som Tysklands Keiser
 i Trængslens Tid, en <i>Fredrik Barbarossa</i>
-af Henrik Løves Folk og i hans Land, —
+<pb n="75" facs="078.jpg"/>af Henrik Løves Folk og i hans Land, —
 fuldt ud en Tysker, men kun halvt en Preusser.
 
 Se ham, som Mestren fra Borghés-Paladset
@@ -1451,7 +1461,7 @@ blev denne Gang af Hersker-Læber tolket;
 aandende op, den mente alt, deri
 et Varsel om en bedre Tid at spore,
 som vendtes der et Blad i Seklets Bog
-og førte med en Luftning af hans store
+<pb n="76" facs="079.jpg"/>og førte med en Luftning af hans store
 Forgænger-Navnes Aand fra Sanssouci.
 Men ak! hvor finder <i>denne</i> ,,sorgløst Bo''?
 Ei i Rococo-Sales lyse Rum:
@@ -1480,7 +1490,7 @@ utaalsom Tro og overmodig Viden,
 der lover Alt og holder Intet helt, —
 mens Racehadet snart sig lyssky lister,
 og skriger snart som Uveirsfugle lydt!
-Træt af Despoter og af Anarkister
+<pb n="77" facs="080.jpg"/>Træt af Despoter og af Anarkister
 du fæsted alt dit Blik, som længe ledte
 efter et Hvilepunkt, et fast men nyt,
 paa denne Throne i din gyldne Midte,
@@ -1509,7 +1519,7 @@ og peged taalmodstærk imod det Høie;
 <i>som Fyrste</i> kjæmpede han Skridt for Skridt
 med Døden, for med Viljeskraft at vriste
 hvert Nu fra den og stemple det som sit;
-regjerende indtil den sidste Dag.
+<pb n="78" facs="081.jpg"/>regjerende indtil den sidste Dag.
 Den kom, og Keiserborgen strøg sit Flag.
 Snart hæve nu Kartover deres Røster
 til Gravsalut selv paa det golde Cap
@@ -1528,7 +1538,7 @@ sit stive Blik frem mod den nære Krig.
   <subtitle>Ved to Elskendes Besøg</subtitle>
   <firstline>Wartburg, du klippebaarne!</firstline>
   <source pages="96-98"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1539,7 +1549,7 @@ hæve de stærke Taarne;
     alt kommer Tag
     og Gavl for Dag,
 Husmur og Grundvold følger;
-frit seiler du — et Pandserskib paa grønne Bjergebølger
+frit seiler du — et Pandserskib paa grønne Bjergebølger.
 
 I sagn-omfløine Tinder,
     du hvalte Borgkapel,
@@ -1548,11 +1558,11 @@ af Pavens Overvinder; —
     du Høilofts-Sal
     Sangkampens Val,
 og du, Ringmurens Pandser,
-som med et tusendaarigt Flor Legende-Rosen krandser: -
+som med et tusendaarigt Flor Legende-Rosen krandser: —
 
 Modtag de To, der komme,
     saa fromt et Pilgrimspar,
-    som nogen Stund begeistret var
+<pb n="97" facs="100.jpg"/>    som nogen Stund begeistret var
 i dine Helligdomme;
     oplad for dem
     dit gamle Hjem
@@ -1581,7 +1591,7 @@ der dyrkes ny: een Tro kun staaer urokket: Kjærlighedens.
     flagrer paa maa og faa
     med Sommerfuglevinger smaa
 for Blomstervin at drikke,
-    men spreder ud
+<pb n="98" facs="101.jpg"/>    men spreder ud
     paa Villiens Bud
 Slagfjer af Ørn og Svane
 og søger mod et evigt Maal sin egen Himmelbane.
@@ -1612,14 +1622,14 @@ sit Billed hilser den i dig, Wartburg, du minde-kaarne!
   <title>Foraar</title>
   <firstline>Over Markerne stryger en Søndenvind</firstline>
   <source pages="98-100"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Over Markerne stryger en Søndenvind
 saa vinter-vilter, saa vaarlig lind,
     den jager de Skyer i Flokke,
-og Lærkerne ringe alt Vaaren ind,
+<pb n="99" facs="102.jpg"/>og Lærkerne ringe alt Vaaren ind,
     Smaaklokker i Himlens Klokke.
 I hver en Grøft tager Vandet Fart,
 og Sundet, der laa som en Snemark bart,
@@ -1648,7 +1658,7 @@ Du famler og søger — veed selv ei hvad —
 Dyk dybt i det friske Foryngelses-Bad
     fra Livets aabnede Sluser,
 hvil ud i den Uro, der vemod-glad
-    den hele Natur beruser.
+<pb n="100" facs="103.jpg"/>    den hele Natur beruser.
 De Løvspringsuger har vingede Skridt,
 saa hurtig er Bøgens Silke slidt,
     og snart er i Himmelrummet
@@ -1666,7 +1676,7 @@ een Vaar af dine, de talte, mindre du har
   <title>Høstskov</title>
   <firstline>Der var saa dunkelt allerede ude</firstline>
   <source pages="100-101"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1686,7 +1696,7 @@ sin Sal saa tæt, at aftenlige Skygger
 naar udenfor ved Strandens aabne Flade
 de lyse, muntre Farver end sig bade
     i Himlens og i Vandets Doppeltskjær
-og selv i Nattens Bolig lege Dag.
+<pb n="101" facs="104.jpg"/>og selv i Nattens Bolig lege Dag.
     Jeg traadte træt herind — hvor anderledes
 var Alt med et, som ved et Trylleslag!
 
@@ -1718,14 +1728,14 @@ naar vore Aar er i det gule Løv? —
   <title>I Bjergskoven</title>
   <firstline>Hvad suse gyngende Graner?</firstline>
   <source pages="101-104"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Hvad suse gyngende Graner?
     Hvad hvisler Løvet i Lys?
 Hvad bruser den Bæk, hvad aner
-    Skyggen med pludseligt Gys?
+<pb n="102" facs="105.jpg"/>    Skyggen med pludseligt Gys?
 Hvad dufte Blomster og solbrændt Bar?
 Hvad er Græssets Spørgsmaal og Vindens Svar?
 Hvad nikke de til, de gyldne Straa,
@@ -1740,7 +1750,7 @@ forvirrede Drømme kun sende
 Saa gjerne jeg gad dem til Tanker befri!
 En Tone fra Krattet! vil <i>den</i> staa mig bi?
 Et Kluk — en Stump af en Melodi —
-    en langlig stigende Trille - -
+    en langlig stigende Trille — —
     Du Sanger i Busk, vær stille
         som jeg og ti!
 
@@ -1755,7 +1765,7 @@ Du er drukken af Dug, som en Digter af Vin,
     dit Hjerte er som mit eget,
         din Sang som min!
 
-Den sprudler ei frit — som en Kilde
+<pb n="103" facs="106.jpg"/>Den sprudler ei frit — som en Kilde
     af Muld — fra dit bævende Bryst.
 Du har nemmet den, da du var lille,
     har prøvet og øvet din Røst.
@@ -1784,7 +1794,7 @@ og <i>Liv</i> er hvad hine siger,
 Dog Liv og Død, som vi kjende dem ei —
 hinsides vor egen og Sangenes Vei!
 Thi lad os lytte og forske, vi to;
-    om ikke vor Andagt kan tyde
+<pb n="104" facs="107.jpg"/>    om ikke vor Andagt kan tyde
     Barskovens koglende Lyde,
         Klippernes Ro.
 </poetry>
@@ -1806,13 +1816,13 @@ Thi lad os lytte og forske, vi to;
   <places>
     <place ref="rome" relation="mentioned"/>
   </places>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 ,,Se dèr, den overflødige! thi hvem
 har vel min Fødsel gavnet? du besøger
-mig ogsaa her, forhadte Fødselsdag! - -''
+mig ogsaa her, forhadte Fødselsdag! — —''
 
 Med disse Ord, som Griflen ridsed vredt
 paa Tavlens Vox, anklaged Elskovskunstens
@@ -1829,7 +1839,7 @@ og kjælen Hvisken kom fra Myrtheskyggen,
 hvor just Dryadens levende Lampetter,
 de smaa Ildfluer, tændtes hist og her
 og stille svævende med magisk Skjær
-belyste snart en Fauns fortrukne Læber
+<pb n="105" facs="108.jpg"/>belyste snart en Fauns fortrukne Læber
 snart en Gudindes kolde Marmorsmil.
 Dog Stormens Vinger vidsked Synet ud
 og ætsed Øiet klart for fagre Drømme
@@ -1859,8 +1869,8 @@ denne dit Livs uskyldige Mærkedag
 og vist uvillig bort de ydre Tegn,
 som Skik og Brug gav den til Attributter.
 
-Landflygtig var du, lidende af Hjemve
-ei efter Hjemmet, du forlod, ak nei: —
+Landflygtig var du, lidende af Hjemve —
+<pb n="106" facs="109.jpg"/>ei efter Hjemmet, du forlod, ak nei: —
 efter det Hjem, du havde haabet just
 at finde i det Fremmede. Dets Grundsten
 laa i dit Hjertedyb, men ingen bygged
@@ -1875,7 +1885,7 @@ en Gang som dit, ja troet med barnlig Tillid
 ufeilbart maatte falde i dit Skjød —
 det var det Ægte, var den sunde Kjerne
 i Livets altfor ofte hule Skal.
-Du fandt det ei. Først studsed du, og saa
+Du fandt det ei. Først studsed du, og saa —
 lidt efter lidt — gik Øiet op for Savnet.
 Man gav dig Sandselyst for Elskovsandagt,
 Morskab for Glæde, Selskabsliv for Omgang,
@@ -1888,7 +1898,7 @@ Saaledes stod du fremmed, uforstaaet,
 blandt Folk, hvis Guld for dig var Regnepenge,
 for hvem <i>dit</i> Guld var skjult som Rhinens Skat.
 For hvert et Aar blev klarere dit Tab,
-din Afstand større fra din Ungdoms Krav;
+<pb n="107" facs="110.jpg"/>din Afstand større fra din Ungdoms Krav;
 og saa forbanded du den Dag, der viste,
 at end et Aar, et frugtesløst, var lagt
 til Livets Maal og intet havde bragt
@@ -1927,7 +1937,7 @@ videre frem mod Fredens sikre Havn.
   <toctitle><num>II.</num>Nytaarsaften i Dresden</toctitle>
   <firstline>Sylvester har tændt sine Stjerner blaa</firstline>
   <source pages="108-110"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -1958,7 +1968,7 @@ og vi liste ud af vort Hus.
 
 I Stræderne er der saa mørkt, at — hys!
 jeg stjæler et Kys.
-Men Torvet lyser
+<pb n="109" facs="112.jpg"/>Men Torvet lyser
 med Lygterækker og Lampeblus
 fra Speilglasruder og Hjørnekarnapper,
 og rundt om ,,Germanias'' graa Gespenst
@@ -1987,7 +1997,7 @@ Saa speiles ved Aarenes Grændseskjæl
 et Billed i Tonernes Bølgevæld
 af Livet, som det forynger
 og fæstner sin Fremskridts-Gang: —
-gjennem Koret af dem, der synger,
+<pb n="110" facs="113.jpg"/>gjennem Koret af dem, der synger,
 klinger Koret af dem, der sang!
 
 Og videre ind gjennem dunkle Gyder
@@ -1995,7 +2005,7 @@ gaa vi, mens Kirkerne vexelvis
 forkynde den nye Herskers Pris;
 vi spøge og le og tale iblandt
 fornuftig om Aaret, hvor hurtig det svandt,
-om det ny, hvad Godt eller Ondt det byder,
+om det ny, hvad Godt eller Ondt det byder:
 vinker det mørkt, eller smiler det lyst?
 om mine Arbeider, mest om ,,Saint-Just''
 og om da de ringede Storm i Paris,
@@ -2024,7 +2034,7 @@ til dit nye Hjem i din gamle By!
   <firstline>Saa gaar jeg atter i Havens Gange</firstline>
   <source pages="111"/>
   <keywords>balladestrofe</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2057,14 +2067,14 @@ din Troskab monne den ene være,
   <toctitle><num>IV.</num>Husnisserne</toctitle>
   <firstline>Paa denne Dag for to Aar siden</firstline>
   <source pages="111-115"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Paa denne Dag for to Aar siden,
 just saadan hen i Skumringstiden,
 da halvt meubleret kun vort Hjem
-stod ventende, med Dør paa klem,
+<pb n="112" facs="115.jpg"/>stod ventende, med Dør paa klem,
 og hyggeløst, tomt som et Sind,
 hvor Kjærlighed end ei drog ind: —
 saasnart som Ovnen med sin Lue
@@ -2081,11 +2091,11 @@ mens over deres Hoveder svæved
 fra Pladen Tæppets Silkeplyds,
 som en uhyre Baldakin,
 hvor med en Glød af dyb Rubin
-det varme Skjær af Ovnen smelted.
+det varme Skjær af Ovnen smelted. —
 Dèr sad de Smaafolk prægtig teltet.
 
 Først mæled Sønnen, med en Stemme,
-som naar man klinker, Glas mod Glas: -
+som naar man klinker, Glas mod Glas: —
 ,,Om fire Timer alt, saa pas,
 vi har det nye Herskab hjemme.''
 Kvad Datteren: — ,,Naar det nu blot
@@ -2093,7 +2103,7 @@ maa være tugtigt, fromt og godt.''
 
 Men Faderen i Skjægget sukked: —
 ,,Børnlille! det er udelukket!
-Thi, som jeg hørte, er nok Manden
+<pb n="113" facs="116.jpg"/>Thi, som jeg hørte, er nok Manden
 Forfatter, ja endogsaa Digter,
 hvad i vort Maal vil sige gal,
 uden Moral
@@ -2122,7 +2132,7 @@ Brat sprang de fire Smaafolk op.
 Harm rysted hver en Puslinge-Krop,
 da Stemmerne slog ud i Sang;
 og gjennem Stuerne med Klang
-som af et hundredaars Spinet
+<pb n="114" facs="117.jpg"/>som af et hundredaars Spinet
 lød vildt den grumme Hevnkvartet: —
 
     	Ve, ve! — ve, ve!
@@ -2142,17 +2152,17 @@ Vi drikke hver Flaske i Kjelderen tom,
 vi æde alting i Fadeburet!
 I Vinterføre vi støvle om
 og søle til, hvor der rent blev skuret.
-    Ve, ve!
+        Ve, ve!
 Da flygte de bort hvorfra de kom —
-    Se, se!
+        Se, se!
 alt flygte de bort, hvor de kom fra —
-    Hurra!
+        Hurra!
 Og drage da brave Folk i Hus,
 da ville vi være saa stille som Mus —
-    Tys, tys! tys, tys!
+        Tys, tys! tys, tys!
 vi drive i Krogene kun vort Spil
-og tjene dem, uden de mærke dertil -
-    Hys, hys!
+<pb n="115" facs="118.jpg"/>og tjene dem, uden de mærke dertil —
+        Hys, hys!
 
 Saa sang nu <i>de</i> — for to Aar siden.
 Men da vi jo i Mellemtiden
@@ -2162,7 +2172,7 @@ saa tænker jeg, de Smaa har fundet,
 at vi har ved Bekjendtskab vundet,
 og efter deres Mening nu
 er brave Folk. —
-    			Hvad mener du?
+                                  Hvad mener du?
 </poetry>
 </body>
 </text>
@@ -2174,7 +2184,7 @@ er brave Folk. —
   <toctitle><num>V.</num>Gjæsten</toctitle>
   <firstline>Blæsten er tung af tøet Sne</firstline>
   <source pages="115-122"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2189,7 +2199,7 @@ Baggrundens Himmel-Mulm fortætter,
 eller at dunkelt et Villa-Tag
 høiner sig fast under Skyernes Jag.
 Strandveien med dens Lygterader
-lagde vi bag os, <i>hvor</i> vi nu vader
+<pb n="116" facs="119.jpg"/>lagde vi bag os, <i>hvor</i> vi nu vader
 mindre vi veed end vi gjætter.
 Det er den Herlighed udenbys!
 Dog — nu blinker det op derude:
@@ -2203,7 +2213,7 @@ hvad Veien har haft af Bryderier: —
 
 farbare ere de Stier,
 som føre til et fredhegnet Hjem.
-- - - - - - - - - - - -
+— — — — — — — — — — —
 
 Hvem bragte jeg med til Hellerup-Hjemmet
 hin sludfulde Vinterkveld
@@ -2216,9 +2226,9 @@ glemte Besøg at berette.
 Men det Spørgsmaal vil ikke ud af mit Sind:
 <i>hvem</i> byde de gjæstfrie Vers: ,,træd ind!''
 og hvilken Gjæst har de ventet saa længe, mens brustent var Tankens Spind?
-<i>Mig selv!</i> saa lidet jeg vidste deraf,
+<pb n="117" facs="120.jpg"/><i>Mig selv!</i> saa lidet jeg vidste deraf,
 det var mig selv, hvem jeg Velkomst gav!
-Mit Jeg fra den Gang — og førte du
+Mit <i>Jeg</i> fra den Gang — og førte du
 til Huse din Dobbeltgænger fra nu,
 han lader ei længer paa sig vente!
 Jeg iler tilbage de mange Aar;
@@ -2245,9 +2255,9 @@ og flinke smaa Fingre haster
 henover hvide og sorte Taster — —
 Snubled de lidt? aa jo, jeg kjender
 den utaalmodige Knurren saavel!
-Dog slaar du end et Par Noder ihjel,
+<pb n="118" facs="121.jpg"/>Dog slaar du end et Par Noder ihjel,
 og om end det Drab din Samvittighed smerter:
-i Aanden, der levendegjør, den er der!
+Aanden, der levendegjør, den er der!
 og Aanden er Beethovens, dyb og rig
 og ren, som ingen anden, der talte
 i Tonesprog og med Klange malte —
@@ -2274,7 +2284,7 @@ og bedre Held han skriver,
 end naar hans Elskede leger paa Strenge.
 Lad se! jeg ta’er mig den Frihed, Kjære,
 lidt over Skuldren dig at kigge —
-hvad just dit Arbeid monne være,
+<pb n="119" facs="122.jpg"/>hvad just dit Arbeid monne være,
 Fortælling, Drama eller Digt?
 Det første! ,,<i>Rathen</i>'', ,,<i>Erbgericht</i>''
 ,,<i>Minna</i>'' møder mit Blik. Frygt ikke!
@@ -2303,7 +2313,7 @@ at sørge for: det tredie Væsen
 i dette stille Kunstnerbo.
 End træder hun sine Børnesko.
 Med Lektiebogen op for Næsen
-hun trækker Munden skjævt og suger
+<pb n="120" facs="123.jpg"/>hun trækker Munden skjævt og suger
 den brunlige, ferskendunede Kind
 hult mellem sine Tænder ind
 af idel Iver, mens hun sluger
@@ -2329,12 +2339,12 @@ der gyder Balsam i Sorgens Spor: —
 vor fælles spæde
 og store Glæde,
 den fagre Menneskeblomst, der groer
-fra <i>hendes</i> Sommer ind i <i>vor</i> Høst. - - -
+fra <i>hendes</i> Sommer ind i <i>vor</i> Høst. — — —
 
 Klaveret tier og Pennen med,
 som kunde den ikke kvidre
 sin Sang paa Papiret vid’re,
-naar Tonerne ikke hjalp den afsted.
+<pb n="121" facs="124.jpg"/>naar Tonerne ikke hjalp den afsted.
 Og han, der skrev, og hun, der spilled,
 de sidde nu — Haand i Haanden lænket —
 fortrolig paa Sofahyndet bænked’,
@@ -2362,12 +2372,12 @@ og kunde melde dem et og andet
 om hvad der venter dem: Solskinsdage
 og mørke Tider, Gammen og Plage,
 Vinding og Tab, ret ligelig blandet,
-dog intet om Tab af jert dyreste Eie: —
+<pb n="122" facs="125.jpg"/>dog intet om Tab af jert dyreste Eie: —
 endrægtig vandre I alle Veie ...
 Fra Stuen ved Siden af spørger den Lille:
 ,,Hvorfor er I begge med eet saa stille?
 Tal dog igjen!''
-    			Mon de tale mer?
+                             Mon de tale mer?
 Jeg hører dem ikke længer, jeg ser
 ei Stuerne om mig! Det gamle Hjem
 fra de unge Dage
@@ -2396,14 +2406,14 @@ Hvad jeg <i>er</i> — lad det gjæste hvad jeg <i>var!</i>
   <toctitle><num>VI.</num>Den fyrretyvende Fødselsdag</toctitle>
   <firstline>Saa mange Aar, som Jacob, Patriarken</firstline>
   <source pages="122-127"/>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
 Saa mange Aar, som Jacob, Patriarken,
 for Leo maatte vogte Faar paa Marken
 (skjøndt det nok Rachel var, hvem han til syvende
-og sidst en Hyrdetime vilde kysse);
+<pb n="123" facs="126.jpg"/>og sidst en Hyrdetime vilde kysse);
 saa mange, som Hollænderen, den flyvende,
 mod evig Storm sit Dødskib maatte krydse
 for blot een Nat i Land at turde stige;
@@ -2411,7 +2421,7 @@ saa mange, som høisalig Pharao fik
 først fede og saa magre i sit Rige;
 saa mange, som den store Frederik
 med Hælften af Europa maatte krige;
-saa mange, som - - ja, hvis min Lærdom blot
+saa mange, som — — ja, hvis min Lærdom blot
 slog til, jeg kunde sikkert nok berige
 Indgangen til min Carmen her med godt
 og vel halvhundred Syvaarsbilleder, snart
@@ -2421,7 +2431,7 @@ i alt undtagen Syvaars-Tal forskjellige —
 og fylde dermed flere Pagina’r.
 Dog da — om ellers noget Steds — i <i>denne</i>
 Bog idetmindste intet Honorar
-min Pen bestandig fremad lokker, la'er
+min Pen bestandig fremad lokker, la’er
 jeg det ved dette Udvalg nu bevende,
 og siger ganske simpelt: syv Aar svandt,
 siden for første Gang som Gratulant
@@ -2434,7 +2444,7 @@ jeg satte mig ved det ovale Bord
 og i en glad Forventning om din Glæde
 — thi sindrig fandt jeg min Idee — med Ord,
 som Øieblikket bragte dem tilstede,
-til Poesi for dig alene vied
+<pb n="124" facs="127.jpg"/>til Poesi for dig alene vied
 de hvide Blade ind, af hvilke faa
 er nu tilbage kun, som om de bied
 endnu paa denne Fødselsdag belevne,
@@ -2462,7 +2472,7 @@ er Veien, som min Fod har lagt tilbage!
 Den trættes alt, der fordum modig sprang!
 hvor fløi I hen, mine svundne Ungdoms-Dage?''
 Ak ja! Hvo er saa viis, ei at begræde
-Ungdommens Flugt? Dog da jo Livets Gang
+<pb n="125" facs="128.jpg"/>Ungdommens Flugt? Dog da jo Livets Gang
 <i>skal</i> gaaes til Ende: er det ret, at træde
 med Ønskets Syvmilestøvler Veien om
 igjen og længes did, hvorfra man kom?
@@ -2478,7 +2488,7 @@ Dog haster snart den bugtede Forræder
 hen til den kjedelige Kongevei
 og taber i dens lige, hvide Streg
 sin brune Arabesk. Ei findes Skygge,
-anden end den, som kosteagtige Popler
+anden end <i>den</i>, som kosteagtige Popler
 paa Støvet tabe plettevis og rykke
 tæt ind til sig, mens Solens Hjul fordobler
 sin Glød — ret som om frygted de, lig Peter
@@ -2492,9 +2502,9 @@ Dog lad til dig dem kun det sidste sige,
 og haab! — Fra nu af skal ei mer du stige,
 men jevnt sig sænker Veien for din Fod.
 Og selv om <i>den</i> er mødig, vil dit Mod
-til Gjengjæld voxe, medens Solen mildner
-sin Brand og ikke heder mer, men ildner —
-lig ædeltbaarent, klaret Drueblod —
+<pb n="126" facs="129.jpg"/>til Gjengjæld voxe, medens Solen mildner
+sin Brand og ikke heder mer, men ildner
+— lig ædeltbaarent, klaret Drueblod —
 styrkende Sind og Sands med Farvefylden,
 der stedse mere purpurrig og gylden
 sig breder, som et overjordisk Skjær,
@@ -2509,8 +2519,8 @@ var kun en uforstaaet broget Glands,
 tændt for dets Skuelyst lidt at fornøie:
 det taler til den aabne Skjønhedssands,
 der lyser i en Oldings matte Blik
-— som i en Ørk en Sundhedskilde springer -
-taler et Sprbg og synger en Musik,
+— som i en Ørk en Sundhedskilde springer —
+taler et Sprog og synger en Musik,
 hvis dissonans-opløsende Harmoni
 Bud fra et Anelsens Hinsides bringer,
 som Sjælen hjerte-lutret hviler i.
@@ -2521,7 +2531,7 @@ vil Sjælen længes efter snart at folde
 sin Attraas Vinger sammen fromt og holde
 Andagt i Nattens stille Dom, der hvælver
 sin Kuppel, af det Grændseløse bygt
-og Lys paa Lys utallig stjernesmykt;
+<pb n="127" facs="130.jpg"/>og Lys paa Lys utallig stjernesmykt;
 imens det mødige Legem trygt og dybt
 udhviler i den evig-mørke Krybt ...
 </poetry>
@@ -2534,7 +2544,7 @@ udhviler i den evig-mørke Krybt ...
   <firstline>Ti Aar — saa ubegribeligt det synes!</firstline>
   <source pages="127-128"/>
   <keywords>blankvers</keywords>
-  <quality>korrektur1,kilde,side</quality>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
@@ -2562,7 +2572,7 @@ Lysvæld, der ikke har sin Glands paa Borg
 fra Lykkens Sol og ei fra Glædens Stjerne,
 men straaler uforanderligt, i evig
 Forklarelse, hinsides Lyst og Ve.
-Jeg ser det Glimt saa seirrig tindre nu,
+<pb n="128" facs="131.jpg"/>Jeg ser det Glimt saa seirrig tindre nu,
 og anende jeg ser det sprede Glands
 paa hvad det skuer, gjennemflettende
 selv Taagens triste Graa med Regnbuefarver.
@@ -2580,7 +2590,7 @@ hinsidige Blik, fuldt af den sikre Trøst!
 Og hvis det i vort Samliv blev min Lod
 at hjelpe dette Lys til Gjennembrud,
 at rydde bort de Brokker og det Smuld,
-der — som i en forfalden Tunnel spærred
+der — som i en forfalden Tunnel — spærred
 dets Straalevei: — hvis dette blev min Lod,
 da lad mig prise denne mest forborgne
 Del af mit Livsværk som dets Blomst og Krone,
