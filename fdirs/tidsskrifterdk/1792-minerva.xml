@@ -34,7 +34,7 @@
     </picture>
   </pictures>
   <notes>
-    <note editorial="true">Staffeldts og Troyels sange i januar og <i>Det Tilkommende</i> i marts er udeladt, da s. 130–131 og 392–393 mangler i bind 27 <a href="https://books.google.dk/books?id=VGE3AAAAMAAJ">↬</a>. <i>Bondesang</i> og sangen af C. B. Z. er udeladt, da aprilhæftet mangler s. 142–143 <a href="https://books.google.dk/books?id=xGE3AAAAMAAJ&amp;pg=PA141">↬</a>.</note>
+    <note editorial="true">Staffeldts og Troyels sange i januar og <i>Det Tilkommende</i> i marts er udeladt, da s. 130–131 og 392–393 mangler i bind 27. <i>Bondesang</i> og sangen af C. B. Z. er udeladt, da aprilhæftet mangler s. 142–143.</note>
   </notes>
   <!-- University of Michigan, mdp.39015065143045. S. 130–131 og 392–393 mangler. S. 1 er 008.jpg, s. 132 er 137.jpg, s. 394 er 397.jpg. -->
   <source facsimile-by="Google" id="bd27" href="https://books.google.dk/books?id=VGE3AAAAMAAJ" facsimile="1792-minerva-27" facsimile-pages-num="472">
@@ -1160,12 +1160,12 @@ Den blide Roe jeg søger; giv mig den.
 </head>
 <content>
 
-<text id="anonym1700dk2026120701" author="staffeldt">
+<text id="staffeldt2027010205" author="staffeldt">
 <head>
   <title>Den gyldne Alder<footnote>Dette lille Digt, som paa et andet Sted blev lemlæstet, restaureres her. Forf. Anm.</footnote></title>
   <firstline>Vaarens yndefulde Pragt</firstline>
   <notes>
-    <note editorial="true">Trykt anonymt i <i>Minerva</i>, maj 1792. Indholdsfortegnelsen angiver samme forfatter som til <xref poem="anonym1700dk2026120702"/> og <xref poem="anonym1700dk2026120703"/> <a href="https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm">↬</a>. En tidligere version står som »Phanine« i Schack Staffeldt, <i>Samlede digte</i>, udg. af Henrik Blicher, bd. 1 (2001), s. 19 <a href="https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=12">↬</a>.</note>
+    <note editorial="true">Trykt anonymt i <i>Minerva</i>, maj 1792. Indholdsfortegnelsen angiver samme forfatter som til <xref poem="staffeldt2027010206"/> og <xref poem="staffeldt2027010207"/> <a href="https://uforbederlig.dk/tidsskrifter/Minerva-7aarg.htm">↬</a>.</note>
   </notes>
   <source in="bd28" pages="281-282" facsimile-pages="287-288"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -1186,7 +1186,7 @@ Til din Elsker, o Gudinde!
 </body>
 </text>
 
-<text id="anonym1700dk2026120702" author="staffeldt">
+<text id="staffeldt2027010206" author="staffeldt">
 <head>
   <title>Budet</title>
   <firstline>Iil, o Sang, mit ømme Hierte byder</firstline>
@@ -1226,7 +1226,7 @@ Ved Phaninas ømme Svanebryst.
 </body>
 </text>
 
-<text id="anonym1700dk2026120703" author="staffeldt">
+<text id="staffeldt2027010207" author="staffeldt">
 <head>
   <title>Til Veemodigheden</title>
   <subtitle>Sonnet.</subtitle>
@@ -1437,7 +1437,7 @@ Lev kostelig, og sund og veltilfreds.
   <notes>
     <note editorial="true">Rasmus Nyerup tilskriver fablen Jens Hansen Smidth i <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 237–238 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=253">↬</a>.</note>
     <note editorial="true">Fri gendigtning af Friedrich von Hagedorns <xref type="translation" poem="hagedorn2027010202"/>.</note>
-    <note editorial="true">Smidth omtaler tilføjelsen af de to sidste linjer i sit svar til udgiveren i <i>Minerva</i>, september 1792, s. 388–389 <a href="https://kalliope.org/facsimiles/tidsskrifterdk/1792-minerva-29/395.jpg">↬</a>.</note>
+    <note editorial="true">Smidth omtaler tilføjelsen af de to sidste linjer i sit svar til udgiveren i <i>Minerva</i>, september 1792, s. 388–389.</note>
   </notes>
   <source in="bd28" pages="417-421" facsimile-pages="423-427"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2440,7 +2440,7 @@ I Fablen her, til Dievelen.
   <title><num>I.</num>Den Bisp i Rom, som, Kongers Konge før</title>
   <firstline>Den Bisp i Rom, som, Kongers Konge før</firstline>
   <notes>
-    <note editorial="true" type="translation-source">Efter Voltaire, <i>Essai sur les mœurs</i>, kap. 48, <i>Œuvres complètes</i>, Garnier, bd. 11, s. 405 <a href="https://fr.wikisource.org/wiki/Page:Voltaire_-_%C5%92uvres_compl%C3%A8tes_Garnier_tome11.djvu/425">↬</a>.</note>
+    <note editorial="true">Frit efter Voltaire, <xref type="translation" poem="voltaire2027010201"/>.</note>
   </notes>
   <source in="bd29" pages="244" facsimile-pages="252"/>
   <keywords>voltaire</keywords>
@@ -2462,7 +2462,7 @@ Kan vente sig en banket Trøie.
   <title><num>II.</num>At Paven hellig er, de Franske stedse’ troe</title>
   <firstline>At Paven hellig er, de Franske stedse’ troe</firstline>
   <notes>
-    <note editorial="true" type="translation-source">Efter Voltaire, <i>Le Siècle de Louis XIV</i>, kap. 2, <i>Œuvres complètes</i>, Garnier, bd. 14, s. 165 <a href="https://fr.wikisource.org/wiki/Page:Voltaire_-_%C5%92uvres_compl%C3%A8tes_Garnier_tome14.djvu/185">↬</a>.</note>
+    <note editorial="true">Frit efter Voltaire, <xref type="translation" poem="voltaire2027010202"/>.</note>
   </notes>
   <source in="bd29" pages="245" facsimile-pages="253"/>
   <keywords>voltaire</keywords>
@@ -2506,18 +2506,40 @@ Vi stundom dog hans Hænder binde maa.
 </head>
 <content>
 
+<text id="hennings2027010202" author="hennings" lang="da">
+<head>
+  <title>Jean Pudding eller over vrange Domme</title>
+  <notes>
+    <note editorial="true">Rasmus Nyerup tilskriver August Hennings artiklen i <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 116 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=131">↬</a>.</note>
+  </notes>
+  <source in="bd29" pages="333-350" facsimile-pages="341-358"/>
+  <quality>korrektur1,korrektur2,kilde,side</quality>
+</head>
+<body>
+<epigraph lang="de">
+Wie traurig ist es, daß man bey seinem Thun und Lassen auf einen solchen Auswurf der Menschen immer ängstlich sehen soll. Ehlers, statswirthschaftliche Aufsätze. <span lang="da">Side 34.</span>
+</epigraph>
+<prose>
+Enhver, der fælder en lydelig Dom over Forfattere og Skrivter, burde, naar han ei havde ligefrem den Hensigt at forfalske Sandheden eller skade Folk, billigen være ret inderlig overbeviist om, at han fuldeligen nøie kiendte de Gienstande og de Mennesker, han bedømte; eller, naar han ikke kiendte begge, burde han tie, at han ikke, uden at ville det, skulde give sin Stemme til en Bagvaskelse, eller til en Uskyldigs Fordømmelse. Det kan neppe tænkes, at Folk, der uden Sagkundskab og Menneskekundskab fælder Dom over vigtige Sandheder og over Mennesker, giøre det i den Hensigt, forsætligen at fremme et Bedrag, eller skade en Mand <pb n="334" facs="341.jpg"/>Gives der saadanne, saa vender jeg Synet bort fra denne Snogyngel. Men ogsaa, uden ligefrem at øse af menneskefiendtlig Ondskabs-Kilde, skade mange flakke Bedømmere ikke mindre ved deres umodne Kiendelser; og det er vel Umagen værd at undersøge, hvor den store Forvendthed i Domme i vore Dage kommer fra. Jeg vil nævne nogle Kilder:
+    1. Folk, der troe, at de, for at giøre deres Cour, maae føre et vist Sprog, ansee det som en Formastelse, naar man taler et andet Sprog end det, der har Modetonens Gunst; og deres hele <span lang="la">judicium veri &amp; falsi</span> er hin Gunstlingsaand, den være god eller ond. Saadanne Folk maae finde, at Kammerretten i Berlin havde Uret i at dømme som den dømte, medens den, endog om den dømte uret, dog dømte efter sin Overbeviisning, da den frikiendte Præsten Schulze; og at de Folk, der tale om en Tribunals Dommekraft, som uantastelig for Biindflydelse, selv naar enkelte dens Domme frafaldes, ere Forstyrrere af den borgerlige Orden, endskiøndt det forholder sig tvertimod. Saadanne Folk ville aldrig bringe en fordulgt Sandhed for deres Regents Øren, da dette vilde synes dem en Majestæts-Forbrydelse, saasom ikke Sandhed, Folkelyksalighed, Retfærdighed ere dem hellige (hvorledes kunde det, de ikke kiende, være dem helligt?) men kun det, som smiggrer Favoriten og hans Tone. Saadanne Bedømmere ere yderst farlige. De spørge spotviis: <span lang="fr">qu’en disent les grenouilles?</span> og fordølge Regenten den slibrige Vei, han betræder. <pb n="335" facs="342.jpg"/>De smile med en Persiflage ad Folkets vigtigste Anliggender, og forestille som ildesindet hver den, der taler offentligen om Fyrstens Faderhierte. De kalde ethvert Forsøg til at forvandle til Godt det Onde, de beskytte, Rolighedens Forstyrrelse. Dem er kun den som han bør, der, efter Hudibras, æder sin Pudding og holder sin Mund.
+    2. Et andet Slags Bedømmere ere blot hine Bedømmeres Eftersnakkere. Nogle blandt dem have slet ingen Forstand, slet ingen Kundskaber, men ulykkeligviis Hørelse og Sprog, og, ligeledes ulykkeligviis, den Mening, at de maa bruge begge Deele. Naar de nu høre der dømmes, saa dømme de efter, da de gierne vilde have Udseende som om de selv kunde dømme. De bære sig ad, siger Klopstock, som om de kunde dadle og foragte. Skovens Echo er ikke uskyldigere end de, i det de skralde efter. Og dog udbreder deres Efterskralden meget ofte en uretfærdig Dom, ligesom Echoen i Fablen Barberertidenden. Midas har Eselsøren. Skulde ogsaa den foregivne Midas være klogere end alle de Skrigere, der tillægge ham Eselsøren?
+    3. Lærde i Studerekammeret, der troe i Hypotheser at have demonstreret Sandheder, og nu gaae med disse Hypotheser som Stærhinder for Øinene — Folk, der ere blevne gamle i Departementerne, og sætte Statens Vel deri, at ingen Ting forstyrrer Resolutionernes Kiæderække i deres Protocoller, men at Sagerne bestandig fremdeeles som tilforn blive afhaspede — Ministre, der have giort <pb n="336" facs="343.jpg"/>sig en Plan, og sikkre som den Laborant, der søger de Viises Steen eller et Panacee, leve og døe paa, at kun deres Plan og deres Udsigter ere kongelige, sande og store, holde hvert Glimt af en ny Sandhed for et farligt Tordenveir, mod hvilken de troe at maatte anbringe deres Dom og deres Anseelse som Afledere, paa det at den Straale, der skulde oplyse eller rense Luften, kan fare i Vandet, og ikke træffe deres System.
+    4. Hvor meget Onde har ikke Partieaand og Avindsyge og Brødnid afstedkommet. Der mener En i Troskyldighed, han har dømt efter Logikens Regler, og see! han dømmer efter Kiøkkengrydens Regel. Hist troer En, han overskuer en Videnskab, og hans heele Syn maaler kun den unge Skribent med Omkredsen af sin egen Mave, slaaer sig paa den, og siger i sin glade Indbildning: Jeg forstaaer dog den Sag langt bedre, thi jeg har forstaaet den længer. Intet Klammerie er meere levende end mellem gamle Kritikere og unge Autorer.
+    5. Forhen blev man laugsmæssig udlært i Videnskaberne som Haandværkere; da vidste man ikke, at en Hiulmand kunde hæve sig til at blive en engelsk Vognfabrikant, en Snedker til en Elfenbeensarbeider, en Pottemager til en Kunstner i myrrhenske Vaser, og da tænkte Philosopherne heller ikke ud over Logiken og Metaphysiken, saalunde som Aristoteles og Ramus, eller Wolff Baumgarten, lærte disse. Hvo som vilde tænke, fordi han kunde tænke, blev, tænkte han i Stilhed, holdet, som <pb n="337" facs="344.jpg"/>Swift, for en Dosmer, et <span lang="en">blochhead</span>; og, tænkte han overlydt, som saa mange brave Mænd, forfulgt, fordømt, brændt. Saadanne <span lang="en">stupid writers</span>,<footnote>Swift vilde ikke lære af Logikerne den Kunst at tænke. Han sagde, <span lang="en">he was contented with that portion of reason which God had given him, and he would leave it to time to strengthen and direct it properly; nor would he run the risk of having it warped, or falsely biasled by any system of rules laid down by such <i>stupid writers</i>. — <i>Sheridan Life of Swift.</i> — By scholars he was esteemed a blockhead.</span></footnote> som Swift kalder den, der, som monopoliserede Lærde, vilde udøve en laugsmæssig Tvang over den menneskelige Forstand, gives der endnu; og disse ere de første Dadlere. Forulykkede Autorer, Halvlærde, og laugsmæssige Lærde tilgive det ikke, naar man søger at see dybere end halv ind i Tingene, eller dybere end til den laugsmæssige Linie. Enhver fri Tanke er dem en Forargelse; de prøve ikke Tvivlsmaalene; de hielpe ikke den Vildfarende; de leede ikke den Søgende; de fryde sig ikke ved Sandhedens Udfindelse; de sønderknække, søndertræde, forkaste, Godt med Slet, Sandt med Falskt, Forfattere med Skrivter. Saa ere de Sophister, mod hvilke Socrates fægtede. De veed alt, han intet.
+    6. Skal jeg endnu nævne hin Classes Bedømmere, der begynde deres egen Dannelse ved at dømme over andre, bestemme hvad og hvordan andre skal være, førend de selv ere noget; ikke bringe egne Kundskaber til Modenhed, men lægge andres modne Kundskaber i deres Uvidenheds lille Vægtskaal; <pb n="338" facs="345.jpg"/>Drenge, som, istedenfor at være Disciple, opkaste sig til Docenter<footnote>En Høiskoles Studerende foreenede sig om at udgive en Journal. Læreren tog det første Blad med paa Cathedret, viiste sine Tilhørere det, og sagde: I min <span lang="la">orbi picto</span> staaer <span lang="la">puer disce sapere</span>; jeg har slettet det ud, og sat i det Sted: <span lang="la">puer doce sapere.</span></footnote>; skiægløse Ynglinge, som kunstle paa Skiæggets Afskiæring, førend Dunnet er voxet dem selv frem paa Hagen; Pager, som spille Ministres, Skolepoge Professorers, Drenge Mænds Ruller? Eller skal jeg opholde mig ved de <span lang="fr">Frondeurs</span>, de Steenkastere, som føre Børneslyngen, fordi deres Indbildskhed indskyder dem, at kun for dem blev Lære- eller Dommerstolenes ophøiede Plads til; og at det synkende Fædreland med Uret miskiender deres i Mørket skimlende Talenter. <span lang="fr">Roquêts</span> kalder den sieldne Konge dem, og Chodowiecky har tegnet dem i en Lomme-Calender med denne Underskrivt:
+</prose>
 <text id="anonym1700de2027010204" author="anonym1700de" lang="de">
 <head>
-  <firstline>Sturmend (bellend) bricht der laute Troß</firstline>
+  <firstline>Sturmend (bellend) bricht der Leute Troß</firstline>
   <notes>
-    <note editorial="true">Trykt i <i>Jean Pudding eller over vrange Domme</i> som underskrift til et billede af Chodowiecki <a href="https://books.google.dk/books?id=92E3AAAAMAAJ&amp;pg=PA338">↬</a>.</note>
+    <note editorial="true">Billedteksten hører ifølge Hennings til en tegning af Chodowiecki.</note>
   </notes>
   <source in="bd29" pages="338" facsimile-pages="346"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
 <poetry>
-Sturmend (bellend) bricht der laute Troß
+Sturmend (bellend) bricht der Leute Troß
 Auf den raschen Klepper los,
 Und verschont die träge Mähre.
 Fällt dich Schmähsucht wüthend an,
@@ -2527,29 +2549,79 @@ Und ihr Bellen macht dir Ehre.
 </body>
 </text>
 
-<text id="hennings2027010201" author="hennings" lang="da">
+<prose>
+    Sandt! men er man endnu i den choleriske Alder, saa hugger man undertiden med Svøben mellem Trosset, da og rigtig nok dets Giøen fordobles. Men samler man Erfaring, bringer man Tingene nærmere til Kundskab om deres Værd, saa bærer Manden sig ad som Nationalforsamlingen ved dens <pb n="339" facs="346.jpg"/>Fienders vigtigste Modbevægelser. Den gik <span lang="fr">à l’ordre du jour</span>; Manden gaaer til sin Bestemmelse.
+    7. Jammerligt er det, naar Nationalpartiskhed blander sig i Dommene. Til denne Siælssygdom regner jeg ikke blot den Indbildning hos en Nation, at kun det er godt, hvad dens Jordbund har frembragt, men alt hvad man kan kalde literariske Klubber, Antiksyge, Modernsyge, Tilhængenhed til visse Mænd eller Meeninger, der ende sig paa aner, kort alt, hvorved <span lang="la">verba magistri</span> giøre Udslaget. Efterabningssyge og Foragten ere To Udsvævelser, som slet ikke maa høre til den literariske Verden. Vi maae efterligne Natur og Sandhed, foragte det Falske og det Onde, det er: vi maae søge Videnskab i Videnskaber, Kunst hos Kunstnere; men den, som copierer eller foragter Kunstneren, hører til <span lang="la">imitatorum servum pecus</span>, eller til Daarerne. Tydskland har længe skrantet af Nationalsygen, og derved i Stort og Smaat foranlediget megen literarisk Utilbørlighed. Hvor maa Tydskland nu ikke retractere sig i Henseende til de Franske! Hvor langt før vilde ei sund Fornuft have seiret, dersom Tydskerne ingen Lavaterianer, Werthianer, Magnetister, Berlinere, Wienere o. s. v. havde havt? Nei, ikke i Klima, ikke i Sprog, ikke i Secter, ligge Forstand og Dyd, det Skiønne og det Gode, det Sande og det Falske, det Nye og det Gamle. Vi have i Lærdommens Rige To objectiviske og subjectiviske Gienstande, Mennesker og Videnskaber. Hvad hine udrette i disse, er allene vor Bedømmelse værd. <pb n="340" facs="347.jpg"/>Bort altsaa al Anglicisme, al Gallicisme, al Tydskhed, al Danskhed. Romer eller Græker, Orientaler eller Europæer, Voltaire eller Rousseau, Dansk eller Tydsker, den klogeste være den meest ærede, den behageligste den meest læste.
+    8. Men den øiensynligste Uroe, den stærkeste Bevægelse (ikke i Hovedet, men i Menneskets siddende Deel) og da de meest støiende Udøselser <span lang="la">ex stomacho &amp; abdomine</span>, finder man mellem de tomhov’dede og ubetydelige Mennesker, som have deres Tomhed og deres Ubetydelighed at takke for deres gode Brød og deres Anseelse, og som man vel under begge Deele, men dog søger at bringe til Selvfølelse af deres Tomhed og Ubetydelighed. Dem synes hint <span lang="la">res sacra miser est</span> saa indlysende, at de slet ikke begribe, hvorledes man, uden at handle Staten imod, kan forgribe sig paa deres Elendighed, eller fremstille dem som elendige. Saa troer Tiggermunken i al Alvorlighed, at Religionen truer med Undergang, naar man vil betage ham hans lade Tiggen, ønsker ham, at han i sit Ansigts Sveed maatte fortiene sit Brød, og beviser ham, at han, som saa mange andre Mennesker, der i deres Liv intet andet have giort end tigge hos Fyrsterne, er et <span lang="la">inutile terræ pondus</span>.
+    9. Voltaire (<span lang="fr">Oeuvr. T. 1.</span> S. 12. &amp;c.) siger: <span lang="fr">Quand un homme a eu le malheur d’etre calomnié une fois, on dit, qu’il le sera toujours.</span> Hvor sandt. Der gives visse Folk, om hvilke visse Folk troe, at de stedse maae bagvaskes; og dertil er <pb n="341" facs="348.jpg"/>der ingen anden Grund, end at disse Folk engang ere blevne bagvaskede. Hint <span lang="la">duo cum faciunt idem non est idem</span>, er ingensteds saa sandt som i Skribentverdenen. Kommer en Mand, som har Anseelse, store Paarørende, mange Penge, mange Hyklere, med noget Eenfoldigt, saa leer man og klapper derved; kommer han med noget Vovet, saa lader man, som man ikke hørde det, da det endnu vilde være meere forvovent at befatte sig med den yndede Skribent. Men træder der en frem, der alt er ilde omtalt, og siger noget Hverdagsligt, hvor lee da Grinerne; siger han noget Dristigt, hvor langt dristigere behandler man da hans Dristighed; vil han træde frem, hvor lader man ham da staae! Hvor ofte har jeg seet Folk trues med Sværd og Steene, der tidligere og bedre have talt, end andre, der siden bleve kronede med Roser og Laurbærgrene. Var dette ikke saa, hvor mangen sad da ei ved Statens Roer, der nu ubemærkt henvisner i en dens Afkrog, blot fordi man troer, han fortiener ingen bedre Skiæbne.
+    Saadanne Dommere, og hvo veed hvor mange fleere Slags, gives der i Verden, i Forgemakker, i Academier, i Journalistklubber, i hemmelige Recensent-Ordener, i Censur-Collegier. Overalt hvor der gives Stempelcomptoirer for literariske Producter, der stemples de kun af Dommere af de ovenbeskrevne Arter. Den frittænkende og sandhedelskende Mand vil aldrig tage Deel deri. Denne veed, at i Massen af vore Kundskaber hører alt, <pb n="342" facs="349.jpg"/>Sandt og Usandt, Ophøiet og Flakt, hen; at alt maa prøves, beskues, betvivles; og at enhver, mellem de mange Gradationer af Evner og af Smag, veed at finde Næring for sig; ligesom at Jorden frembringer hundrede Arter af Væxter, at den eene forkaster hint, den anden dette, men enhver Art har sine Dyreslægter at ernære og beskytte. Han finder her Overskuelsen uendelig, og at Dommen om hvad der er hensigtsmæssigt og nyttigt for de menneskelige Kundskabers store Omløb, ikke er eet Menneskes Værk. Saa lidet han kan ælte Hierner, saa lidet troer han at kunne beskiære Aandsproducter, og efter enkelt Menneskes-Løbebanes Compas at kunne afmaale Løbebanen for den heele Menneskehed.
+    <span lang="fr">Je ne prétends point,</span> siger Voltaire, <span lang="fr">faire taire la calomnie, elle est trop inseparable des succés; mais du moins il m’est permis, de souhaiter, que ceux qui ne sont en place que pour rendre justice, ne fassent point de malheureux sur le rapport vague &amp; incertain du premier calomniateur. Faudra-t-il dont qu’on regarde desormais comme un malheur d’etre connu par les talens de l’esprit, &amp; qu’un homme soit persecuté dans sa patrie, uniquement, parcequ’il court une carriere, dans laquelle il peut faire honneur à sa patrie même.</span>
+    Saa kunde Voltaire i Selvbevidstheden af sin Storhed tale. Bedømmeren tænker: skeer dette med det grønne Træe, hvad vil der da skee med det tørre?
+<pb n="343" facs="350.jpg"/>    De skiæve Dommere, af hvilke jeg nu har giort nogle bemærkelige, have nu igien To forskiællige Egenheder, der ere tilfældige: nogle læse deres Skribentere, andre læse dem ikke. Enten de nu giøre det eene eller det andet, saa hindrer dette dem ikke i at dømme, og bøier og bestemmer heller ikke deres Dom, der, som vi have seet, hviler paa ganske andre Drivfiædre. Læse de, saa læse de enten flygtig, uden Kundskab, uden Evne til at prøve det Læste. De rive i det høieste, som Ridder Zimmermann mod Knigge, som Satan i Ørken, enkelte Steder ud af det Skrivt, de ville indvie til Bagvaskelsen, og dermed belee de, bespotte, fordømme det og Forfatteren; eller de læse — som Adelung har læst den tydske Nations ypperste Skribenter, Klopstock, Wieland, Geßner, hvilke henrive den Skiønhed-følende Læser, og tillade ingen Critik — blot for at udfinde grammaticalske Feil, og afstumpe Følelsen for det Skiønne i Forsken efter frembragte Regler. Deres Øine lede ikkun om Feil og Forbrydelser; og finde de ingen, saa sammensætte de deslige. Siger man dem
+</prose>
+<poetry lang="fr">
+Monsieur, je n’ai pas dit un mot de tout cela
+</poetry>
+<prose>
+saa svare de:
+</prose>
+<poetry lang="fr">
+Oh, quoique vous ayés deguisé ce sens là,
+En vous interpretant la chose devient claire —
+Mon fils, nous vous avons defendu de penser,
+Et pour vous convertir, je cours vous — <w>denoncer.</w>
+</poetry>
+<prose>
+<pb n="344" facs="351.jpg"/>    Om det nu under saadan Tingenes Beskaffenhed er godt, at tomme Domme lyde høit, at de finde Tiltroe og Bifald, at Polissoner tør smile ad en Sully, at det derved kommer saavidt, at Rousseauer blive landflygtige, og Voltairer komme i Bastillen, eller at ingen, der ikke vil udsætte sig for Farer, Mishandling, Bagvaskelse, meere vover at tale efter sin Overbeviisning og velmeenende sige hvad ham synes at være godt og nyttigt; eller meget meere, om det er godt, at ogsaa trykte Meeninger, uden Hensyn til herskende Meeninger, skaffe sig Opmærksomhed, dette behøver jeg, i vort oplyste Aarhundred og i vort, Gud skee Lov! Frihed beskyttende Fædreland, ikke først at undersøge.
+    Overalt i Europa er nu Danmarks Navn og Regiering velsignet og priset; og ogsaa jeg, en glad og veltilfreds Borger i dette Rige, priser begge. Men jo rigtigere der i det Heele dømmes, jo sandere ædle Mænd tænke, jo fastere Publicums agtværdigste Deels Domme ere, des nødvendigere er det at tale imod skiæve og tomme Domme af forvante, fordreiede eller hierneløse Hoveder; da dog den taabelige Dømmen, man ofte maa høre, i Længden, eller i det ringeste i enkelte Tilfælde, kunde blive virksom, og uagtet Tidernes fremstræbende Aand, finde Indpas endog til dens Nedbøielse; og da Domme, som ved Hofferne ere den ufeilbare Maalestok, hvorefter man sikkert kan bestemme, hvormeget Førsterne bedrages af dem, som omringe dem, maae omhandles lige saa offentligen som de skralde høit.
+<pb n="345" facs="352.jpg"/>    Man tillade mig at tage nogle saadanne Domme i Overveielse:
+    I. Man forekaster Mænd, der dømme offentligen, at de overlydt dadle offentlige Misbruge. Man skulde neppe troe det, denne Almeensætning høres endog af Folk af Forstand; da dog
+  a. offentlige Sager offentligen maae bedømmes, just fordi den Mand, der dømmer, offentligen maa veies, prøves, giendrives, antages, opmuntres, underrettes, eftersom han dømmer ret eller uret til, naar ellers hans Dømmen skal hielpe noget, naar den skal være Dømmen, og ikke Magtsprog, Partieyttring, eller deslige skiult Uvæsen; ligesom da
+  b. den, der dømmer ikke offentlig, er en Kryber eller Intrigant, der ved Omveie, ved hemmelige Insinuationer, ved personlige Angreb vil indtrænge sig, skaffe sig Anseelse, og nedbøie sine Modstandere, istedenfor at han nu offentligen falbyder sine Sandheder, og overlader dem til de Kiøbelystne, at de kunne behandle dem paa deres Viis.
+  c. det sielden er mueligt, uden Trykkefrihed eller Publicitet at skaffe sig Indgang. Hvorledes skal en, der holder for, at Sultanen i Seraillet bedrages af sin Eunuch og sine Bostanchis, fra Forstaden Pera, eller endog fra en Afkrog i det forhen blomstrende Grækenland, trænge ind lige til Storherrens Trone, naar han ikke tør overgive Trykkeriet sit Forslag? og er dette <pb n="346" facs="353.jpg"/>i Constantinopel meere umueligt end i alle andre Lande, hvor der ikke hersker Publicitet ved Trykkefrihed. Naar Luther ydmyg havde forelagt sine Superiorer sin Reformation, skulde da vel dens Lys have udbredet sig over Europa?
+    En anden Dom er det:
+    II. En Mand, som i en Stat modtager noget Gode, maae nyde det i Stilhed, og være rolig; det tilkommer ham ikke at ville være klog fremfor andre, da han er utaknemmelig, om han, uden at tænke paa det Gode, han nyder, vilde dadle og mestre Staten. Dette er nu en sand Jean Puddings-Dom: <span lang="en">eat your pudding, slave, and hold your tongue.</span> Hvorledes kan man da være taknemmeligere mod en Stat, end naar man anbefaler den skadelige Misbruges Afhielpning? Er den utaknemmelig, som vaerer eller underretter den, der giør ham Godt? eller er den en Forræder, der dølger ham sine Feil, endskiøndt han seer den Ødelæggelse, de true ham med? — Naar vi vilde forbyde Mænd, der kunne, at dømme, saa maae vi igien indføre Histrioner, at der dog kan være nogen, der kan tale, medens alle andre kun skulle pladdre.
+    Da Necker og Calonne skreve, glædede enhver sig over, at dog Mænd handlede om Sagerne, der kunde handle derom; og da de giendreves, glædede man sig igien over, at Necker og Calonne torde sige det, de vilde. Ingen sagde: hvorfor leve ikke de gode Folk af Landets Fedme, og tie?
+<pb n="347" facs="354.jpg"/>    Siden Regieringen i Danmark har yndet Skrivefriheden, er denne Regiering beundret i heele Europa. I denne Beundring tænkte vel ingen, at ikkun de skulde tale, der intet forstode af de Sager, de skulde dømme om, det er: Folk, der ere i ingen Forretninger, der intet Gode nyde af Staten, der ei tiene Staten.
+    Hvad en Forfatter angaaer, da kommer det aldeles ikke an paa, hvo der skriver, men hvad han skriver. Ved dette <b>hvad?</b> kommer det igien an paa Spørgsmaalene:
+    α. Er det, han skriver, skadeligt og lovstridigt?
+    β. Er det usandt?
+    I første Fald er Forfatteren strafskyldig, han nyde Godt af Staten eller ikke. I sidste Fald maa han giendrives.
+    Istedenfor saa at spørge, siger man: der gives Sandheder, som det er bedre at fortie, som det ei er politisk klogt at lade trykke. Der er Puddingen igien i Spillet. Saa dømme svage Hoveder og feige Hierter.
+    Da Landvæsens-Commissionens Forhandlinger i Danmark bleve trykte, modtog heele Publicum Gaven med Taknemmelighed. Der er i disse Skrivter af enkelte Mænd dømt forskiælligen, ja endog Departementer ere der angrebne; og dog har jeg ikke hørt nogen sige, det kunde nok være blevet utrykt. Thi antager man ikke, at Commissionens Medlemmer havde en nærmere Ret til at sige Staten nyttige Sandheder, og opdage Feil, end enhver <pb n="348" facs="355.jpg"/>Embedsmand, (hvilket jeg dog tvivler om) saa vare de dog mindre end nogen opfordrede til at lade deres Daddel trykke, da de ogsaa uden Trykning kunde skaffe sig hørte; hvilket ikke enhver Betient kan, især mod herskende Meeninger.
+    III. Endnu en taabelig Dom vil, at en Mand, der dadler noget, ikke selv skal rette sig efter det, han dadler. Det er med andre Ord, han skal ikke giøre beskedne og anstændige Forestillinger, ikke vaere Staten for de onde Følger af noget Misbrug, ikke henvise paa det bedre; men han skal ligefrem sætte sig op; skal afkaste Love, som endnu ere Love; hvilke han endnu som Love maa holde hellige. Altsaa skulde Rousseau i Frankerig ingen <span lang="fr">contrat social</span> skrive, naar han ikke tillige vilde erklære sig uafhængig af Monarkiet. Altsaa skulde Grev Stolberg ingen Orden bære, fordi han sang saa frit:
+</prose>
+<poetry lang="de">
+Wer Gold und Ordensbänder ehrt
+Ist nicht des kühlen Plätzgens wehrt <span lang="da">o. s. v.</span>
+</poetry>
+<prose>
+Altsaa maa ingen dadle en Lov, den han adlyder. Hvorledes! hvad der er tilladt i vilkaarlige Ting, skulde ikke være Ret i Tvangsanliggender? Skulde en, der tilraader en ny Psalmebogs Indførelse, først istemme Storrns Sange i Kirkerne? Jeg kan finde den franske Klædedragt latterlig; jeg kan anbefale især Oldinge og svage Folk den armenianske Dragt; og jeg, Olding og Svag, vilde dog giøre mig latterlig, om jeg aflagde den franske Dragt. Saa kan jeg holde et Departements Indretning for <pb n="349" facs="356.jpg"/>skadelig, og dog lystre samme Departement; saa kan Love synes mig barbariske, men jeg overtræder dem ikke; men jeg beder, anraaber, og forestiller, at man ikke besolder unyttige Departementer, og at man indfører milde Love. Jeg er ingen Cyniker, der vælter mit Fad, og adlyder offentligen hvert Naturens Krav. Jeg er en Borger; glad ved at være en Borger; og taknemmelig offrer jeg paa Fædrelandets Alter for den Genius, der vaager over Folket, Frugterne af min Indsigt og min Flid, mine Ønsker for det almindelige Beste.
+    IV. Nu siger man og: en Mand maa, som der sagdes til Zaubser i München, passe sit Embed, ikke gaae videre end Staten fordrer det, ikke skrive mod Inquisitionen, naar han skal extrahere Inquisitions-Acter. Nu, <span lang="fr">toujours patés d’anguilles</span>, maatte jeg sige; stedse æde Pudding!
+    Denne nogle svage Hoveders ædle Dom troer jeg at kunne giendrive med en Fabel:
+    En Urtegaardsmand af slet Smag vilde anlægge et Parterre med Snirkler af Buxbom, Figurer fyldte med Porcellainbrokker, hvide og brogede Striber, og valgte hertil et overmaade fedt og godt Stykke Jord. Dette var skikket til at modtage ethvert Slags godt Sædekorn, og lod ogsaa en Mængde nyttige Planter spire frem. Urtegaardsmanden saae det med stor Uvillie. Han stampede med Fødderne paa de nyttige Planter. Har jeg <pb n="350" facs="357.jpg"/>ikke jo dog, sagde han til Jorden, bestemt dig til ikke at bære uden Porcellainbrokker og Steene! — Antag dog, svarede Jorden ham, min Henpeegning paa de tusindhaande Brug, hvorved jeg kan være dig meere nyttig end ved Ufrugtbarhed; og stands ikke hos mig en Drivt, den jeg ikke gav mig selv, og som er stærkere end Du!
+</prose>
+<text id="hennings2027010201" author="hennings" lang="fr">
 <head>
-  <title>Urtegaardsmanden og den gode Havejord</title>
-  <notes>
-    <note editorial="true">Rasmus Nyerup tilskriver August Hennings artiklen <i>Jean Pudding eller over vrange Domme</i>, hvor fablen står i <i>Almindeligt Register over Maanedsskriftet Minerva</i> (1801), s. 116 <a href="https://www.kb.dk/e-mat/dod/130020877678.pdf#page=131">↬</a>.</note>
-  </notes>
-  <source in="bd29" pages="349-350" facsimile-pages="357-358"/>
+  <firstline>Heureux, o trop heureux, qui loin des fanatiques</firstline>
+  <source in="bd29" pages="350" facsimile-pages="358"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
 </head>
 <body>
-<prose>
-    En Urtegaardsmand af slet Smag vilde anlægge et Parterre med Snirkler af Buxbom, Figurer fyldte med Porcellainbrokker, hvide og brogede Striber, og valgte hertil et overmaade fedt og godt Stykke Jord. Dette var skikket til at modtage ethvert Slags godt Sædekorn, og lod ogsaa en Mængde nyttige Planter spire frem. Urtegaardsmanden saae det med stor Uvillie. Han stampede med Fødderne paa de nyttige Planter. Har jeg <pb n="350" facs="357.jpg"/>ikke jo dog, sagde han til Jorden, bestemt dig til ikke at bære uden Porcellainbrokker og Steene! — Antag dog, svarede Jorden ham, min Henpeegning paa de tusindhaande Brug, hvorved jeg kan være dig meere nyttig end ved Ufrugtbarhed; og stands ikke hos mig en Drivt, den jeg ikke gav mig selv, og som er stærkere end Du!
-</prose>
-<poetry lang="fr">
+<poetry>
 Heureux, o trop heureux, qui loin des fanatiques
 Des censeurs, des proneurs, &amp; des fades critiques,
 En paix sur son chemin pourroit cueillir des fleurs;
 Tels qu’on voit dans les champs les sages laboureurs,
 De l’epine rampante evitant les piqueures.
 Pour suivre leurs travaux à l’abri des blessures.
-
-<nonum><right><sc>Nobody.</sc></right></nonum>
 </poetry>
+</body>
+</text>
+
+<prose>
+<right><sc>Nobody.</sc></right>
+</prose>
 </body>
 </text>
 
@@ -2586,7 +2658,7 @@ Efterfølgende Franske Inscription, sat efter al Formodning af den Svenske landf
   <title>Længsel</title>
   <firstline>Vee den, som i Fædres vante Hytte</firstline>
   <notes>
-    <note editorial="true">De tre digte i fodnoten står i majhæftet, s. 281–283 <a href="https://books.google.dk/books?id=xGE3AAAAMAAJ&amp;pg=PA281">↬</a>.</note>
+    <note editorial="true"><xref poem="staffeldt2027010205"/>, <xref poem="staffeldt2027010206"/> og <xref poem="staffeldt2027010207"/> står i majhæftet, s. 281–283. Fodnoten angiver august.</note>
   </notes>
   <source in="bd29" pages="376-377" facsimile-pages="384-385"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>
@@ -2874,7 +2946,7 @@ Ved et Glas Viin bespotte kan.
 <head>
   <firstline>Alt skal forgaae! Sukker, bæver, blegner</firstline>
   <notes>
-    <note editorial="true">Trykt som afslutning på <i>Betragtninger i Efteraaret</i>, s. 61–76 <a href="https://books.google.dk/books?id=yGI3AAAAMAAJ&amp;pg=PA61">↬</a>.</note>
+    <note editorial="true">Trykt som afslutning på <i>Betragtninger i Efteraaret</i>, s. 61–76.</note>
   </notes>
   <source in="bd30" pages="72-76" facsimile-pages="88-92"/>
   <quality>korrektur1,korrektur2,kilde,side</quality>

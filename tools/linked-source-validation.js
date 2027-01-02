@@ -18,7 +18,7 @@ export const sourceUrlLookup = work => {
   };
 };
 
-const sourceKey = href => {
+export const sourceKey = href => {
   if (href == null || URL.canParse(href) === false) return null;
   const url = new URL(href);
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
