@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="lindahl" country="no" lang="da" type="poet">
+  <name>
+    <firstname>Hans Jacob</firstname>
+    <lastname>Lindahl</lastname>
+    <alternative>Hans J. Lindahl</alternative>
+  </name>
+  <!-- https://runeberg.org/hemforf/5/0162.html -->
+  <period>
+    <born>
+      <date>1763</date>
+      <place>Larvik</place>
+    </born>
+    <baptized>
+      <date>1763-10-31</date>
+      <place>Larvik</place>
+    </baptized>
+    <dead>
+      <date>1812-03-21</date>
+      <place>Lemvig</place>
+    </dead>
+  </period>
+  <literary-periods status="unclassified" checked-on="2027-01-01" reason="Ehrencron-Müller omtaler Lindahls arbejde på Island og i Danmark uden at placere ham i en litterær periode."/>
+</person>
