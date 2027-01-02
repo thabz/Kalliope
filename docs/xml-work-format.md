@@ -1517,9 +1517,12 @@ angives person-id på fodnoten, fx `<footnote author="borchsenius">…</footnote
 Mærkaten viser efternavnet og har hjælpeteksten »Note af Otto Borchsenius«.
 `author` og `editorial="true"` udelukker hinanden.
 
-Undlad links i `<note>` og `<footnote>` til værkets eller tekstens egen
-PDF i `source/@href`. Det gælder også links til enkelte sider, fx `#page=8`.
-Sidetal kan stå som almindelig tekst.
+Henvis til tekster i Kalliope med `<xref poem="…"/>`, også når de står i
+et andet bind af samme årgang. Bevar trykte sidetal som almindelig tekst.
+Undlad links i `<note>` og `<footnote>` til tekstens eller værkets egne
+faksimiler. Det gælder alle bind i værkets `<workhead>`, også når noten
+ikke har et tekstlink. Det omfatter PDF'er med og uden sideanker, samme
+bind hos Google Bøger uanset domæne og side samt Kalliopes egne sidebilleder.
 
 Når en note eller fodnote linker til en anden tekst med `<a poem="…">` eller
 `<xref poem="…"/>`, skal den ikke også linke til den teksts digitale kilde.

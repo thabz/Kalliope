@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person id="kastner" country="de" lang="de" type="poet">
+  <name>
+    <firstname>Abraham Gotthelf</firstname>
+    <lastname>Kästner</lastname>
+  </name>
+  <period>
+    <born>
+      <date>1719-09-27</date>
+      <place>Leipzig</place>
+    </born>
+    <dead>
+      <date>1800-06-20</date>
+      <place>Göttingen</place>
+    </dead>
+  </period>
+  <literary-periods>de-oplysning-og-weimarklassik</literary-periods>
+  <identifiers>
+    <wikidata>Q61813</wikidata>
+    <wikipedia-da>Abraham Gotthelf Kästner</wikipedia-da>
+    <wikipedia-en>Abraham Gotthelf Kästner</wikipedia-en>
+    <wikipedia-fr>Abraham Gotthelf Kästner</wikipedia-fr>
+    <wikipedia-de>Abraham Gotthelf Kästner</wikipedia-de>
+    <viaf>39450522</viaf>
+    <gnd>118714570</gnd>
+  </identifiers>
+  <biography-status status="not-found" checked-on="2027-01-02">
+    <checked-source id="salmonsen2">Navneregistrene i bind XIII–XV på Runeberg har intet opslag om Abraham Gotthelf Kästner. Kastner i bind XIII er Emmerich og Jean George.</checked-source>
+    <checked-source id="salmonsen-supplement">Bind XXVI, Runeberg 0608, har en tilføjelse om E. Kastner, død i Wien 1916.</checked-source>
+    <checked-source id="salmonsen4">Den nye Salmonsen, Runeberg 0979, har kun Erich Kästner under dette efternavn.</checked-source>
+    <note>Den tyske digter og matematiker virkede i Leipzig og Göttingen. Der er ikke fundet grundlag for at søge ham i de danske personalhistoriske opslagsværker.</note>
+  </biography-status>
+</person>

@@ -44,7 +44,7 @@ I *Budet*, v. 5, står der »Reent« i trykket og »Vent« hos Blicher.
 *Den gyldne Alder* er en variant af [*Phanine* fra *Samleren* 1789, s. 19 hos Blicher](https://tekster.kb.dk/text/adl-texts-staffeldt01val-root.pdf#page=12).
 De ti vers har samme rækkefølge med ændringer især i v. 5–8.
 Forfatterens fodnote på s. 281 omtaler en tidligere, lemlæstet gengivelse.
-Alle tre digte er registreret under Schack Staffeldt med deres oprindelige id’er.
+Alle tre digte er registreret under Schack Staffeldt med id’erne `staffeldt2027010205`, `staffeldt2027010206` og `staffeldt2027010207`.
 
 Nyerups *Almindeligt Register over
 Maanedsskriftet Minerva* (1801), s. 237–238, identificerer Smidth som
