@@ -139,6 +139,12 @@
     <type>island</type>
     <parent ref="denmark"/>
   </place>
+  <place id="amager-faelled">
+    <name>Amager Fælled</name>
+    <type>common</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 288. -->
+  </place>
   <place id="amalfi">
     <name>Amalfi</name>
     <wikidata>Q80563</wikidata>
@@ -345,6 +351,12 @@
   <place id="atlantic-ocean">
     <name>Atlanterhavet</name>
     <type>ocean</type>
+  </place>
+  <place id="atlas-mountains">
+    <name>Atlasbjergene</name>
+    <type>mountain range</type>
+    <parent ref="africa"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
   </place>
   <place id="augustenborg-palace">
     <name>Augustenborg Slot</name>
@@ -612,6 +624,12 @@
     <name>Blois</name>
     <type>city</type>
     <parent ref="france"/>
+  </place>
+  <place id="bogo">
+    <name>Bogø</name>
+    <type>island</type>
+    <parent ref="denmark"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 83. -->
   </place>
   <place id="bohemia">
     <name>Bøhmen</name>
@@ -1405,6 +1423,12 @@
     <parent ref="denmark"/>
     <!-- Drevons gravskrift i parken: https://museer.rudersdal.dk/drevon-obelisken ; identifikation med Næsseslottet: https://lex.dk/Dronningg%C3%A5rd -->
   </place>
+  <place id="drottningholm">
+    <name>Drottningholm</name>
+    <type>locality</type>
+    <parent ref="sweden"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 145. -->
+  </place>
   <place id="duchy-schleswig">
     <name>Slesvig</name>
     <canonical-name>Duchy of Schleswig</canonical-name>
@@ -1684,6 +1708,12 @@
     <parent ref="sweden"/>
   </place>
   <!-- Kilde: https://www.wikidata.org/wiki/Q234 -->
+  <place id="fiolstraede">
+    <name>Fiolstræde</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 37–38. -->
+  </place>
   <place id="flanders">
     <name>Flandern</name>
     <wikidata>Q234</wikidata>
@@ -2199,6 +2229,12 @@
     <type>railway tunnel</type>
     <alias>Gotthardtunnel</alias>
     <parent ref="switzerland"/>
+  </place>
+  <place id="gottorp-castle">
+    <name>Gottorp Slot</name>
+    <type>castle</type>
+    <parent ref="germany"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 257–258. -->
   </place>
   <place id="grafsnas-castle">
     <name>Gräfsnäs slot</name>
@@ -3004,6 +3040,12 @@
     <alias>Kastelsvolden</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="kastrup-amager">
+    <name>Kastrup</name>
+    <type>settlement</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
+  </place>
   <place id="kattegat">
     <name>Kattegat</name>
     <wikidata>Q131716</wikidata>
@@ -3111,6 +3153,12 @@
     <alias>Kongeaaen</alias>
     <alias>Kongeåen</alias>
     <parent ref="jutland"/>
+  </place>
+  <place id="kongelunden">
+    <name>Kongelunden</name>
+    <type>forest</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
   </place>
   <place id="kongens-nytorv">
     <name>Kongens Nytorv</name>
@@ -3394,6 +3442,12 @@
     <!-- A.C. Meyer: »Barndom« (1906), s. 32-40. https://www.kb.dk/e-mat/dod/115308078397-color.pdf -->
     <!-- https://www.kb.dk/e-mat/dod/130020905396.pdf#page=8 -->
   </place>
+  <place id="landemaerket">
+    <name>Landemærket</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
+  </place>
   <place id="langeland">
     <name>Langeland</name>
     <wikidata>Q27524</wikidata>
@@ -3444,6 +3498,11 @@
     <name>Lethe</name>
     <type>mythical river</type>
     <parent ref="greek-underworld"/>
+  </place>
+  <place id="levant">
+    <name>Levanten</name>
+    <type>region</type>
+    <!-- Nær og Fjern, første bind, 1872, s. 37–38. -->
   </place>
   <place id="lier-belgium">
     <name>Lier</name>
@@ -3520,6 +3579,12 @@
     <type>archipelago</type>
     <alias>Lofod</alias>
     <parent ref="norway"/>
+  </place>
+  <place id="logstor">
+    <name>Løgstør</name>
+    <type>town</type>
+    <parent ref="jutland"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 96. -->
   </place>
   <place id="loire">
     <name>Loire</name>
@@ -4500,6 +4565,12 @@
     <type>street</type>
     <parent ref="copenhagen"/>
   </place>
+  <place id="osterport-copenhagen">
+    <name>Østerport</name>
+    <type>city gate</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 229. -->
+  </place>
   <place id="ostra-karup">
     <name>Östra Karup</name>
     <wikidata>Q2056831</wikidata>
@@ -4793,6 +4864,12 @@
     <name>Quartier Latin</name>
     <type>quarter</type>
     <parent ref="paris"/>
+  </place>
+  <place id="raadvad">
+    <name>Rådvad</name>
+    <type>settlement</type>
+    <parent ref="denmark"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
   </place>
   <place id="randbol">
     <name>Randbøl</name>
@@ -5705,6 +5782,12 @@
     <type>lighthouse</type>
     <parent ref="helgenaes"/>
   </place>
+  <place id="slippen-copenhagen">
+    <name>Slippen</name>
+    <type>street</type>
+    <parent ref="copenhagen"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 1–2. -->
+  </place>
   <place id="snolderod">
     <name>Snolderød</name>
     <type>fictional</type>
@@ -6017,17 +6100,35 @@
     <alias>Mora-Sten</alias>
     <parent ref="sweden"/>
   </place>
+  <place id="store-magleby">
+    <name>Store Magleby</name>
+    <type>settlement</type>
+    <parent ref="amager"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 35. -->
+  </place>
   <place id="stormgade">
     <name>Stormgade</name>
     <type>street</type>
     <alias>Stormens Gade</alias>
     <parent ref="copenhagen"/>
   </place>
+  <place id="stortorget-stockholm">
+    <name>Stortorget</name>
+    <type>square</type>
+    <parent ref="stockholm"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 257–258. -->
+  </place>
   <place id="stralsund">
     <name>Stralsund</name>
     <type>city</type>
     <parent ref="germany"/>
     <!-- Ude og Hjemme, s. 16-20. https://archive.org/details/ude-og-hjemme-aarg-3 -->
+  </place>
+  <place id="strandvejen">
+    <name>Strandvejen</name>
+    <type>road</type>
+    <parent ref="zealand"/>
+    <!-- Nær og Fjern, første bind, 1872, s. 229. -->
   </place>
   <place id="strasbourg">
     <name>Strasbourg</name>
